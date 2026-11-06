@@ -605,6 +605,16 @@ button{color:inherit}
 .chip.chip-more{border-style:dashed;opacity:.8;font-weight:600}
 .tabs{display:none}
 input[type=search],select{background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:10px 12px;font:500 14px Inter,sans-serif;outline:none}
+
+@media (pointer: coarse){
+  .fld input,
+  input[type=search],
+  .searchwrap input[type=search],
+  .scanrow input,
+  select,
+  textarea { font-size: 16px; }
+}
+
 input[type=search]:focus,select:focus{border-color:var(--acc)}
 
 input[type=search]:focus-visible,select:focus-visible,textarea:focus-visible,
@@ -2095,7 +2105,7 @@ html{background:var(--bg)}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-a68d87afb607.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=319;</script>
+<script>var APP_URL="p/app-29511b3ebb21.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=319;</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
@@ -2123,6 +2133,10 @@ html{background:var(--bg)}
   border:1px solid var(--line);border-radius:10px;padding:11px 12px;
   font:500 14px/1.2 Inter,system-ui,sans-serif;min-height:44px}
 .fld input:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:var(--acc)}
+
+@media (pointer: coarse){
+  .fld input{ font-size:16px }
+}
 .fld .hint{margin:6px 0 0;font-size:12px;color:var(--tx3);line-height:1.45}
 .gobtn{width:100%;appearance:none;cursor:pointer;border:0;border-radius:11px;min-height:46px;
   background:var(--acc);color:#0b0b0d;font:800 13px/1 Inter,system-ui,sans-serif;
@@ -2976,6 +2990,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     /* Moved onto today's numbers before anything is read from them, so that the rest
        of this function, and every write after it, is dealing with one row per car. */
     rows = await healAliases(rows);
+    const _notInThisBuild = [];
     for(const row of rows){
       const body = row.data || {};
       /* The move above should have dealt with every stale number, but if one of those
@@ -2984,9 +2999,45 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
          number the catalogue has retired. */
       const _n = (typeof CAT_ALIAS === "object" && CAT_ALIAS && CAT_ALIAS[row.car_number])
                  || row.car_number;
+      /* ---- A CAR THIS BUILD DOES NOT SHIP IS LEFT ALONE, NOT REINVENTED ----------
+         ensureRow CREATES a row when the number is not in the catalogue, which is
+         exactly right for a car somebody added themselves: there is no catalogue entry
+         behind it, so their row has to carry the car. It is exactly wrong for a
+         CATALOGUE car this particular build does not contain.
+
+         It was found on 5 November with the 1:64 launch filter briefly on, which took
+         everything that is not 1:64 out of the shipped catalogue and left four cars
+         Rodrigo owns outside it. The filter went off again the next day, so no number
+         is currently missing - but the guard stays, because the filter is one word away
+         from being on again and the retirement pass can take a number out at any time.
+         Without this test such a row comes back as a synthetic card titled with its own
+         catalogue NUMBER, marque "Other", no photograph, and flagged user:1 - and
+         because user:1 selects the CUSTOM field set on the way out, the next save would
+         write that invented title and marque into their database row for good. A guard
+         that only matters occasionally still has to be there on the occasion.
+
+         So a row whose number this build does not know, and which is not the person's
+         own custom car, is skipped. The database row is NOT touched: nothing here
+         writes it and nothing deletes it, because a car only ever leaves
+         public.user_cars through dropCar naming it, never by diffing this list against
+         the table. It reappears, with everything the person recorded about it, the
+         moment that scale is shipped again. */
+      if(!body.user && typeof byNum !== "undefined" && byNum && !byNum.has(_n)){
+        _notInThisBuild.push(_n);
+        continue;
+      }
       const d = ensureRow(_n, body);
       Object.assign(d, body);
       if(d.q == null) d.q = d.o ? 1 : 0;
+    }
+    if(_notInThisBuild.length){
+      /* Said out loud rather than left as a silent subtraction. Somebody whose
+         collection total drops by four deserves to know why, and a number nobody can
+         see is a bug report waiting to be filed. */
+      console.info("%d car(s) in your collection are outside the scales this release "
+                   + "shows, so they are not on the shelf yet: %s",
+                   _notInThisBuild.length, _notInThisBuild.join(", "));
+      try{ window.CARS_OUTSIDE_THIS_BUILD = _notInThisBuild.slice(); }catch(e){}
     }
     reindex();
     rebuildOrders();
