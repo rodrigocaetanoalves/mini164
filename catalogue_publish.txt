@@ -78655,16 +78655,16 @@ TSMV0011|TSM Velocity Series|TSM|Nissan|1:43||1|0|0||||0
 TSMV0013|TSM Velocity Series|TSM|Nissan|1:43||1|0|0||||0
 TSMV0012|TSM Velocity Series|TSM|Nissan|1:43||1|0|0||||0
 TSM430798|TSM-Model|TSM|Cadillac|1:43||1|0|0||||0
-CS18005|BBR Competition Series|BBR;TSM|Ferrari|1:18||1|0|0||||0
-CS18001|BBR Competition Series|BBR;TSM|Ferrari|1:18||1|0|0||||0
-CS18004|BBR Competition Series|BBR;TSM|Ferrari|1:18||1|0|0||||0
-CS18003|BBR Competition Series|BBR;TSM|Ferrari|1:18||1|0|0||||0
-CS010|BBR Competition Series|BBR;TSM|Ferrari|1:43||1|0|0||||0
-CS008|BBR Competition Series|BBR;TSM|Ferrari|1:43||1|0|0||||0
-CS007|BBR Competition Series|BBR;TSM|Ferrari|1:43||1|0|0||||0
-CS005|BBR Competition Series|BBR;TSM|Ferrari|1:43||1|0|0||||0
-CS004|BBR Competition Series|BBR;TSM|Ferrari|1:43||1|0|0||||0
-CS003|BBR Competition Series|BBR;TSM|Ferrari|1:43||1|0|0||||0
+CS18005|BBR Competition Series|BBR|Ferrari|1:18||1|0|0||||0
+CS18001|BBR Competition Series|BBR|Ferrari|1:18||1|0|0||||0
+CS18004|BBR Competition Series|BBR|Ferrari|1:18||1|0|0||||0
+CS18003|BBR Competition Series|BBR|Ferrari|1:18||1|0|0||||0
+CS010|BBR Competition Series|BBR|Ferrari|1:43||1|0|0||||0
+CS008|BBR Competition Series|BBR|Ferrari|1:43||1|0|0||||0
+CS007|BBR Competition Series|BBR|Ferrari|1:43||1|0|0||||0
+CS005|BBR Competition Series|BBR|Ferrari|1:43||1|0|0||||0
+CS004|BBR Competition Series|BBR|Ferrari|1:43||1|0|0||||0
+CS003|BBR Competition Series|BBR|Ferrari|1:43||1|0|0||||0
 212057261|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
 212057284|Majorette Collection|Majorette|Other|||1|1|0||||0
 212055008|Majorette Collection|Majorette|Volkswagen|1:64||1|0|0||||0
