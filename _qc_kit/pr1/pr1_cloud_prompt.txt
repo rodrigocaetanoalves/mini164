@@ -1,0 +1,26 @@
+Mini GT gallery and data fixes, part 1 of 5. Start fresh from a clean checkout. main must be at 5673faa9 (PR #9, the levelling badges); if that is not true, abort and report.
+
+1. Get the kit from the staging branch qc-photo-staging, staying outside the working tree:
+   git fetch origin qc-photo-staging
+   for p in $(git ls-tree --name-only origin/qc-photo-staging _qc_kit/pr1/ | grep 'b64.part' | sort); do git show origin/qc-photo-staging:$p; done > /tmp/pr1.b64
+   base64 -d /tmp/pr1.b64 > /tmp/pr1.tgz
+   git show origin/qc-photo-staging:_qc_kit/pr1/pr1_expected_sha256.txt > /tmp/pr1_expected_sha256.txt
+   sha256sum /tmp/pr1.tgz must be 98920a94a80264e04d19febcdeebf25f5dad19b63fd2699125d526b7e44740f9
+   cd /tmp && tar xzf pr1.tgz
+2. Run: cd /tmp/kit/site && sha256sum -c /tmp/pr1_expected_sha256.txt
+   All 1366 files must say OK, and there must be no other files under /tmp/kit/site.
+3. Create branch qc-minigt-gallery-1. Copy /tmp/kit/site over the repo, keeping the same paths (cp -r /tmp/kit/site/. <repo_root>/).
+   - PR 1 carries the gallery on the car detail page (arrows, dots, swipe, tap to zoom; the thumbnail strip and every other function stay as they were), the detail-block cache fix (each p/d block now carries its first number and the shell a DETAIL_VER and EXTRA_VER stamp, so a browser can no longer show another car's photo or data from an old cached block), 26 Mini GT colour typo fixes, 13 missing colour or edition names added to titles, MGT00227 colour Red to Orange, the wrong driver text cleared on MGTS0019 and MGTS0020, 60 Mini GT main photos corrected from minigt.tsm-models.com (the MGTS0027 and MGTS0028 sets and their six cars MGT01320-22 and MGT01354-56, 51 other rows whose main photo was not a maker photo, and KHMG023 which had none), plus the first batch of extra official photos.
+   Nothing is deleted.
+   - Do NOT remove any p/app-*.js file already in the repo.
+   - Do NOT add _qc_kit/ or mini164_owner_collection.json.
+   - Touch nothing else.
+   Check: p/extra.json sha256 is 3b8bb42d90609690170fd9248521f4e2e1bbb46b6a3ddd029fc0057e7b7712e0.
+   Check: index.html sha256 is a74a300df2a2b836fa097c611091ad2392d6d69e9b554c52467ae9f7c0ef2942 and it loads p/app-dca8981ecb8b.js.
+
+4. Make one commit, "Mini GT gallery part 1 of 5". Push it and open a PR from qc-minigt-gallery-1. Do NOT merge, and do not change the qc-photo-staging branch.
+
+Report back:
+- the PR URL;
+- the sha256 -c OK count;
+- the git diff --stat summary line.
