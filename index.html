@@ -2091,6 +2091,32 @@ html{background:var(--bg)}
     color-mix(in srgb,var(--bg2) 92%,transparent) 100%);
 }
 
+
+
+.modal .big #bigimg{cursor:zoom-in;touch-action:pan-y}
+.modal .big::after{z-index:1}   
+.modal .galnav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:40px;height:40px;border-radius:50%;
+  border:1px solid rgba(0,0,0,.12);background:rgba(255,255,255,.86);color:#111;font:400 28px/1 Inter,sans-serif;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0 0 3px;box-shadow:0 1px 4px rgba(0,0,0,.18)}
+.modal .galnav.prev{left:8px} .modal .galnav.next{right:8px}
+.modal .galnav:hover{background:#fff}
+.modal .galdots{position:absolute;left:0;right:0;bottom:10px;z-index:3;display:flex;gap:6px;justify-content:center;pointer-events:none}
+.modal .galdot{width:7px;height:7px;border-radius:50%;background:rgba(0,0,0,.25);box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.modal .galdot.on{background:var(--acc,#d33)}
+.modal .galcount{position:absolute;right:10px;top:10px;z-index:3;font:600 11px Inter,sans-serif;color:#222;
+  background:rgba(255,255,255,.82);border-radius:9px;padding:2px 7px;pointer-events:none}
+.galzoom{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center}
+.galzoom[hidden]{display:none}
+.galzoom img{max-width:100vw;max-height:100vh;object-fit:contain;cursor:zoom-out;touch-action:pan-y}
+.galzoom .galnav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:#fff;font:400 32px/1 Inter,sans-serif;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0 0 4px}
+.galzoom .galnav.prev{left:12px} .galzoom .galnav.next{right:12px}
+.galzoom .galzoomx{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:12px;width:44px;height:44px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:#fff;font-size:20px;cursor:pointer}
+.galzoom .galcount{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  color:#fff;font:600 13px Inter,sans-serif;background:rgba(255,255,255,.14);border-radius:10px;padding:3px 10px}
+html.galzoom-open,html.galzoom-open body{overflow:hidden}
 </style>
 <svg class="m164-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="m164-word-ink" viewBox="0 0 1163.7 281.1"><g transform="translate(0,11.14)">
     <g fill="#2D2D2D" fill-rule="evenodd">
@@ -2109,7 +2135,7 @@ html{background:var(--bg)}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-0800d43e47eb.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=320;</script>
+<script>var APP_URL="p/app-dca8981ecb8b.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=320,DETAIL_VER="e0d44abc5c14",EXTRA_VER="3b8bb42d9060";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
