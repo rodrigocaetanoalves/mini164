@@ -1,0 +1,23 @@
+Community push: notification centre and community fixes. Start fresh from a clean checkout of main. main must be at aeaa482; if it isn't, abort and report.
+
+1. Get the kit from the staging branch, staying outside the working tree:
+   git fetch origin community-staging
+   for i in 00 01; do git show origin/community-staging:_community_kit/kit.b64.part$i; done > /tmp/kit.b64
+   base64 -d /tmp/kit.b64 > /tmp/kit.tgz
+   git show origin/community-staging:_community_kit/expected_sha256.txt > /tmp/expected_sha256.txt
+   sha256sum /tmp/kit.tgz must be c80b1e534418245fe676ad8129ffd2d4abfcb965ac524968e39fce8a35709e48
+   cd /tmp && tar xzf kit.tgz
+2. Run: cd /tmp/kit/site && sha256sum -c /tmp/expected_sha256.txt
+   Both files must say OK, and there must be no other files under /tmp/kit/site.
+3. Create branch community from main (aeaa482). Copy /tmp/kit/site over the repo, keeping the same paths (cp -r /tmp/kit/site/. <repo_root>/).
+   Nothing is deleted: /tmp/kit/community_delete.txt is empty.
+   - Do NOT remove any p/app-*.js file already in the repo.
+   - Do NOT add _community_kit/ or mini164_owner_collection.json.
+   - Touch nothing else.
+   Check: index.html sha256 is 9623f1aa7bd0dfa07d08d8cf05295f718cd75bdd333feb20ffd93dbb404efff3 and it loads p/app-43d319564380.js.
+4. Make one commit, "Community: notification bell and panel, activity feed that fills, names in the feed, rankings friends view, share profile, shared-link note on sign-in, friends with this car, phone header fit". Push it and open a PR from community into main. Do NOT merge, and do not change the community-staging branch.
+
+Report back:
+- the PR URL;
+- the sha256 -c OK count;
+- the git diff --stat summary line.
