@@ -2154,6 +2154,31 @@ html{background:var(--bg)}
 .gatemsg.good{background:color-mix(in srgb,var(--ok,#30a46c) 13%,transparent);
   border:1px solid color-mix(in srgb,var(--ok,#30a46c) 45%,transparent);color:var(--tx)}
 .gatenote{margin:18px 2px 0;font-size:11.5px;line-height:1.55;color:var(--tx3)}
+/* ---- install the app (added 9 December 2026) ----
+   A banner for phones, a link on the sign-in screen and in the account sheet, and one small
+   dialog that says how. The designed guide will replace the dialog; the hooks stay. */
+.m164b[hidden],.m164g[hidden],[data-m164-row][hidden]{display:none}
+.m164b{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));
+  z-index:260;display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:460px;
+  margin:0 auto;background:var(--card);color:var(--tx);border:1px solid var(--line);
+  border-radius:14px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.35);
+  font:500 13px/1.4 Inter,system-ui,sans-serif}
+.m164b .m164bt{flex:1 1 200px}
+.m164b .gobtn{width:auto;margin:0;padding:0 16px;min-height:42px}
+.m164b .linkbtn{min-height:42px}
+.m164g{position:fixed;inset:0;z-index:400;display:flex;align-items:center;justify-content:center;
+  padding:16px;background:rgba(3,4,6,.7)}
+.m164gbox{width:100%;max-width:420px;max-height:calc(100vh - 32px);overflow-y:auto;
+  background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:16px;padding:20px}
+.m164gbox h2{margin:0 0 10px;font:800 18px/1.2 Inter,system-ui,sans-serif;letter-spacing:-.01em}
+.m164gbox ol{margin:0 0 14px;padding-left:20px;font-size:14px;line-height:1.55}
+.m164gbox li{margin:0 0 8px}
+.m164gbox p{margin:0 0 12px;font-size:13.5px;line-height:1.55}
+.m164gbox .m164note{color:var(--tx2);font-size:12.5px}
+.m164gbox svg{vertical-align:-3px;margin:0 2px}
+.m164gact{display:flex;gap:8px;flex-wrap:wrap}
+.m164gact .gobtn{flex:1 1 140px;width:auto;margin:0}
+.m164gact .iconbtn{flex:1 1 100px;min-height:46px}
 #gateabout{color:var(--tx2);font-size:12.5px}
 .gatelegal{margin:14px 2px 0;font-size:11.5px;color:var(--tx3)}
 .gatelegal a{color:var(--tx2);text-decoration:underline;text-underline-offset:2px}
@@ -2293,6 +2318,7 @@ html{background:var(--bg)}
     <p class="gatelegal"><a href="./privacy.html">Privacy notice</a> &middot;
       <a href="./terms.html">Terms of use</a> &middot;
       <a href="./contact.html">Contact</a></p>
+    <p class="gatelegal" data-m164-row hidden><button type="button" class="linkbtn" data-m164-install>Install the app on your phone or computer</button></p>
   </div>
 </div>
 <script>
@@ -2406,6 +2432,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      it happens to be served from. Supabase checks it against the project's redirect allow
      list and silently falls back to the Site URL if it is not there, so this has to be
      right in both places. */
+  /* A recovery link that carries a token hash instead of a ready-made session. The server
+     only spends the token when this page POSTs it, on submit, so an email scanner that
+     opens the link first cannot use it up. */
+  let pendingRecovery = null;
+  const RESET_EXPIRED = "That reset link has expired or has already been used. Ask for a new one.";
   function backHere(){ return location.origin + location.pathname; }
 
   async function signUp(email, password, name){
@@ -2414,6 +2445,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       body: JSON.stringify({ email, password, data:{ display_name: name || null } }) });
     if(!r.ok) throw new Error(await errText(r));
     const j = await r.json();
+    /* AN ADDRESS THAT ALREADY HAS AN ACCOUNT. With email protection on, the server answers a
+       second sign-up with a made-up user that has no identities and sends no email at all.
+       This used to be reported as "Account made. Check your email", and nothing ever came:
+       a member who had forgotten their password and pressed Create account was left waiting
+       for a message that was never sent. */
+    const u = (j && j.user) ? j.user : j;
+    if(j && !j.access_token && u && Array.isArray(u.identities) && u.identities.length === 0)
+      return { signedIn:false, exists:true };
     /* When a project asks people to confirm their address there is no session yet, only
        a user. Saying so is kinder than a spinner that never resolves. */
     if(j && j.access_token){ saveSession(j); return { signedIn:true }; }
@@ -2514,6 +2553,15 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
          page signed in with a token minted seconds ago, which is what the rest of the
          change runs against. */
       try{ const j = await check.json(); if(j && j.access_token) saveSession(j); }catch(e){}
+    } else if(pendingRecovery){
+      /* The link brought a token hash. Spend it now, here, on the person pressing the button. */
+      const vr = await fetch(A + "/verify", {
+        method:"POST", headers:{ "apikey":SUPA.key, "Content-Type":"application/json" },
+        body: JSON.stringify({ type:"recovery", token_hash: pendingRecovery }) });
+      pendingRecovery = null;
+      let vj = null; try{ vj = vr.ok ? await vr.json() : null; }catch(e){}
+      if(!vj || !vj.access_token) throw new Error(RESET_EXPIRED);
+      saveSession(vj);
     } else if(!loadSession()){
       /* A reset form with no recovery token behind it cannot change anything, and saying so
          is better than a PUT that comes back 401 with the server's own wording. */
@@ -2529,7 +2577,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         const sent = await req(A + "/reauthenticate", { method: "POST", body: "{}" });
         if(!sent.ok) throw new Error(friendly(await errText(sent)));
         const nonce = prompt("For your security, a six-digit code has been emailed to "
-                             + me.email + ".\n\nEnter it to finish changing your password.");
+                             + ((me && me.email) || "your email address") + ".\n\nEnter it to finish changing your password.");
         if(!nonce) throw new Error("Password not changed.");
         r = await req(A + "/user", { method:"PUT",
               body: JSON.stringify({ password, nonce: String(nonce).trim() }) });
@@ -2871,9 +2919,36 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       showGate("reset");
       return;
     }
-    if(hash.get("error_description")){
+    /* THE LINK THAT CANNOT BE USED UP BY A SCANNER. Some email apps and security filters open
+       every link in a message before the person does, and a reset link that spends itself on
+       the first visit is dead by the time a human taps it. A link built from the token hash
+       only shows this form; the token is spent when the new password is submitted. */
+    const qs = new URLSearchParams(location.search || "");
+    const cleanUrl = keys => { const q = new URLSearchParams(location.search || "");
+      keys.forEach(k => q.delete(k)); const s = q.toString();
+      history.replaceState(null, "", location.pathname + (s ? "?" + s : "")); };
+    if(qs.get("token_hash") && qs.get("type") === "recovery"){
+      pendingRecovery = qs.get("token_hash");
+      cleanUrl(["token_hash", "type"]);
+      showGate("reset");
+      say("Choose a new password to finish.", "good");
+      return;
+    }
+    const errDesc = hash.get("error_description") || qs.get("error_description");
+    if(errDesc){
+      const errCode = hash.get("error_code") || qs.get("error_code") || "";
       history.replaceState(null, "", location.pathname + location.search);
-      showGate("in"); say(hash.get("error_description"), "bad"); return;
+      cleanUrl(["error", "error_code", "error_description"]);
+      if(/otp_expired|expired|invalid/i.test(errCode + " " + errDesc)){
+        /* Straight to the form that fixes it, with the reason, instead of a bare error on the
+           sign-in tab. */
+        showGate("forgot");
+        say("That email link has expired or has already been used. Some email apps open links "
+          + "before you do, which uses them up. If you were resetting your password, ask for a new "
+          + "link here. If you were confirming a new account, go back and try signing in: it may "
+          + "already have worked.", "bad");
+      } else { showGate("in"); say(errDesc, "bad"); }
+      return;
     }
 
     sess = loadSession();
@@ -3249,11 +3324,18 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         else if(mode === "up"){
           const r = await signUp(email, pass, name);
           if(r.signedIn){ me = await getUser(); await start(); }
+          else if(r.exists){
+            showGate("forgot");
+            say("There is already an account with that email, so no new email was sent. If you have "
+              + "forgotten the password, press Email me a link and a reset link will be sent. "
+              + "Otherwise go back and sign in.", "good");
+          }
           else { showGate("in"); say("Account made. Check your email for the confirmation link, then sign in.", "good"); }
         }
         else if(mode === "forgot"){
           await sendReset(email);
-          say("If that address has an account, a reset link is on its way.", "good");
+          say("If that address has an account, a reset link is on its way. It can take a few minutes, "
+              + "so look in your junk folder too. The link works once.", "good");
         }
         else if(mode === "reset"){
           /* true, explicitly: the emailed recovery token is the proof here, and there is
@@ -3264,6 +3346,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         }
       }catch(err){
         const raw = err.message || String(err);
+        /* A reset link that turned out to be spent: send them to ask for another, not to a form
+           that can no longer work. */
+        if(mode === "reset" && raw === RESET_EXPIRED){ showGate("forgot"); }
         say(friendly(raw));
         /* An unconfirmed address is the one failure a person can fix from here, so the
            way to fix it appears instead of being described. */
@@ -3279,7 +3364,19 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(/email not confirmed/i.test(s))       return "Confirm your email address first: check your inbox for the link.";
     if(/already registered|already been registered/i.test(s)) return "There is already an account with that email. Sign in, or reset the password.";
     if(/password should be at least/i.test(s)) return "That password is too short.";
-    if(/over_email_send_rate|email rate limit|only request this after/i.test(s))
+    if(/only request this after/i.test(s))
+      return "An email was sent a moment ago. Wait a minute before asking again, and look in your "
+           + "junk folder.";
+    if(/same_password|different from the old password/i.test(s))
+      return "Choose a password you have not used before: the new one has to be different from the old one.";
+    if(/otp_expired|token has expired|invalid or has expired/i.test(s))
+      return RESET_EXPIRED;
+    if(/error sending (recovery|confirmation|magic link) email|unexpected_failure|smtp/i.test(s))
+      return "The email could not be sent just now. Please try again in a few minutes, or use the "
+           + "Contact page if it keeps happening.";
+    if(/email address.*not authorized|email_address_not_authorized|email_address_invalid/i.test(s))
+      return "We cannot send email to that address. Check it for typing mistakes, or use the Contact page.";
+    if(/over_email_send_rate|email rate limit/i.test(s))
       return "The email service will not send another message just yet. It allows only a "
            + "few an hour. Wait a few minutes, then use the resend link rather than "
            + "signing up again.";
@@ -3367,6 +3464,139 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
 })() : null;
 </script>
 
+<div class="m164b" id="m164banner" hidden role="region" aria-label="Install the app">
+  <span class="m164bt" id="m164bt">Install MYMINI164 on your phone to open it like an app.</span>
+  <button type="button" class="gobtn" id="m164bgo">Show me how</button>
+  <button type="button" class="linkbtn" id="m164bx">Not now</button>
+</div>
+<div class="m164g" id="m164guide" hidden role="dialog" aria-modal="true" aria-labelledby="m164gt">
+  <div class="m164gbox" id="m164gbox" tabindex="-1">
+    <h2 id="m164gt">Install MYMINI164</h2>
+    <div id="m164gbody"></div>
+    <div class="m164gact">
+      <button type="button" class="gobtn" id="m164ginstall" hidden>Install now</button>
+      <button type="button" class="iconbtn" id="m164gclose">Close</button>
+    </div>
+  </div>
+</div>
+<script>
+/* INSTALLING THE APP.
+
+   The page was already installable: the manifest, the icons and the start URL are all right,
+   and Chrome fires `beforeinstallprompt` on it. Nothing listened, and nothing on iPhone said
+   how, so nobody was ever shown that it could go on a home screen. This is the listener and
+   the words. A dismissal is remembered for fourteen days in localStorage (m164-install-
+   dismissed); the sign-in link and the account-sheet row are always there regardless. */
+(function(){
+  "use strict";
+  var KEY = "m164-install-dismissed", DAYS = 14;
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var iosOther = /CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(ua);
+  var deferred = null, lastFocus = null;
+  function $(id){ return document.getElementById(id); }
+  function standalone(){
+    try{ return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches)
+             || window.navigator.standalone === true; }catch(e){ return false; }
+  }
+  function dismissed(){
+    try{ var t = parseInt(localStorage.getItem(KEY) || "0", 10);
+         return !!t && (Date.now() - t) < DAYS * 864e5; }catch(e){ return false; }
+  }
+  function remember(){ try{ localStorage.setItem(KEY, String(Date.now())); }catch(e){} }
+  var SHARE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+            + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/>'
+            + '<path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg>';
+  function guideHtml(){
+    if(isIOS){
+      return '<ol>'
+        + '<li>Tap the Share button ' + SHARE + ' in the browser bar.</li>'
+        + '<li>Scroll down and tap <b>Add to Home Screen</b>.</li>'
+        + '<li>Tap <b>Add</b>. MYMINI164 is now on your home screen and opens full screen.</li></ol>'
+        + (iosOther ? '<p class="m164note">If you do not see Add to Home Screen, open this page in Safari and try again.</p>' : '');
+    }
+    if(deferred) return '<p>Your browser can install MYMINI164 as an app. It opens in its own window, with no address bar.</p>';
+    if(isAndroid){
+      return '<ol><li>Open the browser menu (the three dots).</li>'
+        + '<li>Tap <b>Install app</b>, or <b>Add to Home screen</b>.</li>'
+        + '<li>Confirm. MYMINI164 is now on your home screen.</li></ol>';
+    }
+    return '<ol><li>In Chrome or Edge, click the install icon at the right of the address bar, or open the menu '
+      + 'and choose <b>Install MYMINI164</b>.</li>'
+      + '<li>In Safari on a Mac, choose <b>File</b>, then <b>Add to Dock</b>.</li></ol>'
+      + '<p class="m164note">Firefox on a computer cannot install web apps. On a phone, open this page there and use the same steps.</p>';
+  }
+  function refresh(){
+    var rows = document.querySelectorAll("[data-m164-row]");
+    for(var i = 0; i < rows.length; i++) rows[i].hidden = standalone();
+    var b = $("m164banner");
+    if(b && standalone()) b.hidden = true;
+  }
+  function openGuide(){
+    if(standalone()) return;
+    lastFocus = document.activeElement;
+    $("m164gbody").innerHTML = guideHtml();
+    $("m164ginstall").hidden = !deferred;
+    $("m164guide").hidden = false;
+    $("m164gbox").focus();
+  }
+  function closeGuide(){
+    $("m164guide").hidden = true;
+    if(lastFocus && lastFocus.focus) try{ lastFocus.focus(); }catch(e){}
+  }
+  function prompt_(){
+    if(!deferred) return openGuide();
+    var d = deferred; deferred = null;
+    try{ d.prompt(); }catch(e){ return openGuide(); }
+    if(d.userChoice) d.userChoice.then(function(c){ if(c && c.outcome !== "accepted") remember(); refresh(); },
+                                       function(){});
+    $("m164banner").hidden = true;
+  }
+  function maybeBanner(){
+    var b = $("m164banner");
+    if(!b || standalone() || dismissed()) return;
+    if(!(isIOS || isAndroid)) return;              /* phones; computers get the link */
+    if(!(isIOS || deferred)) return;               /* Android: only once Chrome says it can */
+    $("m164bgo").textContent = (deferred && !isIOS) ? "Install" : "Show me how";
+    b.hidden = false;
+  }
+  window.addEventListener("beforeinstallprompt", function(e){
+    e.preventDefault(); deferred = e; refresh(); setTimeout(maybeBanner, 1500);
+  });
+  window.addEventListener("appinstalled", function(){
+    deferred = null; remember(); var b = $("m164banner"); if(b) b.hidden = true; closeGuideSafe();
+  });
+  function closeGuideSafe(){ var g = $("m164guide"); if(g && !g.hidden) closeGuide(); }
+  document.addEventListener("click", function(e){
+    var t = e.target && e.target.closest ? e.target.closest("[data-m164-install]") : null;
+    if(t){ e.preventDefault(); openGuide(); }
+  });
+  document.addEventListener("keydown", function(e){
+    var g = $("m164guide");
+    if(!g || g.hidden) return;
+    if(e.key === "Escape"){ e.preventDefault(); closeGuide(); return; }
+    if(e.key === "Tab"){
+      var f = g.querySelectorAll("button:not([hidden])");
+      if(!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if(e.shiftKey && (document.activeElement === first || document.activeElement === $("m164gbox"))){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+  }, true);
+  function wire(){
+    $("m164bgo").onclick = function(){ if(deferred && !isIOS) prompt_(); else openGuide(); };
+    $("m164bx").onclick = function(){ remember(); $("m164banner").hidden = true; };
+    $("m164gclose").onclick = closeGuide;
+    $("m164ginstall").onclick = function(){ closeGuide(); prompt_(); };
+    $("m164guide").addEventListener("click", function(e){ if(e.target === this) closeGuide(); });
+    refresh();
+    setTimeout(maybeBanner, 3000);
+  }
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", wire); else wire();
+  window.M164Install = { open: openGuide, refresh: refresh, get canPrompt(){ return !!deferred; } };
+})();
+</script>
 <div class="sheetmask" id="acctmask" hidden><div class="sheet" id="acctsheet" role="dialog" aria-modal="true" aria-label="Your account" tabindex="-1">
   <div class="sheethead"><b>Your account</b><button class="iconbtn" id="acctx">Close</button></div>
   <div class="sheetbody">
@@ -3383,6 +3613,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       <p class="hint" style="margin:0 0 8px">Tools that act on other people's accounts.
         They are kept out of this panel on purpose.</p>
       <button type="button" class="iconbtn" id="adminopen" style="width:100%;min-height:42px">Open admin tools</button>
+    </div>
+    <div data-m164-row hidden>
+      <p class="fl">Install the app</p>
+      <p class="hint" style="margin:0 0 8px">Put MYMINI164 on your home screen or desktop so it opens like an app, full screen.</p>
+      <button type="button" class="iconbtn" data-m164-install style="width:100%;min-height:42px">How to install</button>
     </div>
     <p class="fl">Change your password</p>
     
@@ -3598,8 +3833,13 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
 
   /* Slot the two new doors into the drawer that is already there, rather than
      building a second navigation for them. */
-  const tools = g("drtools");
-  if(tools){
+  /* ON THE HOSTED SITE THE DRAWER ARRIVES WITH THE APPLICATION, AFTER THIS RUNS.
+     This looked for #drtools once, at parse time, found nothing, and never added the Account
+     button: signed in, a member had no way to change their password, sign out, download their
+     data or delete the account. It now waits for the drawer and slots the button in then. */
+  function slotDoors(tools, withMissing){
+    if(g("dracct")) return;
+    if(tools){
     const acct = document.createElement("button");
     acct.className = "iconbtn"; acct.id = "dracct";
     acct.title = "Your account, your password, and signing out";
@@ -3619,7 +3859,17 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     miss.textContent = "Missing car";
     miss.onclick = () => window.openMissing();
     tools.insertBefore(acct, tools.firstChild);
-    tools.insertBefore(miss, g("exportcsv") ? g("exportcsv").nextSibling : null);
+    if(withMissing) tools.insertBefore(miss, g("exportcsv") ? g("exportcsv").nextSibling : null);
+    }
+  }
+  const tools = g("drtools");
+  if(tools) slotDoors(tools, true);
+  else if(typeof MutationObserver === "function"){
+    const mo = new MutationObserver(() => {
+      const t = g("drtools");
+      if(t){ mo.disconnect(); slotDoors(t, false); }
+    });
+    mo.observe(document.documentElement, { childList:true, subtree:true });
   }
 })();
 </script>
