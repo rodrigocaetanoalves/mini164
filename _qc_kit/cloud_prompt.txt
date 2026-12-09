@@ -1,0 +1,23 @@
+Badge fix (badges scrolling through the sticky search bar). Start fresh from a clean checkout of main. main must be at 737e6fb; if it isn't, abort and report.
+
+1. Get the kit from the staging branch, staying outside the working tree:
+   git fetch origin qc-badgefix-staging
+   for i in 00 01; do git show origin/qc-badgefix-staging:_qc_kit/kit.b64.part$i; done > /tmp/kit.b64
+   base64 -d /tmp/kit.b64 > /tmp/kit.tgz
+   git show origin/qc-badgefix-staging:_qc_kit/expected_sha256.txt > /tmp/expected_sha256.txt
+   sha256sum /tmp/kit.tgz must be 9aa32031fc05457fe6e703498dd5e04613e59861780cd52752ae8d4899e7e7ce
+   cd /tmp && tar xzf kit.tgz
+2. Run: cd /tmp/kit/site && sha256sum -c /tmp/expected_sha256.txt
+   Both files must say OK (index.html, p/app-b4318c7d4fa3.js).
+3. Create branch badgefix from main (737e6fb). Copy /tmp/kit/site over the repo, keeping the same paths (cp -r /tmp/kit/site/. <repo_root>/).
+   Nothing is deleted: /tmp/kit/badgefix_delete.txt is empty. Do not copy /tmp/kit/source_diff/ (it is only a record of the builder change).
+   - Do NOT remove any p/app-*.js already in the repo.
+   - Do NOT add _qc_kit/ or mini164_owner_collection.json.
+   - Touch nothing else.
+   Check: index.html sha256 is 9ee8dfe9e711f66059c316e1c517bf1b31d83978413abc1c38cc492624db4b24 and it loads p/app-b4318c7d4fa3.js.
+4. Make one commit, "Badge fix: search bar solid and flush under the header on the badges and profile screens". Push it and open a PR from badgefix into main. Do NOT merge, and do not change the qc-badgefix-staging branch.
+
+Report back:
+- the PR URL;
+- the sha256 -c OK count;
+- the git diff --stat summary line.
