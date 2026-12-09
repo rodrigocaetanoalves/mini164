@@ -662,7 +662,7 @@ MGT00721|Mini GT|Mini GT|Honda|1:64||1|0|0|||13.49|0
 MGT00722|Mini GT|Mini GT|Nissan|1:64||1|0|0|||13.49|0
 MGT00723|Mini GT|Mini GT|McLaren|1:64||1|0|0|||14.47|0
 MGT00724|Mini GT|Mini GT|Red Bull|1:64||1|0|0|||18.99|0
-MGT00725|Mini GT|Mini GT|Red Bull|1:64||1|0|0|||19.95|0
+MGT00725|Mini GT|Mini GT|Red Bull|1:64||0|0|1|||19.95|0
 MGT00726|Mini GT|Mini GT|AlphaTauri|1:64||1|0|0|||17.99|0
 MGT00727|Mini GT|Mini GT|AlphaTauri|1:64||1|0|0|||17.99|0
 MGT00728|Mini GT|Mini GT|Alfa Romeo|1:64||1|0|0|||18.99|0
@@ -915,7 +915,7 @@ MGT01024|Mini GT|Mini GT|Nissan|1:64||1|0|0|||13.99|0
 MGT01045|Mini GT|Mini GT|Nissan|1:64||1|0|0|||11.99|0
 MGT01046|Mini GT|Mini GT|Mazda|1:64||1|0|0|||11.99|0
 MGT01047|Mini GT|Mini GT|Mazda|1:64||1|0|0|||10.99|0
-MGT01048|Mini GT|Mini GT|Sauber|1:64||1|0|0|||13.99|0
+MGT01048|Mini GT|Mini GT|Sauber|1:64||0|0|1|||13.99|0
 MGT01049|Mini GT|Mini GT|Sauber|1:64||1|0|0|||18.95|0
 MGT01050|Mini GT|Mini GT|Lancia|1:64||1|0|0|||10.99|0
 MGT01051|Mini GT|Mini GT|Abarth|1:64||1|0|0|||13.99|0
@@ -2874,16 +2874,16 @@ QZ01301|QubeCarz|Mini GT|Lamborghini|1:64||1|0|0|||14.99|0
 QZ01302|QubeCarz|Mini GT|Lamborghini|1:64||1|0|0|||14.99|0
 MGT00042|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00044|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
-MGT00058|Mini GT|Mini GT|Lamborghini|1:64||0|0|1|||12.99|0
-MGT00060|Mini GT|Mini GT|Honda|1:64||1|0|0|||12.99|0
-MGT00061|Mini GT|Mini GT|Honda|1:64||1|0|0|||12.99|0
-MGT00062|Mini GT|Mini GT|Honda|1:64||1|0|0|||12.99|0
+MGT00058|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
+MGT00060|Mini GT|Mini GT|Honda|1:64||0|0|1|||12.99|0
+MGT00061|Mini GT|Mini GT|Honda|1:64||0|0|1|||12.99|0
+MGT00062|Mini GT|Mini GT|Honda|1:64||0|0|1|||12.99|0
 MGT00071|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 MGT00073|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
-MGT00079|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
-MGT00080|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
+MGT00079|Mini GT|Mini GT|Lamborghini|1:64||0|0|1|||12.99|0
+MGT00080|Mini GT|Mini GT|Lamborghini|1:64||0|0|1|||12.99|0
 MGT00082|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
-MGT00083|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
+MGT00083|Mini GT|Mini GT|Lamborghini|1:64||0|0|1|||12.99|0
 MGT00084|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 MGT00090|Mini GT|Mini GT;Pop Race|Nissan|1:64||1|0|0|||12.99|0
 MGT00100|Mini GT|Mini GT|Porsche|1:64||1|0|0|||12.99|0
@@ -2894,13 +2894,13 @@ MGT00141|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
 MGT00142|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00155|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00174|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
-MGT00181|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
+MGT00181|Mini GT|Mini GT|Lamborghini|1:64||0|0|1|||12.99|0
 MGT00203|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00204|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00217|Mini GT|Mini GT|Toyota|1:64||1|0|0|||12.99|0
 MGT00223|Mini GT|Mini GT|Bentley|1:64||0|0|1|||12.99|0
 MGT00267|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
-MGT00301|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
+MGT00301|Mini GT|Mini GT|Nissan|1:64||0|0|1|||12.99|0
 MGT00410|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
 MGT00413|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00444|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
@@ -2915,7 +2915,7 @@ MGT00711|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 MGT00712|Mini GT|Mini GT|Other|1:64||1|0|0|||12.99|0
 MGT00731|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 MGT00739|Mini GT|Mini GT|Porsche|1:64||1|0|0|||12.99|0
-MGTS0015|Mini GT|Mini GT|Other|1:64||1|1|0|||12.99|0
+MGTS0015|Mini GT|Mini GT|Other|1:64||0|1|1|||12.99|0
 MGTAC09|Accessories|Mini GT|Other|1:64||1|0|0|||12.99|0
 KHMG050|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 KHMG052|Kaidohouse|Mini GT|Datsun|1:64||1|0|0|||12.99|0
@@ -4749,10 +4749,10 @@ MGT00988|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT00994|Mini GT|Mini GT|Abarth|1:64||1|0|0||||0
 MGT01000|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
 MGT01019|Mini GT|Mini GT|Red Bull|1:64||1|0|0||||0
-MGT01023|Mini GT|Mini GT|Other|1:64||1|0|0||||0
-MGT01071|Mini GT|Mini GT|Other|1:64||1|0|0||||0
-MGT01072|Mini GT|Mini GT|Other|1:64||1|0|0||||0
-MGT01073|Mini GT|Mini GT|Other|1:64||1|0|0||||0
+MGT01023|Mini GT|Mini GT|Lamborghini|1:64||1|0|0||||0
+MGT01071|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01072|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01073|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 KHMG318|Kaidohouse|Mini GT|Subaru|1:64||1|0|0||||0
 KHMG320|Kaidohouse|Mini GT|Chevrolet|1:64||1|0|0||||0
 KHMG321|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
@@ -4811,7 +4811,7 @@ MGT01444|Mini GT|Mini GT|Cadillac|1:64||1|0|0||||0
 MGT01445|Mini GT|Mini GT|Lamborghini|1:64||1|0|0||||0
 MGT01446|Mini GT|Mini GT|Chevrolet|1:64||1|0|0||||0
 MGT01447|Mini GT|Mini GT|Land Rover|1:64||1|0|0||||0
-MGTS0025|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGTS0025|Mini GT|Mini GT|Nissan|1:64||1|1|0||||0
 KHMG107|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
 KHMG307|Accessories|Mini GT|Other|1:64||1|0|0||||0
 MGT00024|Mini GT|Mini GT|Honda|1:64||1|0|0||||0
@@ -4829,6 +4829,86 @@ MGT01251|Mini GT|Mini GT|Mazda|1:64||1|0|0||||0
 MGT01252-BL|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01256-BL|Mini GT|Mini GT|Dodge|1:64||1|0|0||||0
 MGT01302-BL|Mini GT|Mini GT|Chevrolet|1:64||1|0|0|30|1||0
+23OEM27|OEM|Mini GT|Nissan|1:64||1|0|0||||0
+26OEM06|OEM|Mini GT|Ford|1:64||1|0|0||||0
+KHMG038|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
+KHMG086|Kaidohouse|Mini GT|Chevrolet|1:64||1|0|0||||0
+KHMG106|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG109|Kaidohouse|Mini GT|Honda|1:64||1|0|0||||0
+KHMG115|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
+KHMG132|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG133|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG147|Kaidohouse|Mini GT|Chevrolet|1:64||1|0|0||||0
+KHMG152|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
+KHMG155|Kaidohouse|Mini GT|BMW|1:64||1|0|0||||0
+KHMG178|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG182|Kaidohouse|Mini GT|Honda|1:64||1|0|0|30|1||0
+KHMG183|Kaidohouse|Mini GT|Honda|1:64||1|0|0|30|1||0
+KHMG186|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG187|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG188|Kaidohouse|Mini GT|Toyota|1:64||1|0|0||||0
+KHMG193|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG200|Kaidohouse|Mini GT|BMW|1:64||1|0|0||||0
+KHMG202|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG203|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG204|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG205|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG206|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG209|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
+KHMG215|Kaidohouse|Mini GT|Toyota|1:64||1|0|0||||0
+KHMG221|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG224|Kaidohouse|Mini GT|BMW|1:64||1|0|0|30|1||0
+KHMG225|Kaidohouse|Mini GT|BMW|1:64||1|0|0||||0
+KHMG227|Kaidohouse|Mini GT|Volkswagen|1:64||1|0|0||||0
+KHMG230|Kaidohouse|Mini GT|Honda|1:64||1|0|0||||0
+KHMG233|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG237|Kaidohouse|Mini GT|Chevrolet|1:64||1|0|0||||0
+KHMG253|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG256|Kaidohouse|Mini GT|Other|1:64||1|0|0||||0
+KHMG257|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG269|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG270|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG271|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG272|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG274|Kaidohouse|Mini GT|Other|1:64||1|0|0||||0
+KHMG278|Kaidohouse|Mini GT|Datsun|1:64||1|0|0||||0
+KHMG281|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG282|Kaidohouse|Mini GT|Nissan|1:64||1|0|0|30|1||0
+KHMG286|Kaidohouse|Mini GT|Volkswagen|1:64||1|0|0||||0
+KHMG290|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG295|Kaidohouse|Mini GT|Volkswagen|1:64||1|0|0||||0
+KHMG296|Kaidohouse|Mini GT|Volkswagen|1:64||1|0|0||||0
+KHMG300|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+KHMG308|Kaidohouse|Mini GT|Chevrolet|1:64||1|0|0||||0
+KHMG324|Kaidohouse|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01116|Mini GT|Mini GT|Volkswagen|1:64||1|0|0||||0
+MGT01119|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
+MGT01190|Mini GT|Mini GT|BMW|1:64||1|0|0||||0
+MGT01214|Mini GT|Mini GT|Mazda|1:64||1|0|0||||0
+MGT01245|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01246|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01306|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01320|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01321|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01322|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01330|Mini GT|Mini GT|Mazda|1:64||1|0|0||||0
+MGT01331|Mini GT|Mini GT|BMW|1:64||1|0|0||||0
+MGT01348|Mini GT|Mini GT|Toyota|1:64||1|0|0|30|1||0
+MGT01354|Mini GT|Mini GT|Abarth|1:64||1|0|0||||0
+MGT01355|Mini GT|Mini GT|Toyota|1:64||1|0|0||||0
+MGT01356|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01387|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01388|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01390|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
+MGT01412|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
+MGT01453|Mini GT|Mini GT|Chevrolet|1:64||1|0|0||||0
+MGT01454|Mini GT|Mini GT|Ford|1:64||1|0|0||||0
+MGT01455|Mini GT|Mini GT|McLaren|1:64||1|0|0||||0
+MGT01456|Mini GT|Mini GT|Acura|1:64||1|0|0||||0
+MGT01457|Mini GT|Mini GT|Lamborghini|1:64||1|0|0||||0
+MGT01458|Mini GT|Mini GT|BMW|1:64||1|0|0||||0
+MGTAC32|Accessories|Mini GT|Other|1:64||1|0|0||||0
+MGTS0020|Mini GT|Mini GT|Porsche|1:64||1|1|0||||0
 26004|Mainline|Hot Wheels|Ford|1:64|Future Fleet 2000|1|0|0|6|1||0
 26005|Mainline|Hot Wheels|Pontiac|1:64|Future Fleet 2000|1|0|0|6|1||0
 26006|Mainline|Hot Wheels|Jeep|1:64|Future Fleet 2000|1|0|0|6|1||0
@@ -79368,62 +79448,62 @@ AWSS129|Auto World|Auto World|Chevrolet|||1|0|0||||1
 91033|Diecast Masters|Diecast Masters|Jeep|||1|0|0||||1
 91034|Diecast Masters|Diecast Masters|Other|||1|0|0||||1
 91036|Diecast Masters|Diecast Masters|Other|||1|0|0||||1
-11303|Greenlight|Greenlight|Other|1:64||1|0|0||||0
-1131001|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-1131002|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-1131003|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-13521|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
-13560|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
-13567|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
-13605|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-13611|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-13645|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
-13683|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
-13684|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
-13723|Greenlight|Greenlight|Cadillac|1:64||1|0|0||||0
-13726|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-14120-B|Greenlight|Greenlight|Other|1:64||1|0|0||||0
-14130-A|Greenlight|Greenlight|Other|1:64||1|0|0||||0
-14170-A|Greenlight|Greenlight|Other|1:64||1|0|0||||0
-19086|Greenlight|Greenlight|Bronco|1:64||1|0|0||||0
-19124|Greenlight|Greenlight|Jeep|1:64||1|0|0||||0
-19143|Greenlight|Greenlight|Bronco|1:64||1|0|0||||0
+11303|Greenlight|Greenlight|Other|1:64||1|0|0||||1
+1131001|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+1131002|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+1131003|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+13521|Greenlight|Greenlight|GMC|1:64||1|0|0||||1
+13560|Greenlight|Greenlight|GMC|1:64||1|0|0||||1
+13567|Greenlight|Greenlight|GMC|1:64||1|0|0||||1
+13605|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+13611|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+13645|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||1
+13683|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||1
+13684|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||1
+13723|Greenlight|Greenlight|Cadillac|1:64||1|0|0||||1
+13726|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+14120-B|Greenlight|Greenlight|Other|1:64||1|0|0||||1
+14130-A|Greenlight|Greenlight|Other|1:64||1|0|0||||1
+14170-A|Greenlight|Greenlight|Other|1:64||1|0|0||||1
+19086|Greenlight|Greenlight|Bronco|1:64||1|0|0||||1
+19124|Greenlight|Greenlight|Jeep|1:64||1|0|0||||1
+19143|Greenlight|Greenlight|Bronco|1:64||1|0|0||||1
 30515|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 43050-C|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-84072|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
-84092|Greenlight|Greenlight|Cadillac|1:64||1|0|0||||0
-84105|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
-84112|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
-84152|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
-84201|Greenlight|Greenlight|Bronco|1:64||1|0|0||||0
-84202|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
-85513|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-85541|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
-86044|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-86190|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
-86411|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-86436|Greenlight|Greenlight|Other|1:64||1|0|0||||0
-86442|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-86491|Greenlight|Greenlight|Cadillac|1:64||1|0|0||||0
-86492|Greenlight|Greenlight|Other|1:64||1|0|0||||0
-86515|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
-86522|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-86575|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
-86616|Greenlight|Greenlight|Pontiac|1:64||1|0|0||||0
-86618|Greenlight|Greenlight|Buick|1:64||1|0|0||||0
-86620|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
-86637|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-86641|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
-86642|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-86643|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88050-CASE-12|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88051|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88052|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88053|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88060-CASE-12|Greenlight|Greenlight|Other|1:64||1|1|0||||0
-88061|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88062|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
-88063|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+84072|Greenlight|Greenlight|GMC|1:64||1|0|0||||1
+84092|Greenlight|Greenlight|Cadillac|1:64||1|0|0||||1
+84105|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||1
+84112|Greenlight|Greenlight|GMC|1:64||1|0|0||||1
+84152|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||1
+84201|Greenlight|Greenlight|Bronco|1:64||1|0|0||||1
+84202|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||1
+85513|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+85541|Greenlight|Greenlight|Dodge|1:64||1|0|0||||1
+86044|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+86190|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||1
+86411|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+86436|Greenlight|Greenlight|Other|1:64||1|0|0||||1
+86442|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+86491|Greenlight|Greenlight|Cadillac|1:64||1|0|0||||1
+86492|Greenlight|Greenlight|Other|1:64||1|0|0||||1
+86515|Greenlight|Greenlight|GMC|1:64||1|0|0||||1
+86522|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+86575|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||1
+86616|Greenlight|Greenlight|Pontiac|1:64||1|0|0||||1
+86618|Greenlight|Greenlight|Buick|1:64||1|0|0||||1
+86620|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||1
+86637|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+86641|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||1
+86642|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+86643|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88050-CASE-12|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88051|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88052|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88053|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88060-CASE-12|Greenlight|Greenlight|Other|1:64||1|1|0||||1
+88061|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88062|Greenlight|Greenlight|Ford|1:64||1|0|0||||1
+88063|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||1
 12909|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 86083|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 12996|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
