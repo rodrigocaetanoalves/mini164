@@ -1,0 +1,26 @@
+Mini GT gallery and data fixes, part 3 of 5. Start fresh from a clean checkout. the branch qc-minigt-gallery-2 must already exist and be merged into main, or be the base you branch from; main must be at 5673faa9 plus parts 1 to 2, or at the commit PR 2 produced; if PR 2 is not merged, branch from qc-minigt-gallery-2 instead of main and say so; if neither is true, abort and report.
+
+1. Get the kit from the staging branch qc-photo-staging, staying outside the working tree:
+   git fetch origin qc-photo-staging
+   for p in $(git ls-tree --name-only origin/qc-photo-staging _qc_kit/pr3/ | grep 'b64.part' | sort); do git show origin/qc-photo-staging:$p; done > /tmp/pr3.b64
+   base64 -d /tmp/pr3.b64 > /tmp/pr3.tgz
+   git show origin/qc-photo-staging:_qc_kit/pr3/pr3_expected_sha256.txt > /tmp/pr3_expected_sha256.txt
+   sha256sum /tmp/pr3.tgz must be 23740fdef776892bbf0a8ed90d664af5ac5d895c38dc1d71c3c8b63f06b8fd29
+   cd /tmp && tar xzf pr3.tgz
+2. Run: cd /tmp/kit/site && sha256sum -c /tmp/pr3_expected_sha256.txt
+   All 805 files must say OK, and there must be no other files under /tmp/kit/site.
+3. Create branch qc-minigt-gallery-3. Copy /tmp/kit/site over the repo, keeping the same paths (cp -r /tmp/kit/site/. <repo_root>/).
+   - PR 3 only adds the next batch of extra official Mini GT photos (p/i/<code>_2.webp onwards), the matching p/extra.json, which now lists this batch as well, and index.html, whose EXTRA_VER stamp changes to match that p/extra.json.
+   Nothing is deleted.
+   - Do NOT remove any p/app-*.js file already in the repo.
+   - Do NOT add _qc_kit/ or mini164_owner_collection.json.
+   - Touch nothing else.
+   Check: p/extra.json sha256 is a100fb91370ad9f49f848324616de12871a84aaa952d726d8ee5bf933412b737.
+   Check: index.html sha256 is 855d964497b0ce1ba7b1fb397fd2a6dac002cf21bd69e181bb528829ff125f75.
+
+4. Make one commit, "Mini GT gallery part 3 of 5". Push it and open a PR from qc-minigt-gallery-3. Do NOT merge, and do not change the qc-photo-staging branch.
+
+Report back:
+- the PR URL;
+- the sha256 -c OK count;
+- the git diff --stat summary line.
