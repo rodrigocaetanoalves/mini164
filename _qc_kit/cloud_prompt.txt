@@ -1,0 +1,23 @@
+Catalogue QC rebuild, second push. Start fresh from a clean checkout of main. main must be at 176f6fa; if it isn't, abort and report.
+
+1. Get the kit from the staging branch, staying outside the working tree:
+   git fetch origin qc-rebuild2-staging
+   for i in 00 01 02 03 04 05; do git show origin/qc-rebuild2-staging:_qc_kit/kit.b64.part$i; done > /tmp/kit.b64
+   base64 -d /tmp/kit.b64 > /tmp/kit.tgz
+   git show origin/qc-rebuild2-staging:_qc_kit/expected_sha256.txt > /tmp/expected_sha256.txt
+   sha256sum /tmp/kit.tgz must be 748bf55c097725fd904ecd83b42c9c96d6e337218e61b23f536cbb25c2861bbf
+   cd /tmp && tar xzf kit.tgz
+2. Run: cd /tmp/kit/site && sha256sum -c /tmp/expected_sha256.txt
+   All 515 files must say OK, and there must be no other files under /tmp/kit/site.
+3. Create branch qc-rebuild2 from main (176f6fa). Copy /tmp/kit/site over the repo, keeping the same paths (cp -r /tmp/kit/site/. <repo_root>/).
+   Nothing is deleted: /tmp/kit/qc_rebuild2_delete.txt is empty.
+   - Do NOT remove any p/app-*.js file already in the repo.
+   - Do NOT add _qc_kit/ or mini164_owner_collection.json.
+   - Touch nothing else.
+   Check: index.html sha256 is 7266cac44aef54756a4aab239f7c3fd886958b7ddd77b4b5a175d0dc10615508 and it loads p/app-7535cd6ff0c0.js.
+4. Make one commit, "Catalogue QC rebuild, second push: Mini GT sweep (80 new numbers, 227 variants, 94 field edits), cancelled cars shown and collectable, 200 new photos, name-not-unique label removed". Push it and open a PR from qc-rebuild2 into main. Do NOT merge, and do not change the qc-rebuild2-staging branch.
+
+Report back:
+- the PR URL;
+- the sha256 -c OK count;
+- the git diff --stat summary line.
