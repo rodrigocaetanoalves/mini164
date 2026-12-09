@@ -52781,7 +52781,6 @@ RK180173|Road Kings|KK Scale|Mack|1:18||1|0|0||||0
 6335|Siku|Siku|Other|||1|0|0||||0
 6506|Style My Siku|Siku|Fiat|||1|0|0||||0
 6507|Style My Siku|Siku|MINI|||1|0|0||||0
-6717|Siku|Siku|Other|||1|0|0||||0
 8300|Siku|Siku|Other|||1|0|0||||0
 9250|Siku|Siku|Other|||1|0|0||||0
 9296|Siku|Siku|Other|||1|0|0||||0
