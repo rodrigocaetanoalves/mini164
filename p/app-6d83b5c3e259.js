@@ -3289,10 +3289,11 @@ function scarLoad(){
 function aggReset(){
   SCAR = null; _scarGot = null;
   MKT = null; _mktGot = null;
+  CV = null; _cvGot = null;
 }
 function aggLoad(){
   if(typeof scarLoad !== "function") return Promise.resolve();
-  return Promise.all([scarLoad(), mktLoad()]).then(() => {
+  return Promise.all([scarLoad(), mktLoad(), cvLoad()]).then(() => {
     if(typeof OPEN_AT !== "undefined" && OPEN_AT > -1 && typeof openCard === "function") openCard(OPEN_AT);
     if(typeof render === "function") render();
   }).catch(() => {});
@@ -3341,6 +3342,249 @@ function mktLoad(){
   return _mktGot;
 }
 function marketOf(d){ return (MKT && d && MKT[d.n]) || null; }
+
+
+var CV = null, _cvGot = null;
+const CV_TRACKS = ["boxed", "loose", "chase"];
+const CV_WORD = { boxed:"Boxed", loose:"Loose", chase:"Chase" };
+function cvTrackOfCopy(c){
+  const x = (c && c.x) || "";
+  if(/(^|[^a-z])chase([^a-z]|$)/i.test(x)) return "chase";
+  if(/(^|[^a-z])loose([^a-z]|$)/i.test(x)) return "loose";
+  return "boxed";
+}
+function cvLoad(){
+  if(_cvGot) return _cvGot;
+  if(typeof AUTH !== "object" || !AUTH || typeof AUTH.restJSON !== "function"){
+    _cvGot = Promise.resolve(null); return _cvGot;
+  }
+  _cvGot = (async () => {
+    try{
+      const cfg = await AUTH.restJSON("/crowd_value_config?select=enabled,min_owners,window_days&id=eq.1");
+      const c = (cfg && cfg[0]) || {};
+      if(!c.enabled){ CV = { on:false }; return CV; }
+      const rows = await AUTH.restJSON("/crowd_value_latest?select=*");
+      const L = {}; (rows || []).forEach(r => { L[r.car_number + "|" + r.track] = r; });
+      CV = { on:true, min:c.min_owners || 5, days:c.window_days || 90, latest:L, series:{}, snaps:null };
+      return CV;
+    }catch(e){ CV = null; _cvGot = null; return null; }      
+  })();
+  return _cvGot;
+}
+function cvOn(){ return !!(CV && CV.on); }
+function cvRow(n, track){ return cvOn() ? (CV.latest[n + "|" + track] || null) : null; }
+
+
+function cvFigure(r){
+  if(!r) return null;
+  if(r.median != null && !r.stale)
+    return { v:+r.median, q1:+r.q1, q3:+r.q3, n:r.owners, basis:"now", as_of:r.as_of,
+             change:r.change_pct != null ? +r.change_pct : null, trend:r.trend || null,
+             prev:r.prev_median != null ? +r.prev_median : null };
+  if(r.alltime_median != null)
+    return { v:+r.alltime_median, q1:+r.alltime_q1, q3:+r.alltime_q3, n:r.alltime_owners, basis:"all",
+             change:null, trend:null, prev:null };
+  return null;
+}
+function cvMonth(s){
+  try{ return new Date(s + "T00:00:00Z").toLocaleDateString("en-GB", { month:"short", year:"2-digit", timeZone:"UTC" }); }
+  catch(e){ return s; }
+}
+function cvDay(s){
+  try{ return new Date(s + "T00:00:00Z").toLocaleDateString("en-GB", { day:"numeric", month:"short", year:"numeric", timeZone:"UTC" }); }
+  catch(e){ return s; }
+}
+function cvArrow(t){ return t === "up" ? "\u25B2" : t === "down" ? "\u25BC" : "\u25AC"; }
+
+ 
+function cvChart(pts, o){
+  o = o || {};
+  if(!pts || pts.length < 2) return "";
+  const W = 320, H = 132, pl = 44, pr = 8, pt = 8, pb = 20, fmt = o.fmt || (v => v.toFixed(2));
+  const t0 = pts[0].t, t1 = pts[pts.length-1].t, span = Math.max(1, t1 - t0);
+  let lo = Math.min(...pts.map(p => p.lo != null ? p.lo : p.m)), hi = Math.max(...pts.map(p => p.hi != null ? p.hi : p.m));
+  if(hi - lo < 0.01){ hi += 1; lo = Math.max(0, lo - 1); }
+  const pad = (hi - lo) * 0.12; lo = Math.max(0, lo - pad); hi += pad;
+  const X = t => pl + (t - t0) / span * (W - pl - pr), Y = v => pt + (1 - (v - lo) / (hi - lo)) * (H - pt - pb);
+  let g = "";
+  for(let i = 0; i < 3; i++){
+    const v = lo + (hi - lo) * i / 2, y = Y(v);
+    g += `<line x1="${pl}" x2="${W-pr}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" class="cvgrid"/><text x="${pl-5}" y="${(y+3.5).toFixed(1)}" text-anchor="end" class="cvax">${esc(fmt(v))}</text>`;
+  }
+  const hasBand = pts.every(p => p.lo != null && p.hi != null);
+  const band = hasBand
+    ? `<path class="cvband" d="M${pts.map(p => X(p.t).toFixed(1) + "," + Y(p.hi).toFixed(1)).join(" L")} L${[...pts].reverse().map(p => X(p.t).toFixed(1) + "," + Y(p.lo).toFixed(1)).join(" L")} Z"/>` : "";
+  const line = `<polyline class="cvline" points="${pts.map(p => X(p.t).toFixed(1) + "," + Y(p.m).toFixed(1)).join(" ")}"/>`;
+  const dots = pts.length <= 24 ? pts.map(p => `<circle class="cvdot" cx="${X(p.t).toFixed(1)}" cy="${Y(p.m).toFixed(1)}" r="2.2"/>`).join("") : "";
+  const last = pts[pts.length-1];
+  const lab = `<text x="${pl}" y="${H-5}" class="cvax">${esc(o.l0 || "")}</text><text x="${W-pr}" y="${H-5}" text-anchor="end" class="cvax">${esc(o.l1 || "")}</text>`;
+  return `<svg class="cvsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label || "Value over time")}">${g}${band}${line}${dots}<circle class="cvnow" cx="${X(last.t).toFixed(1)}" cy="${Y(last.m).toFixed(1)}" r="3.6"/>${lab}</svg>`;
+}
+const CV_RANGES = [["3M", 92], ["6M", 183], ["1Y", 366], ["ALL", 1e9]];
+function cvInRange(points, key){
+  const days = (CV_RANGES.find(r => r[0] === key) || CV_RANGES[2])[1];
+  const cut = Date.now() - days * 86400000;
+  return points.filter(p => p.t >= cut);
+}
+
+ 
+const CV_FOOT = "Worked out from the prices collectors record as paid. They are used anonymously: no one's name or own entry is ever shown, "
+  + "only a typical price and a range, and prices that look like mistakes are left out. "
+  + "It is what people paid, not an offer to buy or sell.";
+function cvPanelHTML(d){
+  if(!cvOn()) return "";
+  return `<div class="cvp" id="cvp" data-n="${esc(d.n)}"></div>`;
+}
+function cvSeriesFor(n, track){
+  const k = n + "|" + track;
+  if(CV.series[k]) return CV.series[k];
+  CV.series[k] = AUTH.restJSON("/crowd_value_points?select=point_on,owners,median,q1,q3&car_number=eq."
+      + encodeURIComponent(n) + "&track=eq." + track + "&order=point_on.asc")
+    .then(rows => (rows || []).map(r => ({ d:r.point_on, t:Date.parse(r.point_on + "T00:00:00Z"), m:+r.median, lo:+r.q1, hi:+r.q3, n:r.owners })))
+    .catch(() => { delete CV.series[k]; return []; });
+  return CV.series[k];
+}
+function cvWirePanel(d){
+  const el = document.getElementById("cvp"); if(!el || !cvOn()) return;
+  const st = { track:null, range:"1Y" };
+  const have = CV_TRACKS.filter(t => cvFigure(cvRow(d.n, t)));
+  st.track = have[0] || "boxed";
+  const paint = async () => {
+    const tab = have.length > 1
+      ? `<div class="cvtabs" role="tablist">${have.map(t => `<button type="button" role="tab" aria-selected="${t === st.track}" class="${t === st.track ? "on" : ""}" data-t="${t}">${CV_WORD[t]}</button>`).join("")}</div>` : "";
+    const fig = cvFigure(cvRow(d.n, st.track));
+    let body;
+    if(!fig){
+      const mine = d.o && paidReceipt(d) > 0;
+      body = `<p class="cvempty"><b>Not enough prices yet.</b> A collector value appears once at least ${CV.min} collectors have recorded what they paid for this car. `
+        + (mine ? "What you paid is used anonymously." : (d.o ? "Add what you paid in Your copies above and it is used anonymously." : "")) + `</p>`;
+    }else{
+      const chg = fig.change != null
+        ? `<span class="cvchg ${fig.trend}" title="Median price paid over the last ${CV.days} days against the ${CV.days} days before">${cvArrow(fig.trend)} ${fig.change > 0 ? "+" : fig.change < 0 ? "\u2212" : ""}${Math.abs(fig.change).toFixed(1)}%</span>`
+        : `<span class="cvchg none" title="A change needs enough prices in both periods">no trend yet</span>`;
+      const lab = fig.basis === "now" ? `typical price paid, last ${CV.days} days` : `typical price paid, all time (no recent trend)`;
+      body = `<div class="cvhead"><b class="cvbig">${gbp(fig.v)}</b>${chg}</div><p class="cvlab">${lab}</p>
+        <div class="cvgrid4">
+          <div><i>Previous</i><b>${fig.prev != null ? gbp(fig.prev) : "n/a"}</b></div>
+          <div><i>Collectors</i><b>${fig.n}</b></div>
+          <div><i>Typical range</i><b>${gbp(fig.q1)} to ${gbp(fig.q3)}</b></div>
+          <div><i>${fig.basis === "now" ? "As of" : "Basis"}</i><b>${fig.as_of ? cvDay(fig.as_of) : "all dates"}</b></div>
+        </div>
+        <div class="cvranges" role="group" aria-label="Chart range">${CV_RANGES.map(r => `<button type="button" class="${r[0] === st.range ? "on" : ""}" data-r="${r[0]}">${r[0]}</button>`).join("")}</div>
+        <div id="cvchart" class="cvchart"><p class="cvlab">Loading the history...</p></div>`;
+    }
+    el.innerHTML = `<h3 class="cvh">Collector value <span class="cvtag">from collectors' receipts</span></h3>${tab}${body}
+      <p class="cvfoot">${CV_FOOT}</p>`;
+    if(fig){
+      const pts = await cvSeriesFor(d.n, st.track);
+      const box = document.getElementById("cvchart"); if(!box) return;
+      const sel = cvInRange(pts, st.range);
+      if(sel.length < 2){
+        box.innerHTML = `<p class="cvlab">${pts.length < 2 ? "Only one point so far. The line grows by one point a month as more collectors record what they paid." : "Fewer than two points in this range. Try a longer one."}</p>`;
+      }else{
+        box.innerHTML = cvChart(sel, { fmt: v => gbp(v), l0: cvMonth(sel[0].d), l1: cvMonth(sel[sel.length-1].d),
+                                       label: "Typical price paid over time, with the middle half of prices shaded" })
+          + `<table class="cvmonths"><thead><tr><th>Month</th><th class="r">Typical</th><th class="r">Collectors</th></tr></thead><tbody>`
+          + [...sel].reverse().slice(0, 6).map(p => `<tr><td>${cvMonth(p.d)}</td><td class="r">${gbp(p.m)}</td><td class="r">${p.n}</td></tr>`).join("")
+          + `</tbody></table>`;
+      }
+    }
+  };
+  el.addEventListener("click", async e => {
+    const t = e.target.closest("[data-t]"), r = e.target.closest("[data-r]");
+    if(t){ st.track = t.dataset.t; paint(); }
+    else if(r){ st.range = r.dataset.r; paint(); }
+  });
+  paint();
+}
+
+ 
+function cvCardPill(d){
+  if(!cvOn()) return "";
+  for(const t of CV_TRACKS){
+    const f = cvFigure(cvRow(d.n, t));
+    if(f && f.trend){
+      return `<span class="pill p-cv ${f.trend}" title="${CV_WORD[t]} collector value: typical price paid over the last ${CV.days} days against the ${CV.days} days before, from ${f.n} collectors">${cvArrow(f.trend)} ${Math.abs(f.change).toFixed(1)}%</span>`;
+    }
+  }
+  return "";
+}
+
+ 
+
+
+function cvPaidList(d){
+  const cps = copiesOf(d);
+  const retail = priceSource(d) === "retail";
+  const rowPd = num(d.pd); let used = false;
+  return cps.map(c => {
+    if(retail) return null;
+    const p = c.pd != null ? num(c.pd) : null;
+    if(p != null) return p;
+    if(!used && rowPd){ used = true; return rowPd; }
+    return null;
+  });
+}
+function cvPortfolio(shelf){
+  let copies = 0, valued = 0, value = 0, paidOn = 0, valueOn = 0, withPaid = 0; const mv = [];
+  for(const d of shelf){
+    const cps = copiesOf(d), paid = cvPaidList(d);
+    cps.forEach((c, i) => {
+      copies++;
+      const t = cvTrackOfCopy(c), f = cvFigure(cvRow(d.n, t));
+      if(!f) return;
+      valued++; value += f.v;
+      if(paid[i] != null){ withPaid++; paidOn += paid[i]; valueOn += f.v; }
+      if(f.trend && f.change != null) mv.push({ d, t, f });
+    });
+  }
+  return { copies, valued, value, withPaid, paidOn, valueOn, movers:mv };
+}
+async function cvSnaps(){
+  if(!cvOn()) return [];
+  if(CV.snaps) return CV.snaps;
+  try{
+    const rows = await AUTH.restJSON("/portfolio_value_snapshots?select=snapshot_on,copies,valued_copies,crowd_value&order=snapshot_on.asc");
+    CV.snaps = (rows || []).map(r => ({ d:r.snapshot_on, t:Date.parse(r.snapshot_on + "T00:00:00Z"), m:+r.crowd_value, v:r.valued_copies }));
+  }catch(e){ CV.snaps = []; }
+  return CV.snaps;
+}
+async function cvPaintPortfolio(shelf){
+  const host = document.getElementById("value"); if(!host || !cvOn()) return;
+  let box = document.getElementById("cvport");
+  if(!box){
+    box = document.createElement("div"); box.id = "cvport"; box.className = "cvport";
+    const note = host.querySelector(".vnote:not(.privnote)");
+    note ? note.insertAdjacentElement("afterend", box) : host.insertAdjacentElement("afterbegin", box);
+  }
+  const P = cvPortfolio(shelf);
+  const diff = P.valueOn - P.paidOn, pc = P.paidOn ? diff / P.paidOn * 100 : 0;
+  const cards = P.valued ? [
+    ["", "Collector value", priv(P.value), `${P.valued} of ${P.copies} cop${P.copies === 1 ? "y" : "ies"} on your shelf have a collector value. The rest are left out, not counted as nothing.`],
+    ["", "Paid on those", P.withPaid ? priv(P.paidOn) : "n/a", P.withPaid ? `${P.withPaid} of the ${P.valued} valued copies have a receipt.` : "No receipts on the valued copies yet."],
+    [P.withPaid ? (diff >= 0 ? "up" : "dn") : "", "Change on those", P.withPaid ? privAmt((diff >= 0 ? "+" : "\u2212") + money(Math.abs(diff))) : "n/a",
+      P.withPaid ? `Worth ${priv(P.valueOn)} against ${priv(P.paidOn)} paid, ${privAmt((pc >= 0 ? "+" : "\u2212") + Math.abs(pc).toFixed(1) + "%")}. Only copies with both figures.` : "Needs a receipt and a collector value on the same copy."]
+  ].map(([k, l, v, s]) => `<div class="vc ${k}"><b>${v}</b><i>${l}</i><small>${s}</small></div>`).join("") : "";
+  const ups = [...P.movers].sort((a, b) => b.f.change - a.f.change);
+  const mvRow = m => `<tr><td class="r" style="color:var(--tx3)">${esc(m.d.n)}</td><td>${esc(m.d.t || "")}</td><td class="r">${gbp(m.f.v)}</td><td class="r" style="color:${m.f.trend === "down" ? "var(--danger)" : "var(--own)"}">${cvArrow(m.f.trend)} ${Math.abs(m.f.change).toFixed(1)}%</td></tr>`;
+  box.innerHTML = `<h3 class="cvh">Collector value of your shelf <span class="cvtag">from collectors' receipts</span></h3>
+    <p class="vnote">Worked out from what other collectors paid for the same cars, not from shop prices. Each copy is valued on its own track (boxed, loose or chase), and a car with too few recorded prices is left out. This sits beside Collection value below, which uses shop prices.</p>
+    ${P.valued ? `<div class="stats" style="padding:0 0 10px">${cards}</div>
+      <div id="cvsnaps"></div>
+      ${ups.length ? `<div class="stats" style="padding:0"><div class="panel"><h3>Moving up</h3><table class="t"><tbody>${ups.filter(m => m.f.trend === "up").slice(0, 5).map(mvRow).join("") || '<tr><td class="est">Nothing is moving up right now.</td></tr>'}</tbody></table></div>
+        <div class="panel"><h3>Moving down</h3><table class="t"><tbody>${[...ups].reverse().filter(m => m.f.trend === "down").slice(0, 5).map(mvRow).join("") || '<tr><td class="est">Nothing is moving down right now.</td></tr>'}</tbody></table></div></div>` : ""}`
+      : `<p class="cvempty"><b>No car on your shelf has a collector value yet.</b> A car gets one once at least ${CV.min} collectors have recorded what they paid for it. Add what you paid in Your copies and it is used anonymously.</p>`}
+    <p class="cvfoot">${CV_FOOT}</p>`;
+  if(P.valued){
+    const snaps = await cvSnaps();
+    const host2 = document.getElementById("cvsnaps"); if(!host2) return;
+    const pts = [...snaps, { d:new Date().toISOString().slice(0, 10), t:Date.now(), m:P.value }];
+    host2.innerHTML = pts.length >= 3 && !moneyIsPrivate()
+      ? `<div class="panel panelwide"><h3>Collector value over time</h3><p class="sub">One point a week, kept private to you. The last point is today.</p>${cvChart(pts, { fmt: v => money(v), l0: cvMonth(pts[0].d), l1: "today", label: "Collector value of your shelf over time" })}</div>`
+      : `<p class="vnote">${moneyIsPrivate() ? "Financial values are hidden, so the chart is too." : "The chart appears after a few weeks of history. A point is saved once a week."}</p>`;
+  }
+}
+
 const DEMAND_WORD = { low:"Low", moderate:"Moderate", high:"High", very_high:"Very high" };
 
 
@@ -3420,6 +3664,8 @@ function card(d,idx){
 
     ? `<div class="money"><span class="v">${valOf(d) ? priv(valOf(d)) : "<span class='est'>not valued</span>"}${d.e&&valOf(d)&&!moneyIsPrivate()?"<span class='est'> est</span>":""}${qtyOf(d)>1&&valOf(d)&&!moneyIsPrivate()?`<span class='est'> (${priv(valOf(d)/qtyOf(d))} each)</span>`:""}</span>${paidOf(d)?`<span class="p">paid ${priv(paidOf(d))}${paidGaps(d)&&!moneyIsPrivate()?`<span class='est'> +${paidGaps(d)} unpriced</span>`:""}</span>`:`<span class="p">paid —</span>`}</div>`
     : "";
+   
+  { const _cv = cvCardPill(d); if(_cv) pills.push(_cv); }
   const q_=qtyOf(d);
   
 
@@ -4081,6 +4327,7 @@ function drawValue(){
       <div class="panel"><h3>Paid over the odds</h3><p class="sub">Where value sits below what you paid. Sealed and out-of-production cars often read low here because the estimate follows current retail.</p>
         <table class="t"><thead><tr><th class="r">No.</th><th>Model</th><th class="r">Paid</th><th class="r">Value</th><th class="r">Gain</th></tr></thead><tbody>${mk(movers.slice(-10).reverse())}</tbody></table></div>
     </div>`;
+  if(typeof cvPaintPortfolio === "function") cvPaintPortfolio(shelf);
 }
 
  
@@ -4830,6 +5077,7 @@ function openCard(i){
     ${head}</div>`;
   const _body=$("#modal").querySelector(".body");
   _body.insertAdjacentHTML("beforeend", collectionPanel(d));
+  _body.insertAdjacentHTML("beforeend", cvPanelHTML(d));
   _body.insertAdjacentHTML("beforeend",
     `<div class="mdet"><h3 class="mdh">Details</h3>
      <dl class="dl">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("")}</dl>${shops}${shopnote}</div>`);
@@ -4851,6 +5099,7 @@ function openCard(i){
   });
   openModal(); $("#x").onclick=close;
   wirePanel(d);
+  cvWirePanel(d);
 }
 
  
@@ -4868,6 +5117,7 @@ function copyRow(cp, i){
       <input class="c_val" type="number" min="0" step="0.01" placeholder="worth" value="${cp.v!=null?cp.v:""}">
       <button class="rm" title="Remove this copy">×</button>
     </div>
+    <div class="datepaid"><label>Date paid <input class="c_date" type="date" min="2015-01-01" max="${new Date().toISOString().slice(0,10)}" value="${esc(cp.pdt||"")}"></label><span>optional, and it helps collector values</span></div>
     <div class="tags">${TAGS.map(x=>
       `<span class="tag ${tags.includes(x)?"on":""}" data-x="${x}">${x}</span>`).join("")}</div>
   </div>`;
@@ -4939,7 +5189,7 @@ function setNote(d){
 function wirePanel(d){
   const g=id=>document.getElementById(id);
   let o=d.o||0;
-  let cps=copiesOf(d).map(c=>({c:c.c||"", x:c.x||"", pd:c.pd, v:c.v}));
+  let cps=copiesOf(d).map(c=>({c:c.c||"", x:c.x||"", pd:c.pd, v:c.v, pdt:c.pdt}));
   if(o===1 && !cps.length) cps=[{c:"",x:"",pd:undefined,v:undefined}];
 
   let w=d.w||0;
@@ -4997,6 +5247,7 @@ function wirePanel(d){
     if(e.target.classList.contains("c_cond")) cps[i].c=e.target.value;
     if(e.target.classList.contains("c_paid")) cps[i].pd=e.target.value===""?undefined:+e.target.value;
     if(e.target.classList.contains("c_val"))  cps[i].v =e.target.value===""?undefined:+e.target.value;
+    if(e.target.classList.contains("c_date")) cps[i].pdt=e.target.value||undefined;   
   });
 
   g("p_save").onclick=()=>{
@@ -5004,6 +5255,7 @@ function wirePanel(d){
       const r={c:c.c||"", x:c.x||""};
       if(c.pd!=null) r.pd=c.pd;
       if(c.v!=null)  r.v=c.v;
+      if(c.pdt)      r.pdt=c.pdt;
       return r;
     });
     const first=clean[0]||{};
