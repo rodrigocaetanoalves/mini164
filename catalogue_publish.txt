@@ -79756,3 +79756,24 @@ T64G-BOXSET-OP22|COLLAB64|Tarmac Works|Other|1:64||1|0|0||||0
 BK6401|Perka|Perka|Other|1:64||1|0|0||||0
 BK6402|Perka|Perka|Other|1:64||1|0|0||||0
 BK6403|Perka|Perka|Other|1:64||1|0|0||||0
+P18290A|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18290A1|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18290B|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18290C|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18290D|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18290E|BBR|BBR|Ferrari|1:18||1|0|0||||0
+IN64-ZL86-01|Inno64|Inno64|Other|1:64||1|0|0||||0
+IN64-AMGGT-D02|Inno64|Inno64|Mercedes-Benz|1:64||1|0|0||||0
+IN64-MM-P1-01|Inno64|Inno64|Other|1:64||1|0|0||||0
+IN64-R34PB-PURPLE|Inno64|Inno64|Nissan|1:64||1|0|0||||0
+IN64-BC-RWB964-01|Inno64|Inno64|Porsche|1:64||1|0|0||||0
+IN64-R34TS-2001|Inno64|Inno64|Nissan|1:64||1|0|0||||0
+TS0001|TopSpeed|TopSpeed|Acura|1:18||1|0|0||||0
+TS0002|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
+TS0006|TopSpeed|TopSpeed|McLaren|1:18||1|0|0||||0
+TS0007|TopSpeed|TopSpeed|Jaguar|1:18||1|0|0||||0
+TS0008|TopSpeed|TopSpeed|Jaguar|1:18||1|0|0||||0
+TS0016|TopSpeed|TopSpeed|Alfa Romeo|1:18||1|0|0||||0
+TS0060|TopSpeed|TopSpeed|Porsche|1:18||1|0|0||||0
+TS0073|TopSpeed|TopSpeed|Alfa Romeo|1:18||1|0|0||||0
+TS0078|TopSpeed|TopSpeed|Abarth|1:18||1|0|0||||0
