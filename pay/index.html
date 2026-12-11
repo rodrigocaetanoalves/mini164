@@ -6,21 +6,22 @@
 <meta name="robots" content="noindex">
 <title>Checkout | MYMINI164</title>
 <!--
-  READY COPY FOR THE PADDLE SANDBOX, 11 Dec 2026. LOCAL ONLY, NOT DEPLOYED.
-  Source: ../../pay/index.html (draft). This is Paddle's "default payment link" page:
+  PADDLE LIVE CHECKOUT PAGE, 11 Dec 2026.
+  This is Paddle's "default payment link" page (live default payment link: https://mymini164.com/pay):
   create-checkout-session returns https://mymini164.com/pay?_ptxn=txn_... and THIS page opens the
   Paddle checkout for that transaction, then sends the browser back to the app:
     paid          -> https://mymini164.com/?billing=success   (Paddle redirects, settings.successUrl)
     closed unpaid -> this page says "Payment cancelled. Nothing was charged." with a link back,
                      then sends the browser to https://mymini164.com/?billing=cancelled after 3 s
                      (the app then shows its own "Checkout was cancelled" note).
-  THE ENVIRONMENT IS FIXED TO SANDBOX in this copy. There is no environment placeholder.
-  ONE placeholder to fill in later (a client-side token is public by design; never put an API
-  key, webhook secret or notification secret here):
-    test_f50ee5f17881fb0fdf6b14d7472   a Paddle SANDBOX client-side token (starts test_)
-  While the placeholder is in, or if the value is not a test_ token (for example a live_ one),
+  THE ENVIRONMENT IS LIVE (production): Paddle.js uses production when Paddle.Environment.set is
+  not called, so this page never calls it.
+  The token below is the LIVE client-side token (live_ + 27 letters or digits). A client-side
+  token is public by design; never put an API key, webhook secret or notification secret here.
+  If the value is not a live_ token (for example a token from the other Paddle environment),
   the page refuses to open a checkout (fails closed).
-  The domain must be approved in Paddle and set as the default payment link (sandbox account).
+  Price IDs are not in this page: the transaction is made server side by
+  create-checkout-session, which must use the LIVE price IDs (paywall_plans.paddle_price_id).
   The site is on GitHub Pages: this file must be served at /pay (file pay/index.html).
 -->
 <style>
@@ -37,8 +38,8 @@
 </main>
 <script>
 (function () {
-  var CFG = { token: 'test_f50ee5f17881fb0fdf6b14d7472' };
-  var ENV = 'sandbox';                       // fixed: this copy never talks to live Paddle
+  var CFG = { token: 'live_71661de83ebbe4d73189c14d17a' };
+  // environment: live (production). Paddle.js defaults to production, so Environment.set is not called.
   var HOME = 'https://mymini164.com/';
   var CANCELLED = HOME + '?billing=cancelled';
   var CANCEL_TEXT = 'Payment cancelled. Nothing was charged.';
@@ -59,9 +60,9 @@
   // 0. a return with ?billing=cancelled only shows the message; it never opens a checkout
   if (params.get('billing') === 'cancelled') { cancelled(false); return; }
 
-  // 1. fail closed: nothing opens until the token is a real sandbox client token
-  //    (the placeholder, a live_ token, or anything else fails this test)
-  var tokenOk = /^test_[A-Za-z0-9]{16,64}$/.test(CFG.token);
+  // 1. fail closed: nothing opens until the token is a real live client token
+  //    (the placeholder, a token from the other Paddle environment, or anything else fails this test)
+  var tokenOk = /^live_[A-Za-z0-9]{27}$/.test(CFG.token);
   if (!tokenOk) { say('Payments are not open yet.'); return; }
 
   // 2. the transaction comes from the address, and only in Paddle's id format
@@ -74,7 +75,7 @@
   s.onerror = function () { say('Checkout could not load. Please try again in a moment.'); };
   s.onload = function () {
     var completed = false;
-    Paddle.Environment.set(ENV);             // must come before Initialize
+    // live: no Paddle.Environment.set call; Paddle.js then uses the production environment
     Paddle.Initialize({
       token: CFG.token,
       eventCallback: function (ev) {
