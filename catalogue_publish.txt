@@ -16149,6 +16149,109 @@ JRN94|Fast & Furious|Hot Wheels|Buick|1:64||1|0|0||||0
 JRN98|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0||||0
 JRN99|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0||||0
 JRP00|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0||||0
+JKD93|Formula 1|Hot Wheels|Ferrari|1:64|Formula One Collection Mix 4|1|0|0||||0
+JNY28|Mainline|Hot Wheels|Other|1:64|HW Heavyweights|1|0|0|6|1||0
+JNY39|Mainline|Hot Wheels|Nissan|1:64|Then And Now|1|0|0|6|1||0
+JNX32|Mainline|Hot Wheels|Honda|1:64|Throwback Cruisers|1|0|0|6|1||0
+JTK02|Formula 1|Hot Wheels|Red Bull|1:64|Formula One Collection|1|0|0||||0
+JNY04|Mainline|Hot Wheels|Other|1:64|X-Raycers|1|0|0|6|1||0
+JNX85|Mainline|Hot Wheels|Other|1:64|X-Raycers|1|0|0|6|1||0
+JPD61|Mainline|Hot Wheels|Porsche|1:64|HW Fan Driven|1|0|0|6|1||0
+JNY35|Mainline|Hot Wheels|Other|1:64|Trophy Case|1|0|0|6|1||0
+JPD40|Mainline|Hot Wheels|Other|1:64|HW Hall Of Famers|1|0|0|6|1||0
+JPD11|Mainline|Hot Wheels|Toyota|1:64|Mid-Engines|1|0|0|6|1||0
+JPP48|Vintage Racing Club|Hot Wheels|Volkswagen|1:64|Vintage Club|1|0|0||||0
+JNY34|Mainline|Hot Wheels|Other|1:64|Rod Squad|1|0|0|6|1||0
+JPD12|Mainline|Hot Wheels|Other|1:64|Speed Blur|1|0|0|6|1||0
+JPN59|Themed Automotive|Hot Wheels|Nissan|1:64|HW J-imports|1|0|0||||0
+JNY12|Mainline|Hot Wheels|Koenigsegg|1:64|Factory Fresh|1|0|0|6|1||0
+JNY09|Mainline|Hot Wheels|Cadillac|1:64|Nightspeed|1|0|0|6|1||0
+JNY03|Mainline|Hot Wheels|Chrysler|1:64|HW Dirt|1|0|0|6|1||0
+JNY01|Mainline|Hot Wheels|Other|1:64|HW Dirt|1|0|0|6|1||0
+JNX34|Mainline|Hot Wheels|Other|1:64|Rod Squad|1|0|0|6|1||0
+JPP16|Fast & Furious|Hot Wheels|Acura|1:64|Fast & Furious: Nitro Grid|1|0|0||||0
+JNY22|Mainline|Hot Wheels|BMW|1:64|Speed Blur|1|0|0|6|1||0
+JNX81|Mainline|Hot Wheels|Other|1:64|Batman - 2027|1|0|0|6|1||0
+JNX43|Mainline|Hot Wheels|Cadillac|1:64|Formula 1|1|0|0|6|1||0
+JPP47|Vintage Racing Club|Hot Wheels|BMW|1:64|Vintage Club|1|0|0||||0
+JNY11|Mainline|Hot Wheels|Other|1:64|Hot Wheels Let's Race|1|0|0|6|1||0
+JVJ13|Fast & Furious|Hot Wheels|Chevrolet|1:64|Fast & Furious: Life|1|0|0||||0
+JNY33|Mainline|Hot Wheels|Jeep|1:64|Nightspeed|1|0|0|6|1||0
+JNX38|Mainline|Hot Wheels|Volkswagen|1:64|HW Euro|1|0|0|6|1||0
+JTF21|Seasonal|Hot Wheels|Other|1:64|Spring|1|0|0||||0
+JNY06|Mainline|Hot Wheels|Lotus|1:64|Throwback Cruisers|1|0|0|6|1||0
+JPP36|Batman|Hot Wheels|Other|1:64||1|0|0||||0
+V0487|Red Line Club|Hot Wheels|Chevrolet|1:64|RLC Exclusives Rewards Series|1|0|0|74|1||0
+K4030|Red Line Club|Hot Wheels|Chevrolet|1:64|Red Line Club Rewards|1|0|0|74|1||0
+R8410|Red Line Club|Hot Wheels|Other|1:64|RLC Exclusive|1|0|0|74|1||0
+J4236|Red Line Club|Hot Wheels|Chevrolet|1:64|RLC SELECTIONs|1|0|0|74|1||0
+K3367|Red Line Club|Hot Wheels|Other|1:64|Red Line Club Membership Cars|1|0|0|74|1||0
+L2109|Red Line Club|Hot Wheels|Volkswagen|1:64|RLC Exclusive|1|0|0|74|1||0
+L8702|Red Line Club|Hot Wheels|Other|1:64|RLC Exclusive|1|0|0|74|1||0
+L8729|Red Line Club|Hot Wheels|Other|1:64|RLC Exclusive|1|0|0|74|1||0
+P2130|Red Line Club|Hot Wheels|Volkswagen|1:64|RLC Exclusive|1|0|0|74|1||0
+X0545|Red Line Club|Hot Wheels|Volkswagen|1:64|RLC Exclusive|1|0|0|74|1||0
+P9117|HWC|Hot Wheels|Chevrolet|1:64|HotWheelsCollectors.com 8 (Bonus Cars)|1|0|0||||0
+FCM80|Red Line Club|Hot Wheels|Ford|1:64|RLC Exclusive|1|0|0|74|1||0
+K3371|Red Line Club|Hot Wheels|Plymouth|1:64|RLC SELECTIONs Winner|1|0|0|74|1||0
+X0546|Red Line Club|Hot Wheels|AMC|1:64|RLC Exclusive|1|0|0|74|1||0
+L8703|Red Line Club|Hot Wheels|Other|1:64|RLC Exclusive|1|0|0|74|1||0
+BLR31|Red Line Club|Hot Wheels|AMC|1:64|RLC SELECTIONs Winner|1|0|0|74|1||0
+J4234|Red Line Club|Hot Wheels|GMC|1:64|RLC SELECTIONs|1|0|0|74|1||0
+FXB50|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Greats 2019|1|0|0||||0
+FXB04|ID|Hot Wheels|Chevrolet|1:64|Hot Wheels Id Speed Demons 2019|1|0|0||||0
+HBG00|ID|Hot Wheels|Bugatti|1:64|Hot Wheels Id: HW Turbo|1|0|0||||0
+FXB33|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Metro 2019|1|0|0||||0
+GML27|ID|Hot Wheels|Volkswagen|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
+FXB16|ID|Hot Wheels|Chevrolet|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
+HBG26|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Screen Time|1|0|0||||0
+HBG34|ID|Hot Wheels|Tesla|1:64|Hot Wheels Id: Moving Forward|1|0|0||||0
+HBG22|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Euro Sport|1|0|0||||0
+FXB39|ID|Hot Wheels|Audi|1:64|Hot Wheels Id Nightburnerz 2019|1|0|0||||0
+HBG11|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
+HBF96|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Daredevils|1|0|0||||0
+HBG28|ID|Hot Wheels|Porsche|1:64|Hot Wheels Id: Moving Forward|1|0|0||||0
+HBG27|ID|Hot Wheels|McLaren|1:64|Hot Wheels Id: HW Euro Sport|1|0|0||||0
+FXB24|ID|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+GMK78|ID|Hot Wheels|Acura|1:64|Hot Wheels Id: HW Turbo|1|0|0||||0
+GMK89|ID|Hot Wheels|McLaren|1:64|Hot Wheels Id: Supercars|1|0|0||||0
+GML20|ID|Hot Wheels|Lamborghini|1:64|Hot Wheels Id: Factory Fresh|1|0|0||||0
+FXB40|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Screen Time 2019|1|0|0||||0
+HBG25|ID|Hot Wheels|Freightliner|1:64|Hot Wheels Id: HW Hot Trucks|1|0|0||||0
+FXB25|ID|Hot Wheels|Lincoln|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+FXB06|ID|Hot Wheels|Lamborghini|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
+FXB34|ID|Hot Wheels|Other|1:64|Hot Wheels Id Nightburnerz 2019|1|0|0||||0
+GMK73|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
+GML22|ID|Hot Wheels|Chevrolet|1:64|Hot Wheels Id: Factory Fresh|1|0|0||||0
+FXB27|ID|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+HBG24|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Baja Blazers|1|0|0||||0
+FXB18|ID|Hot Wheels|Jaguar|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
+HBG32|ID|Hot Wheels|Ford|1:64|Hot Wheels Id: HW Hot Trucks|1|0|0||||0
+HBF89|ID|Hot Wheels|Nissan|1:64|Hot Wheels Id Nightburnerz 2020-2022 Series 2|1|0|0||||0
+HBF98|ID|Hot Wheels|Audi|1:64|Hot Wheels Id: World Race|1|0|0||||0
+FXB26|ID|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+HBG12|ID|Hot Wheels|Ford|1:64|Hot Wheels Id: Drift Domination|1|0|0||||0
+FXB45|ID|Hot Wheels|Other|1:64|Hot Wheels Id Moving Forward 2019|1|0|0||||0
+HBG15|ID|Hot Wheels|Pontiac|1:64|Hot Wheels Id: Rod Squad|1|0|0||||0
+HBG17|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Metro|1|0|0||||0
+FXB11|ID|Hot Wheels|Other|1:64|Hot Wheels Id Street Beasts 2019|1|0|0||||0
+HBG30|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Baja Blazers|1|0|0||||0
+FXB42|ID|Hot Wheels|Jeep|1:64|Hot Wheels Id HW Screen Time 2019|1|0|0||||0
+HBG03|ID|Hot Wheels|Other|1:64|Hot Wheels Id: World Race|1|0|0||||0
+FXB07|ID|Hot Wheels|Aston Martin|1:64|Hot Wheels Id Speed Demons 2019|1|0|0||||0
+HBF91|ID|Hot Wheels|Lamborghini|1:64|Hot Wheels Id Nightburnerz 2020-2022 Series 2|1|0|0||||0
+FXB20|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Race Team 2019|1|0|0||||0
+HWG05|Elite 64|Hot Wheels|McLaren|1:64|Elite 64 2025 Lineup|1|0|0||||0
+JNF05|Elite 64|Hot Wheels|Mercedes-Benz|1:64|Elite 64 2026 Lineup|1|0|0||||0
+JCP46|Elite 64|Hot Wheels|Porsche|1:64|Elite 64 2025 Lineup|1|0|0||||0
+JJY48|Elite 64|Hot Wheels|Mercedes-Benz|1:64|Elite 64 2026 Lineup|1|0|0||||0
+HVX12|Seasonal|Hot Wheels|Chevrolet|1:64|Halloween|1|0|0||||0
+JBY55|Celebrations|Hot Wheels|BMW|1:64|BMW|1|0|0||||0
+JBY59|Celebrations|Hot Wheels|BMW|1:64|BMW|1|0|0||||0
+JBY56|Celebrations|Hot Wheels|BMW|1:64|BMW|1|0|0||||0
+JBY57|Celebrations|Hot Wheels|BMW|1:64|BMW|1|0|0||||0
+JBY58|Celebrations|Hot Wheels|BMW|1:64|BMW|1|0|0||||0
+JKD86|Formula 1|Hot Wheels|Ferrari|1:64|Formula One Collection Mix 3|1|0|0||||0
 IN64-DSTANDS-LB-FD3S|Inno64|Inno64|Mazda|1:64||1|0|0|||43.0|0
 IN64-ST165R-91MCW|Inno64|Inno64|Toyota|1:64||1|0|0|||28.99|0
 IN64-E30P-WHI|Inno64|Inno64|BMW|1:64||1|0|0|||21.99|0
