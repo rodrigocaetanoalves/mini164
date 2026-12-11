@@ -77867,6 +77867,10 @@ MD64205|Modeler's|Modeler's|Toyota|||1|0|0||||1
 MD64204|Modeler's|Modeler's|Nissan|||1|0|0||||1
 MD64209|Modeler's|Modeler's|Other|||1|0|0||||1
 MD64206|Modeler's|Modeler's|Mazda|||1|0|0||||1
+TS0763|TopSpeed|TopSpeed|Porsche|1:18||1|0|0||||0
+TS0744|TopSpeed|TopSpeed|Acura|1:18||1|0|0||||0
+TS0728|TopSpeed|TopSpeed|Aston Martin|1:18||1|0|0||||0
+TS0725|TopSpeed|TopSpeed|BMW|1:18||1|0|0||||0
 TS0755|TopSpeed|TopSpeed|Porsche|1:18||1|0|0||||0
 TS0722|TopSpeed|TopSpeed|Ford|1:18||1|0|0||||0
 TS0719|TopSpeed|TopSpeed|Acura|1:18||1|0|0||||0
@@ -78025,11 +78029,13 @@ TS0671|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0448|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0290|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0362|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
+TS0338|TopSpeed|TopSpeed|Toyota|1:18||1|0|0||||0
 TS0303|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0263|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0259|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0292|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0291|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
+TS0298|TopSpeed|TopSpeed|Nissan|1:18||1|0|0||||0
 TS0222|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0244|TopSpeed|TopSpeed|Bentley|1:18||1|0|0||||0
 TS0243|TopSpeed|TopSpeed|Bentley|||1|0|0||||0
@@ -78149,6 +78155,7 @@ TS0485|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
 TS0484|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
 TS0451|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
 TS0269|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
+TS0336|TopSpeed|TopSpeed|Nissan|1:18||1|0|0||||0
 TS0425|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
 TS0421|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
 TS0423|TopSpeed|TopSpeed|Honda|1:18||1|0|0||||0
@@ -78249,6 +78256,13 @@ TS0300|TopSpeed|TopSpeed|Porsche|1:18||1|0|0||||0
 TS0334|TopSpeed|TopSpeed|Porsche|1:18||1|0|0||||0
 TS0464|TopSpeed|TopSpeed|Subaru|1:18||1|0|0||||0
 TS0462|TopSpeed|TopSpeed|Subaru|1:18||1|0|0||||0
+TSM430988|TSM-Model|TSM|BMW|1:43||1|0|0||||0
+TSM430965|TSM-Model|TSM|Ford|1:43||1|0|0||||0
+TSM430957|TSM-Model|TSM|Aston Martin|1:43||1|0|0||||0
+TSM430954|TSM-Model|TSM|BMW|1:43||1|0|0||||0
+TSM430952|TSM-Model|TSM|Ford|1:43||1|0|0||||0
+TSM430950|TSM-Model|TSM|Acura|1:43||1|0|0||||0
+TSM120021|TSM-Model|TSM|McLaren|1:12||1|0|0||||0
 TSM430977|TSM-Model|TSM|Lamborghini|1:43||1|0|0||||0
 TSM430975|TSM-Model|TSM|Porsche|1:43||1|0|0||||0
 TSM430974|TSM-Model|TSM|Acura|1:43||1|0|0||||0
@@ -78336,6 +78350,7 @@ TSM430908|TSM-Model|TSM|Aston Martin|1:43||1|0|0||||0
 TSM430907|TSM-Model|TSM|Cadillac|1:43||1|0|0||||0
 TSM430906|TSM-Model|TSM|Cadillac|1:43||1|0|0||||0
 TSM430904|TSM-Model|TSM|Cadillac|1:43||1|0|0||||0
+TSM430903|TSM-Model|TSM|Acura|1:43||1|0|0||||0
 TSM430902|TSM-Model|TSM|Mercedes-Benz|1:43||1|0|0||||0
 TSM430901|TSM-Model|TSM|Ford|1:43||1|0|0||||0
 TSM430896|TSM-Model|TSM|Bentley|1:43||1|0|0||||0
@@ -78435,6 +78450,7 @@ TSM430747|TSM-Model|TSM|Porsche|1:43||1|0|0||||0
 TSM430740|TSM-Model|TSM|Porsche|1:43||1|0|0||||0
 TSM430675|TSM-Model|TSM|Bugatti|1:43||1|0|0||||0
 TSM430720|TSM-Model|TSM|Cadillac|1:43||1|0|0||||0
+TSM430282|TSM-Model|TSM|Bentley|1:43||1|0|0||||0
 TSM430729|TSM-Model|TSM|BMW|1:43||1|0|0||||0
 TSM430728|TSM-Model|TSM|BMW|1:43||1|0|0||||0
 TSM430704|TSM-Model|TSM|BMW|1:43||1|0|0||||0
