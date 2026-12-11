@@ -1,6 +1,6 @@
 # MYMINI164
 
-A collection tracker for 1:64 scale diecast model cars, at
+A collection tracker for diecast model cars at every scale, at
 [mymini164.com](https://mymini164.com).
 
 Record what you own, what you have on order and what you are still looking for, across a
