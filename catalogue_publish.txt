@@ -1772,17 +1772,9 @@ T64G-F040-LN1|GLOBAL64|Tarmac Works|McLaren|1:64||1|0|0|||18.5|0
 T64G-F036-LH1|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0|||18.5|0
 T64G-F036-LH2|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0|||18.5|0
 T64G-F037-LH1|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0|||18.5|0
-HW-POP2026-MIX4-05|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
-HW-POP2026-MIX4-01|Pop Culture|Hot Wheels|Volkswagen|1:64||1|0|0|||9.99|0
 HW-CASE-5785-97KMPA|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KMQL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
-HW-POP2026-MIX5-01|Pop Culture|Hot Wheels|Chevrolet|1:64||1|0|0|||11.99|0
 HW-POP2026-MIX5-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
-HW-FF2026-MIX04-05|Fast & Furious|Hot Wheels|McLaren|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX04-04|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX04-03|Fast & Furious|Hot Wheels|Lexus|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX04-02|Fast & Furious|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX04-01|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||24.99|0
 HW-CASE-5785-97KKPK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-FF2026-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||59.99|0
 HW-2026-PERFORMANCE-05|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.29|0
@@ -1804,11 +1796,6 @@ HW-CASE-5785-97KLNK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KKMS|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KKSH|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-6PK-JAPAN2026-01|Multi-packs|Hot Wheels|Other|1:64||1|1|0|||24.99|0
-HW-FAST2026-MIX03-05|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||5.99|0
-HW-FAST2026-MIX03-04|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||5.99|0
-HW-FAST2026-MIX03-03|Fast & Furious|Hot Wheels|Volkswagen|1:64||1|0|0|||6.99|0
-HW-FAST2026-MIX03-02|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||5.99|0
-HW-FAST2026-MIX03-01|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||5.99|0
 HW-FAST2026-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-2026-PANTONE-MIX2-06|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||6.99|0
 HW-2026-PANTONE-MIX2-05|Mainline series|Hot Wheels|Land Rover|1:64||1|0|0|||6.99|0
@@ -1817,9 +1804,9 @@ HW-2026-PANTONE-MIX2-03|Mainline series|Hot Wheels|Other|1:64||1|0|0|||5.99|0
 HW-2026-PANTONE-MIX2-02|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|0
 HW-2026-PANTONE-MIX2-01|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||5.99|0
 HW-2026-PANTONE-MIX2-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||34.99|0
-HW-CC-TWIN2026-MIX3-TOYOTA|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
+JHW57|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2026-MIX3-MUSCLE|Car Culture|Hot Wheels|Dodge|1:64||1|1|0|||19.99|0
-HW-CC-TWIN2026-MIX3-MASERATI|Car Culture|Hot Wheels|Maserati|1:64||1|1|0|||19.99|0
+JHW55|Car Culture|Hot Wheels|Maserati|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2026-MIX3-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||59.99|0
 HW-CASE-5785-97KJNM|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KJPS|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
@@ -1829,16 +1816,8 @@ HW-CASE-5785-97KHKV|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KGPM|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KGPL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-POP2026-MIX4-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
-HW-POP2026-MIX3-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
 HW-3PK-LOTUSCORVBUGA|Multi-packs|Hot Wheels|Bugatti|1:64||1|1|0|||7.99|0
 HW-3PK-CHEVYGOLFTESLA|Multi-packs|Hot Wheels|Other|1:64||1|1|0|||7.99|0
-HW-FF2026-MIX03-05|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||7.99|0
-HW-FF2026-MIX03-04|Fast & Furious|Hot Wheels|BMW|1:64||1|0|0|||11.99|0
-HW-FF2026-MIX03-03|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX03-02|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX03-01|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||24.99|0
-HW-CC2026-VR1-02|Car Culture|Hot Wheels|Porsche|1:64||1|0|0|||12.99|0
-HW-CC2026-VR1-01|Car Culture|Hot Wheels|Jaguar|1:64||1|0|0|||9.99|0
 HW-FF2026-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||59.99|0
 HW-BOULEVARD-151-155|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|0
 HW-TEAMTRAN-94|Team Transport|Hot Wheels|Volkswagen|1:64||1|0|0|||19.99|0
@@ -1849,22 +1828,13 @@ HW-CC2026-VR1-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
 HW-BOULEVARD-146-150|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|0
 HW-5PK-2026-FERRARI|Multi-packs|Hot Wheels|Ferrari|1:64||1|1|0|||14.99|0
 HW-CC2026-MC6-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
-HW-CC2026-MC6-02|Car Culture|Hot Wheels|Ferrari|1:64||1|0|0|||14.99|0
 HW-CC-TWIN2026-MIX2-FORD|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2026-MIX2-BTTF|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||24.99|0
-HW-CC-TWIN2026-MIX2-VW|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0|||19.99|0
-HW-FAST2026-MIX02-05|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
-HW-FAST2026-MIX02-04|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|0
-HW-FAST2026-MIX02-03|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||3.99|0
-HW-FAST2026-MIX02-02|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
-HW-FAST2026-MIX02-01|Fast & Furious|Hot Wheels|Subaru|1:64||1|0|0|||5.99|0
+JHW49|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0|||19.99|0
 HW-FAST2026-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||21.99|0
 HW-CASE-5785-97KFKQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KEJM|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CC2026-PT2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
-HW-BOULEVARD-139|Boulevard|Hot Wheels|Lamborghini|1:64||1|0|0|||11.99|0
-HW-BOULEVARD-137|Boulevard|Hot Wheels|Nissan|1:64||1|0|0|||11.99|0
-HW-BOULEVARD-136|Boulevard|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
 HW-2025-NATIONALICONS-05|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||5.99|0
 HW-2025-NATIONALICONS-04|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
 HW-2025-NATIONALICONS-03|Mainline series|Hot Wheels|Fiat|1:64||1|0|0|||5.99|0
@@ -1884,10 +1854,6 @@ HW-CASE-5785-97KDGP|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KDFL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KDDM|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-FF2026-MIX02-05|Fast & Furious|Hot Wheels|Lamborghini|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX02-04|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||7.99|0
-HW-FF2026-MIX02-03|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX02-02|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||9.99|0
-HW-FF2026-MIX02-01|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||24.99|0
 HW-FF2026-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||59.99|0
 HW-POP2025-MIX4-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
 HW-POP2026-MIX3-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
@@ -1905,23 +1871,12 @@ HW-2026-PANTONE-04|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|0
 HW-2026-PANTONE-03|Mainline series|Hot Wheels|Other|1:64||1|0|0|||3.99|0
 HW-2026-PANTONE-02|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.99|0
 HW-2026-PANTONE-01|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
-HW-FF2026-MIX01-05|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||8.99|0
-HW-FF2026-MIX01-04|Fast & Furious|Hot Wheels|Other|1:64||1|0|0|||7.99|0
-HW-FF2026-MIX01-03|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||8.99|0
-HW-FF2026-MIX01-02|Fast & Furious|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||8.99|0
-HW-FF2026-MIX01-01|Fast & Furious|Hot Wheels|Mitsubishi|1:64||1|0|0|||24.99|0
 HW-FF2026-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||59.99|0
-HW-FF2025-MIX04-05|Fast & Furious|Hot Wheels|Lamborghini|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX04-04|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX04-03|Fast & Furious|Hot Wheels|Porsche|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX04-02|Fast & Furious|Hot Wheels|Mitsubishi|1:64||1|0|0|||14.99|0
-HW-FF2025-MIX04-01|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||11.99|0
-HW-CC2025-TIMELESS-01|Car Culture|Hot Wheels|Ferrari|1:64||1|0|0|||18.99|0
 HW-TEAMTRAN-86|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||16.99|0
 HW-POP2026-MIX2-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||34.99|0
 HW-POP2026-MIX1-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
-HW-CC-TWIN2025-NISSANGTR|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||19.99|0
-HW-CC-TWIN2025-ALFAROMEO|Car Culture|Hot Wheels|Alfa Romeo|1:64||1|1|0|||19.99|0
+JBL05|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||19.99|0
+JBK95|Car Culture|Hot Wheels|Alfa Romeo|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2025-SPECTRE|Car Culture|Hot Wheels|Aston Martin|1:64||1|1|0|||22.99|0
 HW-F1-2024-30|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|0
 HW-F1-2024-22|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|0
@@ -1945,11 +1900,6 @@ HW-CASE-5785-97KBJJ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KA9C|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97KA4D|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CC2026-JH5-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-FAST2025-MIX04-05|Fast & Furious|Hot Wheels|Acura|1:64||1|0|0|||5.99|0
-HW-FAST2025-MIX04-04|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
-HW-FAST2025-MIX04-03|Fast & Furious|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|0
-HW-FAST2025-MIX04-02|Fast & Furious|Hot Wheels|Mitsubishi|1:64||1|0|0|||5.99|0
-HW-FAST2025-MIX04-01|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||5.99|0
 HW-FAST2025-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-CASE-5785-97JQSV|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CC2025-TIMELESS-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
@@ -1958,11 +1908,7 @@ HW-TEAMTRAN-84|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|0
 HW-TEAMTRAN-83|Team Transport|Hot Wheels|Ferrari|1:64||1|0|0|||29.99|0
 HW-CC2025-RONINRUN2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|0
 HW-POP2025-MIX6-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-FF2025-MIX03-05|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
 HW-FF2025-MIX03-04|Fast & Furious|Hot Wheels|Plymouth|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX03-03|Fast & Furious|Hot Wheels|Koenigsegg|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX03-02|Fast & Furious|Hot Wheels|Lamborghini|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX03-01|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
 HW-F1-2024-81|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|0
 HW-F1-2024-77|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|0
 HW-F1-2024-43|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|0
@@ -1975,20 +1921,16 @@ HW-F1-2024-11|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|0
 HW-F1-2024-10|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|0
 HW-F1-2024-04|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|0
 HW-F1-2024-01|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|0
-HW-CC2025-EUROSPEED-03|Car Culture|Hot Wheels|Ferrari|1:64||1|0|0|||13.99|0
-HW-CC2025-EUROSPEED-02|Car Culture|Hot Wheels|Aston Martin|1:64||1|0|0|||7.99|0
 HW-CC2025-EUROSPEED-01|Car Culture|Hot Wheels|Bugatti|1:64||1|0|0|||7.99|0
-HW-CC2025-CIRCUIT-02|Car Culture|Hot Wheels|Ferrari|1:64||1|0|0|||18.99|0
 HW-BASICS-HYBRID-05|Mainline series|Hot Wheels|Acura|1:64||1|0|0|||4.99|0
 HW-BASICS-HYBRID-04|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|0
 HW-BASICS-HYBRID-03|Mainline series|Hot Wheels|McLaren|1:64||1|0|0|||4.99|0
 HW-BASICS-HYBRID-02|Mainline series|Hot Wheels|Lamborghini|1:64||1|0|0|||4.99|0
 HW-BASICS-HYBRID-01|Mainline series|Hot Wheels|BMW|1:64||1|0|0|||4.99|0
 HW-BASICS-HYBRID-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||23.99|0
-HW-CC-TWIN2025-TOYOTA|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
+JBL03|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2025-SNAKE|Car Culture|Hot Wheels|Other|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2025-OFFROAD|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
-HW-BOULEVARD-127|Boulevard|Hot Wheels|Maserati|1:64||1|0|0|||9.99|0
 HW-BOULEVARD-131-135|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|0
 HW-CASE-5785-97JPTQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97JPUL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
@@ -2011,11 +1953,6 @@ HW-CC2018-STREET-SET-PREOWNED|Car Culture|Hot Wheels|Other|1:64||1|0|0|||119.99|
 HW-POP2025-MIX5-02|Pop Culture|Hot Wheels|BMW|1:64||1|0|0|||11.99|0
 HW-POP2025-MIX3-04|Pop Culture|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
 HW-POP2025-MIX3-02|Pop Culture|Hot Wheels|Dodge|1:64||1|0|0|||9.99|0
-HW-FAST2025-MIX03-05|Fast & Furious|Hot Wheels|Bugatti|1:64||1|0|0|||4.99|0
-HW-FAST2025-MIX03-04|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
-HW-FAST2025-MIX03-03|Fast & Furious|Hot Wheels|Datsun|1:64||1|0|0|||4.99|0
-HW-FAST2025-MIX03-02|Fast & Furious|Hot Wheels|Acura|1:64||1|0|0|||4.99|0
-HW-FAST2025-MIX03-01|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||4.99|0
 HW-FAST2025-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-POP2025-MIX5-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
 HW-2021-CULTRACERS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||22.99|0
@@ -2025,16 +1962,6 @@ HW-CASE-5785-97JKLT|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97JJRJ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97JJRK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-FF2025-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-FF2025-MIX02-05|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX02-04|Fast & Furious|Hot Wheels|Alfa Romeo|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX02-03|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX02-02|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
-HW-FF2025-MIX02-01|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX04-05|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX04-04|Fast & Furious|Hot Wheels|Bentley|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX04-03|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX04-02|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX04-01|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
 HW-TEAMTRAN-82|Team Transport|Hot Wheels|Plymouth|1:64||1|0|0|||19.99|0
 HW-TEAMTRAN-81|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|0
 HW-TEAMTRAN-80|Team Transport|Hot Wheels|Honda|1:64||1|0|0|||17.99|0
@@ -2055,11 +1982,6 @@ HW-BOULEVARD-121-125|Boulevard|Hot Wheels|Other|1:64||1|1|0|||42.99|0
 HW-CASE-5785-97JHNJ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97JHNQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97JGRK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
-HW-FAST2025-MIX02-05|Fast & Furious|Hot Wheels|DeLorean|1:64||1|0|0|||6.99|0
-HW-FAST2025-MIX02-04|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||5.99|0
-HW-FAST2025-MIX02-03|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||7.99|0
-HW-FAST2025-MIX02-02|Fast & Furious|Hot Wheels|Aston Martin|1:64||1|0|0|||7.99|0
-HW-FAST2025-MIX02-01|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||6.99|0
 HW-FAST2025-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-2024-SPEEDGRAPHICS-05|Mainline series|Hot Wheels|Other|1:64||1|0|0|||4.99|0
 HW-2024-SPEEDGRAPHICS-04|Mainline series|Hot Wheels|Mazda|1:64||1|0|0|||4.99|0
@@ -2068,23 +1990,9 @@ HW-2024-SPEEDGRAPHICS-02|Mainline series|Hot Wheels|Range Rover|1:64||1|0|0|||4.
 HW-2024-SPEEDGRAPHICS-01|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||7.99|0
 HW-2024-SPEEDGRAPHICS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-POP2025-MIX3-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-POP2024-MIX4-05|Pop Culture|Hot Wheels|Aston Martin|1:64||1|0|0|||9.99|0
-HW-POP2024-MIX4-03|Pop Culture|Hot Wheels|Volkswagen|1:64||1|0|0|||9.99|0
-HW-POP2024-MIX4-02|Pop Culture|Hot Wheels|Lotus|1:64||1|0|0|||9.99|0
 HW-POP2024-MIX4-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
-HW-POP2024-MIX4-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
 HW-POP2024-MIX5-05|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||8.99|0
-HW-POP2025-MIX1-05|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
-HW-POP2025-MIX1-04|Pop Culture|Hot Wheels|Volkswagen|1:64||1|0|0|||9.99|0
-HW-POP2025-MIX1-03|Pop Culture|Hot Wheels|Mazda|1:64||1|0|0|||9.99|0
-HW-POP2025-MIX1-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
-HW-POP2025-MIX1-01|Pop Culture|Hot Wheels|Aston Martin|1:64||1|0|0|||9.99|0
-HW-POP2024-MIX6-04|Pop Culture|Hot Wheels|Porsche|1:64||1|0|0|||14.99|0
-HW-POP2024-MIX6-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||8.99|0
-HW-POP2024-MIX6-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
 HW-BOULEVARD-111-115|Boulevard|Hot Wheels|Other|1:64||1|1|0|||42.99|0
-HW-CC2025-OFFROAD-04|Car Culture|Hot Wheels|Ford|1:64||1|0|0|||8.99|0
-HW-CC2025-OFFROAD-03|Car Culture|Hot Wheels|Subaru|1:64||1|0|0|||8.99|0
 HW-CC2025-FASTWAGONS2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||36.99|0
 HW-CASE-5785-97DHMY|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-2021-PICKUPS-05|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
@@ -2097,15 +2005,14 @@ HW-FF2025-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|0
 HW-TEAMTRAN-67|Team Transport|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||19.99|0
 HW-TEAMTRAN-78|Team Transport|Hot Wheels|DeLorean|1:64||1|0|0|||21.99|0
 HW-TEAMTRAN-77|Team Transport|Hot Wheels|Audi|1:64||1|0|0|||21.99|0
-HW-CC2025-HD1-03|Car Culture|Hot Wheels|MG|1:64||1|0|0|||9.99|0
 HW-TEAMTRAN-79|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|0
 HW-CASE-5785-97JFJL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97JFJF|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
-HW-2025-TOONEDGULF-05|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||3.99|0
+JCB65|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||3.99|0
 HW-2025-TOONEDGULF-04|Mainline series|Hot Wheels|Other|1:64||1|0|0|||3.99|0
 HW-2025-TOONEDGULF-03|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|0
-HW-2025-TOONEDGULF-02|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||3.99|0
-HW-2025-TOONEDGULF-01|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||3.99|0
+JCB63|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||3.99|0
+JCB62|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||3.99|0
 HW-2025-TOONEDGULF-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||19.99|0
 HW-CC2025-OFFROAD-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
 HW-BOULEVARD-116-120|Boulevard|Hot Wheels|Other|1:64||1|1|0|||42.99|0
@@ -2128,16 +2035,11 @@ HW-BASICS-90SS-03|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
 HW-BASICS-90SS-02|Mainline series|Hot Wheels|Mitsubishi|1:64||1|0|0|||5.99|0
 HW-BASICS-90SS-01|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
 HW-BASICS-90SS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||29.99|0
-HW-FAST2025-MIX01-05|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
-HW-FAST2025-MIX01-04|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||6.99|0
-HW-FAST2025-MIX01-03|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||12.99|0
-HW-FAST2025-MIX01-02|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||12.99|0
-HW-FAST2025-MIX01-01|Fast & Furious|Hot Wheels|Mitsubishi|1:64||1|0|0|||12.99|0
 HW-FAST2025-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||44.99|0
-HW-CC-TWIN2025-MINI|Car Culture|Hot Wheels|Mini|1:64||1|1|0|||22.99|0
+JBK97|Car Culture|Hot Wheels|Mini|1:64||1|1|0|||22.99|0
 HW-CC-TWIN2025-SILVIA|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||19.99|0
-HW-CC-TWIN2025-AMC|Car Culture|Hot Wheels|Other|1:64||1|1|0|||19.99|0
-HW-CC-TWIN2024-VW|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0|||24.99|0
+JBL06|Car Culture|Hot Wheels|Other|1:64||1|1|0|||19.99|0
+HRR83|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2024-ITALIANRALLY|Car Culture|Hot Wheels|Lancia|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2024-FORDTRUCKS|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||24.99|0
 HW-BASICS-2025-SALTFLAT-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||22.99|0
@@ -2159,13 +2061,7 @@ HW-CASE-5785-97HPTC|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CC-TWIN2024-PORSCHE|Car Culture|Hot Wheels|Porsche|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2024-AUDI|Car Culture|Hot Wheels|Audi|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2024-NISSANTRUCKS|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||24.99|0
-HW-CC2024-TT1-01|Car Culture|Hot Wheels|Hummer|1:64||1|0|0|||8.99|0
 HW-FF2024-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-FAST2024-MIX04-05|Fast & Furious|Hot Wheels|Porsche|1:64||1|0|0|||4.99|0
-HW-FAST2024-MIX04-04|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||4.99|0
-HW-FAST2024-MIX04-03|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
-HW-FAST2024-MIX04-02|Fast & Furious|Hot Wheels|De Tomaso|1:64||1|0|0|||4.99|0
-HW-FAST2024-MIX04-01|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||4.99|0
 HW-FAST2024-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||23.99|0
 HW-CC-TWIN2024-CORVETTE|Car Culture|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2024-NISSANRACE|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||24.99|0
@@ -2176,16 +2072,7 @@ HW-CASE-5785-97HMUQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97HMUX|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-TEAMTRAN-71|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||17.99|0
 HW-POP2024-MIX5-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-FF2024-MIX03-05|Fast & Furious|Hot Wheels|Land Rover|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX03-04|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX03-03|Fast & Furious|Hot Wheels|Porsche|1:64||1|0|0|||9.99|0
 HW-FF2024-MIX03-02|Fast & Furious|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX03-01|Fast & Furious|Hot Wheels|Acura|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX02-05|Fast & Furious|Hot Wheels|BMW|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX02-04|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX02-03|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX02-02|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX02-01|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
 HW-TEAMTRAN-73|Team Transport|Hot Wheels|Nissan|1:64||1|0|0|||19.99|0
 HW-TEAMTRAN-72|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|0
 HW-BOULEVARD-106-110|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|0
@@ -2208,8 +2095,6 @@ HW-CC2024-JH4-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||36.99|0
 HW-TEAMTRAN-70|Team Transport|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||18.99|0
 HW-TEAMTRAN-65|Team Transport|Hot Wheels|Honda|1:64||1|0|0|||19.99|0
 HW-POP2024-MIX3-05|Pop Culture|Hot Wheels|Nissan|1:64||1|0|0|||11.99|0
-HW-POP2024-MIX3-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||7.99|0
-HW-CC2024-SS2-04|Car Culture|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
 HW-CC2024-WT1-04|Car Culture|Hot Wheels|Volkswagen|1:64||1|0|0|||9.99|0
 HW-BASICS-2024-TUBULAR-05|Mainline series|Hot Wheels|Jeep|1:64||1|0|0|||3.99|0
 HW-BASICS-2024-TUBULAR-04|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|0
@@ -2217,11 +2102,6 @@ HW-BASICS-2024-TUBULAR-03|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||3.99|0
 HW-BASICS-2024-TUBULAR-02|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|0
 HW-BASICS-2024-TUBULAR-01|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||3.99|0
 HW-BASICS-2024-TUBULAR-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||22.99|0
-HW-FAST2024-MIX03-05|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||5.99|0
-HW-FAST2024-MIX03-04|Fast & Furious|Hot Wheels|Mini|1:64||1|0|0|||5.99|0
-HW-FAST2024-MIX03-03|Fast & Furious|Hot Wheels|Mini|1:64||1|0|0|||5.99|0
-HW-FAST2024-MIX03-02|Fast & Furious|Hot Wheels|Mini|1:64||1|0|0|||5.99|0
-HW-FAST2024-MIX03-01|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||5.99|0
 HW-FAST2024-MIX03-SET|Fast & Furious|Hot Wheels|Mini|1:64||1|1|0|||24.99|0
 HW-CASE-5785-97HJTR|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97HJTY|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
@@ -2243,11 +2123,6 @@ HW-2024-IMPORTS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||31.99|0
 HW-CASE-5785-97HHRE|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97HGNK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CC2024-EE3-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-FF2024-MIX01-05|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX01-04|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX01-03|Fast & Furious|Hot Wheels|Plymouth|1:64||1|0|0|||7.99|0
-HW-FF2024-MIX01-02|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
-HW-FF2024-MIX01-01|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||9.99|0
 HW-BOULEVARD-91-95|Boulevard|Hot Wheels|Other|1:64||1|1|0|||48.99|0
 HW-2024-VINATAGE-MIX2-01|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
 HW-2024-VINATAGE-MIX2-02|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|0
@@ -2262,15 +2137,7 @@ HW-CC-TWIN2024-MAZDA|Car Culture|Hot Wheels|Mazda|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2024-TOYOTA-SPRINTER|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
 HW-CASE-5785-97HFMP|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97HEMD|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
-HW-FF2023-MIX03-05|Fast & Furious|Hot Wheels|Alfa Romeo|1:64||1|0|0|||9.99|0
-HW-FF2023-MIX03-04|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||9.99|0
-HW-FF2023-MIX03-03|Fast & Furious|Hot Wheels|BMW|1:64||1|0|0|||9.99|0
-HW-FF2023-MIX03-02|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||9.99|0
-HW-FF2023-MIX03-01|Fast & Furious|Hot Wheels|Acura|1:64||1|0|0|||9.99|0
-HW-FAST2024-MIX02-05|Fast & Furious|Hot Wheels|Hummer|1:64||1|0|0|||2.99|0
-HW-FAST2024-MIX02-04|Fast & Furious|Hot Wheels|Volkswagen|1:64||1|0|0|||9.99|0
 HW-FAST2024-MIX02-03|Fast & Furious|Hot Wheels|Buick|1:64||1|0|0|||3.99|0
-HW-FAST2024-MIX02-02|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|0
 HW-FAST2024-MIX02-01|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|0
 HW-FAST2024-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||22.99|0
 HW-2024-VINATAGE-MIX1-05|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|0
@@ -2288,7 +2155,6 @@ HW-CASE-5785-97DKMZ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97DEGB|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97DEED|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-6PK-JAPAN02|Multi-packs|Hot Wheels|Other|1:64||1|1|0|||26.99|0
-HW-POP2024-MIX2-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
 HW-POP2024-MIX2-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
 HW-POP2024-MIX2|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||32.99|0
 HW-TEAMTRAN-61|Team Transport|Hot Wheels|Porsche|1:64||1|0|0|||24.99|0
@@ -2297,21 +2163,12 @@ HW-CC-TWIN2022-SENNA-720S|Car Culture|Hot Wheels|McLaren|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2022-FORDGT-FORDGT|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||24.99|0
 HW-CASE-5785-97HDMR|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97HCCQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
-HW-FAST2024-MIX01-05|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||2.99|0
-HW-FAST2024-MIX01-04|Fast & Furious|Hot Wheels|Ford|1:64||1|0|0|||2.99|0
-HW-FAST2024-MIX01-03|Fast & Furious|Hot Wheels|Porsche|1:64||1|0|0|||5.99|0
-HW-FAST2024-MIX01-02|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||5.99|0
 HW-FAST2024-MIX01-01|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||16.99|0
 HW-FAST2024-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||34.99|0
 HW-BOULEVARD-86-90|Boulevard|Hot Wheels|Other|1:64||1|0|0|||54.99|0
 HW-CC-TWIN2023-HOLDEN|Car Culture|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2023-BMW|Car Culture|Hot Wheels|BMW|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2023-MITSUBISHI|Car Culture|Hot Wheels|Mitsubishi|1:64||1|1|0|||24.99|0
-HW-FF2023-MIX04-05|Fast & Furious|Hot Wheels|Lamborghini|1:64||1|0|0|||9.99|0
-HW-FF2023-MIX04-04|Fast & Furious|Hot Wheels|BMW|1:64||1|0|0|||10.99|0
-HW-FF2023-MIX04-03|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||7.99|0
-HW-FF2023-MIX04-02|Fast & Furious|Hot Wheels|Land Rover|1:64||1|0|0|||9.99|0
-HW-FF2023-MIX04-01|Fast & Furious|Hot Wheels|Toyota|1:64||1|0|0|||10.99|0
 HW-FF2024-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||42.99|0
 HW-POP2024-MIX1|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||42.99|0
 HW-CC2023-OR01-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
@@ -2323,7 +2180,6 @@ HW-CASE-5785-97HABP|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97HABS|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-TEAMTRAN-56|Team Transport|Hot Wheels|Nissan|1:64||1|0|0|||36.99|0
 HW-FF2023-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|0
-HW-BOULEVARD2023-85|Boulevard|Hot Wheels|Nissan|1:64||1|0|0|||12.99|0
 HW-CASE-5785-97FLLZ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97FLNY|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CC2023-MC04-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
@@ -2334,16 +2190,7 @@ HW-FORZA-2023-03|Forza|Hot Wheels|Jaguar|1:64||1|0|0|||4.99|0
 HW-FORZA-2023-02|Forza|Hot Wheels|BMW|1:64||1|0|0|||4.99|0
 HW-FORZA-2023-01|Forza|Hot Wheels|Porsche|1:64||1|0|0|||6.99|0
 HW-FORZA-2023-SET|Forza|Hot Wheels|Other|1:64||1|1|0|||24.99|0
-HW-FAST2023-MIX2-05|Fast & Furious|Hot Wheels|Porsche|1:64||1|0|0|||12.99|0
-HW-FAST2023-MIX2-03|Fast & Furious|Hot Wheels|Mitsubishi|1:64||1|0|0|||24.99|0
-HW-FAST2023-MIX2-02|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||24.99|0
-HW-FAST2023-MIX2-09|Fast & Furious|Hot Wheels|Jaguar|1:64||1|0|0|||9.99|0
-HW-FAST2023-MIX2-08|Fast & Furious|Hot Wheels|Lamborghini|1:64||1|0|0|||9.99|0
-HW-FAST2023-MIX2-07|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||4.99|0
 HW-FAST2023-MIX2-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||64.99|0
-HW-FAST2023-MIX2-10|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|0
-HW-FAST2023-MIX2-06|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||8.99|0
-HW-FAST2023-MIX2-04|Fast & Furious|Hot Wheels|Buick|1:64||1|0|0|||3.49|0
 HW-FAST2023-MIX2-01|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||12.99|0
 HW-CASE-5785-97FQ2B|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
 HW-CASE-5785-97FQ1A|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|0
@@ -2370,22 +2217,10 @@ HW-RE-2023-03-04|Retro Entertainment|Hot Wheels|Other|1:64||1|0|0|||9.99|0
 HW-RE-2023-03-03|Retro Entertainment|Hot Wheels|Other|1:64||1|0|0|||5.99|0
 HW-RE-2023-03-02|Retro Entertainment|Hot Wheels|Audi|1:64||1|0|0|||13.99|0
 HW-RE-2023-03-01|Retro Entertainment|Hot Wheels|Chevrolet|1:64||1|0|0|||19.99|0
-HW-FAST2023-MIX3-10|Fast & Furious|Hot Wheels|Datsun|1:64||1|0|0|||5.99|0
-HW-FAST2023-MIX3-09|Fast & Furious|Hot Wheels|Acura|1:64||1|0|0|||4.99|0
-HW-FAST2023-MIX3-08|Fast & Furious|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||4.99|0
-HW-FAST2023-MIX3-07|Fast & Furious|Hot Wheels|Bugatti|1:64||1|0|0|||4.99|0
-HW-FAST2023-MIX3-06|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||4.99|0
-HW-FAST2023-MIX3-05|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||5.99|0
-HW-FAST2023-MIX3-04|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||3.49|0
-HW-FAST2023-MIX3-03|Fast & Furious|Hot Wheels|Mazda|1:64||1|0|0|||6.99|0
-HW-FAST2023-MIX3-02|Fast & Furious|Hot Wheels|Honda|1:64||1|0|0|||4.99|0
-HW-FAST2023-MIX3-01|Fast & Furious|Hot Wheels|Dodge|1:64||1|0|0|||4.99|0
 HW-FAST2023-MIX3-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||48.99|0
 HW-RE-2023-03-SET|Retro Entertainment|Hot Wheels|Other|1:64||1|1|0|||42.99|0
 HW-CC2023-RD02-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
 HW-FF2023-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||44.99|0
-HW-POP2023-VINTAGE-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|0
-HW-POP2023-VINTAGE-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||5.99|0
 HW-CC2023-CW01-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|0
 HWR97|Elite 64|Hot Wheels|Toyota|1:64||1|0|0|||11.0|0
 JJH56|Mainline|Hot Wheels|Other|1:64|Ferrari|1|0|0|||11.0|0
