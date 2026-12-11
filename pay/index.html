@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Checkout | MYMINI164</title>
+<!--
+  READY COPY FOR THE PADDLE SANDBOX, 11 Dec 2026. LOCAL ONLY, NOT DEPLOYED.
+  Source: ../../pay/index.html (draft). This is Paddle's "default payment link" page:
+  create-checkout-session returns https://mymini164.com/pay?_ptxn=txn_... and THIS page opens the
+  Paddle checkout for that transaction, then sends the browser back to the app:
+    paid          -> https://mymini164.com/?billing=success   (Paddle redirects, settings.successUrl)
+    closed unpaid -> this page says "Payment cancelled. Nothing was charged." with a link back,
+                     then sends the browser to https://mymini164.com/?billing=cancelled after 3 s
+                     (the app then shows its own "Checkout was cancelled" note).
+  THE ENVIRONMENT IS FIXED TO SANDBOX in this copy. There is no environment placeholder.
+  ONE placeholder to fill in later (a client-side token is public by design; never put an API
+  key, webhook secret or notification secret here):
+    test_f50ee5f17881fb0fdf6b14d7472   a Paddle SANDBOX client-side token (starts test_)
+  While the placeholder is in, or if the value is not a test_ token (for example a live_ one),
+  the page refuses to open a checkout (fails closed).
+  The domain must be approved in Paddle and set as the default payment link (sandbox account).
+  The site is on GitHub Pages: this file must be served at /pay (file pay/index.html).
+-->
+<style>
+  body{font:16px/1.5 system-ui,sans-serif;margin:0;display:grid;place-items:center;min-height:100vh;background:#111;color:#eee}
+  main{max-width:28rem;padding:2rem;text-align:center}
+  a{color:#9cf}
+</style>
+</head>
+<body>
+<main>
+  <h1>Checkout</h1>
+  <p id="msg">Opening checkout…</p>
+  <p><a id="back" href="https://mymini164.com/">Back to MYMINI164</a></p>
+</main>
+<script>
+(function () {
+  var CFG = { token: 'test_f50ee5f17881fb0fdf6b14d7472' };
+  var ENV = 'sandbox';                       // fixed: this copy never talks to live Paddle
+  var HOME = 'https://mymini164.com/';
+  var CANCELLED = HOME + '?billing=cancelled';
+  var CANCEL_TEXT = 'Payment cancelled. Nothing was charged.';
+  var msg = document.getElementById('msg');
+  var back = document.getElementById('back');
+  function say(t) { if (msg) msg.textContent = t; }
+
+  // The buyer closed the checkout without paying (or came back with ?billing=cancelled):
+  // say so plainly, offer the link, and return to the app where it shows its own note.
+  function cancelled(redirect) {
+    say(CANCEL_TEXT);
+    if (back) back.href = CANCELLED;
+    if (redirect) setTimeout(function () { location.replace(CANCELLED); }, 3000);
+  }
+
+  var params = new URLSearchParams(location.search);
+
+  // 0. a return with ?billing=cancelled only shows the message; it never opens a checkout
+  if (params.get('billing') === 'cancelled') { cancelled(false); return; }
+
+  // 1. fail closed: nothing opens until the token is a real sandbox client token
+  //    (the placeholder, a live_ token, or anything else fails this test)
+  var tokenOk = /^test_[A-Za-z0-9]{16,64}$/.test(CFG.token);
+  if (!tokenOk) { say('Payments are not open yet.'); return; }
+
+  // 2. the transaction comes from the address, and only in Paddle's id format
+  var txn = params.get('_ptxn');
+  if (!txn || !/^txn_[a-z0-9]{26}$/.test(txn)) { say('This checkout link is not valid. Please start again from the app.'); return; }
+
+  // 3. load Paddle.js from Paddle, then open the checkout for that transaction
+  var s = document.createElement('script');
+  s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+  s.onerror = function () { say('Checkout could not load. Please try again in a moment.'); };
+  s.onload = function () {
+    var completed = false;
+    Paddle.Environment.set(ENV);             // must come before Initialize
+    Paddle.Initialize({
+      token: CFG.token,
+      eventCallback: function (ev) {
+        if (!ev) return;
+        if (ev.name === 'checkout.completed') { completed = true; say('Payment received. Taking you back to MYMINI164…'); }
+        if (ev.name === 'checkout.closed' && !completed) cancelled(true);
+      }
+    });
+    Paddle.Checkout.open({
+      transactionId: txn,
+      settings: { displayMode: 'overlay', successUrl: HOME + '?billing=success', allowLogout: false }
+    });
+    say('Complete your payment in the checkout window.');
+  };
+  document.head.appendChild(s);
+})();
+</script>
+</body>
+</html>
