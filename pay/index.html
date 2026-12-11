@@ -1,21 +1,24 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Checkout | MYMINI164</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#08080a">
+<title>Checkout · MYMINI164</title>
 <!--
-  PADDLE LIVE CHECKOUT PAGE, 11 Dec 2026.
-  This is Paddle's "default payment link" page (live default payment link: https://mymini164.com/pay):
+  PADDLE LIVE CHECKOUT PAGE.
+  This is Paddle's default payment link (https://mymini164.com/pay):
   create-checkout-session returns https://mymini164.com/pay?_ptxn=txn_... and THIS page opens the
-  Paddle checkout for that transaction, then sends the browser back to the app:
+  Paddle checkout for that transaction inline, then sends the browser back to the app:
     paid          -> https://mymini164.com/?billing=success   (Paddle redirects, settings.successUrl)
     closed unpaid -> this page says "Payment cancelled. Nothing was charged." with a link back,
                      then sends the browser to https://mymini164.com/?billing=cancelled after 3 s
                      (the app then shows its own "Checkout was cancelled" note).
-  THE ENVIRONMENT IS LIVE (production): Paddle.js uses production when Paddle.Environment.set is
-  not called, so this page never calls it.
+  THE ENVIRONMENT IS LIVE (production). Paddle.js uses production unless an environment is set,
+  and this page does not set one.
   The token below is the LIVE client-side token (live_ + 27 letters or digits). A client-side
   token is public by design; never put an API key, webhook secret or notification secret here.
   If the value is not a live_ token (for example a token from the other Paddle environment),
@@ -23,72 +26,460 @@
   Price IDs are not in this page: the transaction is made server side by
   create-checkout-session, which must use the LIVE price IDs (paywall_plans.paddle_price_id).
   The site is on GitHub Pages: this file must be served at /pay (file pay/index.html).
+  Checkout is inline: settings.displayMode inline, frameTarget class m164-checkout.
+  Theme follows localStorage mgt-theme (light|dark), the same key index.html uses; otherwise dark.
 -->
+<link rel="icon" type="image/svg+xml" href="../p/mini164-favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../p/mini164-favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../p/mini164-icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script>
+(function () {
+  var theme = "dark", skin = "";
+  try {
+    var t = localStorage.getItem("mgt-theme");
+    if (t === "light" || t === "dark") theme = t;
+    var s = localStorage.getItem("mgt-skin") || "";
+    if (/^(amethyst|nocturne|cobalt|graphite|signal)$/.test(s)) skin = s;
+  } catch (e) {}
+  var root = document.documentElement;
+  root.setAttribute("data-theme", theme);
+  if (skin) root.setAttribute("data-skin", skin);
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", theme === "light" ? "#f6f6f8" : "#08080a");
+})();
+</script>
 <style>
-  body{font:16px/1.5 system-ui,sans-serif;margin:0;display:grid;place-items:center;min-height:100vh;background:#111;color:#eee}
-  main{max-width:28rem;padding:2rem;text-align:center}
-  a{color:#9cf}
+:root{
+  --bg:#08080a; --bg2:#0f0f13; --card:#141418; --card2:#1c1c22;
+  --line:#26262e; --line2:#35353f;
+  --tx:#f6f6f8; --tx2:#a4a4af; --tx3:#858591;
+  --acc:#ff3b30; --acc2:#ff7a72; --own:#1fd98a; --order:#ffa62e; --buy:#4d9bff;
+  --gold:#ffcc17; --danger:#ff4d4d; --onacc:#fff;
+  --display:Outfit,Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#f6f6f8; --bg2:#ffffff; --card:#ffffff; --card2:#f0f0f3;
+  --line:#e2e2e7; --line2:#cacad2;
+  --tx:#101012; --tx2:#55555f; --tx3:#6a6a74;
+  --acc:#c8102e; --acc2:#9c0a23; --own:#00875a; --order:#a35c00; --buy:#1558d6;
+  --gold:#8f6d00; --danger:#c31c1c; --onacc:#fff;
+  color-scheme:light;
+}
+:root[data-skin="amethyst"]{
+  --bg:#08060f; --bg2:#0f0b1c; --card:#150f26; --card2:#1e1634;
+  --line:#2e2149; --line2:#453363;
+  --tx:#f3edff; --tx2:#b3a4da; --tx3:#8b7eaf;
+  --acc:#b14dff; --acc2:#cd85ff; --own:#9bf03a; --order:#ffab1a; --buy:#5ad1ff;
+  --gold:#ffd029; --danger:#ff4d6d; --onacc:#fff;
+}
+:root[data-skin="amethyst"][data-theme="light"]{
+  --bg:#f8f4ff; --bg2:#ffffff; --card:#ffffff; --card2:#f1e9fd;
+  --line:#e4d9f7; --line2:#c9b6ec;
+  --tx:#140b1f; --tx2:#554372; --tx3:#706194;
+  --acc:#7b1fe0; --acc2:#5f10b8; --own:#3f7a00; --order:#9c4a00; --buy:#0069a8;
+  --gold:#8a6a00; --danger:#b3123c; --onacc:#fff;
+}
+:root[data-skin="nocturne"]{
+  --bg:#060708; --bg2:#0d0f13; --card:#12151a; --card2:#191d24;
+  --line:#252b35; --line2:#37404d;
+  --tx:#eef1f6; --tx2:#a0a9b8; --tx3:#7f8796;
+  --acc:#ffc61a; --acc2:#ffdc6b; --own:#2fd98a; --order:#ff9416; --buy:#6fb2ff;
+  --gold:#ffc61a; --danger:#ff5252; --onacc:#120f02;
+}
+:root[data-skin="nocturne"][data-theme="light"]{
+  --bg:#f3f4f7; --bg2:#ffffff; --card:#ffffff; --card2:#ebeef3;
+  --line:#dde1e8; --line2:#c4cad4;
+  --tx:#0e1016; --tx2:#4c5565; --tx3:#626b7a;
+  --acc:#7a5c00; --acc2:#5c4500; --own:#00734a; --order:#8a4b00; --buy:#1d549b;
+  --gold:#7a5c00; --danger:#b31313; --onacc:#fff;
+}
+:root[data-skin="cobalt"]{
+  --bg:#03081a; --bg2:#06102b; --card:#0a1739; --card2:#10224c;
+  --line:#1b2f60; --line2:#28448a;
+  --tx:#ecf2ff; --tx2:#9db4e0; --tx3:#788eb6;
+  --acc:#1f7dff; --acc2:#5ea3ff; --own:#12d977; --order:#ffc800; --buy:#ff6a5a;
+  --gold:#ffc800; --danger:#ff4a63; --onacc:#fff;
+}
+:root[data-skin="cobalt"][data-theme="light"]{
+  --bg:#f0f5ff; --bg2:#ffffff; --card:#ffffff; --card2:#e5eeff;
+  --line:#d3e1fa; --line2:#b0c8f2;
+  --tx:#061024; --tx2:#42567a; --tx3:#596b8d;
+  --acc:#0b57c9; --acc2:#08409c; --own:#00794a; --order:#9a6b00; --buy:#c92c1e;
+  --gold:#9a6b00; --danger:#b3123c;
+}
+:root[data-skin="graphite"]{
+  --bg:#08090b; --bg2:#101214; --card:#15171a; --card2:#1c1f23;
+  --line:#272a2f; --line2:#383d44;
+  --tx:#f0f2f4; --tx2:#a2a9b1; --tx3:#828990;
+  --acc:#e4e9ee; --acc2:#ffffff; --own:#2fcf94; --order:#e8b23c; --buy:#87b3d6;
+  --gold:#d6ab29; --danger:#f05a5a; --onacc:#15171a;
+}
+:root[data-skin="graphite"][data-theme="light"]{
+  --bg:#f4f5f7; --bg2:#ffffff; --card:#ffffff; --card2:#edeff2;
+  --line:#e0e3e7; --line2:#c7ccd2;
+  --tx:#111318; --tx2:#525a63; --tx3:#636b74;
+  --acc:#22262a; --acc2:#0d0f12; --own:#00794f; --order:#8a5f00; --buy:#33608a;
+  --gold:#7a5c00; --danger:#b31313; --onacc:#fff;
+}
+:root[data-skin="signal"]{
+  --bg:#06080c; --bg2:#0e1319; --card:#121820; --card2:#1a2029;
+  --line:#28313d; --line2:#3a4756;
+  --tx:#f2f5f8; --tx2:#a5b0bd; --tx3:#808b97;
+  --acc:#2e9bd6; --acc2:#6cc3ef; --own:#00c78f; --order:#f0a500; --buy:#8fd3f4;
+  --gold:#f5e04a; --danger:#e06000; --onacc:#04121a;
+}
+:root[data-skin="signal"][data-theme="light"]{
+  --bg:#f4f6f8; --bg2:#ffffff; --card:#ffffff; --card2:#eceff3;
+  --line:#dde2e8; --line2:#c3cad3;
+  --tx:#0d1115; --tx2:#4c5764; --tx3:#626c77;
+  --acc:#0072b2; --acc2:#005a8d; --own:#00795c; --order:#8a5f00; --buy:#005f8a;
+  --gold:#7a6a00; --danger:#a34400; --onacc:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{background:var(--bg)}
+body{
+  min-height:100vh;display:flex;flex-direction:column;
+  background-color:var(--bg);color:var(--tx);
+  font:400 15.5px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(120% 90% at 18% 0%,color-mix(in srgb,var(--acc) 20%,transparent) 0%,transparent 62%),
+    radial-gradient(90% 72% at 92% 6%,color-mix(in srgb,var(--buy) 14%,transparent) 0%,transparent 60%);
+  background-repeat:no-repeat;
+  background-size:100% min(46vh,420px),100% min(46vh,420px);
+}
+:root[data-theme="light"] body{
+  background-image:
+    radial-gradient(120% 90% at 18% 0%,color-mix(in srgb,var(--acc) 9%,transparent) 0%,transparent 62%),
+    radial-gradient(90% 72% at 92% 6%,color-mix(in srgb,var(--buy) 7%,transparent) 0%,transparent 60%);
+}
+:where(a,button):focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:8px}
+::selection{background:color-mix(in srgb,var(--acc) 35%,transparent)}
+a{color:var(--acc)}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.m164logo{display:inline-flex;align-items:center;line-height:0;height:26px}
+.m164logo svg{display:block;height:100%;width:auto}
+.m164logo .m164-ink{display:none}
+.m164logo .m164-white{display:block}
+:root[data-theme="light"] .m164logo .m164-ink{display:block}
+:root[data-theme="light"] .m164logo .m164-white{display:none}
+header{
+  position:sticky;top:0;z-index:5;
+  background:color-mix(in srgb,var(--bg2) 78%,transparent);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+}
+.bar,.foot,.pay{max-width:1040px;margin:0 auto;padding-left:20px;padding-right:20px}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.brand{display:inline-flex;color:inherit;text-decoration:none}
+.account{
+  color:var(--tx2);text-decoration:none;font:600 13px/1 Inter,system-ui,sans-serif;
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;
+}
+.account:hover{color:var(--tx);border-color:var(--acc)}
+main{flex:1}
+.pay{
+  display:grid;grid-template-columns:minmax(260px,380px) minmax(312px,1fr);
+  gap:28px;align-items:start;padding-top:32px;padding-bottom:48px;
+}
+body:not(.pay-open) .pay{grid-template-columns:minmax(0,640px);justify-content:center}
+body:not(.pay-open) .framecol{display:none}
+.summary h1{
+  font-family:var(--display);font-weight:800;font-size:34px;letter-spacing:-.035em;
+  line-height:1.05;margin:0 0 10px;
+}
+.eyebrow{
+  margin:0 0 8px;font:700 10.5px/1.5 "JetBrains Mono",ui-monospace,monospace;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);
+}
+.lead{margin:0 0 18px;color:var(--tx2);font-size:16px}
+.prices{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.price{
+  flex:1 1 140px;margin:0;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:14px 16px;
+}
+.price b{
+  display:block;font-family:var(--display);font-weight:800;font-size:26px;
+  letter-spacing:-.03em;color:var(--tx);
+}
+.price span{color:var(--tx3);font-size:13px}
+.points{margin:0 0 14px;padding:0;list-style:none;color:var(--tx2)}
+.points li{position:relative;padding:4px 0 4px 18px}
+.points li::before{
+  content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;
+  background:var(--acc);
+}
+.planlinks{margin:0 0 18px;color:var(--tx3);font-size:14px}
+.planlinks a{font-weight:600;text-underline-offset:2px}
+.bill{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:14px 16px 12px;margin:0 0 16px;
+}
+.bill h2{
+  margin:0 0 10px;font-family:var(--display);font-size:15px;font-weight:700;letter-spacing:-.01em;
+}
+.lines{list-style:none;margin:0;padding:0}
+.line{display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}
+.line:first-child{border-top:0;padding-top:0}
+.linename{font-weight:650;color:var(--tx)}
+.linemeta{flex:1 1 100%;color:var(--tx3);font-size:12.5px}
+.lineamt{font-variant-numeric:tabular-nums;color:var(--tx)}
+.totals{margin:8px 0 0}
+.trow{display:flex;justify-content:space-between;gap:12px;padding:4px 0;color:var(--tx2);font-size:14px}
+.trow dt,.trow dd{margin:0}
+.trow dd{font-variant-numeric:tabular-nums}
+.trow.due{margin-top:6px;padding-top:8px;border-top:1px solid var(--line);color:var(--tx);font-weight:750}
+.trow.due dd{font-family:var(--display);font-size:18px;letter-spacing:-.02em}
+.recur{margin:8px 0 0;color:var(--tx3);font-size:13px}
+.status{margin:0 0 8px;color:var(--tx);font-weight:600}
+.backline{margin:0}
+.backline a{font-weight:650;text-underline-offset:2px}
+.framecard{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  min-height:450px;overflow:hidden;
+  box-shadow:0 1px 0 rgba(255,255,255,.04),0 18px 40px -24px rgba(0,0,0,.7);
+}
+.m164-checkout{min-height:450px;width:100%}
+footer{margin-top:auto;border-top:1px solid var(--line);padding:18px 0 28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;color:var(--tx3)}
+.foot a{color:var(--tx2);text-decoration:none}
+.foot a:hover{color:var(--tx);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:880px){
+  .pay{grid-template-columns:1fr;padding-top:22px}
+  .summary h1{font-size:28px}
+}
+@media(max-width:480px){
+  .bar,.foot,.pay{padding-left:16px;padding-right:16px}
+  .framecol{margin-left:-16px;margin-right:-16px}
+  .framecard{border-radius:0;border-left:0;border-right:0}
+  .m164logo{height:22px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-  <h1>Checkout</h1>
-  <p id="msg">Opening checkout…</p>
-  <p><a id="back" href="https://mymini164.com/">Back to MYMINI164</a></p>
+<svg class="m164-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="m164-word-ink" viewBox="0 0 1163.7 281.1"><g transform="translate(0,11.14)">
+    <g fill="#2D2D2D" fill-rule="evenodd">
+      <path d="M 498.33,85.27 Q 490.35,84.48 490.35,74.10 L 490.35,69.31 Q 491.14,58.93 506.31,55.74 L 581.35,43.77 C 602.10,37.38 616.47,21.41 646.80,15.03 Q 670.75,10.24 691.50,13.43 C 723.43,15.03 760.15,29.40 785.70,38.98 L 796.87,35.78 L 799.27,45.36 L 800.07,75.69 Q 800.07,85.27 788.89,85.27 L 768.93,85.27 A 31.13,31.13 0 0 0 706.67,85.27 L 586.93,85.27 A 31.13,31.13 0 0 0 524.67,85.27 L 498.33,85.27 Z M 616.47,42.17 C 629.24,32.59 638.82,23.81 657.98,21.41 L 676.34,20.62 L 674.74,42.17 Z M 685.92,42.17 L 687.51,20.62 L 693.10,20.62 C 715.45,22.21 737.80,31.79 755.36,42.17 Z"/>
+      <path d="M 529.46,85.27 A 26.34,26.34 0 1 0 582.14,85.27 A 26.34,26.34 0 1 0 529.46,85.27 Z M 542.23,85.27 A 13.57,13.57 0 1 0 569.37,85.27 A 13.57,13.57 0 1 0 542.23,85.27 Z M 551.01,85.27 A 4.79,4.79 0 1 0 560.59,85.27 A 4.79,4.79 0 1 0 551.01,85.27 Z M 711.46,85.27 A 26.34,26.34 0 1 0 764.14,85.27 A 26.34,26.34 0 1 0 711.46,85.27 Z M 724.23,85.27 A 13.57,13.57 0 1 0 751.37,85.27 A 13.57,13.57 0 1 0 724.23,85.27 Z M 733.01,85.27 A 4.79,4.79 0 1 0 742.59,85.27 A 4.79,4.79 0 1 0 733.01,85.27 Z"/>
+    </g>
+    <path fill="#2D2D2D" d="M127.152 235.176V174.476Q127.152 145.976 110.75200000000001 145.976Q102.25200000000001 145.976 96.90200000000002 154.676Q91.552 163.37599999999998 91.552 177.176V235.176H63.452V151.176Q63.452 142.476 63.202 136.926Q62.952 131.37599999999998 62.652 126.97599999999998H89.452Q89.75200000000001 128.87599999999998 90.25200000000001 137.12599999999998Q90.75200000000001 145.37599999999998 90.75200000000001 148.476H91.152Q96.352 136.07599999999996 104.102 130.47599999999997Q111.852 124.87599999999998 122.652 124.87599999999998Q147.452 124.87599999999998 152.752 148.476H153.352Q158.852 135.87599999999998 166.55200000000002 130.37599999999998Q174.252 124.87599999999998 186.152 124.87599999999998Q201.952 124.87599999999998 210.252 135.62599999999998Q218.55200000000002 146.37599999999998 218.55200000000002 166.476V235.176H190.652V174.476Q190.652 145.976 174.252 145.976Q166.05200000000002 145.976 160.80200000000002 153.926Q155.55200000000002 161.87599999999998 155.05200000000002 175.87599999999998V235.176ZM259.552 277.676Q249.452 277.676 241.852 276.376V256.376Q247.15200000000002 257.176 251.55200000000002 257.176Q257.552 257.176 261.502 255.27599999999998Q265.452 253.37599999999998 268.602 248.976Q271.752 244.576 275.65200000000004 234.076L232.852 126.97599999999998H262.552L279.552 177.676Q283.552 188.576 289.65200000000004 211.076L292.15200000000004 201.576L298.65200000000004 178.076L314.65200000000004 126.97599999999998H344.052L301.252 240.87599999999998Q292.65200000000004 261.676 283.40200000000004 269.676Q274.15200000000004 277.676 259.552 277.676ZM423.152 235.176V174.476Q423.152 145.976 406.752 145.976Q398.252 145.976 392.90200000000004 154.676Q387.552 163.37599999999998 387.552 177.176V235.176H359.452V151.176Q359.452 142.476 359.202 136.926Q358.952 131.37599999999998 358.652 126.97599999999998H385.452Q385.752 128.87599999999998 386.252 137.12599999999998Q386.752 145.37599999999998 386.752 148.476H387.152Q392.352 136.07599999999996 400.102 130.47599999999997Q407.852 124.87599999999998 418.652 124.87599999999998Q443.452 124.87599999999998 448.752 148.476H449.352Q454.852 135.87599999999998 462.552 130.37599999999998Q470.252 124.87599999999998 482.152 124.87599999999998Q497.952 124.87599999999998 506.252 135.62599999999998Q514.552 146.37599999999998 514.552 166.476V235.176H486.652V174.476Q486.652 145.976 470.252 145.976Q462.052 145.976 456.802 153.926Q451.552 161.87599999999998 451.052 175.87599999999998V235.176ZM541.7520000000001 235.176V126.97599999999998H569.8520000000001V235.176ZM668.552 235.176V174.476Q668.552 145.976 649.2520000000001 145.976Q639.052 145.976 632.802 154.726Q626.552 163.476 626.552 177.176V235.176H598.452V151.176Q598.452 142.476 598.202 136.926Q597.952 131.37599999999998 597.652 126.97599999999998H624.452Q624.7520000000001 128.87599999999998 625.2520000000001 137.12599999999998Q625.7520000000001 145.37599999999998 625.7520000000001 148.476H626.152Q631.8520000000001 136.07599999999996 640.452 130.47599999999997Q649.052 124.87599999999998 660.952 124.87599999999998Q678.152 124.87599999999998 687.3520000000001 135.47599999999997Q696.552 146.07599999999996 696.552 166.476V235.176ZM723.7520000000001 235.176V126.97599999999998H751.8520000000001V235.176Z"/>
+    <path fill="#D42A2A" d="M810.305157894737 235.176V214.27599999999998H845.205157894737V118.17599999999999L811.405157894737 139.27599999999998V117.17599999999999L846.705157894737 94.27599999999998H873.305157894737V214.27599999999998H905.6051578947371V235.176ZM1017.805157894737 189.076Q1017.805157894737 211.576 1005.205157894737 224.37599999999998Q992.605157894737 237.176 970.405157894737 237.176Q945.5051578947371 237.176 932.155157894737 219.726Q918.805157894737 202.27599999999998 918.805157894737 167.976Q918.805157894737 130.27599999999998 932.355157894737 111.22599999999998Q945.905157894737 92.17599999999999 971.105157894737 92.17599999999999Q989.0051578947371 92.17599999999999 999.355157894737 100.076Q1009.705157894737 107.97599999999998 1014.0051578947371 124.57599999999998L987.5051578947371 128.27599999999998Q983.705157894737 114.37599999999998 970.5051578947371 114.37599999999998Q959.205157894737 114.37599999999998 952.7551578947371 125.67599999999999Q946.305157894737 136.976 946.305157894737 159.976Q950.805157894737 152.476 958.805157894737 148.476Q966.805157894737 144.476 976.905157894737 144.476Q995.805157894737 144.476 1006.805157894737 156.476Q1017.805157894737 168.476 1017.805157894737 189.076ZM989.605157894737 189.87599999999998Q989.605157894737 177.87599999999998 984.055157894737 171.52599999999998Q978.5051578947371 165.176 968.805157894737 165.176Q959.5051578947371 165.176 953.905157894737 171.12599999999998Q948.305157894737 177.076 948.305157894737 186.87599999999998Q948.305157894737 199.176 954.155157894737 207.226Q960.0051578947371 215.27599999999998 969.5051578947371 215.27599999999998Q979.0051578947371 215.27599999999998 984.305157894737 208.52599999999998Q989.605157894737 201.77599999999998 989.605157894737 189.87599999999998ZM1119.205157894737 206.476V235.176H1092.4051578947372V206.476H1028.305157894737V185.37599999999998L1087.805157894737 94.27599999999998H1119.205157894737V185.576H1138.005157894737V206.476ZM1092.4051578947372 139.476Q1092.4051578947372 134.07599999999996 1092.7551578947373 127.77599999999998Q1093.1051578947372 121.47599999999998 1093.305157894737 119.67599999999999Q1090.705157894737 125.27599999999998 1083.9051578947372 135.87599999999998L1051.205157894737 185.576H1092.4051578947372Z"/>
+  </g></symbol><symbol id="m164-word-white" viewBox="0 0 1163.7 281.1"><g transform="translate(0,11.14)">
+    <g fill="#FFFFFF" fill-rule="evenodd">
+      <path d="M 498.33,85.27 Q 490.35,84.48 490.35,74.10 L 490.35,69.31 Q 491.14,58.93 506.31,55.74 L 581.35,43.77 C 602.10,37.38 616.47,21.41 646.80,15.03 Q 670.75,10.24 691.50,13.43 C 723.43,15.03 760.15,29.40 785.70,38.98 L 796.87,35.78 L 799.27,45.36 L 800.07,75.69 Q 800.07,85.27 788.89,85.27 L 768.93,85.27 A 31.13,31.13 0 0 0 706.67,85.27 L 586.93,85.27 A 31.13,31.13 0 0 0 524.67,85.27 L 498.33,85.27 Z M 616.47,42.17 C 629.24,32.59 638.82,23.81 657.98,21.41 L 676.34,20.62 L 674.74,42.17 Z M 685.92,42.17 L 687.51,20.62 L 693.10,20.62 C 715.45,22.21 737.80,31.79 755.36,42.17 Z"/>
+      <path d="M 529.46,85.27 A 26.34,26.34 0 1 0 582.14,85.27 A 26.34,26.34 0 1 0 529.46,85.27 Z M 542.23,85.27 A 13.57,13.57 0 1 0 569.37,85.27 A 13.57,13.57 0 1 0 542.23,85.27 Z M 551.01,85.27 A 4.79,4.79 0 1 0 560.59,85.27 A 4.79,4.79 0 1 0 551.01,85.27 Z M 711.46,85.27 A 26.34,26.34 0 1 0 764.14,85.27 A 26.34,26.34 0 1 0 711.46,85.27 Z M 724.23,85.27 A 13.57,13.57 0 1 0 751.37,85.27 A 13.57,13.57 0 1 0 724.23,85.27 Z M 733.01,85.27 A 4.79,4.79 0 1 0 742.59,85.27 A 4.79,4.79 0 1 0 733.01,85.27 Z"/>
+    </g>
+    <path fill="#FFFFFF" d="M127.152 235.176V174.476Q127.152 145.976 110.75200000000001 145.976Q102.25200000000001 145.976 96.90200000000002 154.676Q91.552 163.37599999999998 91.552 177.176V235.176H63.452V151.176Q63.452 142.476 63.202 136.926Q62.952 131.37599999999998 62.652 126.97599999999998H89.452Q89.75200000000001 128.87599999999998 90.25200000000001 137.12599999999998Q90.75200000000001 145.37599999999998 90.75200000000001 148.476H91.152Q96.352 136.07599999999996 104.102 130.47599999999997Q111.852 124.87599999999998 122.652 124.87599999999998Q147.452 124.87599999999998 152.752 148.476H153.352Q158.852 135.87599999999998 166.55200000000002 130.37599999999998Q174.252 124.87599999999998 186.152 124.87599999999998Q201.952 124.87599999999998 210.252 135.62599999999998Q218.55200000000002 146.37599999999998 218.55200000000002 166.476V235.176H190.652V174.476Q190.652 145.976 174.252 145.976Q166.05200000000002 145.976 160.80200000000002 153.926Q155.55200000000002 161.87599999999998 155.05200000000002 175.87599999999998V235.176ZM259.552 277.676Q249.452 277.676 241.852 276.376V256.376Q247.15200000000002 257.176 251.55200000000002 257.176Q257.552 257.176 261.502 255.27599999999998Q265.452 253.37599999999998 268.602 248.976Q271.752 244.576 275.65200000000004 234.076L232.852 126.97599999999998H262.552L279.552 177.676Q283.552 188.576 289.65200000000004 211.076L292.15200000000004 201.576L298.65200000000004 178.076L314.65200000000004 126.97599999999998H344.052L301.252 240.87599999999998Q292.65200000000004 261.676 283.40200000000004 269.676Q274.15200000000004 277.676 259.552 277.676ZM423.152 235.176V174.476Q423.152 145.976 406.752 145.976Q398.252 145.976 392.90200000000004 154.676Q387.552 163.37599999999998 387.552 177.176V235.176H359.452V151.176Q359.452 142.476 359.202 136.926Q358.952 131.37599999999998 358.652 126.97599999999998H385.452Q385.752 128.87599999999998 386.252 137.12599999999998Q386.752 145.37599999999998 386.752 148.476H387.152Q392.352 136.07599999999996 400.102 130.47599999999997Q407.852 124.87599999999998 418.652 124.87599999999998Q443.452 124.87599999999998 448.752 148.476H449.352Q454.852 135.87599999999998 462.552 130.37599999999998Q470.252 124.87599999999998 482.152 124.87599999999998Q497.952 124.87599999999998 506.252 135.62599999999998Q514.552 146.37599999999998 514.552 166.476V235.176H486.652V174.476Q486.652 145.976 470.252 145.976Q462.052 145.976 456.802 153.926Q451.552 161.87599999999998 451.052 175.87599999999998V235.176ZM541.7520000000001 235.176V126.97599999999998H569.8520000000001V235.176ZM668.552 235.176V174.476Q668.552 145.976 649.2520000000001 145.976Q639.052 145.976 632.802 154.726Q626.552 163.476 626.552 177.176V235.176H598.452V151.176Q598.452 142.476 598.202 136.926Q597.952 131.37599999999998 597.652 126.97599999999998H624.452Q624.7520000000001 128.87599999999998 625.2520000000001 137.12599999999998Q625.7520000000001 145.37599999999998 625.7520000000001 148.476H626.152Q631.8520000000001 136.07599999999996 640.452 130.47599999999997Q649.052 124.87599999999998 660.952 124.87599999999998Q678.152 124.87599999999998 687.3520000000001 135.47599999999997Q696.552 146.07599999999996 696.552 166.476V235.176ZM723.7520000000001 235.176V126.97599999999998H751.8520000000001V235.176Z"/>
+    <path fill="#D42A2A" d="M810.305157894737 235.176V214.27599999999998H845.205157894737V118.17599999999999L811.405157894737 139.27599999999998V117.17599999999999L846.705157894737 94.27599999999998H873.305157894737V214.27599999999998H905.6051578947371V235.176ZM1017.805157894737 189.076Q1017.805157894737 211.576 1005.205157894737 224.37599999999998Q992.605157894737 237.176 970.405157894737 237.176Q945.5051578947371 237.176 932.155157894737 219.726Q918.805157894737 202.27599999999998 918.805157894737 167.976Q918.805157894737 130.27599999999998 932.355157894737 111.22599999999998Q945.905157894737 92.17599999999999 971.105157894737 92.17599999999999Q989.0051578947371 92.17599999999999 999.355157894737 100.076Q1009.705157894737 107.97599999999998 1014.0051578947371 124.57599999999998L987.5051578947371 128.27599999999998Q983.705157894737 114.37599999999998 970.5051578947371 114.37599999999998Q959.205157894737 114.37599999999998 952.7551578947371 125.67599999999999Q946.305157894737 136.976 946.305157894737 159.976Q950.805157894737 152.476 958.805157894737 148.476Q966.805157894737 144.476 976.905157894737 144.476Q995.805157894737 144.476 1006.805157894737 156.476Q1017.805157894737 168.476 1017.805157894737 189.076ZM989.605157894737 189.87599999999998Q989.605157894737 177.87599999999998 984.055157894737 171.52599999999998Q978.5051578947371 165.176 968.805157894737 165.176Q959.5051578947371 165.176 953.905157894737 171.12599999999998Q948.305157894737 177.076 948.305157894737 186.87599999999998Q948.305157894737 199.176 954.155157894737 207.226Q960.0051578947371 215.27599999999998 969.5051578947371 215.27599999999998Q979.0051578947371 215.27599999999998 984.305157894737 208.52599999999998Q989.605157894737 201.77599999999998 989.605157894737 189.87599999999998ZM1119.205157894737 206.476V235.176H1092.4051578947372V206.476H1028.305157894737V185.37599999999998L1087.805157894737 94.27599999999998H1119.205157894737V185.576H1138.005157894737V206.476ZM1092.4051578947372 139.476Q1092.4051578947372 134.07599999999996 1092.7551578947373 127.77599999999998Q1093.1051578947372 121.47599999999998 1093.305157894737 119.67599999999999Q1090.705157894737 125.27599999999998 1083.9051578947372 135.87599999999998L1051.205157894737 185.576H1092.4051578947372Z"/>
+  </g></symbol></svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="/" aria-label="myMINI164, home">
+      <span class="m164logo" aria-hidden="true"><svg class="m164-ink" viewBox="0 0 1163.7 281.1"><use href="#m164-word-ink"/></svg><svg class="m164-white" viewBox="0 0 1163.7 281.1"><use href="#m164-word-white"/></svg></span>
+    </a>
+    <a class="account" id="accountlink" href="https://mymini164.com/">Account</a>
+  </div>
+</header>
+<main class="pay">
+  <section class="summary">
+    <p class="eyebrow">Collector</p>
+    <h1>myMINI164 Collector</h1>
+    <p class="lead">Unlimited cars in your collection.</p>
+    <div class="prices">
+      <p class="price"><b>£1.99</b><span>a month, inc. VAT</span></p>
+      <p class="price"><b>£14.99</b><span>a year, inc. VAT</span></p>
+    </div>
+    <ul class="points">
+      <li>Unlimited cars. The catalogue and the community stay free.</li>
+      <li>Cancel anytime. You keep the plan until the end of the period you have paid for.</li>
+    </ul>
+    <p class="planlinks"><a href="../pricing/">Pricing</a> · <a href="../refunds/">Refunds</a></p>
+    <div id="bill" class="bill" hidden>
+      <h2>This payment</h2>
+      <ul id="bill-items" class="lines"></ul>
+      <dl id="bill-totals" class="totals"></dl>
+      <p id="bill-recur" class="recur"></p>
+    </div>
+    <p id="msg" class="status" role="status">Opening checkout…</p>
+    <p class="backline"><a id="back" href="https://mymini164.com/">Back to MYMINI164</a></p>
+    <noscript><p class="status">Checkout needs JavaScript. Open MYMINI164, then Account, and start again from Your plan.</p></noscript>
+  </section>
+  <section class="framecol" aria-label="Payment">
+    <div class="framecard">
+      <div class="m164-checkout"></div>
+    </div>
+  </section>
 </main>
+<footer>
+  <nav class="foot" aria-label="Legal">
+    <a href="../terms.html">Terms</a>
+    <a href="../privacy.html">Privacy</a>
+    <a href="../pricing/">Pricing</a>
+    <a href="../refunds/">Refunds</a>
+    <a href="mailto:support@mymini164.com">support@mymini164.com</a>
+  </nav>
+</footer>
 <script>
 (function () {
-  var CFG = { token: 'live_71661de83ebbe4d73189c14d17a' };
-  // environment: live (production). Paddle.js defaults to production, so Environment.set is not called.
-  var HOME = 'https://mymini164.com/';
-  var CANCELLED = HOME + '?billing=cancelled';
-  var CANCEL_TEXT = 'Payment cancelled. Nothing was charged.';
-  var msg = document.getElementById('msg');
-  var back = document.getElementById('back');
+  var CFG = { token: "live_71661de83ebbe4d73189c14d17a" };
+  // environment: live (production). Paddle.js defaults to production.
+  var HOME = "https://mymini164.com/";
+  var CANCELLED = HOME + "?billing=cancelled";
+  var CANCEL_TEXT = "Payment cancelled. Nothing was charged.";
+  var FRAME_STYLE = "width:100%; min-width:312px; background-color:transparent; border:none;";
+  var msg = document.getElementById("msg");
+  var back = document.getElementById("back");
   function say(t) { if (msg) msg.textContent = t; }
+  function paintThemeColor() {
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (!meta) return;
+    var bg = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+    if (bg) meta.setAttribute("content", bg);
+  }
+  paintThemeColor();
 
   // The buyer closed the checkout without paying (or came back with ?billing=cancelled):
   // say so plainly, offer the link, and return to the app where it shows its own note.
   function cancelled(redirect) {
     say(CANCEL_TEXT);
     if (back) back.href = CANCELLED;
+    var acct = document.getElementById("accountlink");
+    if (acct) acct.href = CANCELLED;
     if (redirect) setTimeout(function () { location.replace(CANCELLED); }, 3000);
+  }
+
+  function money(code, value) {
+    var n = typeof value === "number" ? value : Number(value);
+    if (!isFinite(n)) return "";
+    var c = (typeof code === "string" && /^[A-Z]{3}$/.test(code)) ? code : "GBP";
+    try { return new Intl.NumberFormat("en-GB", { style: "currency", currency: c }).format(n); }
+    catch (e) { return c + " " + n.toFixed(2); }
+  }
+  function num(value) {
+    var n = typeof value === "number" ? value : Number(value);
+    return isFinite(n) ? n : null;
+  }
+  function add(parent, tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text != null) node.textContent = text;
+    parent.appendChild(node);
+    return node;
+  }
+  function cycleWords(cycle) {
+    if (!cycle || !cycle.interval) return "";
+    var freq = cycle.frequency || 1;
+    return freq === 1 ? ("every " + cycle.interval) : ("every " + freq + " " + cycle.interval + "s");
+  }
+  // Line items and totals from checkout.loaded / checkout.updated. Amounts are major units.
+  function paintBill(data) {
+    if (!data || !data.totals) return;
+    var box = document.getElementById("bill");
+    var items = document.getElementById("bill-items");
+    var totals = document.getElementById("bill-totals");
+    var recur = document.getElementById("bill-recur");
+    if (!box || !items || !totals) return;
+    var code = data.currency_code || "GBP";
+    items.textContent = "";
+    totals.textContent = "";
+    var list = data.items || [];
+    for (var i = 0; i < list.length; i++) {
+      var it = list[i] || {};
+      var product = it.product || {};
+      var name = product.name || it.price_name || "myMINI164 Collector";
+      var li = add(items, "li", "line");
+      add(li, "span", "linename", name);
+      var meta = [];
+      if (it.price_name && it.price_name !== name) meta.push(it.price_name);
+      var every = cycleWords(it.billing_cycle);
+      if (every) meta.push("Billed " + every);
+      if (meta.length) add(li, "span", "linemeta", meta.join(" · "));
+      var itemTotal = it.totals && (it.totals.total != null ? it.totals.total : it.totals.balance);
+      var amount = money(code, itemTotal);
+      if (amount) add(li, "span", "lineamt", amount);
+    }
+    function row(label, value, due) {
+      if (num(value) == null) return;
+      var wrap = add(totals, "div", due ? "trow due" : "trow");
+      add(wrap, "dt", "", label);
+      add(wrap, "dd", "", money(code, value));
+    }
+    var t = data.totals;
+    row("Subtotal", t.subtotal, false);
+    if (num(t.discount) > 0) row("Discount", t.discount, false);
+    row("Tax", t.tax, false);
+    row("Due today", t.balance != null ? t.balance : t.total, true);
+    if (recur) {
+      var rt = data.recurring_totals;
+      var first = list[0] || {};
+      var everyBill = cycleWords(first.billing_cycle);
+      if (rt && num(rt.total) != null && everyBill)
+        recur.textContent = "Then " + money(code, rt.total) + " " + everyBill + ", including tax. Cancel anytime.";
+      else recur.textContent = "";
+    }
+    box.hidden = false;
   }
 
   var params = new URLSearchParams(location.search);
 
   // 0. a return with ?billing=cancelled only shows the message; it never opens a checkout
-  if (params.get('billing') === 'cancelled') { cancelled(false); return; }
+  if (params.get("billing") === "cancelled") { cancelled(false); return; }
 
   // 1. fail closed: nothing opens until the token is a real live client token
   //    (the placeholder, a token from the other Paddle environment, or anything else fails this test)
   var tokenOk = /^live_[A-Za-z0-9]{27}$/.test(CFG.token);
-  if (!tokenOk) { say('Payments are not open yet.'); return; }
+  if (!tokenOk) { say("Payments are not open yet."); return; }
 
-  // 2. the transaction comes from the address, and only in Paddle's id format
-  var txn = params.get('_ptxn');
-  if (!txn || !/^txn_[a-z0-9]{26}$/.test(txn)) { say('This checkout link is not valid. Please start again from the app.'); return; }
+  // 2. the transaction comes from the address, and only in Paddle's id format.
+  //    No _ptxn is a normal visit: say so, and send the reader back to Account.
+  var txn = params.get("_ptxn");
+  if (!txn) {
+    say("Nothing to pay on this page. To subscribe, open MYMINI164, go to Account, and choose a plan under Your plan.");
+    if (back) { back.href = HOME; back.textContent = "Open Account"; }
+    return;
+  }
+  if (!/^txn_[a-z0-9]{26}$/.test(txn)) { say("This checkout link is not valid. Please start again from the app."); return; }
 
   // 3. load Paddle.js from Paddle, then open the checkout for that transaction
-  var s = document.createElement('script');
-  s.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
-  s.onerror = function () { say('Checkout could not load. Please try again in a moment.'); };
+  document.body.classList.add("pay-open");
+  var theme = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+  var settings = {
+    displayMode: "inline",
+    frameTarget: "m164-checkout",
+    frameInitialHeight: 450,
+    frameStyle: FRAME_STYLE,
+    theme: theme,
+    locale: "en",
+    successUrl: HOME + "?billing=success",
+    allowLogout: false
+  };
+  var s = document.createElement("script");
+  s.src = "https://cdn.paddle.com/paddle/v2/paddle.js";
+  s.onerror = function () { say("Checkout could not load. Please try again in a moment."); };
   s.onload = function () {
     var completed = false;
-    // live: no Paddle.Environment.set call; Paddle.js then uses the production environment
+    // live: production is the Paddle.js default, so no environment is set here
     Paddle.Initialize({
       token: CFG.token,
+      checkout: { settings: settings },
       eventCallback: function (ev) {
         if (!ev) return;
-        if (ev.name === 'checkout.completed') { completed = true; say('Payment received. Taking you back to MYMINI164…'); }
-        if (ev.name === 'checkout.closed' && !completed) cancelled(true);
+        if (ev.name === "checkout.loaded" || ev.name === "checkout.updated") paintBill(ev.data);
+        if (ev.name === "checkout.completed") { completed = true; say("Payment received. Taking you back to MYMINI164…"); }
+        if (ev.name === "checkout.closed" && !completed) cancelled(true);
       }
     });
     Paddle.Checkout.open({
       transactionId: txn,
-      settings: { displayMode: 'overlay', successUrl: HOME + '?billing=success', allowLogout: false }
+      settings: settings
     });
-    say('Complete your payment in the checkout window.');
+    say("Complete your payment.");
   };
   document.head.appendChild(s);
 })();
