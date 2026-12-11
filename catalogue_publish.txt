@@ -4639,7 +4639,9 @@ KHMG325|Kaidohouse|Mini GT|Lancia|1:64||1|0|0||||0
 KHMG327|Kaidohouse|Mini GT|Other|1:64||1|0|0||||0
 KHMG328|Kaidohouse|Mini GT|Chevrolet|1:64||1|0|0||||0
 MGT01349|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01349-BL|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01359|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
+MGT01359-BL|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01423|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01443|Mini GT|Mini GT|Mercedes-Benz|1:64||1|0|0||||0
 MGT01444|Mini GT|Mini GT|Cadillac|1:64||1|0|0||||0
