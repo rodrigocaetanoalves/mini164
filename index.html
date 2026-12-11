@@ -2175,7 +2175,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-1630f4415433.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=320,DETAIL_VER="ab5fb7bf6d55",EXTRA_VER="3336a0750ff0";</script>
+<script>var APP_URL="p/app-ecce730e003d.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=320,DETAIL_VER="ab5fb7bf6d55",EXTRA_VER="3336a0750ff0";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
@@ -2415,6 +2415,16 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
    security, and it would still hold if this file were rewritten by hand in a browser
    console. The key below is the publishable one, which is meant to be public.
    ========================================================================== */
+/* PAYWALL AND STORE REFERRAL CODES (draft, 10 December 2026).
+   THE ONE SWITCH for every paywall and referral change in the page, shell and application
+   alike. It is a literal, decided when the page is built. FALSE: no line of the change runs,
+   nothing it draws is ever shown, and the page behaves exactly as it did before it. The
+   database has its own switches (paywall_config.enforcing, referral_config.enabled), so this
+   one and those two must all be on before a member sees any of it. */
+const PAYWALL_UI = true;
+/* REFERRALS (11 Dec 2026): not wanted at launch. FALSE: no shop-code box, no ?ref= remembered,
+   no code sent with a checkout, no code line on the limit sheet. Set true only with the referral SQL. */
+const REFERRAL_UI = false;
 const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   const A = SUPA.url + "/auth/v1", R = SUPA.url + "/rest/v1";
   const SKEY = "m164-session";
@@ -2778,6 +2788,57 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     await dropOne(n);
   }
 
+  /* PAYWALL (draft). What the server holds for ONE car, or null if it holds nothing. Used to
+     put a car back the way the server has it after the free-plan limit refused a change. */
+  async function peekCar(n){
+    const rows = await restJSON("/user_cars?select=data&user_id=eq." + encodeURIComponent(me.id)
+                                + "&car_number=eq." + encodeURIComponent(n));
+    return rows && rows[0] ? (rows[0].data || {}) : null;
+  }
+  /* PAYWALL (draft). Calls one of our edge functions with the member's own token, refreshed
+     the same way every other request is. The function re-checks who is asking. */
+  async function callFn(name, body){
+    const r = await req(SUPA.url + "/functions/v1/" + name, { method:"POST", body: JSON.stringify(body || {}) });
+    let j = null; try{ j = await r.json(); }catch(e){}
+    return { ok: r.ok, status: r.status, body: j };
+  }
+  /* PAYWALL (draft). Starts a checkout. The browser sends only a plan name and, if there is
+     one, the store code remembered from a ?ref= link; the SERVER decides the price, whether
+     the code is valid, and the discount. Resolves to { url } or { error } in plain words. */
+  async function checkout(plan){
+    let code = ""; if(REFERRAL_UI){ try{ code = localStorage.getItem("m164_ref_code") || ""; }catch(e){} }
+    let r;
+    try{ r = await callFn("create-checkout-session", code ? { plan, referral_code: code } : { plan }); }
+    catch(e){ return { error: "Could not reach the shop. Nothing was charged." }; }
+    const u = r.body && r.body.url;
+    if(r.ok && typeof u === "string" && /^https:\/\//.test(u)) return { url: u };
+    const why = r.body && r.body.error;
+    if(r.status === 409 || why === "already_subscribed") return { error: "You already have a subscription." };
+    if(r.status === 401) return { error: "Please sign in again, then try once more." };
+    if(why === "referral_discount_not_configured" || why === "referral_check_failed")
+      return { error: "We could not apply your code just now. Nothing was charged. Please try again a little later." };
+    if(r.status === 404 || r.status === 503 || why === "billing_not_configured" || why === "live_payments_not_enabled")
+      return { error: "Subscriptions are not open yet." };
+    return { error: "Something went wrong. Nothing was charged." };
+  }
+
+  /* PAYWALL (Paddle, 11 Dec). Opens Paddle's customer portal (change card, invoices, cancel). The
+     server looks up THIS account's Paddle customer; the browser sends nothing. Resolves to
+     { url } or { error } in plain words. */
+  async function portal(){
+    let r;
+    try{ r = await callFn("create-portal-session", {}); }
+    catch(e){ return { error: "Could not reach the shop. Nothing was changed." }; }
+    const u = r.body && r.body.url;
+    if(r.ok && typeof u === "string" && /^https:\/\//.test(u)) return { url: u };
+    const why = r.body && r.body.error;
+    if(r.status === 401) return { error: "Please sign in again, then try once more." };
+    if(r.status === 404 || why === "no_subscription") return { error: "We could not find a subscription on this account." };
+    if(r.status === 503 || why === "billing_not_configured" || why === "live_payments_not_enabled" || why === "portal_not_configured")
+      return { error: "Managing a subscription is not open yet. Please get in touch from the contact page." };
+    return { error: "Something went wrong. Nothing was changed." };
+  }
+
   /* The adapter the rest of the page already knows how to talk to. Keeping this shape
      means the write queue, the one-write-at-a-time-per-car ordering and every call site
      that edits a car carried straight over, untouched. */
@@ -2785,7 +2846,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     doc(path){
       const n = String(path).replace(/^cars\//, "");
       return { set: body => pushCar(n, body), delete: () => dropCar(n) };
-    }
+    },
+    /* PAYWALL (draft): what the server holds for one car, or null. */
+    peek: n => peekCar(String(n).replace(/^cars\//, ""))
   };
 
   /* ---------- preferences ---------- */
@@ -3535,7 +3598,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
            submitMissing, reportCar, showGate, paintAccount, pushPrefs,
            get me(){ return me; }, get profile(){ return prof; },
            get isAdmin(){ return !!(prof && prof.role === "admin"); },
-           rest, restJSON };
+           rest, restJSON, checkout, portal };
 })() : null;
 </script>
 
@@ -3683,6 +3746,30 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     <p class="fl">Your collection</p>
     <div id="acctbadges"></div>
     
+    <div id="acctplan" hidden>
+      <p class="fl">Your plan</p>
+      <div class="acctrow"><span class="k">Plan</span><span class="v" id="a-planval">Free</span></div>
+      <div class="acctrow"><span class="k">Cars counted</span><span class="v" id="a-heldval"></span></div>
+      <div id="a-subbtns" hidden>
+        <button type="button" class="gobtn" id="a-submonthly" style="width:100%;min-height:42px">Subscribe monthly, £1.99</button>
+        <button type="button" class="iconbtn" id="a-subyearly" style="width:100%;min-height:42px;margin-top:8px">Subscribe yearly, £14.99</button>
+      </div>
+      <div id="a-manage" hidden>
+        <button type="button" class="iconbtn" id="a-managego" style="width:100%;min-height:42px">Manage subscription</button>
+        <p class="hint" style="margin:6px 0 0">Change your card, see your invoices or cancel. This opens Paddle's secure page. Paddle is our reseller and handles payments and VAT.</p>
+      </div>
+      <div class="gatemsg" id="planmsg" role="status" aria-live="polite"></div>
+    </div>
+    <div id="acctreferral" hidden>
+      <p class="fl">Shop code</p>
+      <div id="a-usedcode" class="hint" style="margin:0 0 8px"></div>
+      <div class="fld" id="a-codefld"><label for="a-code">Have a code from a shop?</label>
+        <input id="a-code" type="text" autocomplete="off" autocapitalize="characters" maxlength="24" spellcheck="false">
+        <p class="hint">With a shop's code: 10% off your first 6 months on the monthly plan, or 1 month free on the yearly plan.</p></div>
+      <button type="button" class="iconbtn" id="a-codego" style="width:100%;min-height:42px">Use this code</button>
+      <div class="gatemsg" id="refmsg" role="status" aria-live="polite"></div>
+    </div>
+    
     <div id="acctadminlink" hidden>
       <p class="fl">Administration</p>
       <p class="hint" style="margin:0 0 8px">Tools that act on other people's accounts.
@@ -3814,9 +3901,142 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     }catch(e){ msg("acctmsg", e.message || String(e)); }
   };
   g("a-out").onclick = () => AUTH.signOut();
+
+  /* ---------- PAYWALL AND STORE CODES (draft, 10 Dec 2026) ----------
+     Reads only: my_paywall_status, my_referral_summary. Writes only through
+     referral_claim_code, which checks everything on the server. A link such as
+     https://mymini164.com/?ref=SHOPCODE is remembered on this device. It is offered in the
+     box below and, whether or not it is typed in, sent with the checkout, where the server
+     decides whether it still counts. Everything here is a no-op while PAYWALL_UI is false. */
+  const REF_KEY = "m164_ref_code";
+  function refRemember(){
+    try{
+      const q = new URLSearchParams(location.search || "");
+      const c = (q.get("ref") || "").replace(/\s/g, "").toUpperCase();
+      if(/^[A-Z0-9][A-Z0-9-]{3,23}$/.test(c)){
+        localStorage.setItem(REF_KEY, c);
+        q.delete("ref"); const t = q.toString();
+        history.replaceState(null, "", location.pathname + (t ? "?" + t : "") + location.hash);
+      }
+    }catch(e){}
+  }
+  function refRemembered(){ try{ return localStorage.getItem(REF_KEY) || ""; }catch(e){ return ""; } }
+  function refForget(){ try{ localStorage.removeItem(REF_KEY); }catch(e){} }
+  if(PAYWALL_UI && REFERRAL_UI) refRemember();
+
+  const REF_REASONS = {
+    not_enabled: "Shop codes are not open yet.",
+    unknown_code: "That code was not recognised.",
+    own_code: "That is your own code.",
+    already_attributed: "A code is already saved on your account.",
+    not_a_new_account: "Shop codes are for new accounts.",
+    already_paid: "Codes can only be used before your first payment.",
+    account_required: "Create an account first.",
+    not_signed_in: "Sign in first."
+  };
+  const rpcCall = (name, args) => AUTH.restJSON("/rpc/" + name, { method:"POST", body: JSON.stringify(args || {}) });
+  async function paintPlanAndReferral(){
+    if(!PAYWALL_UI || !AUTH || !AUTH.me) return;
+    let st = null, rs = null;
+    try{ st = await rpcCall("my_paywall_status"); }catch(e){}
+    if(REFERRAL_UI){ try{ rs = await rpcCall("my_referral_summary"); }catch(e){} }   // migration not applied: nothing shown
+    const plan = g("acctplan");
+    if(plan){
+      const show = !!(st && st.enforcing);
+      plan.hidden = !show;
+      if(show){
+        const names = { founding:"Founding Collector, full access for life", subscriber:"Subscribed", free:"Free" };
+        g("a-planval").textContent = names[st.state] || "Free";
+        g("a-heldval").textContent = st.allowance == null ? (st.held + ", no limit") : (st.held + " of " + st.allowance);
+        g("a-subbtns").hidden = st.state !== "free";
+        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber";
+      }
+    }
+    const box = g("acctreferral");
+    if(!box) return;
+    if(!rs || !rs.enabled){ box.hidden = true; return; }
+    box.hidden = false;
+    const saved = rs.used_code;
+    g("a-usedcode").textContent = saved ? ("Code saved: " + saved.code + ". Your discount is applied when you subscribe.") : "";
+    g("a-codefld").hidden = !!saved; g("a-codego").hidden = !!saved;
+    if(!saved && refRemembered() && !g("a-code").value) g("a-code").value = refRemembered();
+  }
+  async function subscribeFrom(plan){
+    msg("planmsg", "One moment…", "good");
+    const r = await AUTH.checkout(plan);
+    if(r.url){ location.href = r.url; return; }
+    msg("planmsg", r.error);
+  }
+  if(g("a-managego")) g("a-managego").onclick = async () => {
+    msg("planmsg", "One moment…", "good");
+    const r = await AUTH.portal();
+    if(r.url){ location.href = r.url; return; }
+    msg("planmsg", r.error);
+  };
+  /* COMING BACK FROM PADDLE (via /pay, 11 Dec). Checkout returns to /?billing=success or
+     /?billing=cancelled. The word is taken and removed from the address bar at once, so a
+     reload or a shared link does not say it again. Once the member is signed in and the
+     application is loaded, success says thank you and re-reads the plan until the server
+     says "subscriber" (the payment reaches us through Paddle's webhook, a moment after the
+     page returns); cancelled says nothing was charged. Nothing here runs while PAYWALL_UI is false. */
+  let billingReturn = null;
+  if(PAYWALL_UI){
+    try{
+      const q = new URLSearchParams(location.search || "");
+      const b = q.get("billing");
+      if(b === "success" || b === "cancelled"){
+        billingReturn = b;
+        q.delete("billing"); const t = q.toString();
+        history.replaceState(null, "", location.pathname + (t ? "?" + t : "") + location.hash);
+      }
+    }catch(e){}
+  }
+  async function billingReturned(kind){
+    if(kind === "cancelled"){ app.toast("Checkout was cancelled. Nothing was charged.", "", 7000); return; }
+    app.toast("Thank you. Confirming your subscription…", "good", 0);
+    let state = null;
+    for(let i = 0; i < 10; i++){
+      try{ const st = await rpcCall("my_paywall_status"); state = st && st.state; }catch(e){}
+      if(state === "subscriber") break;
+      await new Promise(r => setTimeout(r, 2000));
+    }
+    paintPlanAndReferral();
+    if(state === "subscriber")
+      app.toast("Thank you for subscribing. Your garage has no limit now.", "good", 9000);
+    else
+      app.toast("Thank you. Your payment is being confirmed. Open Account in a minute to see your plan.", "good", 12000);
+  }
+  if(billingReturn){
+    /* Wait (up to 10 minutes) for sign-in and for the application, which is fetched after it. */
+    let tries = 0;
+    const iv = setInterval(() => {
+      tries++;
+      if(AUTH && AUTH.me && typeof window.toast === "function"){ clearInterval(iv); billingReturned(billingReturn); }
+      else if(tries > 800) clearInterval(iv);
+    }, 750);
+  }
+  if(g("a-submonthly")) g("a-submonthly").onclick = () => subscribeFrom("monthly");
+  if(g("a-subyearly"))  g("a-subyearly").onclick  = () => subscribeFrom("yearly");
+  if(g("a-codego")) g("a-codego").onclick = async () => {
+    const c = (g("a-code").value || "").replace(/\s/g, "").toUpperCase();
+    if(!c){ msg("refmsg", "Type a code first."); return; }
+    try{
+      const r = await rpcCall("referral_claim_code", { p_code: c, p_source: refRemembered() === c ? "signup" : "account" });
+      if(r && r.ok){ refForget(); msg("refmsg", "Code saved. Your discount is applied when you subscribe.", "good"); }
+      else msg("refmsg", REF_REASONS[r && r.reason] || "That code could not be used.");
+    }catch(e){ msg("refmsg", "That code could not be used."); }
+    paintPlanAndReferral();
+  };
   /* Typing the word is the confirmation. A second "are you sure" dialog trains people
      to click through it; writing DELETE does not. */
   g("a-del").onclick = async () => {
+    if(PAYWALL_UI){
+      let st = null; try{ st = await rpcCall("my_paywall_status"); }catch(e){}
+      if(st && st.state === "subscriber"){
+        msg("acctmsg", "You have an active subscription. Cancel it first with Manage subscription, then delete your account. Deleting the account does not cancel it.");
+        return;
+      }
+    }
     const typed = prompt("This deletes your account and your whole collection, permanently.\n\n"
       + "If you have not downloaded your data yet, cancel and use \"Download my data first\".\n\n"
       + "Type DELETE to confirm.");
@@ -3921,6 +4141,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     acct.textContent = "Account";
     acct.onclick = () => {
       AUTH.paintAccount();
+      paintPlanAndReferral();
       const p = AUTH.profile;
       /* Shown, not edited: the one editor is in Settings. */
       const nv = g("a-nameval");
