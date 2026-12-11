@@ -39,9 +39,9 @@ footer a{color:var(--tx2)}
 <div class="wrap">
 <a class="back" href="./">‹ Back to MYMINI164</a>
 <h1>Privacy notice</h1>
-<p class="sub">MYMINI164 · last updated 30 September 2026</p>
+<p class="sub">MYMINI164 · last updated 11 December 2026</p>
 
-<p>MYMINI164 is a personal project for cataloguing diecast model cars at any scale. This
+<p>MYMINI164 is a tool for cataloguing diecast model cars at any scale. This
 notice describes what it stores, where, who can see it and what you can do about it. It
 describes the application as it is actually built, not as a template.</p>
 
@@ -51,13 +51,14 @@ address and a password. Everything else it holds is what you choose to record ab
 own collection. <b>A new collection is private and shows nobody anything.</b> There is a
 community here, so other collectors can find your profile and follow you, and you decide
 whether any of them can see what is on your shelf. <b>What you paid is never shown to
-anybody, whatever else you open up.</b> There is no advertising, no analytics, no tracking
-and nothing is sold or shared with anyone.</p>
+anybody, whatever else you open up.</b> You can use it free for up to 25 cars; if you
+subscribe, the payment is taken by Paddle and your card details never reach MYMINI164.
+There is no advertising, no analytics, no tracking and nothing is sold.</p>
 </div>
 
 <h2>Who is responsible</h2>
-<p>MYMINI164 is run by an individual, not a company, and is the data controller for
-everything described here. For anything in this notice, write to
+<p>MYMINI164 is provided by MyBatSurvey Ltd trading as myMINI164, which is the data
+controller for everything described here. For anything in this notice, write to
 <a href="mailto:support@mymini164.com">support@mymini164.com</a>.</p>
 
 <h2>What is stored, and why</h2>
@@ -72,8 +73,10 @@ everything described here. For anything in this notice, write to
         you in the community.</td>
     <td>Contract.</td></tr>
 <tr><td>A profile picture, if you set one</td>
-    <td>Shown to you. It is kept on the device you set it on and in your own settings row,
-        and it is <b>not</b> sent to other collectors: they see your initials.</td>
+    <td>Shown to you, and a small copy is shown on your profile to other signed-in
+        collectors, in the same way as your display name. It is kept on the device you set
+        it on, in your own settings row and on your profile. If you have no picture, other
+        collectors see your initials.</td>
     <td>Consent: you set it, and removing it removes it.</td></tr>
 <tr><td>Your collection: which releases you own, want or have on order, how many copies,
         their condition, what you paid, where you bought them, the order reference and any
@@ -85,7 +88,7 @@ everything described here. For anything in this notice, write to
         are hidden</td>
     <td>So the application looks the same on your next device as on this one.</td>
     <td>Contract.</td></tr>
-<tr><td>Your privacy settings: whether your collection, wishlist and activity are private,
+<tr><td>Your privacy settings: whether your collection, want list and activity are private,
         friends-only or open to the community, whether you appear on the community
         rankings, and whether you have opted in to the collection-value ranking</td>
     <td>So the application can enforce what you decided.</td>
@@ -110,24 +113,30 @@ everything described here. For anything in this notice, write to
     <td>Legitimate interests: a leaderboard is a core part of a collectors' community,
         the figures are totals rather than contents, and you can leave the rankings at
         any time in Privacy settings.</td></tr>
-<tr><td>Anything you send in through "a missing car" or "report a problem"</td>
+<tr><td>Anything you send in through "Missing car" or "Something wrong with this one?"</td>
     <td>So it can be checked and the catalogue corrected.</td>
     <td>Legitimate interests: keeping a shared catalogue correct.</td></tr>
+<tr><td>Your plan: free, subscription or Founding Collector; your subscription status, plan,
+        renewal or end date and whether it is set to cancel; the customer and subscription
+        references Paddle gives us; and any shop code you have entered</td>
+    <td>So the application knows whether your collection has a limit, and so a payment
+        can be matched to your account.</td>
+    <td>Contract.</td></tr>
 </table>
-<p>If you forward an order email or invoice to your myMINI164 import address, we read it automatically to find the shop, date, cars and prices, keep only those details to show you for checking, never keep the email itself, and delete unconfirmed imports after 30 days.</p>
+<p>If you forward an order email or invoice to your MYMINI164 import address, we read it automatically to find the shop, date, cars and prices, keep only those details to show you for checking, never keep the email itself, and delete unconfirmed imports after 30 days.</p>
 
-<h3>What is NOT stored</h3>
+<h3>What is not stored</h3>
 <ul>
-<li>No payment details. MYMINI164 takes no money and has no payment system.</li>
+<li>No card or bank details. Payments are handled by Paddle.com, our online reseller and
+    the Merchant of Record for all our orders. You enter your payment details in Paddle's
+    checkout, and they never reach MYMINI164.</li>
 <li>No address, telephone number, date of birth or any other identity document.</li>
 <li>No analytics, no cookies for tracking, no advertising identifiers, no fingerprinting.</li>
 <li>No record of which pages you looked at or how long you spent there.</li>
 </ul>
 
 <h2>Where it is stored, and who else is involved</h2>
-<p>Two companies are needed to run this, and both are American with British and European
-operations. Naming the region a database sits in is not the whole answer, so here is the
-whole answer.</p>
+<p>These are the companies involved in running MYMINI164 and what each one does.</p>
 <table>
 <tr><th>Who</th><th>What they do</th><th>Where</th></tr>
 <tr><td>Supabase</td>
@@ -142,6 +151,16 @@ whole answer.</p>
         your own browser.</td>
     <td>GitHub Pages is served from a global network; GitHub, Inc. is in the United
         States.</td></tr>
+<tr><td>Paddle</td>
+    <td>Takes subscription payments as Merchant of Record, and handles invoices, refunds
+        and cancellations through its own checkout and customer portal. It receives your
+        email address and the payment details you enter in its checkout, and tells
+        MYMINI164 the state of your subscription.</td>
+    <td>Paddle.com Market Limited is based in the United Kingdom.</td></tr>
+<tr><td>Resend</td>
+    <td>Receives the order emails you forward to your import address and passes them on to
+        be read. The email itself is not kept.</td>
+    <td>Resend is a United States company.</td></tr>
 <tr><td>Google</td>
     <td>Serves the typeface, if your browser does not already have it cached.</td>
     <td>United States.</td></tr>
@@ -151,7 +170,7 @@ whole answer.</p>
     <td>Various, worldwide.</td></tr>
 </table>
 <p>So personal data is transferred outside the United Kingdom, at least in the sense that
-these providers are American companies whose staff and systems may reach it. Each has its
+several of these providers are American companies whose staff and systems may reach it. Each has its
 own published terms and transfer arrangements; MYMINI164 relies on those and has not
 negotiated anything additional, which is stated here rather than dressed up. If that is
 not acceptable to you, please do not create an account.</p>
@@ -173,7 +192,7 @@ it, including from outside the application.</p>
 <tr><td>Public</td><td>You, and any signed-in member of the community. Never anyone who
     is not signed in, and never a search engine.</td></tr>
 </table>
-<p>Your wishlist and your activity feed have their own settings, which work the same way
+<p>Your want list and your activity feed have their own settings, which work the same way
 and also start private.</p>
 
 <h3>What you paid</h3>
@@ -183,15 +202,15 @@ look at your shelf, and no ranking or aggregate is built from them.</p>
 
 <h3>Your profile</h3>
 <p>Every active collector can be found by other signed-in collectors: your display name,
-your username if you set one, anything you write in your bio and the catalogues you list
-as favourites. This is how anybody follows anybody, and it does not depend on your
+your username if you set one, your profile picture if you set one, anything you write in
+your bio and the catalogues you list as favourites. This is how anybody follows anybody, and it does not depend on your
 collection setting. A private collection stays private while its owner is perfectly
 findable. Anyone can follow you without your permission; you can block them, which stops
 them seeing or reaching you in either direction.</p>
 
 <h3>Community rankings</h3>
-<p>The ordinary rankings - most releases, most catalogues, most badges, rarest shelf and
-so on - include every active collector by default, and you can leave them at any time in
+<p>The ordinary rankings (most releases, most catalogues, most badges, rarest shelf and
+so on) include every active collector by default, and you can leave them at any time in
 Privacy settings. They publish a <b>total</b> and never a contents: a collector with a
 private collection can stand in the table with a number beside their name, and nothing in
 their collection can be read by anyone. Because a ranking already publishes those totals,
@@ -217,12 +236,15 @@ the screen.</p>
 
 <h2>What your browser fetches from elsewhere</h2>
 <p>These requests reveal your IP address to the companies concerned, as any web request
-does. None of them receives anything about you or your collection.</p>
+does. Apart from Paddle when you choose to pay, none of them receives anything about you or
+your collection.</p>
 <ul>
 <li><b>Google Fonts</b> (fonts.googleapis.com, fonts.gstatic.com) for the typeface.</li>
 <li><b>Photograph hosts</b> for pictures the catalogue does not carry itself: chiefly
     the manufacturers' and collectors' sites and the shops a release is listed at.</li>
 <li><b>Supabase</b> for your own data.</li>
+<li><b>Paddle</b> (cdn.paddle.com and Paddle's checkout) only on the checkout page, /pay,
+    when you choose to subscribe. What you enter there goes to Paddle.</li>
 </ul>
 
 <h2>What is kept in your browser</h2>
@@ -248,8 +270,8 @@ carries anything about your collection.</p>
 it to be deleted, object to processing carried out under legitimate interests, or ask for
 your data in a portable form. The application does several of these itself: "Download my
 data" in Your Account exports everything you have recorded in a machine-readable file,
-"Delete my account" removes it, and the rankings - the one thing here that rests on
-legitimate interests - can be left with a single switch in Privacy settings. Anything you
+"Delete my account" removes it, and the rankings (the one thing here that rests on
+legitimate interests) can be left with a single switch in Privacy settings. Anything you
 cannot do from inside the application, ask for at the address above. You may also complain
 to the Information Commissioner's Office at ico.org.uk.</p>
 
