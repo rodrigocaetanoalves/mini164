@@ -79777,3 +79777,637 @@ TS0016|TopSpeed|TopSpeed|Alfa Romeo|1:18||1|0|0||||0
 TS0060|TopSpeed|TopSpeed|Porsche|1:18||1|0|0||||0
 TS0073|TopSpeed|TopSpeed|Alfa Romeo|1:18||1|0|0||||0
 TS0078|TopSpeed|TopSpeed|Abarth|1:18||1|0|0||||0
+HW91-2171-0920|Other|Hot Wheels|Other|1:64|National Premiums Shows|1|0|0||||0
+HW95-91320|Other|Hot Wheels|Other|1:64|Auto-City: Superhaulers|1|0|0||||0
+HW95-91341|Other|Hot Wheels|Other|1:64|Auto-City / Auto-City: Superhaulers|1|0|0||||0
+HW95-91410|Other|Hot Wheels|Other|1:64|Auto-City: Superhaulers|1|0|0||||0
+HW96-16304|Mainline|Hot Wheels|Other|1:64|1996 Hot Wheels / Mainline|1|0|0||||0
+HW96-16305|Mainline|Hot Wheels|Other|1:64|1996 Hot Wheels / Mainline|1|0|0||||0
+HW97-94360|Other|Hot Wheels|Other|1:64|Street Racers|1|0|0||||0
+HW97-95509|Mainline|Hot Wheels|Other|1:64|1997 Hot Wheels / Mainline|1|0|0||||0
+HW97-95517|Other|Hot Wheels|Other|1:64|Racing|1|0|0||||0
+HW97-95532|Other|Hot Wheels|Other|1:64|Racing|1|0|0||||0
+HW97-95540|Mainline|Hot Wheels|Other|1:64|1997 Hot Wheels / Mainline|1|0|0||||0
+HW97-95549|Other|Hot Wheels|Other|1:64|Road Repair|1|0|0||||0
+HW97-95550|Other|Hot Wheels|Other|1:64|Road Repair|1|0|0||||0
+HW10-3321WA|Other|Hot Wheels|Other|1:64|HWC.com Series 10: Bonus Releases|1|0|0||||0
+HW94-11595|Other|Hot Wheels|Other|1:64|Kraft Promotion|1|0|0||||0
+HW95-12803|Other|Hot Wheels|Other|1:64|Race Team / Race Team Series / Race Team Series I|1|0|0||||0
+HW97-18604|Mainline|Hot Wheels|Other|1:64|1998 Hot Wheels / Cabriolet / Mainline|1|0|0||||0
+HW97-18906|Other|Hot Wheels|Other|1:64|Motorized X-V Racers: Off-Road|1|0|0||||0
+HW98-18221|Other|Hot Wheels|Jaguar|1:64|1998 First Editions|1|0|0||||0
+HW98-18222|Other|Hot Wheels|Other|1:64|1998 First Editions|1|0|0||||0
+HW98-18293|Other|Hot Wheels|Other|1:64|1998 First Editions / 1998 First Editions / (2/40) / Error card 2/48|1|0|0||||0
+HW98-18822|Other|Hot Wheels|Other|1:64|Treasure Hunts / Treasure Hunts #8|1|0|0||||0
+HW98-18824|Other|Hot Wheels|Chevrolet|1:64|Treasure Hunts|1|0|0||||0
+HW98-18846|Other|Hot Wheels|Other|1:64|1998 First Editions|1|0|0||||0
+HW98-18860|Other|Hot Wheels|Other|1:64|Hot Wheels 30th Anniversary|1|0|0||||0
+HW98-18876|Other|Hot Wheels|Other|1:64|Hot Wheels 30th Anniversary|1|0|0||||0
+HW98-18879|Other|Hot Wheels|Other|1:64|Hot Wheels 30th Anniversary|1|0|0||||0
+HW98-18880|Other|Hot Wheels|Other|1:64|Hot Wheels 30th Anniversary|1|0|0||||0
+HW98-18882|Other|Hot Wheels|Dodge|1:64|Hot Wheels 30th Anniversary|1|0|0||||0
+HW98-18885|Other|Hot Wheels|Other|1:64|Hot Wheels 30th Anniversary|1|0|0||||0
+HW98-20078|Other|Hot Wheels|Other|1:64|1998 Basic Pro Racing|1|0|0||||0
+HW98-20098|Other|Hot Wheels|Other|1:64|Pro Racing|1|0|0||||0
+HW98-20650|Other|Hot Wheels|Other|1:64|12th Annual Hot Wheels Collectors Convention|1|0|0||||0
+HW98-21154|Other|Hot Wheels|Other|1:64|Motorized X-V Racers|1|0|0||||0
+HW99-22075|Other|Hot Wheels|Other|1:64|JC Whitney Promo|1|0|0||||0
+HW99-22411|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-22415|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-22488|Other|Hot Wheels|Other|1:64|United States Army Golden Knights Special Edition|1|0|0||||0
+HW99-23801|Other|Hot Wheels|Other|1:64|1999 Hot Wheels|1|0|0||||0
+HW99-23813|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-23814|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Full Grid Exclusive Trailer Edition / Mainline|1|0|0||||0
+HW99-23819|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-23889|Other|Hot Wheels|Other|1:64|Snyder's of Hanover Promo|1|0|0||||0
+HW99-23902|Other|Hot Wheels|Ferrari|1:64|1999 First Edition / 1999 First Editions|1|0|0||||0
+HW99-23930|Mainline|Hot Wheels|Ferrari|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-23931|Mainline|Hot Wheels|Ferrari|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-23932|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24065|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24066|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24067|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24068|Mainline|Hot Wheels|Porsche|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24069|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24070|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24071|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24072|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24073|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Full Grid Exclusive Trailer Edition / Mainline|1|0|0||||0
+HW99-24075|Mainline|Hot Wheels|Ford|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24076|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24077|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24078|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24079|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24080|Mainline|Hot Wheels|Ford|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24081|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24082|Mainline|Hot Wheels|Dodge|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24083|Mainline|Hot Wheels|Ford|1:64|1999 Hot Wheels / Full Grid Exclusive Trailer Edition / Mainline|1|0|0||||0
+HW99-24084|Mainline|Hot Wheels|Ford|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24085|Mainline|Hot Wheels|Panoz|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24087|Mainline|Hot Wheels|Ford|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24088|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24090|Other|Hot Wheels|Other|1:64|1999 Hot Wheels|1|0|0||||0
+HW99-24091|Mainline|Hot Wheels|Chevrolet|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24094|Mainline|Hot Wheels|AM General|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24096|Mainline|Hot Wheels|Jaguar|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24098|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24099|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24101|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24104|Other|Hot Wheels|Chevrolet|1:64|1999 Hot Wheels|1|0|0||||0
+HW99-24107|Mainline|Hot Wheels|BMW|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24108|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24109|Mainline|Hot Wheels|Mercedes-Benz|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24110|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24112|Mainline|Hot Wheels|Bugatti|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24113|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24114|Other|Hot Wheels|Other|1:64|1999 Hot Wheels|1|0|0||||0
+HW99-24115|Other|Hot Wheels|Ford|1:64|1999 Hot Wheels|1|0|0||||0
+HW99-24116|Mainline|Hot Wheels|MINI|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24117|Other|Hot Wheels|Other|1:64|1999 Hot Wheels|1|0|0||||0
+HW99-24119|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24120|Mainline|Hot Wheels|Other|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW99-24121|Mainline|Hot Wheels|Chrysler|1:64|1999 Hot Wheels / Mainline|1|0|0||||0
+HW00-24011|Other|Hot Wheels|Other|1:64|Cool Collectibles|1|0|0||||0
+HW00-29259|Other|Hot Wheels|Other|1:64|Houston Astros|1|0|0||||0
+HW01-29326|Other|Hot Wheels|Other|1:64|Jiffy Lube Exclusive|1|0|0||||0
+HW01-29504|Other|Hot Wheels|Other|1:64|Hot Wheels Racing: Twin Mill|1|0|0||||0
+HW02-85505|Other|Hot Wheels|Other|1:64|Convention / HWC.com 1|1|0|0||||0
+HW02-85507|Other|Hot Wheels|Other|1:64|HWC.com 1 / One|1|0|0||||0
+HW02-85508|Other|Hot Wheels|Other|1:64|HWC.com 1 / One|1|0|0||||0
+HW02-85513|Other|Hot Wheels|Other|1:64|HWC.com Series 1 / One|1|0|0||||0
+HW02-85514|Other|Hot Wheels|Other|1:64|HWC.com 1 / One|1|0|0||||0
+HW02-85516|Other|Hot Wheels|Other|1:64|HWC.com Series 1 / One|1|0|0||||0
+HW02-85517|Other|Hot Wheels|Other|1:64|HWC.com 1 / One|1|0|0||||0
+HW02-85535|Other|Hot Wheels|AM General|1:64|San Diego Padres Promotion|1|0|0||||0
+HW02-85552|Other|Hot Wheels|Other|1:64|Japan Tokoro's Collectors Club|1|0|0||||0
+HW02-85553|Other|Hot Wheels|Other|1:64|Japan Tokoro's Collection|1|0|0||||0
+HW02-85557|Other|Hot Wheels|Other|1:64|The Wild Weekend of Hot Wheels 3rd Annual East Coast Convention|1|0|0||||0
+HW02-85560|Other|Hot Wheels|Other|1:64|16th Annual Hot Wheels Collectors Convention|1|0|0||||0
+HW02-85562|Other|Hot Wheels|GMC|1:64|16th Annual Hot Wheels Collectors Convention|1|0|0||||0
+HW02-85563|Other|Hot Wheels|Other|1:64|16th Annual Hot Wheels Collectors Convention|1|0|0||||0
+HW02-85567|Other|Hot Wheels|Other|1:64|Houston Astros Promo|1|0|0||||0
+HW02-85570|Other|Hot Wheels|Chevrolet|1:64|Bloomington Gold Corvettes USA|1|0|0||||0
+HW02-85604|Other|Hot Wheels|Other|1:64|JC Whitney Promo|1|0|0||||0
+HW02-85612|Other|Hot Wheels|Other|1:64|HWC.com 1 / Holiday Car|1|0|0||||0
+HW03-85532|Other|Hot Wheels|Other|1:64|Saturn Dealership Promo|1|0|0||||0
+HW03-85569|Other|Hot Wheels|Other|1:64|Fantastic Sams Promotion|1|0|0||||0
+HW03-85636|Other|Hot Wheels|Other|1:64|Hard Rock Cafe Exclusive|1|0|0||||0
+HW03-85637|Other|Hot Wheels|Other|1:64|Hard Rock Cafe Exclusive|1|0|0||||0
+HW03-85650|Other|Hot Wheels|Other|1:64|Pro Racing|1|0|0||||0
+HW03-85659|Other|Hot Wheels|Ford|1:64|Mothers Wax / Mothers Wax Series #1|1|0|0||||0
+HW03-85661|Other|Hot Wheels|Chevrolet|1:64|Mothers Wax / Mothers Wax Series #1|1|0|0||||0
+HW03-85662|Other|Hot Wheels|Ford|1:64|Mothers Wax Exclusive / Mothers Wax Series #1|1|0|0||||0
+HW03-85684|Other|Hot Wheels|Other|1:64|Mothers Wax|1|0|0||||0
+HW03-85686|Other|Hot Wheels|Other|1:64|Mothers Wax|1|0|0||||0
+HW03-85690|Other|Hot Wheels|Other|1:64|Fantastic Sams Promo|1|0|0||||0
+HW03-85695|Other|Hot Wheels|Other|1:64|Fla-Vor-Ice Promo|1|0|0||||0
+HW03-85696|Other|Hot Wheels|Other|1:64|Fla-Vor-Ice Promo|1|0|0||||0
+HW03-85697|Other|Hot Wheels|Other|1:64|Brach's Promotional / Brach's Promotional / Baggie|1|0|0||||0
+HW03-85711|Other|Hot Wheels|Other|1:64|MLB Team Promotions|1|0|0||||0
+HW03-85717|Other|Hot Wheels|Other|1:64|Hard Rock Cafe Exclusive|1|0|0||||0
+HW03-85787|Other|Hot Wheels|Other|1:64|RLC Holiday Exclusive|1|0|0||||0
+HW03-85793|Other|Hot Wheels|Other|1:64|Pro Racing Land O Frost|1|0|0||||0
+HW04-85683|Other|Hot Wheels|Other|1:64|Mothers Wax (Series 2)|1|0|0||||0
+HW04-85685|Other|Hot Wheels|Other|1:64|Mothers Wax #2|1|0|0||||0
+HW04-85691|Other|Hot Wheels|Other|1:64|General Mills|1|0|0||||0
+HW04-85694|Other|Hot Wheels|Other|1:64|General Mills / Wheaties Promotion|1|0|0||||0
+HW04-85709|Other|Hot Wheels|Other|1:64|General Mills / Lucky Charms Promotion|1|0|0||||0
+HW04-85795|Other|Hot Wheels|Ford|1:64|General Mills Employee Thank You|1|0|0||||0
+HW04-85796|Other|Hot Wheels|Other|1:64|Hard Rock Cafe Exclusive|1|0|0||||0
+HW04-85797|Other|Hot Wheels|Other|1:64|Hard Rock Cafe Exclusive|1|0|0||||0
+HW04-85798|Other|Hot Wheels|Pontiac|1:64|See's Candies Promo|1|0|0||||0
+HW91-0420|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-0422|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-0444|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-0444|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-0477|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-0492|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW97-0492|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-0700|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW96-0700|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-10494|Other|Hot Wheels|Other|1:64|FAO Schwarz The History of Hot Wheels|1|0|0||||0
+HW93-10566|Other|Hot Wheels|Oldsmobile|1:64|Demolition Man|1|0|0||||0
+HW93-10996|Other|Hot Wheels|Other|1:64|All American Car Showcase Collection|1|0|0||||0
+HW94-10996|Other|Hot Wheels|Other|1:64|All-American Car Showcase Collection|1|0|0||||0
+HW93-11045|Other|Hot Wheels|Other|1:64|Color FX|1|0|0||||0
+HW94-11045|Other|Hot Wheels|Other|1:64|Color FX|1|0|0||||0
+HW93-11084|Other|Hot Wheels|Other|1:64|Demolition Man|1|0|0||||0
+HW97-11084|Other|Hot Wheels|Other|1:64|Bonus Car|1|0|0||||0
+HW80-1136|Other|Hot Wheels|Other|1:64|HiRakers|1|0|0||||0
+HW82-1136|Other|Hot Wheels|Other|1:64|HiRakers|1|0|0||||0
+HW83-1136|Mainline|Hot Wheels|Other|1:64|HiRakers / Mainline|1|0|0||||0
+HW80-1171|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW87-1171|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW96-1171|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW80-1172|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW87-1172|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW80-1174|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW90-1174|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW94-11846|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW98-11846|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW94-11847|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW97-11847|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-12344|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW93-12355|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-12359|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-12360|Mainline|Hot Wheels|Oldsmobile|1:64|Mainline|1|0|0||||0
+HW96-12925|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW90-1299|Other|Hot Wheels|Other|1:64|California Custom|1|0|0||||0
+HW95-1299|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-13287|Other|Hot Wheels|Other|1:64|Dark Rider|1|0|0||||0
+HW97-13287|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-13310|Other|Hot Wheels|Other|1:64|Silver|1|0|0||||0
+HW97-13310|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-13338|Other|Hot Wheels|Ferrari|1:64|1995 Model Series|1|0|0||||0
+HW97-13338|Other|Hot Wheels|Ferrari|1:64|Street Racers|1|0|0||||0
+HW95-13341|Other|Hot Wheels|Other|1:64|1995 Model Series / Dino-Soar Jump|1|0|0||||0
+HW97-13341|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW96-13578|Other|Hot Wheels|Other|1:64|Gold Medal Speed|1|0|0||||0
+HW98-13578|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW94-13585|Mainline|Hot Wheels|Dodge|1:64|Mainline|1|0|0||||0
+HW95-13636|Other|Hot Wheels|Chevrolet|1:64|Malt-O-Meal Limited Edition|1|0|0||||0
+HW96-13868|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-1458|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW96-14917|Other|Hot Wheels|Other|1:64|1996 First Editions|1|0|0||||0
+HW98-14917|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-1516|Mainline|Hot Wheels|Other|1:64|Mainline / Trailbusters|1|0|0||||0
+HW89-1517|Other|Hot Wheels|Other|1:64|Trailbusters|1|0|0||||0
+HW87-1542|Mainline|Hot Wheels|Other|1:64|Mainline / Speed Fleet|1|0|0||||0
+HW96-16039|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW96-16050|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW97-16672|Other|Hot Wheels|Other|1:64|1997 First Editions|1|0|0||||0
+HW81-1691|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-1691|Other|Hot Wheels|Other|1:64|Gleam Team|1|0|0||||0
+HW97-16944|Other|Hot Wheels|Other|1:64|Rockin' Rods|1|0|0||||0
+HW82-1698|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-1698|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW81-1699|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW85-1699|Other|Hot Wheels|Other|1:64|Aurimat Hot Wheels|1|0|0||||0
+HW92-1781|Other|Hot Wheels|Other|1:64|Gleam Team|1|0|0||||0
+HW95-1781|Other|Hot Wheels|Other|1:64|Gold Medal Speed|1|0|0||||0
+HW92-1793|Other|Hot Wheels|Other|1:64|Gleam Team|1|0|0||||0
+HW89-1795|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW97-1795|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW78-2012|Other|Hot Wheels|Other|1:64|Flying Colors / Super Streeters|1|0|0||||0
+HW80-2012|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW78-2013|Other|Hot Wheels|Other|1:64|Flying Colors / Oldies But Goodies|1|0|0||||0
+HW78-2014|Other|Hot Wheels|Other|1:64|Flying Colors / Super Streeters|1|0|0||||0
+HW80-2014|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW82-2014|Other|Hot Wheels|Other|1:64|The Hot Ones|1|0|0||||0
+HW78-2015|Other|Hot Wheels|Other|1:64|Drag Strippers / Flying Colors|1|0|0||||0
+HW80-2015|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW83-2015|Other|Hot Wheels|Other|1:64|Mexico Release|1|0|0||||0
+HW88-2015|Other|Hot Wheels|Other|1:64|Leo Hot Wheels|1|0|0||||0
+HW95-2015|Other|Hot Wheels|Other|1:64|1995 Model Series|1|0|0||||0
+HW97-2015|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW78-2016|Other|Hot Wheels|Other|1:64|Flying Colors / Oldies But Goodies|1|0|0||||0
+HW81-2016|Mainline|Hot Wheels|Other|1:64|Flying Colors International / Mainline|1|0|0||||0
+HW78-2018|Other|Hot Wheels|Other|1:64|Classy Customs / Flying Colors|1|0|0||||0
+HW83-2018|Other|Hot Wheels|Other|1:64|The Hot Ones|1|0|0||||0
+HW78-2019|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW82-2019|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW78-2020|Other|Hot Wheels|Other|1:64|Classy Customs / Flying Colors|1|0|0||||0
+HW80-2020|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW78-2022|Mainline|Hot Wheels|Other|1:64|Mainline / Speedway Specials|1|0|0||||0
+HW80-2022|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW83-2022|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW78-2023|Other|Hot Wheels|Other|1:64|Drag Strippers / Flying Colors|1|0|0||||0
+HW82-2023|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW98-20279|Other|Hot Wheels|Other|1:64|Pro Racing Team Transporter|1|0|0||||0
+HW92-2029|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW86-2061|Other|Hot Wheels|Other|1:64|Speed Demons|1|0|0||||0
+HW92-2073|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-2073|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-2076|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-2097|Other|Hot Wheels|Other|1:64|California Customs|1|0|0||||0
+HW97-2097|Other|Hot Wheels|Other|1:64|Mattel mail-in|1|0|0||||0
+HW99-21060|Other|Hot Wheels|Other|1:64|1999 First Editions|1|0|0||||0
+HW86-2171|Other|Hot Wheels|Other|1:64|Kellogg's Promo|1|0|0||||0
+HW89-2171|Other|Hot Wheels|Other|1:64|Baggie|1|0|0||||0
+HW91-2171|Other|Hot Wheels|Other|1:64|Kool-Aid Promo|1|0|0||||0
+HW93-2171|Other|Hot Wheels|Other|1:64|Vector Employee Release|1|0|0||||0
+HW91-2195|Mainline|Hot Wheels|Bugatti|1:64|Mainline|1|0|0||||0
+HW95-2195|Mainline|Hot Wheels|Bugatti|1:64|Mainline|1|0|0||||0
+HW89-2199|Other|Hot Wheels|Other|1:64|Park 'N Plates|1|0|0||||0
+HW91-2199|Other|Hot Wheels|Other|1:64|Park 'N Plates|1|0|0||||0
+HW98-22077|Other|Hot Wheels|Other|1:64|LAPD Limited Edition|1|0|0||||0
+HW00-22077|Other|Hot Wheels|Other|1:64|Los Angeles Police Department|1|0|0||||0
+HW98-22728|Other|Hot Wheels|Other|1:64|Pro Racing Team Transporters|1|0|0||||0
+HW12-24391|Other|Hot Wheels|Other|1:64|Hot Wheels Boulevard: Legends|1|0|0||||0
+HW79-2504|Other|Hot Wheels|Other|1:64|Super Streeters / mebetoysls flying colors|1|0|0||||0
+HW82-2504|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW94-2504|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW79-2506|Mainline|Hot Wheels|Other|1:64|Mainline / Speedway Specials|1|0|0||||0
+HW79-2509|Other|Hot Wheels|Other|1:64|Speedway Specials|1|0|0||||0
+HW98-2509|Other|Hot Wheels|Other|1:64|1998 Hot Wheels|1|0|0||||0
+HW79-2511|Other|Hot Wheels|Other|1:64|Classy Customs|1|0|0||||0
+HW86-2518|Other|Hot Wheels|Other|1:64|Action Command|1|0|0||||0
+HW86-2526|Mainline|Hot Wheels|Bugatti|1:64|Mainline|1|0|0||||0
+HW86-2527|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-2527|Other|Hot Wheels|Other|1:64|Blue Card|1|0|0||||0
+HW86-2530|Mainline|Hot Wheels|Other|1:64|Mainline / Speed Fleet|1|0|0||||0
+HW86-2533|Mainline|Hot Wheels|Other|1:64|Mainline / Speed Fleet|1|0|0||||0
+HW86-2535|Mainline|Hot Wheels|Other|1:64|Mainline / Real Riders|1|0|0||||0
+HW88-2535|Other|Hot Wheels|Other|1:64|Classics|1|0|0||||0
+HW90-2535|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-2535|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW86-2536|Other|Hot Wheels|Other|1:64|Real Riders / Speed Fleet|1|0|0||||0
+HW91-2536|Mainline|Hot Wheels|Other|1:64|Mainline / McDonald's California Custom 7|1|0|0||||0
+HW86-2547|Other|Hot Wheels|Other|1:64|1986 Hot Wheels Workhorses|1|0|0||||0
+HW89-2547|Other|Hot Wheels|Other|1:64|1989 Hot Wheels Workhorses|1|0|0||||0
+HW79-2639|Mainline|Hot Wheels|Other|1:64|Mainline / Rescue Team|1|0|0||||0
+HW89-2800|Other|Hot Wheels|Other|1:64|1989 Hot Wheels Workhorses|1|0|0||||0
+HW91-2800|Other|Hot Wheels|Other|1:64|Mattel Toy Club|1|0|0||||0
+HW79-2878|Other|Hot Wheels|Other|1:64|The Heroes|1|0|0||||0
+HW91-2902|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-2902|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW97-2902|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW98-3021|Other|Hot Wheels|Other|1:64|Tattoo Machines|1|0|0||||0
+HW93-3035|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-3035|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-3156|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW82-3250|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-3250|Other|Hot Wheels|Other|1:64|Speed Fleet|1|0|0||||0
+HW82-3258|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW84-3258|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW82-3261|Mainline|Hot Wheels|Other|1:64|Mainline / The Hot Ones|1|0|0||||0
+HW93-3261|Other|Hot Wheels|Other|1:64|Revealers|1|0|0||||0
+HW82-3281|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW85-3281|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW85-3288|Other|Hot Wheels|Ford|1:64|Aurimat|1|0|0||||0
+HW83-3292|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-3292|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW88-3292|Other|Hot Wheels|Other|1:64|Leo Hot Wheels Premium|1|0|0||||0
+HW87-3338|Other|Hot Wheels|Other|1:64|Action Command|1|0|0||||0
+HW97-3338|Other|Hot Wheels|Other|1:64|1997 Hot Wheels|1|0|0||||0
+HW87-3715|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW87-3716|Other|Hot Wheels|Other|1:64|Trailbusters|1|0|0||||0
+HW92-3765|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-3765|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-3835|Mainline|Hot Wheels|Other|1:64|International Mainline|1|0|0||||0
+HW91-3835|Other|Hot Wheels|Other|1:64|International|1|0|0||||0
+HW92-3855|Other|Hot Wheels|Other|1:64|International|1|0|0||||0
+HW71-3875|Other|Hot Wheels|Other|1:64|Small Shots|1|0|0||||0
+HW88-3914|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW83-3916|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW83-3917|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW84-3917|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW89-3999|Other|Hot Wheels|Other|1:64|Ziploc Promo|1|0|0||||0
+HW94-3999|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-4059|Other|Hot Wheels|Other|1:64|Action Command|1|0|0||||0
+HW90-4059|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW94-4322|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW82-4341|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW93-4346|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-4346|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW93-4348|Mainline|Hot Wheels|Ferrari|1:64|Mainline|1|0|0||||0
+HW95-4348|Mainline|Hot Wheels|Ferrari|1:64|Mainline|1|0|0||||0
+HW83-4350|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW83-4351|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW83-4354|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW84-4355|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW90-4355|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW83-4356|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW87-4356|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW83-4360|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW87-4360|Other|Hot Wheels|Other|1:64|Trailbusters|1|0|0||||0
+HW83-4362|Other|Hot Wheels|Jeep|1:64|Real Riders|1|0|0||||0
+HW83-4372|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW93-4407|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW97-4407|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW01-47032|Other|Hot Wheels|Pontiac|1:64|Pavement Pounders|1|0|0||||0
+HW03-47032|Other|Hot Wheels|Other|1:64|Pavement Pounders|1|0|0||||0
+HW02-47034|Other|Hot Wheels|Other|1:64|Pavement Pounders|1|0|0||||0
+HW03-47034|Other|Hot Wheels|Other|1:64|Pavement Pounders|1|0|0||||0
+HW02-47035|Other|Hot Wheels|Other|1:64|Pavement Pounders|1|0|0||||0
+HW03-47035|Other|Hot Wheels|Other|1:64|Pavement Pounders|1|0|0||||0
+HW02-47141|Other|Hot Wheels|Dodge|1:64|Dealership|1|0|0||||0
+HW05-47141|Other|Hot Wheels|Other|1:64|Auto Showroom|1|0|0||||0
+HW88-5022|Mainline|Hot Wheels|Ford|1:64|Mainline, Action Command|1|0|0||||0
+HW97-5022|Mainline|Hot Wheels|Ford|1:64|Mainline, Action Command|1|0|0||||0
+HW88-5026|Other|Hot Wheels|Other|1:64|Speed Fleet|1|0|0||||0
+HW90-5026|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-5026|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW88-5027|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW98-5027|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW88-5028|Other|Hot Wheels|Other|1:64|Speed Demons|1|0|0||||0
+HW88-5128|Mainline|Hot Wheels|Other|1:64|Mainline / Speed Fleet|1|0|0||||0
+HW90-5128|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW02-52580|Other|Hot Wheels|Other|1:64|Spinnin' Rim|1|0|0||||0
+HW05-52580|Other|Hot Wheels|Other|1:64|Spinnin' Rim|1|0|0||||0
+HW93-5260|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-5298|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW93-5298|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-5348|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW97-5348|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW01-54509|Other|Hot Wheels|Other|1:64|Employee Holiday Release|1|0|0||||0
+HW02-54509|Other|Hot Wheels|Other|1:64|100% Hot Wheels|1|0|0||||0
+HW02-55932|Other|Hot Wheels|Other|1:64|Auto Milestones|1|0|0||||0
+HW03-55932|Other|Hot Wheels|Other|1:64|Hall of Fame: Legends|1|0|0||||0
+HW91-5640|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-5640|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-5666|Mainline|Hot Wheels|Ferrari|1:64|Mainline|1|0|0||||0
+HW93-5666|Other|Hot Wheels|Ferrari|1:64|Revealers|1|0|0||||0
+HW82-5669|Other|Hot Wheels|Other|1:64|Steering Rigs Cabs|1|0|0||||0
+HW91-5669|Mainline|Hot Wheels|Toyota|1:64|Mainline|1|0|0||||0
+HW84-5903|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW84-5904|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW92-5904|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW95-5904|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW84-5905|Other|Hot Wheels|Other|1:64|Extras|1|0|0||||0
+HW71-5953|Other|Hot Wheels|Other|1:64|Mongoose vs Snake|1|0|0||||0
+HW82-5953|Other|Hot Wheels|Other|1:64|Truck Co.|1|0|0||||0
+HW71-5954|Other|Hot Wheels|Other|1:64|Mongoose vs Snake|1|0|0||||0
+HW72-5956|Other|Hot Wheels|Other|1:64|1972 Hot Wheels|1|0|0||||0
+HW82-5956|Other|Hot Wheels|Other|1:64|Truck Co.|1|0|0||||0
+HW71-6001|Other|Hot Wheels|Other|1:64|1971 Hot Wheels|1|0|0||||0
+HW71-6002|Other|Hot Wheels|Other|1:64|1971 Hot Wheels|1|0|0||||0
+HW71-6003|Other|Hot Wheels|Other|1:64|1971 Hot Wheels|1|0|0||||0
+HW73-6007|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW71-6010|Other|Hot Wheels|Other|1:64|RRRumblers|1|0|0||||0
+HW71-6019|Other|Hot Wheels|Other|1:64|1971 Heavyweights|1|0|0||||0
+HW72-6021|Other|Hot Wheels|Other|1:64|1972 Hot Wheels|1|0|0||||0
+HW71-6184|Other|Hot Wheels|Other|1:64|1971 Hot Wheels|1|0|0||||0
+HW73-6184|Other|Hot Wheels|Other|1:64|1973 Hot Wheels|1|0|0||||0
+HW70-6422|Other|Hot Wheels|Other|1:64|1970 Hot Wheels|1|0|0||||0
+HW80-6422|Other|Hot Wheels|Other|1:64|Wisconsin Toy Company|1|0|0||||0
+HW05-67854|Other|Hot Wheels|Other|1:64|Speed Trap Raceway|1|0|0||||0
+HW08-67854|Other|Hot Wheels|Other|1:64|Speed Trap Raceway|1|0|0||||0
+HW73-6963|Other|Hot Wheels|Other|1:64|1973 Hot Wheels|1|0|0||||0
+HW04-6963|Other|Hot Wheels|Other|1:64|Car Wash|1|0|0||||0
+HW74-6964|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW83-6964|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW73-6965|Other|Hot Wheels|Other|1:64|1973 Hot Wheels|1|0|0||||0
+HW74-6965|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW73-6966|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW73-6967|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW75-6967|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW80-6967|Other|Hot Wheels|Other|1:64|Promotional|1|0|0||||0
+HW83-6967|Other|Hot Wheels|Other|1:64|France Release / Mexico Release|1|0|0||||0
+HW73-6972|Other|Hot Wheels|Other|1:64|1973 Hot Wheels|1|0|0||||0
+HW73-6973|Other|Hot Wheels|Other|1:64|List of 1973 Hot Wheels|1|0|0||||0
+HW92-7276|Other|Hot Wheels|Porsche|1:64|Automagic|1|0|0||||0
+HW85-7530|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-7530|Other|Hot Wheels|Other|1:64|Trailbusters|1|0|0||||0
+HW85-7531|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-7531|Other|Hot Wheels|Other|1:64|Speed Fleet|1|0|0||||0
+HW74-7620|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW80-7620|Other|Hot Wheels|Other|1:64|Wisconsin Toy Co.|1|0|0||||0
+HW74-7621|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW74-7630|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW82-7630|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW75-7644|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW75-7653|Other|Hot Wheels|Other|1:64|Flying Colors / Super Chromes|1|0|0||||0
+HW79-7653|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW75-7654|Other|Hot Wheels|Other|1:64|Flying Colors / Herfy's Promotion / Wisconsin Toy Company|1|0|0||||0
+HW83-7654|Mainline|Hot Wheels|Other|1:64|French Mainline / Mainline|1|0|0||||0
+HW75-7655|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW77-7655|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW75-7658|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW77-7658|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW83-7658|Other|Hot Wheels|Other|1:64|France Release / Italy Release|1|0|0||||0
+HW75-7659|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW83-7659|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW75-7660|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW75-7661|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW75-7664|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW75-7665|Other|Hot Wheels|Other|1:64|Flying Colors / Herfy's Promotion|1|0|0||||0
+HW77-7665|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW75-7670|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW77-7670|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW89-7670|Other|Hot Wheels|Other|1:64|Experimental Card / Speed Fleet|1|0|0||||0
+HW93-7670|Other|Hot Wheels|Other|1:64|Revealers|1|0|0||||0
+HW75-7671|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW87-7671|Other|Hot Wheels|Other|1:64|International|1|0|0||||0
+HW78-8235|Other|Hot Wheels|Other|1:64|Drag Strippers / Flying Colors|1|0|0||||0
+HW76-9119|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW83-9119|Other|Hot Wheels|Other|1:64|France Release|1|0|0||||0
+HW78-9120|Other|Hot Wheels|Other|1:64|Drag Strippers / Flying Colors|1|0|0||||0
+HW76-9183|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW76-9185|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW83-9185|Other|Hot Wheels|Other|1:64|Speed Machines|1|0|0||||0
+HW76-9202|Other|Hot Wheels|Other|1:64|Super Chromes|1|0|0||||0
+HW76-9203|Other|Hot Wheels|Other|1:64|Super Chromes|1|0|0||||0
+HW76-9204|Other|Hot Wheels|Other|1:64|Super Chromes|1|0|0||||0
+HW76-9205|Other|Hot Wheels|Other|1:64|Super Chromes|1|0|0||||0
+HW76-9207|Other|Hot Wheels|Other|1:64|Super Chromes|1|0|0||||0
+HW78-9208|Other|Hot Wheels|Other|1:64|Flying Colors / Speedway Specials|1|0|0||||0
+HW76-9240|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW76-9242|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW81-9242|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW85-9371|Other|Hot Wheels|Other|1:64|Action Command|1|0|0||||0
+HW90-9371|Other|Hot Wheels|Other|1:64|1990 Hot Wheels|1|0|0||||0
+HW88-9372|Other|Hot Wheels|Other|1:64|Action Command|1|0|0||||0
+HW90-9372|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW85-9375|Other|Hot Wheels|Jeep|1:64|Action Command|1|0|0||||0
+HW90-9375|Mainline|Hot Wheels|Jeep|1:64|Mainline|1|0|0||||0
+HW76-9378|Other|Hot Wheels|Other|1:64|Sizzlers II|1|0|0||||0
+HW76-9380|Other|Hot Wheels|Other|1:64|Sizzlers II|1|0|0||||0
+HW88-9380|Other|Hot Wheels|Other|1:64|1988 Hot Wheels Action Command|1|0|0||||0
+HW90-9380|Other|Hot Wheels|Other|1:64|1990 Hot Wheels|1|0|0||||0
+HW85-9525|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW88-9525|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW85-9526|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW87-9526|Other|Hot Wheels|Other|1:64|Workhorses|1|0|0||||0
+HW86-9532|Other|Hot Wheels|Chevrolet|1:64|The Hot Ones|1|0|0||||0
+HW89-9532|Other|Hot Wheels|Chevrolet|1:64|Speed Fleet|1|0|0||||0
+HW91-9532|Mainline|Hot Wheels|Chevrolet|1:64|Mainline|1|0|0||||0
+HW85-9538|Other|Hot Wheels|Other|1:64|Ultra Hots|1|0|0||||0
+HW85-9544|Other|Hot Wheels|Other|1:64|Real Riders|1|0|0||||0
+HW87-9544|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW85-9550|Other|Hot Wheels|Peterbilt|1:64|Workhorses|1|0|0||||0
+HW89-9550|Other|Hot Wheels|Peterbilt|1:64|Workhorses|1|0|0||||0
+HW96-9550|Mainline|Hot Wheels|Peterbilt|1:64|Mainline|1|0|0||||0
+HW97-95544|Other|Hot Wheels|Other|1:64|Road Repair|1|0|0||||0
+HW90-9580|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW91-9588|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW91-9599|Mainline|Hot Wheels|Ford|1:64|Early Times / Mainline|1|0|0||||0
+HW95-9599|Mainline|Hot Wheels|Ford|1:64|Mainline|1|0|0||||0
+HW77-9638|Other|Hot Wheels|Chevrolet|1:64|Flying Colors|1|0|0||||0
+HW84-9638|Mainline|Hot Wheels|Chevrolet|1:64|Mainline / The Hot Ones|1|0|0||||0
+HW77-9639|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW80-9639|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW82-9639|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW77-9641|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW82-9641|Mainline|Hot Wheels|Other|1:64|Mainlines|1|0|0||||0
+HW83-9641|Other|Hot Wheels|Other|1:64|France Release / Mexico Release|1|0|0||||0
+HW77-9644|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW83-9644|Other|Hot Wheels|Other|1:64|Speed Machines|1|0|0||||0
+HW95-9644|Other|Hot Wheels|Other|1:64|FAO Schwarz The History of Hot Wheels|1|0|0||||0
+HW77-9646|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW83-9646|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW79-9648|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW77-9649|Other|Hot Wheels|Other|1:64|Flying Colors|1|0|0||||0
+HW91-9767|Mainline|Hot Wheels|Other|1:64|Mainline|1|0|0||||0
+HW94-9767|Other|Hot Wheels|Other|1:64|Kinko's exclusive|1|0|0||||0
+HW13-BBF70|Other|Hot Wheels|Ferrari|1:64|Team Hot Wheels High-Speed Wheel|1|0|0||||0
+HW14-BDW54|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW16-BDW54|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW20-BDW54|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW14-BDW57|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW17-BDW57|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW14-BDW61|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW26-BDW61|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW14-BDW63|Other|Hot Wheels|Other|1:64|Super Rigs: Drivin' Wild|1|0|0||||0
+HW17-BDW63|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW14-BFM64|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW14-BFM65|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW17-BFM65|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW22-BFM65|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW14-BFM68|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW14-BFM70|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW14-BFM71|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW20-BFM71|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW15-BFM75|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW20-BFM75|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW14-BGK21|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW14-BHR17|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW22-BHR17|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW14-BHR20|Other|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
+HW15-BHR20|Other|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
+HW23-BHR20|Other|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
+HW14-BHR29|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW22-BHR29|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW11-BHR36|Other|Hot Wheels|Other|1:64|Color Shifters: X-Rays|1|0|0||||0
+HW14-BHR36|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR37|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR40|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW21-BHR40|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW11-BHR49|Other|Hot Wheels|Other|1:64|Color Shifters: Hypercolor|1|0|0||||0
+HW14-BHR49|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR50|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW20-BHR50|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW14-BHR53|Other|Hot Wheels|Pontiac|1:64|Color Shifters|1|0|0||||0
+HW20-BHR53|Other|Hot Wheels|Pontiac|1:64|Color Shifters|1|0|0||||0
+HW14-BHR54|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW22-BHR54|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW17-BHR56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW20-BHR56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW04-C6044|Other|Hot Wheels|Other|1:64|HWC.com 3: Real Riders|1|0|0||||0
+HW06-C6044|Other|Hot Wheels|Other|1:64|HWC.com 5|1|0|0||||0
+HW15-CFM30|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM38|Other|Hot Wheels|Lamborghini|1:64|Color Shifters|1|0|0||||0
+HW15-CFM40|Other|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
+HW19-CFM40|Other|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
+HW22-CFM40|Other|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
+HW15-CFM43|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-CFM43|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM48|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW21-CFM48|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW24-CFM48|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM51|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW23-CFM51|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CGC21|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW17-CGC21|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW15-CGJ37|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW17-CGJ37|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW15-CGJ43|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW19-CGJ43|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW24-CGJ43|Other|Hot Wheels|Other|1:64|Track Fleet|1|0|0||||0
+HW16-CJL38|Other|Hot Wheels|Ford|1:64|Fast & Furious|1|0|0||||0
+HW20-DHR78|Other|Hot Wheels|Ford|1:64|Mystery Models (Series 1)|1|0|0||||0
+HW16-DKF83|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW24-DKF83|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW16-FPC56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW24-FPC56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-FYV19|Other|Hot Wheels|Other|1:64|Marvel Character Cars|1|0|0||||0
+HW20-FYV19|Other|Hot Wheels|Other|1:64|Marvel Character Cars|1|0|0||||0
+HW05-G8126|Other|Hot Wheels|Other|1:64|AcceleRacers: Silencerz|1|0|0||||0
+HW19-GBF22|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW24-GBF22|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-GBF24|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW23-GBF24|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW16-GBF30|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-GFT25|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW22-GFT25|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW20-GJR53|Other|Hot Wheels|Other|1:64|Replica Entertainment: Wonder Woman 1984|1|0|0||||0
+HW22-GJR53|Other|Hot Wheels|Other|1:64|Replica Entertainment: Wonder Woman 1984|1|0|0||||0
+HW21-GRL67|Other|Hot Wheels|Other|1:64|Replica Entertainment: Knight Rider|1|0|0||||0
+HW21-GRT99|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW21-GRV13|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
+HW24-GRV13|Other|Hot Wheels|Other|1:64|Track Fleet|1|0|0||||0
+HW21-GRX17|Other|Hot Wheels|Other|1:64|HW Screen Time|1|0|0||||0
+HW20-GVL70|Other|Hot Wheels|MINI|1:64|Color Shifters|1|0|0||||0
+HW23-GVL70|Other|Hot Wheels|MINI|1:64|Color Shifters|1|0|0||||0
+HW21-GXT46|Other|Hot Wheels|Other|1:64|Wal-Mart Exclusive|1|0|0||||0
+HW25-GXT46|Other|Hot Wheels|Other|1:64|Wal-Mart Exclusive|1|0|0||||0
+HW14-H6291|Other|Hot Wheels|Other|1:64|Crash Curve|1|0|0||||0
+HW05-H6294|Other|Hot Wheels|Other|1:64|Batman Begins|1|0|0||||0
+HW23-HKB89|Other|Hot Wheels|Other|1:64|Hot Wheels RacerVerse|1|0|0||||0
+HW23-HKB95|Other|Hot Wheels|Other|1:64|Hot Wheels RacerVerse|1|0|0||||0
+HW23-HMW21|Other|Hot Wheels|Other|1:64|Promotional|1|0|0||||0
+HW23-HPR73|Other|Hot Wheels|Other|1:64|Pull-Back Speeders|1|0|0||||0
+HW26-HPR73|Other|Hot Wheels|Other|1:64|Pull-Back Speeders|1|0|0||||0
+HW23-HPR75|Other|Hot Wheels|Other|1:64|Pull-Back Speeders|1|0|0||||0
+HW24-HWH35|Other|Hot Wheels|Other|1:64|Pull-Back Speeders: HW Speed Graphics|1|0|0||||0
+HW26-HWH35|Other|Hot Wheels|Other|1:64|Pull-Back Speeders|1|0|0||||0
+HW24-HWH46|Other|Hot Wheels|Other|1:64|Pull-Back Speeders: Factory Fresh|1|0|0||||0
+HW26-HWH46|Other|Hot Wheels|Other|1:64|2026 Pull-Back Speeders|1|0|0||||0
+HW10-J3483|Other|Hot Wheels|Other|1:64|Oscar Mayer Promo|1|0|0||||0
+HW25-JCM50|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
+HW09-N3983|Other|Hot Wheels|Other|1:64|Racing Rigs|1|0|0||||0
+HW10-N3983|Other|Hot Wheels|Other|1:64|Racing Rigs / V-Rroom!|1|0|0||||0
+HW08-N4047|Other|Hot Wheels|Ford|1:64|HWC.com Exclusive|1|0|0||||0
+HW09-N4180|Other|Hot Wheels|Other|1:64|Connect Cars|1|0|0||||0
+HW13-N4180|Other|Hot Wheels|Other|1:64|Mystery Models|1|0|0||||0
+HW13-N6953|Other|Hot Wheels|Other|1:64|Pop Culture: Hanna-Barbera|1|0|0||||0
+HW09-P1771|Other|Hot Wheels|Other|1:64|Racing Rigs|1|0|0||||0
+HW10-P5038|Other|Hot Wheels|Other|1:64|Drop Force|1|0|0||||0
+HW14-P5038|Other|Hot Wheels|Other|1:64|Drop Force|1|0|0||||0
+HW10-R1073|Other|Hot Wheels|Other|1:64|Racing Rigs|1|0|0||||0
+HW11-R1073|Other|Hot Wheels|Other|1:64|Racing Rigs / Flatbed Farm Hauler|1|0|0||||0
+HW10-R1075|Other|Hot Wheels|Other|1:64|Racing Rigs|1|0|0||||0
+HW11-R1075|Other|Hot Wheels|Other|1:64|Racing Rigs / Drag Car Hauler|1|0|0||||0
+HW11-R7454|Other|Hot Wheels|Other|1:64|Mid-Air Madness|1|0|0||||0
+HW11-T4439|Other|Hot Wheels|Tesla|1:64|Speed Machines|1|0|0||||0
+HW13-T4439|Other|Hot Wheels|Tesla|1:64|Speed Machines|1|0|0||||0
+HW11-V2365|Other|Hot Wheels|Other|1:64|Racing Rigs|1|0|0||||0
+HW12-V2365|Other|Hot Wheels|Other|1:64|Racing Rigs / Muscle Mania|1|0|0||||0
+HW11-V2366|Other|Hot Wheels|Other|1:64|Racing Rigs (Mountain Mission)|1|0|0||||0
+HW12-V2366|Other|Hot Wheels|Other|1:64|Racing Rigs / Mountain Mission|1|0|0||||0
+HW11-W2309|Other|Hot Wheels|Lamborghini|1:64|Speed Machines|1|0|0||||0
+HW11-W2312|Other|Hot Wheels|Other|1:64|Speed Machines|1|0|0||||0
+HW11-W2313|Other|Hot Wheels|Other|1:64|Speed Machines|1|0|0||||0
+HW10-W2321|Other|Hot Wheels|Ferrari|1:64|Speed Machines|1|0|0||||0
+HW13-W2321|Other|Hot Wheels|Ferrari|1:64|Speed Machines|1|0|0||||0
