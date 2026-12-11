@@ -1,0 +1,59 @@
+# REFRESH THE SHOP PRICES EVERY DAY.
+#
+# The Where to buy prices are not in the database. They are read by the page from
+# p/prices.json, which this job rewrites from the shops' own public product lists
+# (tools/refresh_prices.py). It needs no secret: it uses the workflow's own token, so
+# it does not depend on SUPABASE_SERVICE_KEY. A shop that cannot be read is recorded as
+# such and the page keeps the last prices it had for it, marked as not re-checked.
+name: Refresh shop prices
+
+on:
+  schedule:
+    - cron: '40 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-prices
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the shops
+        run: |
+          python3 tools/refresh_prices.py \
+            --catalogue catalogue_publish.txt \
+            --seed tools/price_seed.json \
+            --prev p/prices.json \
+            --out p/prices.json
+
+      - name: Commit when something changed
+        id: commit
+        run: |
+          git config user.name "myMINI164 price refresh"
+          git config user.email "support@mymini164.com"
+          git add p/prices.json
+          if git diff --cached --quiet; then
+            echo "changed=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "Refresh shop prices"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+
+      # A push made with the workflow token does not start other workflows, so ask for
+      # the site deploy by name.
+      - name: Publish the site
+        if: steps.commit.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
