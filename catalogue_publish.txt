@@ -1973,7 +1973,7 @@ HW-2025-SURFSUP-05|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||4.99|0
 HW-2025-SURFSUP-04|Mainline series|Hot Wheels|Other|1:64||1|0|0|||4.99|0
 HW-2025-SURFSUP-03|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||4.99|0
 HW-2025-SURFSUP-02|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||4.99|0
-HW-2025-SURFSUP-01|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
+JCB67|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
 HW-2025-SURFSUP-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2025-BMWRACE|Car Culture|Hot Wheels|BMW|1:64||1|1|0|||22.99|0
 HW-CC-TWIN2025-SPOON|Car Culture|Hot Wheels|Honda|1:64||1|1|0|||22.99|0
