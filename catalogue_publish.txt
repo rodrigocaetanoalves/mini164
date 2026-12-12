@@ -87734,3 +87734,93 @@ AWCP7439|Auto World|Auto World|Ford|1:64||1|0|0||||0
 AWCP7438|Auto World|Auto World|Ford|1:64||1|0|0||||0
 AWCP7432|Auto World|Auto World|Ford|1:64||1|0|0||||0
 AWCP7431|Auto World|Auto World|Ford|1:64||1|0|0||||0
+Q010|Car Demon King|Car Demon King|MINI|1:64||1|0|0||||0
+Q011|Car Demon King|Car Demon King|Volkswagen|1:64||1|0|0||||0
+Q012|Car Demon King|Car Demon King|Porsche|1:64||1|0|0||||0
+Q013|Car Demon King|Car Demon King|Volkswagen|1:64||1|0|0||||0
+Q015|Car Demon King|Car Demon King|Porsche|1:64||1|0|0||||0
+Q019|Car Demon King|Car Demon King|Porsche|1:64||1|0|0||||0
+Q020|Car Demon King|Car Demon King|Nissan|1:64||1|0|0||||0
+Q021|Car Demon King|Car Demon King|Nissan|1:64||0|0|0||||0
+Q006|Car Demon King|Car Demon King|Ferrari|1:64||1|0|0||||0
+Q003|Car Demon King|Car Demon King|Ferrari|1:64||1|0|0||||0
+Q004|Car Demon King|Car Demon King|Ferrari|1:64||1|0|0||||0
+PGM-640205|PGM|PGM|Porsche|1:64||1|0|0||||0
+PGM-640803|PGM|PGM|Mazda|1:64||1|0|0||||0
+KS-058-433|GCD|GCD|Land Rover|1:64||1|0|0||||0
+KS-058-434|GCD|GCD|Land Rover|1:64||1|0|0||||0
+KS-058-435|GCD|GCD|Land Rover|1:64||1|0|0||||0
+KS-071-426|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+KS-071-427|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+KS-071-428|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+KS-071-429|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+KS-071-430|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+KS-071-431|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+PGM-640207|PGM|PGM|Porsche|1:64||1|0|0||||0
+PGM-640009|PGM|PGM|Porsche|1:64||1|0|0||||0
+KS-057-468|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-469|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-470|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-471|GCD|GCD|Cadillac|1:64||1|0|0||||0
+PGM-640411|PGM|PGM|Lamborghini|1:64||1|0|0||||0
+PGM-640804|PGM|PGM|Mazda|1:64||1|0|0||||0
+PGM-640208|PGM|PGM|Porsche|1:64||1|0|0||||0
+KS-057-560|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-561|GCD|GCD|Cadillac|1:64||1|0|0||||0
+PGM-640210|PGM|PGM|Porsche|1:64||1|0|0||||0
+KS-069-549|GCD|GCD|Mercedes-Benz|1:64||1|0|0||||0
+KS-063-556|GCD|GCD|Mitsubishi|1:64||1|0|0||||0
+KS-022-522|GCD|GCD|Ford|1:64||1|0|0||||0
+KS-022-523|GCD|GCD|Ford|1:64||1|0|0||||0
+KS-022-564|GCD|GCD|Ford|1:64||1|0|0||||0
+KS-022-565|GCD|GCD|Ford|1:64||1|0|0||||0
+KS-056-601|GCD|GCD|Lincoln|1:64||1|0|0||||0
+KS-056-602|GCD|GCD|Lincoln|1:64||1|0|0||||0
+KS-056-603|GCD|GCD|Lincoln|1:64||1|0|0||||0
+KS-067-664|GCD|GCD|Other|1:64||1|0|0||||0
+KS-067-662|GCD|GCD|Other|1:64||1|0|0||||0
+KS-057-559|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-094-501|GCD|GCD|Lamborghini|1:64||1|0|0||||0
+KS-094-505|GCD|GCD|Lamborghini|1:64||1|0|0||||0
+KS-068-568|GCD|GCD|Toyota|1:64||1|0|0||||0
+KS-069-617|GCD|GCD|Mercedes-Benz|1:64||1|0|0||||0
+KS-094-502|GCD|GCD|Lamborghini|1:64||1|0|0||||0
+KS-094-506|GCD|GCD|Lamborghini|1:64||1|0|0||||0
+KS-060-511|GCD|GCD|Toyota|1:64||1|0|0||||0
+KS-060-512|GCD|GCD|Toyota|1:64||1|0|0||||0
+KS-060-513|GCD|GCD|Toyota|1:64||1|0|0||||0
+KS-069-619|GCD|GCD|Mercedes-Benz|1:64||1|0|0||||0
+KS-120-589|GCD|GCD|Other|1:64||1|0|0||||0
+KS-022-524|GCD|GCD|Ford|1:64||1|0|0||||0
+KS-079-645|GCD|GCD|Nissan|1:64||1|0|0||||0
+KS-041-573|GCD|GCD|Toyota|1:64||1|0|0||||0
+KS-057-672|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-673|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-674|GCD|GCD|Cadillac|1:64||1|0|0||||0
+KS-057-675|GCD|GCD|Cadillac|1:64||1|0|0||||0
+W64-0038|Works Model|Works Model|Toyota|1:64||0|0|0||||0
+KS-064-492|GCD|GCD|Toyota|1:64||1|0|0||||0
+KS-067-665|GCD|GCD|Other|1:64||1|0|0||||0
+W64-0028|Works Model|Works Model|Honda|1:64||0|0|0||||0
+W64-0010|Works Model|Works Model|Toyota|1:64||0|0|0||||0
+TOP64-008|Top Lux|Top Lux|Ferrari|1:64||1|0|0||||0
+TOP64-006|Top Lux|Top Lux|Ford|1:64||1|0|0||||0
+W64-0027|Works Model|Works Model|Mitsubishi|1:64||0|0|0||||0
+W64-0012|Works Model|Works Model|Honda|1:64||0|0|0||||0
+KS-067-661|GCD|GCD|Other|1:64||1|0|0||||0
+KS-067-663|GCD|GCD|Other|1:64||1|0|0||||0
+PGM-640805|PGM|PGM|Mazda|1:64||0|0|0||||0
+KS-053-728|GCD|GCD|Land Rover|1:64||1|0|0||||0
+KS-053-727|GCD|GCD|Land Rover|1:64||1|0|0||||0
+KS-056-709|GCD|GCD|Lincoln|1:64||0|0|0||||0
+KS-056-710|GCD|GCD|Lincoln|1:64||0|0|0||||0
+PGM-640010|PGM|PGM|Porsche|1:64||1|0|0||||0
+TAO640004|TopArt|TopArt|Lamborghini|1:64||1|0|0||||0
+TAO640003|TopArt|TopArt|Lamborghini|1:64||1|0|0||||0
+PGM-640314|PGM|PGM|Porsche|1:64||1|0|0||||0
+PGM-641101|PGM|PGM|Nissan|1:64||1|0|0||||0
+W64-0044|Works Model|Works Model|Nissan|1:64||0|0|0||||0
+W64-0021|Works Model|Works Model|Mitsubishi|1:64||1|0|0||||0
+114600015|Kilo Works|Kilo Works;NZG|Mercedes-Benz|1:64||1|0|0||||0
+W64-0049|Works Model|Works Model|Mitsubishi|1:64||0|0|0||||0
+W64-0058|Works Model|Works Model|Nissan|1:64||0|0|0||||0
