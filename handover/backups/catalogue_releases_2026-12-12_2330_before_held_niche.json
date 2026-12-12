@@ -1,0 +1,7 @@
+{
+"table": "public.catalogue_releases",
+"exported_at": "2026-12-12 23:30 (UK), before inserting 90 rows",
+"note": "Insert only. None of the 90 codes existed and no existing row was touched, so there were no affected rows to export.",
+"table_total_before": 87914,
+"rows": []
+}

@@ -7585,3 +7585,122 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | AWCP7438 | Auto World | 2017 Ford Mustang GT, Texaco | Ford | 1:64 | AW-MJ-7438 | https://modelmatic.uk/products/2017-ford-mustang-gt-texaco |
 | AWCP7432 | Auto World | Ford GT 40 | Ford | 1:64 | AW-MJ-7432 | https://modelmatic.uk/products/ford-gt-42 |
 | AWCP7431 | Auto World | Ford GT 40 | Ford | 1:64 | AW-MJ-7431 | https://modelmatic.uk/products/ford-gt-41 |
+
+## 2026-12-12 23:30 (UK)
+
+### Push: held niche brands, after Rodrigo's answers of 23:30
+
+- Rodrigo's rule: where the site already has rows for a brand, follow the site's existing form.
+- Commit: d9614d05b6754812b9a81c76d0b677ad55d5e06c
+- Patched on top of: p/app-7ccaa5b28e30.js
+- New bundle: p/app-492b130b5a27.js
+- Catalogue rows: 87,734 to 87,824 (90 added: GCD 53, PGM 12, Car Demon King 11, Works Model 9, Top Lux 2, TopArt 2, Kilo Works 1)
+- Detail slots: p/d/350.json filled; new block p/d/351.json. DETAIL_BLOCKS 351 to 352. DETAIL_VER c9a019a50909 to 477a3b32ef80.
+- Photos added: none
+- catalogue_publish.txt: 90 lines appended (the collab row carries both makers, Kilo Works;NZG, like MGT00128)
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2330_before_held_niche.json
+- Supabase: 90 rows inserted, none skipped; table 87,914 to 88,004. Guard fingerprint 1d59756789daa5492baaab127f2b75d0; returned fingerprint of code and marque matches the bundle (dcf75fee8f680d78a5fec1c55f482b80).
+- GCD: 53 KS- codes that Horizon Diecast sells as Shadow Pro, filed under GCD and stored like the existing KS- rows (brand GCD, scale in the scr field, number field b set to the last three digits). Five more KS- codes were already on the site.
+- PGM: 12 codes as printed, without a letter. Not added: PGM-640211, PGM-640413, PGM-640703, PGM-641201 (the site has them with a version suffix) and PGM-640702 (same car as PGM-R35-MB-ORD); all five in corrections.csv.
+- Car Demon King: 11 Q series codes in the site's form, without DKA- (DKA-Q010 on the maker artwork becomes Q010). Still held: Horizon's Q005, Q007, Q009 and Q010 for the Volkswagen T1 M&M vans, because the maker artwork uses Q006 and Q010 for other cars; DKA-K001, because the site has no K code to copy.
+- Top Lux: TOP64-006 and TOP64-008 as Horizon prints them. TL64008 at KRW is the same car as TOP64-008, so it is one row. Still held: TL64006, TL64009, TL64010, TL64052, TL64054. Horizon sells TL64006 (911 GT3 R Iron Dames) and TOP64-006 (Ford Mustang GT3) as different cars, so TL64 numbers do not convert one to one to TOP64-0nn. TL647246 (research had it misread as TL64724) also held.
+- Works Model: nine codes in the W64-00nn form (Horizon prints W640038, KRW prints W64-044).
+- TopArt: TAO640003 and TAO640004 without the hyphen KRW prints.
+- Kilo Works x NZG: 114600015 as a collab row (bs Kilo Works and NZG, cb 'Kilo Works × NZG').
+- JC0001 still held: the three listing pictures at KRW show the model only, no code, so JIC could not be confirmed.
+- Still held as before: Trends Hobby (39), Whelart (8), six Supcar codes that are Shelby Collectibles codes, six Mysterious, KLW0036-17.
+- Same-car check: code against every row, then name against rows of the same brand, and against codes of the same brand that begin with the new code.
+- Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 86,782 to 86,872 (+90), KS-058-433, Q010, PGM-640205, 114600015, TOP64-006, W64-0038 and TAO640003 found by search.
+
+| Code | Brand | Name | Marque | Scale | Released | Research code | Source URL | Versions under this code |
+|---|---|---|---|---|---|---|---|---|
+| Q010 | Car Demon King | Mini Cooper, Q version (caricature), Chrome Gulf | MINI | 1:64 | yes | DKA-Q010 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-bmw-mini-cooper-q-version-chrome-gulf-dka-q010-1 |  |
+| Q011 | Car Demon King | Volkswagen Beetle RWB, Q version (caricature), Chrome Gulf | Volkswagen | 1:64 | yes | DKA-Q011 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-volkswagen-q-version-beetle-chrome-gulf-dka-q011-1 |  |
+| Q012 | Car Demon King | Porsche RWB 930, Q version (caricature), Bone Dragon livery | Porsche | 1:64 | yes | DKA-Q012 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-porsche-rwb-930-q-version-bone-dragon-livery-dka-q012 |  |
+| Q013 | Car Demon King | Volkswagen Beetle RWB, Q version (caricature), Moon Gold | Volkswagen | 1:64 | yes | DKA-Q013 | https://horizondiecast.com/products/demon-king-auto-1-64-beetle-q-version-moon-gold-q013 |  |
+| Q015 | Car Demon King | Porsche RWB 930, Q version (caricature) | Porsche | 1:64 | yes | DKA-Q015 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-ferrari-f40-lbwk-7-11-livery-dka-101-copy |  |
+| Q019 | Car Demon King | Porsche RWB 930, Q version (caricature), Singapore Diecast Expo (SDE) 2026 limited edition | Porsche | 1:64 | yes | DKA-Q019 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-nissan-r35-singapore-exhibition-limited-edition-dka-122-copy |  |
+| Q020 | Car Demon King | Nissan GT-R R35-RR, Q version (caricature), Bone Dragon livery | Nissan | 1:64 | yes | DKA-Q020 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-q-version-r35-rr-bone-dragon-livery-dka-q020 |  |
+| Q021 | Car Demon King | Nissan GT-R R35-RR, Q version (caricature), Fast & Furious livery | Nissan | 1:64 | no | DKA-Q021 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-q-version-r35-rr-fast-furious-livery-dka-q021 |  |
+| Q006 | Car Demon King | Ferrari F40 LBWK, Q version (caricature), Pilot livery, chrome | Ferrari | 1:64 | yes | DKA-Q006 | https://horizondiecast.com/products/demon-king-auto-1-64-ferrari-q-version-f40-pilot-chrome |  |
+| Q003 | Car Demon King | Ferrari F40, Q version (caricature), Blue | Ferrari | 1:64 | yes | DKA-Q003 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-ferrari-supercar-q-version-f40-2-colours |  |
+| Q004 | Car Demon King | Ferrari F40, Q version (caricature), Pink | Ferrari | 1:64 | yes | DKA-Q004 | https://horizondiecast.com/products/preorder-demon-king-auto-1-64-ferrari-supercar-q-version-f40-2-colours |  |
+| PGM-640205 | PGM | Porsche RWB 930 | Porsche | 1:64 | yes | PGM-640205 | https://horizondiecast.com/products/pgm-1-64-porsche-rwb-930-diecast-rwb930-pgm-640205 |  |
+| PGM-640803 | PGM | Mazda FD3S RX7 White Colour - Fully Opened Model, Regular Version | Mazda | 1:64 | yes | PGM-640803 | https://horizondiecast.com/products/preorder-pgm-1-64-fd3s-rx7-white-colour-fully-opened-model |  |
+| KS-058-433 | GCD | Land Rover Discovery, Green | Land Rover | 1:64 | yes | KS-058-433 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-land-rover-discovery-2-colours |  |
+| KS-058-434 | GCD | Land Rover Discovery - Brown Gray | Land Rover | 1:64 | yes | KS-058-434 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-land-rover-discovery-brown-gray |  |
+| KS-058-435 | GCD | Land Rover Discovery - Police Livery | Land Rover | 1:64 | yes | KS-058-435 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-land-rover-discovery-police-livery |  |
+| KS-071-426 | GCD | Mitsubishi Pajero V97, Silver | Mitsubishi | 1:64 | yes | KS-071-426 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-pajero-v97-6-colours |  |
+| KS-071-427 | GCD | Mitsubishi Pajero V97, White | Mitsubishi | 1:64 | yes | KS-071-427 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-pajero-v97-6-colours |  |
+| KS-071-428 | GCD | Mitsubishi Pajero V97, Gold | Mitsubishi | 1:64 | yes | KS-071-428 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-pajero-v97-6-colours |  |
+| KS-071-429 | GCD | Mitsubishi Pajero V97, Brown | Mitsubishi | 1:64 | yes | KS-071-429 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-pajero-v97-6-colours |  |
+| KS-071-430 | GCD | Mitsubishi Pajero V97, Black | Mitsubishi | 1:64 | yes | KS-071-430 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-pajero-v97-6-colours |  |
+| KS-071-431 | GCD | Mitsubishi Pajero V97, Green | Mitsubishi | 1:64 | yes | KS-071-431 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-pajero-v97-6-colours |  |
+| PGM-640207 | PGM | Porsche RWB930 - Violet Purple, Regular Version | Porsche | 1:64 | yes | PGM-640207 | https://horizondiecast.com/products/preorder-pgm-1-64-porsche-rwb930-violet-purple |  |
+| PGM-640009 | PGM | Porsche RWB 964 Black Apple Livery | Porsche | 1:64 | yes | PGM-640009 | https://horizondiecast.com/products/pgm-1-64-porsche-rwb-964-black-apple-livery-pgm-640009 | Rectangle Base; Round Base |
+| KS-057-468 | GCD | Cadillac Escalade ESV, Pearl White | Cadillac | 1:64 | yes | KS-057-468 | https://horizondiecast.com/products/shadow-pro-1-64-cadillac-escalade-esv-4-colors |  |
+| KS-057-469 | GCD | Cadillac Escalade ESV, Burgundy | Cadillac | 1:64 | yes | KS-057-469 | https://horizondiecast.com/products/shadow-pro-1-64-cadillac-escalade-esv-4-colors |  |
+| KS-057-470 | GCD | Cadillac Escalade ESV, Dark Grey | Cadillac | 1:64 | yes | KS-057-470 | https://horizondiecast.com/products/shadow-pro-1-64-cadillac-escalade-esv-4-colors |  |
+| KS-057-471 | GCD | Cadillac Escalade ESV, Black | Cadillac | 1:64 | yes | KS-057-471 | https://horizondiecast.com/products/shadow-pro-1-64-cadillac-escalade-esv-4-colors |  |
+| PGM-640411 | PGM | LBWK Lamborghini Aventador LP700-4 Ice Blue | Lamborghini | 1:64 | yes | PGM-640411 | https://horizondiecast.com/products/preorder-pgm-1-64-lbwk-lp700-4 |  |
+| PGM-640804 | PGM | Mazda RX7 Red Color, Regular Version (Rectangular display base) | Mazda | 1:64 | yes | PGM-640804 | https://horizondiecast.com/products/preorder-pgm-1-64-mazda-rx7-red-color |  |
+| PGM-640208 | PGM | Porsche RWB 930 Cement Grey, Regular Version | Porsche | 1:64 | yes | PGM-640208 | https://horizondiecast.com/products/preorder-pgm-1-64-porsche-rwb-930-cement-grey |  |
+| KS-057-560 | GCD | Cadillac Escalade ESV, Silver | Cadillac | 1:64 | yes | KS-057-560 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-escalade-esv-2-colors |  |
+| KS-057-561 | GCD | Cadillac Escalade ESV, Green | Cadillac | 1:64 | yes | KS-057-561 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-escalade-esv-2-colors |  |
+| PGM-640210 | PGM | Porsche RWB930 Baphomet Demon, Regular Version (Rectangle Base) | Porsche | 1:64 | yes | PGM-640210 | https://horizondiecast.com/products/preorder-pgm-1-64-porsche-rwb930-baphomet-demon-pgm-640210-2-versions |  |
+| KS-069-549 | GCD | Actros Transporter Truck Yellow Adac Livery | Mercedes-Benz | 1:64 | yes | KS-069-549 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-actros-transporter-truck-yellow-adac-livery |  |
+| KS-063-556 | GCD | Mitsubishi Fuso Fighter(1024) 2017 -Spoon Chrome Blue (RHD) | Mitsubishi | 1:64 | yes | KS-063-556 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-mitsubishi-fuso-fighter1024-2017-spoon-chrome-blue-rhd-ks-063-556 |  |
+| KS-022-522 | GCD | Ford Bronco, Yellow | Ford | 1:64 | yes | KS-022-522 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-ford-bronco-4-colours-ks-022-522-ks-022-523-ks-022-564-ks-022-565 |  |
+| KS-022-523 | GCD | Ford Bronco, White with Stripes | Ford | 1:64 | yes | KS-022-523 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-ford-bronco-4-colours-ks-022-522-ks-022-523-ks-022-564-ks-022-565 |  |
+| KS-022-564 | GCD | Ford Bronco, Black | Ford | 1:64 | yes | KS-022-564 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-ford-bronco-4-colours-ks-022-522-ks-022-523-ks-022-564-ks-022-565 |  |
+| KS-022-565 | GCD | Ford Bronco, White | Ford | 1:64 | yes | KS-022-565 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-ford-bronco-4-colours-ks-022-522-ks-022-523-ks-022-564-ks-022-565 |  |
+| KS-056-601 | GCD | Lincoln Navigator, Green | Lincoln | 1:64 | yes | KS-056-601 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-lincoln-navigator-3-colours |  |
+| KS-056-602 | GCD | Lincoln Navigator, Blue | Lincoln | 1:64 | yes | KS-056-602 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-lincoln-navigator-3-colours |  |
+| KS-056-603 | GCD | Lincoln Navigator, Grey | Lincoln | 1:64 | yes | KS-056-603 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-lincoln-navigator-3-colours |  |
+| KS-067-664 | GCD | Ram 1500 TRX 2023 Pickup, Black | Other | 1:64 | yes | KS-067-664 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-tyrannosaurus-rex-pickup-2-colours |  |
+| KS-067-662 | GCD | Ram 1500 TRX 2023 Pickup, Blue | Other | 1:64 | yes | KS-067-662 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-tyrannosaurus-rex-pickup-2-colours |  |
+| KS-057-559 | GCD | Escalade ESV Black | Cadillac | 1:64 | yes | KS-057-559 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-escalade-esv-black-ks-057-559 |  |
+| KS-094-501 | GCD | Lamborghini LM002 LHD, Red | Lamborghini | 1:64 | yes | KS-094-501 | https://horizondiecast.com/products/preorder-shadow-1-64-lamborghini-lm002-lhd-2-colours-ks-094-501-ks-094-503 |  |
+| KS-094-505 | GCD | Lamborghini LM002 LHD, Green | Lamborghini | 1:64 | yes | KS-094-505 | https://horizondiecast.com/products/preorder-shadow-1-64-lamborghini-lm002-lhd-2-colours-ks-094-501-ks-094-503 |  |
+| KS-068-568 | GCD | Toyota Sequoia TRD PRO LHD, Purple | Toyota | 1:64 | yes | KS-068-568 | https://horizondiecast.com/products/preorder-shadow-1-64-toyota-sequoia-trd-pro-lhd-2-colours-ks-068-568-ks-068-570 |  |
+| KS-069-617 | GCD | Actros Benz Trailer Blackbird (LHD) | Mercedes-Benz | 1:64 | yes | KS-069-617 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-actros-benz-trailer-blackbird-lhd-ks-069-618 |  |
+| KS-094-502 | GCD | Lamborghini LM002 LHD Black/ Blue, Black | Lamborghini | 1:64 | yes | KS-094-502 | https://horizondiecast.com/products/shadow-1-64-lamborghini-lm002-lhd-2-colours |  |
+| KS-094-506 | GCD | Lamborghini LM002 LHD Black/ Blue, Blue | Lamborghini | 1:64 | yes | KS-094-506 | https://horizondiecast.com/products/shadow-1-64-lamborghini-lm002-lhd-2-colours |  |
+| KS-060-511 | GCD | Toyota Tacoma TRD PRO 2022-LHD, White | Toyota | 1:64 | yes | KS-060-511 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-toyota-tacoma-trd-pro-2022-lhd-white-ks-060-511 |  |
+| KS-060-512 | GCD | Toyota Tacoma TRD PRO 2022-LHD, Gray | Toyota | 1:64 | yes | KS-060-512 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-toyota-tacoma-trd-pro-2022-lhd-white-ks-060-511 |  |
+| KS-060-513 | GCD | Toyota Tacoma TRD PRO 2022-LHD, White Livery | Toyota | 1:64 | yes | KS-060-513 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-toyota-tacoma-trd-pro-2022-lhd-white-ks-060-511 |  |
+| KS-069-619 | GCD | Mercedes Benz Actros Gigaspace Truck Gulf Livery | Mercedes-Benz | 1:64 | yes | KS-069-619 | https://horizondiecast.com/products/shadow-pro-1-64-mercedes-benz-actros-gigaspace-truck-gulf-livery-ks-069-619 |  |
+| KS-120-589 | GCD | CAR Carrier Trailer, Black+orange | Other | 1:64 | yes | KS-120-589 | https://horizondiecast.com/products/preorder-shadow-1-64-car-carrier-trailer-black-orange-ks-120-589 |  |
+| KS-022-524 | GCD | Ford Bronco LHD Blue | Ford | 1:64 | yes | KS-022-524 | https://horizondiecast.com/products/preorder-shadow-1-64-toyota-supra-a7o-rhd-yellow-white-ll-033-254-copy |  |
+| KS-079-645 | GCD | Nissan Patrol GR (Y60), LHD Silver | Nissan | 1:64 | yes | KS-079-645 | https://horizondiecast.com/products/gcd-1-64-nissan-patrol-gr-y60-lhd-silver-ks-079-645 |  |
+| KS-041-573 | GCD | 2022 Toyota GR Corolla LHD rain-x | Toyota | 1:64 | yes | KS-041-573 | https://horizondiecast.com/products/shadow-pro-1-64-2022-toyota-gr-corolla-lhd-rain-x-ks-041-573 |  |
+| KS-057-672 | GCD | Cadillac Escalade SUV, Orange | Cadillac | 1:64 | yes | KS-057-672 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-cadillac-escalade-suv-4-colours |  |
+| KS-057-673 | GCD | Cadillac Escalade SUV, Green | Cadillac | 1:64 | yes | KS-057-673 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-cadillac-escalade-suv-4-colours |  |
+| KS-057-674 | GCD | Cadillac Escalade SUV, Purple | Cadillac | 1:64 | yes | KS-057-674 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-cadillac-escalade-suv-4-colours |  |
+| KS-057-675 | GCD | Cadillac Escalade SUV, White | Cadillac | 1:64 | yes | KS-057-675 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-cadillac-escalade-suv-4-colours |  |
+| W64-0038 | Works Model | Toyota GR Supra A90 MK5 DarwinPRO | Toyota | 1:64 | no | W64-0038 | https://horizondiecast.com/products/preorder-works-model-1-64-toyota-celica-gt-four-st185-wrc-w640033-copy |  |
+| KS-064-492 | GCD | Toyota Tundra TRD PRO Yellow | Toyota | 1:64 | yes | KS-064-492 | https://horizondiecast.com/products/shadow-pro-1-64-toyota-tundra-trd-pro-silver-ks-064-492 |  |
+| KS-067-665 | GCD | Ram 1500 TRX 2023 Pickup Yellow | Other | 1:64 | yes | KS-067-665 | https://horizondiecast.com/products/preorder-shadow-pro-1-64-ram-1500-trx-2023-pickup-yellow-ks-067-666 |  |
+| W64-0028 | Works Model | Amuse S2000 GT1 Turbo White | Honda | 1:64 | no | W64-0028 | https://horizondiecast.com/products/preorder-works-model-1-64-amuse-s2000-gt1-turbo-white-w640028 |  |
+| W64-0010 | Works Model | Toyota Grmn Yaris White | Toyota | 1:64 | no | W64-0010 | https://horizondiecast.com/products/preorder-works-model-1-64-toyota-grmn-yaris-whtie-w640010 |  |
+| TOP64-008 | Top Lux | Ferrari 296 GT3 Red Bull #69 2024 | Ferrari | 1:64 | yes | TOP64-008 | https://horizondiecast.com/products/preorder-top-lux-1-64-296gt3-red-bull-69-2024-top64-008 |  |
+| TOP64-006 | Top Lux | Ford Mustang GT3 2025 DTM Race | Ford | 1:64 | yes | TOP64-006 | https://horizondiecast.com/products/preorder-top-lux-1-64-ford-mustang-gt3-2025-dtm-race-top64-006 |  |
+| W64-0027 | Works Model | Mitsubishi Pajero Evolution Silver | Mitsubishi | 1:64 | no | W64-0027 | https://horizondiecast.com/products/preorder-works-1-64-amuse-s2000-yellow-w640012-copy |  |
+| W64-0012 | Works Model | Amuse S2000 Yellow | Honda | 1:64 | no | W64-0012 | https://horizondiecast.com/products/preorder-works-1-64-toyota-grmn-yaris-gray-w640026-copy |  |
+| KS-067-661 | GCD | RAM 1500 TRX T-Rex Pickup Truck, Red | Other | 1:64 | yes | KS-067-661 | https://horizondiecast.com/products/shadow-pro-1-64-tyrannosaurus-rex-pickup-red-ks-067-661 |  |
+| KS-067-663 | GCD | RAM 1500 TRX T-Rex Pickup Truck, Grey | Other | 1:64 | yes | KS-067-663 | https://horizondiecast.com/products/shadow-pro-1-64-tyrannosaurus-rex-pickup-red-ks-067-661 |  |
+| PGM-640805 | PGM | Mazda RX-7 Black, Regular | Mazda | 1:64 | no | PGM-640805 | https://horizondiecast.com/products/preorder-pgm-1-64-mazda-rx-7-black-pgm-640805-2-versions |  |
+| KS-053-728 | GCD | Land Rover Defender 6x6 Yellow (RHD) with accessories | Land Rover | 1:64 | yes | KS-053-728 | https://horizondiecast.com/products/shadow-pro-1-64-land-rover-defender-6x6-yellow-rhd-with-accessories-ks-053-728 |  |
+| KS-053-727 | GCD | Land Rover Defender 6x6 Red (RHD) with accessories | Land Rover | 1:64 | yes | KS-053-727 | https://horizondiecast.com/products/shadow-pro-1-64-land-rover-defener-6x6-red-rhd-with-accessories-ks-053-727 |  |
+| KS-056-709 | GCD | Lincoln Navigator L, White | Lincoln | 1:64 | no | KS-056-709 | https://horizondiecast.com/products/preorder-shadow-1-64-bmw-m3-e30-2-colours-ll-084-340-ll-084-343-copy |  |
+| KS-056-710 | GCD | Lincoln Navigator L, Black | Lincoln | 1:64 | no | KS-056-710 | https://horizondiecast.com/products/preorder-shadow-1-64-bmw-m3-e30-2-colours-ll-084-340-ll-084-343-copy |  |
+| PGM-640010 | PGM | RWB930 89# White Apple - fully opening | Porsche | 1:64 | yes | PGM-640010 | https://krwmodels.uk/products/1-64-rwb930-89-white-apple-fully-opening-diecast-pgm-640010 | Standard plinth and case; Deluxe plinth and case |
+| TAO640004 | TopArt | Liberty Walk Black Lamborghini Countach 2025 The Show Malaysia | Lamborghini | 1:64 | yes | TAO640004 | https://krwmodels.uk/products/1-64-liberty-walk-black-lamborghini-countach-2025-the-model-car-show-malaysia-topart |  |
+| TAO640003 | TopArt | Liberty Walk Black Lamborghini Countach Glossy Black #41 edition | Lamborghini | 1:64 | yes | TAO640003 | https://krwmodels.uk/products/1-64-liberty-walk-black-lamborghini-countach-glossy-black-41-edition-topart-tao-640003 |  |
+| PGM-640314 | PGM | RWB - Purple Army Girl | Porsche | 1:64 | yes | PGM-640314 | https://krwmodels.uk/products/1-64-rwb-purple-army-girl-pgm-models-pgm-640314-2-options | Rectangle - Standard; Circular - Deluxe |
+| PGM-641101 | PGM | Nissan GT-R R32 Metallic Gray | Nissan | 1:64 | yes | PGM-641101 | https://krwmodels.uk/products/1-64-nissan-gt-r-r32-metallic-gray-pgm-models-pgm-641101-2-options | Rectangle - Standard; Circular - Deluxe |
+| W64-0044 | Works Model | R33 LM Stealth Grey | Nissan | 1:64 | no | W64-0044 | https://krwmodels.uk/products/1-64-r33-lm-stealth-grey-works-models-w64-044-pre-order |  |
+| W64-0021 | Works Model | Mitsubishi Lancer Evolution VI T.M.E. Green TDE 2026 Event Exclusive | Mitsubishi | 1:64 | yes | W64-0021 | https://mobilegaragehk.com/products/works-model-w640021-mitsubishi-lancer-evolution-vi-t-m-e-green-tde-2026-event-exclusive |  |
+| 114600015 | Kilo Works x NZG | Mercedes-AMG GT3 Evo Toro Racing Champion 2-Car Set Macau Exclusive | Mercedes-Benz | 1:64 | yes | 114600015 | https://mobilegaragehk.com/products/kilo-works-x-nzg-114600015-114600016-mercedes-amg-gt3-evo-toro-racing-champion-2-car-set-macau-exclusive |  |
+| W64-0049 | Works Model | Mitsubishi Pajero Evolution Red | Mitsubishi | 1:64 | no | W64-0049 | https://mobilegaragehk.com/products/works-model-w640049-mitsubishi-pajero-evolution-red |  |
+| W64-0058 | Works Model | Nissan Skyline GT-R (R33) Jgtc Calsonic #1 | Nissan | 1:64 | no | W64-0058 | https://mobilegaragehk.com/products/works-model-w640058-nissan-skyline-gt-r-r33-jgtc-calsonic-1 |  |
