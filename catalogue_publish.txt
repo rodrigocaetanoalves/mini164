@@ -85467,3 +85467,16 @@ JLSS004|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
 86513|Greenlight|Greenlight|Pontiac|1:43||1|0|0||||0
 86517|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
 19021|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
+AW298|Auto World|Auto World|Dodge|1:18||1|0|0||||0
+AW272|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
+JLSP277A|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+JLSP277B|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+JLSP189B|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+JLSP279A|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+JLSP279B|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+AWN068|Auto World|Auto World|Dodge|1:24||0|0|0||||0
+JLSP433|Johnny Lightning|Johnny Lightning|Subaru|1:64||1|0|0||||0
+AWN063|Auto World|Auto World|Other|1:24||1|0|0||||0
+AWN061|Auto World|Auto World|Chevrolet|1:24||1|0|0||||0
+AWN056|Auto World|Auto World|Toyota|1:24||1|0|0||||0
+JNM20|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
