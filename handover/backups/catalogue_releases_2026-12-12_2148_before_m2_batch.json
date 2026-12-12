@@ -1,0 +1,7 @@
+{
+"table": "public.catalogue_releases",
+"exported_at": "2026-12-12 21:48 (UK), before inserting 2,115 rows",
+"note": "Insert only. None of the 2,115 codes existed and no existing M2 Machines row was touched, so there were no affected rows to export.",
+"table_total_before": 83347,
+"rows": []
+}
