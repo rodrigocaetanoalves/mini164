@@ -1,0 +1,6 @@
+code,brand,issue,suggested_fix,evidence,logged
+630301001,AR Box,Title reads 'BMW lsetta' with a lower-case L in place of the capital I,BMW Isetta Orange Camping Set with trailer,Existing row text in the live bundle,2026-12-12
+630302001,AR Box,Title reads 'BMW lsetta' with a lower-case L in place of the capital I,BMW Isetta Red Fire Engine Set,Existing row text in the live bundle,2026-12-12
+TM646104,Time Micro,Title carries a shop typo ('Normal Veriosn') and an em dash; many Time Micro titles copied from Horizon share both,"Land Rover Defender Marlboro, Normal Version",Existing row text in the live bundle,2026-12-12
+TM646704,Time Micro,"2 container truck titles read 'Mercedes-Benz Actors' (codes: TM646704 TM646705)",Mercedes-Benz Actros,Existing row text in the live bundle,2026-12-12
+640000301,AR Box,"NOT ADDED. KRW Models prints 640000301 for the RWB 930 Apple, while Horizon Diecast, Hanz Driven and PK Diecast print 6K0000301 for the same car. Neither code is on the site yet","Settle which code is on the box, then add one row",https://krwmodels.uk (RWB 930 Apple listing) against https://horizondiecast.com (AR Box RWB 930 Apple listing),2026-12-12
