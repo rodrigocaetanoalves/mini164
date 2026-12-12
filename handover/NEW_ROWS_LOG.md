@@ -4977,3 +4977,214 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | 32500-MJS04-C | Volkswagen Double Cab Camper | Volkswagen | 1:64 | M2-32500-MJS04-C | https://modelmatic.uk/products/volkswagen-double-cab-camper-2 |
 | 32500-MJS04-B | Volkswagen Double Cab Camper | Volkswagen | 1:64 | M2-32500-MJS04-B | https://modelmatic.uk/products/volkswagen-double-cab-camper-1 |
 | 32500-MJS04-A | Volkswagen Double Cab Camper | Volkswagen | 1:64 | M2-32500-MJS04-A | https://modelmatic.uk/products/volkswagen-double-cab-camper |
+
+## 2026-12-12 22:05 (UK)
+
+### Mini GT numbers with no row, checked on minigt.tsm-models.com
+
+- All 89 numbers were searched by item number on Mini GT's own site on 12 Dec 2026. The site shows none of them, so none was added; each is in needs_code.csv with that note. (The search works: MGT00490 and MGT01301 come up. It also returns nothing for MGT01252 and MGT01256, which are on this site from other sources, so the maker's site does not list every number.)
+
+### Push: Johnny Lightning, Auto World, Greenlight other scales
+
+- Commit: ca4bffd097bf6ee775e1ee88c95b38af110149ab
+- Patched on top of: p/app-0b3d5910cb73.js
+- New bundle: p/app-3b2b325570f5.js
+- Catalogue rows: 85,282 to 85,467 (185 added: Greenlight 58 at 1:24, 52 at 1:43, 21 at 1:18; Johnny Lightning 33 at 1:64; Auto World 11 at 1:64 and 10 at 1:18)
+- Detail slots: 185 blank slots appended to p/d/341.json (32 to 217). DETAIL_VER d54c859da98d to 96a28b451ff3.
+- Photos added: none
+- catalogue_publish.txt: 185 lines appended
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2202_before_jl_aw_greenlight_scales.json
+- Supabase: 185 rows inserted at 22:02, none skipped; table 85,462 to 85,647. Fingerprint of code and marque for the rows inserted in that minute matches the bundle (74fa94ab1c7c9426f5c21659bec867fb). No existing row updated or deleted by this job.
+- Record source: modelmatic-sku.
+- Greenlight other scales: item number from stock codes GL-118-, GL-124- and GL-143- (scale from that tag). Same item-number system as the 1:64 rows. Name check against existing Greenlight rows of the same scale: no match. 64 codes were already on the site.
+- Johnny Lightning and Auto World: only single-release codes in the form already used by the maker-sourced rows on the site (JLSPnnn, JLSSnnn, AWSSnnn, AWSPnnn, AWCPnnnn). Check: JLSP206, JLSS002 and three more were already on the site under the same codes with matching names.
+- Held: 1,035 Johnny Lightning and 507 Auto World listings whose stock code is a release, version and position (JL-JLMC030-A-03, AW-64372-B-04). No other shop on file prints that form and the site codes multi-car releases differently (JLMC030camaro13yellow), so they are in needs_code.csv pending Rodrigo's decision. No existing Johnny Lightning or Auto World code was changed.
+- Local check (1280 px and 390 px): completion flag set, no page errors, same five signed-out console lines as before, overall count 84,330 to 84,515 (+185), Johnny Lightning 151 to 184, Auto World 132 to 153, new codes found by search.
+
+| Code | Brand | Name | Marque | Scale | Modelmatic stock code | Source URL |
+|---|---|---|---|---|---|---|
+| JLSP192 | Johnny Lightning | 1969 Dodge Charger R/T (Orange, Dirty) | Dodge | 1:64 | JL-JLSP192 | https://modelmatic.uk/products/1969-dodge-charger-r-t-orange-dirty |
+| JLSP367 | Johnny Lightning | 1985 Toyota SR5 Pickup | Toyota | 1:64 | JL-JLSP367 | https://modelmatic.uk/products/1985-toyota-sr5-pickup |
+| JLSP366 | Johnny Lightning | 1974 Pontiac GTO (Buccaneer Red) | Pontiac | 1:64 | JL-JLSP366 | https://modelmatic.uk/products/1974-pontiac-gto-buccaneer-red |
+| AWSS157 | Auto World | 1965 AMC Rambler Marlin | AMC | 1:64 | AWSS157 | https://modelmatic.uk/products/1965-amc-rambler-marlin |
+| 85591 | Greenlight | 1978 Plymouth Fury, Los Angeles Police Department (LAPD) | Plymouth | 1:24 | GL-124-85591 | https://modelmatic.uk/products/1-24-1978-plymouth-fury-los-angeles-police-department-lapd |
+| AWSS134 | Auto World | 1957 Chevrolet Bel Air Convertible, James Bond. Dr No. | Chevrolet | 1:18 | AW-118-AWSS134 | https://modelmatic.uk/products/1-18-1957-chevrolet-bel-air-convertible-james-bond-dr-no |
+| 86039 | Greenlight | 2015 Ford Transit (V363) (Oxford White) | Ford | 1:43 | GL-143-86039 | https://modelmatic.uk/products/1-43-2015-ford-transit-v363-oxford-white |
+| 86412 | Greenlight | Gone in Sixty Seconds, 1973 Ford Mustang Mach 1 "Eleanor" | Ford | 1:43 | GL-143-86412 | https://modelmatic.uk/products/1-43-gone-in-sixty-seconds-1973-ford-mustang-mach-1-eleanor |
+| 84191 | Greenlight | Counting Cars, 1967 Ford Bronco | Ford | 1:24 | GL-124-84191 | https://modelmatic.uk/products/1-24-counting-cars-1967-ford-bronco |
+| 85582 | Greenlight | 1989 Chevrolet Caprice Police, California Highway Patrol | Chevrolet | 1:24 | GL-124-85582 | https://modelmatic.uk/products/1-24-1989-chevrolet-caprice-police-california-highway-patrol |
+| 85583 | Greenlight | 2010 Ford Crown Victoria Police Interceptor, Florida Highway Patrol | Ford | 1:24 | GL-124-85583 | https://modelmatic.uk/products/1-24-2010-ford-crown-victoria-police-interceptor-florida-highway-patrol |
+| 85072 | Greenlight | 1968 Chevrolet C-10 with Camper Shell, Shell Oil | Chevrolet | 1:24 | GL-124-85072 | https://modelmatic.uk/products/1-24-1968-chevrolet-c-10-with-camper-shell-shell-oil |
+| 85071 | Greenlight | 1966 Ford Bronco, Gulf Oil | Ford | 1:24 | GL-124-85071 | https://modelmatic.uk/products/1-24-1966-ford-bronco-gulf-oil |
+| 84183 | Greenlight | Quantico, 2003 Ford Crown Victoria Police Interceptor New York City Police Dept (NYPD) | Ford | 1:24 | GL-124-84183 | https://modelmatic.uk/products/1-24-quantico-2003-ford-crown-victoria-police-interceptor-new-york-city-police-dept-nypd |
+| 85573 | Greenlight | 1978 Plymouth Fury, Nevada Highway Patrol Slicktop | Plymouth | 1:24 | GL-124-85573 | https://modelmatic.uk/products/1-24-1978-plymouth-fury-nevada-highway-patrol-slicktop |
+| 85572 | Greenlight | 1975 Dodge Monaco, Kansas Highway Patrol | Dodge | 1:24 | GL-124-85572 | https://modelmatic.uk/products/1-24-1975-dodge-monaco-kansas-highway-patrol |
+| 86638 | Greenlight | Rocky IV, Rocky’s 1984 Lamborghini Jalpa P3500 | Lamborghini | 1:43 | GL-143-86638 | https://modelmatic.uk/products/1-43-rocky-iv-rocky-s-1984-lamborghini-jalpa-p3500 |
+| AWSS132 | Auto World | 1971 Lotus Espirit Series 1, James Bond. The Spy Who Loved Me | Lotus | 1:18 | AW-118-AWSS132 | https://modelmatic.uk/products/1-18-1971-lotus-espirit-series-1-james-bond-the-spy-who-loved-me |
+| AWSS133 | Auto World | 1974 Dodge Monaco, The Blues Brothers "Bluesmobile" with figures | Dodge | 1:18 | AW-118-AWSS133 | https://modelmatic.uk/products/1-18-1974-dodge-monaco-the-blues-brothers-bluesmobile-with-figures |
+| 86634 | Greenlight | The Rookie, 2006 Dodge Charger, California Highway Patrol | Dodge | 1:43 | GL-143-86634 | https://modelmatic.uk/products/1-43-the-rookie-2006-dodge-charger-california-highway-patrol |
+| 86633 | Greenlight | Quantico, 2003 Ford Crown Victoria Police Interceptor New York City Police Dept (NYPD) | Ford | 1:43 | GL-143-86633 | https://modelmatic.uk/products/1-43-quantico-2003-ford-crown-victoria-police-interceptor-new-york-city-police-dept-nypd |
+| 84172 | Greenlight | Christine, 1958 Plymouth Fury (Scorched Version) | Plymouth | 1:24 | GL-124-84172 | https://modelmatic.uk/products/1-24-christine-1958-plymouth-fury-scorched-version |
+| 19075 | Greenlight | 1975 Dodge Coronet, California Highway Patrol (Artisan Collection) | Dodge | 1:18 | GL-118-19075 | https://modelmatic.uk/products/1-18-1975-dodge-coronet-california-highway-patrol-artisan-collection |
+| 84161 | Greenlight | Rocky III, 1978 Dodge Monaco, City Cab Co. | Dodge | 1:24 | GL-124-84161 | https://modelmatic.uk/products/1-24-rocky-iii-1978-dodge-monaco-city-cab-co |
+| AWCP7894 | Auto World | Enclosed Trailer (Rat Fink) | Other | 1:64 | AW-AWCP7894 | https://modelmatic.uk/products/enclosed-trailer-rat-fink |
+| AWCP7800 | Auto World | Enclosed Trailer (Nissan) | Nissan | 1:64 | AW-AWCP7800 | https://modelmatic.uk/products/enclosed-trailer-nissan |
+| AWCP7799 | Auto World | Enclosed Trailer (Squarebody USA) | Other | 1:64 | AW-AWCP7799 | https://modelmatic.uk/products/enclosed-trailer-squarebody-usa |
+| 13536 | Greenlight | Uncle Jesse's 1973 Ford F-100 (White), Dukes of Hazzard | Ford | 1:18 | GL-118-13536 | https://modelmatic.uk/products/1-18-uncle-jesses-1973-ford-f-100-white-dukes-of-hazzard |
+| 86604 | Greenlight | Castle, Detective Kate Beckett's 2006 Dodge Charger (Midnight Blue Pearlcoat) | Dodge | 1:43 | GL-143-86604 | https://modelmatic.uk/products/1-43-castle-detective-kate-becketts-2006-dodge-charger-midnight-blue-pearlcoat |
+| 86352 | Greenlight | 1949 Ford, Tournament of Thrills Thrill Show Car | Ford | 1:43 | GL-143-86352 | https://modelmatic.uk/products/1-43-1949-ford-tournament-of-thrills-thrill-show-car |
+| 85561 | Greenlight | 1974 Dodge Monaco, Mount Prospect Police Department, Illinois | Dodge | 1:24 | GL-124-85561 | https://modelmatic.uk/products/1-24-1974-dodge-monaco-mount-prospect-police-department-illinois |
+| AWSP093 | Auto World | Enclosed Trailer (Rat Fink Racing) | Other | 1:64 | AW-AWSP093 | https://modelmatic.uk/products/enclosed-trailer-rat-fink-racing |
+| AWSP092 | Auto World | Enclosed Trailer (Patriotic Theme) | Other | 1:64 | AW-AWSP092 | https://modelmatic.uk/products/enclosed-trailer-patriotic-theme |
+| 86612 | Greenlight | Rocky III, 1978 Dodge Monaco, City Cab Co. | Dodge | 1:43 | GL-143-86612 | https://modelmatic.uk/products/1-43-rocky-iii-1978-dodge-monaco-city-cab-co |
+| 86541 | Greenlight | John Wick, 1970 Chevrolet Chevelle SS 396 | Chevrolet | 1:43 | GL-143-86541 | https://modelmatic.uk/products/1-43-john-wick-1970-chevrolet-chevelle-ss-396 |
+| AWSS131 | Auto World | 1964 Aston Martin DB5, James Bond 007, No Time To Die | Aston Martin | 1:18 | AW-118-AWSS131 | https://modelmatic.uk/products/1-18-1964-aston-martin-db5-james-bond-007-no-time-to-die |
+| 85551 | Greenlight | 1974 Dodge Monaco, New York State Police | Dodge | 1:24 | GL-124-85551 | https://modelmatic.uk/products/1-24-1974-dodge-monaco-new-york-state-police |
+| 85063 | Greenlight | 1970 Ford F-100 with Bed Cover, Armor All | Ford | 1:24 | GL-124-85063 | https://modelmatic.uk/products/1-24-1970-ford-f-100-with-bed-cover-armor-all |
+| 85062 | Greenlight | 1968 Chevrolet C-10 with Camper Shell, Gulf Oil | Chevrolet | 1:24 | GL-124-85062 | https://modelmatic.uk/products/1-24-1968-chevrolet-c-10-with-camper-shell-gulf-oil |
+| 85061 | Greenlight | 1939 Chevrolet Panel Truck, Summit Racing Equipment | Chevrolet | 1:24 | GL-124-85061 | https://modelmatic.uk/products/1-24-1939-chevrolet-panel-truck-summit-racing-equipment |
+| 86627 | Greenlight | Terminator 2: Judgment Day, 1984 Freightliner FLA 9664 | Freightliner | 1:43 | GL-143-86627 | https://modelmatic.uk/products/1-43-terminator-2-judgment-day-1984-freightliner-fla-9664 |
+| 84153 | Greenlight | Fargo, 2006 Ford Crown Victoria Police Interceptor, Duluth, Minnesota Police | Ford | 1:24 | GL-124-84153 | https://modelmatic.uk/products/1-24-fargo-2006-ford-crown-victoria-police-interceptor-duluth-minnesota-police |
+| JLSP142 | Johnny Lightning | 1966 Cadillac Hearse, "Rat Fink" (Black) | Cadillac | 1:64 | JL-JLSP142 | https://modelmatic.uk/products/1966-cadillac-hearse-rat-fink-black |
+| JLSP130 | Johnny Lightning | 1957 Chevy Ambulance (Kosmos Red & White) | Chevrolet | 1:64 | JL-JLSP130 | https://modelmatic.uk/products/1957-chevy-ambulance-kosmos-red-white |
+| JLSP114 | Johnny Lightning | 1966 Cadillac Hearse (Blue) | Cadillac | 1:64 | JL-JLSP114 | https://modelmatic.uk/products/1966-cadillac-hearse-blue |
+| AWSS130 | Auto World | Christine, 1958 Plymouth Fury (Partially Restored) | Plymouth | 1:18 | AW-118-AWSS130 | https://modelmatic.uk/products/1-18-christine-1958-plymouth-fury-partially-restored |
+| 19111 | Greenlight | Rocky III, 1978 Dodge Monaco, City Cab Co. | Dodge | 1:18 | GL-118-19111 | https://modelmatic.uk/products/1-18-rocky-iii-1978-dodge-monaco-city-cab-co |
+| 91001 | Greenlight | Gone in Sixty Seconds, 1967 Ford Mustang "Eleanor" (Remote Control, 2.4GHz) | Ford | 1:18 | GL-118-91001 | https://modelmatic.uk/products/1-18-gone-in-sixty-seconds-1967-ford-mustang-eleanor-remote-control-2-4ghz |
+| 86544 | Greenlight | Speed, 1960s General Motors TDH #2525 Los Angeles, California Downtown Bus | Other | 1:43 | GL-143-86544 | https://modelmatic.uk/products/1-43-speed-1960s-general-motors-tdh-2525-los-angeles-california-downtown-bus |
+| 19052 | Greenlight | 1999 Nissan Skyline GT-R (R34), Red with Neon LED Light Underglow | Nissan | 1:18 | GL-118-19052 | https://modelmatic.uk/products/1-18-1999-nissan-skyline-gt-r-r34-red-with-neon-led-light-underglow |
+| 86577 | Greenlight | 1987 Dodge Ram B250 Van, New York City Police Dept (NYPD) | Dodge | 1:43 | GL-143-86577 | https://modelmatic.uk/products/1-43-1987-dodge-ram-b250-van-new-york-city-police-dept-nypd |
+| JLSP113 | Johnny Lightning | 1959 Cadillac Hearse (Brown) | Cadillac | 1:64 | JL-JLSP113 | https://modelmatic.uk/products/1959-cadillac-hearse-brown |
+| 19042 | Greenlight | The Terminator, 1977 Dodge Monaco Metropolitan Police with T-800 Endoskeleton Figure | Dodge | 1:18 | GL-118-19042 | https://modelmatic.uk/products/1-18-the-terminator-1977-dodge-monaco-metropolitan-police-with-t-800-endoskeleton-figure |
+| JLSP100 | Johnny Lightning | 1959 Cadillac Hearse, Coroner (Green) | Cadillac | 1:64 | JL-JLSP100 | https://modelmatic.uk/products/1959-cadillac-hearse-coroner-green |
+| 86592 | Greenlight | M*A*S*H, 1949 Willys Jeep CJ-2A | Jeep | 1:43 | GL-143-86592 | https://modelmatic.uk/products/1-43-m-a-s-h-1949-willys-jeep-cj-2a |
+| 86323 | Greenlight | 1995 Volkswagen Jetta A3 (Blue) | Volkswagen | 1:43 | GL-143-86323 | https://modelmatic.uk/products/1-43-1995-volkswagen-jetta-a3-blue |
+| 86322 | Greenlight | 1995 Volkswagen Jetta A3 (White) | Volkswagen | 1:43 | GL-143-86322 | https://modelmatic.uk/products/1-43-1995-volkswagen-jetta-a3-white |
+| AWSS126 | Auto World | 1971 Ford Mustang Mach 1, James Bond 007, Diamonds Are Forever | Ford | 1:18 | AW-118-AWSS126 | https://modelmatic.uk/products/1-18-1971-ford-mustang-mach-1-james-bond-007-diamonds-are-forever |
+| 86507 | Greenlight | The Godfather, 1941 Lincoln Continental | Lincoln | 1:43 | GL-143-86507 | https://modelmatic.uk/products/1-43-the-godfather-1941-lincoln-continental |
+| 84123 | Greenlight | Hunter, 1977 Dodge Monaco | Dodge | 1:24 | GL-124-84123 | https://modelmatic.uk/products/1-24-hunter-1977-dodge-monaco |
+| 84122 | Greenlight | Beverly Hills Cop, 1977 Plymouth Fury Detroit Police | Plymouth | 1:24 | GL-124-84122 | https://modelmatic.uk/products/1-24-beverly-hills-cop-1977-plymouth-fury-detroit-police |
+| 18231 | Greenlight | Gremlins, 1967 Volkswagen Beetle with Gizmo Figure | Volkswagen | 1:24 | GL-124-18231 | https://modelmatic.uk/products/1-24-gremlins-1967-volkswagen-beetle-with-gizmo-figure |
+| 12985 | Greenlight | Gremlins, 1967 Volkswagen Beetle with Gizmo Figure | Volkswagen | 1:18 | GL-118-12985 | https://modelmatic.uk/products/1-18-gremlins-1967-volkswagen-beetle-with-gizmo-figure |
+| 84052 | Greenlight | Last of the V8 Interceptors, 1973 Ford Falcon XB (Weathered Version) | Ford | 1:24 | GL-124-84052 | https://modelmatic.uk/products/1-24-last-of-the-v8-interceptors-1973-ford-falcon-xb-weathered-version |
+| 86432 | Greenlight | Bullitt, 1968 Dodge Charger R/T | Dodge | 1:43 | GL-143-86432 | https://modelmatic.uk/products/1-43-bullitt-1968-dodge-charger-r-t |
+| 86431 | Greenlight | Bullitt, 1968 Ford Mustang GT Fastback | Ford | 1:43 | GL-143-86431 | https://modelmatic.uk/products/1-43-bullitt-1968-ford-mustang-gt-fastback |
+| 19068 | Greenlight | 1978 Dodge Monaco, Crystal Lake Police | Dodge | 1:18 | GL-118-19068 | https://modelmatic.uk/products/1-18-1978-dodge-monaco-crystal-lake-police |
+| JLSP099 | Johnny Lightning | 1966 Cadillac Hearse, Ambulance (Blue & White) | Cadillac | 1:64 | JL-JLSP099 | https://modelmatic.uk/products/1966-cadillac-hearse-ambulance-blue |
+| JLSP098 | Johnny Lightning | 1959 Cadillac Hearse, Ambulance (Red & White) | Cadillac | 1:64 | JL-JLSP098 | https://modelmatic.uk/products/1959-cadillac-hearse-ambulance |
+| JLSP091 | Johnny Lightning | 1959 Cadillac Hearse (Silver & Black) | Cadillac | 1:64 | JL-JLSP091 | https://modelmatic.uk/products/1959-cadillac-hearse-silver-black |
+| JLSP090 | Johnny Lightning | 1966 Cadillac Hearse (Gold) | Cadillac | 1:64 | JL-JLSP090 | https://modelmatic.uk/products/1966-cadillac-hearse-gold |
+| JLSP089 | Johnny Lightning | 1966 Cadillac Hearse (Black) | Cadillac | 1:64 | JL-JLSP089 | https://modelmatic.uk/products/1966-cadillac-hearse |
+| 86560 | Greenlight | Home Alone, 1986 Dodge Ram Van "Oh-Kay Plumbing & Heating" | Dodge | 1:43 | GL-143-86560 | https://modelmatic.uk/products/1-43-home-alone-1986-dodge-ram-van-oh-kay-plumbing-heating |
+| 86572 | Greenlight | Dukes of Hazzard, 1979 Jeep CJ-7 Golden Eagle "Dixie" | Jeep | 1:43 | GL-143-86572 | https://modelmatic.uk/products/1-43-dukes-of-hazzard-1979-jeep-cj-7-golden-eagle-dixie |
+| 84033 | Greenlight | Lost, 1971 Volkswagen Type 2 (T2B) Dharma Van | Volkswagen | 1:24 | GL-124-84033 | https://modelmatic.uk/products/1-24-lost-1971-volkswagen-type-2-t2b-dharma-van |
+| AWSP040 | Auto World | Christine, 1958 Plymouth Fury (After Fire) | Plymouth | 1:64 | AW-AWSP040 | https://modelmatic.uk/products/christine-1958-plymouth-fury-after-fire |
+| JLSP088 | Johnny Lightning | 1959 Cadillac Hearse (Black) | Cadillac | 1:64 | JL-JLSP088 | https://modelmatic.uk/products/1959-cadillac-hearse-black |
+| AWSP035 | Auto World | John Force "Night Under Fire" Funny Car | Other | 1:64 | AWSP035 | https://modelmatic.uk/products/john-force-night-under-fire-funny-car |
+| AWSP031 | Auto World | 2019 John Force "150th Win" Racing Transporter | Other | 1:64 | AWSP031 | https://modelmatic.uk/products/2019-john-force-150th-win-racing-transporter |
+| 86441 | Greenlight | Supernatural, 1967 Chevrolet Impala Sport Sedan | Chevrolet | 1:43 | GL-143-86441 | https://modelmatic.uk/products/1-43-supernatural-1967-chevrolet-impala-sport-sedan |
+| 84042 | Greenlight | Starsky and Hutch, 1976 Ford Gran Torino | Ford | 1:24 | GL-124-84042 | https://modelmatic.uk/products/1-24-starsky-and-hutch-1976-ford-gran-torino |
+| 84041 | Greenlight | Bullitt, 1968 Ford Mustang GT Fastback | Ford | 1:24 | GL-124-84041 | https://modelmatic.uk/products/1-24-bullitt-1968-ford-mustang-gt-fastback |
+| 84032 | Greenlight | Supernatural, 1967 Chevrolet Impala Sport Sedan | Chevrolet | 1:24 | GL-124-84032 | https://modelmatic.uk/products/1-24-supernatural-1967-chevrolet-impala-sport-sedan |
+| AWSS123 | Auto World | Aston Martin DBS, James Bond 007, Quantum of Solace | Aston Martin | 1:18 | AW-118-AWSS123 | https://modelmatic.uk/products/1-18-james-bond-007-quantum-of-solace-aston-martin-dbs |
+| 13559 | Greenlight | Last of the V8 Interceptors, 1973 Ford Falcon XB (Weathered Version) | Ford | 1:18 | GL-118-13559 | https://modelmatic.uk/products/1-18-last-of-the-v8-interceptors-1973-ford-falcon-xb-weathered-version |
+| 86500 | Greenlight | Breaking Bad, 1986 Fleetwood Bounder RV | Other | 1:43 | GL-143-86500 | https://modelmatic.uk/products/1-43-breaking-bad-1986-fleetwood-bounder-rv |
+| JLSS006 | Johnny Lightning | Ghostbusters Ecto 1 | Other | 1:64 | JL-SS-JLSS006 | https://modelmatic.uk/products/ghostbusters-ecto-3 |
+| JLSS005 | Johnny Lightning | Ghostbusters "Project Pre-Ecto" | Other | 1:64 | JL-SS-JLSS005 | https://modelmatic.uk/products/ghostbusters-project-pre-ecto |
+| AWSS102 | Auto World | Christine, 1958 Plymouth Fury (Night Version) | Plymouth | 1:18 | AW-118-AWSS102 | https://modelmatic.uk/products/1-18-christine-1958-plymouth-fury-night-version |
+| AWSS119 | Auto World | Christine, 1958 Plymouth Fury (Dirty Version) | Plymouth | 1:18 | AW-118-AWSS119 | https://modelmatic.uk/products/1-18-christine-1958-plymouth-fury-dirty-version |
+| AWSS118 | Auto World | Ghostbusters Ecto 1 | Other | 1:18 | AW-118-AWSS118 | https://modelmatic.uk/products/1-18-ghostbusters-ecto-1 |
+| JLSP064 | Johnny Lightning | 1:87 Scale, 1990’s GMC Step Van (Fire Department Support Unit) | GMC | 1:64 | JL-JLSP064 | https://modelmatic.uk/products/1-87-scale-1990-s-gmc-step-van-fire-department-support-unit |
+| JLSP063 | Johnny Lightning | 1:87 Scale, 1990’s GMC Step Van (AC Delco) | GMC | 1:64 | JL-JLSP063 | https://modelmatic.uk/products/1-87-scale-1990-s-gmc-step-van-ac-delco |
+| JLSP062 | Johnny Lightning | 1:87 Scale, 1990’s GMC Step Van (Hostess) | GMC | 1:64 | JL-JLSP062 | https://modelmatic.uk/products/1-87-scale-1990-s-gmc-step-van-hostess |
+| 86423 | Greenlight | Blues Brothers, Dodge Monaco "Bluesmobile" with Horn on Roof | Dodge | 1:43 | GL-143-86423 | https://modelmatic.uk/products/1-43-blues-brothers-1974-dodge-monaco-bluesmobile-with-horn-on-roof |
+| JLSP057 | Johnny Lightning | 1:87 Scale, 1940's GMC 6x6 Tanker (Texaco) | GMC | 1:64 | JL-JLSP057 | https://modelmatic.uk/products/1-87-scale-1940s-gmc-6x6-tanker-texaco |
+| JLSP058 | Johnny Lightning | 1:87 Scale, 1940's GMC 6x6 Tanker (Gulf Oil) | GMC | 1:64 | JL-JLSP058 | https://modelmatic.uk/products/1-87-scale-1940s-gmc-6x6-tanker-gulf-oil |
+| JLSP044 | Johnny Lightning | 1991 GMC Syclone | GMC | 1:64 | JL-JLSP044 | https://modelmatic.uk/products/1991-gmc-syclone-2 |
+| JLSP034 | Johnny Lightning | 1968 Oldsmobile Cutlass Ram Rod W-31 | Oldsmobile | 1:64 | JL-JLSP034 | https://modelmatic.uk/products/1968-oldsmobile-cutlass-ram-rod-w-31 |
+| JLSP012 | Johnny Lightning | 1986 Buick Regal T-Type (Union 76) | Buick | 1:64 | JL-JLSP012 | https://modelmatic.uk/products/1986-buick-regal-t-type-union-76 |
+| JLSP011 | Johnny Lightning | 1927 Ford T-Roadster (Phillips 66) | Ford | 1:64 | JL-JLSP011 | https://modelmatic.uk/products/1927-ford-t-roadster-phillips-66 |
+| JLSP010 | Johnny Lightning | 1963 Chevrolet Corvette Grand Sport (Gulf Oil) | Chevrolet | 1:64 | JL-JLSP010 | https://modelmatic.uk/products/1963-chevrolet-corvette-grand-sport-gulf-oil |
+| JLSP009 | Johnny Lightning | Dodge A-100 (Texaco) | Dodge | 1:64 | JL-JLSP009 | https://modelmatic.uk/products/dodge-a-100-texaco |
+| JLSP039 | Johnny Lightning | 1965 Chevy Impala Convertible | Chevrolet | 1:64 | JL-JLSP039 | https://modelmatic.uk/products/1965-chevy-impala-convertible |
+| JLSP040 | Johnny Lightning | 1982 Ford Mustang GT | Ford | 1:64 | JL-JLSP040 | https://modelmatic.uk/products/1982-ford-mustang-gt-2 |
+| JLSP038 | Johnny Lightning | 1982 Ford Mustang GT | Ford | 1:64 | JL-JLSP038 | https://modelmatic.uk/products/1982-ford-mustang-gt-1 |
+| JLSP033 | Johnny Lightning | 1982 Ford Mustang GT | Ford | 1:64 | JL-JLSP033 | https://modelmatic.uk/products/1982-ford-mustang-gt |
+| JLSP030 | Johnny Lightning | 1955 Ford F100 Panel Delivery | Ford | 1:64 | JL-JLSP030 | https://modelmatic.uk/products/1955-ford-f100-panel-delivery |
+| AWSP012 | Auto World | 1966 Chevy Chevelle SS 396 | Chevrolet | 1:64 | AWSP012 | https://modelmatic.uk/products/1966-chevy-chevelle-ss-396 |
+| AWSP011 | Auto World | 1972 Ford Mustang Mach 1 | Ford | 1:64 | AWSP011 | https://modelmatic.uk/products/1972-ford-mustang-mach-3 |
+| JLSS004 | Johnny Lightning | Ghostbusters Ecto-1A, 1959 Cadillac Eldorado | Cadillac | 1:64 | JL-SS-JLSS004 | https://modelmatic.uk/products/ghostbusters-ecto-1a-1959-cadillac-eldorado |
+| 19041 | Greenlight | Fast & Furious, 1999 Nissan Skyline GT-R (R34) | Nissan | 1:18 | GL-118-19041 | https://modelmatic.uk/products/1-18-fast-furious-1999-nissan-skyline-gt-r-r34 |
+| 19017 | Greenlight | Starsky and Hutch, 1976 Ford Gran Torino | Ford | 1:18 | GL-118-19017 | https://modelmatic.uk/products/1-18-starsky-and-hutch-1976-ford-gran-torino |
+| 84035 | Greenlight | 1967 Chevrolet Impala Sport Sedan (Tuxedo Black) | Chevrolet | 1:24 | GL-124-84035 | https://modelmatic.uk/products/1-24-1967-chevrolet-impala-sport-sedan-tuxedo-black |
+| 86608 | Greenlight | John Wick, 1968 Dodge Charger R/T | Dodge | 1:43 | GL-143-86608 | https://modelmatic.uk/products/1-43-john-wick-1968-dodge-charger-r-t |
+| 84192 | Greenlight | Starsky and Hutch,, 1968 Chevrolet C-10 | Chevrolet | 1:24 | GL-124-84192 | https://modelmatic.uk/products/1-24-starsky-and-hutch-1968-chevrolet-c-10 |
+| 84193 | Greenlight | The Terminator, 1977 Plymouth Fury, Metropolitan Police | Plymouth | 1:24 | GL-124-84193 | https://modelmatic.uk/products/1-24-the-terminator-1977-plymouth-fury-metropolitan-police |
+| 84182 | Greenlight | Terminator 2: Judgment Day, 1987 Chevrolet Caprice Metropolitan Police | Chevrolet | 1:24 | GL-124-84182 | https://modelmatic.uk/products/1-24-terminator-2-judgment-day-1987-chevrolet-caprice-metropolitan-police |
+| 84181 | Greenlight | The A-Team, 1980 Chevrolet Caprice Classic | Chevrolet | 1:24 | GL-124-84181 | https://modelmatic.uk/products/1-24-the-a-team-1980-chevrolet-caprice-classic |
+| 84104 | Greenlight | 1975 Dodge Coronet, Hazzard County Sheriff | Dodge | 1:24 | GL-124-84104 | https://modelmatic.uk/products/1-24-1975-dodge-coronet-hazzard-county-sheriff |
+| 19132 | Greenlight | 1978 Dodge Monaco, New York City Police Dept (NYPD) | Dodge | 1:18 | GL-118-19132 | https://modelmatic.uk/products/1-18-1978-dodge-monaco-new-york-city-police-dept-nypd |
+| 19106 | Greenlight | 1990 Chevrolet Caprice, New York City Police Dept (NYPD) | Chevrolet | 1:18 | GL-118-19106 | https://modelmatic.uk/products/1-18-1990-chevrolet-caprice-new-york-city-police-dept-nypd |
+| 86619 | Greenlight | Thelma & Louise, 1966 Ford Thunderbird Convertible (Top-Up) | Ford | 1:43 | GL-143-86619 | https://modelmatic.uk/products/1-43-thelma-louise-1966-ford-thunderbird-convertible-top-up |
+| 84162 | Greenlight | Reno 911!, Lieutenant Jim Dangle's 1998 Ford Crown Victoria Police Interceptor, Reno Sheriff's Department | Ford | 1:24 | GL-124-84162 | https://modelmatic.uk/products/1-24-reno-911-lieutenant-jim-dangles-1998-ford-crown-victoria-police-interceptor-reno-sheriffs-department |
+| 84107 | Greenlight | 1977 Dodge Monaco, Hatchapee County Sheriff | Dodge | 1:24 | GL-124-84107 | https://modelmatic.uk/products/1-24-1977-dodge-monaco-hatchapee-county-sheriff |
+| 84106 | Greenlight | 1977 Dodge Monaco, Finchburg County Sheriff | Dodge | 1:24 | GL-124-84106 | https://modelmatic.uk/products/1-24-1977-dodge-monaco-finchburg-county-sheriff |
+| 86603 | Greenlight | Castle, 2006 Dodge Charger, New York City Police Department (NYPD) | Dodge | 1:43 | GL-143-86603 | https://modelmatic.uk/products/1-43-castle-2006-dodge-charger-new-york-city-police-department-nypd |
+| 84151 | Greenlight | Cheers, Cliff Clavin's U.S. Mail Long-Life Postal Delivery Vehicle (LLV) | Other | 1:24 | GL-124-84151 | https://modelmatic.uk/products/1-24-cheers-cliff-clavins-u-s-mail-long-life-postal-delivery-vehicle-llv |
+| 86534 | Greenlight | The Terminator, 1977 Dodge Monaco Metropolitan Police | Dodge | 1:43 | GL-143-86534 | https://modelmatic.uk/products/1-43-the-terminator-1977-dodge-monaco-metropolitan-police |
+| 84097 | Greenlight | 1975 Dodge Coronet, Choctaw County Sheriff | Dodge | 1:24 | GL-124-84097 | https://modelmatic.uk/products/1-24-1975-dodge-coronet-choctaw-county-sheriff |
+| 84143 | Greenlight | Drive, 2001 Ford Crown Victoria Police Interceptor, Los Angeles Police Department (LAPD) | Ford | 1:24 | GL-124-84143 | https://modelmatic.uk/products/1-24-drive-2001-ford-crown-victoria-police-interceptor-los-angeles-police-department-lapd |
+| 84142 | Greenlight | Christine, Detective Rudolph Junkins' 1977 Plymouth Fury | Plymouth | 1:24 | GL-124-84142 | https://modelmatic.uk/products/1-24-christine-detective-rudolph-junkins-1977-plymouth-fury |
+| 84141 | Greenlight | The Texas Chain Saw Massacre, 1971 Chevrolet C-10 | Chevrolet | 1:24 | GL-124-84141 | https://modelmatic.uk/products/1-24-the-texas-chain-saw-massacre-1971-chevrolet-c-10 |
+| 85543 | Greenlight | 2008 Ford Crown Victoria Police Interceptor, Indiana State Police | Ford | 1:24 | GL-124-85543 | https://modelmatic.uk/products/1-24-2008-ford-crown-victoria-police-interceptor-indiana-state-police |
+| 13526 | Greenlight | Vanishing Point, 1970 Dodge Challenger R/T | Dodge | 1:18 | GL-118-13526 | https://modelmatic.uk/products/1-18-vanishing-point-1970-dodge-challenger-r-t |
+| 18220 | Greenlight | Gone in Sixty Seconds, 1967 Ford Mustang "Eleanor" | Ford | 1:24 | GL-124-18220 | https://modelmatic.uk/products/1-24-gone-in-sixty-seconds-1967-ford-mustang-eleanor |
+| 85533 | Greenlight | 2008 Ford Crown Victoria Police Interceptor, City of Chicago Police Department | Ford | 1:24 | GL-124-85533 | https://modelmatic.uk/products/1-24-2008-ford-crown-victoria-police-interceptor-city-of-chicago-police-department |
+| 85531 | Greenlight | 1972 Chevrolet C-10, Delaware State Police | Chevrolet | 1:24 | GL-124-85531 | https://modelmatic.uk/products/1-24-1972-chevrolet-c-10-delaware-state-police |
+| 84133 | Greenlight | Dexter, 2001 Ford Crown Victoria Police Interceptor, Miami Metro Police Department | Ford | 1:24 | GL-124-84133 | https://modelmatic.uk/products/1-24-dexter-2001-ford-crown-victoria-police-interceptor-miami-metro-police-department |
+| 84132 | Greenlight | Independence Day, 1971 Chevrolet C-10 | Chevrolet | 1:24 | GL-124-84132 | https://modelmatic.uk/products/1-24-independence-day-1971-chevrolet-c-10 |
+| 84131 | Greenlight | Groundhog Day, 1971 Chevrolet C-10 | Chevrolet | 1:24 | GL-124-84131 | https://modelmatic.uk/products/1-24-groundhog-day-1971-chevrolet-c-10 |
+| 84101 | Greenlight | The Terminator, 1977 Dodge Monaco Metropolitan Police | Dodge | 1:24 | GL-124-84101 | https://modelmatic.uk/products/1-24-the-terminator-1977-dodge-monaco-metropolitan-police |
+| 86516 | Greenlight | Charlie's Angels, 1976 Ford Mustang II Cobra II | Ford | 1:43 | GL-143-86516 | https://modelmatic.uk/products/1-43-charlies-angels-1976-ford-mustang-ii-cobra-ii |
+| 86533 | Greenlight | The Terminator, Sarah Connor’s 1983 Jeep CJ-7 Renegade | Jeep | 1:43 | GL-143-86533 | https://modelmatic.uk/products/1-43-the-terminator-sarah-connor-s-1983-jeep-cj-7-renegade |
+| 86545 | Greenlight | Vanishing Point, 1970 Dodge Challenger R/T | Dodge | 1:43 | GL-143-86545 | https://modelmatic.uk/products/1-43-vanishing-point-1970-dodge-challenger-r-t |
+| 86564 | Greenlight | Ace Ventura: Pet Detective, 1972 Chevrolet Monte Carlo | Chevrolet | 1:43 | GL-143-86564 | https://modelmatic.uk/products/1-43-ace-ventura-pet-detective-1972-chevrolet-monte-carlo |
+| 19090 | Greenlight | 1982 Jeep CJ-7, Santini Air | Jeep | 1:18 | GL-118-19090 | https://modelmatic.uk/products/1-18-1982-jeep-cj-7-santini-air |
+| 86602 | Greenlight | 1975 Plymouth Fury, Osage County Sheriff | Plymouth | 1:43 | GL-143-86602 | https://modelmatic.uk/products/1-43-1975-plymouth-fury-osage-county-sheriff |
+| 86584 | Greenlight | Groundhog Day, 1980 Chevrolet Caprice Police | Chevrolet | 1:43 | GL-143-86584 | https://modelmatic.uk/products/1-43-groundhog-day-1980-chevrolet-caprice-police |
+| 84012 | Greenlight | Blues Brothers, 1975 Dodge Monaco Chicago Police | Dodge | 1:24 | GL-124-84012 | https://modelmatic.uk/products/1-24-blues-brothers-1975-dodge-monaco-chicago-police |
+| 85523 | Greenlight | 2008 Ford Crown Victoria Police Interceptor, California Highway Patrol | Ford | 1:24 | GL-124-85523 | https://modelmatic.uk/products/1-24-2008-ford-crown-victoria-police-interceptor-california-highway-patrol |
+| 85522 | Greenlight | 1977 Dodge Monaco, Texas Highway Patrol | Dodge | 1:24 | GL-124-85522 | https://modelmatic.uk/products/1-24-1977-dodge-monaco-texas-highway-patrol |
+| 19097 | Greenlight | 1977 Dodge Monaco, Finchburg County Sheriff | Dodge | 1:18 | GL-118-19097 | https://modelmatic.uk/products/1-18-1977-dodge-monaco-finchburg-county-sheriff |
+| 19096 | Greenlight | 1975 Plymouth Fury, Osage County Sheriff | Plymouth | 1:18 | GL-118-19096 | https://modelmatic.uk/products/1-18-1975-plymouth-fury-osage-county-sheriff |
+| 86595 | Greenlight | 1975 Plymouth Fury, Chickasaw County Sheriff | Plymouth | 1:43 | GL-143-86595 | https://modelmatic.uk/products/1-43-1975-plymouth-fury-chickasaw-county-sheriff |
+| 86583 | Greenlight | 1990 Chevrolet Caprice, New York City Police Dept (NYPD) | Chevrolet | 1:43 | GL-143-86583 | https://modelmatic.uk/products/1-43-1990-chevrolet-caprice-new-york-city-police-dept-nypd |
+| 86585 | Greenlight | Home Alone, 1986 Chevrolet Caprice Wilmette, Illinois Police | Chevrolet | 1:43 | GL-143-86585 | https://modelmatic.uk/products/1-43-home-alone-1986-chevrolet-caprice-wilmette-illinois-police |
+| 86582 | Greenlight | Terminator 2: Judgment Day, 1987 Chevrolet Caprice Metropolitan Police | Chevrolet | 1:43 | GL-143-86582 | https://modelmatic.uk/products/1-43-terminator-2-judgment-day-1987-chevrolet-caprice-metropolitan-police |
+| 84121 | Greenlight | Starsky and Hutch, 1976 Ford Gran Torino (Weathered Version) | Ford | 1:24 | GL-124-84121 | https://modelmatic.uk/products/1-24-starsky-and-hutch-1976-ford-gran-torino-weathered-version-1 |
+| 85511 | Greenlight | 1974 Dodge Monaco, California Highway Patrol | Dodge | 1:24 | GL-124-85511 | https://modelmatic.uk/products/1-24-1974-dodge-monaco-california-highway-patrol |
+| 86531 | Greenlight | Christine, Dennis Guilder's 1968 Dodge Charger | Dodge | 1:43 | GL-143-86531 | https://modelmatic.uk/products/1-43-christine-dennis-guilders-1968-dodge-charger |
+| 86335 | Greenlight | 1971 Datsun 510, #46 Brock Racing Enterprises (BRE) | Datsun | 1:43 | GL-143-86335 | https://modelmatic.uk/products/1-43-1971-datsun-510-46-brock-racing-enterprises-bre |
+| 86561 | Greenlight | John Wick: Chapter 2, 2008 Ford Crown Victoria Taxi | Ford | 1:43 | GL-143-86561 | https://modelmatic.uk/products/1-43-john-wick-chapter-2-2008-ford-crown-victoria-taxi |
+| 84113 | Greenlight | John Wick: Chapter 2, 2008 Ford Crown Victoria Taxi | Ford | 1:24 | GL-124-84113 | https://modelmatic.uk/products/1-24-john-wick-chapter-2-2008-ford-crown-victoria-taxi |
+| 84051 | Greenlight | Last of the V8 Interceptors, 1973 Ford Falcon XB | Ford | 1:24 | GL-124-84051 | https://modelmatic.uk/products/1-24-last-of-the-v8-interceptors-1973-ford-falcon-xb |
+| 86175 | Greenlight | 2019 Ford Transit LWB High Roof (Michelin Tyres) | Ford | 1:43 | GL-143-86175 | https://modelmatic.uk/products/1-43-2019-ford-transit-lwb-high-roof-michelin-tyres |
+| 19055 | Greenlight | 1977 Plymouth Fury, Hazzard County Sheriff | Plymouth | 1:18 | GL-118-19055 | https://modelmatic.uk/products/1-18-1977-plymouth-fury-hazzard-county-sheriff |
+| 84013 | Greenlight | Smokey and the Bandit, 1977 Pontiac Firebird Trans Am | Pontiac | 1:24 | GL-124-84013 | https://modelmatic.uk/products/1-24-smokey-and-the-bandit-1977-pontiac-firebird-trans-am |
+| 84082 | Greenlight | Christine, 1958 Plymouth Fury (Evil Version with Blacked Out Windows) | Plymouth | 1:24 | GL-124-84082 | https://modelmatic.uk/products/1-24-christine-1958-plymouth-fury-evil-version-with-blacked-out-windows |
+| 86558 | Greenlight | Hazzard County Sheriff , 1977 Plymouth Fury | Plymouth | 1:43 | GL-143-86558 | https://modelmatic.uk/products/1-43-hazzard-county-sheriff-1977-plymouth-fury |
+| 84095 | Greenlight | 1977 Plymouth Fury, Hazzard County Sheriff | Plymouth | 1:24 | GL-124-84095 | https://modelmatic.uk/products/1-24-1977-plymouth-fury-hazzard-county-sheriff |
+| 84011 | Greenlight | Blues Brothers, 1974 Dodge Monaco "Bluesmobile" | Dodge | 1:24 | GL-124-84011 | https://modelmatic.uk/products/1-24-blues-brothers-1974-dodge-monaco-bluesmobile |
+| 19065 | Greenlight | 1979 Jeep CJ-7 Golden Eagle "Dixie" | Jeep | 1:18 | GL-118-19065 | https://modelmatic.uk/products/1-18-1979-jeep-cj-7-golden-eagle-dixie |
+| 86540 | Greenlight | John Wick, 1969 Ford Mustang BOSS 429 | Ford | 1:43 | GL-143-86540 | https://modelmatic.uk/products/1-43-john-wick-1969-ford-mustang-boss-429 |
+| 86556 | Greenlight | The A-Team, 1977 Plymouth Fury U.S. Army Police | Plymouth | 1:43 | GL-143-86556 | https://modelmatic.uk/products/1-43-the-a-team-1977-plymouth-fury-u-s-army-police |
+| 12944 | Greenlight | Smokey and The Bandit II, 1980 Pontiac Firebird Trans Am | Pontiac | 1:18 | GL-118-12944 | https://modelmatic.uk/products/1-18-smokey-and-the-bandit-ii-1980-pontiac-firebird-trans-am |
+| 86550 | Greenlight | The Italian Job (1969), 1967 Austin Mini Cooper S 1275 MkI (Red with Black Leather Straps) | MINI | 1:43 | GL-143-86550 | https://modelmatic.uk/products/1-43-the-italian-job-1969-1967-austin-mini-cooper-s-1275-mki-red-with-black-leather-straps |
+| 86551 | Greenlight | The Italian Job (1969), 1967 Austin Mini Cooper S 1275 MkI (White with Black Leather Straps) | MINI | 1:43 | GL-143-86551 | https://modelmatic.uk/products/1-43-the-italian-job-1969-1967-austin-mini-cooper-s-1275-mki-white-with-black-leather-straps |
+| 86549 | Greenlight | The Italian Job (1969), 1967 Austin Mini Cooper S 1275 MkI (Blue with Black Leather Straps) | MINI | 1:43 | GL-143-86549 | https://modelmatic.uk/products/1-43-the-italian-job-1969-1967-austin-mini-cooper-s-1275-mki-blue-with-black-leather-straps |
+| 86433 | Greenlight | Bullitt, 1968 Ford Mustang GT Fastback with Steve McQueen Figure | Ford | 1:43 | GL-143-86433 | https://modelmatic.uk/products/1-43-bullitt-1968-ford-mustang-gt-fastback-with-steve-mcqueen-figure |
+| 86529 | Greenlight | Christine, 1958 Plymouth Fury | Plymouth | 1:43 | GL-143-86529 | https://modelmatic.uk/products/1-43-christine-1958-plymouth-fury |
+| 86097 | Greenlight | Bigfoot #1 The Original Monster Truck, 1974 Ford F-250 Monster Truck | Ford | 1:43 | GL-143-86097 | https://modelmatic.uk/products/1-43-bigfoot-1-the-original-monster-truck-1974-ford-f-250-monster-truck |
+| 86513 | Greenlight | Smokey and the Bandit, 1977 Pontiac Firebird Trans Am | Pontiac | 1:43 | GL-143-86513 | https://modelmatic.uk/products/1-43-smokey-and-the-bandit-1977-pontiac-firebird-trans-am |
+| 86517 | Greenlight | The A-Team, 1984 Chevrolet Corvette C4 | Chevrolet | 1:43 | GL-143-86517 | https://modelmatic.uk/products/1-43-the-a-team-1984-chevrolet-corvette-c4 |
+| 19021 | Greenlight | Supernatural, 1967 Chevrolet Impala Sport Sedan with Sam and Dean Figures | Chevrolet | 1:18 | GL-118-19021 | https://modelmatic.uk/products/1-18-supernatural-1967-chevrolet-impala-sport-sedan-with-sam-and-dean-figures |
