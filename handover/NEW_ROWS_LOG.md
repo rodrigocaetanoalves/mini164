@@ -131,3 +131,202 @@ Codeless releases found during research are in needs_code.csv (not on the site).
 | 630310011 | Almost Real | AR Box | BMW Isetta TBC set (The Boring Concept), Boring White | 1:64 | no | https://www.aliexpress.com/item/1005013212886411.html |
 
 Held from this batch (see corrections.csv): TM643302, TM645024-T, TM641926-2, TM641924-2, TM643701-2, TM643702-2, TM642511-1, TM645611-1, TM641704a, 6K0000301 and 640000301.
+
+## 2026-12-12 20:40 (UK)
+
+- Commit: 3ac5c4f383db5b5a88a69978490f6723efb1343a
+- Patched on top of: p/app-13549336cbb5.js
+- New bundle: p/app-c8f27100f3ed.js
+- Catalogue rows: 80,517 to 80,694 (177 added, appended at the end)
+- Detail slots: 177 blank slots appended to p/d/322.json (17 to 194). DETAIL_VER 4d86da50ac0d to 49f9755eb5b9.
+- Photos added: none
+- catalogue_publish.txt: 177 lines appended
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2040_before_modelmatic_batch.json (no existing rows were affected; table held 80,697 rows before)
+- Supabase: 177 rows inserted into public.catalogue_releases (121 Cartrix, 39 Jada, 15 ModelModel, 1 Triple9 Collection, 1 COLLAB64), none skipped; table 80,697 to 80,874. No existing row updated or deleted.
+- Record source: modelmatic-sku for every row (Rodrigo's instruction of 12 Dec 2026, 20:23). No maker page was found to confirm any of them, so none is marked maker-site.
+- Code checks: Jada item numbers are Modelmatic's stock code without its JD-scale prefix; 15 of 16 tried matched 3000toys' item number for the same model (31116 did not and is held). ModelModel: 13 of 16 codes appear unchanged in Horizon Diecast's titles for the same models. Cartrix: AGR Models prints CTLE64045 and CTLE64017 for the same figures, so codes are written CT + series + number with no hyphen (Modelmatic writes CT-LE64045); the CTPL codes follow the same form but no second shop was found for them. Curitiba: CWB64-002-LMW22 also printed by Model Citizen Diecast. Triple9: T9-43081 is stated in Modelmatic's own description only.
+- The Curitiba car is stored like the existing CWB64-002-LMTC22: brand COLLAB64, maker Tarmac Works, collab 'Tarmac Works x Curitiba64'.
+- Released: all 177 marked released (in stock or sold out at Modelmatic).
+- Local check (1280 px and 390 px): completion flag set, no page errors, same five signed-out console lines as before, overall count 79,565 to 79,742 (+177), brand filters Jada 39, Cartrix 121, ModelModel 15, new codes found by search (a bare five-digit Jada number is easier to find by name).
+
+| Code | Brand shown | Name | Scale | Modelmatic stock code | Source URL |
+|---|---|---|---|---|---|
+| MM64-RX7FDR-002 | ModelModel | Mazda RX7 FD Rocket Bunny (White) | 1:64 | MM64-RX7FDR-002 | https://modelmatic.uk/products/mazda-rx7-fd-rocket-bunny-white |
+| MM64-RX7FDR-001 | ModelModel | Mazda RX7 FD Rocket Bunny (Black) | 1:64 | MM64-RX7FDR-001 | https://modelmatic.uk/products/mazda-rx7-fd-rocket-bunny-black |
+| MM64-PM-009 | ModelModel | Pandem Mustang Moontech (Blue) | 1:64 | MM64-PM-009 | https://modelmatic.uk/products/pandem-mustang-moontech-blue |
+| MM64-PM-004 | ModelModel | Pandem Mustang Moontech (Red) | 1:64 | MM64-PM-004 | https://modelmatic.uk/products/pandem-mustang-moontech-red |
+| MM64-Alphard-004 | ModelModel | Toyota Alphard, Customized Version (Liquid Metallic Silver) | 1:64 | MM64-Alphard-004 | https://modelmatic.uk/products/toyota-alphard-customized-version-liquid-metallic-silver |
+| MM64-Alphard-003 | ModelModel | Toyota Alphard, Customized Version (Andrea Metallic Purple) | 1:64 | MM64-Alphard-003 | https://modelmatic.uk/products/toyota-alphard-customized-version-andrea-metallic-purple |
+| MM64-S15-APA | ModelModel | Vertex Nissan Silvia S15, APAxpo Exclusive Model | 1:64 | MM64-S15-APA | https://modelmatic.uk/products/vertex-nissan-silvia-s15-apaxpo-exclusive-model |
+| MM64-180SX-APA26 | ModelModel | Rocket Bunny Nissan 180SX, APAxpo Exclusive Model | 1:64 | MM64-180SX-APA26 | https://modelmatic.uk/products/rocket-bunny-nissan-180sx-apaxpo-exclusive-model |
+| CTPL24038 | Cartrix | Griff Tannen Figure with bat, Back to the Future II | 1:24 | CT-PL24038 | https://modelmatic.uk/products/1-24-griff-tannen-figure-with-bat-back-to-the-future-ii |
+| CTPL24037 | Cartrix | Old Biff Tannen Figure with walking stick, Back to the Future II | 1:24 | CT-PL24037 | https://modelmatic.uk/products/1-24-old-biff-tannen-figure-with-walking-stick-back-to-the-future-ii |
+| CTLE64096 | Cartrix | Rich Tannen Figure, Back to the Future II | 1:64 | CT-LE64096 | https://modelmatic.uk/products/1-64-rich-tannen-figure-back-to-the-future-ii |
+| CTLE64095 | Cartrix | Bulford Tannen Figure, Back to the Future III | 1:64 | CT-LE64095 | https://modelmatic.uk/products/1-64-bulford-tannen-figure-back-to-the-future-iii |
+| MM64-FD2-001A | ModelModel | Honda Civic Type-R FD2 2009 (White) | 1:64 | MM64-FD2-001A | https://modelmatic.uk/products/honda-civic-type-r-fd2-2009-white |
+| MM64-FD2-001 | ModelModel | Honda Civic Type-R FD2 #1 Exciting Cup One Make Race 2009 | 1:64 | MM64-FD2-001 | https://modelmatic.uk/products/honda-civic-type-r-fd2-1-exciting-cup-one-make-race-2009 |
+| MM64-RWB930-006 | ModelModel | RWB 930 Tiffany (Blue) | 1:64 | MM64-RWB930-006 | https://modelmatic.uk/products/rwb-930-tiffany-blue |
+| CTLE64091 | Cartrix | Detective James Crockett Figure, Miami Vice | 1:64 | CT-LE64091 | https://modelmatic.uk/products/1-64-detective-james-crockett-figure-miami-vice |
+| CTLE64092 | Cartrix | Detective Ricardo Tubbs Figure, Miami Vice | 1:64 | CT-LE64092 | https://modelmatic.uk/products/1-64-detective-ricardo-tubbs-figure-miami-vice |
+| CTLE64094 | Cartrix | Vincent Vega Figure, Pulp Fiction | 1:64 | CT-LE64094 | https://modelmatic.uk/products/1-64-vincent-vega-figure-pulp-fiction |
+| CTLE64093 | Cartrix | Jules Winnfield Figure, Pulp Fiction | 1:64 | CT-LE64093 | https://modelmatic.uk/products/1-64-jules-winnfield-figure-pulp-fiction |
+| MM64-RWB930-005 | ModelModel | RWB 930 (Yellow) | 1:64 | MM64-RWB930-005 | https://modelmatic.uk/products/rwb-930-yellow |
+| MM64-RWB930-002 | ModelModel | RWB 930, Kamiwaza (White) | 1:64 | MM64-RWB930-002 | https://modelmatic.uk/products/rwb-930-kamiwaza-white |
+| CTLE64088 | Cartrix | "Howling Mad" Murdock Figure, The A-Team | 1:64 | CT-LE64088 | https://modelmatic.uk/products/1-64-howling-mad-murdock-figure-the-a-team |
+| CTLE64090 | Cartrix | Templeton "Face" Peck Figure, The A-Team | 1:64 | CT-LE64090 | https://modelmatic.uk/products/1-64-templeton-face-peck-figure-the-a-team |
+| CTLE64089 | Cartrix | John "Hannibal" Smith Figure, The A-Team | 1:64 | CT-LE64089 | https://modelmatic.uk/products/1-64-john-hannibal-smith-figure-the-a-team-figure |
+| CTLE64084 | Cartrix | Old Biff Tannen Figure with walking stick, Back to the Future II | 1:64 | CT-LE64084 | https://modelmatic.uk/products/1-64-old-biff-tannen-figure-with-walking-stick-back-to-the-future-ii |
+| CTLE64078 | Cartrix | Alfred Figure, Batman | 1:64 | CT-LE64078 | https://modelmatic.uk/products/1-64-alfred-figure-batman |
+| CTPL100 | Cartrix | Old Biff Tannen Figure, Back to the Future | 1:43 | CT-CTPL100 | https://modelmatic.uk/products/1-43-old-biff-tannen-figure-back-to-the-future |
+| CTPL101 | Cartrix | Old Biff Tannen Figure with walking stick, Back to the Future II | 1:43 | CT-CTPL101 | https://modelmatic.uk/products/1-43-old-biff-tannen-figure-with-walking-stick-back-to-the-future-ii |
+| CTPL24036 | Cartrix | Old Biff Tannen Figure, Back to the Future | 1:24 | CT-PL24036 | https://modelmatic.uk/products/1-24-old-biff-tannen-figure-back-to-the-future |
+| CTPL24028 | Cartrix | Arnie Cunningham Figure, Christine | 1:24 | CT-PL24028 | https://modelmatic.uk/products/1-24-arnie-cunningham-figure-christine |
+| CTPL18053 | Cartrix | Luke Dukes Figure, The Dukes of Hazzard | 1:18 | CT-PL18053 | https://modelmatic.uk/products/1-18-luke-dukes-figure-the-dukes-of-hazzard |
+| CTPL102 | Cartrix | Griff Tannen Figure with bat, Back to the Future II | 1:43 | CT-CTPL102 | https://modelmatic.uk/products/1-43-griff-tannen-figure-with-bat-back-to-the-future-ii |
+| CTLE64086 | Cartrix | Griff Tannen Figure with bat, Back to the Future II | 1:64 | CT-LE64086 | https://modelmatic.uk/products/1-64-griff-tannen-figure-back-to-the-future-ii |
+| CTPL18051 | Cartrix | Daisy Dukes, The Dukes of Hazzard | 1:18 | CT-PL18051 | https://modelmatic.uk/products/1-18-daisy-dukes-the-dukes-of-hazzard |
+| CTPL24032 | Cartrix | Luke Dukes Figure, The Dukes of Hazzard | 1:24 | CT-PL24032 | https://modelmatic.uk/products/1-24-bo-dukes-figure-the-dukes-of-hazzard |
+| CTPL24031 | Cartrix | Bo Dukes Figure, The Dukes of Hazzard | 1:24 | CT-PL24031 | https://modelmatic.uk/products/1-24-luke-dukes-figure-the-dukes-of-hazzard |
+| CTPL24033 | Cartrix | Daisy Dukes, The Dukes of Hazzard | 1:24 | CT-PL24033 | https://modelmatic.uk/products/1-24-daisy-dukes-the-dukes-of-hazzard |
+| CTPL24017 | Cartrix | Marty McFly "Western" Figure, Back to the Future III | 1:24 | CT-PL24017 | https://modelmatic.uk/products/1-24-marty-mcfly-western-figure-back-to-the-future-iii |
+| CTPL24016 | Cartrix | Doc Brown "Western" Figure, Back to the Future III | 1:24 | CT-PL24016 | https://modelmatic.uk/products/1-24-doc-brown-western-figure-back-to-the-future-iii |
+| CTPL24025 | Cartrix | Jennifer Parker Figure, Back to the Future | 1:24 | CT-PL24025 | https://modelmatic.uk/products/1-24-jennifer-parker-figure-back-to-the-future |
+| MM64-RWB964-003 | ModelModel | RWB 964 idlers #17 | 1:64 | MM64-RWB964-003 | https://modelmatic.uk/products/rwb-964-idlers-17 |
+| MM64-RWB930-003 | ModelModel | RWB 930 (Purple) | 1:64 | MM64-RWB930-003 | https://modelmatic.uk/products/rwb-930-purple |
+| CTPL035 | Cartrix | Martin Riggs (Mel Gibson) Figure, Lethal Weapon | 1:43 | CT-PL035 | https://modelmatic.uk/products/1-43-martin-riggs-mel-gibson-figure-lethal-weapon |
+| CTLE64074 | Cartrix | Arnie Cunningham Figure, Christine | 1:64 | CT-LE64074 | https://modelmatic.uk/products/1-64-arnie-cunningham-figure-christine |
+| CTLE64077 | Cartrix | Jennifer Parker Figure, Back to the Future | 1:64 | CT-LE64077 | https://modelmatic.uk/products/1-64-jennifer-parker-figure-back-to-the-future |
+| CTLE64083 | Cartrix | Biff Tannen Figure, Back to the Future | 1:64 | CT-LE64083 | https://modelmatic.uk/products/1-64-biff-tannen-figure-back-to-the-future-1 |
+| CTPL095 | Cartrix | Arnie Cunningham Figure, Christine | 1:43 | CT-CTPL095 | https://modelmatic.uk/products/1-43-arnie-cunningham-figure-christine |
+| CTPL092 | Cartrix | Jennifer Parker Figure, Back to the Future | 1:43 | CT-CTPL092 | https://modelmatic.uk/products/1-43-jennifer-parker-figure-back-to-the-future |
+| 253253020 | Jada | Nano Hollywood Rides, Clock Tower, Back to the Future |  | JD-NANO-253253020 | https://modelmatic.uk/products/nano-hollywood-rides-clock-tower-back-to-the-future |
+| CTPL18052 | Cartrix | Bo Duke Figure, The Dukes of Hazzard | 1:18 | CT-PL18052 | https://modelmatic.uk/products/1-18-bo-duke-figure-the-dukes-of-hazzard |
+| CTPL18030 | Cartrix | Dr. Winston Zeddemore, Ghostbusters | 1:18 | CT-PL18030 | https://modelmatic.uk/products/1-18-dr-winston-zeddemore-ghostbusters |
+| CTPL18029 | Cartrix | Dr. Egon Spengler, Ghostbusters | 1:18 | CT-PL18029 | https://modelmatic.uk/products/1-18-dr-egon-spengler-ghostbusters |
+| CTPL18028 | Cartrix | Dr. Raymond "Ray" Stantz, Ghostbusters | 1:18 | CT-PL18028 | https://modelmatic.uk/products/1-18-dr-raymond-ray-stantz-ghostbusters |
+| CTPL18027 | Cartrix | Dr. Peter Venkman, Ghostbusters | 1:18 | CT-PL18027 | https://modelmatic.uk/products/1-18-dr-peter-venkman-ghostbusters |
+| CTPL18026 | Cartrix | Marty McFly Figure, Back to the Future | 1:18 | CT-PL18026 | https://modelmatic.uk/products/1-18-marty-mcfly-figure-back-to-the-future |
+| CTPL18025 | Cartrix | Doc Brown Figure, Back to the Future | 1:18 | CT-PL18025 | https://modelmatic.uk/products/1-18-doc-brown-figure-back-to-the-future |
+| CTLE64070 | Cartrix | Clara Clayton Figure, Back to the Future III | 1:64 | CT-LE64070 | https://modelmatic.uk/products/1-64-clara-clayton-figure-back-to-the-future-iii |
+| CTLE64069 | Cartrix | Biff Tannen Figure, Back to the Future | 1:64 | CT-LE64069 | https://modelmatic.uk/products/1-64-biff-tannen-figure-back-to-the-future |
+| CTPL086 | Cartrix | Axel F Figure, Beverly Hills Cop | 1:43 | CT-CTPL086 | https://modelmatic.uk/products/1-43-axel-f-figure-beverly-hills-cop |
+| CTPL088 | Cartrix | Biff Tannen Figure, Back to the Future | 1:43 | CT-CTPL088 | https://modelmatic.uk/products/1-43-biff-tannen-figure-back-to-the-future |
+| CTPL001 | Cartrix | Doc Brown Figure, Back to the Future I | 1:43 | CT-CTPL001 | https://modelmatic.uk/products/1-43-doc-brown-figure-back-to-the-future-i |
+| CTLE18013 | Cartrix | Burt Reynolds "The Bandit" Figure, Smokey & the Bandit | 1:18 | CT-LE18013 | https://modelmatic.uk/products/1-18-burt-renolds-the-bandit-figure |
+| CTLE18009 | Cartrix | Michael Knight Figure, Knight Rider | 1:18 | CT-LE18009 | https://modelmatic.uk/products/1-18-michael-knight-figure-knight-rider |
+| CTPL002 | Cartrix | Marty McFly with video camera figure, Back to the Future | 1:43 | CT-CTPL002 | https://modelmatic.uk/products/1-43-marty-mcfly-with-video-camera-figure-back-to-the-future |
+| CTPL087 | Cartrix | Ryan Gosling Figure, Drive | 1:43 | CT-CTPL087 | https://modelmatic.uk/products/1-43-ryan-gosling-figure-drive |
+| CTPL030 | Cartrix | Robert Patrick Figure, Terminator 2 | 1:43 | CT-CTPL030 | https://modelmatic.uk/products/1-43-robert-patrick-figure-terminator-2 |
+| CTLE64064 | Cartrix | Slimer, Ghostbusters | 1:64 | CT-LE64064 | https://modelmatic.uk/products/1-64-slimer-ghostbusters |
+| CTLE64050 | Cartrix | Tom Selleck Figure, Magnum, P.I. | 1:64 | CT-LE64050 | https://modelmatic.uk/products/1-64-tom-selleck-figure-magnum-p-i |
+| CTLE64036 | Cartrix | Client Eastwood Figure, Gran Torino | 1:64 | CT-LE64036 | https://modelmatic.uk/products/1-64-client-eastwood-figure-gran-torino |
+| CTLE64027 | Cartrix | Doc Brown Figure, Back to the Future I | 1:64 | CT-LE64027 | https://modelmatic.uk/products/1-64-doc-brown-figure-back-to-the-future-i |
+| CTLE64053 | Cartrix | Set of 4 figures | 1:64 | CT-LE64053 | https://modelmatic.uk/products/1-64-set-of-4-figures |
+| CTLE64056 | Cartrix | Daisy Dukes, The Dukes of Hazzard | 1:64 | CT-LE64056 | https://modelmatic.uk/products/1-64-daisy-dukes-the-dukes-of-hazzard |
+| CTLE64043 | Cartrix | B.A. Baracus, The A-Team Figure | 1:64 | CT-LE64043 | https://modelmatic.uk/products/1-64-b-a-baracus-the-a-team-figure |
+| CWB64-002-LMW22 | COLLAB64 | Porsche 917 KH 24h Le Mans 1971 Winner #22, Curitiba64 | 1:64 | CWB64-002-LMW22 | https://modelmatic.uk/products/porsche-917-kh-24h-le-mans-1971-winner-22 |
+| 31441 | Jada | Nano, Stay-Puft 6" with Ecto-1, Ghostbusters |  | JD-NANO-31441 | https://modelmatic.uk/products/nano-stay-puft-6-with-ecto-1-ghostbusters |
+| CTLE64059 | Cartrix | Sarah Connor Figure, Terminator | 1:64 | CT-LE64059 | https://modelmatic.uk/products/1-64-sarah-connor-figure-terminator |
+| CTLE64068 | Cartrix | Ryan Gosling Figure, Drive | 1:64 | CT-LE64068 | https://modelmatic.uk/products/1-64-ryan-gosling-figure-drive |
+| CTLE64029 | Cartrix | Doc Brown Figure, Back to the Future II | 1:64 | CT-LE64029 | https://modelmatic.uk/products/1-64-doc-brown-figure-back-to-the-future-ii |
+| CTLE64061 | Cartrix | Dr. Raymond "Ray" Stantz, Ghostbusters | 1:64 | CT-LE64061 | https://modelmatic.uk/products/1-64-dr-raymond-ray-stantz-ghostbusters |
+| CTLE64060 | Cartrix | Dr. Peter Venkman, Ghostbusters | 1:64 | CT-LE64060 | https://modelmatic.uk/products/1-64-dr-peter-venkman-ghostbusters |
+| CTLE64062 | Cartrix | Dr. Egon Spengler, Ghostbusters | 1:64 | CT-LE64062 | https://modelmatic.uk/products/1-64-dr-egon-spengler-ghostbusters |
+| CTLE64063 | Cartrix | Dr. Winston Zeddemore, Ghostbusters | 1:64 | CT-LE64063 | https://modelmatic.uk/products/1-64-dr-winston-zeddemore-ghostbusters |
+| CTPL073 | Cartrix | Sergeant David Michael Starsky Figure, Starsky & Hutch | 1:43 | CT-CTPL073 | https://modelmatic.uk/products/1-43-sergeant-david-michael-starsky-figure-starsky-hutch |
+| CTLE18018 | Cartrix | Sergeant David Michael Starsky Figure | 1:18 | CT-LE18018 | https://modelmatic.uk/products/1-18-sergeant-david-michael-starsky-figure |
+| CTLE18019 | Cartrix | Sergeant Kenneth Richard "Hutch" Hutchinson Figure | 1:18 | CT-LE18019 | https://modelmatic.uk/products/1-18-sergeant-kenneth-richard-hutch-hutchinson-figure |
+| CTLE64057 | Cartrix | Mr Bean Figure | 1:64 | CT-LE64057 | https://modelmatic.uk/products/1-64-mr-bean-figure |
+| CTLE64045 | Cartrix | James Bond "007" Figure | 1:64 | CT-LE64045 | https://modelmatic.uk/products/1-64-james-bond-007-figure |
+| CTLE64028 | Cartrix | Marty McFly with video camera figure | 1:64 | CT-LE64028 | https://modelmatic.uk/products/1-64-marty-mcfly-with-video-camera-figure |
+| CTPL028 | Cartrix | James Bond "007" Figure | 1:43 | CT-CTPL028 | https://modelmatic.uk/products/1-43-james-bond-007-figure |
+| CTPL074 | Cartrix | Sergeant Kenneth Richard "Hutch" Hutchinson, Starsky & Hutch | 1:43 | CT-CTPL074 | https://modelmatic.uk/products/1-43-sergeant-kenneth-richard-hutch-hutchinson-starsky-hutch |
+| CTPL079 | Cartrix | Slimer, Ghostbusters | 1:43 | CT-CTPL079 | https://modelmatic.uk/products/1-43-slimmer-ghostbusters |
+| CTPL056 | Cartrix | Dr. Winston Zeddemore, Ghostbusters | 1:43 | CT-CTPL056 | https://modelmatic.uk/products/1-43-dr-winston-zeddemore-ghostbusters |
+| CTPL055 | Cartrix | Dr. Egon Spengler, Ghostbusters | 1:43 | CT-CTPL055 | https://modelmatic.uk/products/1-43-dr-egon-spengler-ghostbusters |
+| CTPL054 | Cartrix | Dr. Raymond "Ray" Stantz, Ghostbusters | 1:43 | CT-CTPL054 | https://modelmatic.uk/products/1-43-dr-raymond-ray-stantz-ghostbusters |
+| CTPL053 | Cartrix | Dr. Peter Venkman, Ghostbusters | 1:43 | CT-CTPL053 | https://modelmatic.uk/products/1-43-dr-peter-venkman-ghostbusters |
+| 253203095 | Jada | Nano Hollywood Rides, Toretto's Café with Mitsubishi Eclipse and Ford F-150 SVT Lightning, Fast & Furious |  | JD-NANO-253203095 | https://modelmatic.uk/products/nano-hollywood-rides-torettos-cafe-with-mitsubishi-eclipse-and-ford-f-150-svt-lightning-fast-furious |
+| CTLE64066 | Cartrix | Kato Figure | 1:64 | CT-LE64066 | https://modelmatic.uk/products/1-64-kato-figure |
+| CTLE64065 | Cartrix | Green Hornet Figure | 1:64 | CT-LE64065 | https://modelmatic.uk/products/1-64-green-hornet-figure |
+| CTLE64067 | Cartrix | Beverly Hills Cop Axel F Figure | 1:64 | CT-LE64067 | https://modelmatic.uk/products/1-64-beverly-hoills-axel-f-figure |
+| CTLE64030 | Cartrix | Marty McFly with hoverboard Figure | 1:64 | CT-LE64030 | https://modelmatic.uk/products/1-64-marty-mcfly-with-hoverboard-figure |
+| CTLE64048 | Cartrix | Sergeant David Michael Starsky Figure | 1:64 | CT-LE64048 | https://modelmatic.uk/products/1-64-sergeant-david-michael-starsky-figure |
+| CTLE64049 | Cartrix | Sergeant Kenneth Richard "Hutch" Hutchinson Figure | 1:64 | CT-LE64049 | https://modelmatic.uk/products/1-64-sergeant-kenneth-richard-hutch-hutchinson-figure |
+| CTLE64010 | Cartrix | Carroll Shelby Figure | 1:64 | CT-LE64010 | https://modelmatic.uk/products/1-64-carroll-shelby-figure |
+| CTLE64018 | Cartrix | Michael Knight Figure | 1:64 | CT-LE64018 | https://modelmatic.uk/products/1-64-michael-knight-figure |
+| CTLE64017 | Cartrix | Dominic Toretto (Vin Diesel) Figure | 1:64 | CT-LE64017 | https://modelmatic.uk/products/1-64-dominic-toretto-vin-diesel-figure |
+| CTLE64013 | Cartrix | Rocky Figure with dog | 1:64 | CT-LE64013 | https://modelmatic.uk/products/1-64-rocky-figure-with-dog |
+| CTLE64021 | Cartrix | John Wick Figure | 1:64 | CT-LE64021 | https://modelmatic.uk/products/1-64-john-wick-figure |
+| CTLE64014 | Cartrix | Vito Corleone Figure, The Godfather Figure | 1:64 | CT-LE64014 | https://modelmatic.uk/products/1-64-vito-corleone-figure-the-godfather-figure |
+| CTLE64012 | Cartrix | Ace Ventura Figure, Ace Ventura Pet Detective | 1:64 | CT-LE64012 | https://modelmatic.uk/products/1-64-ace-ventura-figure-ace-ventura-pet-detective |
+| CTLE64011 | Cartrix | Ken Block Figure | 1:64 | CT-LE64011 | https://modelmatic.uk/products/1-64-ken-block-figure-1 |
+| CTPL038 | Cartrix | Jessie Pickman, Breaking Bad Figure | 1:43 | CT-CTPL038 | https://modelmatic.uk/products/1-43-jessie-pickman-breaking-bad-figure |
+| CTPL047 | Cartrix | John Wick Figure | 1:43 | CT-CTPL047 | https://modelmatic.uk/products/1-43-john-wick-figure |
+| CTPL046 | Cartrix | Vito Corleone, The Godfather Figure | 1:43 | CT-CTPL046 | https://modelmatic.uk/products/1-43-vito-corleone-the-godfather-figure |
+| CTPL045 | Cartrix | Jim Carrey, The Mask Figure | 1:43 | CT-CTPL045 | https://modelmatic.uk/products/1-43-jim-carrey-the-mask-figure |
+| CTPL008 | Cartrix | B. A. Baracus, The A-Team Figure | 1:43 | CT-CTPL008 | https://modelmatic.uk/products/1-43-b-a-baracus-the-a-team-figure |
+| CTPL037 | Cartrix | Dominic Toretto (Vin Diesel) Figure | 1:43 | CT-CTPL037 | https://modelmatic.uk/products/1-43-vin-diesel-figure |
+| CTLE64015 | Cartrix | Jessie Pinkman Figure, Breaking Bad | 1:64 | CT-LE64015 | https://modelmatic.uk/products/1-64-jessie-pinkman-figure-breaking-bad |
+| CTLE64002 | Cartrix | Walter White Figure, Breaking Bad | 1:64 | CT-LE64002 | https://modelmatic.uk/products/1-64-walter-white-figure-breaking-bad |
+| CTLE64004 | Cartrix | Ken Block Figure | 1:64 | CT-LE64004 | https://modelmatic.uk/products/1-64-ken-block-figure |
+| CTLE64003 | Cartrix | T1000 Terminator Figure (Silver) | 1:64 | CT-LE64003 | https://modelmatic.uk/products/1-64-t1000-terminator-figure-silver |
+| CTLE64007 | Cartrix | Marilyn Monroe Figure | 1:64 | CT-LE64007 | https://modelmatic.uk/products/1-64-marilyn-monroe-figure |
+| CTLE64006 | Cartrix | Burt Renolds "The Bandit" Figure | 1:64 | CT-LE64006 | https://modelmatic.uk/products/1-64-burt-renolds-the-bandit-figure |
+| CTLE64008 | Cartrix | T1000 Terminator Figure | 1:64 | CT-CTLE64008 | https://modelmatic.uk/products/1-64-t1000-terminator-figure |
+| CTPL043 | Cartrix | Arnie Figure, Terminator | 1:43 | CT-CTPL043 | https://modelmatic.uk/products/1-43-t1000-terminator-figure |
+| 34915 | Jada | Nano Hollywood Rides, Final Race Diorama with Toyota Supra and Dodge Charger, Fast & Furious |  | JD-NANO-34915 | https://modelmatic.uk/products/nano-hollywood-rides-final-race-diorama-with-toyota-supra-and-dodge-charger-fast-furious |
+| 253211003 | Jada | Nano Hollywood Rides, The Batman (Batmobile, Batcycle & 1963 Chevrolet Corvette) |  | JD-NANO-253211003 | https://modelmatic.uk/products/nano-hollywood-rides-the-batman-batmobile-batcycle-1963-chevrolet-corvette |
+| CTPL24006 | Cartrix | James Bond "007" Figure | 1:24 | CT-PL24006 | https://modelmatic.uk/products/1-24-james-bond-007-figure |
+| CTPL022 | Cartrix | Burt Renolds "The Bandit" Figure | 1:43 | CT-PL022 | https://modelmatic.uk/products/1-43-burt-renolds-the-bandit-figure |
+| CTPL025 | Cartrix | Vilma Figure | 1:43 | CT-PL025 | https://modelmatic.uk/products/1-43-vilma-figure |
+| CTPL24005 | Cartrix | Burt Renolds "The Bandit" Figure | 1:24 | CT-PL24005 | https://modelmatic.uk/products/1-24-burt-renolds-the-bandit-figure |
+| CTPL027 | Cartrix | Shaggy Figure | 1:43 | CT-PL027 | https://modelmatic.uk/products/1-43-shaggy-figure |
+| CTPL026 | Cartrix | Fred Figure | 1:43 | CT-PL026 | https://modelmatic.uk/products/1-43-fred-figure |
+| CTPL024 | Cartrix | Daphne Figure | 1:43 | CT-PL024 | https://modelmatic.uk/products/1-43-daphne-figure |
+| CTPL023 | Cartrix | Scooby Doo Figure | 1:43 | CT-PL023 | https://modelmatic.uk/products/1-43-scooby-doo-figure |
+| CTPL24001 | Cartrix | Doc Brown Figure | 1:24 | CT-PL24001 | https://modelmatic.uk/products/1-24-doc-brown-figure |
+| CTPL24002 | Cartrix | Marty McFly Figure | 1:24 | CT-PL24002 | https://modelmatic.uk/products/1-24-marty-mcfly-figure |
+| CTPL24003 | Cartrix | Michael Knight Figure | 1:24 | CT-PL24003 | https://modelmatic.uk/products/1-24-michael-knight-figure |
+| CTPL021 | Cartrix | Marty Mcfly, Doc Brown & Clock Figures | 1:43 | CT-PL021 | https://modelmatic.uk/products/1-43-marty-mcfly-doc-brown-clock-figures |
+| CTPL015 | Cartrix | Bo, Daisy & Luke Figures, Dukes of Hazzard | 1:43 | CT-PL015 | https://modelmatic.uk/products/1-43-bo-daisy-luke-figures-dukes-of-hazzard |
+| CTPL007 | Cartrix | Classic Batman Figure | 1:43 | CT-PL007 | https://modelmatic.uk/products/1-43-classic-batman-figure |
+| CTPL009 | Cartrix | Michael Knight Figure | 1:43 | CT-PL009 | https://modelmatic.uk/products/1-43-michael-knight-figure |
+| CTPL006 | Cartrix | The Pink Panther Figure | 1:43 | CT-PL006 | https://modelmatic.uk/products/1-43-the-pink-panther-figure |
+| 97604 | Jada | Suki's Honda S2000, 2 Fast & Furious | 1:24 | JD-124-97604 | https://modelmatic.uk/products/1-24-sukis-honda-s2000-2-fast-furious |
+| 253253002 | Jada | The Flintstones, The Flintmobile with Fred Flintstone Figure | 1:32 | JD-132-253253002 | https://modelmatic.uk/products/1-32-the-flintstones-the-flintmobile-with-fred-flintstone-figure |
+| 33668 | Jada | Nano Hollywood Rides, Dom Toretto's House Display Diorama, Fast & Furious |  | JD-NANO-33668 | https://modelmatic.uk/products/nano-hollywood-rides-dom-torettos-house-display-diorama-fast-furious |
+| 253235000 | Jada | Ghostbusters, Echo 1 | 1:24 | JD-124-253235000 | https://modelmatic.uk/products/1-24-ghostbusters-echo-1 |
+| 253213008 | Jada | Batman, The Batman Batmobile with Batman Figure | 1:32 | JD-132-253213008 | https://modelmatic.uk/products/1-32-batman-the-batman-batmobile-with-batman-figure |
+| 253252000 | Jada | Knight Rider, 1982 Pontiac Firebird (K.I.T.T.) | 1:32 | JD-132-253252000 | https://modelmatic.uk/products/1-32-knight-rider-1982-pontiac-firebird-k-i-t-t |
+| 253255037 | Jada | Supernatural, 1967 Chevy Impala SS Sport Sedan with Dean Winchester Figure | 1:24 | JD-124-253255037 | https://modelmatic.uk/products/1-24-supernatural-1967-chevy-impala-ss-sport-sedan-with-dean-winchester-figure |
+| 253255001 | Jada | Smokey and the Bandit, 1977 Pontiac Firebird Trans Am with Replica Buckle | 1:24 | JD-124-253255001 | https://modelmatic.uk/products/1-24-smokey-and-the-bandit-1977-pontiac-firebird-trans-am-with-replica-buckle |
+| 253232000 | Jada | Ecto-1, Ghostbusters | 1:32 | JD-132-253232000 | https://modelmatic.uk/products/1-32-ecto-1-ghostbusters |
+| 253252017 | Jada | Back to the Future I, Time Machine | 1:32 | JD-132-253252017 | https://modelmatic.uk/products/1-32-back-to-the-future-i-time-machine |
+| 253201003 | Jada | Nano Hollywood Rides, Fast & Furious (Hellcat, Gladiator & Supra) |  | JD-NANO-253201003 | https://modelmatic.uk/products/nano-hollywood-rides-fast-furious-hellcat-gladiator-supra |
+| 253201004 | Jada | Nano Hollywood Rides, Fast & Furious (Lykan, Ice Charger & Toyota Supra) |  | JD-NANO-253201004 | https://modelmatic.uk/products/nano-hollywood-rides-fast-furious-lykan-ice-charger-toyota-supra |
+| 253211001 | Jada | Nano Hollywood Rides, Batman (Classic Batmobile, Batcycle & Jokermobile) |  | JD-NANO-253211001 | https://modelmatic.uk/products/nano-hollywood-rides-batman-classic-batmobile-batcycle-jokermobile |
+| 253251012 | Jada | Nano Hollywood Rides, Jurassic World (Helicopter, Jeep Wrangler & Ford Explorer) |  | JD-NANO-253251012 | https://modelmatic.uk/products/nano-hollywood-rides-jurassic-world-helicopter-jeep-wrangler-ford-explorer |
+| 253111005 | Jada | Nano Hollywood Rides, Transformers (Starscream, Bumblebee & Optimus Prime) |  | JD-NANO-253111005 | https://modelmatic.uk/products/nano-hollywood-rides-transformers-starscream-bumblebee-optimus-prime |
+| 31468 | Jada | Back to the Future Part II, Time Machine | 1:24 | JD-124-31468 | https://modelmatic.uk/products/1-24-back-to-the-future-part-ii-time-machine |
+| 31124 | Jada | Nano Hollywood Rides, Fast & Furious (Daytona, Supra & Escort) |  | JD-NANO-31124 | https://modelmatic.uk/products/nano-hollywood-rides-fast-furious-daytona-supra-escort |
+| 31123 | Jada | Nano Hollywood Rides, Fast & Furious (Charger, Eclipse & F150) |  | JD-NANO-31123 | https://modelmatic.uk/products/nano-hollywood-rides-fast-furious-charger-eclipse-f150 |
+| 31942 | Jada | Dom's 1970 Dodge Charger, Fast & Furious | 1:24 | JD-124-31942 | https://modelmatic.uk/products/1-24-doms-1970-dodge-charger-fast-furious |
+| 31114 | Jada | Stranger Things, Hopper's Chevy Blazer | 1:32 | JD-132-31114 | https://modelmatic.uk/products/1-32-stranger-things-hoppers-chevy-blazer |
+| T9-43081 | Triple9 Collection | Volvo 165 Estate 1983 Dark Green, with roof rack and driver figure | 1:43 | T9-43081 | https://modelmatic.uk/products/1-43-volvo-165-1983 |
+| 31119 | Jada | Nano Hollywood Rides, Harry Potter |  | JD-NANO-31119 | https://modelmatic.uk/products/nano-hollywood-rides-harry-potter |
+| 31125 | Jada | Nano Hollywood Rides, Transformers |  | JD-NANO-31125 | https://modelmatic.uk/products/nano-hollywood-rides-transformers |
+| 32083 | Jada | Nano Hollywood Rides, G.I. Joe |  | JD-NANO-32083 | https://modelmatic.uk/products/nano-hollywood-rides-g-i-joe |
+| 31583 | Jada | Nano Hollywood Rides, Back to the Future |  | JD-NANO-31583 | https://modelmatic.uk/products/nano-hollywood-rides-back-to-the-future |
+| 32040 | Jada | Scooby-Doo!, Mystery Machine | 1:32 | JD-132-32040 | https://modelmatic.uk/products/1-32-scooby-doo-mystery-machine |
+| 32166 | Jada | Back to the Future III, Time Machine | 1:24 | JD-124-32166 | https://modelmatic.uk/products/1-24-back-to-the-future-iii-time-machine |
+| 31127 | Jada | Harry Potter, 1959 Ford Anglia with figure | 1:24 | JD-124-31127 | https://modelmatic.uk/products/1-24-harry-potter-1959-ford-anglia |
+| 31720 | Jada | Scooby-Doo!, Mystery Machine with Shaggy & Scooby Doo figures | 1:24 | JD-124-31720 | https://modelmatic.uk/products/1-24-scooby-doo-mystery-machine-with-shaggy-scooby-doo-figures |
+| 31115 | Jada | Knight Rider, K.A.R.R. | 1:24 | JD-124-31115 | https://modelmatic.uk/products/1-24-knight-rider-k-a-r-r |
+| 31110 | Jada | Stranger Things, Billy's 1979 Chevy Camaro Z28 | 1:24 | JD-124-31110 | https://modelmatic.uk/products/1-24-stranger-things-billys-1979-chevy-camaro-z28 |
+| 31111 | Jada | Stranger Things, Hopper's Chevy Blazer with Police Badge | 1:24 | JD-124-31111 | https://modelmatic.uk/products/1-24-stranger-things-hoppers-chevy-blazer-with-police-badge |
+| 30540 | Jada | Deadpool, Tacos El Guero Truck with figure | 1:24 | JD-124-30540 | https://modelmatic.uk/products/1-24-deadpool-tacos-el-guero-truck-with-figure |
+| 31113 | Jada | Stranger Things, Billy's 1979 Chevy Camaro Z28 | 1:32 | JD-132-31113 | https://modelmatic.uk/products/1-32-stranger-things-billys-1979-chevy-camaro-z28 |
+| 97071 | Jada | Peterbilt Model 387 Car Carrier, Furious 7 (2015) |  | JD-97071 | https://modelmatic.uk/products/peterbilt-model-387-car-carrier-furious-7-2015 |
+
+Held from this batch: see needs_code.csv (RMZ City, Donbful, KJ Miniatures, First 43, 13 Cartrix accessories and clashes, ModelModel LI64-A90-APA26) and corrections.csv (J-Collection, Jada 30541 and 31116).

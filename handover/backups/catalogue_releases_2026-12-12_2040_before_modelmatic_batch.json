@@ -1,0 +1,7 @@
+{
+"table": "public.catalogue_releases",
+"exported_at": "2026-12-12 20:40 (UK), before inserting 177 rows",
+"note": "No existing row carried any of the 177 codes or the brands Cartrix, Jada, ModelModel or Triple9 Collection, so there were no affected rows to export. The one COLLAB64 row added sits beside the existing CWB64-002-LMTC22, which was not touched.",
+"table_total_before": 80697,
+"rows": []
+}
