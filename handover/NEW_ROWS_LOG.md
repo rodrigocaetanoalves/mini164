@@ -5234,3 +5234,1214 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | AWN061 | Auto World | Auto World NHRA 2025 Jack Beckman (BlueDef) Chevy Camaro Funny Car | Chevrolet | 1:24 | yes | https://autoworldstore.com/products/pre-order-auto-world-nhra-2025-jack-beckman-tbd-chevy-camaro-funny-car-1-24-scale-diecast-due-november-2026-copy |
 | AWN056 | Auto World | Auto World NHRA 2026 Ron Capps Napa Toyota Supra Funny Car | Toyota | 1:24 | yes | https://autoworldstore.com/products/pre-order-auto-world-nhra-2026-ron-capps-napa-toyota-supra-funny-car-1-24-scale-diecast-due-november-2026 |
 | JNM20 | Matchbox | Matchbox The Movie 1969 Chevrolet Camaro RS/SS Prop Car Replica | Chevrolet | 1:64 | yes | https://creations.mattel.com/products/matchbox-the-movie-1969-chevrolet-camaro-rsss-prop-car-replica-jnm20 |
+
+## 2026-12-12 22:30 (UK)
+
+- Commit: 74e52be802712a3495ed3bb4c73d757e0c6878d7
+- Patched on top of: p/app-e406e84cc35d.js
+- New bundle: p/app-1ff14be67708.js
+- Catalogue rows: 85,480 to 86,670 (1,190 added: 774 Johnny Lightning, 400 Auto World, 16 Matchbox)
+- Detail slots: p/d/341.json filled to 250; new blocks p/d/342.json to p/d/346.json. DETAIL_BLOCKS 342 to 347. DETAIL_VER 48452911807b to 6a2ca436e8ee.
+- Photos added: none
+- catalogue_publish.txt: 1,190 lines appended
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2225_before_jl_aw_matchbox_batch.json
+- Supabase: two inserts at 22:25, 28 rows (Auto World pre-orders and Matchbox) and 1,162 rows (older Johnny Lightning and Auto World); none skipped; table 85,660 to 86,850. Both fingerprints of code and marque match the bundle (0339ceab14101493974fc1ba975036a8 and f2200f7e3e3312ed56185a9855ab1a9f).
+- Older Johnny Lightning (774) and Auto World (388): Modelmatic's release, version and position code with the shop prefix removed (JL-JLMC030-A-03 gives JLMC030-A-03, JL-JLMC032A-06 gives JLMC032A-06, AW-64372-B-04 gives 64372-B-04), written as Modelmatic writes it. Source modelmatic-sku. All 1:64, all marked released.
+- Same-car check for those rows, against every existing row of the same brand and scale (titles plus the words inside composite codes such as JLMC030camaro13yellow): a row was held when it shared the model year and at least 80% of the shorter name's words with an existing row, or 70% of all words. 68 Johnny Lightning and 53 Auto World rows matched and are in corrections.csv with the existing code beside them. Finding: Auto World's 64xxx-B-nn positions correspond to per-car AWSP numbers (64512-B-06 is AWSP197B), so the older Auto World rows added here will each have an AWSP number that this job could not see.
+- Auto World pre-orders (12): from Round 2's shop, coded without the case quantity (AWSP221/24A gives AWSP221A), marked unreleased, source research-official.
+- Matchbox (16): playsets, multipacks, sets and RC or large toys under Mattel's item number from the en-US pages of shop.mattel.com, plus JNM21 and HCC07 from Mattel Creations. Scale filled where Mattel states it (9 rows), otherwise left empty. Marque Other. Source research-official.
+- Held: 193 Johnny Lightning and 66 Auto World listings in other code forms (chase, two-packs, MiJo numbers, sets), 23 Matchbox item numbers with no en-US page, 7 Matchbox assortments. All in needs_code.csv, from which the rows now published or matched were removed.
+- Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 84,528 to 85,718 (+1,190), Johnny Lightning 190 to 964, Auto World 159 to 559, new codes found by search.
+
+| Code | Brand | Name | Marque | Scale | Released | Stock code or maker SKU | Source URL |
+|---|---|---|---|---|---|---|---|
+| AWSP221B | Auto World | Auto World 1968 Dodge Coronet 500 Hardtop (Medium Dark Turquoise) | Dodge | 1:64 | no | AWSP221/24B | https://autoworldstore.com/products/pre-order-auto-world-1968-dodge-coronet-500-hardtop-medium-dark-turquoise-1-64-diecast-due-january-2027 |
+| AWSP221A | Auto World | Auto World 1968 Dodge Coronet 500 Hardtop (Medium Tan Poly) | Dodge | 1:64 | no | AWSP221/24A | https://autoworldstore.com/products/pre-order-auto-world-1968-dodge-coronet-500-hardtop-medium-tan-poly-1-64-diecast-due-january-2027 |
+| AWSP220B | Auto World | Auto World 2003 Chevy Silverado SS (Black) | Chevrolet | 1:64 | no | AWSP220/24B | https://autoworldstore.com/products/pre-order-auto-world-2003-chevy-silverado-ss-black-1-64-diecast-due-january-2027 |
+| AWSP220A | Auto World | Auto World 2003 Chevy Silverado SS (Arrival Blue) | Chevrolet | 1:64 | no | AWSP220/24A | https://autoworldstore.com/products/pre-order-auto-world-2003-chevy-silverado-ss-arrival-blue-1-64-diecast-due-january-2027 |
+| AWSP219B | Auto World | Auto World 1990 Eagle Talon Tsi (Daytona Blue Poly w/Black Top) | Other | 1:64 | no | AWSP219/24B | https://autoworldstore.com/products/pre-order-auto-world-1990-eagle-talon-tsi-daytona-blue-poly-w-black-top-1-64-diecast-due-january-2027 |
+| AWSP219A | Auto World | Auto World 1990 Eagle Talon Tsi (Raspberry Red w/Black Top) | Other | 1:64 | no | AWSP219/24A | https://autoworldstore.com/products/pre-order-auto-world-1990-eagle-talon-tsi-raspberry-red-w-black-top-1-64-diecast-due-january-2027 |
+| AWSP218B | Auto World | Auto World 1976 Buick Estate Wagon (Boston Red Poly w/Woodgrain) | Buick | 1:64 | no | AWSP218/24B | https://autoworldstore.com/products/pre-order-auto-world-1976-buick-estate-wagon-boston-red-poly-w-woodgrain-1-64-diecast-due-january-2027 |
+| AWSP218A | Auto World | Auto World 1976 Buick Estate Wagon (Mt Vernon Cream w/Woodgrain) | Buick | 1:64 | no | AWSP218/24A | https://autoworldstore.com/products/pre-order-auto-world-1976-buick-estate-wagon-mt-vernon-cream-w-woodgrain-1-64-diecast-due-january-2027 |
+| AWSP217B | Auto World | Auto World 1970 Chevy Impala Custom Coupe (Shadow Gray w/Flat Black Top) | Chevrolet | 1:64 | no | AWSP217/24B | https://autoworldstore.com/products/pre-order-auto-world-1970-chevy-impala-custom-coupe-shadow-gray-w-flat-black-top-1-64-diecast-due-january-2027 |
+| AWSP217A | Auto World | Auto World 1970 Chevy Impala Custom Coupe (Forest Green w/Buckskin Top) | Chevrolet | 1:64 | no | AWSP217/24A | https://autoworldstore.com/products/pre-order-auto-world-1970-chevy-impala-custom-coupe-forest-green-w-buckskin-top-1-64-diecast-due-january-2027 |
+| AWSP216B | Auto World | Auto World 1987 Chevy Silverado Fleetside 4x4 w/Roll Bar & Push Bar (Bright Red w/Tan Lower 2-Tone) | Chevrolet | 1:64 | no | AWSP216/24B | https://autoworldstore.com/products/pre-order-auto-world-1987-chevy-silverado-fleetside-4x4-w-roll-bar-push-bar-bright-red-w-tan-lower-2-tone-1-64-diecast-due-january-2027 |
+| AWSP216A | Auto World | Auto World 1987 Chevy Silverado Fleetside 4x4 w/Roll Bar & Push Bar (Light Blue w/Steal Gray Lower 2-Tone) | Chevrolet | 1:64 | no | AWSP216/24A | https://autoworldstore.com/products/pre-order-auto-world-1987-chevy-silverado-fleetside-4x4-w-roll-bar-push-bar-light-blue-w-steal-gray-lower-2-tone-1-64-diecast-due-january-2027 |
+| JMG56 | Matchbox | Matchbox The Movie Smalley's Launch & Crush Playset | Other |  | yes | JMG56 | https://shop.mattel.com/products/matchbox-the-movie-smalleys-launch-crush-playset-jmg56 |
+| JMB53 | Matchbox | Matchbox Desert Chase Escape 4-Pack Of 1:64 Scale Die-Cast Vehicles From The Movie | Other | 1:64 | yes | JMB53 | https://shop.mattel.com/products/matchbox-desert-chase-escape-4-pack-jmb53 |
+| JMG57 | Matchbox | Matchbox The Movie Mountain Helicopter Escape Playset | Other | 1:64 | yes | JMG57 | https://shop.mattel.com/products/matchbox-the-movie-mountain-helicopter-escape-playset-jmg57 |
+| JJB32 | Matchbox | Matchbox Transforming Mobile Command | Other |  | yes | JJB32 | https://shop.mattel.com/products/matchbox-transforming-mobile-command-playset-jjb32 |
+| JGB68 | Matchbox | Matchbox Spin Cyclone Car Wash Playset | Other | 1:64 | yes | JGB68 | https://shop.mattel.com/products/matchbox-spin-cyclone-car-wash-jgb68 |
+| JBW37 | Matchbox | Matchbox Airport Takeoff Adventure Playset | Other |  | yes | JBW37 | https://shop.mattel.com/products/matchbox-airport-takeoff-adventure-playset-jbw37 |
+| JGG61 | Matchbox | Matchbox Jurassic World Mosasaurus Rescue Action Boat Playset | Other | 1:64 | yes | JGG61 | https://shop.mattel.com/products/matchbox-jurassic-world-mosasaurus-rescue-action-boat-jgg61 |
+| HXL47 | Matchbox | Matchbox Action Drivers Transportation Center (playset) | Other | 1:64 | yes | HXL47 | https://shop.mattel.com/products/matchbox-transportation-center-playset-hxl47 |
+| JHB67 | Matchbox | Matchbox RC Jurassic World Dino Catcher RC | Other |  | yes | JHB67 | https://shop.mattel.com/products/matchbox-jurassic-world-dino-catcher-remote-control-toy-truck-jhb67 |
+| JGL60 | Matchbox | Matchbox Jurassic World 5-Pack | Other | 1:64 | yes | JGL60 | https://shop.mattel.com/products/matchbox-jurassic-world-5-pack-assortment-jgl60 |
+| JGK33 | Matchbox | Matchbox RC Jurassic World Dino Catcher RC | Other |  | yes | JGK33 | https://shop.mattel.com/products/matchbox-rc-jurassic-world-dino-catcher-jgk33 |
+| HRY41 | Matchbox | Matchbox Playset | Other | 1:64 | yes | HRY41 | https://shop.mattel.com/products/matchbox-action-drivers-matchbox-farm-adventure-hry41 |
+| HPD64 | Matchbox | Matchbox Action Drivers Matchbox Transforming Excavator | Other | 1:64 | yes | HPD64 | https://shop.mattel.com/products/matchbox-action-drivers-matchbox-transforming-excavator-hpd64 |
+| FXV86 | Matchbox | Matchbox Marine Rescue Shark Ship | Other |  | yes | FXV86 | https://shop.mattel.com/products/matchbox-marine-rescue-shark-ship-fxv86 |
+| JNM21 | Matchbox | Matchbox The Movie Director Diorama (set) | Other | 1:64 | yes | JNM21 | https://creations.mattel.com/products/matchbox-the-movie-director-diorama-jnm21 |
+| HCC07 | Matchbox | 2022 Matchbox Working Rigs 4-Pack | Other |  | yes | HCC07 | https://creations.mattel.com/products/2022-matchbox-working-rigs-4-pack-hcc07 |
+| 64512-B-02 | Auto World | 1965 Chevrolet Impala SS 396 (Willow Green Poly) | Chevrolet | 1:64 | yes | AW-64512-B-02 | https://modelmatic.uk/products/1965-chevrolet-impala-ss-396-willow-green-poly |
+| 64452-B-03 | Auto World | 2017 Ford Mustang GT King Premier Edition (Oxford White and Petty Blue) | Ford | 1:64 | yes | AW-64452-B-03 | https://modelmatic.uk/products/2017-ford-mustang-gt-king-premier-edition-oxford-white-and-petty-blue |
+| 64452-A-02 | Auto World | 1970 Chevy Kingswood Estate (Classic Copper Poly) | Chevrolet | 1:64 | yes | AW-64452-A-02 | https://modelmatic.uk/products/1970-chevy-kingswood-estate-classic-copper-poly |
+| 64442-B-02 | Auto World | 1983 Toyota Celica Supra (White) | Toyota | 1:64 | yes | AW-64442-B-02 | https://modelmatic.uk/products/1983-toyota-celica-supra-white |
+| 64442-B-01 | Auto World | 2019 Chevy Corvette Z06 (Elkhart Lake Blue) | Chevrolet | 1:64 | yes | AW-64442-B-01 | https://modelmatic.uk/products/2019-chevy-corvette-z06-elkhart-lake-blue |
+| 64442-A-02 | Auto World | 1983 Toyota Celica Supra (Black) | Toyota | 1:64 | yes | AW-64442-A-02 | https://modelmatic.uk/products/1983-toyota-celica-supra-black |
+| 64442-A-01 | Auto World | 2019 Chevy Corvette Z06 (Sebring Orange) | Chevrolet | 1:64 | yes | AW-64442-A-01 | https://modelmatic.uk/products/2019-chevy-corvette-z06-sebring-orange |
+| JLCT014-B-01 | Johnny Lightning | 1981 Datsun 280Z, BRE Trubute (Red, White & Blue) | Datsun | 1:64 | yes | JL-JLCT014-B-01 | https://modelmatic.uk/products/1981-datsun-280z-bre-trubute-red-white-blue-1 |
+| JLPC016-06 | Johnny Lightning | Goodyear Blue Streak, 1969 Dodge Dart GTS 340 | Dodge | 1:64 | yes | JL-JLPC016-06 | https://modelmatic.uk/products/goodyear-blue-streak-1969-dodge-dart-gts-340 |
+| JLPC016-04 | Johnny Lightning | Spinoffs Speed Racer Mach 5, 1967 Toyota 2000GT Roadster | Toyota | 1:64 | yes | JL-JLPC016-04 | https://modelmatic.uk/products/spinoffs-speed-racer-mach-5-1967-toyota-2000gt-roadster |
+| JLPC015-02 | Johnny Lightning | Rat Fink, Dodge WC54 Ambulance | Dodge | 1:64 | yes | JL-JLPC015-02 | https://modelmatic.uk/products/rat-fink-dodge-wc54-ambulance |
+| JLCT016-B-03 | Johnny Lightning | 1965 Ford Mustang 2+2 (Arcadian Blue) | Ford | 1:64 | yes | JL-JLCT016-B-03 | https://modelmatic.uk/products/1965-ford-mustang-2-2-arcadian-blue |
+| JLCT016-B-02 | Johnny Lightning | 1992 GMC Typhoon (Custom Lime Gold Green) | GMC | 1:64 | yes | JL-JLCT016-B-02 | https://modelmatic.uk/products/1992-gmc-typhoon-custom-lime-gold-green |
+| JLCT016-B-01 | Johnny Lightning | 1964 Olds Vista Cruiser (Jade Mist Poly) | Other | 1:64 | yes | JL-JLCT016-B-01 | https://modelmatic.uk/products/1964-olds-vista-cruiser-jade-mist-poly |
+| JLCT016-A-03 | Johnny Lightning | 1965 Ford Mustang 2+2 (Ivy Green Poly) | Ford | 1:64 | yes | JL-JLCT016-A-03 | https://modelmatic.uk/products/1965-ford-mustang-2-2-ivy-green-poly |
+| JLCT016-A-02 | Johnny Lightning | 1992 GMC Typhoon (Victory Red) | GMC | 1:64 | yes | JL-JLCT016-A-02 | https://modelmatic.uk/products/1992-gmc-typhoon-victory-red |
+| JLCT016-A-01 | Johnny Lightning | 1964 Olds Vista Cruiser (Pacific Mist Poly) | Other | 1:64 | yes | JL-JLCT016-A-01 | https://modelmatic.uk/products/1964-olds-vista-cruiser-pacific-mist-poly |
+| JLCT014-B-03 | Johnny Lightning | 1988 Ford Mustang GT, Saleen General Tire (White & Blue) | Ford | 1:64 | yes | JL-JLCT014-B-03 | https://modelmatic.uk/products/1988-ford-mustang-gt-saleen-general-tire-white-blue |
+| JLCT014-B-02 | Johnny Lightning | 2014 Dodge Challenger SRT8, Pettys Garage (Orange with Black Stripes) | Dodge | 1:64 | yes | JL-JLCT014-B-02 | https://modelmatic.uk/products/2014-dodge-challenger-srt8-pettys-garage-orange-with-black-stripes |
+| JLCT014-A-03 | Johnny Lightning | 1988 Ford Mustang GT, Saleen General Tire (Yellow & White) | Ford | 1:64 | yes | JL-JLCT014-A-03 | https://modelmatic.uk/products/1988-ford-mustang-gt-saleen-general-tire-yellow-white |
+| JLCT014-A-02 | Johnny Lightning | 2014 Dodge Challenger SRT8, Pettys Garage (Petty Blue) | Dodge | 1:64 | yes | JL-JLCT014-A-02 | https://modelmatic.uk/products/2014-dodge-challenger-srt8-pettys-garage-petty-blue |
+| JLCT014-A-01 | Johnny Lightning | 1981 Datsun 280Z, BRE Trubute (Red, White & Blue) | Datsun | 1:64 | yes | JL-JLCT014-A-01 | https://modelmatic.uk/products/1981-datsun-280z-bre-trubute-red-white-blue |
+| 64432-B-06 | Auto World | 1969 Pontiac Firebird, Royal Bobcat (Antique Gold Poly) | Pontiac | 1:64 | yes | AW-64432-B-06 | https://modelmatic.uk/products/1969-pontiac-firebird-royal-bobcat-antique-gold-poly |
+| 64432-B-05 | Auto World | 2023 Dodge Challenger Hellcat Redeye (14-Colour Wrap) | Dodge | 1:64 | yes | AW-64432-B-05 | https://modelmatic.uk/products/2023-dodge-challenger-hellcat-redeye-14-colour-wrap |
+| 64432-B-04 | Auto World | 2015 Ford Mustang GT, Petty’s Garage (Black & Petty Blue) | Ford | 1:64 | yes | AW-64432-B-04 | https://modelmatic.uk/products/2015-ford-mustang-gt-petty-s-garage-black-petty-blue |
+| 64432-B-03 | Auto World | 2003 Chevy Silverado (Woodland Green) | Chevrolet | 1:64 | yes | AW-64432-B-03 | https://modelmatic.uk/products/2003-chevy-silverado-woodland-green |
+| 64432-B-02 | Auto World | 2020 Ford F-150 Lariat (Magma Red) | Ford | 1:64 | yes | AW-64432-B-02 | https://modelmatic.uk/products/2020-ford-f-150-lariat-magma-red |
+| 64432-B-01 | Auto World | 1990 Mitsubishi Eclipse GSX (Kalapana Black) | Mitsubishi | 1:64 | yes | AW-64432-B-01 | https://modelmatic.uk/products/1990-mitsubishi-eclipse-gsx-kalapana-black |
+| 64432-A-06 | Auto World | 1969 Pontiac Firebird, Royal Bobcat (Carousel Red) | Pontiac | 1:64 | yes | AW-64432-A-06 | https://modelmatic.uk/products/1969-pontiac-firebird-royal-bobcat-carousel-red |
+| 64432-A-05 | Auto World | 2023 Dodge Challenger Hellcat Redeye, Black Ghost Edition (Pitch Black) | Dodge | 1:64 | yes | AW-64432-A-05 | https://modelmatic.uk/products/2023-dodge-challenger-hellcat-redeye-black-ghost-edition-pitch-black |
+| 64432-A-04 | Auto World | 2015 Ford Mustang GT, Petty’s Garage (Petty Blue & Black) | Ford | 1:64 | yes | AW-64432-A-04 | https://modelmatic.uk/products/2015-ford-mustang-gt-petty-s-garage-petty-blue-black |
+| 64432-A-03 | Auto World | 2003 Chevy Silverado (Victory Red) | Chevrolet | 1:64 | yes | AW-64432-A-03 | https://modelmatic.uk/products/2003-chevy-silverado-victory-red |
+| 64432-A-02 | Auto World | 2020 Ford F-150 Lariat (Lead Foot Gray) | Ford | 1:64 | yes | AW-64432-A-02 | https://modelmatic.uk/products/2020-ford-f-150-lariat-lead-foot-gray |
+| 64432-A-01 | Auto World | 1990 Mitsubishi Eclipse GSX (LaSalle Silver) | Mitsubishi | 1:64 | yes | AW-64432-A-01 | https://modelmatic.uk/products/1990-mitsubishi-eclipse-gsx-lasalle-silver |
+| JLSF026-B-06 | Johnny Lightning | 1929 Ford Model A, Projects in Progress (Aqua with Grey Roof) | Ford | 1:64 | yes | JL-JLSF026-B-06 | https://modelmatic.uk/products/1929-ford-model-a-projects-in-progress-aqua-with-grey-roof |
+| JLSF026-B-05 | Johnny Lightning | 1989 Honda CRX, 24hrs of Lemons (Green, Yellow, White & Blue) | Honda | 1:64 | yes | JL-JLSF026-B-05 | https://modelmatic.uk/products/1989-honda-crx-24hrs-of-lemons-green-yellow-white-blue |
+| JLSF026-B-04 | Johnny Lightning | 1957 Chevrolet Nomad, Black with Flames (Gloss Black with Flat Black Front & Flames) | Chevrolet | 1:64 | yes | JL-JLSF026-B-04 | https://modelmatic.uk/products/1957-chevrolet-nomad-black-with-flames-gloss-black-with-flat-black-front-flames |
+| JLSF026-B-03 | Johnny Lightning | 2007 Toyota FJ Cruiser, Off Road (Orange with Flat Black) | Toyota | 1:64 | yes | JL-JLSF026-B-03 | https://modelmatic.uk/products/2007-toyota-fj-cruiser-off-road-orange-with-flat-black |
+| JLSF026-B-02 | Johnny Lightning | 1965 Chevrolet Pickup Tow Truck, Zingers (Magenta with Rat Fink Graphics) | Chevrolet | 1:64 | yes | JL-JLSF026-B-02 | https://modelmatic.uk/products/1965-chevrolet-pickup-tow-truck-zingers-magenta-with-rat-fink-graphics |
+| JLSF026-B-01 | Johnny Lightning | 1967 Cadillac Eldorado, Zingers (Pearl White Upper Body with Gloss Black) | Cadillac | 1:64 | yes | JL-JLSF026-B-01 | https://modelmatic.uk/products/1967-cadillac-eldorado-zingers-pearl-white-upper-body-with-gloss-black |
+| JLSF026-A-06 | Johnny Lightning | 1929 Ford Model A, Projects in Progress (Yellow with Gray Roof) | Ford | 1:64 | yes | JL-JLSF026-A-06 | https://modelmatic.uk/products/1929-ford-model-a-projects-in-progress-yellow-with-gray-roof |
+| JLSF026-A-05 | Johnny Lightning | 1989 Honda CRX, 24hrs of Lemons (Red, White, Yellow & Blue) | Honda | 1:64 | yes | JL-JLSF026-A-05 | https://modelmatic.uk/products/1989-honda-crx-24hrs-of-lemons-red-white-yellow-blue |
+| JLSF026-A-04 | Johnny Lightning | 1957 Chevrolet Nomad, Black with Flames (Gloss Black with Yellow & Blue Flames) | Chevrolet | 1:64 | yes | JL-JLSF026-A-04 | https://modelmatic.uk/products/1957-chevrolet-nomad-black-with-flames-gloss-black-with-yellow-blue-flames |
+| JLSF026-A-03 | Johnny Lightning | 2007 Toyota FJ Cruiser, Off Road (Light Green with Flat Black) | Toyota | 1:64 | yes | JL-JLSF026-A-03 | https://modelmatic.uk/products/2007-toyota-fj-cruiser-off-road-light-green-with-flat-black |
+| JLSF026-A-02 | Johnny Lightning | 1965 Chevrolet Pickup Tow Truck, Zingers (Bright Green with Rat Fink Graphics) | Chevrolet | 1:64 | yes | JL-JLSF026-A-02 | https://modelmatic.uk/products/1965-chevrolet-pickup-tow-truck-zingers-bright-green-with-rat-fink-graphics |
+| JLSF026-A-01 | Johnny Lightning | 1967 Cadillac Eldorado, Zingers (Gloss Black Upper Body with Dark Red) | Cadillac | 1:64 | yes | JL-JLSF026-A-01 | https://modelmatic.uk/products/1967-cadillac-eldorado-zingers-gloss-black-upper-body-with-dark-red |
+| JLMC032B-06 | Johnny Lightning | 1969 Chevrolet Camaro RS/SS Convertible (Cortez Silver Poly) | Chevrolet | 1:64 | yes | JL-JLMC032B-06 | https://modelmatic.uk/products/1969-chevrolet-camaro-rs-ss-convertible-cortez-silver-poly |
+| JLMC032B-05 | Johnny Lightning | 1972 Oldsmobile 442 W30 (Ebony Black) | Oldsmobile | 1:64 | yes | JL-JLMC032B-05 | https://modelmatic.uk/products/1972-oldsmobile-442-w30-ebony-black |
+| JLMC032B-04 | Johnny Lightning | 1982 Chevrolet Corvette (Bright Blue Poly) | Chevrolet | 1:64 | yes | JL-JLMC032B-04 | https://modelmatic.uk/products/1982-chevrolet-corvette-bright-blue-poly |
+| JLMC032B-03 | Johnny Lightning | 1967 Buick GS 400 (Verde Green Poly) | Buick | 1:64 | yes | JL-JLMC032B-03 | https://modelmatic.uk/products/1967-buick-gs-400-verde-green-poly |
+| JLMC032B-02 | Johnny Lightning | 1980 Chevrolet Monte Carlo (Light Camel Poly) | Chevrolet | 1:64 | yes | JL-JLMC032B-02 | https://modelmatic.uk/products/1980-chevrolet-monte-carlo-light-camel-poly |
+| JLMC032B-01 | Johnny Lightning | 1964 Pontiac GTO (Sunfire Red Poly) | Pontiac | 1:64 | yes | JL-JLMC032B-01 | https://modelmatic.uk/products/1964-pontiac-gto-sunfire-red-poly |
+| JLMC032A-06 | Johnny Lightning | 1969 Chevrolet Camaro RS/SS Convertible (Fathom Green Poly) | Chevrolet | 1:64 | yes | JL-JLMC032A-06 | https://modelmatic.uk/products/1969-chevrolet-camaro-rs-ss-convertible-fathom-green-poly |
+| JLMC032A-05 | Johnny Lightning | 1972 Oldsmobile 442 W30 (Flame Orange Poly) | Oldsmobile | 1:64 | yes | JL-JLMC032A-05 | https://modelmatic.uk/products/1972-oldsmobile-442-w30-flame-orange-poly |
+| JLMC032A-04 | Johnny Lightning | 1982 Chevrolet Corvette (White) | Chevrolet | 1:64 | yes | JL-JLMC032A-04 | https://modelmatic.uk/products/1982-chevrolet-corvette-white |
+| JLMC032A-03 | Johnny Lightning | 1967 Buick GS 400 (Gold Mist Poly) | Buick | 1:64 | yes | JL-JLMC032A-03 | https://modelmatic.uk/products/1967-buick-gs-400-gold-mist-poly |
+| JLMC032A-02 | Johnny Lightning | 1980 Chevrolet Monte Carlo (White/Dark Claret Poly) | Chevrolet | 1:64 | yes | JL-JLMC032A-02 | https://modelmatic.uk/products/1980-chevrolet-monte-carlo-white-dark-claret-poly |
+| JLMC032A-01 | Johnny Lightning | 1964 Pontiac GTO (Nocturne Blue Poly) | Pontiac | 1:64 | yes | JL-JLMC032A-01 | https://modelmatic.uk/products/1964-pontiac-gto-nocturne-blue-poly |
+| JLCG032A-06 | Johnny Lightning | 1954 Chevrolet Corvair Concept Car (Custom Bright Blue Metallic) | Chevrolet | 1:64 | yes | JL-JLCG032A-06 | https://modelmatic.uk/products/1954-chevrolet-corvair-concept-car-custom-bright-blue-metallic |
+| JLCG032A-05 | Johnny Lightning | 2005 Ford GT (Custom Gunmetal with Orange & Flat Black) | Ford | 1:64 | yes | JL-JLCG032A-05 | https://modelmatic.uk/products/2005-ford-gt-custom-gunmetal-with-orange-flat-black |
+| JLCG032A-04 | Johnny Lightning | 1965 Shelby Daytona Gulf (Light Gulf Blue with Orange Stripes) | Shelby | 1:64 | yes | JL-JLCG032A-04 | https://modelmatic.uk/products/1965-shelby-daytona-gulf-light-gulf-blue-with-orange-stripes |
+| JLCG032A-03 | Johnny Lightning | 1963 Pontiac Tempest Funny Farmer (Orange & Gold Metallic) | Pontiac | 1:64 | yes | JL-JLCG032A-03 | https://modelmatic.uk/products/1963-pontiac-tempest-funny-farmer-orange-gold-metallic |
+| JLCG032A-02 | Johnny Lightning | 1969 Plymouth Barracuda (Barracuda Orange) | Plymouth | 1:64 | yes | JL-JLCG032A-02 | https://modelmatic.uk/products/1969-plymouth-barracuda-barracuda-orange |
+| JLCG032A-01 | Johnny Lightning | 1961 Chevrolet Impala (Coronna Cream) | Chevrolet | 1:64 | yes | JL-JLCG032A-01 | https://modelmatic.uk/products/1961-chevrolet-impala-coronna-cream |
+| JLCG032B-06 | Johnny Lightning | 1954 Chevrolet Corvair Concept Car (Custom Sky Blue) | Chevrolet | 1:64 | yes | JL-JLCG032B-06 | https://modelmatic.uk/products/1954-chevrolet-corvair-concept-car-custom-sky-blue |
+| JLCG032B-04 | Johnny Lightning | 1965 Shelby Daytona Gulf (Corporate Blue with White Stripe) | Shelby | 1:64 | yes | JL-JLCG032B-04 | https://modelmatic.uk/products/1965-shelby-daytona-gulf-corporate-blue-with-white-stripe |
+| JLCG032B-03 | Johnny Lightning | 1963 Pontiac Tempest Funny Farmer (Orange with Tiger Stripes) | Pontiac | 1:64 | yes | JL-JLCG032B-03 | https://modelmatic.uk/products/1963-pontiac-tempest-funny-farmer-orange-with-tiger-stripes |
+| JLCG032B-02 | Johnny Lightning | 1969 Plymouth Barracuda (Bronze Fire) | Plymouth | 1:64 | yes | JL-JLCG032B-02 | https://modelmatic.uk/products/1969-plymouth-barracuda-bronze-fire |
+| JLCG032B-01 | Johnny Lightning | 1961 Chevrolet Impala (Arbor Green Poly) | Chevrolet | 1:64 | yes | JL-JLCG032B-01 | https://modelmatic.uk/products/1961-chevrolet-impala-arbor-green-poly |
+| JLCG031B-06 | Johnny Lightning | 1985 Ford Ranger (Bright Copper Poly) | Ford | 1:64 | yes | JL-JLCG031B-06 | https://modelmatic.uk/products/1985-ford-ranger-bright-copper-poly |
+| JLCG031B-05 | Johnny Lightning | 1966 Pontiac GTO (Cameo Ivory) | Pontiac | 1:64 | yes | JL-JLCG031B-05 | https://modelmatic.uk/products/1966-pontiac-gto-cameo-ivory |
+| JLCG031B-04 | Johnny Lightning | 1979 Chevrolet Corvette (Grand Sport Blue) | Chevrolet | 1:64 | yes | JL-JLCG031B-04 | https://modelmatic.uk/products/1979-chevrolet-corvette-grand-sport-blue |
+| JLCG031B-03 | Johnny Lightning | 1966 Aston Martin DB5 (Rossa Rubina Chiara) | Aston Martin | 1:64 | yes | JL-JLCG031B-03 | https://modelmatic.uk/products/1966-aston-martin-db5-rossa-rubina-chiara |
+| JLCG031B-02 | Johnny Lightning | 2000 Acura Integra Type R (Nighthawk Black Pearl) | Acura | 1:64 | yes | JL-JLCG031B-02 | https://modelmatic.uk/products/2000-acura-integra-type-r-nighthawk-black-pearl |
+| JLCG031B-01 | Johnny Lightning | 1978 Ford Mustang Cobra II (White with Blue Stripes) | Ford | 1:64 | yes | JL-JLCG031B-01 | https://modelmatic.uk/products/1978-ford-mustang-cobra-ii-white-with-blue-stripes |
+| JLCG031A-06 | Johnny Lightning | 1985 Ford Ranger (Dark Charcoal Poly) | Ford | 1:64 | yes | JL-JLCG031A-06 | https://modelmatic.uk/products/1985-ford-ranger-dark-charcoal-poly |
+| JLCG031A-05 | Johnny Lightning | 1966 Pontiac GTO (Barrier Blue) | Pontiac | 1:64 | yes | JL-JLCG031A-05 | https://modelmatic.uk/products/1966-pontiac-gto-barrier-blue |
+| JLCG031A-04 | Johnny Lightning | 1979 Chevrolet Corvette (Red) | Chevrolet | 1:64 | yes | JL-JLCG031A-04 | https://modelmatic.uk/products/1979-chevrolet-corvette-red |
+| JLCG031A-03 | Johnny Lightning | 1966 Aston Martin DB5 (Caribbean Pearl) | Aston Martin | 1:64 | yes | JL-JLCG031A-03 | https://modelmatic.uk/products/1966-aston-martin-db5-caribbean-pearl |
+| JLCG031A-02 | Johnny Lightning | 2000 Acura Integra Type R (Clover Green Pearl) | Acura | 1:64 | yes | JL-JLCG031A-02 | https://modelmatic.uk/products/2000-acura-integra-type-r-clover-green-pearl |
+| JLCG031A-01 | Johnny Lightning | 1978 Ford Mustang Cobra II (Gloss Black with Gold Stripes) | Ford | 1:64 | yes | JL-JLCG031A-01 | https://modelmatic.uk/products/1978-ford-mustang-cobra-ii-gloss-black-with-gold-stripes |
+| 64422-A-02 | Auto World | 1970 Chevrolet Kingswood Estate (Misty Turquoise Poly) | Chevrolet | 1:64 | yes | AW-64422-A-02 | https://modelmatic.uk/products/1970-chevrolet-kingswood-estate-misty-turquoise-poly |
+| 64412-B-06 | Auto World | 2023 Nissan Z (Ikazuchi Yellow) | Nissan | 1:64 | yes | AW-64412-B-06 | https://modelmatic.uk/products/2023-nissan-z-ikazuchi-yellow |
+| 64412-B-05 | Auto World | 2022 Chevrolet Corvette, Gulf Oil (Light Blue) | Chevrolet | 1:64 | yes | AW-64412-B-05 | https://modelmatic.uk/products/2022-chevrolet-corvette-gulf-oil-light-blue |
+| 64412-B-03 | Auto World | 2022 Chevrolet Camaro ZL1 (Rapid Blue) | Chevrolet | 1:64 | yes | AW-64412-B-03 | https://modelmatic.uk/products/2022-chevrolet-camaro-zl1-rapid-blue |
+| 64412-A-06 | Auto World | 2023 Nissan Z (Seiran Blue) | Nissan | 1:64 | yes | AW-64412-A-06 | https://modelmatic.uk/products/2023-nissan-z-seiran-blue |
+| 64412-A-05 | Auto World | 2022 Chevrolet Corvette (Ceramic Matrix Gray) | Chevrolet | 1:64 | yes | AW-64412-A-05 | https://modelmatic.uk/products/2022-chevrolet-corvette-ceramic-matrix-gray |
+| 64412-A-03 | Auto World | 2022 Chevrolet Camaro ZL1 (Wild Cherry Tintcoat) | Chevrolet | 1:64 | yes | AW-64412-A-03 | https://modelmatic.uk/products/2022-chevrolet-camaro-zl1-wild-cherry-tintcoat |
+| 64402-B-06 | Auto World | 1969 Pontiac Firebird (Matador Red) | Pontiac | 1:64 | yes | AW-64402-B-06 | https://modelmatic.uk/products/1969-pontiac-firebird-matador-red |
+| 64402-B-05 | Auto World | 1966 Oldsmobile 442 (Silver Mist Poly) | Oldsmobile | 1:64 | yes | AW-64402-B-05 | https://modelmatic.uk/products/1966-oldsmobile-442-silver-mist-poly |
+| 64402-B-04 | Auto World | 1985 Chevy Silverado Pickup Truck (Lowered Version) (Light Blue Poly) | Chevrolet | 1:64 | yes | AW-64402-B-04 | https://modelmatic.uk/products/1985-chevy-silverado-pickup-truck-lowered-version-light-blue-poly |
+| 64402-B-03 | Auto World | 2013 Jeep Wrangler Unlimited Moab Edition (Gecko Green) | Jeep | 1:64 | yes | AW-64402-B-03 | https://modelmatic.uk/products/2013-jeep-wrangler-unlimited-moab-edition-gecko-green |
+| 64402-B-02 | Auto World | 1985 Plymouth Voyager (Cream) | Plymouth | 1:64 | yes | AW-64402-B-02 | https://modelmatic.uk/products/1985-plymouth-voyager-cream |
+| 64402-B-01 | Auto World | 1987 Mitsubishi Starion (Serbia Black) | Mitsubishi | 1:64 | yes | AW-64402-B-01 | https://modelmatic.uk/products/1987-mitsubishi-starion-serbia-black |
+| 64402-A-06 | Auto World | 1969 Pontiac Firebird (Expresso Brown Poly) | Pontiac | 1:64 | yes | AW-64402-A-06 | https://modelmatic.uk/products/1969-pontiac-firebird-expresso-brown-poly |
+| 64402-A-05 | Auto World | 1966 Oldsmobile 442 (Autumn Bronze Poly) | Oldsmobile | 1:64 | yes | AW-64402-A-05 | https://modelmatic.uk/products/1966-oldsmobile-442-autumn-bronze-poly |
+| 64402-A-04 | Auto World | 1985 Chevy Silverado Pickup Truck (Lowered Version) (Gloss Black) | Chevrolet | 1:64 | yes | AW-64402-A-04 | https://modelmatic.uk/products/1985-chevy-silverado-pickup-truck-lowered-version-gloss-black |
+| 64402-A-03 | Auto World | 2013 Jeep Wrangler Unlimited Moab Edition (Crush Orange) | Jeep | 1:64 | yes | AW-64402-A-03 | https://modelmatic.uk/products/2013-jeep-wrangler-unlimited-moab-edition-crush-orange |
+| 64402-A-02 | Auto World | 1985 Plymouth Voyager (Radiant Silver) | Plymouth | 1:64 | yes | AW-64402-A-02 | https://modelmatic.uk/products/1985-plymouth-voyager-radiant-silver |
+| 64402-A-01 | Auto World | 1987 Mitsubishi Starion (Palermo Gray Poly) | Mitsubishi | 1:64 | yes | AW-64402-A-01 | https://modelmatic.uk/products/1987-mitsubishi-starion-0-gray-poly |
+| JLMC031B-06 | Johnny Lightning | 1969 Chevrolet COPO RS Camaro, MCACN (Fathom Green Poly) | Chevrolet | 1:64 | yes | JL-JLMC031B-06 | https://modelmatic.uk/products/1969-chevrolet-copo-rs-camaro-mcacn-fathom-green-poly |
+| JLMC031B-05 | Johnny Lightning | 1969 Chevrolet Corvette, MCACN (Gloss Black) | Chevrolet | 1:64 | yes | JL-JLMC031B-05 | https://modelmatic.uk/products/1969-chevrolet-corvette-mcacn-gloss-black |
+| JLMC031B-04 | Johnny Lightning | 1965 Pontiac GTO, MCACN (Bluemist Slate) | Pontiac | 1:64 | yes | JL-JLMC031B-04 | https://modelmatic.uk/products/1965-pontiac-gto-mcacn-bluemist-slate |
+| JLMC031B-03 | Johnny Lightning | 1967 Oldsmobile 442, MCACN (Antique Pewter) | Oldsmobile | 1:64 | yes | JL-JLMC031B-03 | https://modelmatic.uk/products/1967-oldsmobile-442-mcacn-antique-pewter |
+| JLMC031B-02 | Johnny Lightning | 1969 Dodge Charger Daytona, MCACN (Gloss Black) | Dodge | 1:64 | yes | JL-JLMC031B-02 | https://modelmatic.uk/products/1969-dodge-charger-daytona-mcacn-gloss-black |
+| JLMC031B-01 | Johnny Lightning | 1971 Ford Torino Cobra, MCACN (Grabber Lime) | Ford | 1:64 | yes | JL-JLMC031B-01 | https://modelmatic.uk/products/1971-ford-torino-cobra-mcacn-grabber-lime |
+| JLMC031A-06 | Johnny Lightning | 1969 Chevrolet COPO RS Camaro, MCACN (Azure Turquoise) | Chevrolet | 1:64 | yes | JL-JLMC031A-06 | https://modelmatic.uk/products/1969-chevrolet-copo-rs-camaro-mcacn-azure-turquoise |
+| JLMC031A-05 | Johnny Lightning | 1969 Chevrolet Corvette, MCACN (Burgundy) | Chevrolet | 1:64 | yes | JL-JLMC031A-05 | https://modelmatic.uk/products/1969-chevrolet-corvette-mcacn-burgundy |
+| JLMC031A-04 | Johnny Lightning | 1965 Pontiac GTO, MCACN (Gloss Black) | Pontiac | 1:64 | yes | JL-JLMC031A-04 | https://modelmatic.uk/products/1965-pontiac-gto-mcacn-gloss-black |
+| JLMC031A-03 | Johnny Lightning | 1967 Oldsmobile 442, MCACN (Aquamarine Poly) | Oldsmobile | 1:64 | yes | JL-JLMC031A-03 | https://modelmatic.uk/products/1967-oldsmobile-442-mcacn-aquamarine-poly |
+| JLMC031A-02 | Johnny Lightning | 1969 Dodge Charger Daytona, MCACN (Hemi Orange) | Dodge | 1:64 | yes | JL-JLMC031A-02 | https://modelmatic.uk/products/1969-dodge-charger-daytona-mcacn-hemi-orange |
+| JLMC031A-01 | Johnny Lightning | 1971 Ford Torino Cobra, MCACN (Grabber Blue) | Ford | 1:64 | yes | JL-JLMC031A-01 | https://modelmatic.uk/products/1971-ford-torino-cobra-mcacn-grabber-blue |
+| JLCG030B-06 | Johnny Lightning | 1971 Pontiac Grand Prix (Bluestone Gray Metallic) | Pontiac | 1:64 | yes | JL-JLCG030B-06 | https://modelmatic.uk/products/1971-pontiac-grand-prix-bluestone-gray-metallic |
+| JLCG030B-04 | Johnny Lightning | 2002 Chevrolet Silverado (Dark Red Metallic) | Chevrolet | 1:64 | yes | JL-JLCG030B-04 | https://modelmatic.uk/products/2002-chevrolet-silverado-dark-red-metallic |
+| JLCG030A-04 | Johnny Lightning | 2002 Chevrolet Silverado (Tangier Orange) | Chevrolet | 1:64 | yes | JL-JLCG030A-04 | https://modelmatic.uk/products/2002-chevrolet-silverado-tangier-orange |
+| JLCG030A-01 | Johnny Lightning | 2007 Toyota FJ Cruiser (Titanium Silver) | Toyota | 1:64 | yes | JL-JLCG030A-01 | https://modelmatic.uk/products/2007-toyota-fj-cruiser-titanium-silver |
+| JLPC013-06 | Johnny Lightning | Morton Salt, 1940 Ford Sedan Delivery | Ford | 1:64 | yes | JL-JLPC013-06 | https://modelmatic.uk/products/morton-salt-1940-ford-sedan-delivery |
+| JLPC013-05 | Johnny Lightning | USPS, 1969 Chevrolet Camaro Z/28 | Chevrolet | 1:64 | yes | JL-JLPC013-05 | https://modelmatic.uk/products/usps-1969-chevrolet-camaro-z-28 |
+| JLPC013-02 | Johnny Lightning | Rat Fink, Dragster | Other | 1:64 | yes | JL-JLPC013-02 | https://modelmatic.uk/products/rat-fink-dragster |
+| JLPC013-01 | Johnny Lightning | The Monkees, Monkeemobile | Other | 1:64 | yes | JL-JLPC013-01 | https://modelmatic.uk/products/the-monkees-monkeemobile |
+| JLPC012-06 | Johnny Lightning | Monopoly, 1960 Studebaker w/Camper Water Works w/Token | Other | 1:64 | yes | JL-JLPC012-06 | https://modelmatic.uk/products/monopoly-1960-studebaker-w-camper-water-works-w-token |
+| JLPC012-05 | Johnny Lightning | USPS, 1970 Dodge Challenger R/T | Dodge | 1:64 | yes | JL-JLPC012-05 | https://modelmatic.uk/products/usps-1970-dodge-challenger-r-t |
+| JLPC012-04 | Johnny Lightning | Trivial Pursuit, 1979 Chevrolet Monte Carlo w/Chip | Chevrolet | 1:64 | yes | JL-JLPC012-04 | https://modelmatic.uk/products/trivial-pursuit-1979-chevrolet-monte-carlo-w-chip |
+| JLPC012-02 | Johnny Lightning | Mongoose, 1977 Dodge Van BMX/Freestyle Bike | Dodge | 1:64 | yes | JL-JLPC012-02 | https://modelmatic.uk/products/mongoose-1977-dodge-van-bmx-freestyle-bike |
+| JLPC012-01 | Johnny Lightning | James Bond, 1987 Aston Martin Vantage, The Living Daylights | Aston Martin | 1:64 | yes | JL-JLPC012-01 | https://modelmatic.uk/products/james-bond-1987-aston-martin-vantage-the-living-daylights |
+| 64392-B-06 | Auto World | 1984 Dodge Caravan (Garnet Peal Coat) | Dodge | 1:64 | yes | AW-64392-B-06 | https://modelmatic.uk/products/1984-dodge-caravan-garnet-peal-coat |
+| 64392-B-05 | Auto World | 1979 Lincoln Continental Mark V (Dark Red Poly) | Lincoln | 1:64 | yes | AW-64392-B-05 | https://modelmatic.uk/products/1979-lincoln-continental-mark-v-dark-red-poly |
+| 64392-B-04 | Auto World | 1983 Chevrolet Silverado Stepside, Lowered (Dark Tangerine Poly) | Chevrolet | 1:64 | yes | AW-64392-B-04 | https://modelmatic.uk/products/1983-chevrolet-silverado-stepside-lowered-dark-tangerine-poly |
+| 64392-B-03 | Auto World | 2020 Chevrolet Corvette (Rapid Blue) | Chevrolet | 1:64 | yes | AW-64392-B-03 | https://modelmatic.uk/products/2020-chevrolet-corvette-rapid-blue |
+| 64392-B-02 | Auto World | 1997 Toyota Supra, Euro Version (Quicksilver Fx) | Toyota | 1:64 | yes | AW-64392-B-02 | https://modelmatic.uk/products/1997-toyota-supra-euro-version-quicksilver-fx |
+| 64392-B-01 | Auto World | 1991 Mitsubishi 3000GT VR-4 (Glacier White) | Mitsubishi | 1:64 | yes | AW-64392-B-01 | https://modelmatic.uk/products/1991-mitsubishi-3000gt-vr-4-glacier-white |
+| 64392-A-06 | Auto World | 1984 Dodge Caravan (Beige Crystal Coat) | Dodge | 1:64 | yes | AW-64392-A-06 | https://modelmatic.uk/products/1984-dodge-caravan-beige-crystal-coat |
+| 64392-A-05 | Auto World | 1979 Lincoln Continental Mark V (Cream) | Lincoln | 1:64 | yes | AW-64392-A-05 | https://modelmatic.uk/products/1979-lincoln-continental-mark-v-cream |
+| 64392-A-04 | Auto World | 1983 Chevrolet Silverado Stepside, Lowered (Black) | Chevrolet | 1:64 | yes | AW-64392-A-04 | https://modelmatic.uk/products/1983-chevrolet-silverado-stepside-lowered-black |
+| 64392-A-03 | Auto World | 2020 Chevrolet Corvette (Long Beach Red Metallic) | Chevrolet | 1:64 | yes | AW-64392-A-03 | https://modelmatic.uk/products/2020-chevrolet-corvette-long-beach-red-metallic |
+| 64392-A-02 | Auto World | 1997 Toyota Supra, Euro Version (Super White) | Toyota | 1:64 | yes | AW-64392-A-02 | https://modelmatic.uk/products/1997-toyota-supra-euro-version-super-white |
+| 64392-A-01 | Auto World | 1991 Mitsubishi 3000GT VR-4 (Jamaican Blue Poly) | Mitsubishi | 1:64 | yes | AW-64392-A-01 | https://modelmatic.uk/products/1991-mitsubishi-3000gt-vr-4-jamaican-blue-poly |
+| 64382-B-06 | Auto World | 1970 Chevrolet Impala Custom Coupe (Astro Blue Poly) | Chevrolet | 1:64 | yes | AW-64382-B-06 | https://modelmatic.uk/products/1970-chevrolet-impala-custom-coupe-astro-blue-poly |
+| 64382-B-05 | Auto World | 1974 Dodge Challenger Rallye (Bright Red) | Dodge | 1:64 | yes | AW-64382-B-05 | https://modelmatic.uk/products/1974-dodge-challenger-rallye-bright-red |
+| 64382-B-04 | Auto World | 1967 Chevrolet Chevelle SS 396 (Mountain Green Poly) | Chevrolet | 1:64 | yes | AW-64382-B-04 | https://modelmatic.uk/products/1967-chevrolet-chevelle-ss-396-mountain-green-poly |
+| 64382-B-03 | Auto World | 2010 Chevrolet Camaro Hurst Edition (Black) | Chevrolet | 1:64 | yes | AW-64382-B-03 | https://modelmatic.uk/products/2010-chevrolet-camaro-hurst-edition-black |
+| 64382-B-02 | Auto World | 2021 Shelby GT500, Carbon Edition (Iconic Silver) | Shelby | 1:64 | yes | AW-64382-B-02 | https://modelmatic.uk/products/2021-shelby-gt500-carbon-edition-iconic-silver |
+| 64382-B-01 | Auto World | 1986 Dodge Conquest Tsi (White) | Dodge | 1:64 | yes | AW-64382-B-01 | https://modelmatic.uk/products/1986-dodge-conquest-tsi-white |
+| 64382-A-06 | Auto World | 1970 Chevrolet Impala Custom Coupe (Black Cherry Poly) | Chevrolet | 1:64 | yes | AW-64382-A-06 | https://modelmatic.uk/products/1970-chevrolet-impala-custom-coupe-black-cherry-poly |
+| 64382-A-05 | Auto World | 1974 Dodge Challenger Rallye (Gold Poly) | Dodge | 1:64 | yes | AW-64382-A-05 | https://modelmatic.uk/products/1974-dodge-challenger-rallye-gold-poly |
+| 64382-A-04 | Auto World | 1967 Chevrolet Chevelle SS 396 (Tuxedo Black) | Chevrolet | 1:64 | yes | AW-64382-A-04 | https://modelmatic.uk/products/1967-chevrolet-chevelle-ss-396-tuxedo-black |
+| 64382-A-03 | Auto World | 2010 Chevrolet Camaro, Hurst Edition (White) | Chevrolet | 1:64 | yes | AW-64382-A-03 | https://modelmatic.uk/products/2010-chevrolet-camaro-hurst-edition-white |
+| 64382-A-02 | Auto World | 2021 Shelby GT500 Carbon Edition (Velocity Blue) | Shelby | 1:64 | yes | AW-64382-A-02 | https://modelmatic.uk/products/2021-shelby-gt500-carbon-edition-velocity-blue |
+| 64382-A-01 | Auto World | 1986 Dodge Conquest Tsi (Red) | Dodge | 1:64 | yes | AW-64382-A-01 | https://modelmatic.uk/products/1986-dodge-conquest-tsi-red |
+| JLPC011-06 | Johnny Lightning | Willys Jeep MB 1973, Godzilla vs Megalon | Jeep | 1:64 | yes | JL-JLPC011-06 | https://modelmatic.uk/products/willys-jeep-mb-1973-godzilla-vs-megalon |
+| JLPC011-05 | Johnny Lightning | Trivial Pursuit, 1976 AMC Pacer w/Poker Chip | AMC | 1:64 | yes | JL-JLPC011-05 | https://modelmatic.uk/products/trivial-pursuit-1976-amc-pacer-w-poker-chip |
+| JLPC011-04 | Johnny Lightning | Monopoly, 1978 Dodge Midnight Express Railroad Tycoon w/Token | Dodge | 1:64 | yes | JL-JLPC011-04 | https://modelmatic.uk/products/monopoly-1978-dodge-midnight-express-railroad-tycoon-w-token |
+| JLPC011-03 | Johnny Lightning | Speed Racer, Snake Oiler | Other | 1:64 | yes | JL-JLPC011-03 | https://modelmatic.uk/products/speed-racer-snake-oiler |
+| JLPC011-02 | Johnny Lightning | Schwinn, 1976 Chevy Van G20 BMX/Freestyle Bikes | Chevrolet | 1:64 | yes | JL-JLPC011-02 | https://modelmatic.uk/products/schwinn-1976-chevy-van-g20-bmx-freestyle-bikes |
+| JLPC011-01 | Johnny Lightning | USPS, 1967 Mercury Cougar XR-7 GT | Mercury | 1:64 | yes | JL-JLPC011-01 | https://modelmatic.uk/products/usps-1967-mercury-cougar-xr-7-gt |
+| JLSF025-B-06 | Johnny Lightning | 1985 Nissan 300ZX, Import Heat GT (White/Black/Gold Race Graphics) | Nissan | 1:64 | yes | JL-JLSF025-B-06 | https://modelmatic.uk/products/1985-nissan-300zx-import-heat-gt-white-black-gold-race-graphics |
+| JLSF025-B-05 | Johnny Lightning | 1984 Ford Ranger, Project in Progress (Medium Canyon Red w/White Mismatched Panels) | Ford | 1:64 | yes | JL-JLSF025-B-05 | https://modelmatic.uk/products/1984-ford-ranger-project-in-progress-medium-canyon-red-w-white-mismatched-panels |
+| JLSF025-B-04 | Johnny Lightning | 1997 Ford Crown Victoria, Demolition Derby (Light Teal w/Derby Graphics) | Ford | 1:64 | yes | JL-JLSF025-B-04 | https://modelmatic.uk/products/1997-ford-crown-victoria-demolition-derby-light-teal-w-derby-graphics |
+| JLSF025-B-03 | Johnny Lightning | 1990s Ford Mustang Race Car, 24hrs of LeMons (Dark Silver/Army Green, Old Crows Graphics) | Ford | 1:64 | yes | JL-JLSF025-B-03 | https://modelmatic.uk/products/1990s-ford-mustang-race-car-24hrs-of-lemons-dark-silver-army-green-old-crows-graphics |
+| JLSF025-B-01 | Johnny Lightning | 1964 Ford Country Squire, Zingers (Light Blue, Wood Paneling w/Surfboards) | Ford | 1:64 | yes | JL-JLSF025-B-01 | https://modelmatic.uk/products/1964-ford-country-squire-zingers-light-blue-wood-paneling-w-surfboards |
+| JLSF025-A-06 | Johnny Lightning | 1985 Nissan 300ZX, Import Heat GT ( Red/White Blue Race Graphics) | Nissan | 1:64 | yes | JL-JLSF025-A-06 | https://modelmatic.uk/products/1985-nissan-300zx-import-heat-gt-red-white-blue-race-graphics |
+| JLSF025-A-05 | Johnny Lightning | 1984 Ford Ranger, Project in Progress (Medium Brite Blue w/White Mismatched Panels) | Ford | 1:64 | yes | JL-JLSF025-A-05 | https://modelmatic.uk/products/1984-ford-ranger-project-in-progress-medium-brite-blue-w-white-mismatched-panels |
+| JLSF025-A-04 | Johnny Lightning | 1997 Ford Crown Victoria, Demolition Derby (Cotton Candy Pink w/Derby Graphics) | Ford | 1:64 | yes | JL-JLSF025-A-04 | https://modelmatic.uk/products/1997-ford-crown-victoria-demolition-derby-cotton-candy-pink-w-derby-graphics |
+| JLSF025-A-03 | Johnny Lightning | 1990s Ford Mustang Race Car, 24hrs of LeMons (Flat Black/Dark Silver, Old Crows Graphics) | Ford | 1:64 | yes | JL-JLSF025-A-03 | https://modelmatic.uk/products/1990s-ford-mustang-race-car-24hrs-of-lemons-flat-black-dark-silver-old-crows-graphics |
+| JLSF025-A-01 | Johnny Lightning | 1964 Ford Country Squire, Zingers (Metallic Lime, Wood Paneling w/Surfboards) | Ford | 1:64 | yes | JL-JLSF025-A-01 | https://modelmatic.uk/products/1964-ford-country-squire-zingers-metallic-lime-wood-paneling-w-surfboards |
+| JLSF024-B-06 | Johnny Lightning | Haulin' Hearse, Off Road (Copper Metallic, White Roof w/Mud) | Other | 1:64 | yes | JL-JLSF024-B-06 | https://modelmatic.uk/products/haulin-hearse-off-road-copper-metallic-white-roof-w-mud |
+| JLSF024-B-05 | Johnny Lightning | 1990 Nissan 240SX, Import Heat (Red & Yellow Smoke Show Graphics) | Nissan | 1:64 | yes | JL-JLSF024-B-05 | https://modelmatic.uk/products/1990-nissan-240sx-import-heat-red-yellow-smoke-show-graphics |
+| JLSF024-B-04 | Johnny Lightning | 1982 Pontiac Grand Prix Stock Car, Demolition Derby (Red w/Orange Graphics) | Pontiac | 1:64 | yes | JL-JLSF024-B-04 | https://modelmatic.uk/products/1982-pontiac-grand-prix-stock-car-demolition-derby-red-w-orange-graphics |
+| JLSF024-B-02 | Johnny Lightning | 1958 Plymouth Fury, Zingers (Metallic Lime w/White) | Plymouth | 1:64 | yes | JL-JLSF024-B-02 | https://modelmatic.uk/products/1958-plymouth-fury-zingers-metallic-lime-w-white |
+| JLSF024-B-01 | Johnny Lightning | 2011 Chevrolet Camaro, Zingers (Violette Metallic w/Black Accents) | Chevrolet | 1:64 | yes | JL-JLSF024-B-01 | https://modelmatic.uk/products/2011-chevrolet-camaro-zingers-violette-metallic-w-black-accents |
+| JLSF024-A-06 | Johnny Lightning | Custom Haulin' Hearse, Off Road (Gloss Black, White Roof w/Mud) | Other | 1:64 | yes | JL-JLSF024-A-06 | https://modelmatic.uk/products/custom-haulin-hearse-off-road-gloss-black-white-roof-w-mud |
+| JLSF024-A-05 | Johnny Lightning | 1990 Nissan 240SX, Import Heat (Cyan & Purple Smoke Show Graphics) | Nissan | 1:64 | yes | JL-JLSF024-A-05 | https://modelmatic.uk/products/1990-nissan-240sx-import-heat-cyan-purple-smoke-show-graphics |
+| JLSF024-A-04 | Johnny Lightning | 1982 Pontiac Grand Prix Stock Car, Demolition Derby (Light Blue w/Green Graphics) | Pontiac | 1:64 | yes | JL-JLSF024-A-04 | https://modelmatic.uk/products/1982-pontiac-grand-prix-stock-car-demolition-derby-light-blue-w-green-graphics |
+| JLSF024-A-02 | Johnny Lightning | 1958 Plymouth Fury, Zingers (Cherry Metallic w/White) | Plymouth | 1:64 | yes | JL-JLSF024-A-02 | https://modelmatic.uk/products/1958-plymouth-fury-zingers-cherry-metallic-w-white |
+| JLCT010-A-03 | Johnny Lightning | 1967 Pontiac GTO (Tiger Gold Poly with Flat Black Roof) | Pontiac | 1:64 | yes | JL-JLCT010-A-03 | https://modelmatic.uk/products/1967-pontiac-gto-tiger-gold-poly-with-flat-black-roof |
+| JLCT010-A-02 | Johnny Lightning | 1955 Chevy 210 (Harvest Gold with Indian Ivory Roof) | Chevrolet | 1:64 | yes | JL-JLCT010-A-02 | https://modelmatic.uk/products/1955-chevy-210-harvest-gold-with-indian-ivory-roof |
+| JLCT010-A-01 | Johnny Lightning | 1989 Chevrolet Camaro IROC Z-28 (Red with IROC-Z Graphics) | Chevrolet | 1:64 | yes | JL-JLCT010-A-01 | https://modelmatic.uk/products/1989-chevrolet-camaro-iroc-z-28-red-with-iroc-z-graphics |
+| JLCT010-B-01 | Johnny Lightning | 1989 Chevrolet Camaro IROC Z-28 (Gloss Black with IROC-Z Graphics) | Chevrolet | 1:64 | yes | JL-JLCT010-B-01 | https://modelmatic.uk/products/1989-chevrolet-camaro-iroc-z-28-gloss-black-with-iroc-z-graphics |
+| JLCT010-B-02 | Johnny Lightning | 1955 Chevy 210 (Alpine Green) | Chevrolet | 1:64 | yes | JL-JLCT010-B-02 | https://modelmatic.uk/products/1955-chevy-210-alpine-green |
+| JLCT010-B-03 | Johnny Lightning | 1967 Pontiac GTO (Cardinal Red with Flat Black Roof) | Pontiac | 1:64 | yes | JL-JLCT010-B-03 | https://modelmatic.uk/products/1967-pontiac-gto-cardinal-red-with-flat-black-roof |
+| JLMC030A-05 | Johnny Lightning | 1979 Chevrolet Monte Carlo (Carmine Poly Body) | Chevrolet | 1:64 | yes | JL-JLMC030A-05 | https://modelmatic.uk/products/1979-chevrolet-monte-carlo-carmine-poly-body |
+| JLMC030A-04 | Johnny Lightning | 1973 Pontiac Lemans GT (Verdant Green Poly) | Pontiac | 1:64 | yes | JL-JLMC030A-04 | https://modelmatic.uk/products/1973-pontiac-lemans-gt-verdant-green-poly |
+| JLMC030A-03 | Johnny Lightning | 1967 Plymouth GTX (Gloss White) | Plymouth | 1:64 | yes | JL-JLMC030A-03 | https://modelmatic.uk/products/1967-plymouth-gtx-gloss-white |
+| JLMC030A-02 | Johnny Lightning | 1969 Dodge Charger R/T (B3 Blue Poly) | Dodge | 1:64 | yes | JL-JLMC030A-02 | https://modelmatic.uk/products/1969-dodge-charger-r-t-b3-blue-poly |
+| JLMC030A-01 | Johnny Lightning | 2001 Chevrolet Corvette Z06, RPM Transmission (Torch Red) | Chevrolet | 1:64 | yes | JL-JLMC030A-01 | https://modelmatic.uk/products/2001-chevrolet-corvette-z06-rpm-transmission-torch-red |
+| JLMC030B-05 | Johnny Lightning | 1979 Chevrolet Monte Carlo (Medium Green Firemist) | Chevrolet | 1:64 | yes | JL-JLMC030B-05 | https://modelmatic.uk/products/1979-chevrolet-monte-carlo-medium-green-firemist |
+| JLMC030B-04 | Johnny Lightning | 1973 Pontiac Lemans GT (Porcelain Blue Poly) | Pontiac | 1:64 | yes | JL-JLMC030B-04 | https://modelmatic.uk/products/1973-pontiac-lemans-gt-porcelain-blue-poly |
+| JLMC030B-03 | Johnny Lightning | 1967 Plymouth GTX (Gloss Black) | Plymouth | 1:64 | yes | JL-JLMC030B-03 | https://modelmatic.uk/products/1967-plymouth-gtx-gloss-black |
+| JLMC030B-02 | Johnny Lightning | 1969 Dodge Charger R/T (T5 Copper Poly) | Dodge | 1:64 | yes | JL-JLMC030B-02 | https://modelmatic.uk/products/1969-dodge-charger-r-t-t5-copper-poly |
+| JLMC030B-01 | Johnny Lightning | 2001 Chevrolet Corvette Z06 (Nassau Blue) | Chevrolet | 1:64 | yes | JL-JLMC030B-01 | https://modelmatic.uk/products/2001-chevrolet-corvette-z06-nassau-blue |
+| JLCG029B-06 | Johnny Lightning | 1962 Plymouth Savoy Max Wedge (Alpine White) | Plymouth | 1:64 | yes | JL-JLCG029B-06 | https://modelmatic.uk/products/1962-plymouth-savoy-max-wedge-alpine-white |
+| JLCG029B-05 | Johnny Lightning | 1986 Ford Mustang SVO (Silver) | Ford | 1:64 | yes | JL-JLCG029B-05 | https://modelmatic.uk/products/1986-ford-mustang-svo-silver |
+| JLCG029B-04 | Johnny Lightning | 1969 Mercury Cougar Eliminator (Yellow) | Mercury | 1:64 | yes | JL-JLCG029B-04 | https://modelmatic.uk/products/1969-mercury-cougar-eliminator-yellow |
+| JLCG029B-03 | Johnny Lightning | 2012 Chevrolet Corvette Z06 (Supersonic Blue Metallic) | Chevrolet | 1:64 | yes | JL-JLCG029B-03 | https://modelmatic.uk/products/2012-chevrolet-corvette-z06-supersonic-blue-metallic |
+| JLCG029B-02 | Johnny Lightning | 1982 Mazda RX-7 (Sunrise Red) | Mazda | 1:64 | yes | JL-JLCG029B-02 | https://modelmatic.uk/products/1982-mazda-rx-7-sunrise-red |
+| JLCG029B-01 | Johnny Lightning | 1984 Nissan 300 ZX (Dark Green Metallic) | Nissan | 1:64 | yes | JL-JLCG029B-01 | https://modelmatic.uk/products/1984-nissan-300-zx-dark-green-metallic |
+| JLCG029A-06 | Johnny Lightning | 1962 Plymouth Savoy Max Wedge (Silhouette Black) | Plymouth | 1:64 | yes | JL-JLCG029A-06 | https://modelmatic.uk/products/1962-plymouth-savoy-max-wedge-silhouette-black |
+| JLCG029A-05 | Johnny Lightning | 1986 Ford Mustang SVO (Light Regatta Blue Metallic) | Ford | 1:64 | yes | JL-JLCG029A-05 | https://modelmatic.uk/products/1986-ford-mustang-svo-light-regatta-blue-metallic |
+| JLCG029A-04 | Johnny Lightning | 1969 Mercury Cougar Eliminator (Bright Blue Metallic) | Mercury | 1:64 | yes | JL-JLCG029A-04 | https://modelmatic.uk/products/1969-mercury-cougar-eliminator-bright-blue-metallic |
+| JLCG029A-03 | Johnny Lightning | 2012 Chevrolet Corvette Z06 (Crystal Red Metallic) | Chevrolet | 1:64 | yes | JL-JLCG029A-03 | https://modelmatic.uk/products/2012-chevrolet-corvette-z06-crystal-red-metallic |
+| JLCG029A-02 | Johnny Lightning | 1982 Mazda RX-7 (Tornado Silver Metallic) | Mazda | 1:64 | yes | JL-JLCG029A-02 | https://modelmatic.uk/products/1982-mazda-rx-7-tornado-silver-metallic |
+| JLCG029A-01 | Johnny Lightning | 1984 Nissan 300 ZX (Aspen Gold Metallic) | Nissan | 1:64 | yes | JL-JLCG029A-01 | https://modelmatic.uk/products/1984-nissan-300-zx-aspen-gold-metallic |
+| JLSF023-B-06 | Johnny Lightning | 1976 Plymouth Road Runner, Project in Progress (Bright Red & Primer Gray) | Plymouth | 1:64 | yes | JL-JLSF023-B-06 | https://modelmatic.uk/products/1976-plymouth-road-runner-project-in-progress-bright-red-primer-gray |
+| JLSF023-B-05 | Johnny Lightning | 1998 Honda Civic, 24 Hrs of Lemons (Magenta Metallic w/Fuchsia Leopard Print) | Honda | 1:64 | yes | JL-JLSF023-B-05 | https://modelmatic.uk/products/1998-honda-civic-24-hrs-of-lemons-magenta-metallic-w-fuchsia-leopard-print |
+| JLSF023-B-04 | Johnny Lightning | 1964 Shelby Cobra Daytona, Barn Finds (Viking Blue Metallic w/White Stripes) | Shelby | 1:64 | yes | JL-JLSF023-B-04 | https://modelmatic.uk/products/1964-shelby-cobra-daytona-barn-finds-viking-blue-metallic-w-white-stripes |
+| JLSF023-B-03 | Johnny Lightning | 1957 Chevrolet Bel Air, Kustomized (Cobalt Blue Metallic) | Chevrolet | 1:64 | yes | JL-JLSF023-B-03 | https://modelmatic.uk/products/1957-chevrolet-bel-air-kustomized-cobalt-blue-metallic |
+| JLSF023-B-02 | Johnny Lightning | 1972 Ford Maverick, Zingers (Solar Gold Metallic w/Black Stripe) | Ford | 1:64 | yes | JL-JLSF023-B-02 | https://modelmatic.uk/products/1972-ford-maverick-zingers-solar-gold-metallic-w-black-stripe |
+| JLSF023-B-01 | Johnny Lightning | 1985 Chevrolet Silverado, Zingers (Gloss Black & Sunset Orange Metallic) | Chevrolet | 1:64 | yes | JL-JLSF023-B-01 | https://modelmatic.uk/products/1985-chevrolet-silverado-zingers-gloss-black-sunset-orange-metallic |
+| JLSF023-A-06 | Johnny Lightning | 1976 Plymouth Road Runner, Project in Progress (Big Sky Blue & Primer Gray) | Plymouth | 1:64 | yes | JL-JLSF023-A-06 | https://modelmatic.uk/products/1976-plymouth-road-runner-project-in-progress-big-sky-blue-primer-gray |
+| JLSF023-A-05 | Johnny Lightning | 1998 Honda Civic, 24 Hrs of Lemons (Purple Metallic) | Honda | 1:64 | yes | JL-JLSF023-A-05 | https://modelmatic.uk/products/1998-honda-civic-24-hrs-of-lemons-purple-metallic |
+| JLSF023-A-04 | Johnny Lightning | 1964 Shelby Cobra Daytona, Barn Finds (Viking Blue Metallic) | Shelby | 1:64 | yes | JL-JLSF023-A-04 | https://modelmatic.uk/products/1964-shelby-cobra-daytona-barn-finds-viking-blue-metallic |
+| JLSF023-A-03 | Johnny Lightning | 1957 Chevrolet Bel Air, Kustomized (Lime Metallic) | Chevrolet | 1:64 | yes | JL-JLSF023-A-03 | https://modelmatic.uk/products/1957-chevrolet-bel-air-kustomized-lime-metallic |
+| JLSF023-A-02 | Johnny Lightning | 1972 Ford Maverick, Zingers (Bright Red w/Black Stripe) | Ford | 1:64 | yes | JL-JLSF023-A-02 | https://modelmatic.uk/products/1972-ford-maverick-zingers-bright-red-w-black-stripe |
+| JLSF023-A-01 | Johnny Lightning | 1985 Chevrolet Silverado, Zingers (Sunflower Yellow & Root Beer Metallic) | Chevrolet | 1:64 | yes | JL-JLSF023-A-01 | https://modelmatic.uk/products/1985-chevrolet-silverado-zingers-sunflower-yellow-root-beer-metallic |
+| JLSF022-B-06 | Johnny Lightning | 1966 Chevrolet El Camino, Project in Progress ( Lemonwood Yellow Gloss with Primer & Rust) | Chevrolet | 1:64 | yes | JL-JLSF022-B-06 | https://modelmatic.uk/products/1966-chevrolet-el-camino-project-in-progress-lemonwood-yellow-gloss-with-primer-rust |
+| JLSF022-B-05 | Johnny Lightning | 1970 Dodge Dart, Spoilers (Metallic Red-Orange with Black Stripe) | Dodge | 1:64 | yes | JL-JLSF022-B-05 | https://modelmatic.uk/products/1970-dodge-dart-spoilers-metallic-red-orange-with-black-stripe |
+| JLSF022-B-04 | Johnny Lightning | 1993 Pontiac Firebird T/A, Black with Flames (Black with Blue Firebird Flames) | Pontiac | 1:64 | yes | JL-JLSF022-B-04 | https://modelmatic.uk/products/1993-pontiac-firebird-t-a-black-with-flames-black-with-blue-firebird-flames |
+| JLSF022-B-03 | Johnny Lightning | 1965 Chevy Truck Tow Truck, Demolition Derby (Flat Bright Purple) | Chevrolet | 1:64 | yes | JL-JLSF022-B-03 | https://modelmatic.uk/products/1965-chevy-truck-tow-truck-demolition-derby-flat-bright-purple |
+| JLSF022-B-02 | Johnny Lightning | 1966 Chevrolet Chevelle, Zingers (Pearl White & Metallic Green) | Chevrolet | 1:64 | yes | JL-JLSF022-B-02 | https://modelmatic.uk/products/1966-chevrolet-chevelle-zingers-pearl-white-metallic-green |
+| JLSF022-B-01 | Johnny Lightning | 1962 Chevrolet Impala Coupe, Zingers (Deep Blue Gloss) | Chevrolet | 1:64 | yes | JL-JLSF022-B-01 | https://modelmatic.uk/products/1962-chevrolet-impala-coupe-zingers-deep-blue-gloss |
+| JLSF022-A-06 | Johnny Lightning | 1966 Chevrolet El Camino, Project in Progress (Regal Red Flat with Primer and Rust) | Chevrolet | 1:64 | yes | JL-JLSF022-A-06 | https://modelmatic.uk/products/1966-chevrolet-el-camino-project-in-progress-regal-red-flat-with-primer-and-rust |
+| JLSF022-A-05 | Johnny Lightning | 1970 Dodge Dart, Spoilers (Gloss White with Red Stripe) | Dodge | 1:64 | yes | JL-JLSF022-A-05 | https://modelmatic.uk/products/1970-dodge-dart-spoilers-gloss-white-with-red-stripe |
+| JLSF022-A-04 | Johnny Lightning | 1993 Pontiac Firebird T/A, Black with Flames ( Black with Red Firebird Flames) | Pontiac | 1:64 | yes | JL-JLSF022-A-04 | https://modelmatic.uk/products/1993-pontiac-firebird-t-a-black-with-flames-black-with-red-firebird-flames |
+| JLSF022-A-03 | Johnny Lightning | 1965 Chevy Truck Tow Truck, Demolition Derby ( Flat Smoke Blue-Gray) | Chevrolet | 1:64 | yes | JL-JLSF022-A-03 | https://modelmatic.uk/products/1965-chevy-truck-tow-truck-demolition-derby-flat-smoke-blue-gray |
+| JLSF022-A-02 | Johnny Lightning | 1966 Chevrolet Chevelle, Zingers (Gloss Black & Yellow) | Chevrolet | 1:64 | yes | JL-JLSF022-A-02 | https://modelmatic.uk/products/1966-chevrolet-chevelle-zingers-gloss-black-yellow |
+| JLSF022-A-01 | Johnny Lightning | 1962 Chevrolet Impala Coupe, Zingers (Metallic Teal with Pearl White) | Chevrolet | 1:64 | yes | JL-JLSF022-A-01 | https://modelmatic.uk/products/1962-chevrolet-impala-coupe-zingers-metallic-teal-with-pearl-white |
+| JLPC009-06 | Johnny Lightning | 1977 Pontiac Trans Am with Poker Chip, Trivial Pursuit | Pontiac | 1:64 | yes | JL-JLPC009-06 | https://modelmatic.uk/products/1977-pontiac-trans-am-with-poker-chip-trivial-pursuit |
+| JLPC009-05 | Johnny Lightning | 1974 AMC Hornet, James Bond (Man with the Golden Gun) | AMC | 1:64 | yes | JL-JLPC009-05 | https://modelmatic.uk/products/1974-amc-hornet-james-bond-man-with-the-golden-gun |
+| JLPC009-01 | Johnny Lightning | Captain Terror, Speed Racer | Other | 1:64 | yes | JL-JLPC009-01 | https://modelmatic.uk/products/captain-terror-speed-racer |
+| JLPC008-06 | Johnny Lightning | 1980 Toyota Land Cruiser with Poker Chip, Modern Clue (Prof. Plum & Study & Dagger) | Toyota | 1:64 | yes | JL-JLPC008-06 | https://modelmatic.uk/products/1980-toyota-land-cruiser-with-poker-chip-modern-clue-prof-plum-study-dagger |
+| JLPC008-05 | Johnny Lightning | 1965 Ford Mustang, James Bond (Thunderball) | Ford | 1:64 | yes | JL-JLPC008-05 | https://modelmatic.uk/products/1965-ford-mustang-james-bond-thunderball |
+| JLPC008-04 | Johnny Lightning | 1976 Dodge Van Casino Van with Atlantic City Plate, Monopoly (Gambling Graphics) | Dodge | 1:64 | yes | JL-JLPC008-04 | https://modelmatic.uk/products/1976-dodge-van-casino-van-with-atlantic-city-plate-monopoly-gambling-graphics |
+| JLPC008-03 | Johnny Lightning | 1970 Dodge Super Bee with a Zinger Body, Rat Fink | Dodge | 1:64 | yes | JL-JLPC008-03 | https://modelmatic.uk/products/1970-dodge-super-bee-with-a-zinger-body-rat-fink |
+| JLPC008-02 | Johnny Lightning | 1951 Hudson Hornet with Poker Chip, Vintage Clue (Mrs. Peacock & Conservatory & Candlestick) | Other | 1:64 | yes | JL-JLPC008-02 | https://modelmatic.uk/products/1951-hudson-hornet-with-poker-chip-vintage-clue-mrs-peacock-conservatory-candlestick |
+| JLPC008-01 | Johnny Lightning | Barris Drag-U-La with Poker Chip, Trivia Pursuit | Other | 1:64 | yes | JL-JLPC008-01 | https://modelmatic.uk/products/barris-drag-u-la-with-poker-chip-trivia-pursuit |
+| JLPC007-06 | Johnny Lightning | Nissan Skyline GT-R with Poker Chip, Trivial Pursuit | Nissan | 1:64 | yes | JL-JLPC007-06 | https://modelmatic.uk/products/nissan-skyline-gt-r-with-poker-chip-trivial-pursuit |
+| JLPC007-05 | Johnny Lightning | 1970 Chevrolet Blazer with Poker Chip/ Vintage Clue (Colonel Mustard) | Chevrolet | 1:64 | yes | JL-JLPC007-05 | https://modelmatic.uk/products/1970-chevrolet-blazer-with-poker-chip-vintage-clue-colonel-mustard |
+| JLPC007-04 | Johnny Lightning | Shooting Star, Speed Racer | Other | 1:64 | yes | JL-JLPC007-04 | https://modelmatic.uk/products/shooting-star-speed-racer |
+| JLPC007-03 | Johnny Lightning | 1955 Ford Panel with Engine Blower, Rat Fink | Ford | 1:64 | yes | JL-JLPC007-03 | https://modelmatic.uk/products/1955-ford-panel-with-engine-blower-rat-fink |
+| JLPC007-02 | Johnny Lightning | 1960 Ford Ranch Wagon, James Bond (From Russia With Love) | Ford | 1:64 | yes | JL-JLPC007-02 | https://modelmatic.uk/products/1960-ford-ranch-wagon-james-bond-from-russia-with-love |
+| JLPC007-01 | Johnny Lightning | 1999 International Cargo Truck, Scrabble | International | 1:64 | yes | JL-JLPC007-01 | https://modelmatic.uk/products/1999-international-cargo-truck-scrabble |
+| JLPC006-06 | Johnny Lightning | 1972 Ford Gran Torino Sport, Trivial Pursuit (Gran Torino) | Ford | 1:64 | yes | JL-JLPC006-06 | https://modelmatic.uk/products/1972-ford-gran-torino-sport-trivial-pursuit-gran-torino |
+| JLPC006-04 | Johnny Lightning | 1966 Chrysler Imperial Crown Custom, Green Hornet | Chrysler | 1:64 | yes | JL-JLPC006-04 | https://modelmatic.uk/products/1966-chrysler-imperial-crown-custom-green-hornet |
+| JLPC006-03 | Johnny Lightning | 2000 Ford Mustang, Modern Clue (Miss Scarlet) | Ford | 1:64 | yes | JL-JLPC006-03 | https://modelmatic.uk/products/2000-ford-mustang-modern-clue-miss-scarlet |
+| JLPC006-01 | Johnny Lightning | 1969 Dodge Daytona, Monopoly (Chance) | Dodge | 1:64 | yes | JL-JLPC006-01 | https://modelmatic.uk/products/1969-dodge-daytona-monopoly-chance |
+| JLPC005-05 | Johnny Lightning | 1948 Tucker Torpedo, Trivial Pursuit (Tucker Movie) | Other | 1:64 | yes | JL-JLPC005-05 | https://modelmatic.uk/products/1948-tucker-torpedo-trivial-pursuit-tucker-movie |
+| JLPC005-02 | Johnny Lightning | 1975 Ford Mustang Cobra II Racer, Monopoly (Go To Jail) | Ford | 1:64 | yes | JL-JLPC005-02 | https://modelmatic.uk/products/1975-ford-mustang-cobra-ii-racer-monopoly-go-to-jail |
+| JLPC005-01 | Johnny Lightning | 1932 Ford Hi Boy Coupe, Monopoly (Free Parking) | Ford | 1:64 | yes | JL-JLPC005-01 | https://modelmatic.uk/products/1932-ford-hi-boy-coupe-monopoly-free-parking |
+| 64372-B-06 | Auto World | 2012 Mustang GT/CS (Yellow Blaze) | Ford | 1:64 | yes | AW-64372-B-06 | https://modelmatic.uk/products/2012-mustang-gt-cs-yellow-blaze |
+| 64372-B-05 | Auto World | 2019 Dodge Challenger R/T Scat Pack (Sublime) | Dodge | 1:64 | yes | AW-64372-B-05 | https://modelmatic.uk/products/2019-dodge-challenger-r-t-scat-pack-sublime |
+| 64372-B-04 | Auto World | 1976 Cadillac Coupe DeVille (Firethorn Poly) | Cadillac | 1:64 | yes | AW-64372-B-04 | https://modelmatic.uk/products/1976-cadillac-coupe-deville-firethorn-poly |
+| 64372-B-03 | Auto World | 2017 Jeep Wrangler Chief Edition (Rhino) | Jeep | 1:64 | yes | AW-64372-B-03 | https://modelmatic.uk/products/2017-jeep-wrangler-chief-edition-rhino |
+| 64372-B-02 | Auto World | 1964 Pontiac Grand Prix Royal Bobcat (Saddle Bronze Poly) | Pontiac | 1:64 | yes | AW-64372-B-02 | https://modelmatic.uk/products/1964-pontiac-grand-prix-royal-bobcat-saddle-bronze-poly |
+| 64372-B-01 | Auto World | 1965 Ford GT40 MK1 (Custom Metallic Blue) | Ford | 1:64 | yes | AW-64372-B-01 | https://modelmatic.uk/products/1965-ford-gt40-mk1-custom-metallic-blue |
+| 64372-A-06 | Auto World | 2012 Ford Mustang GT/CS (Grabber Blue) | Ford | 1:64 | yes | AW-64372-A-06 | https://modelmatic.uk/products/2012-ford-mustang-gt-cs-grabber-blue |
+| 64372-A-05 | Auto World | 2019 Dodge Challenger R/T Scat Pack (Tor Red) | Dodge | 1:64 | yes | AW-64372-A-05 | https://modelmatic.uk/products/2019-dodge-challenger-r-t-scat-pack-tor-red |
+| 64372-A-04 | Auto World | 1976 Cadillac Coupe DeVille (Greenbriar Firemist Poly) | Cadillac | 1:64 | yes | AW-64372-A-04 | https://modelmatic.uk/products/1976-cadillac-coupe-deville-greenbriar-firemist-poly |
+| 64372-A-03 | Auto World | 2017 Jeep Wrangler Chief Edition (Acid Yellow) | Jeep | 1:64 | yes | AW-64372-A-03 | https://modelmatic.uk/products/2017-jeep-wrangler-chief-edition-acid-yellow |
+| 64372-A-02 | Auto World | 1964 Pontiac Grand Prix Royal Bobcat (Sunfire Red Poly) | Pontiac | 1:64 | yes | AW-64372-A-02 | https://modelmatic.uk/products/1964-pontiac-grand-prix-royal-bobcat-sunfire-red-poly |
+| JLMC029B-06 | Johnny Lightning | 1967 Chevrolet Corvette (Goodward Green Poly) | Chevrolet | 1:64 | yes | JL-JLMC029B-06 | https://modelmatic.uk/products/1967-chevrolet-corvette-goodward-green-poly |
+| JLMC029B-05 | Johnny Lightning | 1970 Chevrolet SS 454 (Shadow Gray Poly) | Chevrolet | 1:64 | yes | JL-JLMC029B-05 | https://modelmatic.uk/products/1970-chevrolet-ss-454-shadow-gray-poly |
+| JLMC029B-04 | Johnny Lightning | 1965 Royal Bobcat Pontiac Catalina 2+2 (Montero Red) | Pontiac | 1:64 | yes | JL-JLMC029B-04 | https://modelmatic.uk/products/1965-royal-bobcat-pontiac-catalina-2-2-montero-red |
+| JLMC029B-03 | Johnny Lightning | 1970 Dodge Super Bee (Dark Blue Poly) | Dodge | 1:64 | yes | JL-JLMC029B-03 | https://modelmatic.uk/products/1970-dodge-super-bee-dark-blue-poly |
+| JLMC029B-02 | Johnny Lightning | 1970 Ford Mustang Mach 1 (Calypso Coral) | Ford | 1:64 | yes | JL-JLMC029B-02 | https://modelmatic.uk/products/1970-ford-mustang-mach-1-calypso-coral |
+| JLMC029B-01 | Johnny Lightning | 1981 Pontiac Firebird T/A (Bright Blue Poly) | Pontiac | 1:64 | yes | JL-JLMC029B-01 | https://modelmatic.uk/products/1981-pontiac-firebird-t-a-bright-blue-poly |
+| JLMC029A-06 | Johnny Lightning | 1967 Chevrolet Corvette (Marina Blue Poly) | Chevrolet | 1:64 | yes | JL-JLMC029A-06 | https://modelmatic.uk/products/1967-chevrolet-corvette-marina-blue-poly |
+| JLMC029A-05 | Johnny Lightning | 1970 Chevrolet Chevelle SS 454 (Black Cherry Poly) | Chevrolet | 1:64 | yes | JL-JLMC029A-05 | https://modelmatic.uk/products/1970-chevrolet-chevelle-ss-454-black-cherry-poly |
+| JLMC029A-04 | Johnny Lightning | 1965 Royal Bobcat Pontiac Catalina 2+2 (Ivory) | Pontiac | 1:64 | yes | JL-JLMC029A-04 | https://modelmatic.uk/products/1965-royal-bobcat-pontiac-catalina-2-2-ivory |
+| JLMC029A-02 | Johnny Lightning | 1970 Ford Mustang Mach 1 (Ivy Green Poly) | Ford | 1:64 | yes | JL-JLMC029A-02 | https://modelmatic.uk/products/1970-ford-mustang-mach-1-ivy-green-poly |
+| JLMC029A-01 | Johnny Lightning | 1981 Pontiac Firebird T/A (Red Orange) | Pontiac | 1:64 | yes | JL-JLMC029A-01 | https://modelmatic.uk/products/1981-pontiac-firebird-t-a-red-orange |
+| JLMC028B-06 | Johnny Lightning | 1976 Plymouth Road Runner (Silver Cloud Poly) | Plymouth | 1:64 | yes | JL-JLMC028B-06 | https://modelmatic.uk/products/1976-plymouth-road-runner-silver-cloud-poly |
+| JLMC028B-05 | Johnny Lightning | 1978 Chevrolet Monte Carlo (Light Blue Poly) | Chevrolet | 1:64 | yes | JL-JLMC028B-05 | https://modelmatic.uk/products/1978-chevrolet-monte-carlo-light-blue-poly |
+| JLMC028B-04 | Johnny Lightning | 1991 Chevrolet Camaro Z28 1LE (Bright Red) | Chevrolet | 1:64 | yes | JL-JLMC028B-04 | https://modelmatic.uk/products/1991-chevrolet-camaro-z28-1le-bright-red |
+| JLMC028B-03 | Johnny Lightning | 1997 Pontiac Firebird WS-6 T/A (Black) | Pontiac | 1:64 | yes | JL-JLMC028B-03 | https://modelmatic.uk/products/1997-pontiac-firebird-ws-6-t-a-black |
+| JLMC028B-02 | Johnny Lightning | 1963 Ford Galaxie 500 (Champagne Poly) | Ford | 1:64 | yes | JL-JLMC028B-02 | https://modelmatic.uk/products/1963-ford-galaxie-500-champagne-poly |
+| JLMC028B-01 | Johnny Lightning | 1973 Pontiac Grand Am (Mesa Tan) | Pontiac | 1:64 | yes | JL-JLMC028B-01 | https://modelmatic.uk/products/1973-pontiac-grand-am-mesa-tan |
+| JLMC028A-06 | Johnny Lightning | 1976 Plymouth Road Runner (Splitfire Orange) | Plymouth | 1:64 | yes | JL-JLMC028A-06 | https://modelmatic.uk/products/1976-plymouth-road-runner-splitfire-orange |
+| JLMC028A-05 | Johnny Lightning | 1978 Chevrolet Monte Carlo (Black) | Chevrolet | 1:64 | yes | JL-JLMC028A-05 | https://modelmatic.uk/products/1978-chevrolet-monte-carlo-black |
+| JLMC028A-04 | Johnny Lightning | 1991 Chevrolet Camaro Z28 1LE (Artic White) | Chevrolet | 1:64 | yes | JL-JLMC028A-04 | https://modelmatic.uk/products/1991-chevrolet-camaro-z28-1le-artic-white |
+| JLMC028A-03 | Johnny Lightning | 1997 Pontiac Firebird WS-6 T/A (Bright Red) | Pontiac | 1:64 | yes | JL-JLMC028A-03 | https://modelmatic.uk/products/1997-pontiac-firebird-ws-6-t-a-bright-red |
+| JLMC028A-02 | Johnny Lightning | 1963 Ford Galaxie 500 (Heritage Burgundy Poly) | Ford | 1:64 | yes | JL-JLMC028A-02 | https://modelmatic.uk/products/1963-ford-galaxie-500-heritage-burgundy-poly |
+| JLMC028A-01 | Johnny Lightning | 1973 Pontiac Grand Am (Regatta Blue Poly) | Pontiac | 1:64 | yes | JL-JLMC028A-01 | https://modelmatic.uk/products/1973-pontiac-grand-am-regatta-blue-poly |
+| JLPC006-02 | Johnny Lightning | 1980 Lotus Turbo Esprit S3 (Orange), For Your Eyes Only (James Bond) | Lotus | 1:64 | yes | JL-JLPC006-02 | https://modelmatic.uk/products/1980-lotus-turbo-esprit-s3-orange-for-your-eyes-only-james-bond |
+| JLPC006-05 | Johnny Lightning | 1949 Mercury Coupe Custom, Rat Fink | Mercury | 1:64 | yes | JL-JLPC006-05 | https://modelmatic.uk/products/1949-mercury-coupe-custom-rat-fink |
+| JLCT009-B-03 | Johnny Lightning | 1967 Chevrolet El Camino (Granada Gold) | Chevrolet | 1:64 | yes | JL-JLCT009-B-03 | https://modelmatic.uk/products/1967-chevrolet-el-camino-granada-gold |
+| JLCT009-B-02 | Johnny Lightning | 1994 Pontiac Firebird T/A, 25th Anniversary Edition (Light Teal Poly) | Pontiac | 1:64 | yes | JL-JLCT009-B-02 | https://modelmatic.uk/products/1994-pontiac-firebird-t-a-25th-anniversary-edition-light-teal-poly |
+| JLCT009-B-01 | Johnny Lightning | 2012 Chevy Corvette Z06, Centennial Edition (Inferno Orange) | Chevrolet | 1:64 | yes | JL-JLCT009-B-01 | https://modelmatic.uk/products/2012-chevy-corvette-z06-centennial-edition-inferno-orange |
+| JLCT009-A-03 | Johnny Lightning | 1967 Chevrolet El Camino (Lemans Blue) | Chevrolet | 1:64 | yes | JL-JLCT009-A-03 | https://modelmatic.uk/products/1967-chevrolet-el-camino-lemans-blue |
+| JLCT009-A-02 | Johnny Lightning | 1994 Pontiac Firebird T/A, 25th Anniversary Edition (Gloss White) | Pontiac | 1:64 | yes | JL-JLCT009-A-02 | https://modelmatic.uk/products/1994-pontiac-firebird-t-a-25th-anniversary-edition-gloss-white |
+| JLCT009-A-01 | Johnny Lightning | 2012 Chevy Corvette Z06, Centennial Edition (Carbon Flash Metallic) | Chevrolet | 1:64 | yes | JL-JLCT009-A-01 | https://modelmatic.uk/products/2012-chevy-corvette-z06-centennial-edition-carbon-flash-metallic |
+| JLCT008-B-03 | Johnny Lightning | 1970 Dodge Challenger R/T (B5 Bright Blue) | Dodge | 1:64 | yes | JL-JLCT008-B-03 | https://modelmatic.uk/products/1970-dodge-challenger-r-t-b5-bright-blue |
+| JLCT008-B-02 | Johnny Lightning | 1967 Chevrolet Camaro, NICKEY (Tuxedo Black) | Chevrolet | 1:64 | yes | JL-JLCT008-B-02 | https://modelmatic.uk/products/1967-chevrolet-camaro-nickey-tuxedo-black |
+| JLCT008-B-01 | Johnny Lightning | 1968 Ford Mustang GT 428 Cobra Jet (Highland Green Poly) | Ford | 1:64 | yes | JL-JLCT008-B-01 | https://modelmatic.uk/products/1968-ford-mustang-gt-428-cobra-jet-highland-green-poly |
+| JLCT008-A-03 | Johnny Lightning | 1970 Dodge Challenger R/T (Hemi Orange) | Dodge | 1:64 | yes | JL-JLCT008-A-03 | https://modelmatic.uk/products/1970-dodge-challenger-r-t-hemi-orange |
+| JLCT008-A-02 | Johnny Lightning | 1967 Chevrolet Camaro, NICKEY (Mountain Green) | Chevrolet | 1:64 | yes | JL-JLCT008-A-02 | https://modelmatic.uk/products/nickey-1967-chevrolet-camaro-mountain-green |
+| JLCT008-A-01 | Johnny Lightning | 1968 Ford Mustang GT 428 Cobra Jet (Wimbledon White) | Ford | 1:64 | yes | JL-JLCT008-A-01 | https://modelmatic.uk/products/1968-ford-mustang-gt-428-cobra-jet-wimbledon-white |
+| 64362-B-06 | Auto World | 1971 Dodge Dart Swinger 340 Special (Plum Crazy) | Dodge | 1:64 | yes | AW-64362-B-06 | https://modelmatic.uk/products/1971-dodge-dart-swinger-340-special-plum-crazy |
+| 64362-B-05 | Auto World | 1976 Pontiac Firebird T/A (Cameo White) | Pontiac | 1:64 | yes | AW-64362-B-05 | https://modelmatic.uk/products/1976-pontiac-firebird-t-a-cameo-white |
+| 64362-B-04 | Auto World | 2020 Chevrolet Corvette (Elkhart Blue) | Chevrolet | 1:64 | yes | AW-64362-B-04 | https://modelmatic.uk/products/2020-chevrolet-corvette-elkhart-blue |
+| 64362-B-03 | Auto World | 1987 Chevrolet Silverado 10 Fleetside (Gray Poly, Black) | Chevrolet | 1:64 | yes | AW-64362-B-03 | https://modelmatic.uk/products/1987-chevrolet-silverado-10-fleetside-gray-poly-black |
+| 64362-B-02 | Auto World | 1996 Toyota Supra (Deep Jewel Green Pearl) | Toyota | 1:64 | yes | AW-64362-B-02 | https://modelmatic.uk/products/1996-toyota-supra-deep-jewel-green-pearl |
+| 64362-B-01 | Auto World | 2020 Shelby GT500 (Rapid Red) | Shelby | 1:64 | yes | AW-64362-B-01 | https://modelmatic.uk/products/2020-shelby-gt500-rapid-red |
+| 64362-A-06 | Auto World | 1971 Dodge Dart Swinger 340 Special (Light Gunmetal Poly) | Dodge | 1:64 | yes | AW-64362-A-06 | https://modelmatic.uk/products/1971-dodge-dart-swinger-340-special-light-gunmetal-poly |
+| 64362-A-05 | Auto World | 1976 Pontiac Firebird T/A 50th Anniversary Edition (Starlight Black) | Pontiac | 1:64 | yes | AW-64362-A-05 | https://modelmatic.uk/products/1976-pontiac-firebird-t-a-50th-anniversary-edition-straight-black |
+| 64362-A-04 | Auto World | 2020 Chevrolet Corvette (Zeus Bronze) | Chevrolet | 1:64 | yes | AW-64362-A-04 | https://modelmatic.uk/products/2020-chevrolet-corvette-zeus-bronze |
+| 64362-A-03 | Auto World | 1987 Chevrolet Silverado 10 Fleetside (Tan, Bright Red) | Chevrolet | 1:64 | yes | AW-64362-A-03 | https://modelmatic.uk/products/1987-chevrolet-silverado-10-fleetside-tan-bright-red |
+| 64362-A-02 | Auto World | 1996 Toyota Supra (Royal Sapphire Pearl) | Toyota | 1:64 | yes | AW-64362-A-02 | https://modelmatic.uk/products/1996-toyota-supra-royal-sapphire-pearl |
+| 64362-A-01 | Auto World | 2020 Shelby GT500 (Grabber Lime) | Shelby | 1:64 | yes | AW-64362-A-01 | https://modelmatic.uk/products/2020-shelby-gt500-grabber-lime |
+| 64352-B-06 | Auto World | 1973 Ford Mustang Mach 1 (Ivy Gloss Poly) | Ford | 1:64 | yes | AW-64352-B-06 | https://modelmatic.uk/products/1973-ford-mustang-mach-1-ivy-gloss-poly |
+| 64352-B-05 | Auto World | 1973 Plymouth Road Runner (Basin Street Blue) | Plymouth | 1:64 | yes | AW-64352-B-05 | https://modelmatic.uk/products/1973-plymouth-road-runner-basin-street-blue |
+| 64352-B-04 | Auto World | 1978 Lincoln Continental (Jubilee Gold) | Lincoln | 1:64 | yes | AW-64352-B-04 | https://modelmatic.uk/products/1978-lincoln-continental-jubilee-gold |
+| 64352-B-03 | Auto World | 1975 Cadillac Eldorado (Firethorn Poly) | Cadillac | 1:64 | yes | AW-64352-B-03 | https://modelmatic.uk/products/1975-cadillac-eldorado-firethorn-poly |
+| 64352-B-02 | Auto World | 1986 Chevrolet Silverado Step Side 4x4 (White) | Chevrolet | 1:64 | yes | AW-64352-B-02 | https://modelmatic.uk/products/1986-chevrolet-silverado-step-side-4x4-white |
+| 64352-B-01 | Auto World | 2019 NICKEY Chevrolet Camaro ZL1 1LE (Shock Yellow) | Chevrolet | 1:64 | yes | AW-64352-B-01 | https://modelmatic.uk/products/2019-nickey-chevrolet-camaro-zl1-1le-shock-yellow |
+| 64352-A-06 | Auto World | 1973 Ford Mustang Mach 1 (Medium Copper Poly) | Ford | 1:64 | yes | AW-64352-A-06 | https://modelmatic.uk/products/1973-ford-mustang-mach-1-medium-copper-poly |
+| 64352-A-05 | Auto World | 1973 Plymouth Road Runner (Mist Green) | Plymouth | 1:64 | yes | AW-64352-A-05 | https://modelmatic.uk/products/1973-plymouth-road-runner-mist-green |
+| 64352-A-04 | Auto World | 1978 Lincoln Continental (Midnight Jade) | Lincoln | 1:64 | yes | AW-64352-A-04 | https://modelmatic.uk/products/1978-lincoln-continental-midnight-jade |
+| 64352-A-03 | Auto World | 1975 Cadillac Eldorado (Tarragon Gold Poly) | Cadillac | 1:64 | yes | AW-64352-A-03 | https://modelmatic.uk/products/1975-cadillac-eldorado-tarragon-gold-poly |
+| 64352-A-02 | Auto World | 1986 Chevrolet Silverado Step Side 4x4 (Bright Red) | Chevrolet | 1:64 | yes | AW-64352-A-02 | https://modelmatic.uk/products/1986-chevrolet-silverado-step-side-4x4-bright-red |
+| 64352-A-01 | Auto World | 2019 NICKEY Chevrolet Camaro ZL1 1LE (Black) | Chevrolet | 1:64 | yes | AW-64352-A-01 | https://modelmatic.uk/products/2019-nickey-chevrolet-camaro-zl1-1le-black |
+| JLCG028B-06 | Johnny Lightning | 2013 Chevrolet Camaro ZL1 Convertible (Summit White) | Chevrolet | 1:64 | yes | JL-JLCG028B-06 | https://modelmatic.uk/products/2013-chevrolet-camaro-zl1-convertible-summit-white |
+| JLCG028B-05 | Johnny Lightning | 1980 Chevrolet Monte Carlo (Light Yellow) | Chevrolet | 1:64 | yes | JL-JLCG028B-05 | https://modelmatic.uk/products/1980-chevrolet-monte-carlo-light-yellow |
+| JLCG028B-04 | Johnny Lightning | 1967 Chevrolet El Camino (Gloss Black) | Chevrolet | 1:64 | yes | JL-JLCG028B-04 | https://modelmatic.uk/products/1967-chevrolet-el-camino-gloss-black |
+| JLCG028B-03 | Johnny Lightning | 1984 Ford Ranger (Walnut Metallic w/ Desert Tan Sides) | Ford | 1:64 | yes | JL-JLCG028B-03 | https://modelmatic.uk/products/1984-ford-ranger-walnut-metallic-w-desert-tan-sides |
+| JLCG028B-02 | Johnny Lightning | 1979 International Scout Midas Edition (Rallye Gold) | International | 1:64 | yes | JL-JLCG028B-02 | https://modelmatic.uk/products/1979-international-scout-midas-edition-rallye-gold |
+| JLCG028B-01 | Johnny Lightning | 1969 Ford Torino Talledega (Royal Maroon) | Ford | 1:64 | yes | JL-JLCG028B-01 | https://modelmatic.uk/products/1969-ford-torino-talledega-royal-maroon |
+| JLCG028A-05 | Johnny Lightning | 1980 Chevrolet Monte Carlo (Claret Red Metallic) | Chevrolet | 1:64 | yes | JL-JLCG028A-05 | https://modelmatic.uk/products/1980-chevrolet-monte-carlo-claret-red-metallic |
+| JLCG028A-04 | Johnny Lightning | 1967 Chevrolet El Camino (Royal Plum Metallic) | Chevrolet | 1:64 | yes | JL-JLCG028A-04 | https://modelmatic.uk/products/1967-chevrolet-el-camino-royal-plum-metallic |
+| JLCG028A-03 | Johnny Lightning | 1984 Ford Ranger (Light Blue w/ White Sides) | Ford | 1:64 | yes | JL-JLCG028A-03 | https://modelmatic.uk/products/1984-ford-ranger-light-blue-w-white-sides |
+| JLCG028A-02 | Johnny Lightning | 1979 International Scout Midas Edition (Emerald Green Poly) | International | 1:64 | yes | JL-JLCG028A-02 | https://modelmatic.uk/products/1979-international-scout-midas-edition-emerald-green-poly |
+| JLCG028A-01 | Johnny Lightning | 1969 Ford Torino Talledega (Wimbledon White) | Ford | 1:64 | yes | JL-JLCG028A-01 | https://modelmatic.uk/products/1969-ford-torino-talledega-wimbledon-white |
+| JLCG027B-05 | Johnny Lightning | 1989 Lotus Esprit (Pacific Blue Pearl) | Lotus | 1:64 | yes | JL-JLCG027B-05 | https://modelmatic.uk/products/1989-lotus-esprit-pacific-blue-pearl |
+| JLCG027B-04 | Johnny Lightning | 1962 Bel Air Bubbletop (Tuxedo Black) | Other | 1:64 | yes | JL-JLCG027B-04 | https://modelmatic.uk/products/1962-bel-air-bubbletop-tuxedo-black |
+| JLCG027B-03 | Johnny Lightning | 1970 Mercury Cougar Eliminator (Competition Gold) | Mercury | 1:64 | yes | JL-JLCG027B-03 | https://modelmatic.uk/products/1970-mercury-cougar-eliminator-competition-gold |
+| JLCG027B-02 | Johnny Lightning | 1981 Mazda RX7 (Maya Gold Metallic) | Mazda | 1:64 | yes | JL-JLCG027B-02 | https://modelmatic.uk/products/1981-mazda-rx7-maya-gold-metallic |
+| JLCG027B-01 | Johnny Lightning | 1983 Ford Ranger (Dark Spruce Metallic w/White Two-tone) | Ford | 1:64 | yes | JL-JLCG027B-01 | https://modelmatic.uk/products/1983-ford-ranger-dark-spruce-metallic-w-white-two-tone |
+| JLCG027A-06 | Johnny Lightning | 2012 Chevrolet Corvette Z06 (Carlisle Blue Metallic) | Chevrolet | 1:64 | yes | JL-JLCG027A-06 | https://modelmatic.uk/products/2012-chevrolet-corvette-z06-carlisle-blue-metallic |
+| JLCG027A-05 | Johnny Lightning | 1989 Lotus Esprit (Calypso Red) | Lotus | 1:64 | yes | JL-JLCG027A-05 | https://modelmatic.uk/products/1989-lotus-esprit-calypso-red |
+| JLCG027A-04 | Johnny Lightning | 1962 Bel Air Bubbletop (Twilight Blue Poly) | Other | 1:64 | yes | JL-JLCG027A-04 | https://modelmatic.uk/products/1962-bel-air-bubbletop-twilight-blue-poly |
+| JLCG027A-03 | Johnny Lightning | 1970 Mercury Cougar Eliminator (Grabber Blue) | Mercury | 1:64 | yes | JL-JLCG027A-03 | https://modelmatic.uk/products/1970-mercury-cougar-eliminator-grabber-blue |
+| JLCG027A-02 | Johnny Lightning | 1981 Mazda RX7 (Brilliant Black) | Mazda | 1:64 | yes | JL-JLCG027A-02 | https://modelmatic.uk/products/1981-mazda-rx7-brilliant-black |
+| JLCG027A-01 | Johnny Lightning | 1983 Ford Ranger (Yellow w/White Two-tone) | Ford | 1:64 | yes | JL-JLCG027A-01 | https://modelmatic.uk/products/1983-ford-ranger-yellow-w-white-two-tone |
+| JLCG026A-06 | Johnny Lightning | 1979 International Scout II (Deep Red Metallic) | International | 1:64 | yes | JL-JLCG026A-06 | https://modelmatic.uk/products/1979-international-scout-ii-deep-red-metallic |
+| JLCG026A-04 | Johnny Lightning | 1950 Chevrolet Stepside Truck (Seacrest Green) | Chevrolet | 1:64 | yes | JL-JLCG026A-04 | https://modelmatic.uk/products/1950-chevrolet-stepside-truck-seacrest-green |
+| JLCG026A-03 | Johnny Lightning | 2003 Ford Mustang (Mineral Gray Metallic) | Ford | 1:64 | yes | JL-JLCG026A-03 | https://modelmatic.uk/products/2003-ford-mustang-mineral-gray-metallic |
+| JLCG026A-02 | Johnny Lightning | 1972 Pontiac Firebird Formula (Springfield Green Poly) | Pontiac | 1:64 | yes | JL-JLCG026A-02 | https://modelmatic.uk/products/1972-pontiac-firebird-formula-springfield-green-poly |
+| JLCG026A-01 | Johnny Lightning | 1973 Pontiac Grand Am (Admiralty Blue Poly) | Pontiac | 1:64 | yes | JL-JLCG026A-01 | https://modelmatic.uk/products/1973-pontiac-grand-am-admiralty-blue-poly |
+| JLCG026B-06 | Johnny Lightning | 1979 International Scout II (Dark Blue Metallic) | International | 1:64 | yes | JL-JLCG026B-06 | https://modelmatic.uk/products/1979-international-scout-ii-dark-blue-metallic |
+| JLCG026B-04 | Johnny Lightning | 1950 Chevrolet Stepside Truck (Gloss White) | Chevrolet | 1:64 | yes | JL-JLCG026B-04 | https://modelmatic.uk/products/1950-chevrolet-stepside-truck-gloss-white |
+| JLCG026B-03 | Johnny Lightning | 2003 Ford Mustang (Torch Red) | Ford | 1:64 | yes | JL-JLCG026B-03 | https://modelmatic.uk/products/2003-ford-mustang-torch-red |
+| JLCG026B-02 | Johnny Lightning | 1972 Pontiac Firebird Formula (Anaconda Gold Poly) | Pontiac | 1:64 | yes | JL-JLCG026B-02 | https://modelmatic.uk/products/1972-pontiac-firebird-formula-anaconda-gold-poly |
+| JLCG026B-01 | Johnny Lightning | 1973 Pontiac Grand Am (Golden Olive Poly) | Pontiac | 1:64 | yes | JL-JLCG026B-01 | https://modelmatic.uk/products/1973-pontiac-grand-am-golden-olive-poly |
+| JLMC027A-06 | Johnny Lightning | 1970 Plymouth GTX (Moulin Rouge) | Plymouth | 1:64 | yes | JL-JLMC027A-06 | https://modelmatic.uk/products/1970-plymouth-gtx-moulin-rouge-w-black-dual-side-stripes |
+| JLMC027A-05 | Johnny Lightning | 1970 Dodge Dart Swinger (White with Rear Light Blue Stripe) | Dodge | 1:64 | yes | JL-JLMC027A-05 | https://modelmatic.uk/products/1970-dodge-dart-swinger-white-with-rear-light-blue-stripe |
+| JLMC027A-04 | Johnny Lightning | 1977 Pontiac Firebird Trans Am (Brentwood Brown) | Pontiac | 1:64 | yes | JL-JLMC027A-04 | https://modelmatic.uk/products/1977-pontiac-firebird-trans-am-brentwood-brown-with-bird-graphics |
+| JLMC027A-03 | Johnny Lightning | 1986 Buick Grand National (Gloss Black) | Buick | 1:64 | yes | JL-JLMC027A-03 | https://modelmatic.uk/products/1986-buick-grand-national-gloss-black |
+| JLMC027A-02 | Johnny Lightning | 1965 Chevrolet Chevelle Wagon, Turtle Wax (Green Metallic Lower & Gloss Black Upper) | Chevrolet | 1:64 | yes | JL-JLMC027A-02 | https://modelmatic.uk/products/1965-turtle-wax-chevrolet-chevelle-wagon-green-metallic-lower-w-gloss-black-upper-turtle-wax-graphics |
+| JLMC027A-01 | Johnny Lightning | 1968 Shelby GT500KR (Calypso Coral) | Shelby | 1:64 | yes | JL-JLMC027A-01 | https://modelmatic.uk/products/1968-shelby-gt500kr-calypso-coral-w-white-rocker-stripes |
+| JLMC027B-06 | Johnny Lightning | 1970 Plymouth GTX (Burnt Orange with Gator Grain Chocolate Brown Roof White Dual Side Stripes) | Plymouth | 1:64 | yes | JL-JLMC027B-06 | https://modelmatic.uk/products/1970-plymouth-gtx-burnt-orange-with-gator-grain-chocolate-brown-roof-white-dual-side-stripes |
+| JLMC027B-05 | Johnny Lightning | 1970 Dodge Dart Swinger (B3 Light Blue Poly with Black Roof and Stripe) | Dodge | 1:64 | yes | JL-JLMC027B-05 | https://modelmatic.uk/products/1970-dodge-dart-swinger-b3-light-blue-poly-with-black-roof-and-stripe |
+| JLMC027B-04 | Johnny Lightning | 1977 Pontiac Firebird Trans Am (Cameo White) | Pontiac | 1:64 | yes | JL-JLMC027B-04 | https://modelmatic.uk/products/1977-pontiac-firebird-trans-am-cameo-white |
+| JLMC027B-01 | Johnny Lightning | 1968 Shelby GT500KR (Highland Green) | Shelby | 1:64 | yes | JL-JLMC027B-01 | https://modelmatic.uk/products/1968-shelby-gt500kr-highland-green |
+| JLMC027B-03 | Johnny Lightning | 1986 Buick Grand National (Rosewood) | Buick | 1:64 | yes | JL-JLMC027B-03 | https://modelmatic.uk/products/1986-buick-grand-national-rosewood |
+| JLSF021-B-06 | Johnny Lightning | Ford Pinto, Spoilers (Fluorescent Orange with Black Accents) | Ford | 1:64 | yes | JL-JLSF021-B-06 | https://modelmatic.uk/products/ford-pinto-spoilers-fluorescent-orange-with-black-accents |
+| JLSF021-A-06 | Johnny Lightning | Ford Pinto , Spoilers ( Galaxy Gray Metallic With Black Accents) | Ford | 1:64 | yes | JL-JLSF021-A-06 | https://modelmatic.uk/products/ford-pinto-spoilers-galaxy-gray-metallic-with-black-accents |
+| JLSF021-A-03 | Johnny Lightning | 1963 MGB, Import Heat (Euro Red) | Other | 1:64 | yes | JL-JLSF021-A-03 | https://modelmatic.uk/products/1963-mgb-import-heat-euro-red |
+| JLPC005-06 | Johnny Lightning | 1962 Sunbeam Alpine Tiger, Dr. No (James Bond) | Other | 1:64 | yes | JL-JLPC005-06 | https://modelmatic.uk/products/1962-sunbeam-alpine-tiger-dr-no-james-bond |
+| 64342-B-06 | Auto World | 1970 Dodge Challenger T/A (FY1 Banana w/Flat Black Hood & Black T/A Side Stripes) | Dodge | 1:64 | yes | AW-64342-B-06 | https://modelmatic.uk/products/1970-dodge-challenger-t-a-fy1-banana-w-flat-black-hood-black-t-a-side-stripes |
+| 64342-B-05 | Auto World | 1995 Toyota Supra (Renaissance Red Poly) | Toyota | 1:64 | yes | AW-64342-B-05 | https://modelmatic.uk/products/1995-toyota-supra-renaissance-red-poly |
+| 64342-B-04 | Auto World | 2018 Dodge Challenger Hellcat (White Knuckle) | Dodge | 1:64 | yes | AW-64342-B-04 | https://modelmatic.uk/products/2018-dodge-challenger-hellcat-white-knuckle |
+| 64342-B-03 | Auto World | 2020 Chevrolet Silverado Z71 LT Trail Boss (Gloss Black) | Chevrolet | 1:64 | yes | AW-64342-B-03 | https://modelmatic.uk/products/2020-chevrolet-silverado-z71-lt-trail-boss-gloss-black |
+| 64342-B-02 | Auto World | 1966 Chevrolet Suburban (Dark Blue Body w/White Roof) | Chevrolet | 1:64 | yes | AW-64342-B-02 | https://modelmatic.uk/products/1966-chevrolet-suburban-dark-blue-body-w-white-roof |
+| 64342-B-01 | Auto World | 1985 Chevrolet Silverado (Tan Body w/Dark Brown Side Stripes & Bed) | Chevrolet | 1:64 | yes | AW-64342-B-01 | https://modelmatic.uk/products/1985-chevrolet-silverado-tan-body-w-dark-brown-side-stripes-bed |
+| 64342-A-06 | Auto World | 1970 Dodge Challenger T/A (Go Green w/Flat Black Hood & Black T/A Side Stripes) | Dodge | 1:64 | yes | AW-64342-A-06 | https://modelmatic.uk/products/1970-dodge-challenger-t-a-go-green-w-flat-black-hood-black-t-a-side-stripes |
+| 64342-A-05 | Auto World | 1995 Toyota Supra (Baltic Blue Poly) | Toyota | 1:64 | yes | AW-64342-A-05 | https://modelmatic.uk/products/1995-toyota-supra-baltic-blue-poly |
+| 64342-A-04 | Auto World | 2018 Dodge Challenger Hellcat (Redline Tricoat Poly) | Dodge | 1:64 | yes | AW-64342-A-04 | https://modelmatic.uk/products/2018-dodge-challenger-hellcat-redline-tricoat-poly |
+| 64342-A-03 | Auto World | 2020 Chevrolet Silverado Z71 LT Trail Boss (Tangier Orange) | Chevrolet | 1:64 | yes | AW-64342-A-03 | https://modelmatic.uk/products/2020-chevrolet-silverado-z71-lt-trail-boss-tangier-orange |
+| 64342-A-02 | Auto World | 1966 Chevrolet Suburban (Gray Body w/White Roof) | Chevrolet | 1:64 | yes | AW-64342-A-02 | https://modelmatic.uk/products/1966-chevrolet-suburban-gray-body-w-white-roof |
+| 64342-A-01 | Auto World | 1985 Chevrolet Silverado (Dark Blue Poly Body w/White Lower & White Roof) | Chevrolet | 1:64 | yes | AW-64342-A-01 | https://modelmatic.uk/products/1985-chevrolet-silverado-dark-blue-poly-body-w-white-lower-white-roof |
+| 64332-B-06 | Auto World | 2020 Chevrolet Corvette (Accelerate Yellow with Twin Black Stripes) | Chevrolet | 1:64 | yes | AW-64332-B-06 | https://modelmatic.uk/products/2020-chevrolet-corvette-accelerate-yellow-with-twin-black-stripes |
+| 64332-B-05 | Auto World | 1963 Chevy II Nova Station Wagon (Silver Blue Poly) | Chevrolet | 1:64 | yes | AW-64332-B-05 | https://modelmatic.uk/products/1963-chevy-ii-nova-station-wagon-silver-blue-poly |
+| 64332-B-04 | Auto World | 1993 Dodge Stealth R/T (Peacock Green) | Dodge | 1:64 | yes | AW-64332-B-04 | https://modelmatic.uk/products/1993-dodge-stealth-r-t-peacock-green |
+| 64332-B-03 | Auto World | 2019 Chevrolet Camaro ZL1 (Gloss White) | Chevrolet | 1:64 | yes | AW-64332-B-03 | https://modelmatic.uk/products/2019-chevrolet-camaro-zl1-gloss-white |
+| 64332-B-02 | Auto World | 1984 Chevrolet Silverado (Red Orange with Gloss Black) | Chevrolet | 1:64 | yes | AW-64332-B-02 | https://modelmatic.uk/products/1984-chevrolet-silverado-red-orange-with-gloss-black |
+| 64332-B-01 | Auto World | 1977 Lincoln Continental Coupe Mark V ( Gloss Black) | Lincoln | 1:64 | yes | AW-64332-B-01 | https://modelmatic.uk/products/1977-lincoln-continental-coupe-mark-v-gloss-black |
+| 64332-A-06 | Auto World | 2020 Chevrolet Corvette (Torch Red with Twin Black Stripes) | Chevrolet | 1:64 | yes | AW-64332-A-06 | https://modelmatic.uk/products/2020-chevrolet-corvette-torch-red-with-twin-black-stripes |
+| 64332-A-05 | Auto World | 1963 Chevy II Nova Station Wagon (Ermine White) | Chevrolet | 1:64 | yes | AW-64332-A-05 | https://modelmatic.uk/products/1963-chevy-ii-nova-station-wagon-ermine-white |
+| 64332-A-04 | Auto World | 1993 Dodge Stealth R/T (Dark Silver) | Dodge | 1:64 | yes | AW-64332-A-04 | https://modelmatic.uk/products/1993-dodge-stealth-r-t-dark-silver |
+| 64332-A-03 | Auto World | 2019 Chevrolet Camaro ZL1 (Gloss Black) | Chevrolet | 1:64 | yes | AW-64332-A-03 | https://modelmatic.uk/products/2019-chevrolet-camaro-zl1-gloss-black |
+| 64332-A-02 | Auto World | 1984 Chevrolet Silverado (Light Blue Poly with Dark Blue Poly) | Chevrolet | 1:64 | yes | AW-64332-A-02 | https://modelmatic.uk/products/1984-chevrolet-silverado-light-blue-poly-with-dark-blue-poly |
+| 64332-A-01 | Auto World | 1977 Lincoln Continental Coupe Mark V (Medium Blue Poly) | Lincoln | 1:64 | yes | AW-64332-A-01 | https://modelmatic.uk/products/1977-lincoln-continental-coupe-mark-v-medium-blue-poly |
+| JLCG026B-05 | Johnny Lightning | 1976 Dodge Tradesman Van (Mint Green) | Dodge | 1:64 | yes | JL-JLCG026B-05 | https://modelmatic.uk/products/1976-dodge-tradesman-van-mint-green |
+| JLCG026A-05 | Johnny Lightning | 1976 Dodge Tradesman Van (Gloss Red-Orange) | Dodge | 1:64 | yes | JL-JLCG026A-05 | https://modelmatic.uk/products/1976-dodge-tradesman-van-gloss-red-orange |
+| JLCG025B-06 | Johnny Lightning | 1976 Dodge Aspen (Deep Sherwood Sunfire Poly) | Dodge | 1:64 | yes | JL-JLCG025B-06 | https://modelmatic.uk/products/1976-dodge-aspen-deep-sherwood-sunfire-poly |
+| JLCG025B-05 | Johnny Lightning | 1999 Mazda Miata (Amber Orange Metallic with White Stripes) | Mazda | 1:64 | yes | JL-JLCG025B-05 | https://modelmatic.uk/products/1999-mazda-miata-amber-orange-metallic-with-white-stripes |
+| JLCG025B-04 | Johnny Lightning | Jeep CJ-5 (Sunshine Yellow with Golden Eagle Graphics) | Jeep | 1:64 | yes | JL-JLCG025B-04 | https://modelmatic.uk/products/jeep-cj-5-sunshine-yellow-with-golden-eagle-graphics |
+| JLCG025B-03 | Johnny Lightning | 1996 Pontiac Trans Am (Bright White) | Pontiac | 1:64 | yes | JL-JLCG025B-03 | https://modelmatic.uk/products/1996-pontiac-trans-am-bright-white |
+| JLCG025B-02 | Johnny Lightning | 1984 Pontiac Trans Am (Autumn Maple Firemist Poly) | Pontiac | 1:64 | yes | JL-JLCG025B-02 | https://modelmatic.uk/products/1984-pontiac-trans-am-autumn-maple-firemist-poly |
+| JLCG025B-01 | Johnny Lightning | 1957 Studebaker Golden Hawk (Wedgewood Blue) | Other | 1:64 | yes | JL-JLCG025B-01 | https://modelmatic.uk/products/1957-studebaker-golden-hawk-wedgewood-blue |
+| JLCG025A-06 | Johnny Lightning | 1976 Dodge Aspen (Cinnamon Poly) | Dodge | 1:64 | yes | JL-JLCG025A-06 | https://modelmatic.uk/products/1976-dodge-aspen-cinnamon-poly |
+| JLCG025A-05 | Johnny Lightning | 1999 Mazda Miata (Black Onyx) | Mazda | 1:64 | yes | JL-JLCG025A-05 | https://modelmatic.uk/products/1999-mazda-miata-black-onyx |
+| JLCG025A-04 | Johnny Lightning | Jeep CJ-5 (Dark Brown Poly with Golden Eagle Graphics) | Jeep | 1:64 | yes | JL-JLCG025A-04 | https://modelmatic.uk/products/jeep-cj-5-dark-brown-poly-golden-eagle-graphics |
+| JLCG025A-03 | Johnny Lightning | 1996 Pontiac Trans Am (Medium Cloisonne Blue Poly) | Pontiac | 1:64 | yes | JL-JLCG025A-03 | https://modelmatic.uk/products/1996-pontiac-trans-am-medium-cloisonne-blue-poly |
+| JLCG025A-02 | Johnny Lightning | 1984 Pontiac Trans Am (Silver Sand Gray Poly) | Pontiac | 1:64 | yes | JL-JLCG025A-02 | https://modelmatic.uk/products/1984-pontiac-trans-am-silver-sand-gray-poly |
+| JLCG025A-01 | Johnny Lightning | 1957 Studebaker Golden Hawk (Woodsmoke Gray Poly) | Other | 1:64 | yes | JL-JLCG025A-01 | https://modelmatic.uk/products/1957-studebaker-golden-hawk-woodsmoke-gray-poly |
+| JLMC026A-06 | Johnny Lightning | 1971 Plymouth GTX (Inviolet) | Plymouth | 1:64 | yes | JL-JLMC026A-06 | https://modelmatic.uk/products/1971-plymouth-gtx-inviolet |
+| JLMC026A-05 | Johnny Lightning | 1971 Chevelle SS 454 (Mulsanne Blue Poly) | Other | 1:64 | yes | JL-JLMC026A-05 | https://modelmatic.uk/products/1971-chevelle-ss-454-mulsanne-blue-poly |
+| JLMC026A-04 | Johnny Lightning | 1971 Plymouth 'Cuda Convertible (Sno White) | Plymouth | 1:64 | yes | JL-JLMC026A-04 | https://modelmatic.uk/products/1971-plymouth-cuda-convertible-sno-white |
+| JLMC026A-03 | Johnny Lightning | 1971 AMC Javelin AMX (Gloss Black) | AMC | 1:64 | yes | JL-JLMC026A-03 | https://modelmatic.uk/products/1971-amc-javelin-amx-gloss-black |
+| JLMC026A-02 | Johnny Lightning | 1971 Ford Torino Cobra (Grabber Yellow) | Ford | 1:64 | yes | JL-JLMC026A-02 | https://modelmatic.uk/products/1971-ford-torino-cobra-grabber-yellow |
+| JLMC026A-01 | Johnny Lightning | 1971 Buick GSX (Fire Red) | Buick | 1:64 | yes | JL-JLMC026A-01 | https://modelmatic.uk/products/1971-buick-gsx-fire-red |
+| JLMC026B-06 | Johnny Lightning | 1971 Plymouth GTX (EV2 Tor Red) | Plymouth | 1:64 | yes | JL-JLMC026B-06 | https://modelmatic.uk/products/1971-plymouth-gtx-ev2-tor-red |
+| JLMC026B-05 | Johnny Lightning | 1971 Chevelle SS 454 (Gloss Black) | Other | 1:64 | yes | JL-JLMC026B-05 | https://modelmatic.uk/products/1971-chevelle-ss-454-gloss-black |
+| JLMC026B-04 | Johnny Lightning | 1971 Plymouth 'Cuda Convertible (Winchester Gray) | Plymouth | 1:64 | yes | JL-JLMC026B-04 | https://modelmatic.uk/products/1971-plymouth-cuda-convertible-winchester-gray |
+| JLMC026B-03 | Johnny Lightning | 1971 AMC Javelin AMX (Mustard Yellow) | AMC | 1:64 | yes | JL-JLMC026B-03 | https://modelmatic.uk/products/1971-amc-javelin-amx-mustard-yellow |
+| JLMC026B-02 | Johnny Lightning | 1971 Ford Torino Cobra (Wimbledon White) | Ford | 1:64 | yes | JL-JLMC026B-02 | https://modelmatic.uk/products/1971-ford-torino-cobra-wimbledon-white |
+| JLMC026B-01 | Johnny Lightning | 1971 Buick GSX (Lime Mist Poly) | Buick | 1:64 | yes | JL-JLMC026B-01 | https://modelmatic.uk/products/1971-buick-gsx-lime-mist-poly |
+| JLPC004-06 | Johnny Lightning | 1964 Aston Martin DB5, No Time To Die (James Bond) | Aston Martin | 1:64 | yes | JL-JLPC004-06 | https://modelmatic.uk/products/1964-aston-martin-db5-no-time-to-die-james-bond |
+| JLPC004-05 | Johnny Lightning | Speed Racer Mach 5 & Auto Jacks | Other | 1:64 | yes | JL-JLPC004-05 | https://modelmatic.uk/products/speed-racer-mach-5-auto-jacks |
+| JLPC004-04 | Johnny Lightning | 1999 Acura Integra & Poker Chip, Modern Clue (Dr. Orchid, Hall, Wrench) | Acura | 1:64 | yes | JL-JLPC004-04 | https://modelmatic.uk/products/1999-acura-integra-poker-chip-modern-clue-dr-orchid-hall-wrench |
+| JLPC004-03 | Johnny Lightning | 1965 Pontiac GTO & Poker Chip, Vintage Clue (Mr Green, Billiard Room, Rope) | Pontiac | 1:64 | yes | JL-JLPC004-03 | https://modelmatic.uk/products/1965-pontiac-gto-poker-chip-vintage-clue-mr-green-billiard-room-rope |
+| JLPC004-02 | Johnny Lightning | 1982 Chevy Camaro & Token, Monopoly (Jail) | Chevrolet | 1:64 | yes | JL-JLPC004-02 | https://modelmatic.uk/products/1982-chevy-camaro-token-monopoly-jail |
+| JLPC004-01 | Johnny Lightning | 1955 Chevy Nomad & Token, Monopoly (Pass Go) | Chevrolet | 1:64 | yes | JL-JLPC004-01 | https://modelmatic.uk/products/1955-chevy-nomad-token-monopoly-pass-go |
+| JLCT007-B-03 | Johnny Lightning | 2012 Chevrolet Camaro ZL1 Convertible (Black) | Chevrolet | 1:64 | yes | JL-JLCT007-B-03 | https://modelmatic.uk/products/2012-chevrolet-camaro-zl1-convertible-black |
+| JLCT007-B-02 | Johnny Lightning | 1966 Chevrolet El Camino (Regal Red) | Chevrolet | 1:64 | yes | JL-JLCT007-B-02 | https://modelmatic.uk/products/1966-chevrolet-el-camino-regal-red |
+| JLCT007-B-01 | Johnny Lightning | 1985 Ford Mustang SVO (White) | Ford | 1:64 | yes | JL-JLCT007-B-01 | https://modelmatic.uk/products/1985-ford-mustang-svo-white |
+| JLCT007-A-03 | Johnny Lightning | 2012 Chevrolet Camaro ZL1 Convertible (Silver) | Chevrolet | 1:64 | yes | JL-JLCT007-A-03 | https://modelmatic.uk/products/2012-chevrolet-camaro-zl1-convertible-silver |
+| JLCT007-A-02 | Johnny Lightning | 1966 Chevrolet El Camino (Aztec Bronze) | Chevrolet | 1:64 | yes | JL-JLCT007-A-02 | https://modelmatic.uk/products/1966-chevrolet-el-camino-aztec-bronze |
+| JLCT007-A-01 | Johnny Lightning | 1985 Ford Mustang SVO (Midnight Blue) | Ford | 1:64 | yes | JL-JLCT007-A-01 | https://modelmatic.uk/products/1985-ford-mustang-svo-midnight-blue |
+| JLCT006-A-03 | Johnny Lightning | 2010 Dodge Challenger (Detonater Yellow) | Dodge | 1:64 | yes | JL-JLCT006-A-03 | https://modelmatic.uk/products/2010-dodge-challenger-detonater-yellow |
+| JLCT006-A-02 | Johnny Lightning | 1957 Studebaker Golden Hawk (Lilac and Arctic White) | Other | 1:64 | yes | JL-JLCT006-A-02 | https://modelmatic.uk/products/1957-studebaker-golden-hawk-lilac-and-arctic-white |
+| JLCT006-A-01 | Johnny Lightning | 1960 Ford Country Squire, Rat Fink (Green and Orange) | Ford | 1:64 | yes | JL-JLCT006-A-01 | https://modelmatic.uk/products/1960-ford-country-squire-rak-fink-green-and-orange |
+| JLCT006-B-01 | Johnny Lightning | 1960 Ford Country Squire, Rat Fink (Green and Teal) | Ford | 1:64 | yes | JL-JLCT006-B-01 | https://modelmatic.uk/products/1960-ford-country-squire-rat-fink-green-and-teal |
+| JLCT006-B-02 | Johnny Lightning | 1957 Studebaker Golden Hawk (Azure Blue and Wedgewood Blue) | Other | 1:64 | yes | JL-JLCT006-B-02 | https://modelmatic.uk/products/1957-studebaker-golden-hawk-azure-blue-and-wedgewood-blue |
+| JLCT006-B-03 | Johnny Lightning | 2010 Dodge Challenger (Furious Fushia) | Dodge | 1:64 | yes | JL-JLCT006-B-03 | https://modelmatic.uk/products/2010-dodge-challenger-furious-fushia |
+| 64322-B-06 | Auto World | 2019 Dodge Challenger Hellcat (F8 Green Metallic w/Twin Carbon Stripes) | Dodge | 1:64 | yes | AW-64322-B-06 | https://modelmatic.uk/products/2019-dodge-challenger-hellcat-f8-green-metallic-w-twin-carbon-stripes |
+| 64322-B-05 | Auto World | 1994 Toyota Supra (Super Red) | Toyota | 1:64 | yes | AW-64322-B-05 | https://modelmatic.uk/products/1994-toyota-supra-super-red |
+| 64322-B-04 | Auto World | 2017 Jeep Wrangler Sahara Unlimited (Gloss Black w/Roof Rack & Off-Road Wheels) | Jeep | 1:64 | yes | AW-64322-B-04 | https://modelmatic.uk/products/2017-jeep-wrangler-sahara-unlimited-gloss-black-w-roof-rack-off-road-wheels |
+| 64322-B-03 | Auto World | 2019 Ford F-150 (Blue Jean Metallic w/Magnetic Lower Body Color) | Ford | 1:64 | yes | AW-64322-B-03 | https://modelmatic.uk/products/2019-ford-f-150-blue-jean-metallic-w-magnetic-lower-body-color |
+| 64322-B-02 | Auto World | 1983 Chevrolet Silverado 10 (Gloss White w/Roof & Lower Sides Carmine Red) | Chevrolet | 1:64 | yes | AW-64322-B-02 | https://modelmatic.uk/products/1983-chevrolet-silverado-10-gloss-white-w-roof-lower-sides-carmine-red |
+| 64322-B-01 | Auto World | 1966 Chevrolet Suburban (525 Saddle Poly) | Chevrolet | 1:64 | yes | AW-64322-B-01 | https://modelmatic.uk/products/1966-chevrolet-suburban-525-saddle-poly |
+| 64322-A-06 | Auto World | 2019 Dodge Challenger Hellcat (indigo Blue) | Dodge | 1:64 | yes | AW-64322-A-06 | https://modelmatic.uk/products/2019-dodge-challenger-hellcat-indigo-blue |
+| 64322-A-05 | Auto World | 1994 Toyota Supra (Gloss Black) | Toyota | 1:64 | yes | AW-64322-A-05 | https://modelmatic.uk/products/1994-toyota-supra-gloss-black |
+| 64322-A-04 | Auto World | 2017 Jeep Wrangler Sahara Unlimited (Hyper Green & Off Road Wheels) | Jeep | 1:64 | yes | AW-64322-A-04 | https://modelmatic.uk/products/2017-jeep-wrangler-sahara-unlimited-hyper-green-off-road-wheels |
+| 64322-A-03 | Auto World | 2019 Ford F-150 (Ruby Red Metallic w/Magnetic Lower Body Color) | Ford | 1:64 | yes | AW-64322-A-03 | https://modelmatic.uk/products/2019-ford-f-150-ruby-red-metallic-w-magnetic-lower-body-color |
+| 64322-A-02 | Auto World | 1983 Chevrolet Silverado 10 (Light Bronze Poly Body Color w/Almond Sides) | Chevrolet | 1:64 | yes | AW-64322-A-02 | https://modelmatic.uk/products/1983-chevrolet-silverado-10-light-bronze-poly-body-color-w-almond-sides |
+| 64322-A-01 | Auto World | 1966 Chevrolet Suburban (514 Red) | Chevrolet | 1:64 | yes | AW-64322-A-01 | https://modelmatic.uk/products/1966-chevrolet-suburban-514-red |
+| 64302-B-06 | Auto World | 1993 Toyota Supra (Super White) | Toyota | 1:64 | yes | AW-64302-B-06 | https://modelmatic.uk/products/1993-toyota-supra-super-white |
+| 64302-B-05 | Auto World | 1992 Dodge Stealth R/T Twin Turbo (Emerald Green with Black Roof) | Dodge | 1:64 | yes | AW-64302-B-05 | https://modelmatic.uk/products/1992-dodge-stealth-r-t-twin-turbo-emerald-green-with-black-roof |
+| 64302-B-04 | Auto World | 2019 Dodge Challenger R/T Scat Pack (B5 Blue) | Dodge | 1:64 | yes | AW-64302-B-04 | https://modelmatic.uk/products/2019-dodge-challenger-r-t-scat-pack-b5-blue |
+| 64302-B-03 | Auto World | 2018 Chevrolet Camaro ZL1 (Red Hot) | Chevrolet | 1:64 | yes | AW-64302-B-03 | https://modelmatic.uk/products/2018-chevrolet-camaro-zl1-red-hot |
+| 64302-B-02 | Auto World | 1981 Chevrolet Silverado 10 Fleetside (Midnight Black with Silver Poly on middle sides) | Chevrolet | 1:64 | yes | AW-64302-B-02 | https://modelmatic.uk/products/1981-chevrolet-silverado-10-fleetside-midnight-black-with-silver-poly-lower-sides |
+| 64302-B-01 | Auto World | 1965 Chevrolet Suburban (Orange with White Roof) | Chevrolet | 1:64 | yes | AW-64302-B-01 | https://modelmatic.uk/products/1965-chevrolet-suburban-orange-with-white-roof |
+| 64302-A-06 | Auto World | 1993 Toyota Supra (Alpine Silver) | Toyota | 1:64 | yes | AW-64302-A-06 | https://modelmatic.uk/products/1993-toyota-supra-alpine-silver |
+| 64302-A-05 | Auto World | 1992 Dodge Stealth R/T Twin Turbo (Gloss White with Black Roof) | Dodge | 1:64 | yes | AW-64302-A-05 | https://modelmatic.uk/products/1992-dodge-stealth-r-t-twin-turbo-gloss-white-with-black-roof |
+| 64302-A-04 | Auto World | 2019 Dodge Challenger R/T Scat Pack (Pitch Black) | Dodge | 1:64 | yes | AW-64302-A-04 | https://modelmatic.uk/products/2019-dodge-challenger-r-t-scat-pack-pitch-black |
+| 64302-A-03 | Auto World | 2018 Chevrolet Camaro ZL1 (Hyper Blue Metallic) | Chevrolet | 1:64 | yes | AW-64302-A-03 | https://modelmatic.uk/products/2018-chevrolet-camaro-zl1-hyper-blue-metallic |
+| 64302-A-02 | Auto World | 1981 Chevrolet Silverado 10 Fleetside (Carmine Red with White Roof and Lower Sides) | Chevrolet | 1:64 | yes | AW-64302-A-02 | https://modelmatic.uk/products/1981-chevrolet-silverado-10-fleetside-carmine-red-with-white-roof-and-lower-sides |
+| 64302-A-01 | Auto World | 1965 Chevrolet Suburban (Light Green with White Roof) | Chevrolet | 1:64 | yes | AW-64302-A-01 | https://modelmatic.uk/products/1965-chevrolet-suburban-light-green-with-white-roof |
+| 64312-B-06 | Auto World | 1975 Cadillac Eldorado (Jennifer Blue w/Flat White Roof Back Section) | Cadillac | 1:64 | yes | AW-64312-B-06 | https://modelmatic.uk/products/1975-cadillac-eldorado-jennifer-blue-w-flat-white-roof-back-section |
+| 64312-B-05 | Auto World | 1982 Chevrolet Silverado 10 (Midnight Black) | Chevrolet | 1:64 | yes | AW-64312-B-05 | https://modelmatic.uk/products/1982-chevrolet-silverado-10-midnight-black |
+| 64312-B-04 | Auto World | 1963 Chevy II Nova 400 Station Wagon (Azure Aqua Poly) | Chevrolet | 1:64 | yes | AW-64312-B-04 | https://modelmatic.uk/products/1963-chevy-ii-nova-400-station-wagon-azure-aqua-poly |
+| 64312-B-03 | Auto World | 2018 Dodge Challenger Demon (Yellow Jacket w/Flat Black Hood, Roof & Trunk Lid) | Dodge | 1:64 | yes | AW-64312-B-03 | https://modelmatic.uk/products/2018-dodge-challenger-demon-yellow-jacket-w-flat-black-hood-roof-trunk-lid |
+| 64312-B-02 | Auto World | 2019 Chevrolet Camaro ZL1 1LE (Satin Steel Metallic) | Chevrolet | 1:64 | yes | AW-64312-B-02 | https://modelmatic.uk/products/2019-chevrolet-camaro-zl1-1le-satin-steel-metallic |
+| 64312-B-01 | Auto World | 2020 Chevrolet Corvette (Arctic White) | Chevrolet | 1:64 | yes | AW-64312-B-01 | https://modelmatic.uk/products/2020-chevrolet-corvette-arctic-white |
+| 64312-A-06 | Auto World | 1975 Cadillac Eldorado (Mandarin Orange Metallic w/Flat White Roof Back Section) | Cadillac | 1:64 | yes | AW-64312-A-06 | https://modelmatic.uk/products/1975-cadillac-eldorado-mandarin-orange-metallic-w-flat-white-roof-back-section |
+| 64312-A-05 | Auto World | 1982 Chevrolet Silverado 10 (Midnight Blue Body w/Silver Sides) | Chevrolet | 1:64 | yes | AW-64312-A-05 | https://modelmatic.uk/products/1982-chevrolet-silverado-10-midnight-blue-body-w-silver-sides |
+| 64312-A-04 | Auto World | 1963 Chevy II Nova 400 Station Wagon (Saddle Tan Poly w/Ermine White Roof) | Chevrolet | 1:64 | yes | AW-64312-A-04 | https://modelmatic.uk/products/1963-chevy-ii-nova-400-station-wagon-saddle-tan-poly-w-ermine-white-roof |
+| 64312-A-03 | Auto World | 2018 Dodge Challenger Demon (Destroyer Grey w/Flat Black Hood) | Dodge | 1:64 | yes | AW-64312-A-03 | https://modelmatic.uk/products/2018-dodge-challenger-demon-destroyer-grey-w-flat-black-hood |
+| 64312-A-02 | Auto World | 2019 Chevrolet Camaro ZL1 1LE (Crush Orange) | Chevrolet | 1:64 | yes | AW-64312-A-02 | https://modelmatic.uk/products/2019-chevrolet-camaro-zl1-1le-crush-orange |
+| 64312-A-01 | Auto World | 2020 Chevrolet Corvette (Gloss Black) | Chevrolet | 1:64 | yes | AW-64312-A-01 | https://modelmatic.uk/products/2020-chevrolet-corvette-gloss-black |
+| JLCG024B-06 | Johnny Lightning | 1979 Chevrolet Malibu (Gloss Red) | Chevrolet | 1:64 | yes | JL-JLCG024B-06 | https://modelmatic.uk/products/1979-chevrolet-malibu-gloss-red |
+| JLCG024B-05 | Johnny Lightning | 1980 Chevrolet Monza (Light Yellow, Gold Stripes) | Chevrolet | 1:64 | yes | JL-JLCG024B-05 | https://modelmatic.uk/products/1980-chevrolet-monza-light-yellow-gold-stripes |
+| JLCG024B-04 | Johnny Lightning | 1997 Dodge Viper GTS (Viper GTS Blue) | Dodge | 1:64 | yes | JL-JLCG024B-04 | https://modelmatic.uk/products/1997-dodge-viper-gts-viper-gts-blue |
+| JLCG024B-03 | Johnny Lightning | 1972 Ford Mustang Convertible (Grabber Blue, Silver Stripes) | Ford | 1:64 | yes | JL-JLCG024B-03 | https://modelmatic.uk/products/1972-ford-mustang-convertible-grabber-blue-silver-stripes |
+| JLCG024B-02 | Johnny Lightning | 2006 Hummer H1 Alpha ( Gloss White) | Hummer | 1:64 | yes | JL-JLCG024B-02 | https://modelmatic.uk/products/2006-hummer-h1-alpha-gloss-white |
+| JLCG024B-01 | Johnny Lightning | 1983 Lagonda (Gunmetal Metallic) | Other | 1:64 | yes | JL-JLCG024B-01 | https://modelmatic.uk/products/1983-lagonda-gunmetal-metallic |
+| JLCG024A-06 | Johnny Lightning | 1979 Chevrolet Malibu (Dark Brown Poly) | Chevrolet | 1:64 | yes | JL-JLCG024A-06 | https://modelmatic.uk/products/1979-chevrolet-malibu-dark-brown-poly |
+| JLCG024A-05 | Johnny Lightning | 1980 Chevrolet Monza (Dark Claret Poly, Gold Stripes) | Chevrolet | 1:64 | yes | JL-JLCG024A-05 | https://modelmatic.uk/products/1980-chevrolet-monza-dark-claret-poly-gold-stripes |
+| JLCG024A-04 | Johnny Lightning | 1997 Dodge Viper GTS Gold Package (Viper Red) | Dodge | 1:64 | yes | JL-JLCG024A-04 | https://modelmatic.uk/products/1997-dodge-viper-gts-gold-package-viper-red |
+| JLCG024A-03 | Johnny Lightning | 1972 Ford Mustang Convertible (Medium Bright Yellow, Black Stripes) | Ford | 1:64 | yes | JL-JLCG024A-03 | https://modelmatic.uk/products/1972-ford-mustang-convertible-medium-bright-yellow-black-stripes |
+| JLCG024A-02 | Johnny Lightning | 2006 Hummer H1 Alpha (Charcoal Metallic) | Hummer | 1:64 | yes | JL-JLCG024A-02 | https://modelmatic.uk/products/2006-hummer-h1-alpha-charcoal-metallic |
+| JLCG024A-01 | Johnny Lightning | 1983 Lagonda (Light Blue Metallic) | Other | 1:64 | yes | JL-JLCG024A-01 | https://modelmatic.uk/products/1983-lagonda-light-blue-metallic |
+| JLMC025B-06 | Johnny Lightning | 1965 Chevrolet Impala SS (Tahitian Turquoise Poly) | Chevrolet | 1:64 | yes | JL-JLMC025B-06 | https://modelmatic.uk/products/1965-chevrolet-impala-ss-tahitian-turquoise-poly |
+| JLMC025B-05 | Johnny Lightning | 1964 Ford Thunderbolt (Wimbledon White w/TASCA Ford Race Graphics) | Ford | 1:64 | yes | JL-JLMC025B-05 | https://modelmatic.uk/products/1964-ford-thunderbolt-wimbledon-white-w-tasca-ford-race-graphics |
+| JLMC025B-04 | Johnny Lightning | 1967 Chevrolet Chevelle SS (Deepwater Blue Poly) | Chevrolet | 1:64 | yes | JL-JLMC025B-04 | https://modelmatic.uk/products/1967-chevrolet-chevelle-ss-deepwater-blue-poly |
+| JLMC025B-03 | Johnny Lightning | 1969 1/2 Dodge Coronet A12 Super Bee (Butterscotch) | Dodge | 1:64 | yes | JL-JLMC025B-03 | https://modelmatic.uk/products/1969-1-2-dodge-coronet-a12-super-bee-butterscotch |
+| JLMC025B-02 | Johnny Lightning | 1970 Buick GS (Burgundy Mist Poly) | Buick | 1:64 | yes | JL-JLMC025B-02 | https://modelmatic.uk/products/1970-buick-gs-burgundy-mist-poly |
+| JLMC025B-01 | Johnny Lightning | 1971 Dodge Charger Super Bee (FC7 Plum Crazy Metallic) | Dodge | 1:64 | yes | JL-JLMC025B-01 | https://modelmatic.uk/products/1971-dodge-charger-super-bee-fc7-plum-crazy-metallic |
+| JLMC025A-06 | Johnny Lightning | 1965 Chevrolet Impala SS (Glacier Grey Poly) | Chevrolet | 1:64 | yes | JL-JLMC025A-06 | https://modelmatic.uk/products/1965-chevrolet-impala-ss-glacier-grey-poly |
+| JLMC025A-05 | Johnny Lightning | 1964 Ford Thunderbolt Bill Lawton, Tasca (Vintage Burgundy) | Ford | 1:64 | yes | JL-JLMC025A-05 | https://modelmatic.uk/products/1964-ford-thunderbolt-bill-lawton-tasca-vintage-burgundy |
+| JLMC025A-04 | Johnny Lightning | 1967 Chevrolet Chevelle SS (Emerald Turquoise) | Chevrolet | 1:64 | yes | JL-JLMC025A-04 | https://modelmatic.uk/products/1967-chevrolet-chevelle-ss-emerald-turquoise |
+| JLMC025A-03 | Johnny Lightning | 1969 1/2 Dodge Coronet A12 Super Bee (F6 Green Poly) | Dodge | 1:64 | yes | JL-JLMC025A-03 | https://modelmatic.uk/products/1969-1-2-dodge-coronet-a12-super-bee-f6-green-poly |
+| JLMC025A-02 | Johnny Lightning | 1970 Buick GS (Desert Gold Poly) | Buick | 1:64 | yes | JL-JLMC025A-02 | https://modelmatic.uk/products/1970-buick-gs-desert-gold-poly |
+| JLMC025A-01 | Johnny Lightning | 1971 Dodge Charger Super Bee (B5 Blue Metallic) | Dodge | 1:64 | yes | JL-JLMC025A-01 | https://modelmatic.uk/products/1971-dodge-charger-super-bee-b5-blue-metallic-black-stripes |
+| JLPC003-06 | Johnny Lightning | Johnny Lightning Special & Poker Chip, Trivial Pursuit | Other | 1:64 | yes | JL-JLPC003-06 | https://modelmatic.uk/products/copy-of-barris-koach-george-barris-poker-chip-trivial-pursuit |
+| JLPC003-05 | Johnny Lightning | Barris Koach (George Barris) & Poker Chip, Trivial Pursuit | Other | 1:64 | yes | JL-JLPC003-05 | https://modelmatic.uk/products/barris-koach-george-barris-poker-chip-trivial-pursuit |
+| JLPC003-04 | Johnny Lightning | 2010 Dodge Challenger & Poker Chip, Modern Clue | Dodge | 1:64 | yes | JL-JLPC003-04 | https://modelmatic.uk/products/2010-dodge-challenger-poker-chip-modern-clue |
+| JLPC003-03 | Johnny Lightning | 1978 Mustang Cobra & Poker Chip, Vintage Clue | Ford | 1:64 | yes | JL-JLPC003-03 | https://modelmatic.uk/products/1978-mustang-cobra-poker-chip-vintage-clue |
+| JLPC003-02 | Johnny Lightning | 1965 Volkswagen Transporter & Token, Monopoly | Volkswagen | 1:64 | yes | JL-JLPC003-02 | https://modelmatic.uk/products/1965-volkswagen-transporter-token-monopoly |
+| JLPC003-01 | Johnny Lightning | 1933 Willys Delivery Sedan & Token, Monopoly | Other | 1:64 | yes | JL-JLPC003-01 | https://modelmatic.uk/products/1933-willys-delivery-sedan-token-monopoly |
+| 64282-B-06 | Auto World | 1975 Cadillac Eldorado (Cerise Firemist Poly w/(Partial) Maroon Vinyl Top) | Cadillac | 1:64 | yes | AW-64282-B-06 | https://modelmatic.uk/products/1975-cadillac-eldorado-cerise-firemist-poly-w-partial-maroon-vinyl-top |
+| 64282-B-05 | Auto World | 1991 Dodge Stealth R/T Twin Turbo (Mystic Blue Metallic) | Dodge | 1:64 | yes | AW-64282-B-05 | https://modelmatic.uk/products/1991-dodge-stealth-r-t-twin-turbo-mystic-blue-metallic |
+| 64282-B-04 | Auto World | 2018 Jeep Wrangler JK Unlimited Sport (Gobi Beige w/White Roof & White Side Stripes) | Jeep | 1:64 | yes | AW-64282-B-04 | https://modelmatic.uk/products/2018-jeep-wrangler-jk-unlimited-sport-gobi-beige-w-white-roof-white-side-stripes |
+| 64282-B-03 | Auto World | 1980 Chevrolet Custom Deluxe 10 Step Side Truck (Bright Green & Front Push Bar) | Chevrolet | 1:64 | yes | AW-64282-B-03 | https://modelmatic.uk/products/1980-chevrolet-custom-deluxe-10-step-side-truck-bright-green-front-push-bar |
+| 64282-B-02 | Auto World | 2019 Ford F-150 XLT Sport (Gloss Black w/Black Hood & Side Stripes) | Ford | 1:64 | yes | AW-64282-B-02 | https://modelmatic.uk/products/2019-ford-f-150-xlt-sport-gloss-black-w-black-hood-side-stripes |
+| 64282-B-01 | Auto World | 2019 Chevrolet Silverado LTZ Z71 (Red Hot) | Chevrolet | 1:64 | yes | AW-64282-B-01 | https://modelmatic.uk/products/2019-chevrolet-silverado-ltz-z71-red-hot |
+| 64282-A-06 | Auto World | 1975 Cadillac Eldorado (Lido Green Poly w/Green (Partial) Vinyl Roof) | Cadillac | 1:64 | yes | AW-64282-A-06 | https://modelmatic.uk/products/1975-cadillac-eldorado-lido-green-poly-w-green-partial-vinyl-roof |
+| 64282-A-05 | Auto World | 1991 Dodge Stealth R/T Twin Turbo (Red) | Dodge | 1:64 | yes | AW-64282-A-05 | https://modelmatic.uk/products/1991-dodge-stealth-r-t-twin-turbo-red |
+| 64282-A-04 | Auto World | 2018 Jeep Wrangler JK Unlimited Sport (Chief Blue w/White Roof & White Side Stripes) | Jeep | 1:64 | yes | AW-64282-A-04 | https://modelmatic.uk/products/2018-jeep-wrangler-jk-unlimited-sport-chief-blue-w-white-roof-white-side-stripes |
+| 64282-A-03 | Auto World | 1980 Chevrolet Custom Deluxe 10 Step Side Truck (Gloss Black & Front Push Bar) | Chevrolet | 1:64 | yes | AW-64282-A-03 | https://modelmatic.uk/products/1980-chevrolet-custom-deluxe-10-step-side-truck-gloss-black-front-push-bar |
+| 64282-A-02 | Auto World | 2019 Ford F-150 XLT Sport (Iconic Silver Metallic w/Black Hood & Side Stripes) | Ford | 1:64 | yes | AW-64282-A-02 | https://modelmatic.uk/products/2019-ford-f-150-xlt-sport-iconic-silver-metallic-w-black-hood-side-stripes |
+| 64282-A-01 | Auto World | 2019 Chevrolet Silverado LTZ Z71 (Satin Steel Metallic) | Chevrolet | 1:64 | yes | AW-64282-A-01 | https://modelmatic.uk/products/2019-chevrolet-silverado-ltz-z71-satin-steel-metallic |
+| JLCG023A-06 | Johnny Lightning | 1956 Ford Thunderbird (Diamond Blue) | Ford | 1:64 | yes | JL-JLCG023A-06 | https://modelmatic.uk/products/1956-ford-thunderbird-diamond-blue |
+| JLCG023A-05 | Johnny Lightning | 2010 Dodge Challenger R/T (TorRed) | Dodge | 1:64 | yes | JL-JLCG023A-05 | https://modelmatic.uk/products/2010-dodge-challenger-r-t-torred |
+| JLCG023A-04 | Johnny Lightning | 1961 Chevrolet Impala SS 409 (Gloss Black) | Chevrolet | 1:64 | yes | JL-JLCG023A-04 | https://modelmatic.uk/products/1961-chevrolet-impala-ss-409-gloss-black |
+| JLCG023A-03 | Johnny Lightning | 1962 Chevrolet Corvette (Sateen Silver Metallic) | Chevrolet | 1:64 | yes | JL-JLCG023A-03 | https://modelmatic.uk/products/1962-chevrolet-corvette-sateen-silver-metallic |
+| JLCG023A-02 | Johnny Lightning | 1965 Sunbeam Tiger (Metallic Dark Green w/White Stripes) | Other | 1:64 | yes | JL-JLCG023A-02 | https://modelmatic.uk/products/1965-sunbeam-tiger-metallic-dark-green-w-white-stripes |
+| JLCG023A-01 | Johnny Lightning | 1960 Ford Country Squire Wagon (Sultana Turquoise Metallic) | Ford | 1:64 | yes | JL-JLCG023A-01 | https://modelmatic.uk/products/1960-ford-country-squire-wagon-sultana-turquoise-metallic |
+| JLCG023B-06 | Johnny Lightning | 1956 Ford Thunderbird (Gloss Black) | Ford | 1:64 | yes | JL-JLCG023B-06 | https://modelmatic.uk/products/1956-ford-thunderbird-gloss-black |
+| JLCG023B-05 | Johnny Lightning | 2010 Dodge Challenger R/T (Plum Crazy) | Dodge | 1:64 | yes | JL-JLCG023B-05 | https://modelmatic.uk/products/2010-dodge-challenger-r-t-plum-crazy |
+| JLCG023B-04 | Johnny Lightning | 1961 Chevrolet Impala SS 409 (Roman Red) | Chevrolet | 1:64 | yes | JL-JLCG023B-04 | https://modelmatic.uk/products/1961-chevrolet-impala-ss-409-roman-red |
+| JLCG023B-03 | Johnny Lightning | 1962 Chevrolet Corvette (Metallic Teal) | Chevrolet | 1:64 | yes | JL-JLCG023B-03 | https://modelmatic.uk/products/1962-chevrolet-corvette-metallic-teal |
+| JLCG023B-02 | Johnny Lightning | 1965 Sunbeam Tiger (Gloss Yellow & Silver Stripes) | Other | 1:64 | yes | JL-JLCG023B-02 | https://modelmatic.uk/products/1965-sunbeam-tiger-gloss-yellow-silver-stripes |
+| JLCG023B-01 | Johnny Lightning | 1960 Ford Country Squire Wagon (Aquamarine w/Wood Paneling) | Ford | 1:64 | yes | JL-JLCG023B-01 | https://modelmatic.uk/products/1960-ford-country-squire-wagon-aquamarine-w-wood-paneling |
+| JLCT005-B-03 | Johnny Lightning | 1968 Shelby GT-350 (Acapulco Blue Poly) | Shelby | 1:64 | yes | JL-JLCT005-B-03 | https://modelmatic.uk/products/1968-shelby-gt-350-acapulco-blue-poly |
+| JLCT005-B-02 | Johnny Lightning | 1970 Plymouth AAR Cuda (Moulin Rogue) | Plymouth | 1:64 | yes | JL-JLCT005-B-02 | https://modelmatic.uk/products/1970-plymouth-aar-cuda-moulin-rogue |
+| JLCT005-B-01 | Johnny Lightning | 1975 VW Super Beetle Convertible (Ivory) | Volkswagen | 1:64 | yes | JL-JLCT005-B-01 | https://modelmatic.uk/products/1975-vw-super-beetle-convertible-ivory |
+| JLCT005-A-03 | Johnny Lightning | 1968 Shelby GT-350 (Raven Black) | Shelby | 1:64 | yes | JL-JLCT005-A-03 | https://modelmatic.uk/products/1968-shelby-gt-350-raven-black |
+| JLCT005-A-02 | Johnny Lightning | 1970 Plymouth AAR Cuda (Vitamin C) | Plymouth | 1:64 | yes | JL-JLCT005-A-02 | https://modelmatic.uk/products/1970-plymouth-aar-cuda-vitamin-c |
+| JLCT005-A-01 | Johnny Lightning | 1975 VW Super Beetle Convertible (Miami Blue) | Volkswagen | 1:64 | yes | JL-JLCT005-A-01 | https://modelmatic.uk/products/1975-vw-super-beetle-convertible-miami-blue |
+| JLMC024A-06 | Johnny Lightning | 1970 Ford Mustang Boss 302 (Grabber Blue w/BOSS 302 Black Side Stripes & Hood Stripes) | Ford | 1:64 | yes | JL-JLMC024A-06 | https://modelmatic.uk/products/1970-ford-mustang-boss-302-grabber-blue-w-boss-302-black-side-stripes-hood-stripes |
+| JLMC024A-05 | Johnny Lightning | 1970 AMC Rebel Machine (Gloss Black with Flat Black Roof & Hood Stripes) | AMC | 1:64 | yes | JL-JLMC024A-05 | https://modelmatic.uk/products/1970-amc-rebel-machine-gloss-black-with-flat-black-roof-hood-stripes |
+| JLMC024A-04 | Johnny Lightning | 1972 Pontiac GTO (Monarch Yellow with Flat White Roof. Black Side Stripes) | Pontiac | 1:64 | yes | JL-JLMC024A-04 | https://modelmatic.uk/products/1972-pontiac-gto-monarch-yellow-with-flat-white-roof-black-side-stripes |
+| JLMC024A-03 | Johnny Lightning | 1973 Pontiac Trans Am (Brewster Green with Green Bird Graphics on Hood) | Pontiac | 1:64 | yes | JL-JLMC024A-03 | https://modelmatic.uk/products/1973-pontiac-trans-am-brewster-green-with-green-bird-graphics-on-hood |
+| JLMC024A-02 | Johnny Lightning | 1969 Chevrolet Corvette ZL1 (Monaco Orange) | Chevrolet | 1:64 | yes | JL-JLMC024A-02 | https://modelmatic.uk/products/1969-chevrolet-corvette-zl1-monaco-orange |
+| JLMC024A-01 | Johnny Lightning | 1969 Dodge Dart GTS (B3 Light Blue Iridescent with White GT Sport Rear Stripe) | Dodge | 1:64 | yes | JL-JLMC024A-01 | https://modelmatic.uk/products/1969-dodge-dart-gts-b3-light-blue-iridescent-with-white-gt-sport-rear-stripe |
+| JLMC024B-06 | Johnny Lightning | 1970 Ford Mustang Boss 302 (Candy Apple Red w/BOSS 302 Black Side Stripes & Hood Stripes) | Ford | 1:64 | yes | JL-JLMC024B-06 | https://modelmatic.uk/products/1970-ford-mustang-boss-302-candy-apple-red-w-boss-302-black-side-stripes-hood-stripes |
+| JLMC024B-05 | Johnny Lightning | 1970 AMC Rebel Machine (loss White w/Blue Lower/Red, White and Blue Stripes on Rear/Blue Stripes on Hood, REBEL MACHINE Graphics on Side) | AMC | 1:64 | yes | JL-JLMC024B-05 | https://modelmatic.uk/products/1970-amc-rebel-machine-loss-white-w-blue-lower-red-white-and-blue-stripes-on-rear-blue-stripes-on-hood-rebel-machine-graphics-on-side |
+| JLMC024B-04 | Johnny Lightning | 1972 Pontiac GTO (Cardinal Red with Flat White Roof and White Side Stripes) | Pontiac | 1:64 | yes | JL-JLMC024B-04 | https://modelmatic.uk/products/1972-pontiac-gto-cardinal-red-with-flat-white-roof-and-white-side-stripes |
+| JLMC024B-03 | Johnny Lightning | 1973 Pontiac Trans Am (Cameo White with Blue & Black Bird Graphics on Hood) | Pontiac | 1:64 | yes | JL-JLMC024B-03 | https://modelmatic.uk/products/1973-pontiac-trans-am-cameo-white-with-blue-black-bird-graphics-on-hood |
+| JLMC024B-02 | Johnny Lightning | 1969 Chevrolet Corvette ZL1 (Riverside Gold Poly) | Chevrolet | 1:64 | yes | JL-JLMC024B-02 | https://modelmatic.uk/products/1969-chevrolet-corvette-zl1-riverside-gold-poly |
+| JLMC024B-01 | Johnny Lightning | 1969 Dodge Dart GTS (T5 Copper Iridescent with White GT Sport Rear Stripe) | Dodge | 1:64 | yes | JL-JLMC024B-01 | https://modelmatic.uk/products/1969-dodge-dart-gts-t5-copper-iridescent-with-white-gt-sport-rear-stripe |
+| JLSF017-B-06 | Johnny Lightning | 1997 Acura Integra, Pearl red | Acura | 1:64 | yes | JL-JLSF017-B-06 | https://modelmatic.uk/products/1997-acura-integra-pearl-red |
+| JLSF017-B-05 | Johnny Lightning | 1974 Dodge Monaco, Flat orange with red roof | Dodge | 1:64 | yes | JL-JLSF017-B-05 | https://modelmatic.uk/products/1974-dodge-monaco-flat-orange-with-red-roof |
+| JLSF017-B-04 | Johnny Lightning | 1955 Lincoln Futura, Very dark silver with gloss black trim | Lincoln | 1:64 | yes | JL-JLSF017-B-04 | https://modelmatic.uk/products/1955-lincoln-futura-very-dark-silver-with-gloss-black-trim |
+| JLSF017-B-03 | Johnny Lightning | Cheetah, Metallic light blue | Other | 1:64 | yes | JL-JLSF017-B-03 | https://modelmatic.uk/products/cheetah-metallic-light-blue |
+| JLSF017-B-02 | Johnny Lightning | 1929 Ford Crew Cab Truck, Gloss black with silver flames | Ford | 1:64 | yes | JL-JLSF017-B-02 | https://modelmatic.uk/products/1929-ford-crew-cab-truck-gloss-black-with-silver-flames |
+| JLSF017-B-01 | Johnny Lightning | 1965 Buick Riviera, Metallic lime green with green and yellow flames | Buick | 1:64 | yes | JL-JLSF017-B-01 | https://modelmatic.uk/products/1965-buick-riviera-metallic-lime-green-with-green-and-yellow-flames |
+| JLSF017-A-06 | Johnny Lightning | 1997 Acura Integra, Fluorescent yellow | Acura | 1:64 | yes | JL-JLSF017-A-06 | https://modelmatic.uk/products/1997-acura-integra-fluorescent-yellow |
+| JLSF017-A-05 | Johnny Lightning | 1974 Dodge Monaco, Gloss red with black roof | Dodge | 1:64 | yes | JL-JLSF017-A-05 | https://modelmatic.uk/products/1974-dodge-monaco-gloss-red-with-black-roof |
+| JLSF017-A-04 | Johnny Lightning | 1955 Lincoln Futura, Gloss black with silver trim | Lincoln | 1:64 | yes | JL-JLSF017-A-04 | https://modelmatic.uk/products/1955-lincoln-futura-gloss-black-with-silver-trim |
+| JLSF017-A-03 | Johnny Lightning | Cheetah, Metallic yellow orange | Other | 1:64 | yes | JL-JLSF017-A-03 | https://modelmatic.uk/products/cheetah-metallic-yellow-orange |
+| JLSF017-A-02 | Johnny Lightning | 1929 Ford Crew Cab Truck, Gloss black with red flames | Ford | 1:64 | yes | JL-JLSF017-A-02 | https://modelmatic.uk/products/1929-ford-crew-cab-truck-gloss-black-with-red-flames |
+| JLSF017-A-01 | Johnny Lightning | 1965 Buick Riviera, Gloss black with yellow flames | Buick | 1:64 | yes | JL-JLSF017-A-01 | https://modelmatic.uk/products/1965-buick-riviera-gloss-black-with-yellow-flames |
+| JLSF018-B-06 | Johnny Lightning | 1999 Mazda Miata, Custom candy apple red | Mazda | 1:64 | yes | JL-JLSF018-B-06 | https://modelmatic.uk/products/1999-mazda-miata-light-blue-white-stripes-1 |
+| JLSF018-B-05 | Johnny Lightning | 1964 Oldsmobile Vista Cruiser, Surfing the sunrise yellow with wood paneling | Oldsmobile | 1:64 | yes | JL-JLSF018-B-05 | https://modelmatic.uk/products/1964-oldsmobile-vista-cruiser-surfing-the-sunrise-yellow-with-wood-paneling |
+| JLSF018-B-04 | Johnny Lightning | 1967 Ford Fairlane, Flat battlecan bright blue | Ford | 1:64 | yes | JL-JLSF018-B-04 | https://modelmatic.uk/products/1967-ford-fairlane-flat-battlecan-bright-blue |
+| JLSF018-B-03 | Johnny Lightning | 1985 Chevrolet Monte Carlo, Intense orange metallic | Chevrolet | 1:64 | yes | JL-JLSF018-B-03 | https://modelmatic.uk/products/1985-chevrolet-monte-carlo-intense-orange-metallic |
+| JLSF018-B-02 | Johnny Lightning | 1966 Chrysler Imperial Custom, Gloss black with green flames | Chrysler | 1:64 | yes | JL-JLSF018-B-02 | https://modelmatic.uk/products/1966-chrysler-imperial-custom-gloss-black-with-green-flames |
+| JLSF018-B-01 | Johnny Lightning | 1969 Chevrolet Impala Convertible, Formal gloss black | Chevrolet | 1:64 | yes | JL-JLSF018-B-01 | https://modelmatic.uk/products/1969-chevrolet-impala-convertible-formal-gloss-black |
+| JLSF018-A-06 | Johnny Lightning | 1999 Mazda Miata, Light blue, white stripes | Mazda | 1:64 | yes | JL-JLSF018-A-06 | https://modelmatic.uk/products/1999-mazda-miata-light-blue-white-stripes |
+| JLSF018-A-05 | Johnny Lightning | 1964 Oldsmobile Vista Cruiser, White, seafoam green with wood paneling | Oldsmobile | 1:64 | yes | JL-JLSF018-A-05 | https://modelmatic.uk/products/1964-oldsmobile-vista-cruiser-white-seafoam-green-with-wood-paneling |
+| JLSF018-A-04 | Johnny Lightning | 1967 Ford Fairlane, Gloss red | Ford | 1:64 | yes | JL-JLSF018-A-04 | https://modelmatic.uk/products/1967-ford-fairlane-gloss-red |
+| JLSF018-A-03 | Johnny Lightning | 1985 Chevrolet Monte Carlo, Metallic deep violet | Chevrolet | 1:64 | yes | JL-JLSF018-A-03 | https://modelmatic.uk/products/1985-chevrolet-monte-carlo-metallic-deep-violet |
+| JLSF018-A-02 | Johnny Lightning | 1966 Chrysler Imperial Custom, Gloss black, orange flames | Chrysler | 1:64 | yes | JL-JLSF018-A-02 | https://modelmatic.uk/products/1966-chrysler-imperial-custom-gloss-black-orange-flames |
+| JLSF018-A-01 | Johnny Lightning | 1969 Chevrolet Impala Convertible, Metallic lime green | Chevrolet | 1:64 | yes | JL-JLSF018-A-01 | https://modelmatic.uk/products/1969-chevrolet-impala-convertible-metallic-lime-green |
+| 64272-B-06 | Auto World | 1971 Ford Mustang Boss 351 (Dark Green Poly) | Ford | 1:64 | yes | AW-64272-B-06 | https://modelmatic.uk/products/1971-ford-mustang-boss-351-dark-green-poly |
+| 64272-B-05 | Auto World | 1967 Chevy Chevelle SS (Capri Cream) | Chevrolet | 1:64 | yes | AW-64272-B-05 | https://modelmatic.uk/products/1967-chevy-chevelle-ss-capri-cream |
+| 64272-B-04 | Auto World | 1970 Dodge Challenger R/T (White) | Dodge | 1:64 | yes | AW-64272-B-04 | https://modelmatic.uk/products/1970-dodge-challenger-r-t-white |
+| 64272-B-03 | Auto World | 2019 Dodge Challendger Hellcat Redeye (Triple Nickel Silver) | Dodge | 1:64 | yes | AW-64272-B-03 | https://modelmatic.uk/products/2019-dodge-challendger-hellcat-redeye-triple-nickel-silver |
+| 64272-B-02 | Auto World | 1979 Chevy C10 Scottsdale sport (Red & Black) | Chevrolet | 1:64 | yes | AW-64272-B-02 | https://modelmatic.uk/products/1979-chevy-c10-scottsdale-sport-red-black |
+| 64272-B-01 | Auto World | 1967 Cadillac Eldorado (Venetian Blue) | Cadillac | 1:64 | yes | AW-64272-B-01 | https://modelmatic.uk/products/1967-cadillac-eldorado-venetian-blue |
+| 64272-A-06 | Auto World | 1971 Ford Mustang Boss 351 (Medium Yellow Gold) | Ford | 1:64 | yes | AW-64272-A-06 | https://modelmatic.uk/products/1971-ford-mustang-boss-351-medium-yellow-gold |
+| 64272-A-05 | Auto World | 1967 Chevy Chevelle SS (Bolero Red) | Chevrolet | 1:64 | yes | AW-64272-A-05 | https://modelmatic.uk/products/1967-chevy-chevelle-ss-bolero-red |
+| 64272-A-04 | Auto World | 1970 Dodge Challenger R/T (Dark Green Poly) | Dodge | 1:64 | yes | AW-64272-A-04 | https://modelmatic.uk/products/1970-dodge-challenger-r-t-dark-green-poly |
+| 64272-A-03 | Auto World | 2019 Dodge Challenger Hellcat Redeye (Plum Crazy) | Dodge | 1:64 | yes | AW-64272-A-03 | https://modelmatic.uk/products/2019-dodge-challenger-hellcat-redeye-plum-crazy |
+| 64272-A-02 | Auto World | 1979 Chevy C10 Scottsdale Fleetside (Light Blue) | Chevrolet | 1:64 | yes | AW-64272-A-02 | https://modelmatic.uk/products/1979-chevy-c10-scottsdale-fleetside-light-blue |
+| 64272-A-01 | Auto World | 1967 Cadillac Eldorado (Grecian White) | Cadillac | 1:64 | yes | AW-64272-A-01 | https://modelmatic.uk/products/1967-cadillac-eldorado-grecian-white |
+| JLPC002-06 | Johnny Lightning | Lotus Esprit, The Spy Who Loved Me (James Bond) | Lotus | 1:64 | yes | JL-JLPC002-06 | https://modelmatic.uk/products/lotus-esprit-the-spy-who-loved-me-james-bond |
+| JLPC002-05 | Johnny Lightning | 1971 Ford Mustang Mach 1, Diamonds Are Forever (James Bond) | Ford | 1:64 | yes | JL-JLPC002-05 | https://modelmatic.uk/products/1971-ford-mustang-mach-1-diamonds-are-foreverjames-bond |
+| JLPC002-04 | Johnny Lightning | 1967 Toyota 2000 GT, You Only Live Twice (James Bond) | Toyota | 1:64 | yes | JL-JLPC002-04 | https://modelmatic.uk/products/1967-toyota-2000-gt-you-only-live-twice-james-bond |
+| JLPC002-03 | Johnny Lightning | 1957 Lincoln Premiere & Token, Monopoly | Lincoln | 1:64 | yes | JL-JLPC002-03 | https://modelmatic.uk/products/1957-lincoln-premiere-token-monopoly |
+| JLPC002-02 | Johnny Lightning | 1985 Chevrolet Camaro & Token, Monopoly | Chevrolet | 1:64 | yes | JL-JLPC002-02 | https://modelmatic.uk/products/1985-chevrolet-camaro-token-monopoly |
+| JLPC002-01 | Johnny Lightning | 1977 Dodge Van & Token, Monopoly | Dodge | 1:64 | yes | JL-JLPC002-01 | https://modelmatic.uk/products/1977-dodge-van-token-monopoly |
+| JLPC001-06 | Johnny Lightning | 1987 Aston Martin V8 Vantage, No Time to Die (James Bond) | Aston Martin | 1:64 | yes | JL-JLPC001-06 | https://modelmatic.uk/products/1987-aston-martin-v8-vantage-no-time-to-die-james-bond |
+| JLPC001-05 | Johnny Lightning | 2002 Aston Martin Vanquish, Die Another Day (James Bond) | Aston Martin | 1:64 | yes | JL-JLPC001-05 | https://modelmatic.uk/products/2002-aston-martin-vanquish-die-another-day-james-bond |
+| JLPC001-04 | Johnny Lightning | 1958 Plymouth Fury, Christine (Daytime Version) | Plymouth | 1:64 | yes | JL-JLPC001-04 | https://modelmatic.uk/products/1958-plymouth-fury-christine-daytime-version |
+| JLPC001-03 | Johnny Lightning | 2004 Hummer H1, Monopoly | Hummer | 1:64 | yes | JL-JLPC001-03 | https://modelmatic.uk/products/2004-hummer-h1-monopoly |
+| JLPC001-02 | Johnny Lightning | 1933 Ford Panel Delivery & Token, Monopoly | Ford | 1:64 | yes | JL-JLPC001-02 | https://modelmatic.uk/products/1933-ford-panel-delivery-token-monopoly |
+| JLPC001-01 | Johnny Lightning | Chevrolet School Bus & Token, Monopoly | Chevrolet | 1:64 | yes | JL-JLPC001-01 | https://modelmatic.uk/products/chevrolet-school-bus-token-monopoly |
+| JLCT004-B-03 | Johnny Lightning | 1995 Chevrolet Corvette ZR-1 (Bright Aqua Poly) | Chevrolet | 1:64 | yes | JL-JLCT004-B-03 | https://modelmatic.uk/products/1995-chevrolet-corvette-zr-1-bright-aqua-poly |
+| JLCT004-B-02 | Johnny Lightning | 1963 Cheetah (Dark Silver Metallic) | Other | 1:64 | yes | JL-JLCT004-B-02 | https://modelmatic.uk/products/1963-cheetah-dark-silver-metallic |
+| JLCT004-B-01 | Johnny Lightning | 1967 Pontiac Firebird (Burgundy Poly) | Pontiac | 1:64 | yes | JL-JLCT004-B-01 | https://modelmatic.uk/products/1967-pontiac-firebird-burgundy-poly |
+| JLCT004-A-03 | Johnny Lightning | 1995 Chevrolet Corvette ZR-1 (Black) | Chevrolet | 1:64 | yes | JL-JLCT004-A-03 | https://modelmatic.uk/products/1995-chevrolet-corvette-zr-1-black |
+| JLCT004-A-02 | Johnny Lightning | 1963 Cheetah (Metallic Red) | Other | 1:64 | yes | JL-JLCT004-A-02 | https://modelmatic.uk/products/1963-cheetah-metallic-red |
+| JLCT004-A-01 | Johnny Lightning | 1967 Pontiac Firebird (Linden Green) | Pontiac | 1:64 | yes | JL-JLCT004-A-01 | https://modelmatic.uk/products/1967-pontiac-firebird-linden-green |
+| JLCG022B-06 | Johnny Lightning | 1950 Chevrolet Truck (Custom Metallic Blue & White) | Chevrolet | 1:64 | yes | JL-JLCG022B-06 | https://modelmatic.uk/products/1950-chevrolet-truck-custom-metallic-blue-white |
+| JLCG022B-05 | Johnny Lightning | 1964 Dodge 330 (Silver Metallic) | Dodge | 1:64 | yes | JL-JLCG022B-05 | https://modelmatic.uk/products/1964-dodge-330-silver-metallic |
+| JLCG022B-04 | Johnny Lightning | 1987 Chevrolet Monte Carlo SS (Black) | Chevrolet | 1:64 | yes | JL-JLCG022B-04 | https://modelmatic.uk/products/1987-chevrolet-monte-carlo-ss-black |
+| JLCG022B-03 | Johnny Lightning | 1965 Chevrolet Corvette Hardtop (Mist Blue) | Chevrolet | 1:64 | yes | JL-JLCG022B-03 | https://modelmatic.uk/products/1965-chevrolet-corvette-hardtop-mist-blue |
+| JLCG022B-02 | Johnny Lightning | 1970 Oldsmobile 442 Convertible (Matador Red) | Oldsmobile | 1:64 | yes | JL-JLCG022B-02 | https://modelmatic.uk/products/1970-oldsmobile-442-convertible-matador-red |
+| JLCG022B-01 | Johnny Lightning | 1963 Studebaker Avanti (Bronze Metallic) | Other | 1:64 | yes | JL-JLCG022B-01 | https://modelmatic.uk/products/1963-studebaker-avanti-bronze-metallic |
+| JLCG022A-06 | Johnny Lightning | 1950 Chevrolet Truck (Omaha Orange) | Chevrolet | 1:64 | yes | JL-JLCG022A-06 | https://modelmatic.uk/products/1950-chevrolet-truck-omaha-orange |
+| JLCG022A-05 | Johnny Lightning | 1964 Dodge 330 (Light Blue) | Dodge | 1:64 | yes | JL-JLCG022A-05 | https://modelmatic.uk/products/1964-dodge-330-light-blue |
+| JLCG022A-04 | Johnny Lightning | 1987 Chevrolet Monte Carlo SS (White) | Chevrolet | 1:64 | yes | JL-JLCG022A-04 | https://modelmatic.uk/products/1987-chevrolet-monte-carlo-ss-white |
+| JLCG022A-03 | Johnny Lightning | 1965 Chevrolet Corvette Hardtop (Gloss Black) | Chevrolet | 1:64 | yes | JL-JLCG022A-03 | https://modelmatic.uk/products/1965-chevrolet-corvette-hardtop-gloss-black |
+| JLCG022A-02 | Johnny Lightning | 1970 Oldsmobile 442 Convertible (Agean Aqua) | Oldsmobile | 1:64 | yes | JL-JLCG022A-02 | https://modelmatic.uk/products/1970-oldsmobile-442-convertible-agean-aqua |
+| JLCG022A-01 | Johnny Lightning | 1963 Studebaker Avanti (Seaspray Green) | Other | 1:64 | yes | JL-JLCG022A-01 | https://modelmatic.uk/products/1963-studebaker-avanti-seaspray-green |
+| JLMC023A-06 | Johnny Lightning | 1968 COPO YENKO Chevrolet Camaro RS/SS (Corvette Bronze) | Chevrolet | 1:64 | yes | JL-JLMC023A-06 | https://modelmatic.uk/products/1968-copo-yenko-chevrolet-camaro-rs-ss-corvette-bronze |
+| JLMC023A-05 | Johnny Lightning | 1970.5 COPO Chevrolet Camaro RS/Z28 (Camaro Gold Poly) | Chevrolet | 1:64 | yes | JL-JLMC023A-05 | https://modelmatic.uk/products/1970-5-copo-chevrolet-camaro-rs-z28-camaro-gold-poly |
+| JLMC023A-04 | Johnny Lightning | 1971 COPO YENKO Chevrolet Vega Stinger (Wasp Blue) | Chevrolet | 1:64 | yes | JL-JLMC023A-04 | https://modelmatic.uk/products/1971-copo-yenko-chevrolet-vega-stinger-wasp-blue |
+| JLMC023A-03 | Johnny Lightning | 1970 COPO Yenko Deuce Nova (Forest Green) | Other | 1:64 | yes | JL-JLMC023A-03 | https://modelmatic.uk/products/1970-copo-yenko-deuce-nova-forest-green |
+| JLMC023A-02 | Johnny Lightning | 1968 COPO Chevrolet Nova (Red) | Chevrolet | 1:64 | yes | JL-JLMC023A-02 | https://modelmatic.uk/products/1968-copo-chevrolet-nova-red |
+| JLMC023A-01 | Johnny Lightning | 1969 COPO Chevrolet Camaro ZL1 (Daytona Yellow) | Chevrolet | 1:64 | yes | JL-JLMC023A-01 | https://modelmatic.uk/products/1969-copo-chevrolet-camaro-zl1-daytona-yellow |
+| JLMC023B-06 | Johnny Lightning | 1968 COPO YENKO Chevrolet Camaro RS/SS (Red) | Chevrolet | 1:64 | yes | JL-JLMC023B-06 | https://modelmatic.uk/products/1968-copo-yenko-chevrolet-camaro-rs-ss-red |
+| JLMC023B-05 | Johnny Lightning | 1970.5 COPO Chevrolet Camaro RS/Z28 (Mulsanne Blue) | Chevrolet | 1:64 | yes | JL-JLMC023B-05 | https://modelmatic.uk/products/1970-5-copo-chevrolet-camaro-rs-z28-mulsanne-blue |
+| JLMC023B-04 | Johnny Lightning | 1971 COPO YENKO Chevrolet Vega Stinger (Hornet Green) | Chevrolet | 1:64 | yes | JL-JLMC023B-04 | https://modelmatic.uk/products/1971-copo-yenko-chevrolet-vega-stinger-hornet-green |
+| JLMC023B-03 | Johnny Lightning | 1970 COPO Yenko Deuce Nova (Hugger Orange) | Other | 1:64 | yes | JL-JLMC023B-03 | https://modelmatic.uk/products/1970-copo-yenko-deuce-nova-hugger-orange |
+| JLMC023B-02 | Johnny Lightning | 1968 COPO Chevrolet Nova (Cortez Silver) | Chevrolet | 1:64 | yes | JL-JLMC023B-02 | https://modelmatic.uk/products/1968-copo-chevrolet-nova-cortez-silver |
+| JLMC023B-01 | Johnny Lightning | 1969 COPO Chevrolet Camaro ZL1 (Garnet Red) | Chevrolet | 1:64 | yes | JL-JLMC023B-01 | https://modelmatic.uk/products/1969-copo-chevrolet-camaro-zl1-garnet-red |
+| JLSF016-B-06 | Johnny Lightning | 1969 Plymouth Road Runner, Corporate Blue | Plymouth | 1:64 | yes | JL-JLSF016-B-06 | https://modelmatic.uk/products/1969-plymouth-road-runner-corporate-blue |
+| JLSF016-B-05 | Johnny Lightning | 2000 Nissan Skyline, Millennium Jade | Nissan | 1:64 | yes | JL-JLSF016-B-05 | https://modelmatic.uk/products/2000-nissan-skyline-millennium-jade |
+| JLSF016-B-04 | Johnny Lightning | 1990 Ford Crown Victoria, Red | Ford | 1:64 | yes | JL-JLSF016-B-04 | https://modelmatic.uk/products/1990-ford-crown-victoria-red |
+| JLSF016-B-03 | Johnny Lightning | 1976 Chevrolet G-20 Van, Gloss Black with White Trim | Chevrolet | 1:64 | yes | JL-JLSF016-B-03 | https://modelmatic.uk/products/1976-chevrolet-g-20-van-gloss-black-with-white-trim |
+| JLSF016-B-02 | Johnny Lightning | 1967 Plymouth Barracuda, Custom, Silver | Plymouth | 1:64 | yes | JL-JLSF016-B-02 | https://modelmatic.uk/products/1967-plymouth-barracuda-custom-silver |
+| JLSF016-B-01 | Johnny Lightning | 1976 Oldsmobile Cutlass, Pearl White | Oldsmobile | 1:64 | yes | JL-JLSF016-B-01 | https://modelmatic.uk/products/1976-oldsmobile-cutlass-pearl-white |
+| JLSF016-A-06 | Johnny Lightning | 1969 Plymouth Road Runner, Orange | Plymouth | 1:64 | yes | JL-JLSF016-A-06 | https://modelmatic.uk/products/1969-plymouth-road-runner-orange |
+| JLSF016-A-05 | Johnny Lightning | 2000 Nissan Skyline, Lightning Yellow | Nissan | 1:64 | yes | JL-JLSF016-A-05 | https://modelmatic.uk/products/2000-nissan-skyline-lightning-yellow |
+| JLSF016-A-04 | Johnny Lightning | 1990 Ford Crown Victoria, Green | Ford | 1:64 | yes | JL-JLSF016-A-04 | https://modelmatic.uk/products/1990-ford-crown-victoria-green |
+| JLSF016-A-03 | Johnny Lightning | 1976 Chevrolet G-20 Van, Black | Chevrolet | 1:64 | yes | JL-JLSF016-A-03 | https://modelmatic.uk/products/1976-chevrolet-g-20-van-black |
+| JLSF016-A-02 | Johnny Lightning | 1967 Plymouth Barracuda, Custom, Metallic Blue | Plymouth | 1:64 | yes | JL-JLSF016-A-02 | https://modelmatic.uk/products/1967-plymouth-barracuda-custom-metallic-blue |
+| JLSF016-A-01 | Johnny Lightning | 1976 Oldsmobile Cutlass, Bright Pink | Oldsmobile | 1:64 | yes | JL-JLSF016-A-01 | https://modelmatic.uk/products/1976-oldsmobile-cutlass-bright-pink |
+| 64262-B-06 | Auto World | 2012 Ford Mustang Boss 302 Launa Seca (Silver with Red Stripes, Roof & Rear Spoiler) | Ford | 1:64 | yes | AW-64262-B-06 | https://modelmatic.uk/products/2012-ford-mustang-boss-302-launa-seca-silver-with-red-stripes-roof-rear-spoiler |
+| 64262-B-05 | Auto World | 1962 Chevrolet Impala SS Convertible (Gloss Black) | Chevrolet | 1:64 | yes | AW-64262-B-05 | https://modelmatic.uk/products/1962-chevrolet-impala-ss-convertible-gloss-black |
+| 64262-B-04 | Auto World | 2018 Jeep Wrangler JK Unlimited Sport (Purple Metallic with Flat Black) | Jeep | 1:64 | yes | AW-64262-B-04 | https://modelmatic.uk/products/2018-jeep-wrangler-jk-unlimited-sport-purple-metallic-with-flat-black |
+| 64262-B-03 | Auto World | 1978 Chevrolet K10 Silverado Fleetside (Bright Blue Iridescent with White Sides & Roof) | Chevrolet | 1:64 | yes | AW-64262-B-03 | https://modelmatic.uk/products/1978-chevrolet-k10-silverado-fleetside-bright-blue-iridescent-with-white-sides-roof |
+| 64262-B-02 | Auto World | 2019 Chevrolet Silverado Z71 Custom Trailboss (Iridescent Pearl Tricoat Metallic) | Chevrolet | 1:64 | yes | AW-64262-B-02 | https://modelmatic.uk/products/2019-chevrolet-silverado-z71-custom-trailboss-iridescent-pearl-tricoat-metallic |
+| 64262-B-01 | Auto World | 2018 Ford F-150 Lariat (Race Red) | Ford | 1:64 | yes | AW-64262-B-01 | https://modelmatic.uk/products/2018-ford-f-150-lariat-race-red |
+| 64262-A-06 | Auto World | 2012 Ford Mustang Boss 302 Launa Seca (Gloss Black with Red Stripes, Roof & Rear Spoiler) | Ford | 1:64 | yes | AW-64262-A-06 | https://modelmatic.uk/products/2012-ford-mustang-boss-302-launa-seca-gloss-black-with-red-stripes-roof-rear-spoiler |
+| 64262-A-05 | Auto World | 1962 Chevrolet Impala SS Convertible (Satin Silver Poly) | Chevrolet | 1:64 | yes | AW-64262-A-05 | https://modelmatic.uk/products/1962-chevrolet-impala-ss-convertible-satin-silver-poly |
+| 64262-A-04 | Auto World | 2018 Jeep Wrangler JK Unlimited Sport (Gloss White with Flat Black) | Jeep | 1:64 | yes | AW-64262-A-04 | https://modelmatic.uk/products/2018-jeep-wrangler-jk-unlimited-sport-gloss-white-with-flat-black |
+| 64262-A-03 | Auto World | 1978 Chevrolet K10 Silverado Fleetside (Gloss Black with Red Sides) | Chevrolet | 1:64 | yes | AW-64262-A-03 | https://modelmatic.uk/products/1978-chevrolet-k10-silverado-fleetside-gloss-black-with-red-sides |
+| 64262-A-02 | Auto World | 2019 Chevrolet Silverado Z71 Custom Trailboss (Cajun Red Tintcoat) | Chevrolet | 1:64 | yes | AW-64262-A-02 | https://modelmatic.uk/products/2019-chevrolet-silverado-z71-custom-trailboss-cajun-red-tintcoat |
+| 64262-A-01 | Auto World | 2018 Ford F-150 Lariat (Abyss Gray) | Ford | 1:64 | yes | AW-64262-A-01 | https://modelmatic.uk/products/2018-ford-f-150-lariat-abyss-gray |
+| JLCT003-B-03 | Johnny Lightning | 1972 Chevy Vega Panel Express (Mulsanne Blue Poly) | Chevrolet | 1:64 | yes | JL-JLCT003-B-03 | https://modelmatic.uk/products/1972-chevy-vega-panel-express-mulsanne-blue-poly |
+| JLCT003-B-02 | Johnny Lightning | 1992 GMC Typhoon (Forest Green Metallic) | GMC | 1:64 | yes | JL-JLCT003-B-02 | https://modelmatic.uk/products/1992-gmc-typhoon-forest-green-metallic |
+| JLCT003-B-01 | Johnny Lightning | 1987 Chevy Monte Carlo SS (Black) | Chevrolet | 1:64 | yes | JL-JLCT003-B-01 | https://modelmatic.uk/products/1987-chevy-monte-carlo-ss-black |
+| JLCT003-A-03 | Johnny Lightning | 1972 Chevy Vega Panel Express (Cranberry Red) | Chevrolet | 1:64 | yes | JL-JLCT003-A-03 | https://modelmatic.uk/products/1972-chevy-vega-panel-express-cranberry-red |
+| JLCT003-A-02 | Johnny Lightning | 1992 GMC Typhoon (Lamp Black) | GMC | 1:64 | yes | JL-JLCT003-A-02 | https://modelmatic.uk/products/1992-gmc-typhoon-lamp-black |
+| JLCT003-A-01 | Johnny Lightning | 1987 Chevy Monte Carlo SS (White) | Chevrolet | 1:64 | yes | JL-JLCT003-A-01 | https://modelmatic.uk/products/1987-chevy-monte-carlo-ss-white |
+| JLCG021B-06 | Johnny Lightning | Jeep Cherokee XJ (Amber Fire) | Jeep | 1:64 | yes | JL-JLCG021B-06 | https://modelmatic.uk/products/jeep-cherokee-xj-amber-fire |
+| JLCG021B-05 | Johnny Lightning | 1973 Cadillac Eldorado (Sable Black) | Cadillac | 1:64 | yes | JL-JLCG021B-05 | https://modelmatic.uk/products/1973-cadillac-eldorado-sable-black |
+| JLCG021B-04 | Johnny Lightning | 1971 Buick Riviera (Burnished Cinnamon) | Buick | 1:64 | yes | JL-JLCG021B-04 | https://modelmatic.uk/products/1971-buick-riviera-burnished-cinnamon |
+| JLCG021B-03 | Johnny Lightning | 1968 Ford Torino Convertible (Highland Green Poly) | Ford | 1:64 | yes | JL-JLCG021B-03 | https://modelmatic.uk/products/1968-ford-torino-convertible-highland-green-poly |
+| JLCG021B-02 | Johnny Lightning | 1967 Dodge Charger (Mauve Poly) | Dodge | 1:64 | yes | JL-JLCG021B-02 | https://modelmatic.uk/products/1967-dodge-charger-mauve-poly |
+| JLCG021B-01 | Johnny Lightning | 2008 Dodge Viper SRT10 ACR (Viper Bright Blue) | Dodge | 1:64 | yes | JL-JLCG021B-01 | https://modelmatic.uk/products/2008-dodge-viper-srt10-acr-viper-bright-blue |
+| JLCG021A-06 | Johnny Lightning | Jeep Cherokee XJ (Patriot Blue) | Jeep | 1:64 | yes | JL-JLCG021A-06 | https://modelmatic.uk/products/jeep-cherokee-xj-patriot-blue |
+| JLCG021A-05 | Johnny Lightning | 1973 Cadillac Eldorado (Harvest Yellow) | Cadillac | 1:64 | yes | JL-JLCG021A-05 | https://modelmatic.uk/products/1973-cadillac-eldorado-harvest-yellow |
+| JLCG021A-04 | Johnny Lightning | 1971 Buick Riviera (Twilight Turquoise Poly) | Buick | 1:64 | yes | JL-JLCG021A-04 | https://modelmatic.uk/products/1971-buick-riviera-twilight-turquoise-poly |
+| JLCG021A-03 | Johnny Lightning | 1968 Ford Torino Convertible (Wimbledon White) | Ford | 1:64 | yes | JL-JLCG021A-03 | https://modelmatic.uk/products/1968-ford-torino-convertible-wimbledon-white |
+| JLCG021A-02 | Johnny Lightning | 1967 Dodge Charger (Dark Red poly) | Dodge | 1:64 | yes | JL-JLCG021A-02 | https://modelmatic.uk/products/1967-dodge-charger-dark-red-poly |
+| JLCG021A-01 | Johnny Lightning | 2008 Dodge Viper SRT10 ACR (Viper Bright Orange) | Dodge | 1:64 | yes | JL-JLCG021A-01 | https://modelmatic.uk/products/2008-dodge-viper-srt10-acr-viper-bright-orange |
+| JLMC022A-06 | Johnny Lightning | 1968 Oldsmobile Cutlass W31 Ram Rod 350 (Sapphire Blue Poly) | Oldsmobile | 1:64 | yes | JL-JLMC022A-06 | https://modelmatic.uk/products/1968-oldsmobile-cutlass-w31-ram-rod-350 |
+| JLMC022A-05 | Johnny Lightning | 1968 Pontiac Firebird (Solar Red) | Pontiac | 1:64 | yes | JL-JLMC022A-05 | https://modelmatic.uk/products/1968-pontiac-firebird |
+| JLMC022A-04 | Johnny Lightning | 1969 Chevrolet Impala SS Convertible (Hugger Orange) | Chevrolet | 1:64 | yes | JL-JLMC022A-04 | https://modelmatic.uk/products/1969-chevrolet-impala-ss-convertible |
+| JLMC022A-03 | Johnny Lightning | 1968 AMC AMX (Laurel Green Poly) | AMC | 1:64 | yes | JL-JLMC022A-03 | https://modelmatic.uk/products/1968-amc-amx |
+| JLMC022A-02 | Johnny Lightning | 1965 Ford Mustang Fastback GT (Raven Black) | Ford | 1:64 | yes | JL-JLMC022A-02 | https://modelmatic.uk/products/1965-ford-mustang-fastback-gt |
+| JLMC022A-01 | Johnny Lightning | 1971 Plymouth Duster 340 (Curious Yellow) | Plymouth | 1:64 | yes | JL-JLMC022A-01 | https://modelmatic.uk/products/1971-plymouth-duster-340 |
+| JLMC022B-06 | Johnny Lightning | 1968 Oldsmobile Cutlass W31 Ram Rod 350 (Provincial White) | Oldsmobile | 1:64 | yes | JL-JLMC022B-06 | https://modelmatic.uk/products/1968-oldsmobile-cutlass-w31-ram-rod-350-provincial-white |
+| JLMC022B-05 | Johnny Lightning | 1968 Pontiac Firebird (Meridian Turquoise Poly) | Pontiac | 1:64 | yes | JL-JLMC022B-05 | https://modelmatic.uk/products/1968-pontiac-firebird-meridian-turquoise-poly |
+| JLMC022B-04 | Johnny Lightning | 1969 Chevrolet Impala SS Convertible (Fathom Green Poly) | Chevrolet | 1:64 | yes | JL-JLMC022B-04 | https://modelmatic.uk/products/1969-chevrolet-impala-ss-convertible-fathom-green-poly |
+| JLMC022B-03 | Johnny Lightning | 1968 AMC AMX (Calcutta Russet Poly) | AMC | 1:64 | yes | JL-JLMC022B-03 | https://modelmatic.uk/products/1968-amc-amx-calcutta-russet-poly |
+| JLMC022B-02 | Johnny Lightning | 1965 Ford Mustang Fastback GT (Caspian Blue Poly) | Ford | 1:64 | yes | JL-JLMC022B-02 | https://modelmatic.uk/products/1965-ford-mustang-fastback-gt-caspian-blue-poly |
+| JLMC022B-01 | Johnny Lightning | 1971 Plymouth Duster 340 (Formal Black) | Plymouth | 1:64 | yes | JL-JLMC022B-01 | https://modelmatic.uk/products/1971-plymouth-duster-340-formal-black |
+| 64252-B-06 | Auto World | 1966 Chevrolet Chevelle SS 396 (Gloss White w/Flat Black Roof) | Chevrolet | 1:64 | yes | AW-64252-B-06 | https://modelmatic.uk/products/1966-chevrolet-chevelle-ss-396-gloss-white-w-flat-black-roof |
+| 64252-B-05 | Auto World | 2011 Chevrolet Camaro RS/SS (Imperial Blue w/White Stripes) | Chevrolet | 1:64 | yes | AW-64252-B-05 | https://modelmatic.uk/products/2011-chevrolet-camaro-rs-ss-imperial-blue-w-white-stripes |
+| 64252-B-04 | Auto World | 1975 Buick Estate Wagon (Verde Mist Poly w/Woodgrain Sides) | Buick | 1:64 | yes | AW-64252-B-04 | https://modelmatic.uk/products/1975-buick-estate-wagon-verde-mist-poly-w-woodgrain-sides |
+| 64252-B-03 | Auto World | 2018 Jeep Wrangler Unlimited Sahara (Billet Silver Poly w/Flat Black Roof) | Jeep | 1:64 | yes | AW-64252-B-03 | https://modelmatic.uk/products/2018-jeep-wrangler-unlimited-sahara-billet-silver-poly-w-flat-black-roof |
+| 64252-B-02 | Auto World | 1977 Chevy Cheyenne C10 Fleetside (Dark Red Poly w/White) | Chevrolet | 1:64 | yes | AW-64252-B-02 | https://modelmatic.uk/products/1977-chevy-cheyenne-c10-fleetside-dark-red-poly-w-white |
+| 64252-B-01 | Auto World | 2019 Chevy Silverado High Country (Gloss Black) | Chevrolet | 1:64 | yes | AW-64252-B-01 | https://modelmatic.uk/products/2019-chevy-silverado-high-country-gloss-black |
+| 64252-A-06 | Auto World | 1966 Chevrolet Chevelle SS 396 (Danube Blue) | Chevrolet | 1:64 | yes | AW-64252-A-06 | https://modelmatic.uk/products/1966-chevrolet-chevelle-ss-396-danube-blue |
+| 64252-A-05 | Auto World | 2011 Chevrolet Camaro RS/SS (Synergy Green w/Black Stripes) | Chevrolet | 1:64 | yes | AW-64252-A-05 | https://modelmatic.uk/products/2011-chevrolet-camaro-rs-ss-synergy-green-w-black-stripes |
+| 64252-A-04 | Auto World | 1975 Buick Estate Wagon (Silver Mist Poly) | Buick | 1:64 | yes | AW-64252-A-04 | https://modelmatic.uk/products/1975-buick-estate-wagon-silver-mist-poly |
+| 64252-A-03 | Auto World | 2018 Jeep Wrangler Unlimited Sahara (Firecracker Red w/Black Flat Roof) | Jeep | 1:64 | yes | AW-64252-A-03 | https://modelmatic.uk/products/2018-jeep-wrangler-unlimited-sahara-firecracker-red-w-black-flat-roof |
+| 64252-A-02 | Auto World | 1977 Chevy Bonanza C10 Fleetside (Brown Poly w/Cream & Hood Stripes) | Chevrolet | 1:64 | yes | AW-64252-A-02 | https://modelmatic.uk/products/1977-chevy-bonanza-c10-fleetside-brown-poly-w-cream-hood-stripes |
+| 64252-A-01 | Auto World | 2019 Chevy Silverado High Country (North sky Blue Poly) | Chevrolet | 1:64 | yes | AW-64252-A-01 | https://modelmatic.uk/products/2019-chevy-silverado-high-country-north-sky-blue-poly |
+| JLCG020B-06 | Johnny Lightning | Custom Camaro | Chevrolet | 1:64 | yes | JL-JLCG020B-06 | https://modelmatic.uk/products/copy-of-custom-camaro |
+| JLCG020B-05 | Johnny Lightning | 1969 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLCG020B-05 | https://modelmatic.uk/products/1969-pontiac-gto-7 |
+| JLCG020B-04 | Johnny Lightning | George Barris Ice Cream Truck | Other | 1:64 | yes | JL-JLCG020B-04 | https://modelmatic.uk/products/george-barris-ice-cream-truck-1 |
+| JLCG020B-03 | Johnny Lightning | Hawaiian 1970's Dodge Charger Funny Car | Dodge | 1:64 | yes | JL-JLCG020B-03 | https://modelmatic.uk/products/hawaiian-1970s-dodge-charger-funny-car-1 |
+| JLCG020B-02 | Johnny Lightning | 1964 1/2 Ford Mustang Convertible | Ford | 1:64 | yes | JL-JLCG020B-02 | https://modelmatic.uk/products/1964-1-2-ford-mustang-convertible-1 |
+| JLCG020B-01 | Johnny Lightning | 1957 Chevy Bel Air Convertible | Chevrolet | 1:64 | yes | JL-JLCG020B-01 | https://modelmatic.uk/products/1957-chevy-bel-air-convertible-1 |
+| JLCG020A-06 | Johnny Lightning | Custom Camaro | Chevrolet | 1:64 | yes | JL-JLCG020A-06 | https://modelmatic.uk/products/custom-camaro |
+| JLCG020A-05 | Johnny Lightning | 1969 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLCG020A-05 | https://modelmatic.uk/products/1969-pontiac-gto-6 |
+| JLCG020A-04 | Johnny Lightning | George Barris Ice Cream Truck | Other | 1:64 | yes | JL-JLCG020A-04 | https://modelmatic.uk/products/george-barris-ice-cream-truck |
+| JLCG020A-03 | Johnny Lightning | Hawaiian 1970's Dodge Charger Funny Car | Dodge | 1:64 | yes | JL-JLCG020A-03 | https://modelmatic.uk/products/hawaiian-1970s-dodge-charger-funny-car |
+| JLCG020A-02 | Johnny Lightning | 1964 1/2 Ford Mustang Convertible | Ford | 1:64 | yes | JL-JLCG020A-02 | https://modelmatic.uk/products/1964-1-2-ford-mustang-convertible |
+| JLCG020A-01 | Johnny Lightning | 1957 Chevy Bel Air Convertible | Chevrolet | 1:64 | yes | JL-JLCG020A-01 | https://modelmatic.uk/products/1957-chevy-bel-air-convertible |
+| JLSF015-B-06 | Johnny Lightning | 1950 Ford F-1 Pickup | Ford | 1:64 | yes | JL-JLSF015-B-06 | https://modelmatic.uk/products/1950-ford-f-1-pickup-1 |
+| JLSF015-B-05 | Johnny Lightning | 1997 Chevrolet Tahoe | Chevrolet | 1:64 | yes | JL-JLSF015-B-05 | https://modelmatic.uk/products/1997-chevrolet-tahoe-1 |
+| JLSF015-B-04 | Johnny Lightning | 1972 Ford Torino Sport | Ford | 1:64 | yes | JL-JLSF015-B-04 | https://modelmatic.uk/products/1972-ford-torino-sport-1 |
+| JLSF015-B-03 | Johnny Lightning | 1964 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLSF015-B-03 | https://modelmatic.uk/products/1964-pontiac-gto-1 |
+| JLSF015-B-02 | Johnny Lightning | 1960 AMC Rambler Wagon Custom | AMC | 1:64 | yes | JL-JLSF015-B-02 | https://modelmatic.uk/products/1960-amc-rambler-wagon-custom-1 |
+| JLSF015-B-01 | Johnny Lightning | 1969 Chevrolet Camaro | Chevrolet | 1:64 | yes | JL-JLSF015-B-01 | https://modelmatic.uk/products/1969-chevrolet-camaro-3 |
+| JLSF015-A-06 | Johnny Lightning | 1950 Ford F-1 Pickup | Ford | 1:64 | yes | JL-JLSF015-A-06 | https://modelmatic.uk/products/1950-ford-f-1-pickup |
+| JLSF015-A-05 | Johnny Lightning | 1997 Chevrolet Tahoe | Chevrolet | 1:64 | yes | JL-JLSF015-A-05 | https://modelmatic.uk/products/1997-chevrolet-tahoe |
+| JLSF015-A-04 | Johnny Lightning | 1972 Ford Torino Sport | Ford | 1:64 | yes | JL-JLSF015-A-04 | https://modelmatic.uk/products/1972-ford-torino-sport |
+| JLSF015-A-03 | Johnny Lightning | 1964 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLSF015-A-03 | https://modelmatic.uk/products/1964-pontiac-gto |
+| JLSF015-A-02 | Johnny Lightning | 1960 AMC Rambler Wagon Custom | AMC | 1:64 | yes | JL-JLSF015-A-02 | https://modelmatic.uk/products/1960-amc-rambler-wagon-custom |
+| JLSF015-A-01 | Johnny Lightning | 1969 Chevrolet Camaro | Chevrolet | 1:64 | yes | JL-JLSF015-A-01 | https://modelmatic.uk/products/1969-chevrolet-camaro-2 |
+| 64242-B-06 | Auto World | 1958 Plymouth Belvedere (Misty Green with Iceberg White Roof) | Plymouth | 1:64 | yes | AW-64242-B-06 | https://modelmatic.uk/products/1958-plymouth-belvedere-misty-green-with-iceberg-white-roof |
+| 64242-B-05 | Auto World | 1962 Chevrolet Impala SS (Roman Red) | Chevrolet | 1:64 | yes | AW-64242-B-05 | https://modelmatic.uk/products/1962-chevrolet-impala-ss-roman-red |
+| 64242-B-04 | Auto World | 2017 Ford Mustang GT (Oxford White with Stripes) | Ford | 1:64 | yes | AW-64242-B-04 | https://modelmatic.uk/products/2017-ford-mustang-gt-oxford-white-with-stripes |
+| 64242-B-03 | Auto World | 2018 Jeep Wrangler (Gloss Black with Flat Black) | Jeep | 1:64 | yes | AW-64242-B-03 | https://modelmatic.uk/products/2018-jeep-wrangler-gloss-black-with-flat-black |
+| 64242-B-02 | Auto World | 1976 Chevy Bonanza C10 Fleetside (Bicentennial Edition) | Chevrolet | 1:64 | yes | AW-64242-B-02 | https://modelmatic.uk/products/1976-chevy-bonanza-truck-bicentennial-edition-skyline-blue-with-stripes |
+| 64242-B-01 | Auto World | 2018 Ford F-150 (White Platinum) | Ford | 1:64 | yes | AW-64242-B-01 | https://modelmatic.uk/products/2018-ford-f-150-white-platinum |
+| 64242-A-06 | Auto World | 1958 Plymouth Belvedere (Toreador Red with Iceberg White Roof) | Plymouth | 1:64 | yes | AW-64242-A-06 | https://modelmatic.uk/products/1958-plymouth-belvedere-toreador-red-with-iceberg-white-roof |
+| 64242-A-05 | Auto World | 1962 Chevrolet Impala SS (Anniversary Gold Poly) | Chevrolet | 1:64 | yes | AW-64242-A-05 | https://modelmatic.uk/products/1962-chevrolet-impala-ss-anniversary-gold-poly |
+| 64242-A-04 | Auto World | 2017 Ford Mustang GT (California Highway Patrol) | Ford | 1:64 | yes | AW-64242-A-04 | https://modelmatic.uk/products/2017-ford-mustang-gt-california-highway-patrol |
+| 64242-A-03 | Auto World | 2018 Jeep Wrangler (Chief Blue with Flat Black) | Jeep | 1:64 | yes | AW-64242-A-03 | https://modelmatic.uk/products/2018-jeep-wrangler-chief-blue-with-flat-black |
+| 64242-A-02 | Auto World | 1976 Chevy Scottsdale C10 Fleetside (Olympic Edition) | Chevrolet | 1:64 | yes | AW-64242-A-02 | https://modelmatic.uk/products/1976-chevy-scottsdale-c10-fleetside-olympic-edition |
+| 64242-A-01 | Auto World | 2018 Ford F-150 (Ruby Red Metallic) | Ford | 1:64 | yes | AW-64242-A-01 | https://modelmatic.uk/products/2018-ford-f-150 |
+| JLBT012B-03 | Johnny Lightning | 1965 International 1200 Truck with Split-cockpit Wood Boat | International | 1:64 | yes | JL-JLBT012B-03 | https://modelmatic.uk/products/1965-international-1200-truck-with-split-cockpit-wood-boat-1 |
+| JLBT012B-02 | Johnny Lightning | 1960's Studebaker Truck with Houseboat | Other | 1:64 | yes | JL-JLBT012B-02 | https://modelmatic.uk/products/1960s-studebaker-truck-with-houseboat-1 |
+| JLBT012B-01 | Johnny Lightning | 2004 Ford F-250 Truck with Pontoon Boat | Ford | 1:64 | yes | JL-JLBT012B-01 | https://modelmatic.uk/products/2004-ford-f-250-truck-with-pontoon-boat-1 |
+| JLBT012A-03 | Johnny Lightning | 1965 International 1200 Truck with Split-cockpit Wood Boat | International | 1:64 | yes | JL-JLBT012A-03 | https://modelmatic.uk/products/1965-international-1200-truck-with-split-cockpit-wood-boat |
+| JLBT012A-02 | Johnny Lightning | 1960's Studebaker Truck with Houseboat | Other | 1:64 | yes | JL-JLBT012A-02 | https://modelmatic.uk/products/1960s-studebaker-truck-with-houseboat |
+| JLBT012A-01 | Johnny Lightning | 2004 Ford F-250 Truck with Pontoon Boat | Ford | 1:64 | yes | JL-JLBT012A-01 | https://modelmatic.uk/products/2004-ford-f-250-truck-with-pontoon-boat |
+| JLMC021B-06 | Johnny Lightning | 1970 Mercury Cyclone Spoiler | Mercury | 1:64 | yes | JL-JLMC021B-06 | https://modelmatic.uk/products/1970-mercury-cyclone-spoiler-1 |
+| JLMC021B-05 | Johnny Lightning | 1968 Mercury Cougar GTE | Mercury | 1:64 | yes | JL-JLMC021B-05 | https://modelmatic.uk/products/1968-mercury-cougar-gte-1 |
+| JLMC021B-04 | Johnny Lightning | 1971 AMC Gremlin X | AMC | 1:64 | yes | JL-JLMC021B-04 | https://modelmatic.uk/products/1971-amc-gremlin-x-1 |
+| JLMC021B-03 | Johnny Lightning | 1970 Plymouth Superbird | Plymouth | 1:64 | yes | JL-JLMC021B-03 | https://modelmatic.uk/products/1970-plymouth-superbird-5 |
+| JLMC021B-02 | Johnny Lightning | 1970 Oldsmobile Cutlass W31 | Oldsmobile | 1:64 | yes | JL-JLMC021B-02 | https://modelmatic.uk/products/1970-oldsmobile-cutlass-w31-1 |
+| JLMC021B-01 | Johnny Lightning | 1958 Chevrolet Corvette Convertible | Chevrolet | 1:64 | yes | JL-JLMC021B-01 | https://modelmatic.uk/products/1958-chevrolet-corvette-convertible-1 |
+| JLMC021A-06 | Johnny Lightning | 1970 Mercury Cyclone Spoiler | Mercury | 1:64 | yes | JL-JLMC021A-06 | https://modelmatic.uk/products/1970-mercury-cyclone-spoiler |
+| JLMC021A-05 | Johnny Lightning | 1968 Mercury Cougar GTE | Mercury | 1:64 | yes | JL-JLMC021A-05 | https://modelmatic.uk/products/1968-mercury-cougar-gte |
+| JLMC021A-04 | Johnny Lightning | 1971 AMC Gremlin X | AMC | 1:64 | yes | JL-JLMC021A-04 | https://modelmatic.uk/products/1971-amc-gremlin-x |
+| JLMC021A-03 | Johnny Lightning | 1970 Plymouth Superbird | Plymouth | 1:64 | yes | JL-JLMC021A-03 | https://modelmatic.uk/products/1970-plymouth-superbird-4 |
+| JLMC021A-02 | Johnny Lightning | 1970 Oldsmobile Cutlass W31 | Oldsmobile | 1:64 | yes | JL-JLMC021A-02 | https://modelmatic.uk/products/1970-oldsmobile-cutlass-w31 |
+| JLMC021A-01 | Johnny Lightning | 1958 Chevrolet Corvette Convertible | Chevrolet | 1:64 | yes | JL-JLMC021A-01 | https://modelmatic.uk/products/1958-chevrolet-corvette-convertible |
+| 64232-B-06 | Auto World | 1966 Oldsmobile F-85 | Oldsmobile | 1:64 | yes | AW-64232-B-06 | https://modelmatic.uk/products/1966-oldsmobile-f-86 |
+| 64232-B-04 | Auto World | 1967 Ford Mustang GTA | Ford | 1:64 | yes | AW-64232-B-04 | https://modelmatic.uk/products/1967-ford-mustang-gta-1 |
+| 64232-B-03 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64232-B-03 | https://modelmatic.uk/products/1971-dodge-dart-swinger-6 |
+| 64232-B-02 | Auto World | 1975 Chevy Silverado C10 Fleetside | Chevrolet | 1:64 | yes | AW-64232-B-02 | https://modelmatic.uk/products/1975-chevy-silverado-c10-fleetside-1 |
+| 64232-B-01 | Auto World | 2018 Ford F-150 Lariat | Ford | 1:64 | yes | AW-64232-B-01 | https://modelmatic.uk/products/2018-ford-f-150-lariat-1 |
+| 64232-A-06 | Auto World | 1966 Oldsmobile F-85 | Oldsmobile | 1:64 | yes | AW-64232-A-06 | https://modelmatic.uk/products/1966-oldsmobile-f-85 |
+| 64232-A-04 | Auto World | 1967 Ford Mustang GTA | Ford | 1:64 | yes | AW-64232-A-04 | https://modelmatic.uk/products/1967-ford-mustang-gta |
+| 64232-A-03 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64232-A-03 | https://modelmatic.uk/products/1971-dodge-dart-swinger-5 |
+| 64232-A-02 | Auto World | 1975 Chevy Silverado C10 Fleetside | Chevrolet | 1:64 | yes | AW-64232-A-02 | https://modelmatic.uk/products/1975-chevy-silverado-c10-fleetside |
+| 64232-A-01 | Auto World | 2018 Ford F-150 Lariat | Ford | 1:64 | yes | AW-64232-A-01 | https://modelmatic.uk/products/2018-ford-f-150-lariat |
+| JLSF014-B-06 | Johnny Lightning | 1996 Honda Civic Custom | Honda | 1:64 | yes | JL-JLSF014-B-06 | https://modelmatic.uk/products/1996-honda-civic-custom-1 |
+| JLSF014-B-04 | Johnny Lightning | 1977 Chevrolet Monte Carlo Stock Car | Chevrolet | 1:64 | yes | JL-JLSF014-B-04 | https://modelmatic.uk/products/1977-chevrolet-monte-carlo-stock-car-1 |
+| JLSF014-B-03 | Johnny Lightning | 1971 Dodge Demon 340 | Dodge | 1:64 | yes | JL-JLSF014-B-03 | https://modelmatic.uk/products/1971-dodge-demon-341 |
+| JLSF014-B-02 | Johnny Lightning | Bug Bomb | Other | 1:64 | yes | JL-JLSF014-B-02 | https://modelmatic.uk/products/bug-bomb-1 |
+| JLSF014-B-01 | Johnny Lightning | 1973 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLSF014-B-01 | https://modelmatic.uk/products/1973-pontiac-gto-1 |
+| JLSF014-A-06 | Johnny Lightning | 1996 Honda Civic Custom | Honda | 1:64 | yes | JL-JLSF014-A-06 | https://modelmatic.uk/products/1996-honda-civic-custom |
+| JLSF014-A-04 | Johnny Lightning | 1977 Chevrolet Monte Carlo Stock Car | Chevrolet | 1:64 | yes | JL-JLSF014-A-04 | https://modelmatic.uk/products/1977-chevrolet-monte-carlo-stock-car |
+| JLSF014-A-03 | Johnny Lightning | 1971 Dodge Demon 340 | Dodge | 1:64 | yes | JL-JLSF014-A-03 | https://modelmatic.uk/products/1971-dodge-demon-340 |
+| JLSF014-A-02 | Johnny Lightning | Bug Bomb | Other | 1:64 | yes | JL-JLSF014-A-02 | https://modelmatic.uk/products/bug-bomb |
+| JLSF014-A-01 | Johnny Lightning | 1973 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLSF014-A-01 | https://modelmatic.uk/products/1973-pontiac-gto |
+| JLCT002-B-03 | Johnny Lightning | 1967 Oldsmobile 442 W-30 Garnet (Gloss Black) | Oldsmobile | 1:64 | yes | JL-JLCT002-B-03 | https://modelmatic.uk/products/1967-oldsmobile-442-w-30-garnet-gloss-black |
+| JLCT002-B-02 | Johnny Lightning | 1963 Chevrolet Corvette Split-Window Coupe (Ermine White) | Chevrolet | 1:64 | yes | JL-JLCT002-B-02 | https://modelmatic.uk/products/1963-chevrolet-corvette-split-window-coupe-ermine-white |
+| JLCT002-B-01 | Johnny Lightning | 1964 Volkswagen Karmann Ghia (Red) | Volkswagen | 1:64 | yes | JL-JLCT002-B-01 | https://modelmatic.uk/products/1964-volkswagen-karmann-ghia-red |
+| JLCT002-A-03 | Johnny Lightning | 1967 Oldsmobile 442 W-30 Garnet (Red Poly) | Oldsmobile | 1:64 | yes | JL-JLCT002-A-03 | https://modelmatic.uk/products/1967-oldsmobile-442-w-30-garnet-red-poly |
+| JLCT002-A-02 | Johnny Lightning | 1963 Chevrolet Corvette Split-Window Coupe (Racing Green) | Chevrolet | 1:64 | yes | JL-JLCT002-A-02 | https://modelmatic.uk/products/1963-chevrolet-corvette-split-window-coupe-racing-green |
+| JLCT002-A-01 | Johnny Lightning | 1964 Volkswagen Karmann Ghia (Pop Lilac) | Volkswagen | 1:64 | yes | JL-JLCT002-A-01 | https://modelmatic.uk/products/1964-volkswagen-karmann-ghia-pop-lilac |
+| JLCT001-B-03 | Johnny Lightning | 1965 Ford Mustang Fastback (Poppy Red) | Ford | 1:64 | yes | JL-JLCT001-B-03 | https://modelmatic.uk/products/1965-ford-mustang-fastback-poppy-red |
+| JLCT001-B-02 | Johnny Lightning | 1970 Dodge Coronet Super Bee (Sublime Green) | Dodge | 1:64 | yes | JL-JLCT001-B-02 | https://modelmatic.uk/products/1970-dodge-coronet-super-bee-sublime-green |
+| JLCT001-B-01 | Johnny Lightning | 1968 Chevrolet Impala (White) | Chevrolet | 1:64 | yes | JL-JLCT001-B-01 | https://modelmatic.uk/products/1968-chevrolet-impala-white |
+| JLCT001-A-03 | Johnny Lightning | 1965 Ford Mustang Fastback (Vintage Burgundy) | Ford | 1:64 | yes | JL-JLCT001-A-03 | https://modelmatic.uk/products/1965-ford-mustang-fastback-vintage-burgundy |
+| JLCT001-A-02 | Johnny Lightning | 1970 Dodge Coronet Super Bee (B5 Blue) | Dodge | 1:64 | yes | JL-JLCT001-A-02 | https://modelmatic.uk/products/1970-dodge-coronet-super-bee-b5-blue |
+| JLCT001-A-01 | Johnny Lightning | 1968 Chevrolet Impala (Gloss Black) | Chevrolet | 1:64 | yes | JL-JLCT001-A-01 | https://modelmatic.uk/products/1968-chevrolet-impala-gloss-black |
+| JLCG019B-06 | Johnny Lightning | 1972 Chevrolet Vega | Chevrolet | 1:64 | yes | JL-JLCG019B-06 | https://modelmatic.uk/products/1972-chevrolet-vega-1 |
+| JLCG019B-05 | Johnny Lightning | 1992 Cadillac Allante | Cadillac | 1:64 | yes | JL-JLCG019B-05 | https://modelmatic.uk/products/1992-cadillac-allante-1 |
+| JLCG019B-04 | Johnny Lightning | 1969 Lincoln Continental | Lincoln | 1:64 | yes | JL-JLCG019B-04 | https://modelmatic.uk/products/1969-lincoln-continental-1 |
+| JLCG019B-03 | Johnny Lightning | 1965 Ford Mustang Fastback | Ford | 1:64 | yes | JL-JLCG019B-03 | https://modelmatic.uk/products/1965-ford-mustang-fastback-1 |
+| JLCG019B-01 | Johnny Lightning | 1965 Ford Ranchero | Ford | 1:64 | yes | JL-JLCG019B-01 | https://modelmatic.uk/products/1965-ford-ranchero-1 |
+| JLCG019A-06 | Johnny Lightning | 1972 Chevrolet Vega | Chevrolet | 1:64 | yes | JL-JLCG019A-06 | https://modelmatic.uk/products/1972-chevrolet-vega |
+| JLCG019A-05 | Johnny Lightning | 1992 Cadillac Allante | Cadillac | 1:64 | yes | JL-JLCG019A-05 | https://modelmatic.uk/products/1992-cadillac-allante |
+| JLCG019A-04 | Johnny Lightning | 1969 Lincoln Continental | Lincoln | 1:64 | yes | JL-JLCG019A-04 | https://modelmatic.uk/products/1969-lincoln-continental |
+| JLCG019A-03 | Johnny Lightning | 1965 Ford Mustang Fastback | Ford | 1:64 | yes | JL-JLCG019A-03 | https://modelmatic.uk/products/1965-ford-mustang-fastback |
+| JLCG019A-01 | Johnny Lightning | 1965 Ford Ranchero | Ford | 1:64 | yes | JL-JLCG019A-01 | https://modelmatic.uk/products/1965-ford-ranchero |
+| JLSF013-B-06 | Johnny Lightning | 1995 Honda Accord | Honda | 1:64 | yes | JL-JLSF013-B-06 | https://modelmatic.uk/products/1995-honda-accord-1 |
+| JLSF013-B-05 | Johnny Lightning | 1972 Chevrolet Vega Wagon | Chevrolet | 1:64 | yes | JL-JLSF013-B-05 | https://modelmatic.uk/products/1972-chevrolet-vega-wagon-1 |
+| JLSF013-B-04 | Johnny Lightning | 1955 Chevrolet Nomad | Chevrolet | 1:64 | yes | JL-JLSF013-B-04 | https://modelmatic.uk/products/1955-chevrolet-nomad-1 |
+| JLSF013-B-03 | Johnny Lightning | Custom 67 Oldsmobile Cutlass | Oldsmobile | 1:64 | yes | JL-JLSF013-B-03 | https://modelmatic.uk/products/custom-67-oldsmobile-cutlass-1 |
+| JLSF013-B-01 | Johnny Lightning | 1958 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLSF013-B-01 | https://modelmatic.uk/products/1958-chevrolet-corvette-1 |
+| JLSF013-A-06 | Johnny Lightning | 1995 Honda Accord | Honda | 1:64 | yes | JL-JLSF013-A-06 | https://modelmatic.uk/products/1995-honda-accord |
+| JLSF013-A-05 | Johnny Lightning | 1972 Chevrolet Vega Wagon | Chevrolet | 1:64 | yes | JL-JLSF013-A-05 | https://modelmatic.uk/products/1972-chevrolet-vega-wagon |
+| JLSF013-A-04 | Johnny Lightning | 1955 Chevrolet Nomad | Chevrolet | 1:64 | yes | JL-JLSF013-A-04 | https://modelmatic.uk/products/1955-chevrolet-nomad |
+| JLSF013-A-03 | Johnny Lightning | Custom 67 Oldsmobile Cutlass | Oldsmobile | 1:64 | yes | JL-JLSF013-A-03 | https://modelmatic.uk/products/custom-67-oldsmobile-cutlass |
+| JLSF013-A-01 | Johnny Lightning | 1958 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLSF013-A-01 | https://modelmatic.uk/products/1958-chevrolet-corvette |
+| JLMC020B-06 | Johnny Lightning | 1970 Plymouth Cuda | Plymouth | 1:64 | yes | JL-JLMC020B-06 | https://modelmatic.uk/products/1970-plymouth-cuda-1 |
+| JLMC020B-04 | Johnny Lightning | 1957 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC020B-04 | https://modelmatic.uk/products/1957-chevrolet-corvette-1 |
+| JLMC020B-03 | Johnny Lightning | 1967 Plymouth GTX Convertible | Plymouth | 1:64 | yes | JL-JLMC020B-03 | https://modelmatic.uk/products/1967-plymouth-gtx-convertible-3 |
+| JLMC020B-02 | Johnny Lightning | 1963 Ford Galaxie 500 | Ford | 1:64 | yes | JL-JLMC020B-02 | https://modelmatic.uk/products/1963-ford-galaxie-503 |
+| JLMC020B-01 | Johnny Lightning | 1962 Chevrolet Corvair | Chevrolet | 1:64 | yes | JL-JLMC020B-01 | https://modelmatic.uk/products/1962-chevrolet-corvair |
+| JLMC020A-06 | Johnny Lightning | 1970 Plymouth Cuda | Plymouth | 1:64 | yes | JL-JLMC020A-06 | https://modelmatic.uk/products/1970-plymouth-cuda |
+| JLMC020A-04 | Johnny Lightning | 1957 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC020A-04 | https://modelmatic.uk/products/1957-chevrolet-corvette |
+| JLMC020A-03 | Johnny Lightning | 1967 Plymouth GTX Convertible | Plymouth | 1:64 | yes | JL-JLMC020A-03 | https://modelmatic.uk/products/1967-plymouth-gtx-convertible-2 |
+| JLMC020A-02 | Johnny Lightning | 1963 Ford Galaxie 500 | Ford | 1:64 | yes | JL-JLMC020A-02 | https://modelmatic.uk/products/1963-ford-galaxie-502 |
+| JLMC020A-01 | Johnny Lightning | 1962 Chevrolet Corvair, SUNOCO | Chevrolet | 1:64 | yes | JL-JLMC020A-01 | https://modelmatic.uk/products/1962-chevrolet-corvair-sunoco |
+| 64202-B-06 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64202-B-06 | https://modelmatic.uk/products/1964-plymouth-barracuda-5 |
+| 64202-B-05 | Auto World | 1970 Dodge Challenger R/T | Dodge | 1:64 | yes | AW-64202-B-05 | https://modelmatic.uk/products/1970-dodge-challenger-r-t-3 |
+| 64202-B-04 | Auto World | 1961 Dodge Dart Phoenix | Dodge | 1:64 | yes | AW-64202-B-04 | https://modelmatic.uk/products/1961-dodge-dart-phoenix-4 |
+| 64202-B-03 | Auto World | 1966 Mercury Comet Cyclone GT | Mercury | 1:64 | yes | AW-64202-B-03 | https://modelmatic.uk/products/1966-mercury-comet-cyclone-gt-3 |
+| 64202-B-01 | Auto World | 1969 Chevy Kingswood Estate | Chevrolet | 1:64 | yes | AW-64202-B-01 | https://modelmatic.uk/products/1969-chevy-kingswood-estate-2 |
+| 64202-A-06 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64202-A-06 | https://modelmatic.uk/products/1964-plymouth-barracuda-4 |
+| 64202-A-05 | Auto World | 1970 Dodge Challenger R/T | Dodge | 1:64 | yes | AW-64202-A-05 | https://modelmatic.uk/products/1970-dodge-challenger-r-t-2 |
+| 64202-A-04 | Auto World | 1961 Dodge Dart Phoenix | Dodge | 1:64 | yes | AW-64202-A-04 | https://modelmatic.uk/products/1961-dodge-dart-phoenix-3 |
+| 64202-A-03 | Auto World | 1966 Mercury Comet Cyclone GT | Mercury | 1:64 | yes | AW-64202-A-03 | https://modelmatic.uk/products/1966-mercury-comet-cyclone-gt-2 |
+| 64202-A-01 | Auto World | 1969 Chevy Kingswood Estate | Chevrolet | 1:64 | yes | AW-64202-A-01 | https://modelmatic.uk/products/1969-chevy-kingswood-estate-1 |
+| 64222-B-06 | Auto World | 2011 Chevrolet Corvette Z06 (Gulf Oil) | Chevrolet | 1:64 | yes | AW-64222-B-06 | https://modelmatic.uk/products/2011-chevrolet-corvette-z06-gulf-oil |
+| 64222-B-05 | Auto World | 1974 Buick Estate Wagon | Buick | 1:64 | yes | AW-64222-B-05 | https://modelmatic.uk/products/1974-buick-estate-wagon-1 |
+| 64222-B-04 | Auto World | 1964 Ford Galaxie 500 XL | Ford | 1:64 | yes | AW-64222-B-04 | https://modelmatic.uk/products/1964-ford-galaxie-500-xl-3 |
+| 64222-B-03 | Auto World | 1962 Chevy Impala SS Convertible | Chevrolet | 1:64 | yes | AW-64222-B-03 | https://modelmatic.uk/products/1962-chevy-impala-ss-convertible-1 |
+| 64222-B-02 | Auto World | 1973 Chevy Cheyenne Stepside | Chevrolet | 1:64 | yes | AW-64222-B-02 | https://modelmatic.uk/products/1973-chevy-cheyenne-stepside-1 |
+| 64222-B-01 | Auto World | 1973 Chevy Cheyenne Fleetside | Chevrolet | 1:64 | yes | AW-64222-B-01 | https://modelmatic.uk/products/1973-chevy-cheyenne-fleetside-1 |
+| 64222-A-06 | Auto World | 2011 Chevrolet Corvette Z06 (Gulf Oil) | Chevrolet | 1:64 | yes | AW-64222-A-06 | https://modelmatic.uk/products/2011-chevrolet-corvette-z06-3 |
+| 64222-A-05 | Auto World | 1974 Buick Estate Wagon | Buick | 1:64 | yes | AW-64222-A-05 | https://modelmatic.uk/products/1974-buick-estate-wagon |
+| 64222-A-04 | Auto World | 1964 Ford Galaxie 500 XL | Ford | 1:64 | yes | AW-64222-A-04 | https://modelmatic.uk/products/1964-ford-galaxie-500-xl-2 |
+| 64222-A-03 | Auto World | 1962 Chevy Impala SS Convertible | Chevrolet | 1:64 | yes | AW-64222-A-03 | https://modelmatic.uk/products/1962-chevy-impala-ss-convertible |
+| 64222-A-02 | Auto World | 1973 Chevy Cheyenne Stepside | Chevrolet | 1:64 | yes | AW-64222-A-02 | https://modelmatic.uk/products/1973-chevy-cheyenne-stepside |
+| 64222-A-01 | Auto World | 1973 Chevy Cheyenne Fleetside | Chevrolet | 1:64 | yes | AW-64222-A-01 | https://modelmatic.uk/products/1973-chevy-cheyenne-fleetside |
+| JLBT011A-03 | Johnny Lightning | 1965 Ford Ranchero with Vintage Fishing Boat | Ford | 1:64 | yes | JL-JLBT011A-03 | https://modelmatic.uk/products/1965-ford-ranchero-with-vintage-fishing-boat |
+| JLBT011A-02 | Johnny Lightning | 1959 Chevrolet El Camino with Vintage Barrelback Wood Boat | Chevrolet | 1:64 | yes | JL-JLBT011A-02 | https://modelmatic.uk/products/1959-chevrolet-el-camino-with-vintage-barrelback-wood-boat |
+| JLBT011A-01 | Johnny Lightning | 1950 Chevrolet Suburban with Vintage Speedster Wood Boat | Chevrolet | 1:64 | yes | JL-JLBT011A-01 | https://modelmatic.uk/products/1950-chevrolet-suburban-with-vintage-speedster-wood-boat |
+| JLBT011B-03 | Johnny Lightning | 1965 Ford Ranchero with Vintage Fishing Boat | Ford | 1:64 | yes | JL-JLBT011B-03 | https://modelmatic.uk/products/1965-ford-ranchero-with-vintage-fishing-boat-1 |
+| JLBT011B-02 | Johnny Lightning | 1959 Chevrolet El Camino with Vintage Barrelback Wood Boat | Chevrolet | 1:64 | yes | JL-JLBT011B-02 | https://modelmatic.uk/products/1959-chevrolet-el-camino-with-vintage-barrelback-wood-boat-1 |
+| JLBT011B-01 | Johnny Lightning | 1950 Chevrolet Suburban with Vintage Speedster Wood Boat | Chevrolet | 1:64 | yes | JL-JLBT011B-01 | https://modelmatic.uk/products/1950-chevrolet-suburban-with-vintage-speedster-wood-boat-1 |
+| JLMC019B-06 | Johnny Lightning | 1969 Oldsmobile Cutlass S W-31 | Oldsmobile | 1:64 | yes | JL-JLMC019B-06 | https://modelmatic.uk/products/1969-oldsmobile-cutlass-s-w-32 |
+| JLMC019B-05 | Johnny Lightning | 1969 Pontiac GTO Judge | Pontiac | 1:64 | yes | JL-JLMC019B-05 | https://modelmatic.uk/products/1969-pontiac-gto-judge-10 |
+| JLMC019B-04 | Johnny Lightning | 1969 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC019B-04 | https://modelmatic.uk/products/1969-chevrolet-corvette-1 |
+| JLMC019B-03 | Johnny Lightning | 1969 Shelby GT500 Mustang | Shelby | 1:64 | yes | JL-JLMC019B-03 | https://modelmatic.uk/products/1969-shelby-gt500-mustang-1 |
+| JLMC019B-02 | Johnny Lightning | 1969 Chevrolet Camaro SS | Chevrolet | 1:64 | yes | JL-JLMC019B-02 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-3 |
+| JLMC019A-06 | Johnny Lightning | 1969 Oldsmobile Cutlass S W-31 | Oldsmobile | 1:64 | yes | JL-JLMC019A-06 | https://modelmatic.uk/products/1969-oldsmobile-cutlass-s-w-31 |
+| JLMC019A-05 | Johnny Lightning | 1969 Pontiac GTO Judge | Pontiac | 1:64 | yes | JL-JLMC019A-05 | https://modelmatic.uk/products/1969-pontiac-gto-judge-9 |
+| JLMC019A-04 | Johnny Lightning | 1969 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC019A-04 | https://modelmatic.uk/products/1969-chevrolet-corvette |
+| JLMC019A-03 | Johnny Lightning | 1969 Shelby GT500 Mustang | Shelby | 1:64 | yes | JL-JLMC019A-03 | https://modelmatic.uk/products/1969-shelby-gt500-mustang |
+| JLMC019A-02 | Johnny Lightning | 1969 Chevrolet Camaro SS | Chevrolet | 1:64 | yes | JL-JLMC019A-02 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-2 |
+| JLCG018A-06 | Johnny Lightning | George Barris Fireball 500 | Other | 1:64 | yes | JL-JLCG018A-06 | https://modelmatic.uk/products/george-barris-fireball-500 |
+| JLCG018A-05 | Johnny Lightning | 1934 Ford Coupe | Ford | 1:64 | yes | JL-JLCG018A-05 | https://modelmatic.uk/products/1934-ford-coupe |
+| JLCG018A-04 | Johnny Lightning | 1965 Shelby Cobra Daytona Coupe | Shelby | 1:64 | yes | JL-JLCG018A-04 | https://modelmatic.uk/products/1965-shelby-cobra-daytona-coupe |
+| JLCG018A-03 | Johnny Lightning | 1969 Chevrolet Impala Convertible | Chevrolet | 1:64 | yes | JL-JLCG018A-03 | https://modelmatic.uk/products/1969-chevrolet-impala-convertible |
+| JLCG018A-02 | Johnny Lightning | 1970 Plymouth Superbird | Plymouth | 1:64 | yes | JL-JLCG018A-02 | https://modelmatic.uk/products/1970-plymouth-superbird-2 |
+| JLCG018A-01 | Johnny Lightning | 1966 Volkswagen Beetle | Volkswagen | 1:64 | yes | JL-JLCG018A-01 | https://modelmatic.uk/products/1966-volkswagen-beetle |
+| JLCG018B-06 | Johnny Lightning | George Barris Fireball 500 | Other | 1:64 | yes | JL-JLCG018B-06 | https://modelmatic.uk/products/george-barris-fireball-501 |
+| JLCG018B-05 | Johnny Lightning | 1934 Ford Coupe | Ford | 1:64 | yes | JL-JLCG018B-05 | https://modelmatic.uk/products/1934-ford-coupe-1 |
+| JLCG018B-04 | Johnny Lightning | 1965 Shelby Cobra Daytona Coupe | Shelby | 1:64 | yes | JL-JLCG018B-04 | https://modelmatic.uk/products/1965-shelby-cobra-daytona-coupe-1 |
+| JLCG018B-03 | Johnny Lightning | 1969 Chevrolet Impala Convertible | Chevrolet | 1:64 | yes | JL-JLCG018B-03 | https://modelmatic.uk/products/1969-chevrolet-impala-convertible-1 |
+| JLCG018B-02 | Johnny Lightning | 1970 Plymouth Superbird | Plymouth | 1:64 | yes | JL-JLCG018B-02 | https://modelmatic.uk/products/1970-plymouth-superbird-3 |
+| JLCG018B-01 | Johnny Lightning | 1966 Volkswagen Beetle | Volkswagen | 1:64 | yes | JL-JLCG018B-01 | https://modelmatic.uk/products/1966-volkswagen-beetle-1 |
+| JLTG001B-03 | Johnny Lightning | 1998 Jeep Cherokee with Food Truck | Jeep | 1:64 | yes | JL-JLTG001B-03 | https://modelmatic.uk/products/1998-jeep-cherokee-with-food-truck-1 |
+| JLTG001B-02 | Johnny Lightning | 1965 Volkswagen Transporter in with Vintage Mobile Home | Volkswagen | 1:64 | yes | JL-JLTG001B-02 | https://modelmatic.uk/products/1965-volkswagen-transporter-in-with-vintage-mobile-home-1 |
+| JLTG001B-01 | Johnny Lightning | 1965 Chevrolet El Camino with Parade Float | Chevrolet | 1:64 | yes | JL-JLTG001B-01 | https://modelmatic.uk/products/1965-chevrolet-el-camino-with-parade-float-1 |
+| JLTG001A-03 | Johnny Lightning | 1998 Jeep Cherokee with Food Truck | Jeep | 1:64 | yes | JL-JLTG001A-03 | https://modelmatic.uk/products/1998-jeep-cherokee-with-food-truck |
+| JLTG001A-02 | Johnny Lightning | 1965 Volkswagen Transporter in with Vintage Mobile Home | Volkswagen | 1:64 | yes | JL-JLTG001A-02 | https://modelmatic.uk/products/1965-volkswagen-transporter-in-with-vintage-mobile-home |
+| JLTG001A-01 | Johnny Lightning | 1965 Chevrolet El Camino with Parade Float | Chevrolet | 1:64 | yes | JL-JLTG001A-01 | https://modelmatic.uk/products/1965-chevrolet-el-camino-with-parade-float |
+| JLSF012-B-06 | Johnny Lightning | 1990 Nissan 240SX | Nissan | 1:64 | yes | JL-JLSF012-B-06 | https://modelmatic.uk/products/1990-nissan-240sx-1 |
+| JLSF012-B-05 | Johnny Lightning | 1968 Ford Bronco | Ford | 1:64 | yes | JL-JLSF012-B-05 | https://modelmatic.uk/products/1968-ford-bronco-1 |
+| JLSF012-B-04 | Johnny Lightning | 1976 Dodge Aspen | Dodge | 1:64 | yes | JL-JLSF012-B-04 | https://modelmatic.uk/products/1976-dodge-aspen-1 |
+| JLSF012-B-03 | Johnny Lightning | 1994 Ford Mustang | Ford | 1:64 | yes | JL-JLSF012-B-03 | https://modelmatic.uk/products/1994-ford-mustang-1 |
+| JLSF012-B-02 | Johnny Lightning | 1955 Chrysler 300C | Chrysler | 1:64 | yes | JL-JLSF012-B-02 | https://modelmatic.uk/products/1955-chrysler-300c-1 |
+| JLSF012-B-01 | Johnny Lightning | 1962 Chevrolet Bel Air Bubbletop | Chevrolet | 1:64 | yes | JL-JLSF012-B-01 | https://modelmatic.uk/products/1962-chevrolet-bel-air-bubbletop-1 |
+| JLSF012-A-06 | Johnny Lightning | 1990 Nissan 240SX | Nissan | 1:64 | yes | JL-JLSF012-A-06 | https://modelmatic.uk/products/1990-nissan-240sx |
+| JLSF012-A-05 | Johnny Lightning | 1968 Ford Bronco | Ford | 1:64 | yes | JL-JLSF012-A-05 | https://modelmatic.uk/products/1968-ford-bronco |
+| JLSF012-A-04 | Johnny Lightning | 1976 Dodge Aspen | Dodge | 1:64 | yes | JL-JLSF012-A-04 | https://modelmatic.uk/products/1976-dodge-aspen |
+| JLSF012-A-03 | Johnny Lightning | 1994 Ford Mustang | Ford | 1:64 | yes | JL-JLSF012-A-03 | https://modelmatic.uk/products/1994-ford-mustang |
+| JLSF012-A-02 | Johnny Lightning | 1955 Chrysler 300C | Chrysler | 1:64 | yes | JL-JLSF012-A-02 | https://modelmatic.uk/products/1955-chrysler-300c |
+| JLSF012-A-01 | Johnny Lightning | 1962 Chevrolet Bel Air Bubbletop | Chevrolet | 1:64 | yes | JL-JLSF012-A-01 | https://modelmatic.uk/products/1962-chevrolet-bel-air-bubbletop |
+| 64212-B-06 | Auto World | 1963 Dodge Polara 500 Max Wedge | Dodge | 1:64 | yes | AW-64212-B-06 | https://modelmatic.uk/products/1963-dodge-polara-500-max-wedge-1 |
+| 64212-B-05 | Auto World | 1966 Chevrolet Impala SS | Chevrolet | 1:64 | yes | AW-64212-B-05 | https://modelmatic.uk/products/1966-chevrolet-impala-ss-1 |
+| 64212-B-04 | Auto World | 1962 Chevrolet Impala SS | Chevrolet | 1:64 | yes | AW-64212-B-04 | https://modelmatic.uk/products/1962-chevrolet-impala-ss-1 |
+| 64212-B-02 | Auto World | 1976 Buick Estate Wagon | Buick | 1:64 | yes | AW-64212-B-02 | https://modelmatic.uk/products/1976-buick-estate-wagon-1 |
+| 64212-A-06 | Auto World | 1963 Dodge Polara 500 Max Wedge | Dodge | 1:64 | yes | AW-64212-A-06 | https://modelmatic.uk/products/1963-dodge-polara-500-max-wedge |
+| 64212-A-05 | Auto World | 1966 Chevrolet Impala SS | Chevrolet | 1:64 | yes | AW-64212-A-05 | https://modelmatic.uk/products/1966-chevrolet-impala-ss |
+| 64212-A-04 | Auto World | 1962 Chevrolet Impala SS | Chevrolet | 1:64 | yes | AW-64212-A-04 | https://modelmatic.uk/products/1962-chevrolet-impala-ss |
+| 64212-A-02 | Auto World | 1976 Buick Estate Wagon | Buick | 1:64 | yes | AW-64212-A-02 | https://modelmatic.uk/products/1976-buick-estate-wagon |
+| JLSF010-B-06 | Johnny Lightning | 2004 Mitsubishi Lancer Evolution | Mitsubishi | 1:64 | yes | JL-JLSF010-B-06 | https://modelmatic.uk/products/2004-mitsubishi-lancer-evolution-3 |
+| JLSF010-B-05 | Johnny Lightning | 1950 Chevrolet Suburban | Chevrolet | 1:64 | yes | JL-JLSF010-B-05 | https://modelmatic.uk/products/1950-chevrolet-suburban-1 |
+| JLSF010-B-04 | Johnny Lightning | 1951 Volkswagen Split-Window Beetle | Volkswagen | 1:64 | yes | JL-JLSF010-B-04 | https://modelmatic.uk/products/1951-volkswagen-split-window-beetle-1 |
+| JLSF010-B-03 | Johnny Lightning | 1959 Chevrolet El Camino | Chevrolet | 1:64 | yes | JL-JLSF010-B-03 | https://modelmatic.uk/products/1959-chevrolet-el-camino-1 |
+| JLSF010-B-02 | Johnny Lightning | 1951 Hudson Hornet | Other | 1:64 | yes | JL-JLSF010-B-02 | https://modelmatic.uk/products/1951-hudson-hornet-1 |
+| JLSF010-A-06 | Johnny Lightning | 2004 Mitsubishi Lancer Evolution | Mitsubishi | 1:64 | yes | JL-JLSF010-A-06 | https://modelmatic.uk/products/2004-mitsubishi-lancer-evolution-2 |
+| JLSF010-A-05 | Johnny Lightning | 1950 Chevrolet Suburban | Chevrolet | 1:64 | yes | JL-JLSF010-A-05 | https://modelmatic.uk/products/1950-chevrolet-suburban |
+| JLSF010-A-04 | Johnny Lightning | 1951 Volkswagen Split-Window Beetle | Volkswagen | 1:64 | yes | JL-JLSF010-A-04 | https://modelmatic.uk/products/1951-volkswagen-split-window-beetle |
+| JLSF010-A-03 | Johnny Lightning | 1959 Chevrolet El Camino | Chevrolet | 1:64 | yes | JL-JLSF010-A-03 | https://modelmatic.uk/products/1959-chevrolet-el-camino |
+| JLSF010-A-02 | Johnny Lightning | 1951 Hudson Hornet | Other | 1:64 | yes | JL-JLSF010-A-02 | https://modelmatic.uk/products/1951-hudson-hornet |
+| JLCG016B-06 | Johnny Lightning | 2004 Nissan 350Z | Nissan | 1:64 | yes | JL-JLCG016B-06 | https://modelmatic.uk/products/2004-nissan-350z-1 |
+| JLCG016B-05 | Johnny Lightning | 1969 Pontiac Firebird Convertible | Pontiac | 1:64 | yes | JL-JLCG016B-05 | https://modelmatic.uk/products/1969-pontiac-firebird-convertible-1 |
+| JLCG016B-04 | Johnny Lightning | 1967 Plymouth Barracuda | Plymouth | 1:64 | yes | JL-JLCG016B-04 | https://modelmatic.uk/products/1967-plymouth-barracuda-1 |
+| JLCG016B-03 | Johnny Lightning | 2004 Mitsubishi Lancer Evolution | Mitsubishi | 1:64 | yes | JL-JLCG016B-03 | https://modelmatic.uk/products/2004-mitsubishi-lancer-evolution-1 |
+| JLCG016B-02 | Johnny Lightning | 1956 Chevrolet Bel Air Convertible | Chevrolet | 1:64 | yes | JL-JLCG016B-02 | https://modelmatic.uk/products/1956-chevrolet-bel-air-convertible-1 |
+| JLCG016B-01 | Johnny Lightning | 1973 Ford Mustang Mach 1 | Ford | 1:64 | yes | JL-JLCG016B-01 | https://modelmatic.uk/products/1973-ford-mustang-mach-2 |
+| JLCG016A-06 | Johnny Lightning | 2004 Nissan 350Z | Nissan | 1:64 | yes | JL-JLCG016A-06 | https://modelmatic.uk/products/2004-nissan-350z |
+| JLCG016A-05 | Johnny Lightning | 1969 Pontiac Firebird Convertible | Pontiac | 1:64 | yes | JL-JLCG016A-05 | https://modelmatic.uk/products/1969-pontiac-firebird-convertible |
+| JLCG016A-04 | Johnny Lightning | 1967 Plymouth Barracuda | Plymouth | 1:64 | yes | JL-JLCG016A-04 | https://modelmatic.uk/products/1967-plymouth-barracuda |
+| JLCG016A-03 | Johnny Lightning | 2004 Mitsubishi Lancer Evolution | Mitsubishi | 1:64 | yes | JL-JLCG016A-03 | https://modelmatic.uk/products/2004-mitsubishi-lancer-evolution |
+| JLCG016A-02 | Johnny Lightning | 1956 Chevrolet Bel Air Convertible | Chevrolet | 1:64 | yes | JL-JLCG016A-02 | https://modelmatic.uk/products/1956-chevrolet-bel-air-convertible |
+| JLCG016A-01 | Johnny Lightning | 1973 Ford Mustang Mach 1 | Ford | 1:64 | yes | JL-JLCG016A-01 | https://modelmatic.uk/products/1973-ford-mustang-mach-1 |
+| JLCG015B-06 | Johnny Lightning | 1967 Buick GS 400 | Buick | 1:64 | yes | JL-JLCG015B-06 | https://modelmatic.uk/products/1967-buick-gs-401 |
+| JLCG015B-05 | Johnny Lightning | 1978 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | JL-JLCG015B-05 | https://modelmatic.uk/products/1978-pontiac-firebird-trans-am-1 |
+| JLCG015B-04 | Johnny Lightning | 1972 Oldsmobile Cutlass 442 Convertible | Oldsmobile | 1:64 | yes | JL-JLCG015B-04 | https://modelmatic.uk/products/1972-oldsmobile-cutlass-442-convertible-1 |
+| JLCG015B-03 | Johnny Lightning | 1965 Chevrolet Chevelle 2-Door Wagon | Chevrolet | 1:64 | yes | JL-JLCG015B-03 | https://modelmatic.uk/products/1965-chevrolet-chevelle-2-door-wagon-1 |
+| JLCG015B-01 | Johnny Lightning | 1968 AMC Javelin SST | AMC | 1:64 | yes | JL-JLCG015B-01 | https://modelmatic.uk/products/1968-amc-javelin-sst-1 |
+| JLCG015A-06 | Johnny Lightning | 1967 Buick GS 400 | Buick | 1:64 | yes | JL-JLCG015A-06 | https://modelmatic.uk/products/1967-buick-gs-400 |
+| JLCG015A-05 | Johnny Lightning | 1978 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | JL-JLCG015A-05 | https://modelmatic.uk/products/1978-pontiac-firebird-trans-am |
+| JLCG015A-04 | Johnny Lightning | 1972 Oldsmobile Cutlass 442 Convertible | Oldsmobile | 1:64 | yes | JL-JLCG015A-04 | https://modelmatic.uk/products/1972-oldsmobile-cutlass-442-convertible |
+| JLCG015A-03 | Johnny Lightning | 1965 Chevrolet Chevelle 2-Door Wagon | Chevrolet | 1:64 | yes | JL-JLCG015A-03 | https://modelmatic.uk/products/1965-chevrolet-chevelle-2-door-wagon |
+| JLCG015A-01 | Johnny Lightning | 1968 AMC Javelin SST | AMC | 1:64 | yes | JL-JLCG015A-01 | https://modelmatic.uk/products/1968-amc-javelin-sst |
+| 64192-B-05 | Auto World | 1969 Pontiac Firebird | Pontiac | 1:64 | yes | AW-64192-B-05 | https://modelmatic.uk/products/1969-pontiac-firebird-2 |
+| 64192-B-03 | Auto World | 1965 Ford GT40 (Gulf Oil) | Ford | 1:64 | yes | AW-64192-B-03 | https://modelmatic.uk/products/1965-ford-gt40-gulf-oil-1 |
+| 64192-B-02 | Auto World | 1962 Chevrolet Impala Convertible | Chevrolet | 1:64 | yes | AW-64192-B-02 | https://modelmatic.uk/products/1962-chevrolet-impala-convertible-1 |
+| 64192-B-01 | Auto World | 1975 Buick Estate Wagon | Buick | 1:64 | yes | AW-64192-B-01 | https://modelmatic.uk/products/1975-buick-estate-wagon-1 |
+| JLMC014B-06 | Johnny Lightning | 1999 Ford Mustang GT | Ford | 1:64 | yes | JL-JLMC014B-06 | https://modelmatic.uk/products/1999-ford-mustang-gt-1 |
+| JLMC014B-05 | Johnny Lightning | 1999 Pontiac Firebird Trans Am WS6 | Pontiac | 1:64 | yes | JL-JLMC014B-05 | https://modelmatic.uk/products/1999-pontiac-firebird-trans-am-ws6-1 |
+| JLMC014B-03 | Johnny Lightning | 1980 Chevrolet Malibu | Chevrolet | 1:64 | yes | JL-JLMC014B-03 | https://modelmatic.uk/products/1980-chevrolet-malibu-1 |
+| JLMC014B-02 | Johnny Lightning | 1988 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC014B-02 | https://modelmatic.uk/products/1988-chevrolet-corvette-1 |
+| JLMC014B-01 | Johnny Lightning | 1983 Olds Cutlass Supreme | Other | 1:64 | yes | JL-JLMC014B-01 | https://modelmatic.uk/products/1983-olds-cutlass-supreme-1 |
+| JLMC014A-06 | Johnny Lightning | 1999 Ford Mustang GT | Ford | 1:64 | yes | JL-JLMC014A-06 | https://modelmatic.uk/products/1999-ford-mustang-gt |
+| JLMC014A-05 | Johnny Lightning | 1999 Pontiac Firebird Trans Am WS6 | Pontiac | 1:64 | yes | JL-JLMC014A-05 | https://modelmatic.uk/products/1999-pontiac-firebird-trans-am-ws6 |
+| JLMC014A-03 | Johnny Lightning | 1980 Chevrolet Malibu | Chevrolet | 1:64 | yes | JL-JLMC014A-03 | https://modelmatic.uk/products/1980-chevrolet-malibu |
+| JLMC014A-02 | Johnny Lightning | 1988 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC014A-02 | https://modelmatic.uk/products/1988-chevrolet-corvette |
+| JLMC017B-06 | Johnny Lightning | 1970 Dodge Dart Swinger | Dodge | 1:64 | yes | JL-JLMC017B-06 | https://modelmatic.uk/products/1970-dodge-dart-swinger-1 |
+| JLMC017B-05 | Johnny Lightning | 1970 Chevrolet Monte Carlo | Chevrolet | 1:64 | yes | JL-JLMC017B-05 | https://modelmatic.uk/products/1970-chevrolet-monte-carlo-1 |
+| JLMC017B-04 | Johnny Lightning | 1996 Chevrolet Camaro Z28 | Chevrolet | 1:64 | yes | JL-JLMC017B-04 | https://modelmatic.uk/products/1996-chevrolet-camaro-z28-1 |
+| JLMC017B-03 | Johnny Lightning | 1978 Ford Mustang Cobra II | Ford | 1:64 | yes | JL-JLMC017B-03 | https://modelmatic.uk/products/1978-ford-mustang-cobra-ii-1 |
+| JLMC017B-02 | Johnny Lightning | 1972 Plymouth Satellite Sebring Plus | Plymouth | 1:64 | yes | JL-JLMC017B-02 | https://modelmatic.uk/products/1972-plymouth-satellite-sebring-plus-1 |
+| JLMC017B-01 | Johnny Lightning | 1966 Chevrolet Nova SS | Chevrolet | 1:64 | yes | JL-JLMC017B-01 | https://modelmatic.uk/products/1966-chevrolet-nova-ss-1 |
+| JLMC017A-06 | Johnny Lightning | 1970 Dodge Dart Swinger | Dodge | 1:64 | yes | JL-JLMC017A-06 | https://modelmatic.uk/products/1970-dodge-dart-swinger |
+| JLMC017A-05 | Johnny Lightning | 1970 Chevrolet Monte Carlo | Chevrolet | 1:64 | yes | JL-JLMC017A-05 | https://modelmatic.uk/products/1970-chevrolet-monte-carlo |
+| JLMC017A-04 | Johnny Lightning | 1996 Chevrolet Camaro Z28 | Chevrolet | 1:64 | yes | JL-JLMC017A-04 | https://modelmatic.uk/products/1996-chevrolet-camaro-z28 |
+| JLMC017A-03 | Johnny Lightning | 1978 Ford Mustang Cobra II | Ford | 1:64 | yes | JL-JLMC017A-03 | https://modelmatic.uk/products/1978-ford-mustang-cobra-ii |
+| JLMC017A-02 | Johnny Lightning | 1972 Plymouth Satellite Sebring Plus | Plymouth | 1:64 | yes | JL-JLMC017A-02 | https://modelmatic.uk/products/1972-plymouth-satellite-sebring-plus |
+| JLMC017A-01 | Johnny Lightning | 1966 Chevrolet Nova SS | Chevrolet | 1:64 | yes | JL-JLMC017A-01 | https://modelmatic.uk/products/1966-chevrolet-nova-ss |
+| JLMC016B-06 | Johnny Lightning | 1967 Chevrolet Camaro Z28 | Chevrolet | 1:64 | yes | JL-JLMC016B-06 | https://modelmatic.uk/products/1967-chevrolet-camaro-z28-1 |
+| JLMC016B-05 | Johnny Lightning | 1967 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLMC016B-05 | https://modelmatic.uk/products/1967-pontiac-gto-1 |
+| JLMC016B-04 | Johnny Lightning | 1970 Ford Mustang Boss 429 | Ford | 1:64 | yes | JL-JLMC016B-04 | https://modelmatic.uk/products/1970-ford-mustang-boss-432 |
+| JLMC016B-03 | Johnny Lightning | 1972 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC016B-03 | https://modelmatic.uk/products/1972-chevrolet-corvette-1 |
+| JLMC016B-01 | Johnny Lightning | 1967 Plymouth GTX Convertible | Plymouth | 1:64 | yes | JL-JLMC016B-01 | https://modelmatic.uk/products/1967-plymouth-gtx-convertible-1 |
+| JLMC016A-06 | Johnny Lightning | 1967 Chevrolet Camaro Z28 | Chevrolet | 1:64 | yes | JL-JLMC016A-06 | https://modelmatic.uk/products/1967-chevrolet-camaro-z28 |
+| JLMC016A-05 | Johnny Lightning | 1967 Pontiac GTO | Pontiac | 1:64 | yes | JL-JLMC016A-05 | https://modelmatic.uk/products/1967-pontiac-gto |
+| JLMC016A-04 | Johnny Lightning | 1970 Ford Mustang Boss 429 | Ford | 1:64 | yes | JL-JLMC016A-04 | https://modelmatic.uk/products/1970-ford-mustang-boss-431 |
+| JLMC016A-03 | Johnny Lightning | 1972 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLMC016A-03 | https://modelmatic.uk/products/1972-chevrolet-corvette |
+| JLMC016A-01 | Johnny Lightning | 1967 Plymouth GTX Convertible | Plymouth | 1:64 | yes | JL-JLMC016A-01 | https://modelmatic.uk/products/1967-plymouth-gtx-convertible |
+| JLMC014A-01 | Johnny Lightning | 1983 Olds Cutlass Supreme | Other | 1:64 | yes | JL-JLMC014A-01 | https://modelmatic.uk/products/1983-olds-cutlass-supreme |
+| JLSF009-B-06 | Johnny Lightning | 1996 Honda Civic Hatchback | Honda | 1:64 | yes | JL-JLSF009-B-06 | https://modelmatic.uk/products/1996-honda-civic-hatchback-1 |
+| JLSF009-B-05 | Johnny Lightning | 1977 Ford Econoline Van | Ford | 1:64 | yes | JL-JLSF009-B-05 | https://modelmatic.uk/products/1977-ford-econoline-van-1 |
+| JLSF009-B-04 | Johnny Lightning | 1975 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLSF009-B-04 | https://modelmatic.uk/products/1975-chevrolet-corvette-1 |
+| JLSF009-B-03 | Johnny Lightning | 1973 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | JL-JLSF009-B-03 | https://modelmatic.uk/products/1973-pontiac-firebird-trans-am-1 |
+| JLSF009-B-02 | Johnny Lightning | 1970 Plymouth Superbird | Plymouth | 1:64 | yes | JL-JLSF009-B-02 | https://modelmatic.uk/products/1970-plymouth-superbird-1 |
+| JLSF009-B-01 | Johnny Lightning | 1965 Chevelle Station Wagon | Other | 1:64 | yes | JL-JLSF009-B-01 | https://modelmatic.uk/products/1965-chevelle-station-wagon-1 |
+| JLSF009-A-06 | Johnny Lightning | 1996 Honda Civic Hatchback | Honda | 1:64 | yes | JL-JLSF009-A-06 | https://modelmatic.uk/products/1996-honda-civic-hatchback |
+| JLSF009-A-05 | Johnny Lightning | 1977 Ford Econoline Van | Ford | 1:64 | yes | JL-JLSF009-A-05 | https://modelmatic.uk/products/1977-ford-econoline-van |
+| JLSF009-A-04 | Johnny Lightning | 1975 Chevrolet Corvette | Chevrolet | 1:64 | yes | JL-JLSF009-A-04 | https://modelmatic.uk/products/1975-chevrolet-corvette |
+| JLSF009-A-03 | Johnny Lightning | 1973 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | JL-JLSF009-A-03 | https://modelmatic.uk/products/1973-pontiac-firebird-trans-am |
+| JLSF009-A-02 | Johnny Lightning | 1970 Plymouth Superbird | Plymouth | 1:64 | yes | JL-JLSF009-A-02 | https://modelmatic.uk/products/1970-plymouth-superbird |
+| JLSF009-A-01 | Johnny Lightning | 1965 Chevelle Station Wagon | Other | 1:64 | yes | JL-JLSF009-A-01 | https://modelmatic.uk/products/1965-chevelle-station-wagon |
+| JLSF008-B-06 | Johnny Lightning | 1964 Oldsmobile Vista Cruiser | Oldsmobile | 1:64 | yes | JL-JLSF008-B-06 | https://modelmatic.uk/products/1964-oldsmobile-vista-cruiser-1 |
+| JLSF008-B-04 | Johnny Lightning | 1987 Chevrolet Camaro Z28 IROC-Z | Chevrolet | 1:64 | yes | JL-JLSF008-B-04 | https://modelmatic.uk/products/1987-chevrolet-camaro-z28-iroc-z-1 |
+| JLSF008-B-03 | Johnny Lightning | 1970 Plymouth GTX | Plymouth | 1:64 | yes | JL-JLSF008-B-03 | https://modelmatic.uk/products/1970-plymouth-gtx-5 |
+| JLSF008-B-02 | Johnny Lightning | 1968 Chevrolet Chevelle SS 396 | Chevrolet | 1:64 | yes | JL-JLSF008-B-02 | https://modelmatic.uk/products/1968-chevrolet-chevelle-ss-398 |
+| JLSF008-B-01 | Johnny Lightning | 1970 Dodge Charger | Dodge | 1:64 | yes | JL-JLSF008-B-01 | https://modelmatic.uk/products/1970-dodge-charger-1 |
+| JLSF008-A-06 | Johnny Lightning | 1964 Oldsmobile Vista Cruiser | Oldsmobile | 1:64 | yes | JL-JLSF008-A-06 | https://modelmatic.uk/products/1964-oldsmobile-vista-cruiser |
+| JLSF008-A-04 | Johnny Lightning | 1987 Chevrolet Camaro Z28 IROC-Z | Chevrolet | 1:64 | yes | JL-JLSF008-A-04 | https://modelmatic.uk/products/1987-chevrolet-camaro-z28-iroc-z |
+| JLSF008-A-03 | Johnny Lightning | 1970 Plymouth GTX | Plymouth | 1:64 | yes | JL-JLSF008-A-03 | https://modelmatic.uk/products/1970-plymouth-gtx-4 |
+| JLSF008-A-02 | Johnny Lightning | 1968 Chevrolet Chevelle SS 396 | Chevrolet | 1:64 | yes | JL-JLSF008-A-02 | https://modelmatic.uk/products/1968-chevrolet-chevelle-ss-397 |
+| JLSF008-A-01 | Johnny Lightning | 1970 Dodge Charger | Dodge | 1:64 | yes | JL-JLSF008-A-01 | https://modelmatic.uk/products/1970-dodge-charger |
+| 64192-B-06 | Auto World | 1976 Cadillac Coupe DeVille | Cadillac | 1:64 | yes | AW-64192-B-06 | https://modelmatic.uk/products/1976-cadillac-coupe-deville-2 |
+| 64192-A-06 | Auto World | 1976 Cadillac Coupe DeVille | Cadillac | 1:64 | yes | AW-64192-A-06 | https://modelmatic.uk/products/1976-cadillac-coupe-deville-1 |
+| 64192-A-05 | Auto World | 1969 Pontiac Firebird | Pontiac | 1:64 | yes | AW-64192-A-05 | https://modelmatic.uk/products/1969-pontiac-firebird-1 |
+| 64192-A-03 | Auto World | 1965 Ford GT40 (Gulf Oil) | Ford | 1:64 | yes | AW-64192-A-03 | https://modelmatic.uk/products/1965-ford-gt40-gulf-oil |
+| 64192-A-02 | Auto World | 1962 Chevrolet Impala Convertible | Chevrolet | 1:64 | yes | AW-64192-A-02 | https://modelmatic.uk/products/1962-chevrolet-impala-convertible |
+| 64192-A-01 | Auto World | 1975 Buick Estate Wagon | Buick | 1:64 | yes | AW-64192-A-01 | https://modelmatic.uk/products/1975-buick-estate-wagon |
+| 64182-B-06 | Auto World | 1964 Pontiac Grand Prix | Pontiac | 1:64 | yes | AW-64182-B-06 | https://modelmatic.uk/products/1964-pontiac-grand-prix-3 |
+| 64182-B-05 | Auto World | 1967 Ford Mustang GT | Ford | 1:64 | yes | AW-64182-B-05 | https://modelmatic.uk/products/1967-ford-mustang-gt-2 |
+| 64182-B-04 | Auto World | 1966 Oldsmobile 442 | Oldsmobile | 1:64 | yes | AW-64182-B-04 | https://modelmatic.uk/products/1966-oldsmobile-447 |
+| 64182-B-03 | Auto World | 1962 Chevy Impala Hardtop | Chevrolet | 1:64 | yes | AW-64182-B-03 | https://modelmatic.uk/products/1962-chevy-impala-hardtop-1 |
+| 64182-B-01 | Auto World | 1974 Buick Estate Station Wagon | Buick | 1:64 | yes | AW-64182-B-01 | https://modelmatic.uk/products/1974-buick-estate-station-wagon-1 |
+| 64182-A-06 | Auto World | 1964 Pontiac Grand Prix | Pontiac | 1:64 | yes | AW-64182-A-06 | https://modelmatic.uk/products/1964-pontiac-grand-prix-2 |
+| 64182-A-05 | Auto World | 1967 Ford Mustang GT | Ford | 1:64 | yes | AW-64182-A-05 | https://modelmatic.uk/products/1967-ford-mustang-gt-1 |
+| 64182-A-04 | Auto World | 1966 Oldsmobile 442 | Oldsmobile | 1:64 | yes | AW-64182-A-04 | https://modelmatic.uk/products/1966-oldsmobile-446 |
+| 64182-A-03 | Auto World | 1962 Chevy Impala Hardtop | Chevrolet | 1:64 | yes | AW-64182-A-03 | https://modelmatic.uk/products/1962-chevy-impala-hardtop |
+| 64182-A-01 | Auto World | 1974 Buick Estate Station Wagon | Buick | 1:64 | yes | AW-64182-A-01 | https://modelmatic.uk/products/1974-buick-estate-station-wagon |
+| JLCG014B-02 | Johnny Lightning | 1974 AMC Hornet | AMC | 1:64 | yes | JL-JLCG014B-02 | https://modelmatic.uk/products/1974-amc-hornet-1 |
+| JLCG014B-03 | Johnny Lightning | 1967 Oldsmobile 442 W-30 | Oldsmobile | 1:64 | yes | JL-JLCG014B-03 | https://modelmatic.uk/products/1967-oldsmobile-442-w-31 |
+| JLCG014B-04 | Johnny Lightning | 1965 Chevrolet Impala Convertible | Chevrolet | 1:64 | yes | JL-JLCG014B-04 | https://modelmatic.uk/products/1965-chevrolet-impala-convertible-1 |
+| JLCG014B-05 | Johnny Lightning | 1964 Ford Thunderbolt | Ford | 1:64 | yes | JL-JLCG014B-05 | https://modelmatic.uk/products/1964-ford-thunderbolt-1 |
+| JLCG014B-06 | Johnny Lightning | 1958 Nash Metropolitan | Other | 1:64 | yes | JL-JLCG014B-06 | https://modelmatic.uk/products/1958-nash-metropolitan-1 |
+| JLCG014A-06 | Johnny Lightning | 1958 Nash Metropolitan | Other | 1:64 | yes | JL-JLCG014A-06 | https://modelmatic.uk/products/1958-nash-metropolitan |
+| JLCG014A-05 | Johnny Lightning | 1964 Ford Thunderbolt | Ford | 1:64 | yes | JL-JLCG014A-05 | https://modelmatic.uk/products/1964-ford-thunderbolt |
+| JLCG014A-04 | Johnny Lightning | 1965 Chevrolet Impala Convertible | Chevrolet | 1:64 | yes | JL-JLCG014A-04 | https://modelmatic.uk/products/1965-chevrolet-impala-convertible |
+| JLCG014A-03 | Johnny Lightning | 1967 Oldsmobile 442 W-30 | Oldsmobile | 1:64 | yes | JL-JLCG014A-03 | https://modelmatic.uk/products/1967-oldsmobile-442-w-30 |
+| JLCG014A-02 | Johnny Lightning | 1974 AMC Hornet | AMC | 1:64 | yes | JL-JLCG014A-02 | https://modelmatic.uk/products/1974-amc-hornet |
+| JLMC013B-06 | Johnny Lightning | 1965 Volkswagen Beetle (Havana Cuba Car Series) | Volkswagen | 1:64 | yes | JL-JLMC013B-06 | https://modelmatic.uk/products/1965-volkswagen-beetle-havana-cuba-car-series-1 |
+| JLMC013B-05 | Johnny Lightning | 1955 Chevy Bel Air Convertible (Havana Cuba Car Series) | Chevrolet | 1:64 | yes | JL-JLMC013B-05 | https://modelmatic.uk/products/1955-chevy-bel-air-convertible-havana-cuba-car-series-1 |
+| JLMC013B-04 | Johnny Lightning | 1950 Oldsmobile Rocket 88 (Havana Cuba Car Series) | Oldsmobile | 1:64 | yes | JL-JLMC013B-04 | https://modelmatic.uk/products/1950-oldsmobile-rocket-88-havana-cuba-car-series-1 |
+| JLMC013B-03 | Johnny Lightning | 1968 Hurst Olds Cutlass Hurst/Olds (Class of 68) | Other | 1:64 | yes | JL-JLMC013B-03 | https://modelmatic.uk/products/1968-hurst-olds-cutlass-hurst-olds-class-of-69 |
+| JLMC013B-02 | Johnny Lightning | 1968 Ford Mustang GT (Class of 68) | Ford | 1:64 | yes | JL-JLMC013B-02 | https://modelmatic.uk/products/1968-ford-mustang-gt-class-of-69 |
+| JLMC013B-01 | Johnny Lightning | 1968 Dodge Charger R/T (Class of 68) | Dodge | 1:64 | yes | JL-JLMC013B-01 | https://modelmatic.uk/products/1968-dodge-charger-r-t-class-of-69 |
+| JLMC013A-06 | Johnny Lightning | 1965 Volkswagen Beetle (Havana Cuba Car Series) | Volkswagen | 1:64 | yes | JL-JLMC013A-06 | https://modelmatic.uk/products/1965-volkswagen-beetle-havana-cuba-car-series |
+| JLMC013A-05 | Johnny Lightning | 1955 Chevy Bel Air Convertible (Havana Cuba Car Series) | Chevrolet | 1:64 | yes | JL-JLMC013A-05 | https://modelmatic.uk/products/1955-chevy-bel-air-convertible-havana-cuba-car-series |
+| JLMC013A-04 | Johnny Lightning | 1950 Oldsmobile Rocket 88 (Havana Cuba Car Series) | Oldsmobile | 1:64 | yes | JL-JLMC013A-04 | https://modelmatic.uk/products/1950-oldsmobile-rocket-88-havana-cuba-car-series |
+| JLMC013A-03 | Johnny Lightning | 1968 Hurst Olds Cutlass Hurst/Olds (Class of 68) | Other | 1:64 | yes | JL-JLMC013A-03 | https://modelmatic.uk/products/1968-hurst-olds-cutlass-hurst-olds-class-of-68 |
+| JLMC013A-02 | Johnny Lightning | 1968 Ford Mustang GT (Class of 68) | Ford | 1:64 | yes | JL-JLMC013A-02 | https://modelmatic.uk/products/1968-ford-mustang-gt-class-of-68 |
+| JLMC013A-01 | Johnny Lightning | 1968 Dodge Charger R/T (Class of 68) | Dodge | 1:64 | yes | JL-JLMC013A-01 | https://modelmatic.uk/products/1968-dodge-charger-r-t-class-of-68 |
+| JLCG013B-06 | Johnny Lightning | 1965 VW Type 2 Pickup | Volkswagen | 1:64 | yes | JL-JLCG013B-06 | https://modelmatic.uk/products/1965-vw-type-2-pickup-1 |
+| JLCG013B-05 | Johnny Lightning | 1999 Nissan Skyline GT-R (BNR34) | Nissan | 1:64 | yes | JL-JLCG013B-05 | https://modelmatic.uk/products/1999-nissan-skyline-gt-r-bnr34-1 |
+| JLCG013B-04 | Johnny Lightning | Jeep CJ-5 | Jeep | 1:64 | yes | JL-JLCG013B-04 | https://modelmatic.uk/products/jeep-cj-6 |
+| JLCG013B-03 | Johnny Lightning | 1970 Dodge Dart Swinger 340 | Dodge | 1:64 | yes | JL-JLCG013B-03 | https://modelmatic.uk/products/1970-dodge-dart-swinger-341 |
+| JLCG013B-02 | Johnny Lightning | 1987 Chevy Monte Carlo Aerocoupe | Chevrolet | 1:64 | yes | JL-JLCG013B-02 | https://modelmatic.uk/products/1987-chevy-monte-carlo-aerocoupe-1 |
+| JLCG013B-01 | Johnny Lightning | 1968 Chevy Chevelle SS | Chevrolet | 1:64 | yes | JL-JLCG013B-01 | https://modelmatic.uk/products/1968-chevy-chevelle-ss-1 |
+| JLCG013A-06 | Johnny Lightning | 1965 VW Type 2 Pickup | Volkswagen | 1:64 | yes | JL-JLCG013A-06 | https://modelmatic.uk/products/1965-vw-type-2-pickup |
+| JLCG013A-05 | Johnny Lightning | 1999 Nissan Skyline GT-R (BNR34) | Nissan | 1:64 | yes | JL-JLCG013A-05 | https://modelmatic.uk/products/1999-nissan-skyline-gt-r-bnr34 |
+| JLCG013A-04 | Johnny Lightning | Jeep CJ-5 | Jeep | 1:64 | yes | JL-JLCG013A-04 | https://modelmatic.uk/products/jeep-cj-5 |
+| JLCG013A-03 | Johnny Lightning | 1970 Dodge Dart Swinger 340 | Dodge | 1:64 | yes | JL-JLCG013A-03 | https://modelmatic.uk/products/1970-dodge-dart-swinger-340 |
+| JLCG013A-02 | Johnny Lightning | 1987 Chevy Monte Carlo Aerocoupe | Chevrolet | 1:64 | yes | JL-JLCG013A-02 | https://modelmatic.uk/products/1987-chevy-monte-carlo-aerocoupe |
+| JLCG013A-01 | Johnny Lightning | 1968 Chevy Chevelle SS | Chevrolet | 1:64 | yes | JL-JLCG013A-01 | https://modelmatic.uk/products/1968-chevy-chevelle-ss |
+| 64172-B-06 | Auto World | 1970 Chevrolet Impala | Chevrolet | 1:64 | yes | AW-64172-B-06 | https://modelmatic.uk/products/1970-chevrolet-impala-1 |
+| 64172-B-05 | Auto World | 1961 Dodge Dart Phoenix | Dodge | 1:64 | yes | AW-64172-B-05 | https://modelmatic.uk/products/1961-dodge-dart-phoenix-2 |
+| 64172-B-04 | Auto World | 1966 Chevrolet Chevelle SS | Chevrolet | 1:64 | yes | AW-64172-B-04 | https://modelmatic.uk/products/1966-chevrolet-chevelle-ss-1 |
+| 64172-B-02 | Auto World | 1976 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | AW-64172-B-02 | https://modelmatic.uk/products/1976-pontiac-firebird-trans-am |
+| 64172-B-01 | Auto World | 1973 Dodge Challenger | Dodge | 1:64 | yes | AW-64172-B-01 | https://modelmatic.uk/products/1973-dodge-challenger-1 |
+| 64172-A-06 | Auto World | 1970 Chevrolet Impala | Chevrolet | 1:64 | yes | AW-64172-A-06 | https://modelmatic.uk/products/1970-chevrolet-impala |
+| 64172-A-05 | Auto World | 1961 Dodge Dart Phoenix | Dodge | 1:64 | yes | AW-64172-A-05 | https://modelmatic.uk/products/1961-dodge-dart-phoenix-1 |
+| 64172-A-04 | Auto World | 1966 Chevrolet Chevelle SS | Chevrolet | 1:64 | yes | AW-64172-A-04 | https://modelmatic.uk/products/1966-chevrolet-chevelle-ss |
+| 64172-A-02 | Auto World | 1976 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | AW-64172-A-02 | https://modelmatic.uk/products/1976-pontiac-firebird-t-a-2 |
+| 64172-A-01 | Auto World | 1973 Dodge Challenger | Dodge | 1:64 | yes | AW-64172-A-01 | https://modelmatic.uk/products/1973-dodge-challenger |
+| 64042-B-05 | Auto World | 1964 Ford Galaxie 500 XL | Ford | 1:64 | yes | AW-64042-B-05 | https://modelmatic.uk/products/1964-ford-galaxie-500-xl-1 |
+| 64042-B-04 | Auto World | 1976 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64042-B-04 | https://modelmatic.uk/products/1976-pontiac-firebird-t-a-1 |
+| 64042-B-03 | Auto World | 1966 Chevy Impala SS | Chevrolet | 1:64 | yes | AW-64042-B-03 | https://modelmatic.uk/products/1966-chevy-impala-ss-2 |
+| 64042-B-02 | Auto World | 1966 Oldsmobile 442 | Oldsmobile | 1:64 | yes | AW-64042-B-02 | https://modelmatic.uk/products/1966-oldsmobile-445 |
+| 64042-B-01 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64042-B-01 | https://modelmatic.uk/products/1971-dodge-dart-swinger-4 |
+| 64042-A-05 | Auto World | 1964 Ford Galaxie 500 XL | Ford | 1:64 | yes | AW-64042-A-05 | https://modelmatic.uk/products/1964-ford-galaxie-500-xl |
+| 64042-A-04 | Auto World | 1976 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64042-A-04 | https://modelmatic.uk/products/1976-pontiac-firebird-t-a |
+| 64042-A-03 | Auto World | 1966 Chevy Impala SS | Chevrolet | 1:64 | yes | AW-64042-A-03 | https://modelmatic.uk/products/1966-chevy-impala-ss-1 |
+| 64042-A-02 | Auto World | 1966 Oldsmobile 442 | Oldsmobile | 1:64 | yes | AW-64042-A-02 | https://modelmatic.uk/products/1966-oldsmobile-444 |
+| 64042-A-01 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64042-A-01 | https://modelmatic.uk/products/1971-dodge-dart-swinger-3 |
+| JLMC012B-01 | Johnny Lightning | 1955 Shelby Cobra 427 | Shelby | 1:64 | yes | JL-JLMC012B-01 | https://modelmatic.uk/products/1955-shelby-cobra-428 |
+| JLMC012B-02 | Johnny Lightning | 1984 Olds Cutlass | Other | 1:64 | yes | JL-JLMC012B-02 | https://modelmatic.uk/products/1984-olds-cutlass-1 |
+| JLMC012B-03 | Johnny Lightning | 1959 Chevy Impala | Chevrolet | 1:64 | yes | JL-JLMC012B-03 | https://modelmatic.uk/products/1959-chevy-impala-1 |
+| JLMC012B-04 | Johnny Lightning | 1966 Ford Fairlane GT | Ford | 1:64 | yes | JL-JLMC012B-04 | https://modelmatic.uk/products/1966-ford-fairlane-gt-1 |
+| JLMC012B-06 | Johnny Lightning | 1970 Buick GS 455 | Buick | 1:64 | yes | JL-JLMC012B-06 | https://modelmatic.uk/products/1970-buick-gs-456 |
+| JLMC012A-06 | Johnny Lightning | 1970 Buick GS 455 | Buick | 1:64 | yes | JL-JLMC012A-06 | https://modelmatic.uk/products/1970-buick-gs-455 |
+| JLMC012A-04 | Johnny Lightning | 1966 Ford Fairlane GT | Ford | 1:64 | yes | JL-JLMC012A-04 | https://modelmatic.uk/products/1966-ford-fairlane-gt |
+| JLMC012A-03 | Johnny Lightning | 1959 Chevy Impala | Chevrolet | 1:64 | yes | JL-JLMC012A-03 | https://modelmatic.uk/products/1959-chevy-impala |
+| JLMC012A-02 | Johnny Lightning | 1984 Olds Cutlass | Other | 1:64 | yes | JL-JLMC012A-02 | https://modelmatic.uk/products/1984-olds-cutlass |
+| JLMC012A-01 | Johnny Lightning | 1955 Shelby Cobra 427 (Gulf Oil) | Shelby | 1:64 | yes | JL-JLMC012A-01 | https://modelmatic.uk/products/1955-shelby-cobra-427 |
+| 64162-B-06 | Auto World | 1966 Oldsmobile 442 | Oldsmobile | 1:64 | yes | AW-64162-B-06 | https://modelmatic.uk/products/1966-oldsmobile-443 |
+| 64162-B-05 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64162-B-05 | https://modelmatic.uk/products/1971-dodge-dart-swinger-2 |
+| 64162-B-04 | Auto World | 1964 Ford Galaxie 500XL Convertible | Ford | 1:64 | yes | AW-64162-B-04 | https://modelmatic.uk/products/1964-ford-galaxie-500xl-convertible-1 |
+| 64162-B-03 | Auto World | 1966 Chevrolet Impala SS 427 | Chevrolet | 1:64 | yes | AW-64162-B-03 | https://modelmatic.uk/products/1966-chevrolet-impala-ss-428 |
+| 64162-B-01 | Auto World | 2011 Chevrolet Corvette Z06 | Chevrolet | 1:64 | yes | AW-64162-B-01 | https://modelmatic.uk/products/2011-chevrolet-corvette-z06-2 |
+| 64162-A-06 | Auto World | 1966 Oldsmobile 442 | Oldsmobile | 1:64 | yes | AW-64162-A-06 | https://modelmatic.uk/products/1966-oldsmobile-442 |
+| 64162-A-05 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64162-A-05 | https://modelmatic.uk/products/1971-dodge-dart-swinger-1 |
+| 64162-A-04 | Auto World | 1964 Ford Galaxie 500XL Convertible | Ford | 1:64 | yes | AW-64162-A-04 | https://modelmatic.uk/products/1964-ford-galaxie-500xl-convertible |
+| 64162-A-03 | Auto World | 1966 Chevrolet Impala SS 427 | Chevrolet | 1:64 | yes | AW-64162-A-03 | https://modelmatic.uk/products/1966-chevrolet-impala-ss-427 |
+| 64162-A-01 | Auto World | 2011 Chevrolet Corvette Z06 | Chevrolet | 1:64 | yes | AW-64162-A-01 | https://modelmatic.uk/products/2011-chevrolet-corvette-z06-1 |
+| JLCG012B-06 | Johnny Lightning | 2010 Dodge Challenger R/T | Dodge | 1:64 | yes | JL-JLCG012B-06 | https://modelmatic.uk/products/2010-dodge-challenger-r-t-1 |
+| JLCG012B-04 | Johnny Lightning | 1970 Shelby GT-500 | Shelby | 1:64 | yes | JL-JLCG012B-04 | https://modelmatic.uk/products/1970-shelby-gt-501 |
+| JLCG012B-03 | Johnny Lightning | 1977 Chevy Camaro Z28 | Chevrolet | 1:64 | yes | JL-JLCG012B-03 | https://modelmatic.uk/products/1977-chevy-camaro-z28-1 |
+| JLCG012B-02 | Johnny Lightning | 1970 Chevrolet Camaro RS/SS | Chevrolet | 1:64 | yes | JL-JLCG012B-02 | https://modelmatic.uk/products/1970-chevrolet-camaro-rs-ss-1 |
+| JLCG012B-01 | Johnny Lightning | 1969 Chevrolet Camaro SS | Chevrolet | 1:64 | yes | JL-JLCG012B-01 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-1 |
+| JLCG012A-06 | Johnny Lightning | 2010 Dodge Challenger R/T | Dodge | 1:64 | yes | JL-JLCG012A-06 | https://modelmatic.uk/products/2010-dodge-challenger-r-t |
+| JLCG012A-04 | Johnny Lightning | 1970 Shelby GT-500 | Shelby | 1:64 | yes | JL-JLCG012A-04 | https://modelmatic.uk/products/1970-shelby-gt-500 |
+| JLCG012A-03 | Johnny Lightning | 1977 Chevy Camaro Z28 | Chevrolet | 1:64 | yes | JL-JLCG012A-03 | https://modelmatic.uk/products/1977-chevy-camaro-z28 |
+| JLCG012A-02 | Johnny Lightning | 1970 Chevrolet Camaro RS/SS | Chevrolet | 1:64 | yes | JL-JLCG012A-02 | https://modelmatic.uk/products/1970-chevrolet-camaro-rs-ss |
+| JLCG012A-01 | Johnny Lightning | 1969 Chevrolet Camaro SS | Chevrolet | 1:64 | yes | JL-JLCG012A-01 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss |
+| JLCG007B-06 | Johnny Lightning | 1970 Chevy Blazer | Chevrolet | 1:64 | yes | JL-JLCG007B-06 | https://modelmatic.uk/products/1970-chevy-blazer-1 |
+| JLCG007B-05 | Johnny Lightning | 1972 AMC Gremlin | AMC | 1:64 | yes | JL-JLCG007B-05 | https://modelmatic.uk/products/1972-amc-gremlin-1 |
+| JLCG007B-04 | Johnny Lightning | 1966 Ford Fairlane Sedan | Ford | 1:64 | yes | JL-JLCG007B-04 | https://modelmatic.uk/products/1966-ford-fairlane-sedan-1 |
+| JLCG007B-03 | Johnny Lightning | 1965 International 1200 Pickup | International | 1:64 | yes | JL-JLCG007B-03 | https://modelmatic.uk/products/1965-international-1200-pickup-1 |
+| JLCG007B-02 | Johnny Lightning | 1964 VW Karmann Ghia | Volkswagen | 1:64 | yes | JL-JLCG007B-02 | https://modelmatic.uk/products/1964-vw-karmann-ghia-1 |
+| JLCG007B-01 | Johnny Lightning | 1959 Cadillac Eldorado Convertible | Cadillac | 1:64 | yes | JL-JLCG007B-01 | https://modelmatic.uk/products/1959-cadillac-eldorado-convertible-1 |
+| JLCG007A-06 | Johnny Lightning | 1970 Chevy Blazer | Chevrolet | 1:64 | yes | JL-JLCG007A-06 | https://modelmatic.uk/products/1970-chevy-blazer |
+| JLCG007A-05 | Johnny Lightning | 1972 AMC Gremlin | AMC | 1:64 | yes | JL-JLCG007A-05 | https://modelmatic.uk/products/1972-amc-gremlin |
+| JLCG007A-04 | Johnny Lightning | 1966 Ford Fairlane Sedan | Ford | 1:64 | yes | JL-JLCG007A-04 | https://modelmatic.uk/products/1966-ford-fairlane-sedan |
+| JLCG007A-03 | Johnny Lightning | 1965 International 1200 Pickup | International | 1:64 | yes | JL-JLCG007A-03 | https://modelmatic.uk/products/1965-international-1200-pickup |
+| JLCG007A-02 | Johnny Lightning | 1964 VW Karmann Ghia | Volkswagen | 1:64 | yes | JL-JLCG007A-02 | https://modelmatic.uk/products/1964-vw-karmann-ghia |
+| JLCG007A-01 | Johnny Lightning | 1959 Cadillac Eldorado Convertible | Cadillac | 1:64 | yes | JL-JLCG007A-01 | https://modelmatic.uk/products/1959-cadillac-eldorado-convertible |
+| 64021-B-06 | Auto World | 1967 Chevy El Camino | Chevrolet | 1:64 | yes | AW-64021-B-06 | https://modelmatic.uk/products/1967-chevy-el-camino-1 |
+| 64021-B-05 | Auto World | 1985 Ford Mustang SVO | Ford | 1:64 | yes | AW-64021-B-05 | https://modelmatic.uk/products/1985-ford-mustang-svo-1 |
+| 64021-B-04 | Auto World | 1996 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64021-B-04 | https://modelmatic.uk/products/1996-pontiac-firebird-t-a-1 |
+| 64021-B-03 | Auto World | 1969 Mercury Cougar | Mercury | 1:64 | yes | AW-64021-B-03 | https://modelmatic.uk/products/1969-mercury-cougar-1 |
+| 64021-B-02 | Auto World | 1987 Chevy Camaro Z28 IROC-Z | Chevrolet | 1:64 | yes | AW-64021-B-02 | https://modelmatic.uk/products/1987-chevy-camaro-z28-iroc-z-1 |
+| 64021-B-01 | Auto World | 1967 Corvette 427 | Other | 1:64 | yes | AW-64021-B-01 | https://modelmatic.uk/products/1967-corvette-429 |
+| 64021-A-06 | Auto World | 1967 Chevy El Camino | Chevrolet | 1:64 | yes | AW-64021-A-06 | https://modelmatic.uk/products/1967-chevy-el-camino |
+| 64021-A-05 | Auto World | 1985 Ford Mustang SVO | Ford | 1:64 | yes | AW-64021-A-05 | https://modelmatic.uk/products/1985-ford-mustang-svo |
+| 64021-A-04 | Auto World | 1996 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64021-A-04 | https://modelmatic.uk/products/1996-pontiac-firebird-t-a |
+| 64021-A-03 | Auto World | 1969 Mercury Cougar | Mercury | 1:64 | yes | AW-64021-A-03 | https://modelmatic.uk/products/1969-mercury-cougar |
+| 64021-A-02 | Auto World | 1987 Chevy Camaro Z28 IROC-Z | Chevrolet | 1:64 | yes | AW-64021-A-02 | https://modelmatic.uk/products/1987-chevy-camaro-z28-iroc-z |
+| 64021-A-01 | Auto World | 1967 Corvette 427 | Other | 1:64 | yes | AW-64021-A-01 | https://modelmatic.uk/products/1967-corvette-428 |
+| 64152-A-06 | Auto World | 1974 Dodge Challenger Rallye | Dodge | 1:64 | yes | AW-64152-A-06 | https://modelmatic.uk/products/1974-dodge-challenger-rallye |
+| 64152-A-05 | Auto World | 1966 Mercury Comet Cyclone GT | Mercury | 1:64 | yes | AW-64152-A-05 | https://modelmatic.uk/products/1966-mercury-comet-cyclone-gt |
+| 64152-A-04 | Auto World | 1971 Ford Mustang Mach 1 | Ford | 1:64 | yes | AW-64152-A-04 | https://modelmatic.uk/products/1971-ford-mustang-mach-3 |
+| 64152-A-03 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64152-A-03 | https://modelmatic.uk/products/1964-plymouth-barracuda-2 |
+| 64152-A-02 | Auto World | 1958 Plymouth Belvedere | Plymouth | 1:64 | yes | AW-64152-A-02 | https://modelmatic.uk/products/1958-plymouth-belvedere-4 |
+| 64152-A-01 | Auto World | 2011 Chevy Camaro | Chevrolet | 1:64 | yes | AW-64152-A-01 | https://modelmatic.uk/products/2011-chevy-camaro |
+| 64152-B-02 | Auto World | 1958 Plymouth Belvedere | Plymouth | 1:64 | yes | AW-64152-B-02 | https://modelmatic.uk/products/1958-plymouth-belvedere-5 |
+| 64152-B-03 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64152-B-03 | https://modelmatic.uk/products/1964-plymouth-barracuda-3 |
+| 64152-B-05 | Auto World | 1966 Mercury Comet Cyclone GT | Mercury | 1:64 | yes | AW-64152-B-05 | https://modelmatic.uk/products/1966-mercury-comet-cyclone-gt-1 |
+| 64152-B-04 | Auto World | 1971 Ford Mustang Mach 1 | Ford | 1:64 | yes | AW-64152-B-04 | https://modelmatic.uk/products/1971-ford-mustang-mach-4 |
+| 64152-B-06 | Auto World | 1974 Dodge Challenger Rallye | Dodge | 1:64 | yes | AW-64152-B-06 | https://modelmatic.uk/products/1974-dodge-challenger-rallye-1 |
+| 64152-B-01 | Auto World | 2011 Chevy Camaro | Chevrolet | 1:64 | yes | AW-64152-B-01 | https://modelmatic.uk/products/2011-chevy-camaro-1 |
+| 64011-B-06 | Auto World | 2014 SRT Viper | Other | 1:64 | yes | AW-64011-B-06 | https://modelmatic.uk/products/2014-srt-viper-1 |
+| 64011-B-05 | Auto World | 1993 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64011-B-05 | https://modelmatic.uk/products/1993-pontiac-firebird-t-a-1 |
+| 64011-B-04 | Auto World | 1992 Chevy Camaro Z28 | Chevrolet | 1:64 | yes | AW-64011-B-04 | https://modelmatic.uk/products/1992-chevy-camaro-z28-1 |
+| 64011-B-03 | Auto World | 1984 Ford Mustang SVO | Ford | 1:64 | yes | AW-64011-B-03 | https://modelmatic.uk/products/1984-ford-mustang-svo-1 |
+| 64011-B-02 | Auto World | 1970 Mercury Cougar | Mercury | 1:64 | yes | AW-64011-B-02 | https://modelmatic.uk/products/1970-mercury-cougar-1 |
+| 64011-B-01 | Auto World | 1966 Chevy El Camino | Chevrolet | 1:64 | yes | AW-64011-B-01 | https://modelmatic.uk/products/1966-chevy-el-camino-1 |
+| 64011-A-06 | Auto World | 2014 SRT Viper | Other | 1:64 | yes | AW-64011-A-06 | https://modelmatic.uk/products/2014-srt-viper |
+| 64011-A-05 | Auto World | 1993 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64011-A-05 | https://modelmatic.uk/products/1993-pontiac-firebird-t-a |
+| 64011-A-04 | Auto World | 1992 Chevy Camaro Z28 | Chevrolet | 1:64 | yes | AW-64011-A-04 | https://modelmatic.uk/products/1992-chevy-camaro-z28 |
+| 64011-A-03 | Auto World | 1984 Ford Mustang SVO | Ford | 1:64 | yes | AW-64011-A-03 | https://modelmatic.uk/products/1984-ford-mustang-svo |
+| 64011-A-02 | Auto World | 1970 Mercury Cougar | Mercury | 1:64 | yes | AW-64011-A-02 | https://modelmatic.uk/products/1970-mercury-cougar |
+| 64011-A-01 | Auto World | 1966 Chevy El Camino | Chevrolet | 1:64 | yes | AW-64011-A-01 | https://modelmatic.uk/products/1966-chevy-el-camino |
+| 64001-A-06 | Auto World | 1966 Pontiac GTO | Pontiac | 1:64 | yes | AW-64001-A-06 | https://modelmatic.uk/products/1966-pontiac-gto |
+| 64001-A-05 | Auto World | 1967 Buick Gran Sport | Buick | 1:64 | yes | AW-64001-A-05 | https://modelmatic.uk/products/1967-buick-gran-sport |
+| 64001-A-04 | Auto World | 1967 Corvette 427 | Other | 1:64 | yes | AW-64001-A-04 | https://modelmatic.uk/products/1967-corvette-427 |
+| 64001-A-03 | Auto World | 1984 Camaro Z28 | Chevrolet | 1:64 | yes | AW-64001-A-03 | https://modelmatic.uk/products/1984-camaro-z28 |
+| 64001-A-02 | Auto World | 2012 Corvette Z06 | Other | 1:64 | yes | AW-64001-A-02 | https://modelmatic.uk/products/2012-corvette-z06 |
+| 64001-A-01 | Auto World | 2013 Camaro ZL1 Convertible | Chevrolet | 1:64 | yes | AW-64001-A-01 | https://modelmatic.uk/products/2013-camaro-zl1-convertible |
+| 64002-B-06 | Auto World | 1976 Cadillac Coupe DeVille | Cadillac | 1:64 | yes | AW-64002-B-06 | https://modelmatic.uk/products/1976-cadillac-coupe-deville |
+| 64002-B-05 | Auto World | 1961 Dodge Dart Phoenix | Dodge | 1:64 | yes | AW-64002-B-05 | https://modelmatic.uk/products/1961-dodge-dart-phoenix |
+| 64002-B-04 | Auto World | 1966 Chevy Impala SS | Chevrolet | 1:64 | yes | AW-64002-B-04 | https://modelmatic.uk/products/1966-chevy-impala-ss |
+| 64002-B-03 | Auto World | 1967 Ford Mustang GT | Ford | 1:64 | yes | AW-64002-B-03 | https://modelmatic.uk/products/1967-ford-mustang-gt |
+| 64002-B-02 | Auto World | 1969 Pontiac Trans Am | Pontiac | 1:64 | yes | AW-64002-B-02 | https://modelmatic.uk/products/1969-pontiac-trans-am |
+| 64002-B-01 | Auto World | 1971 Dodge Dart Swinger | Dodge | 1:64 | yes | AW-64002-B-01 | https://modelmatic.uk/products/1971-dodge-dart-swinger |
+| 64012-A-06 | Auto World | 1969 Chevy Kingswood Estate | Chevrolet | 1:64 | yes | AW-64012-A-06 | https://modelmatic.uk/products/1969-chevy-kingswood-estate |
+| 64012-A-04 | Auto World | 1973 Dodge Challenger Rallye | Dodge | 1:64 | yes | AW-64012-A-04 | https://modelmatic.uk/products/1973-dodge-challenger-rallye |
+| 64012-A-03 | Auto World | 1969 Pontiac Firebird | Pontiac | 1:64 | yes | AW-64012-A-03 | https://modelmatic.uk/products/1969-pontiac-firebird |
+| 64012-A-02 | Auto World | 1966 Mercury Comet Cyclone | Mercury | 1:64 | yes | AW-64012-A-02 | https://modelmatic.uk/products/1966-mercury-comet-cyclone |
+| 64012-A-01 | Auto World | 1964 Ford Galaxie 500XL | Ford | 1:64 | yes | AW-64012-A-01 | https://modelmatic.uk/products/1964-ford-galaxie-500xl |
+| 64003-B-05 | Auto World | 1966 Oldsmobile 4-4-2 | Oldsmobile | 1:64 | yes | AW-64003-B-05 | https://modelmatic.uk/products/1966-oldsmobile-4-4-3 |
+| 64003-B-04 | Auto World | 1971 Ford Mustang Mach 1 | Ford | 1:64 | yes | AW-64003-B-04 | https://modelmatic.uk/products/1971-ford-mustang-mach-2 |
+| 64003-B-03 | Auto World | 2011 Hennessey Camaro | Hennessey | 1:64 | yes | AW-64003-B-03 | https://modelmatic.uk/products/2011-hennessey-camaro-1 |
+| 64003-B-02 | Auto World | 2011 Callaway Corvette | Other | 1:64 | yes | AW-64003-B-02 | https://modelmatic.uk/products/2011-callaway-corvette-1 |
+| 64003-A-05 | Auto World | 1966 Oldsmobile 4-4-2 | Oldsmobile | 1:64 | yes | AW-64003-A-05 | https://modelmatic.uk/products/1966-oldsmobile-4-4-2 |
+| 64003-A-04 | Auto World | 1971 Ford Mustang Mach 1 | Ford | 1:64 | yes | AW-64003-A-04 | https://modelmatic.uk/products/1971-ford-mustang-mach-1 |
+| 64003-A-03 | Auto World | 2011 Hennessey Camaro | Hennessey | 1:64 | yes | AW-64003-A-03 | https://modelmatic.uk/products/2011-hennessey-camaro |
+| 64003-A-02 | Auto World | 2011 Callaway Corvette | Other | 1:64 | yes | AW-64003-A-02 | https://modelmatic.uk/products/2011-callaway-corvette |
+| 64112-B-03 | Auto World | 1972 Dodge Challenger | Dodge | 1:64 | yes | AW-64112-B-03 | https://modelmatic.uk/products/1972-dodge-challenger-1 |
+| 64112-B-04 | Auto World | 1974 Plymouth Road Runner | Plymouth | 1:64 | yes | AW-64112-B-04 | https://modelmatic.uk/products/1974-plymouth-road-runner-1 |
+| 64112-B-05 | Auto World | 1975 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | AW-64112-B-05 | https://modelmatic.uk/products/1975-pontiac-firebird-trans-am-1 |
+| 64112-B-06 | Auto World | 1978 Cadillac Coupe DeVille | Cadillac | 1:64 | yes | AW-64112-B-06 | https://modelmatic.uk/products/1978-cadillac-coupe-deville-1 |
+| 64112-A-06 | Auto World | 1978 Cadillac Coupe DeVille | Cadillac | 1:64 | yes | AW-64112-A-06 | https://modelmatic.uk/products/1978-cadillac-coupe-deville |
+| 64112-A-05 | Auto World | 1975 Pontiac Firebird Trans Am | Pontiac | 1:64 | yes | AW-64112-A-05 | https://modelmatic.uk/products/1975-pontiac-firebird-trans-am |
+| 64112-A-04 | Auto World | 1974 Plymouth Road Runner | Plymouth | 1:64 | yes | AW-64112-A-04 | https://modelmatic.uk/products/1974-plymouth-road-runner |
+| 64112-A-03 | Auto World | 1972 Dodge Challenger | Dodge | 1:64 | yes | AW-64112-A-03 | https://modelmatic.uk/products/1972-dodge-challenger |
+| 64032-B-06 | Auto World | 2015 Ford Mustang GT | Ford | 1:64 | yes | AW-64032-B-06 | https://modelmatic.uk/products/2015-ford-mustang-gt-1 |
+| 64032-B-05 | Auto World | 1975 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64032-B-05 | https://modelmatic.uk/products/1975-pontiac-firebird-t-a-1 |
+| 64032-B-04 | Auto World | 1970 Dodge Challenger T/A | Dodge | 1:64 | yes | AW-64032-B-04 | https://modelmatic.uk/products/1970-dodge-challenger-t-a-2 |
+| 64032-B-03 | Auto World | 1964 Pontiac Grand Prix | Pontiac | 1:64 | yes | AW-64032-B-03 | https://modelmatic.uk/products/1964-pontiac-grand-prix-1 |
+| 64032-B-02 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64032-B-02 | https://modelmatic.uk/products/1964-plymouth-barracuda-1 |
+| 64032-B-01 | Auto World | 1963 Dodge Polara | Dodge | 1:64 | yes | AW-64032-B-01 | https://modelmatic.uk/products/1963-dodge-polara-1 |
+| 64032-A-06 | Auto World | 2015 Ford Mustang GT | Ford | 1:64 | yes | AW-64032-A-06 | https://modelmatic.uk/products/2015-ford-mustang-gt |
+| 64032-A-05 | Auto World | 1975 Pontiac Firebird T/A | Pontiac | 1:64 | yes | AW-64032-A-05 | https://modelmatic.uk/products/1975-pontiac-firebird-t-a |
+| 64032-A-04 | Auto World | 1970 Dodge Challenger T/A | Dodge | 1:64 | yes | AW-64032-A-04 | https://modelmatic.uk/products/1970-dodge-challenger-t-a-1 |
+| 64032-A-03 | Auto World | 1964 Pontiac Grand Prix | Pontiac | 1:64 | yes | AW-64032-A-03 | https://modelmatic.uk/products/1964-pontiac-grand-prix |
+| 64032-A-02 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64032-A-02 | https://modelmatic.uk/products/1964-plymouth-barracuda |
+| 64032-A-01 | Auto World | 1963 Dodge Polara | Dodge | 1:64 | yes | AW-64032-A-01 | https://modelmatic.uk/products/1963-dodge-polara |
