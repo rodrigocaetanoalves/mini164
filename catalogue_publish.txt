@@ -87702,3 +87702,35 @@ TPC646204|TPC|TPC|Volkswagen|1:64||1|0|0||||0
 MS645804|Mini Station|Mini Station|Mazda|1:64||1|0|0||||0
 SC647506|Supcar|Supcar|Scania|1:64||1|0|0||||0
 SC647507|Supcar|Supcar|Scania|1:64||1|0|0||||0
+AWCP7940|Auto World|Auto World|Dodge|1:64||1|0|0||||0
+AWCP7936|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7935|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7802|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7806|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7833|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7720|Auto World|Auto World|Cadillac|1:64||1|0|0||||0
+AWCP7719|Auto World|Auto World|Cadillac|1:64||1|0|0||||0
+AWCP7740|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7739|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7723B|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7723A|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7658|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7584|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7666|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7662|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7663|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7667|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7656|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7657|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7671|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7670|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWCP7661|Auto World|Auto World|Cadillac|1:64||1|0|0||||0
+AWCP7660|Auto World|Auto World|Cadillac|1:64||1|0|0||||0
+AWCP7652|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7651|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7650|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7483|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7439|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7438|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7432|Auto World|Auto World|Ford|1:64||1|0|0||||0
+AWCP7431|Auto World|Auto World|Ford|1:64||1|0|0||||0
