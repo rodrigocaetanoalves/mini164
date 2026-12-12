@@ -80411,3 +80411,11 @@ HW11-W2312|Other|Hot Wheels|Other|1:64|Speed Machines|1|0|0||||0
 HW11-W2313|Other|Hot Wheels|Other|1:64|Speed Machines|1|0|0||||0
 HW10-W2321|Other|Hot Wheels|Ferrari|1:64|Speed Machines|1|0|0||||0
 HW13-W2321|Other|Hot Wheels|Ferrari|1:64|Speed Machines|1|0|0||||0
+MYS00001|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00003|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00008|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00009|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00010|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00013|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00014|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+MYS00015|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
