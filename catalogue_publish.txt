@@ -4727,7 +4727,7 @@ MGT01356|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01387|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01388|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01390|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
-MGT01412|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
+MGT01412-CHVM|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
 MGT01453|Mini GT|Mini GT|Chevrolet|1:64||1|0|0||||0
 MGT01454|Mini GT|Mini GT|Ford|1:64||1|0|0||||0
 MGT01455|Mini GT|Mini GT|McLaren|1:64||1|0|0||||0
