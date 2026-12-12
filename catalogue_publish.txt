@@ -80419,3 +80419,18 @@ MYS00010|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
 MYS00013|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
 MYS00014|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
 MYS00015|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+DKA-104|Car Demon King|Car Demon King|BMW|1:64||1|0|0||||0
+DKA-120|Car Demon King|Car Demon King|BMW|1:64||1|0|0||||0
+DKA-124|Car Demon King|Car Demon King|BMW|1:64||1|0|0||||0
+DKA-125|Car Demon King|Car Demon King|Nissan|1:64||1|0|0||||0
+Q016|Car Demon King|Car Demon King|BMW|1:64||1|0|0||||0
+ZB-B003|Zero Blast|Zero Blast|BMW|1:64||1|0|0||||0
+TOP64-007|Top Lux|Top Lux|Ferrari|1:64||1|0|0||||0
+KLW0036-22|Kilo Works|Kilo Works|Audi|1:64||1|0|0||||0
+SR64054|Star Race|Star Race|Porsche|1:64||1|0|0||||0
+864TH000123|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+864TH000127|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+864TH000129|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+864TH000114|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+864TH000141|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+864TH000089|Trends Hobby|Trends Hobby|Toyota|1:64||1|0|0||||0
