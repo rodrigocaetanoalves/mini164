@@ -85282,3 +85282,188 @@ T9-43081|Triple9 Collection|Triple9 Collection|Other|1:43||1|0|0||||0
 32500-MJS04-C|M2 Machines|M2 Machines|Volkswagen|1:64||1|0|0||||0
 32500-MJS04-B|M2 Machines|M2 Machines|Volkswagen|1:64||1|0|0||||0
 32500-MJS04-A|M2 Machines|M2 Machines|Volkswagen|1:64||1|0|0||||0
+JLSP192|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLSP367|Johnny Lightning|Johnny Lightning|Toyota|1:64||1|0|0||||0
+JLSP366|Johnny Lightning|Johnny Lightning|Pontiac|1:64||1|0|0||||0
+AWSS157|Auto World|Auto World|AMC|1:64||1|0|0||||0
+85591|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+AWSS134|Auto World|Auto World|Chevrolet|1:18||1|0|0||||0
+86039|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+86412|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+84191|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85582|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+85583|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85072|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+85071|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84183|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85573|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+85572|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+86638|Greenlight|Greenlight|Lamborghini|1:43||1|0|0||||0
+AWSS132|Auto World|Auto World|Lotus|1:18||1|0|0||||0
+AWSS133|Auto World|Auto World|Dodge|1:18||1|0|0||||0
+86634|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86633|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+84172|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+19075|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+84161|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+AWCP7894|Auto World|Auto World|Other|1:64||1|0|0||||0
+AWCP7800|Auto World|Auto World|Nissan|1:64||1|0|0||||0
+AWCP7799|Auto World|Auto World|Other|1:64||1|0|0||||0
+13536|Greenlight|Greenlight|Ford|1:18||1|0|0||||0
+86604|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86352|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+85561|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+AWSP093|Auto World|Auto World|Other|1:64||1|0|0||||0
+AWSP092|Auto World|Auto World|Other|1:64||1|0|0||||0
+86612|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86541|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+AWSS131|Auto World|Auto World|Aston Martin|1:18||1|0|0||||0
+85551|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+85063|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85062|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+85061|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+86627|Greenlight|Greenlight|Freightliner|1:43||1|0|0||||0
+84153|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+JLSP142|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+JLSP130|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+JLSP114|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+AWSS130|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
+19111|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+91001|Greenlight|Greenlight|Ford|1:18||1|0|0||||0
+86544|Greenlight|Greenlight|Other|1:43||1|0|0||||0
+19052|Greenlight|Greenlight|Nissan|1:18||1|0|0||||0
+86577|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+JLSP113|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+19042|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+JLSP100|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+86592|Greenlight|Greenlight|Jeep|1:43||1|0|0||||0
+86323|Greenlight|Greenlight|Volkswagen|1:43||1|0|0||||0
+86322|Greenlight|Greenlight|Volkswagen|1:43||1|0|0||||0
+AWSS126|Auto World|Auto World|Ford|1:18||1|0|0||||0
+86507|Greenlight|Greenlight|Lincoln|1:43||1|0|0||||0
+84123|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+84122|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+18231|Greenlight|Greenlight|Volkswagen|1:24||1|0|0||||0
+12985|Greenlight|Greenlight|Volkswagen|1:18||1|0|0||||0
+84052|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+86432|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86431|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+19068|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+JLSP099|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+JLSP098|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+JLSP091|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+JLSP090|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+JLSP089|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+86560|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86572|Greenlight|Greenlight|Jeep|1:43||1|0|0||||0
+84033|Greenlight|Greenlight|Volkswagen|1:24||1|0|0||||0
+AWSP040|Auto World|Auto World|Plymouth|1:64||1|0|0||||0
+JLSP088|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+AWSP035|Auto World|Auto World|Other|1:64||1|0|0||||0
+AWSP031|Auto World|Auto World|Other|1:64||1|0|0||||0
+86441|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+84042|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84041|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84032|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+AWSS123|Auto World|Auto World|Aston Martin|1:18||1|0|0||||0
+13559|Greenlight|Greenlight|Ford|1:18||1|0|0||||0
+86500|Greenlight|Greenlight|Other|1:43||1|0|0||||0
+JLSS006|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+JLSS005|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+AWSS102|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
+AWSS119|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
+AWSS118|Auto World|Auto World|Other|1:18||1|0|0||||0
+JLSP064|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP063|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP062|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+86423|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+JLSP057|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP058|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP044|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP034|Johnny Lightning|Johnny Lightning|Oldsmobile|1:64||1|0|0||||0
+JLSP012|Johnny Lightning|Johnny Lightning|Buick|1:64||1|0|0||||0
+JLSP011|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
+JLSP010|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+JLSP009|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLSP039|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+JLSP040|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
+JLSP038|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
+JLSP033|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
+JLSP030|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
+AWSP012|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+AWSP011|Auto World|Auto World|Ford|1:64||1|0|0||||0
+JLSS004|Johnny Lightning|Johnny Lightning|Cadillac|1:64||1|0|0||||0
+19041|Greenlight|Greenlight|Nissan|1:18||1|0|0||||0
+19017|Greenlight|Greenlight|Ford|1:18||1|0|0||||0
+84035|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+86608|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+84192|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+84193|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+84182|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+84181|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+84104|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+19132|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+19106|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
+86619|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+84162|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84107|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+84106|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+86603|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+84151|Greenlight|Greenlight|Other|1:24||1|0|0||||0
+86534|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+84097|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+84143|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84142|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+84141|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+85543|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+13526|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+18220|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85533|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85531|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+84133|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84132|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+84131|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
+84101|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+86516|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+86533|Greenlight|Greenlight|Jeep|1:43||1|0|0||||0
+86545|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86564|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+19090|Greenlight|Greenlight|Jeep|1:18||1|0|0||||0
+86602|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||0
+86584|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+84012|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+85523|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85522|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+19097|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+19096|Greenlight|Greenlight|Plymouth|1:18||1|0|0||||0
+86595|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||0
+86583|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+86585|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+86582|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+84121|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+85511|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+86531|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
+86335|Greenlight|Greenlight|Datsun|1:43||1|0|0||||0
+86561|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+84113|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+84051|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
+86175|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+19055|Greenlight|Greenlight|Plymouth|1:18||1|0|0||||0
+84013|Greenlight|Greenlight|Pontiac|1:24||1|0|0||||0
+84082|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+86558|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||0
+84095|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
+84011|Greenlight|Greenlight|Dodge|1:24||1|0|0||||0
+19065|Greenlight|Greenlight|Jeep|1:18||1|0|0||||0
+86540|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+86556|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||0
+12944|Greenlight|Greenlight|Pontiac|1:18||1|0|0||||0
+86550|Greenlight|Greenlight|MINI|1:43||1|0|0||||0
+86551|Greenlight|Greenlight|MINI|1:43||1|0|0||||0
+86549|Greenlight|Greenlight|MINI|1:43||1|0|0||||0
+86433|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+86529|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||0
+86097|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
+86513|Greenlight|Greenlight|Pontiac|1:43||1|0|0||||0
+86517|Greenlight|Greenlight|Chevrolet|1:43||1|0|0||||0
+19021|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
