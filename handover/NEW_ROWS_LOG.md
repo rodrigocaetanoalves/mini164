@@ -61,6 +61,11 @@ Rows added by patching the live bundle while the usual developer bot was offline
 | TM649201 | Time Micro with PSC Design | Time Micro | Mazda Manta FC Black | 1:64 | no | https://horizondiecast.com/products/preorder-timemicro-psc-design-1-64-porsche-964-rwb-copper-brown-tm648513-copy |
 | 640008001 | Almost Real | AR Box | Porsche 911 GT3 R 2026 GT World Challenge Asia Fuji #911 | 1:64 | no | https://krwmodels.uk/products/1-64-porsche-911-gt3-r-2026-gt-world-challenge-asia-fuji-911-ar-box-640008001-pre-order |
 
+Results for this push:
+- Supabase: 41 rows inserted, none skipped. public.catalogue_releases went from 80,614 to 80,655 rows (Time Micro 596 to 627, AR Box 28 to 38). No existing row updated or deleted.
+- Local check (desktop 1280 px and mobile 390 px, bundle loaded directly because the app sits behind sign-in): bundle ran to its completion flag, no page errors, the same five 401/404 console lines as the previous bundle when signed out, overall count 79,482 to 79,523 (+41), Time Micro 602 to 633, new codes found by search.
+- Live check at 19:59 (UK): https://mymini164.com serves APP_URL p/app-d82fcd916703.js and DETAIL_VER a8000765ca96; the bundle downloads at 14,846,475 bytes. The signed-in view was not checked, because the bot does not sign in.
+
 Not added, see corrections.csv: 640000301 (RWB 930 Apple, two different codes in shops).
 
 Codeless releases found during research are in needs_code.csv (not on the site).
