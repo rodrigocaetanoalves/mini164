@@ -1,6 +1,6 @@
 {
 "table": "public.catalogue_releases",
-"exported_at": "2026-12-12 23:32 (UK), before inserting 32 rows",
+"exported_at": "2026-12-12 23:20 (UK), before inserting 32 rows",
 "note": "Insert only. None of the 32 codes existed and no existing row was touched, so there were no affected rows to export.",
 "table_total_before": 87882,
 "rows": []

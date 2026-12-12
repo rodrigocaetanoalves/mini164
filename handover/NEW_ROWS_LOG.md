@@ -6845,7 +6845,7 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 - Versions: 67 codes cover two or three versions sold under one maker code (regular, doll, container set). Each is one row; the versions are in the last column of the table for the developer to add inside the entry.
 - Same-car check: code against every row on the site, then name against rows of the same brand and scale (token match 0.8 or more) and against codes of the same brand that differ only by a hyphen suffix. Eight codes matched (nine listings), in corrections.csv, not added.
 - Held, in needs_code.csv with the reason on each line: Shadow Pro KS- codes (58, the site files KS- codes under GCD), Trends Hobby (39, the site uses 864TH numbers), PGM (23, version letters), Demon King Q and K series (17, the site has Q016 without DKA-), Works Model where the shop prints another form (9), Top Lux (10, two printed forms), Whelart (8, the site has H-001G for 1:64), six Supcar codes that are already Shelby Collectibles codes on the site (SC64005, SC64006, SC64009 and three more), six Mysterious without a confirmed box number, TAO640003 and TAO640004, JC0001, KLW0036-17, 114600015.
-- Live check at 23:19: mymini164.com serves p/app-9c093e319059.js with DETAIL_BLOCKS 351 and DETAIL_VER f5083bc58fde; the bundle and p/d/350.json return 200 and match the local files byte for byte. The signed-in view was not checked.
+- Live check at 23:16: mymini164.com serves p/app-9c093e319059.js with DETAIL_BLOCKS 351 and DETAIL_VER f5083bc58fde; the bundle and p/d/350.json return 200 and match the local files byte for byte. The signed-in view was not checked.
 - Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 86,070 to 86,750 (+680), new codes found by search (CC646214, LL-028-138, ATS880201, 591004(A), W64-0001, DKA-011, MC640013C).
 
 | Code | Brand | Name | Marque | Scale | Released | Source URL | Research record | Versions under this code |
@@ -7531,7 +7531,7 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | SC647506 | Supcar | Scania Flat Bed Trailer Transporter Truck Rexy Green | Scania | 1:64 | yes | https://bigboystudiouk.co.uk/products/supcar-1-64-scania-flat-bed-trailer-transporter-truck-rexy-green-1 | NB06422 |  |
 | SC647507 | Supcar | Scania Flat Bed Trailer Transporter Truck Roxy Pink | Scania | 1:64 | yes | https://bigboystudiouk.co.uk/products/supcar-1-64-scania-flat-bed-trailer-transporter-truck-roxy-pink-1 | NB06423 |  |
 
-## 2026-12-12 23:35 (UK)
+## 2026-12-12 23:21 (UK)
 
 ### Push: Auto World MiJo exclusives as AWCP codes
 
@@ -7543,12 +7543,12 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 - Detail slots: p/d/350.json extended, no new block. DETAIL_BLOCKS stays 351. DETAIL_VER f5083bc58fde to c9a019a50909.
 - Photos added: none
 - catalogue_publish.txt: 32 lines appended
-- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2332_before_aw_mijo.json
-- Supabase: 32 rows inserted at 23:32, none skipped; table 87,882 to 87,914. Guard fingerprint of code, brand, marque and released flag c82a5c9e65a9e343c3dba783ab249f2c; returned fingerprint of code and marque matches the bundle (f46cae9c7b96456224e682066fad0f26).
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2320_before_aw_mijo.json
+- Supabase: 32 rows inserted at 23:20, none skipped; table 87,882 to 87,914. Guard fingerprint of code, brand, marque and released flag c82a5c9e65a9e343c3dba783ab249f2c; returned fingerprint of code and marque matches the bundle (f46cae9c7b96456224e682066fad0f26).
 - Codes: Modelmatic stock code AW-MJ-CP7940 gives AWCP7940. Five stock codes carry a bare number (AW-MJ-7483, 7439, 7438, 7432, 7431) and were coded AWCP7483 and so on under the same decision. AWCP7723A and AWCP7723B are Modelmatic's Version A and Version B of the 1978 Chevy Cheyenne 10 Rat Rod, each its own product there. Source modelmatic-sku. Scale 1:64 (the four listings still in stock sit in Modelmatic's 1:64 collection; the others are sold out and sit in no scale collection).
 - Same-car check against existing Auto World 1:64 rows (model year plus 80% of the shorter name's words, or 70% of all words): 13 name matches, all read by eye and added. Eleven matched an existing Modelmatic row with a shorter name (for example AWCP7740 '1966 Chevy Impala SS, Custom Lowriders (Metalic Green)' against 64212-B-05 '1966 Chevrolet Impala SS'); Modelmatic sells both as separate products under separate stock codes, so they are different releases. AWCP7439 (Shell) and AWCP7438 (Texaco) matched AWSP178A, the Petty's Garage tribute, a different livery.
 - needs_code.csv: the 32 Auto World MiJo lines removed (now live). The 55 Johnny Lightning MiJo lines stay, with Rodrigo's condition added to the reason.
-- Live check at 23:41: mymini164.com serves p/app-7ccaa5b28e30.js with DETAIL_VER c9a019a50909; the bundle and p/d/350.json return 200 and match the local files. The signed-in view was not checked.
+- Live check at 23:24: mymini164.com serves p/app-7ccaa5b28e30.js with DETAIL_VER c9a019a50909; the bundle and p/d/350.json return 200 and match the local files. The signed-in view was not checked.
 - Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 86,750 to 86,782 (+32), AWCP7940, AWCP7723B and AWCP7431 found by search, AWCP7799 still shown.
 
 | Code | Brand | Name | Marque | Scale | Modelmatic stock code | Source URL |
@@ -7722,9 +7722,10 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 - Brand label, scale field and collab label copied from the site's rows of the same code family and scale: T64- HOBBY64, T64G- GLOBAL64, T64R- ROAD64, T43- HOBBY43; T64S- as COLLAB64 with makers Tarmac Works and Schuco and 'Tarmac Works × Schuco'; T64MC- as COLLAB64 with 'Tarmac Works × Minichamps'; BM Creations, Racing Champions, Hobby Japan and IXO 1:43 use the scr field as their existing rows do.
 - Same-car check: code, then name against rows of the same brand and scale (0.8), codes that are a prefix of one another, codes within two characters of an existing code with a similar name, and for Tarmac the same number under another range letter with a similar name. 36 listings matched and are in corrections.csv, not added. Pairs read by eye and added as different cars: 64B0066 (64B0067 is the LHD car), T64G-TL016-BL, T64-032-18NUR02, T64-TL054-YL, T64G-027-YL, T64-TL053-BLW, NS20GTRRN34, IN64-S13V1-RED, IN64-AE86-BL.
 - Versions not added as cards, in corrections.csv: 7 (six Tarmac x Schuco raw chase pieces and one Tarmac bundle).
-- Held, in needs_code.csv with the reason on each line: Norev 31, Welly 23, AMT 13, Schuco 12, Aoshima 12, Minichamps 11, Kyosho 11, MPC 11, ACME 8, ERA Car 7, Diecast Masters 6, BM Creations 5, Tetsuma 5, Hobby Japan 3, Tiny 3, Revell 3, Tarmac Works 2, Inno64 2, Ignition Model 1, Almost Real 1.
+- Held, in needs_code.csv with the reason on each line: Norev 31, Welly 23, AMT 13, Schuco 12, Aoshima 12, Kyosho 11, MPC 11, ACME 8, ERA Car 7, Diecast Masters 6, BM Creations 5, Tetsuma 5, Hobby Japan 3, Tiny 3, Revell 3, Tarmac Works 2, Inno64 2, Ignition Model 1, Almost Real 1.
 - Not cars, left out: Tarmac trading cards (TC-), accessories packs.
 - Hot Wheels: none added, on Rodrigo's instruction.
+- Live check at 23:46: mymini164.com serves p/app-db357e8ea8d8.js with DETAIL_BLOCKS 354 and DETAIL_VER e515cbc6a366; the bundle and p/d/353.json return 200 and match the local files, and the rows of the previous push (KS-058-433) are in it. The previous bundle p/app-492b130b5a27.js went live at 23:30 and was replaced before it was checked on its own; it still returns 200. The signed-in view was not checked.
 - Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 86,872 to 87,379 (+507), new codes found by search (64B0446, T43-021-BK, NS21NV86, T64S-001-HK, RC015-01, T64MC-008-RY, K07021G5, 452661100, SU19EVESP59).
 
 | Code | Brand shown | Makers | Collab | Name | Marque | Scale | Released | Modelmatic stock code | Source URL |
