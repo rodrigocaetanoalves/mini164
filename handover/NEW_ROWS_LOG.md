@@ -69,3 +69,65 @@ Results for this push:
 Not added, see corrections.csv: 640000301 (RWB 930 Apple, two different codes in shops).
 
 Codeless releases found during research are in needs_code.csv (not on the site).
+
+## 2026-12-12 20:15 (UK)
+
+- Commit: 44dfc196055754ce1dbb515515dcc3057e36b179
+- Patched on top of: p/app-d82fcd916703.js
+- New bundle: p/app-13549336cbb5.js
+- Catalogue rows: 80,475 to 80,517 (42 added, appended at the end)
+- Detail slots: p/d/321.json filled to 250 (25 blank slots added); new block p/d/322.json with 17 blank slots, n0 TM643117. DETAIL_BLOCKS in index.html raised from 322 to 323 to match (the bundle does not read it). DETAIL_VER a8000765ca96 to 4d86da50ac0d (sha256 of the last block file, as before).
+- Photos added: none
+- catalogue_publish.txt: 42 lines appended
+- Supabase backup: handover/backups/catalogue_releases_2026-12-12_2015_time-micro_ar-box_before.json (the 665 existing Time Micro and AR Box rows, exported before the insert)
+- Supabase: 42 rows inserted into public.catalogue_releases, none skipped; table 80,655 to 80,697. No existing row updated or deleted.
+- Record source: rodrigo-list for every row (Rodrigo's instruction of 12 Dec 2026 for codes printed by shops other than Horizon and KRW). No label shown on the site.
+- Released flag: true where a shop shows the model in stock or sold out; false where every shop lists it as a pre-order.
+- Local check (1280 px and 390 px, bundle loaded directly behind the sign-in gate): completion flag set, no page errors, same five signed-out 401/404 console lines as the previous bundle, overall count 79,523 to 79,565 (+42), Time Micro 633 to 652, new codes found by search, p/d/322.json fetched.
+
+| Code | Maker | Brand shown | Name | Scale | Released | Source URL |
+|---|---|---|---|---|---|---|
+| 610714001 | Almost Real | AR Box | Land Rover Defender 90 Trophy Edition 2022 | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-box-1-64-land-rover-defender-90-110-2022 |
+| 610814001 | Almost Real | AR Box | Land Rover Defender 110 Trophy Edition 2022 | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-box-1-64-land-rover-defender-90-110-2022 |
+| 610716001 | Almost Real | AR Box | Land Rover Defender 90 Carpathian Edition 2022 | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-box-1-64-land-rover-defender-90-110-2022 |
+| 6K0000101 | Almost Real | AR Box | Porsche RWB 930 Stella Artois | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-kaizo-1-64-porsche-rwb-930-stella-artois-6k0000101 |
+| 620804001 | Almost Real | AR Box | Mercedes-AMG G63 (W463A) Cigarette Edition 2020 | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-box-1-64-land-rover-defender-90-110-1985-2-versions-copy |
+| 641004001 | Almost Real | AR Box | Porsche 911 Carrera (992.1) GT Silver | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-box-1-64-mercedes-g-class-w463a-amg-g63-2020-copy |
+| 650401001 | Almost Real | AR Box | Pagani Zonda F 2005 | 1:64 | yes | https://horizondiecast.com/products/preorder-ar-box-1-64-porsche911-carrera-992-1-gt-silver-641004001-copy |
+| 6K0000201 | Almost Real | AR Box | Porsche RWB 993 Army Girl Special Edition, Candy Purple | 1:64 | yes | https://horizondiecast.com/products/preorder-almost-real-1-64-kaizo-rwb-993-army-girl-special-edition-candy-purple-6k0000201 |
+| 620412001 | Almost Real | AR Box | Mercedes-Benz S-Class S600 Pullman 2002 Gold | 1:64 | no | https://horizondiecast.com/products/preorder-ar-box-1-64-pagani-zonda-cinque-coupe-2009-bianco-benny-650601001-copy |
+| 630402001 | Almost Real | AR Box | BMW 3 Series (E46) Electric Red | 1:64 | no | https://horizondiecast.com/products/preorder-ar-box-1-64-bmw-3-series-electric-red-630402001 |
+| 630401001 | Almost Real | AR Box | BMW 3 Series (E46) Grey Green | 1:64 | no | https://horizondiecast.com/products/preorder-ar-box-1-64-bmw-3-series-grat-green-630401001 |
+| 640008011 | Almost Real | AR Box | Porsche 911 GT3 R 2026 GT World Challenge Asia Fuji, Absolute Racing #911 | 1:64 | no | https://horizondiecast.com/products/preorder-ar-box-1-64-porsche-911-gt3-r-2026-gt-world-challenge-asia-fuji-absolute-racing-911-1-64-©khara-640008011 |
+| 646001001 | Almost Real | AR Box | Porsche Panamera Turbo Sport Turismo (G2), Azzurro Thetys Metallic | 1:64 | no | https://horizondiecast.com/products/preorder-ar-box-1-64-porsche-panamera-turbo-sport-turismo-g2-azzurro-thetys-metallic-646001001 |
+| 620801001 | Almost Real | AR Box | Mercedes-AMG G63 (W463A) Designo Platinum Magno | 1:64 | yes | https://mobilegaragehk.com/products/almost-real-620801001-mercedes-amg-g63-w463a-designo-platinum-magno |
+| 620411001 | Almost Real | AR Box | Mercedes-Benz S-Class S600 Pullman 2002 Black | 1:64 | no | https://mobilegaragehk.com/products/ar-box-620411001-mercedes-benz-s-class-s600-pullman-2002-black |
+| 640001001 | Almost Real | AR Box | Porsche 911 GT3 R Suzuka 1000 km 2025 | 1:64 | yes | https://1-64specialist.com/products/almost-real-porsche-911-gt3-r-suzuka-1000km-2025-scala-1-64 |
+| 641002001 | Almost Real | AR Box | Porsche 901 Signal Red, APA XPO 2026 | 1:64 | no | https://hanzdriven.com/products/pre-order-porsche-901-signal-red-apa-xpo-2026-almost-real-1-64 |
+| 691205001 | Almost Real | AR Box | Yangwang U9X Goodwood Edition | 1:64 | no | https://hanzdriven.com/products/pre-order-yangwang-u9x-goodwood-edition-almost-real-1-64 |
+| 691206001 | Almost Real | AR Box | Yangwang U9X Red, APA XPO 2026 | 1:64 | no | https://hanzdriven.com/products/pre-order-yangwang-u9x-red-apa-xpo-2026-almost-real-1-64 |
+| TM643003-1 | Time Micro | Time Micro | Jeep Wrangler Red Bull, with figure | 1:64 | yes | https://scalearts.in/products/jeep-wrangler-redbull-with-figure-1-64-time-micro-diecast-scale-model-car |
+| TM643005 | Time Micro | Time Micro | Jeep Wrangler Green | 1:64 | yes | https://scalearts.in/products/jeep-wrangler-green-1-64-time-micro-diecast-scale-model-car |
+| TM643103-1 | Time Micro | Time Micro | Mitsubishi Lancer Evolution X Gulf, with figure | 1:64 | yes | https://scalearts.in/products/lancer-evolution-x-gulf-with-figure-1-64-time-micro-diecast-scale-model-collectible |
+| TM641615-3 | Time Micro | Time Micro | Honda NSX Red Bull #16, DX | 1:64 | yes | https://scalearts.in/products/honda-nsx-redbull-16-dx-1-64-time-micro-diecast-scale-model-miniature-car |
+| TM641616-3 | Time Micro | Time Micro | Honda NSX Red Bull, DX | 1:64 | yes | https://scalearts.in/products/honda-nsx-redbull-dx-1-64-time-micro-diecast-scale-model-miniature-car |
+| TM643118 | Time Micro | Time Micro | Mitsubishi Lancer Evolution X Monster | 1:64 | yes | https://scalearts.in/products/mitsubishi-lance-evolution-x-monster-1-64-time-micro-diecast-scale-model-collectible |
+| TM643117 | Time Micro | Time Micro | Mitsubishi Lancer Evolution X RB | 1:64 | yes | https://scalearts.in/products/mitsubishi-lance-evolution-x-rb-1-64-time-micro-diecast-scale-model-collectible |
+| TM644113-S | Time Micro | Time Micro | Jeep Wrangler, Nissan Skyline GT-R R32 and trailer set | 1:64 | yes | https://scalearts.in/products/jeep-wrangler-nissan-skyline-gt-r-r32-trailer-1-64-time-micro-diecast-scale-model |
+| TM645202 | Time Micro | Time Micro | Toyota Land Cruiser FJ40 Green | 1:64 | yes | https://scalearts.in/products/toyota-land-cruiser-fj40-green-1-64-timemicro-diecast-scale-car-collectible |
+| TM643920 | Time Micro | Time Micro | Volkswagen T1 Pickup Marlboro | 1:64 | yes | https://scalearts.in/products/volkswagen-t1-pickup-marlboro-1-64-timemicro-diecast-scale-car-collectible |
+| TM643919 | Time Micro | Time Micro | Volkswagen T1 Pickup Martini | 1:64 | yes | https://scalearts.in/products/volkswagen-t1-pickup-martini-1-64-timemicro-diecast-scale-car-collectible |
+| TM644403-1 | Time Micro | Time Micro | Toyota Supra A80 Fast & Furious, with figure | 1:64 | yes | https://scalearts.in/products/toyota-supra-a80-fast-furious-with-figure-1-64-time-micro-diecast-scale-model-car-collectible-movie-car-collectible-buy-in-india |
+| 630140001 | Almost Real | AR Box | BMW M3 (E46) | 1:64 | yes | https://scalearts.in/products/bmw-m3-e46-1-64-ar-box-licensed-diecast-scale-model-car-collectible-buy-in-india |
+| TM644113 | Time Micro | Time Micro | Nissan Skyline GT-R R32 Open Bonnet, Gulf Edition | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-1-64-nissan-skyline-gt-r-r32-open-bonnet-engine-hood-gulf-edition |
+| TM644119 | Time Micro | Time Micro | Nissan Skyline GT-R R32 Open Bonnet, Falken Edition | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-1-64-nissan-skyline-gt-r-r32-open-bonnet-engine-hood-falken-edition |
+| TM644119-1 | Time Micro | Time Micro | Nissan Skyline GT-R R32 Open Bonnet, Falken Edition, with figure | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-1-64-nissan-skyline-gt-r-r32-open-bonnet-engine-hood-falken-edition-with-model-girl-figure |
+| TM645723 | Time Micro | Time Micro | Honda Civic Type R FD2 Modified Rose Gold | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-1-64-honda-civic-type-r |
+| TM645724 | Time Micro | Time Micro | Honda Civic Type R FD2 Modified Brushed Bronze | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-1-64-honda-civic-type-r-fd2-modified-brushed-bronze |
+| TM647210-T | Time Micro | Time Micro | Hino 300 Flatbed Transport Truck Disney Donald Duck Edition, with Mini Cooper and figure, full set | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-1-64-hino-h300-flat-bed-transport-trailer-truck-extendable-flat-bed-donald-duck-edition-mini-cooper-model-girl-figure-full-set |
+| 630202001 | Almost Real | AR Box | BMW 7 Series (E38) 750iL White | 1:64 | yes | https://bigboystudiouk.co.uk/products/ar-box-1-64-bmw-7-series-mk3-e38-750il-white-bmw-official-licensed |
+| TM647901 | Time Micro | Time Micro | Volkswagen Beetle RS White | 1:64 | yes | https://bigboystudiouk.co.uk/products/time-micro-x-psc-design-1-64-volkswagen-beetle-rs-white |
+| 610502001 | Almost Real | AR Box | Jaguar XJ (X350) British Racing Green | 1:64 | yes | https://bigboystudiouk.co.uk/products/ar-box-1-64-jaguar-xj350-british-racing-green-jaguar-official-licensed |
+| 630310011 | Almost Real | AR Box | BMW Isetta TBC set (The Boring Concept), Boring White | 1:64 | no | https://www.aliexpress.com/item/1005013212886411.html |
+
+Held from this batch (see corrections.csv): TM643302, TM645024-T, TM641926-2, TM641924-2, TM643701-2, TM643702-2, TM642511-1, TM645611-1, TM641704a, 6K0000301 and 640000301.
