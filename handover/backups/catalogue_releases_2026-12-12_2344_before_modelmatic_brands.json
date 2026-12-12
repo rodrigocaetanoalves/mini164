@@ -1,0 +1,18 @@
+{
+"table": "public.catalogue_releases",
+"exported_at": "2026-12-12 23:44 (UK), before inserting 507 rows",
+"note": "Insert only. 506 codes did not exist. 452026600 already existed (Schuco, Volkswagen, 1:64, released) and was not touched.",
+"table_total_before": 88004,
+"rows": [
+{
+"car_number": "452026600",
+"brand": "Schuco",
+"brands": [
+"Schuco"
+],
+"marque": "Volkswagen",
+"scale": "1:64",
+"released": true
+}
+]
+}
