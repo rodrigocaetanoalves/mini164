@@ -80475,3 +80475,45 @@ TM648213|Time Micro|Time Micro|Dodge|1:64||0|0|0||||0
 641010001|AR Box|Almost Real|Porsche|1:64||0|0|0||||0
 TM649201|Time Micro|Time Micro|Mazda|1:64||0|0|0||||0
 640008001|AR Box|Almost Real|Porsche|1:64||0|0|0||||0
+610714001|AR Box|Almost Real|Land Rover|1:64||1|0|0||||0
+610814001|AR Box|Almost Real|Land Rover|1:64||1|0|0||||0
+610716001|AR Box|Almost Real|Land Rover|1:64||1|0|0||||0
+6K0000101|AR Box|Almost Real|Porsche|1:64||1|0|0||||0
+620804001|AR Box|Almost Real|Mercedes-Benz|1:64||1|0|0||||0
+641004001|AR Box|Almost Real|Porsche|1:64||1|0|0||||0
+650401001|AR Box|Almost Real|Pagani|1:64||1|0|0||||0
+6K0000201|AR Box|Almost Real|Porsche|1:64||1|0|0||||0
+620412001|AR Box|Almost Real|Mercedes-Benz|1:64||0|0|0||||0
+630402001|AR Box|Almost Real|BMW|1:64||0|0|0||||0
+630401001|AR Box|Almost Real|BMW|1:64||0|0|0||||0
+640008011|AR Box|Almost Real|Porsche|1:64||0|0|0||||0
+646001001|AR Box|Almost Real|Porsche|1:64||0|0|0||||0
+620801001|AR Box|Almost Real|Mercedes-Benz|1:64||1|0|0||||0
+620411001|AR Box|Almost Real|Mercedes-Benz|1:64||0|0|0||||0
+640001001|AR Box|Almost Real|Porsche|1:64||1|0|0||||0
+641002001|AR Box|Almost Real|Porsche|1:64||0|0|0||||0
+691205001|AR Box|Almost Real|Yangwang|1:64||0|0|0||||0
+691206001|AR Box|Almost Real|Yangwang|1:64||0|0|0||||0
+TM643003-1|Time Micro|Time Micro|Jeep|1:64||1|0|0||||0
+TM643005|Time Micro|Time Micro|Jeep|1:64||1|0|0||||0
+TM643103-1|Time Micro|Time Micro|Mitsubishi|1:64||1|0|0||||0
+TM641615-3|Time Micro|Time Micro|Honda|1:64||1|0|0||||0
+TM641616-3|Time Micro|Time Micro|Honda|1:64||1|0|0||||0
+TM643118|Time Micro|Time Micro|Mitsubishi|1:64||1|0|0||||0
+TM643117|Time Micro|Time Micro|Mitsubishi|1:64||1|0|0||||0
+TM644113-S|Time Micro|Time Micro|Jeep|1:64||1|0|0||||0
+TM645202|Time Micro|Time Micro|Toyota|1:64||1|0|0||||0
+TM643920|Time Micro|Time Micro|Volkswagen|1:64||1|0|0||||0
+TM643919|Time Micro|Time Micro|Volkswagen|1:64||1|0|0||||0
+TM644403-1|Time Micro|Time Micro|Toyota|1:64||1|0|0||||0
+630140001|AR Box|Almost Real|BMW|1:64||1|0|0||||0
+TM644113|Time Micro|Time Micro|Nissan|1:64||1|0|0||||0
+TM644119|Time Micro|Time Micro|Nissan|1:64||1|0|0||||0
+TM644119-1|Time Micro|Time Micro|Nissan|1:64||1|0|0||||0
+TM645723|Time Micro|Time Micro|Honda|1:64||1|0|0||||0
+TM645724|Time Micro|Time Micro|Honda|1:64||1|0|0||||0
+TM647210-T|Time Micro|Time Micro|Hino|1:64||1|0|0||||0
+630202001|AR Box|Almost Real|BMW|1:64||1|0|0||||0
+TM647901|Time Micro|Time Micro|Volkswagen|1:64||1|0|0||||0
+610502001|AR Box|Almost Real|Jaguar|1:64||1|0|0||||0
+630310011|AR Box|Almost Real|BMW|1:64||0|0|0||||0
