@@ -5188,3 +5188,49 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | 86513 | Greenlight | Smokey and the Bandit, 1977 Pontiac Firebird Trans Am | Pontiac | 1:43 | GL-143-86513 | https://modelmatic.uk/products/1-43-smokey-and-the-bandit-1977-pontiac-firebird-trans-am |
 | 86517 | Greenlight | The A-Team, 1984 Chevrolet Corvette C4 | Chevrolet | 1:43 | GL-143-86517 | https://modelmatic.uk/products/1-43-the-a-team-1984-chevrolet-corvette-c4 |
 | 19021 | Greenlight | Supernatural, 1967 Chevrolet Impala Sport Sedan with Sam and Dean Figures | Chevrolet | 1:18 | GL-118-19021 | https://modelmatic.uk/products/1-18-supernatural-1967-chevrolet-impala-sport-sedan-with-sam-and-dean-figures |
+
+## 2026-12-12 22:15 (UK)
+
+### What Round 2's shop (autoworldstore.com) shows
+
+- The shop lists current stock only: 129 Johnny Lightning and 133 Auto World single-item products out of 1,679 products.
+- It does print a per-car item number on multi-car releases, as release plus a short name: JLMC030camaro13yellow, JLPK025csrA, JLPK025importA. All 33 such numbers were already on the site (they are where the site's composite codes come from).
+- Single releases carry the release code with a version letter: JLSP277A, JLSP279B, AWSS and AWSP codes. Pre-orders carry a case quantity in the code: AWSP221/24A, AWSP221/24B.
+- It does not cover the older releases Modelmatic stocks, so the 1,035 Johnny Lightning and 507 Auto World listings in needs_code.csv have no Round 2 number. Nothing was done with them.
+
+### Matchbox on Mattel's own sites
+
+- The feeds on file held no Matchbox, so Mattel's shops were read directly: shop.mattel.com (Matchbox collection, 44 item numbers) and creations.mattel.com (35 Matchbox products).
+- Mattel Creations: 28 collector cars were already on the site. One new car with code, name and scale: JNM20. Added.
+- shop.mattel.com sells playsets, multipacks and assortments, not single cars. None added; they are in needs_code.csv, as are JNM21 (a diorama) and HCC07 (4-pack, no scale stated).
+
+### Push
+
+- Commit: 2a96783940c356a9141b036ce5d928a6b6d8af68
+- Patched on top of: p/app-3b2b325570f5.js
+- New bundle: p/app-e406e84cc35d.js
+- Catalogue rows: 85,467 to 85,480 (13 added)
+- Detail slots: 13 blank slots appended to p/d/341.json (217 to 230). DETAIL_VER 96a28b451ff3 to 48452911807b.
+- Photos added: none
+- catalogue_publish.txt: 13 lines appended
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2211_before_round2_mattel_rows.json
+- Supabase: 13 rows inserted at 22:11, none skipped; table 85,647 to 85,660. Fingerprint of code and marque matches the bundle (52b53525e274ba6155f2be21705b7651).
+- Record source: research-official, the value the existing maker-sourced rows of these three brands carry.
+- Codes exactly as the maker's shop shows them. Name check against existing rows of the same brand and scale: no match.
+- Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 84,515 to 84,528 (+13), new codes found by search.
+
+| Code | Brand | Name | Marque | Scale | Released | Source URL |
+|---|---|---|---|---|---|---|
+| AW298 | Auto World | Auto World 1979 Dodge D100 Stepside Warlock II | Dodge | 1:18 | yes | https://autoworldstore.com/products/auto-world-1979-dodge-d100-stepside-warlock-ii-1-18-scale-diecast |
+| AW272 | Auto World | Auto World 1957 Plymouth Fury | Plymouth | 1:18 | yes | https://autoworldstore.com/products/auto-world-1957-plymouth-fury-1-18-scale-diecast |
+| JLSP277A | Johnny Lightning | Johnny Lightning 2022 Release 3 American Heroes Version A (2-Pack) | Other | 1:64 | yes | https://autoworldstore.com/products/johnny-lightning-2022-release-3-american-heroes-version-a-2-pack-1-64-scale-diecast |
+| JLSP277B | Johnny Lightning | Johnny Lightning 2022 Release 3 American Heroes Version B (2-Pack) | Other | 1:64 | yes | https://autoworldstore.com/products/johnny-lightning-2022-release-3-american-heroes-version-b-2-pack-1-64-scale-diecast |
+| JLSP189B | Johnny Lightning | Johnny Lightning Classic Gold 2012 Chevrolet Corvette Z06 (Velocity Yellow w/ Black Stripes) | Chevrolet | 1:64 | yes | https://autoworldstore.com/products/johnny-lightning-classic-gold-2012-chevrolet-corvette-z06-velocity-yellow-w-black-stripes-1-64-scale-diecast |
+| JLSP279A | Johnny Lightning | Johnny Lightning Classic Gold 2005 Chevrolet SSR (Bermuda Blue w/White SS Stripes) | Chevrolet | 1:64 | yes | https://autoworldstore.com/products/johnny-lightning-classic-gold-2005-chevrolet-ssr-bermuda-blue-w-black-ss-stripes-1-64-scale-diecast |
+| JLSP279B | Johnny Lightning | Johnny Lightning Classic Gold 2005 Chevrolet SSR (Torch Red w/White SS Stripes) | Chevrolet | 1:64 | yes | https://autoworldstore.com/products/johnny-lightning-classic-gold-2005-chevrolet-ssr-torch-red-w-white-ss-stripes-1-64-scale-diecast |
+| AWN068 | Auto World | Auto World NHRA 2026 Leah Pruett Dodge Top Fuel Dragster | Dodge | 1:24 | no | https://autoworldstore.com/products/pre-order-auto-world-nhra-2026-leah-pruett-dodge-top-fuel-dragster-1-24-scale-diecast-due-december-2026 |
+| JLSP433 | Johnny Lightning | Johnny Lightning Hobby Exclusive 2002 Subaru WRX "Evelyn" Twisted Metal in Collector Box | Subaru | 1:64 | yes | https://autoworldstore.com/products/pre-order-johnny-lightning-hobby-exclusive-2002-subaru-wrx-evelyn-twisted-metal-in-collector-box-1-64-scale-diecast-due-november-2026 |
+| AWN063 | Auto World | Auto World NHRA 2026 Josh Hart Speedmaster Top Fuel Dragster | Other | 1:24 | yes | https://autoworldstore.com/products/pre-order-auto-world-nhra-2026-josh-hart-speedmaster-top-fuel-dragster-1-24-scale-diecast-due-november-2026 |
+| AWN061 | Auto World | Auto World NHRA 2025 Jack Beckman (BlueDef) Chevy Camaro Funny Car | Chevrolet | 1:24 | yes | https://autoworldstore.com/products/pre-order-auto-world-nhra-2025-jack-beckman-tbd-chevy-camaro-funny-car-1-24-scale-diecast-due-november-2026-copy |
+| AWN056 | Auto World | Auto World NHRA 2026 Ron Capps Napa Toyota Supra Funny Car | Toyota | 1:24 | yes | https://autoworldstore.com/products/pre-order-auto-world-nhra-2026-ron-capps-napa-toyota-supra-funny-car-1-24-scale-diecast-due-november-2026 |
+| JNM20 | Matchbox | Matchbox The Movie 1969 Chevrolet Camaro RS/SS Prop Car Replica | Chevrolet | 1:64 | yes | https://creations.mattel.com/products/matchbox-the-movie-1969-chevrolet-camaro-rsss-prop-car-replica-jnm20 |
