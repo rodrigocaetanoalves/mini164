@@ -6445,3 +6445,383 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | 64032-A-03 | Auto World | 1964 Pontiac Grand Prix | Pontiac | 1:64 | yes | AW-64032-A-03 | https://modelmatic.uk/products/1964-pontiac-grand-prix |
 | 64032-A-02 | Auto World | 1964 Plymouth Barracuda | Plymouth | 1:64 | yes | AW-64032-A-02 | https://modelmatic.uk/products/1964-plymouth-barracuda |
 | 64032-A-01 | Auto World | 1963 Dodge Polara | Dodge | 1:64 | yes | AW-64032-A-01 | https://modelmatic.uk/products/1963-dodge-polara |
+
+## 2026-12-12 22:45 (UK)
+
+### Johnny Lightning code form, checked at Rodrigo's request
+
+- Modelmatic prints the Muscle Cars code as JL-JLMC030A-03, with the version letter joined to the release and no hyphen before it. The same is true of its JLCG, JLBT and JLTG codes. It prints a hyphen before the letter for JLCT and JLSF (JL-JLCT014-B-01, JL-JLSF026-A-06), and no letter for JLPC (JL-JLPC016-06).
+- All 807 Johnny Lightning rows added from Modelmatic are exactly the stock code minus JL- (or JL-SS-). No hyphen was lost. The hyphenated example JLMC030-A-03 in the push 8 report was wrong; the live code JLMC030A-03 is what Modelmatic prints.
+- JLMC030camaro13black is the same car as Modelmatic's JLMC030A-06 and JLMC030camaro13yellow the same as JLMC030B-06 (2013 NICKEY Chevrolet Camaro ZL1 Convertible, Gloss Black and Rally Yellow). Both were held in push 8 and are in corrections.csv. JLMC030A-01 to A-05 and B-01 to B-05 are five other cars each (Corvette Z06, Charger R/T, GTX, Lemans GT, Monte Carlo); none is the Camaro.
+
+### Push: held listings in other code forms
+
+- Commit: 135f124d8738531944df637107cade91a3bcea48
+- Patched on top of: p/app-1ff14be67708.js
+- New bundle: p/app-06da26f612e4.js
+- Catalogue rows: 86,670 to 87,022 (352 added: 242 M2 Machines, 98 Johnny Lightning, 12 Auto World)
+- Detail slots: p/d/346.json filled; new blocks p/d/347.json and p/d/348.json. DETAIL_BLOCKS 347 to 349. DETAIL_VER 6a2ca436e8ee to 34dcd02c3dad.
+- Photos added: none
+- catalogue_publish.txt: 352 lines appended
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2241_before_other_code_forms.json
+- Supabase: 352 rows inserted at 22:41, none skipped; table 86,850 to 87,202. Fingerprint of code and marque matches the bundle (bcec4c9dacf567a6426081c56277c427).
+- Codes: Modelmatic's stock code with its brand prefix removed, and its own tags 2P- (two-pack), MJ- (on M2 only, where the M2 number follows) and 124- (scale) removed. Examples: JL-2P-JLPK022-A1 gives JLPK022-A1, JL-JLSP003B gives JLSP003B, M2-11228-35-02 gives 11228-35-02, M2-MJ-32500-MJS53 gives 32500-MJS53, AW-AWBC002-04 gives AWBC002-04. Multi-option M2 listings give one row per option under that option's stock code. Source modelmatic-sku.
+- Same-car check: Johnny Lightning and Auto World as in push 8 (5 Auto World matches, in corrections.csv). For M2 a name match counts only when the existing code is the same family and release, because M2 reuses castings across releases; none matched.
+- Chase pieces (White Lightning, Ultra Red, Raw, M2 chase): 73 listings logged in corrections.csv as versions of their parent code, not added as cards.
+- Still held in needs_code.csv: 87 MiJo exclusives for Johnny Lightning and Auto World where the stripped stock code is a bare number or CP number (JL-MJ-7384 gives 7384, AW-MJ-CP7940 gives CP7940; the printed codes are probably JLCP7384 and AWCP7940 but that is not confirmed); 30 Johnny Lightning listings under the shop's own labels (TT2018-R4B-03, GOLD-01B-04); ten single items (letter O in place of zero, colour suffixes, no family number, ASSP039). One damaged item skipped.
+- Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 85,718 to 86,070 (+352), new codes found by search.
+
+| Code | Brand | Name | Marque | Scale | Modelmatic stock code | Source URL |
+|---|---|---|---|---|---|---|
+| JLPK023-B3 | Johnny Lightning | 1941 Willys Couple, 1933 Willys Gasser Pickup - Willys Gassers (Version B) | Other | 1:64 | JL-JLPK023-B3 | https://modelmatic.uk/products/1941-willys-couple-1933-willys-gasser-pickup-willys-gassers-version-b |
+| JLPK023-B2 | Johnny Lightning | Volkswagen Type 2 Transporter, Volkswagen Beetle - Turtle Wax (Version B) | Volkswagen | 1:64 | JL-JLPK023-B2 | https://modelmatic.uk/products/volkswagen-type-2-transporter-volkswagen-beetle-turtle-wax-version-b |
+| JLPK023-B1 | Johnny Lightning | 1969 Chevrolet ZL1 Camaro, 1969 Corvette L88 - F.A.S.T. Series (Version B) | Chevrolet | 1:64 | JL-JLPK023-B1 | https://modelmatic.uk/products/1969-chevrolet-zl1-camaro-1969-corvette-l88-f-a-s-t-series-version-b |
+| JLPK023-A3 | Johnny Lightning | 1941 Willys Couple, 1933 Willys Gasser Pickup - Willys Gassers (Version A) | Other | 1:64 | JL-JLPK023-A3 | https://modelmatic.uk/products/1941-willys-couple-1933-willys-gasser-pickup-willys-gassers-version-a |
+| JLPK023-A2 | Johnny Lightning | Volkswagen Type 2 Transporter, Volkswagen Beetle - Turtle Wax (Version A) | Volkswagen | 1:64 | JL-JLPK023-A2 | https://modelmatic.uk/products/volkswagen-type-2-transporter-volkswagen-beetle-turtle-wax-version-a |
+| JLPK023-A1 | Johnny Lightning | 1969 Chevrolet ZL1 Camaro, 1969 Corvette L88 - F.A.S.T. Series (Version A) | Chevrolet | 1:64 | JL-JLPK023-A1 | https://modelmatic.uk/products/1969-chevrolet-zl1-camaro-1969-corvette-l88-f-a-s-t-series-version-a |
+| AWBC002-04 | Auto World | 2020 Ford F-150 Lariat, "6666" Four Sixes Ranch | Ford | 1:64 | AW-AWBC002-04 | https://modelmatic.uk/products/2020-ford-f-150-lariat-6666-four-sixes-ranch |
+| AWBC002-03 | Auto World | 2021 Ram 1500 Longhorn Edition, Pro Rodeo | Other | 1:64 | AW-AWBC002-03 | https://modelmatic.uk/products/2021-ram-1500-longhorn-edition-pro-rodeo |
+| AWBC002-02 | Auto World | 2018 Jeep Wrangler Rubicon Recon, Mossy Oak | Jeep | 1:64 | AW-AWBC002-02 | https://modelmatic.uk/products/2018-jeep-wrangler-rubicon-recon-mossy-oak |
+| AWBC002-01 | Auto World | 2003 Chevy Silverado, "PBR" Professional Bull Riders | Chevrolet | 1:64 | AW-AWBC002-01 | https://modelmatic.uk/products/2003-chevy-silverado-pbr-professional-bull-riders |
+| AWSP169B | Auto World | 1970 Chevrolet Kingswood (Fathom Blue) | Chevrolet | 1:64 | AWSP169B | https://modelmatic.uk/products/1970-chevrolet-kingswood-fathom-blue |
+| AWSP169A | Auto World | 1970 Chevrolet Kingswood (Cranberry Red) | Chevrolet | 1:64 | AWSP169A | https://modelmatic.uk/products/1970-chevrolet-kingswood-cranberry-red |
+| JLPK022-A1 | Johnny Lightning | 1976 Oldsmobile Cutlass, 1972 Buick Riviera, Super 70's (Version A) | Oldsmobile | 1:64 | JL-2P-JLPK022-A1 | https://modelmatic.uk/products/1976-oldsmobile-cutlass-1972-buick-riviera-super-70s-version-a |
+| JLPK022-A2 | Johnny Lightning | Schwinn 1965 Volkswagon Type 2, Mongoose 1976 Ford Van, BMX/Freestyle Bikes (Version A) | Volkswagen | 1:64 | JL-2P-JLPK022-A2 | https://modelmatic.uk/products/schwinn-1965-volkswagon-type-2-mongoose-1976-ford-van-bmx-freestyle-bikes-version-a |
+| JLPK022-A3 | Johnny Lightning | 1950 Mercury Woody Wagon, 1959 Cadillac Ambulance, Surf Rods (Version A) | Mercury | 1:64 | JL-2P-JLPK022-A3 | https://modelmatic.uk/products/1950-mercury-woody-wagon-1959-cadillac-ambulance-surf-rods-version-a |
+| JLPK022-B1 | Johnny Lightning | 1976 Oldsmobile Cutlass, 1972 Buick Riviera, Super 70's (Version B) | Oldsmobile | 1:64 | JL-2P-JLPK022-B1 | https://modelmatic.uk/products/1976-oldsmobile-cutlass-1972-buick-riviera-super-70s-version-b |
+| JLPK022-B2 | Johnny Lightning | Schwinn 1965 Volkswagon Type 2, Mongoose 1976 Ford Van, BMX/Freestyle Bikes (Version B) | Volkswagen | 1:64 | JL-2P-JLPK022-B2 | https://modelmatic.uk/products/schwinn-1965-volkswagon-type-2-mongoose-1976-ford-van-bmx-freestyle-bikes-version-b |
+| JLPK022-B3 | Johnny Lightning | 1950 Mercury Woody Wagon, 1959 Cadillac Ambulance, Surf Rods (Version B) | Mercury | 1:64 | JL-2P-JLPK022-B3 | https://modelmatic.uk/products/1950-mercury-woody-wagon-1959-cadillac-ambulance-surf-rods-version-b |
+| JLPK020-A1 | Johnny Lightning | 1970 Plymouth Road Runner, 1969 Dodge Charger R/T, Hemi Zingers (Version A) | Plymouth | 1:64 | JL-2P-JLPK020-A1 | https://modelmatic.uk/products/1970-plymouth-road-runner-1969-dodge-charger-r-t-hemi-zingers-version-a |
+| JLPK020-A2 | Johnny Lightning | 2008 Dodge Viper SRT 10, 2014 Dodge Challenger R/T, Mopar (Version A) | Dodge | 1:64 | JL-2P-JLPK020-A2 | https://modelmatic.uk/products/2008-dodge-viper-srt-10-2014-dodge-challenger-r-t-mopar-version-a |
+| JLPK020-A3 | Johnny Lightning | 1969 Chevrolet Camaro SS, 2013 Chevrolet Camaro ZL1 Convertible, Nickey (Version A) | Chevrolet | 1:64 | JL-2P-JLPK020-A3 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-2013-chevrolet-camaro-zl1-convertible-nickey-version-a |
+| JLPK020-B1 | Johnny Lightning | 1970 Plymouth Road Runner, 1969 Dodge Charger R/T, Hemi Zingers (Version B) | Plymouth | 1:64 | JL-2P-JLPK020-B1 | https://modelmatic.uk/products/1970-plymouth-road-runner-1969-dodge-charger-r-t-hemi-zingers-version-b |
+| JLPK020-B2 | Johnny Lightning | 2008 Dodge Viper SRT 10, 2014 Dodge Challenger R/T, Mopar (Version B) | Dodge | 1:64 | JL-2P-JLPK020-B2 | https://modelmatic.uk/products/2008-dodge-viper-srt-10-2014-dodge-challenger-r-t-mopar-version-b |
+| JLPK020-B3 | Johnny Lightning | 1969 Chevrolet Camaro SS, 2013 Chevrolet Camaro ZL1 Convertible, Nickey (Version B) | Chevrolet | 1:64 | JL-2P-JLPK020-B3 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-2013-chevrolet-camaro-zl1-convertible-nickey-version-b |
+| JLPK019-A1 | Johnny Lightning | 1997 Chevrolet Tahoe, Jeep Cherokee, American Heroes (Version A) | Chevrolet | 1:64 | JL-2P-JLPK019-A1 | https://modelmatic.uk/products/1997-chevrolet-tahoe-jeep-cherokee-american-heroes-version-a |
+| JLPK019-A2 | Johnny Lightning | 1964 Dodge 330, 1971 Dodge Demon GSS, Mr. Norm's Grand Spaulding Dodge (Version A) | Dodge | 1:64 | JL-2P-JLPK019-A2 | https://modelmatic.uk/products/1964-dodge-330-1971-dodge-demon-gss-mr-norms-grand-spaulding-dodge-version-a |
+| JLPK019-A3 | Johnny Lightning | 1969 Chevy Camaro, 1967 Chevy Camaro, Yenko (Version A) | Chevrolet | 1:64 | JL-2P-JLPK019-A3 | https://modelmatic.uk/products/1969-chevy-camaro-1967-chevy-camaro-yenko-version-a |
+| JLPK019-B1 | Johnny Lightning | 1997 Chevrolet Tahoe, Jeep Cherokee, American Heroes (Version B) | Chevrolet | 1:64 | JL-2P-JLPK019-B1 | https://modelmatic.uk/products/1997-chevrolet-tahoe-jeep-cherokee-american-heroes-version-b |
+| JLPK019-B2 | Johnny Lightning | 1964 Dodge 330, 1971 Dodge Demon GSS, Mr. Norm's Grand Spaulding Dodge (Version B) | Dodge | 1:64 | JL-2P-JLPK019-B2 | https://modelmatic.uk/products/1964-dodge-330-1971-dodge-demon-gss-mr-norms-grand-spaulding-dodge-version-b |
+| JLPK019-B3 | Johnny Lightning | 1969 Chevy Camaro, 1967 Chevy Camaro, Yenko (Version B) | Chevrolet | 1:64 | JL-2P-JLPK019-B3 | https://modelmatic.uk/products/1969-chevy-camaro-1967-chevy-camaro-yenko-version-b |
+| JLPK018-A1 | Johnny Lightning | 1959 Desoto Fireflite, 1956 Chevrolet Bel Air Convertible, 50’s & Fins (Version A) | Chevrolet | 1:64 | JL-2P-JLPK018-A1 | https://modelmatic.uk/products/1959-desoto-fireflite-1956-chevrolet-bel-air-convertible-50-s-fins-version-a |
+| JLPK018-A2 | Johnny Lightning | 1990 Nissan 240SX, 1985 Nissan Fairlady 300ZX, Import Heat/Japan Classics (Version A) | Nissan | 1:64 | JL-2P-JLPK018-A2 | https://modelmatic.uk/products/1990-nissan-240sx-1985-nissan-fairlady-300zx-import-heat-japan-classics-version-a |
+| JLPK018-A3 | Johnny Lightning | 1970 Ford Maverick, 1966 Chevrolet Nova, Legends of the Quarter Mile (Version A) | Ford | 1:64 | JL-2P-JLPK018-A3 | https://modelmatic.uk/products/1970-ford-maverick-1966-chevrolet-nova-legends-of-the-quarter-mile-version-a |
+| JLPK018-B1 | Johnny Lightning | 1959 Desoto Fireflite, 1956 Chevrolet Bel Air Convertible, 50’s & Fins (Version B) | Chevrolet | 1:64 | JL-2P-JLPK018-B1 | https://modelmatic.uk/products/1959-desoto-fireflite-1956-chevrolet-bel-air-convertible-50-s-fins-version-b |
+| JLPK018-B2 | Johnny Lightning | 1990 Nissan 240SX, 1985 Nissan Fairlady 300ZX, Import Heat/Japan Classics (Version B) | Nissan | 1:64 | JL-2P-JLPK018-B2 | https://modelmatic.uk/products/1990-nissan-240sx-1985-nissan-fairlady-300zx-import-heat-japan-classics-version-b |
+| JLPK018-B3 | Johnny Lightning | 1970 Ford Maverick, 1966 Chevrolet Nova, Legends of the Quarter Mile (Version B) | Ford | 1:64 | JL-2P-JLPK018-B3 | https://modelmatic.uk/products/1970-ford-maverick-1966-chevrolet-nova-legends-of-the-quarter-mile-version-b |
+| JLPK017-A1 | Johnny Lightning | 1969 Chevrolet Camaro ZLX Phase III, 1973 Chevrolet Camaro ZLX Phase III, Motion Performance (Version A) | Chevrolet | 1:64 | JL-2P-JLPK017-A1 | https://modelmatic.uk/products/1969-chevrolet-camaro-zlx-phase-iii-1973-chevrolet-camaro-zlx-phase-iii-motion-performance-version-a |
+| JLPK017-A2 | Johnny Lightning | 2006 Nissan 350Z, 1981 Mazda RX-7, Import Heat (Version A) | Nissan | 1:64 | JL-2P-JLPK017-A2 | https://modelmatic.uk/products/2006-nissan-350z-1981-mazda-rx-7-import-heat-version-a |
+| JLPK017-A3 | Johnny Lightning | 1972 Ford Mustang Convertible, 1972 Chevy Chevelle Heavy Chevy, Class of 1972 (Version A) | Ford | 1:64 | JL-2P-JLPK017-A3 | https://modelmatic.uk/products/1972-ford-mustang-convertible-1972-chevy-chevelle-heavy-chevy-class-of-1972-version-a |
+| JLPK017-B1 | Johnny Lightning | 1969 Chevrolet Camaro ZLX Phase III, 1973 Chevrolet Camaro ZLX Phase III, Motion Performance (Version B) | Chevrolet | 1:64 | JL-2P-JLPK017-B1 | https://modelmatic.uk/products/1969-chevrolet-camaro-zlx-phase-iii-1973-chevrolet-camaro-zlx-phase-iii-motion-performance-version-b |
+| JLPK017-B2 | Johnny Lightning | 2006 Nissan 350Z, 1981 Mazda RX-7, Import Heat (Version B) | Nissan | 1:64 | JL-2P-JLPK017-B2 | https://modelmatic.uk/products/2006-nissan-350z-1981-mazda-rx-7-import-heat-version-b |
+| JLPK017-B3 | Johnny Lightning | 1972 Ford Mustang Convertible, 1972 Chevy Chevelle Heavy Chevy, Class of 1972 (Version B) | Ford | 1:64 | JL-2P-JLPK017-B3 | https://modelmatic.uk/products/1972-ford-mustang-convertible-1972-chevy-chevelle-heavy-chevy-class-of-1972-version-b |
+| JLPK015-A1 | Johnny Lightning | 1976 Dodge Street Van, 1977 Ford Cruisin Van, Boogie Vans (Version A) | Dodge | 1:64 | JL-2P-JLPK015-A1 | https://modelmatic.uk/products/1976-dodge-street-van-1977-ford-cruisin-van-boogie-vans-version-a |
+| JLPK015-A2 | Johnny Lightning | 2011 Chevrolet Camaro, 1973 Chevrolet Cheyenne, Zingers (Version A) | Chevrolet | 1:64 | JL-2P-JLPK015-A2 | https://modelmatic.uk/products/2011-chevrolet-camaro-1973-chevrolet-cheyenne-zingers-version-a |
+| JLPK015-A3 | Johnny Lightning | 1969 Chevrolet Blazer, 2004 Hummer H2, Off Road (Version A) | Chevrolet | 1:64 | JL-2P-JLPK015-A3 | https://modelmatic.uk/products/1969-chevrolet-blazer-2004-hummer-h2-off-road-version-a |
+| JLPK015-B1 | Johnny Lightning | 1976 Dodge Street Van, 1977 Ford Cruisin Van, Boogie Vans (Version B) | Dodge | 1:64 | JL-2P-JLPK015-B1 | https://modelmatic.uk/products/1976-dodge-street-van-1977-ford-cruisin-van-boogie-vans-version-b |
+| JLPK015-B2 | Johnny Lightning | 2011 Chevrolet Camaro, 1973 Chevrolet Cheyenne, Zingers (Version B) | Chevrolet | 1:64 | JL-2P-JLPK015-B2 | https://modelmatic.uk/products/2011-chevrolet-camaro-1973-chevrolet-cheyenne-zingers-version-b |
+| JLPK015-B3 | Johnny Lightning | 1969 Chevrolet Blazer, 2004 Hummer H2, Off Road (Version B) | Chevrolet | 1:64 | JL-2P-JLPK015-B3 | https://modelmatic.uk/products/1969-chevrolet-blazer-2004-hummer-h2-off-road-version-b |
+| JLPK014-A1 | Johnny Lightning | 1967 Chevy Camaro SS, 1972 Chevy Vega Stinger Wagon, Yenko (Version A) | Chevrolet | 1:64 | JL-2P-JLPK014-A1 | https://modelmatic.uk/products/1967-chevy-camaro-ss-1972-chevy-vega-stinger-wagon-yenko-version-a |
+| JLPK014-A2 | Johnny Lightning | 1982 Mazda RX-7, 1981 Datsun 280ZX, Import Heat (Version A) | Mazda | 1:64 | JL-2P-JLPK014-A2 | https://modelmatic.uk/products/1982-mazda-rx-7-1981-datsun-280zx-import-heat-version-a |
+| JLPK014-A3 | Johnny Lightning | 1971 Dodge Charger Super Bee, 1971 Chevy Monte Carlo, Class of 1971 (Version A) | Dodge | 1:64 | JL-2P-JLPK014-A3 | https://modelmatic.uk/products/1971-dodge-charger-super-bee-1971-chevy-monte-carlo-class-of-1971-version-a |
+| JLPK014-B1 | Johnny Lightning | 1967 Chevy Camaro SS, 1972 Chevy Vega Stinger Wagon, Yenko (Version B) | Chevrolet | 1:64 | JL-2P-JLPK014-B1 | https://modelmatic.uk/products/1967-chevy-camaro-ss-1972-chevy-vega-stinger-wagon-yenko-version-b |
+| JLPK014-B2 | Johnny Lightning | 1982 Mazda RX-7, 1981 Datsun 280ZX, Import Heat (Version B) | Mazda | 1:64 | JL-2P-JLPK014-B2 | https://modelmatic.uk/products/1982-mazda-rx-7-1981-datsun-280zx-import-heat-version-b |
+| JLPK014-B3 | Johnny Lightning | 1971 Dodge Charger Super Bee, 1971 Chevy Monte Carlo, Class of 1971 (Version B) | Dodge | 1:64 | JL-2P-JLPK014-B3 | https://modelmatic.uk/products/1971-dodge-charger-super-bee-1971-chevy-monte-carlo-class-of-1971-version-b |
+| JLPK013-B2 | Johnny Lightning | 1966 Pontiac GTO, 1969 Pontiac GTO Royal Bobcat (Version B) | Pontiac | 1:64 | JL-2P-JLPK013-B2 | https://modelmatic.uk/products/1966-pontiac-gto-1969-pontiac-gto-royal-bobcat-version-b |
+| JLPK013-B1 | Johnny Lightning | 1967 Chevy Camaro SS, 1969 Chevy Camarao SS, Baldwin Motion Performance (Version B) | Chevrolet | 1:64 | JL-2P-JLPK013-B1 | https://modelmatic.uk/products/1967-chevy-camaro-ss-1969-chevy-camarao-ss-baldwin-motion-performance-version-b |
+| JLPK013-A2 | Johnny Lightning | 1966 Pontiac GTO, 1969 Pontiac GTO Royal Bobcat (Version A) | Pontiac | 1:64 | JL-2P-JLPK013-A2 | https://modelmatic.uk/products/1966-pontiac-gto-1969-pontiac-gto-royal-bobcat-version-a |
+| JLPK013-A1 | Johnny Lightning | 1967 Chevy Camaro SS, 1969 Chevy Camarao SS, Baldwin Motion Performance (Version A) | Chevrolet | 1:64 | JL-2P-JLPK013-A1 | https://modelmatic.uk/products/1967-chevy-camaro-ss-1969-chevy-camarao-ss-baldwin-motion-performance-version-a |
+| JLPK012-B | Johnny Lightning | 1967 Chevrolet Camaro YENKO Super Car, 1970 Chevrolet YENKO Deuce Nova (YENKO) | Chevrolet | 1:64 | JL-2P-JLPK012-B | https://modelmatic.uk/products/1967-chevrolet-camaro-yenko-super-car-1970-chevrolet-yenko-deuce-nova-yenko |
+| JLPK012-A | Johnny Lightning | 1969 Chevy Camaro, 1969 Dodge Charger Daytona (Psychedelic Seventies) | Chevrolet | 1:64 | JL-2P-JLPK012-A | https://modelmatic.uk/products/1969-chevy-camaro-1969-dodge-charger-daytona-psychedelic-seventies |
+| JLPK011-B | Johnny Lightning | 1970 Plymouth Superbird, 1970 Dodge Challenger (Legends of the Quarter Mile) | Plymouth | 1:64 | JL-2P-JLPK011-B | https://modelmatic.uk/products/1970-plymouth-superbird-1970-dodge-challenger-legends-of-the-quarter-mile |
+| JLPK011-A | Johnny Lightning | 1974 AMC Hornet, 1764 Aston Martin DB5 (James Bond) | AMC | 1:64 | JL-2P-JLPK011-A | https://modelmatic.uk/products/1974-amc-hornet-1764-aston-martin-db5-james-bond |
+| JLPK010-B | Johnny Lightning | 1971 Dodge Challenger, 1965 Ford Mustang Fastback (Pony Power 2020) | Dodge | 1:64 | JL-2P-JLPK010-B | https://modelmatic.uk/products/1971-dodge-challenger-1965-ford-mustang-fastback-pony-power-2020 |
+| JLPK010-A | Johnny Lightning | 1970 Dodge Charger R/T SE, 1970 Shelby GT500 (Class of 1970) | Dodge | 1:64 | JL-2P-JLPK010-A | https://modelmatic.uk/products/1970-dodge-charger-r-t-se-1970-shelby-gt500-class-of-1970 |
+| JLPK009-B | Johnny Lightning | Unrestored 1965 Chevy Chevelle Z16, Restored 1965 Chevy Chevelle Z16 (Barn Finds) | Chevrolet | 1:64 | JL-2P-JLPK009-B | https://modelmatic.uk/products/unrestored-1965-chevy-chevelle-z16-restored-1965-chevy-chevelle-z16-barn-finds |
+| JLPK009-A | Johnny Lightning | 1964 Chevrolet Nova SS, 1967 Chevrolet Camaro SS (Nickey) | Chevrolet | 1:64 | JL-2P-JLPK009-A | https://modelmatic.uk/products/1964-chevrolet-nova-ss-1967-chevrolet-camaro-ss-nickey |
+| JLAC001-B | Johnny Lightning | GMC Step Van with Country Billboard | GMC | 1:64 | JL-JLAC001-B | https://modelmatic.uk/products/gmc-step-van-with-country-billboard |
+| JLAC001-A | Johnny Lightning | 1967 Buick GS with City Billboard | Buick | 1:64 | JL-JLAC001-A | https://modelmatic.uk/products/1967-buick-gs-with-city-billboard |
+| JLPK008-B | Johnny Lightning | 1959 Cadillac Eldorado Convertible, 1953 Buick Super Convertible (50's & Fins) | Cadillac | 1:64 | JL-2P-JLPK008-B | https://modelmatic.uk/products/1959-cadillac-eldorado-convertible-1953-buick-super-convertible-50s-fins |
+| JLPK008-A | Johnny Lightning | 1965 Chevrolet Pickup Truck, 1971 Chevrolet Camaro Z/28 (Union 76) | Chevrolet | 1:64 | JL-2P-JLPK008-A | https://modelmatic.uk/products/1965-chevrolet-pickup-truck-1971-chevrolet-camaro-z-28-union-76 |
+| JLPK007-B | Johnny Lightning | 1969 Chevy Nova SS 396, 1969 Dodge Coronet Convertible | Chevrolet | 1:64 | JL-2P-JLPK007-B | https://modelmatic.uk/products/1969-chevy-nova-ss-396-1969-dodge-coronet-convertible |
+| JLPK007-A | Johnny Lightning | 1933 Willys Pickup, 1941 Willys Coupe | Other | 1:64 | JL-2P-JLPK007-A | https://modelmatic.uk/products/1933-willys-pickup-1941-willys-coupe |
+| JLSP003B | Johnny Lightning | 1969 Chevy Camaro ZL1 (Version B) | Chevrolet | 1:64 | JL-JLSP003B | https://modelmatic.uk/products/1969-chevy-camaro-zl1-version-b |
+| JLSP003A | Johnny Lightning | 1969 Chevy Camaro ZL1 (Version A) | Chevrolet | 1:64 | JL-JLSP003A | https://modelmatic.uk/products/1969-chevy-camaro-zl1-version-a |
+| JLSP006B | Johnny Lightning | 1996 Chevy Impala SS (Version B) | Chevrolet | 1:64 | JL-JLSP006B | https://modelmatic.uk/products/1996-chevy-impala-ss-version-b |
+| JLSP006A | Johnny Lightning | 1996 Chevy Impala SS (Version A) | Chevrolet | 1:64 | JL-JLSP006A | https://modelmatic.uk/products/1996-chevy-impala-ss-version-a |
+| JLSP008B | Johnny Lightning | 1961 Pontiac Catalina (Version B) | Pontiac | 1:64 | JL-JLSP008B | https://modelmatic.uk/products/1961-pontiac-catalina-version-b |
+| JLSP008A | Johnny Lightning | 1961 Pontiac Catalina (Version A) | Pontiac | 1:64 | JL-JLSP008A | https://modelmatic.uk/products/1961-pontiac-catalina-version-a |
+| JLSP004B | Johnny Lightning | 1980 Toyota Land Cruiser (Version B) | Toyota | 1:64 | JL-JLSP004B | https://modelmatic.uk/products/1980-toyota-land-cruiser-version-b |
+| JLSP004A | Johnny Lightning | 1980 Toyota Land Cruiser (Version A) | Toyota | 1:64 | JL-JLSP004A | https://modelmatic.uk/products/1980-toyota-land-cruiser |
+| JLSP005B | Johnny Lightning | 1955 Chevy 2-Door Sedan (Version B) | Chevrolet | 1:64 | JL-JLSP005B | https://modelmatic.uk/products/1955-chevy-2-door-sedan-version-b |
+| JLSP005A | Johnny Lightning | 1955 Chevy 2-Door Sedan (Version A) | Chevrolet | 1:64 | JL-JLSP005A | https://modelmatic.uk/products/1955-chevy-2-door-sedan-version-a |
+| JLSP007B | Johnny Lightning | 1950 Volkwagen Split-Window Beetle (Version B) | Other | 1:64 | JL-JLSP007B | https://modelmatic.uk/products/1950-volkwagen-split-window-beetle-version-b |
+| JLSP007A | Johnny Lightning | 1950 Volkwagen Split-Window Beetle (Version A) | Other | 1:64 | JL-JLSP007A | https://modelmatic.uk/products/1950-volkwagen-split-window-beetle |
+| JLMC007B-6 | Johnny Lightning | 2005 Ford Mustang GT | Ford | 1:64 | JL-JLMC007B-6 | https://modelmatic.uk/products/2005-ford-mustang-gt-1 |
+| JLMC007B-5 | Johnny Lightning | 1966 Ford Mustang | Ford | 1:64 | JL-JLMC007B-5 | https://modelmatic.uk/products/1966-ford-mustang-1 |
+| JLMC007B-4 | Johnny Lightning | 1996 Chevy Impala SS | Chevrolet | 1:64 | JL-JLMC007B-4 | https://modelmatic.uk/products/1996-chevy-impala-ss-1 |
+| JLMC007B-3 | Johnny Lightning | 1955 Chevy Two-Door Sedan | Chevrolet | 1:64 | JL-JLMC007B-3 | https://modelmatic.uk/products/1955-chevy-two-door-sedan-1 |
+| JLMC007B-2 | Johnny Lightning | 1965 Corvette Stingray | Other | 1:64 | JL-JLMC007B-2 | https://modelmatic.uk/products/1965-corvette-stingray-1 |
+| JLMC007B-1 | Johnny Lightning | 1963 Dodge Coronet Super Bee | Dodge | 1:64 | JL-JLMC007B-1 | https://modelmatic.uk/products/1963-dodge-coronet-super-bee-1 |
+| JLMC007A-6 | Johnny Lightning | 2005 Ford Mustang GT | Ford | 1:64 | JL-JLMC007A-6 | https://modelmatic.uk/products/2005-ford-mustang-gt |
+| JLMC007A-5 | Johnny Lightning | 1966 Ford Mustang | Ford | 1:64 | JL-JLMC007A-5 | https://modelmatic.uk/products/1966-ford-mustang |
+| JLMC007A-4 | Johnny Lightning | 1996 Chevy Impala SS | Chevrolet | 1:64 | JL-JLMC007A-4 | https://modelmatic.uk/products/1996-chevy-impala-ss |
+| JLMC007A-3 | Johnny Lightning | 1955 Chevy Two-Door Sedan | Chevrolet | 1:64 | JL-JLMC007A-3 | https://modelmatic.uk/products/1955-chevy-two-door-sedan |
+| JLMC007A-2 | Johnny Lightning | 1965 Corvette Stingray | Other | 1:64 | JL-JLMC007A-2 | https://modelmatic.uk/products/1965-corvette-stingray |
+| JLMC007A-1 | Johnny Lightning | 1963 Dodge Coronet Super Bee | Dodge | 1:64 | JL-JLMC007A-1 | https://modelmatic.uk/products/1963-dodge-coronet-super-bee |
+| AWSP001A | Auto World | 1964 Plymouth Barracuda (Striped) | Plymouth | 1:64 | AWSP001A | https://modelmatic.uk/products/1964-plymouth-barracuda-striped |
+| AWSP001B | Auto World | 1964 Plymouth Barracuda (Turquoise) | Plymouth | 1:64 | AWSP001B | https://modelmatic.uk/products/1964-plymouth-barracuda-turquoise |
+| AW64031B | Auto World | 1966 Chevy El Camino (Blue-ish) | Chevrolet | 1:64 | AW64031B | https://modelmatic.uk/products/1966-chevy-el-camino-blue-ish |
+| AW64031A | Auto World | 1966 Chevy El Camino (Black-ish) | Chevrolet | 1:64 | AW64031A | https://modelmatic.uk/products/1966-chevy-el-camino-black-ish |
+| AWSP003B | Auto World | 1972 Dodge Challenger (Orange) | Dodge | 1:64 | AWSP003B | https://modelmatic.uk/products/1972-dodge-challenger-orange |
+| AWSP003A | Auto World | 1972 Dodge Challenger (White) | Dodge | 1:64 | AWSP003A | https://modelmatic.uk/products/1972-dodge-challenger-white |
+| JLPK006-B | Johnny Lightning | 2004 Mitsubishi Lancer Evolution, 2000 Honda Civic Hatchback | Mitsubishi | 1:64 | JL-2P-JLPK006-B | https://modelmatic.uk/products/2004-mitsubishi-lancer-evolution-2000-honda-civic-hatchback |
+| JLPK006-A | Johnny Lightning | Jeep CJ-5, 1950 Chevy Suburban | Jeep | 1:64 | JL-2P-JLPK006-A | https://modelmatic.uk/products/jeep-cj-5-1950-chevy-suburban |
+| JLPK005-B | Johnny Lightning | 1969 Ford Mustang (Platt & Payne), 1969 Ford Mustang (Ford Drag Team) | Ford | 1:64 | JL-2P-JLPK005-B | https://modelmatic.uk/products/1969-ford-mustang-platt-payne-1969-ford-mustang-ford-drag-team |
+| JLPK005-A | Johnny Lightning | 1968 Chevy Camaro Yenko, 1972 Chevy Vega Stinger Yenko | Chevrolet | 1:64 | JL-2P-JLPK005-A | https://modelmatic.uk/products/1968-chevy-camaro-yenko-1972-chevy-vega-stinger-yenko |
+| JLPK004-B | Johnny Lightning | 1999 Nissan Skyline GT-R (BNR34), 1992 Nissan 240SX Custom | Nissan | 1:64 | JL-2P-JLPK004-B | https://modelmatic.uk/products/1999-nissan-skyline-gt-r-bnr34-1992-nissan-240sx-custom |
+| JLPK004-A | Johnny Lightning | 2005 Ford GT, 1970 Ford Mustang Boss 302 | Ford | 1:64 | JL-2P-JLPK004-A | https://modelmatic.uk/products/2005-ford-gt-1970-ford-mustang-boss-302 |
+| JLPK003-B | Johnny Lightning | Jeep Cherokee XJ, 1976 Chevy G-20 Van | Jeep | 1:64 | JL-2P-JLPK003-B | https://modelmatic.uk/products/jeep-cherokee-xj-1976-chevy-g-20-van |
+| JLPK003-A | Johnny Lightning | 1968 Chevrolet Corvette, 1968 Oldsmobile 442 W-30 | Chevrolet | 1:64 | JL-2P-JLPK003-A | https://modelmatic.uk/products/1968-chevrolet-corvette-1968-oldsmobile-442-w-30 |
+| 40300-S43-D | M2 Machines | 1960 VW Delivery Van (Black & Red), Regular | Volkswagen | 1:24 | M2-124-40300-S43-D | https://modelmatic.uk/products/1960-vw-delivery-van-black-red |
+| 36000-S44-C | M2 Machines | M2 Auto-Haulers S44, 1974 Dodge Truck & 1970 Dodge Challenger T/A, Regular | Dodge | 1:64 | M2-36000-S44-C | https://modelmatic.uk/products/m2-auto-haulers-s44-1974-dodge-truck-1970-dodge-challenger-t-a |
+| 36000-S44-B | M2 Machines | M2 Auto-Haulers S44, 1969 Ford F-350 & 1969 Ford Mustang Funny Car, Regular | Ford | 1:64 | M2-36000-S44-B | https://modelmatic.uk/products/m2-auto-haulers-s44-1969-ford-f-350-1969-ford-mustang-funny-car |
+| 36000-S44-A | M2 Machines | M2 Auto-Haulers S44, 1973 Chevrolet Truck & 1969 Chevrolet Camaro Funny Car, Regular | Chevrolet | 1:64 | M2-36000-S44-A | https://modelmatic.uk/products/m2-auto-haulers-s44-1973-chevrolet-truck-1969-chevrolet-camaro-funny-car |
+| 36000-87-B | M2 Machines | M2 Auto-Haulers 87, 1990 Ford C-8000 & 1966 Ford Mustang Gasser, Regular | Ford | 1:64 | M2-36000-87-B | https://modelmatic.uk/products/m2-auto-haulers-87-1990-ford-c-8000-1966-ford-mustang-gasser |
+| 36000-86-A | M2 Machines | M2 Auto-Haulers 86, 1966 Dodge L600 & 1971 Dodge Challenger Funny Car, Regular | Dodge | 1:64 | M2-36000-86-A | https://modelmatic.uk/products/m2-auto-haulers-86-1966-dodge-l600-1971-dodge-challenger-funny-car |
+| 36000-84-C | M2 Machines | M2 Auto-Haulers 84, 1973 Chevrolet Van G10 & 1976 GMC Sierra Grande 15, Custom., Regular | Chevrolet | 1:64 | M2-36000-84-C | https://modelmatic.uk/products/m2-auto-haulers-84-1973-chevrolet-van-g10-1976-gmc-sierra-grande-15-custom |
+| 36000-80-C | M2 Machines | M2 Auto-Haulers 80, 1966 Dodge L600 COE && 1969 Dodge Charger Daytona HEMI, Regular | Dodge | 1:64 | M2-36000-80-C | https://modelmatic.uk/products/m2-auto-haulers-80-1966-dodge-l600-coe-1969-dodge-charger-daytona-hemi |
+| 36000-79-B | M2 Machines | M2 Auto-Haulers 79, 1969 Ford F-100 Ranger Truck & 1966 Ford Bronco, Regular | Ford | 1:64 | M2-36000-79-B | https://modelmatic.uk/products/m2-auto-haulers-79-1969-ford-f-100-ranger-truck-1966-ford-bronco |
+| 36000-76-C | M2 Machines | 1969 Ford F-350 & 1965 Ford Mustang Fastback 2+2, Regular | Ford | 1:64 | M2-36000-76-C | https://modelmatic.uk/products/1969-ford-f-350-1965-ford-mustang-fastback-2-2 |
+| 36000-61-C | M2 Machines | 1968 Chevrolet C60 Truck, 1976 GMC Sierra Grande 15-Custom, VP Racing, Regular | Chevrolet | 1:64 | M2-36000-61-C | https://modelmatic.uk/products/1968-chevrolet-c60-truck-1976-gmc-sierra-grande-15-custom-vp-racing |
+| 36000-60-C | M2 Machines | 1972 Ford F-250 Explorer 4x4, 1988 Ford Mustang GT-Custom, Flowtech, Regular | Ford | 1:64 | M2-36000-60-C | https://modelmatic.uk/products/1972-ford-f-250-explorer-4x4-1988-ford-mustang-gt-custom-flowtech |
+| 32500-MJS53 | M2 Machines | 1992 Chevrolet C1500 454 = The Heartbeat of America | Chevrolet | 1:64 | M2-MJ-32500-MJS53 | https://modelmatic.uk/products/1992-chevrolet-c1500-454-the-heartbeat-of-america |
+| 32500-MJS52 | M2 Machines | 1960 Custom Volkswagen Short Pickup, Mooneyes | Volkswagen | 1:64 | M2-MJ-32500-MJS52 | https://modelmatic.uk/products/1960-custom-volkswagen-short-pickup-mooneyes |
+| 32500-MJS51 | M2 Machines | 1960 Custom Volkswagen Short Pickup with Canvas Cover, Mooneyes | Volkswagen | 1:64 | M2-MJ-32500-MJS51 | https://modelmatic.uk/products/1960-custom-volkswagen-short-pickup-with-canvas-cover-mooneyes |
+| 36000-59-C | M2 Machines | 1956 Ford COE, 1957 Ford Fairlane 500, Accel, Regular | Ford | 1:64 | M2-36000-59-C | https://modelmatic.uk/products/1956-ford-coe-1957-ford-fairlane-500-accel |
+| 36000-58-A | M2 Machines | 1970 Chevrolet C60 Truck, 1970 Chevrolet Camaro Z/28 RS, Regular | Chevrolet | 1:64 | M2-36000-58-A | https://modelmatic.uk/products/1970-chevrolet-c60-truck-1970-chevrolet-camaro-z-28-rs |
+| 36000-55-B | M2 Machines | 1968 Chevrolet C60 Truck, 1979 Chevrolet Silverado Step Side, SPAM, Regular | Chevrolet | 1:64 | M2-36000-55-B | https://modelmatic.uk/products/1968-chevrolet-c60-truck-1979-chevrolet-silverado-step-side-spam |
+| 36000-53-A | M2 Machines | 1969 Ford F-100 Ranger Truck, 1966 Ford Bronco, Regular | Ford | 1:64 | M2-36000-53-A | https://modelmatic.uk/products/1969-ford-f-100-ranger-truck-1966-ford-bronco |
+| 32500-MJS47 | M2 Machines | 1979 Chevrolet Silverado (Black with Stars and Stripes) | Chevrolet | 1:64 | M2-MJ-32500-MJS47 | https://modelmatic.uk/products/1979-chevrolet-silverado-black-with-stars-and-stripes |
+| 36000-50-A | M2 Machines | 1967 Chevrolet C60 Truck, 1968 Pontiac Firebird 400 H.O. (Mallory Ignition), Regular | Chevrolet | 1:64 | M2-36000-50-A | https://modelmatic.uk/products/1967-chevrolet-c60-truck-1968-pontiac-firebird-400-h-o-mallory-ignition |
+| 31500-MJS34 | M2 Machines | 1973 Chevrolet Cheyenne Super 10 4x4 Pickup Truck, Black with American Flag Graphics | Chevrolet | 1:64 | M2-MJ-31500-MJS34 | https://modelmatic.uk/products/1973-chevrolet-cheyenne-super-10-4x4-pickup-truck-black-with-american-flag-graphics |
+| 31500-MJS31 | M2 Machines | 1973 Chevrolet Custom Deluxe 10, Square Body Truck (Dia de los Muertos) | Chevrolet | 1:64 | M2-MJ-31500-MJS31 | https://modelmatic.uk/products/1973-chevrolet-custom-deluxe-10-square-body-truck-dia-de-los-muertos |
+| 31500-MJS28 | M2 Machines | 1973 Chevrolet Cheyenne 10, Square Body Truck (Da Big Kahuna) | Chevrolet | 1:64 | M2-MJ-31500-MJS28 | https://modelmatic.uk/products/1973-chevrolet-cheyenne-10-square-body-truck-da-big-kahuna |
+| 31500-MJS25 | M2 Machines | 1975 Chevrolet Silverado (Square Body Truck) | Chevrolet | 1:64 | M2-MJ-31500-MJS25 | https://modelmatic.uk/products/1975-chevrolet-silverado-square-body-truck |
+| 32500-JPN-S75-F | M2 Machines | 1974 Datsun Truck (Custom) | Datsun | 1:64 | M2-32500-JPN-S75-F | https://modelmatic.uk/products/1974-datsun-truck-custom |
+| 32500-JPN-S75-D | M2 Machines | 1976 Datsun Truck (Custom) | Datsun | 1:64 | M2-32500-JPN-S75-D | https://modelmatic.uk/products/1976-datsun-truck-custom |
+| 32500-JPN-S75-C | M2 Machines | 1973 Datsun Truck | Datsun | 1:64 | M2-32500-JPN-S75-C | https://modelmatic.uk/products/1973-datsun-truck |
+| 32500-JPN-S75-A | M2 Machines | 1979 Datsun Truck Stake Bed | Datsun | 1:64 | M2-32500-JPN-S75-A | https://modelmatic.uk/products/1979-datsun-truck-stake-bed |
+| 32500-MJS18 | M2 Machines | 1979 Chevrolet Silverado Square Body Truck (Mooneyes) | Chevrolet | 1:64 | M2-MJ-32500-MJS18 | https://modelmatic.uk/products/1979-chevrolet-silverado-square-body-truck-mooneyes |
+| 36000-36-A | M2 Machines | 1966 Ford C-600, 1966 Shelby G.T. 350 (Cobra), Regular | Ford | 1:64 | M2-36000-36-A | https://modelmatic.uk/products/1966-ford-c-600-1966-shelby-g-t-350-cobra |
+| 36000-MOON01-02 | M2 Machines | 1970 Chevrolet C60 Truck, 1967 Chevrolet Camaro SS 350 | Chevrolet | 1:64 | M2-36000-MOON01-02 | https://modelmatic.uk/products/1970-chevrolet-c60-truck-1967-chevrolet-camaro-ss-350 |
+| 36000-30-B | M2 Machines | 1970 Chevrolet C60 Truck, 1968 Chevrolet Camaro Z-28 RS, Regular | Chevrolet | 1:64 | M2-36000-30-B | https://modelmatic.uk/products/1970-chevrolet-c60-truck-1968-chevrolet-camaro-z-28-rs |
+| 36000-26-A | M2 Machines | 1958 Chevrolet Spartan LCF, 1957 Chevrolet Bel Air, Regular | Chevrolet | 1:64 | M2-36000-26-A | https://modelmatic.uk/products/1958-chevrolet-spartan-lcf-1957-chevrolet-bel-air-2 |
+| 36000-25-C | M2 Machines | 1964 Ford C-950 Truck, 1965 Ford Econoline Delivery Van, Regular | Ford | 1:64 | M2-36000-25-C | https://modelmatic.uk/products/1964-ford-c-950-truck-1965-ford-econoline-delivery-van |
+| 36000-23-C | M2 Machines | 1959 Chevrolet Spartan LCF, 1970 Oldsmobile Cutlass 442 W-30, Regular | Chevrolet | 1:64 | M2-36000-23-C | https://modelmatic.uk/products/1959-chevrolet-spartan-lcf-1970-oldsmobile-cutlass-442-w-30 |
+| 36000-20B-C | M2 Machines | 1958 Chevrolet Spartan LCF, 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-36000-20B-C | https://modelmatic.uk/products/1958-chevrolet-spartan-lcf-1957-chevrolet-bel-air-1 |
+| 36000-20A-C | M2 Machines | 1958 Chevrolet Spartan LCF, 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-36000-20A-C | https://modelmatic.uk/products/1958-chevrolet-spartan-lcf-1957-chevrolet-bel-air |
+| 36000-19B-C | M2 Machines | 1969 Dodge L600, 1969 Dodge Charger Daytona 440 "GOOD YEAR" | Dodge | 1:64 | M2-36000-19B-C | https://modelmatic.uk/products/1969-dodge-l600-1969-dodge-charger-daytona-440-good-year |
+| 36000-19B-B | M2 Machines | 1958 Chevrolet Spartan LCF, 1968 Pontiac Firebird 400 H.O. | Chevrolet | 1:64 | M2-36000-19B-B | https://modelmatic.uk/products/1958-chevrolet-spartan-lcf-1968-pontiac-firebird-400-h-o-1 |
+| 36000-19B-A | M2 Machines | 1956 Ford COE, 1970 Ford Torino Cobra | Ford | 1:64 | M2-36000-19B-A | https://modelmatic.uk/products/1956-ford-coe-1970-ford-torino-cobra-1 |
+| 36000-19A-C | M2 Machines | 1969 Dodge L600 COE truck, 1969 Dodge Charger Daytona 440, Regular | Dodge | 1:64 | M2-36000-19A-C | https://modelmatic.uk/products/1969-dodge-l600-coe-truck-1969-dodge-charger-daytona-440 |
+| 36000-19A-B | M2 Machines | 1958 Chevrolet Spartan LCF, 1968 Pontiac Firebird 400 H.O. | Chevrolet | 1:64 | M2-36000-19A-B | https://modelmatic.uk/products/1958-chevrolet-spartan-lcf-1968-pontiac-firebird-400-h-o |
+| 36000-19A-A | M2 Machines | 1956 Ford COE, 1970 Ford Torino Cobra | Ford | 1:64 | M2-36000-19A-A | https://modelmatic.uk/products/1956-ford-coe-1970-ford-torino-cobra |
+| 36000-18-B | M2 Machines | 1958 Chevrolet Viking LCF, 1969 Chevrolet Camaro Foose 69 Camaro, Regular | Chevrolet | 1:64 | M2-36000-18-B | https://modelmatic.uk/products/1958-chevrolet-viking-lcf-1969-chevrolet-camaro-foose-69-camaro |
+| 36000-17B-B | M2 Machines | 1958 Chevrolet LCF, 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-36000-17B-B | https://modelmatic.uk/products/1958-chevrolet-lcf-1957-chevrolet-bel-air-1 |
+| 36000-17B-A | M2 Machines | 1966 Ford C-500 COE, 1949 Mercury Custom | Ford | 1:64 | M2-36000-17B-A | https://modelmatic.uk/products/1966-ford-c-500-coe-1949-mercury-custom-1 |
+| 36000-17A-B | M2 Machines | 1958 Chevrolet LCF, 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-36000-17A-B | https://modelmatic.uk/products/1958-chevrolet-lcf-1957-chevrolet-bel-air |
+| 36000-17A-A | M2 Machines | 1966 Ford C-500 COE, 1949 Mercury Custom | Ford | 1:64 | M2-36000-17A-A | https://modelmatic.uk/products/1966-ford-c-500-coe-1949-mercury-custom |
+| 36000-16-C | M2 Machines | 1969 Dodge L600 COE, 1971 Plymouth Cuda 383, Regular | Dodge | 1:64 | M2-36000-16-C | https://modelmatic.uk/products/1969-dodge-l600-coe-1971-plymouth-cuda-383 |
+| 36000-15B-C | M2 Machines | 1964 Ford C-950 & 1965 Shelby GT350 | Ford | 1:64 | 36000-15B-C | https://modelmatic.uk/products/1964-ford-c-950-1965-shelby-gt350 |
+| 36000-15B-B | M2 Machines | 1964 Ford C-950 & 1966 Shelby GT350 | Ford | 1:64 | 36000-15B-B | https://modelmatic.uk/products/1964-ford-c-950-1966-shelby-gt350 |
+| 36000-15B-A | M2 Machines | 1959 Chevrolet LCF & 1969 Chevrolet Camaro copo 427 NICKEY, Regular | Chevrolet | 1:64 | 36000-15B-A | https://modelmatic.uk/products/1959-chevrolet-lcf-1969-chevrolet-camaro-copo-427-nickey |
+| 11228-54-04 | M2 Machines | 1968 Ford Mustang GT 350 (Lunati) | Ford | 1:64 | M2-11228-54-04 | https://modelmatic.uk/products/1968-ford-mustang-gt-350-lunati |
+| 11228-52-03 | M2 Machines | 1957 Ford Fairlane 500 (RHS Racing) | Ford | 1:64 | M2-11228-52-03 | https://modelmatic.uk/products/1957-ford-fairlane-500-rhs-racing |
+| 11228-49-06 | M2 Machines | 1971 Plymouth HEMI Cuda (Comp Cams) | Plymouth | 1:64 | M2-11228-49-06 | https://modelmatic.uk/products/1971-plymouth-hemi-cuda-comp-cams |
+| 11228-49-03 | M2 Machines | 1958 Chevrolet Apache Step Side (E.T. Mags) | Chevrolet | 1:64 | M2-11228-49-03 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-e-t-mags |
+| 11228-48-05 | M2 Machines | 1958 Chevrolet Apache Step Side (Quarter Master) | Chevrolet | 1:64 | M2-11228-48-05 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-quarter-master |
+| 11228-48-01 | M2 Machines | 1970 Ford Mustang (Diablo Sport) | Ford | 1:64 | M2-11228-48-01 | https://modelmatic.uk/products/1970-ford-mustang-diablo-sport |
+| 11228-47-06 | M2 Machines | 1970 Ford Mustang 428 SC-J | Ford | 1:64 | M2-11228-47-06 | https://modelmatic.uk/products/1970-ford-mustang-428-sc-j |
+| 11228-45-06 | M2 Machines | 1971 Plymouth HEMI Cuda "ET MAGS" | Plymouth | 1:64 | M2-11228-45-06 | https://modelmatic.uk/products/1971-plymouth-hemi-cuda-et-mags |
+| 11228-39-03 | M2 Machines | 1957 Chrsyler 300C | Other | 1:64 | M2-11228-39-03 | https://modelmatic.uk/products/1957-chrsyler-300c |
+| 33000-06-03 | M2 Machines | 1968 Shelby GT500 (Release 6) | Shelby | 1:64 | M2-33000-06-03 | https://modelmatic.uk/products/1968-shelby-gt500 |
+| 33000-08-02 | M2 Machines | 1965 Ford Mustang 2 + 2 Fastback (Release 8) | Ford | 1:64 | M2-33000-08-02 | https://modelmatic.uk/products/1965-ford-mustang-2-2-fastback-auto-lift-8 |
+| 33000-08-01 | M2 Machines | 1959 GMC & 1959 Chevrolet Apache (Release 8) | GMC | 1:64 | M2-33000-08-01 | https://modelmatic.uk/products/1959-gmc-1959-chevrolet-apache |
+| 36000-77-C | M2 Machines | M2 Auto-Haulers 77, 1979 Dodge 150 Power Wagon PICK-M-UP & 1969 Plymouth Road Runner HEMI, Regular | Dodge | 1:64 | M2-36000-77-C | https://modelmatic.uk/products/m2-auto-haulers-77-1979-dodge-150-power-wagon-pick-m-up-1969-plymouth-road-runner-hemi |
+| 32500-MJS48 | M2 Machines | 1960 Volkswagen Delivery Van (Black with Stars and Stripes) | Volkswagen | 1:64 | M2-MJ-32500-MJS48 | https://modelmatic.uk/products/1960-volkswagen-delivery-van-black-with-stars-and-stripes |
+| 32500-MJS36 | M2 Machines | 1941 Willys Coupe Gasser (Mooneyes) | Other | 1:64 | M2-MJ-32500-MJS36 | https://modelmatic.uk/products/1941-willys-coupe-gasser-mooneyes |
+| 31500-MJS29 | M2 Machines | 1973 Chevrolet Silverado, Square Body Truck | Chevrolet | 1:64 | M2-MJ-31500-MJS29 | https://modelmatic.uk/products/1973-chevrolet-silverado-square-body-truck |
+| 36000-38-C | M2 Machines | 1969 Ford F-100 Ranger Truck, 1966 Ford Mustang Gasser, Regular | Ford | 1:64 | M2-36000-38-C | https://modelmatic.uk/products/1969-ford-f-100-ranger-truck-1966-ford-mustang-gasser |
+| 31500-MJS24 | M2 Machines | 1973 Chevrolet Cheyenne 10 (Square Body Truck) | Chevrolet | 1:64 | M2-MJ-31500-MJS24 | https://modelmatic.uk/products/1973-chevrolet-cheyenne-10 |
+| 32500-JPN-S75-E | M2 Machines | 1977 Datsun Pickup | Datsun | 1:64 | M2-32500-JPN-S75-E | https://modelmatic.uk/products/1977-datsun-pickup |
+| 32500-JPN-S75-B | M2 Machines | 1978 Datsun Tow Truck | Datsun | 1:64 | M2-32500-JPN-S75-B | https://modelmatic.uk/products/1978-datsun-tow-truck |
+| 32500-S69-06 | M2 Machines | 1965 Ford Econoline | Ford | 1:64 | M2-32500-S69-06 | https://modelmatic.uk/products/1965-ford-econoline |
+| 32500-S69-05 | M2 Machines | 1959 VW Microbus Deluxe U.S.A. Model | Volkswagen | 1:64 | M2-32500-S69-05 | https://modelmatic.uk/products/1959-vw-microbus-deluxe-u-s-a-model-6 |
+| 32500-S69-04 | M2 Machines | 1957 Chevrolet Sedan Delivery | Chevrolet | 1:64 | M2-32500-S69-04 | https://modelmatic.uk/products/1957-chevrolet-sedan-delivery-3 |
+| 32500-S69-03 | M2 Machines | 1949 Mercury Custom | Mercury | 1:64 | M2-32500-S69-03 | https://modelmatic.uk/products/1949-mercury-custom-7 |
+| 32500-S69-02 | M2 Machines | 1971 Nissan Skyline GT-R | Nissan | 1:64 | M2-32500-S69-02 | https://modelmatic.uk/products/1971-nissan-skyline-gt-r-9 |
+| 32500-S69-01 | M2 Machines | 1969 Dodge Charger Daytona HEMI | Dodge | 1:64 | M2-32500-S69-01 | https://modelmatic.uk/products/1969-dodge-charger-daytona-hemi-8 |
+| 32500-JPN-S64-C | M2 Machines | 1971 Nissan Skyline GT-R | Nissan | 1:64 | M2-32500-JPN-S64-C | https://modelmatic.uk/products/1971-nissan-skyline-gt-r-8 |
+| 32500-JPN-S64-B | M2 Machines | 1970 Nissan Fairlady Z432 | Nissan | 1:64 | M2-32500-JPN-S64-B | https://modelmatic.uk/products/1970-nissan-fairlady-z432-8 |
+| 32500-JPN-S64-A | M2 Machines | 1969 Datsun Bluebird 1600SSS | Datsun | 1:64 | M2-32500-JPN-S64-A | https://modelmatic.uk/products/1969-datsun-bluebird-1600sss-4 |
+| 36000-34-B | M2 Machines | 1957 Mack Model, 1970 Datsun 510, Regular | Mack | 1:64 | M2-36000-34-B | https://modelmatic.uk/products/1957-mack-model-1970-datsun-510 |
+| 36000-MOON01-03 | M2 Machines | 1969 Dodge L600, 1969 Dodge Charger Daytona HEMI | Dodge | 1:64 | M2-36000-MOON01-03 | https://modelmatic.uk/products/1969-dodge-l600-1969-dodge-charger-daytona-hemi |
+| 36000-MOON01-01 | M2 Machines | 1964 Ford C-950 Truck, 1966 Ford Mustang Fastback 2+2 | Ford | 1:64 | M2-36000-MOON01-01 | https://modelmatic.uk/products/1964-ford-c-950-truck-1966-ford-mustang-fastback-2-2 |
+| 11228-35-02 | M2 Machines | 1957 Chrysler 300C | Chrysler | 1:64 | M2-11228-35-02 | https://modelmatic.uk/products/1957-chrysler-300c-1 |
+| 36000-22-B | M2 Machines | 1970 Ford C-950, 1965 Ford Econoline Van, Regular | Ford | 1:64 | M2-36000-22-B | https://modelmatic.uk/products/1970-ford-c-950-1965-ford-econoline-van |
+| 36000-20B-B | M2 Machines | 1957 Dodge COE, 1969 Plymouth Road Runner 440 6-Pack | Dodge | 1:64 | M2-36000-20B-B | https://modelmatic.uk/products/1957-dodge-coe-1969-plymouth-road-runner-440-6-pack-1 |
+| 36000-20B-A | M2 Machines | 1956 Ford COE, 1970 Ford Mustang | Ford | 1:64 | M2-36000-20B-A | https://modelmatic.uk/products/1956-ford-coe-1970-ford-mustang-1 |
+| 36000-20A-B | M2 Machines | 1957 Dodge COE, 1969 Plymouth Road Runner 440 | Dodge | 1:64 | M2-36000-20A-B | https://modelmatic.uk/products/1957-dodge-coe-1969-plymouth-road-runner-440-6-pack |
+| 36000-20A-A | M2 Machines | 1956 Ford COE, 1970 Ford Mustang, Regular | Ford | 1:64 | M2-36000-20A-A | https://modelmatic.uk/products/1956-ford-coe-1970-ford-mustang |
+| 36000-17B-C | M2 Machines | 1969 Dodge L600 COE, 1969 Dodge Charger Daytona | Dodge | 1:64 | M2-36000-17B-C | https://modelmatic.uk/products/1969-dodge-l600-coe-1969-dodge-charger-daytona-1 |
+| 36000-17A-C | M2 Machines | 1969 Dodge L600 COE, 1969 Dodge Charger Daytona | Dodge | 1:64 | M2-36000-17A-C | https://modelmatic.uk/products/1969-dodge-l600-coe-1969-dodge-charger-daytona |
+| 52500-YR01H-C | M2 Machines | 1965 Ford Econoline Delvery Van | Ford | 1:64 | M2-52500-YR01H-C | https://modelmatic.uk/products/1965-ford-econoline-delvery-van |
+| 52500-YR01H-B | M2 Machines | 1960 Volkswagen Delivery Van | Volkswagen | 1:64 | M2-52500-YR01H-B | https://modelmatic.uk/products/1960-vw-delivery-van-4 |
+| 52500-YR01H-A | M2 Machines | 1957 Chevrolet 150 Handyman Station Wagon | Chevrolet | 1:64 | M2-52500-YR01H-A | https://modelmatic.uk/products/1957-chevrolet-150-handyman-station-wagon-2 |
+| 52500-RW02H-C | M2 Machines | 1960 VW Delivery Van | Volkswagen | 1:64 | M2-52500-RW02H-C | https://modelmatic.uk/products/1960-vw-delivery-van-2 |
+| 52500-RW02H-B | M2 Machines | 1957 Chevrolet Sedan Delivery | Chevrolet | 1:64 | M2-52500-RW02H-B | https://modelmatic.uk/products/1957-chevrolet-sedan-delivery-2 |
+| 52500-RW02H-A | M2 Machines | 1956 Ford F-100 Truck | Ford | 1:64 | M2-52500-RW02H-A | https://modelmatic.uk/products/1956-ford-f-100-truck-5 |
+| 52500-RW01H-C | M2 Machines | 1970 Chevrolet C-60 Truck | Chevrolet | 1:64 | M2-52500-RW01H-C | https://modelmatic.uk/products/1970-chevrolet-c-60-truck |
+| 52500-RW01H-B | M2 Machines | 1965 Ford Econoline Delivery Van | Ford | 1:64 | M2-52500-RW01H-B | https://modelmatic.uk/products/1965-ford-econoline-delivery-van-4 |
+| 52500-RW01H-A | M2 Machines | 1949 Studebaker 2R Truck | Other | 1:64 | M2-52500-RW01H-A | https://modelmatic.uk/products/1949-studebaker-2r-truck-5 |
+| 32600-CAMARO01H-F | M2 Machines | 1972 Chevrolet Camaro Z-28 | Chevrolet | 1:64 | M2-32600-CAMARO01H-F | https://modelmatic.uk/products/1972-chevrolet-camaro-z-29 |
+| 32600-CAMARO01H-E | M2 Machines | 1971 Chevrolet Camaro SS 396 | Chevrolet | 1:64 | M2-32600-CAMARO01H-E | https://modelmatic.uk/products/1971-chevrolet-camaro-ss-397 |
+| 32600-CAMARO01H-D | M2 Machines | 1970 Chevrolet Camaro Z-28 RS | Chevrolet | 1:64 | M2-32600-CAMARO01H-D | https://modelmatic.uk/products/1970-chevrolet-camaro-z-28-rs |
+| 32600-CAMARO01H-C | M2 Machines | 1969 Chevrolet Camaro ZL-1 | Chevrolet | 1:64 | M2-32600-CAMARO01H-C | https://modelmatic.uk/products/1969-chevrolet-camaro-zl-1 |
+| 32600-CAMARO01H-B | M2 Machines | 1968 Chevrolet Camaro SS 350 | Chevrolet | 1:64 | M2-32600-CAMARO01H-B | https://modelmatic.uk/products/1968-chevrolet-camaro-ss-351 |
+| 32600-CAMARO01H-A | M2 Machines | 1967 Chevrolet Camaro Z-28 RS | Chevrolet | 1:64 | M2-32600-CAMARO01H-A | https://modelmatic.uk/products/1967-chevrolet-camaro-z-28-rs |
+| 32500-26-03 | M2 Machines | 1958 Plymouth Belvedere | Plymouth | 1:64 | 32500-26-03 | https://modelmatic.uk/products/1958-plymouth-belvedere |
+| 32500-26-02 | M2 Machines | 1955 Chevrolet 210 | Chevrolet | 1:64 | 32500-26-02 | https://modelmatic.uk/products/1955-chevrolet-210 |
+| 32500-26-01 | M2 Machines | 1960 Chrysler 300F | Chrysler | 1:64 | 32500-26-01 | https://modelmatic.uk/products/1960-chrysler-300f |
+| 11228-54-06 | M2 Machines | 1969 Pontiac GTO (Demon Carburetion) | Pontiac | 1:64 | M2-11228-54-06 | https://modelmatic.uk/products/1969-pontiac-gto-demon-carburetion |
+| 11228-54-05 | M2 Machines | 1969 Dodge Charger Daytona HEMI (Flowtech Exhaust) | Dodge | 1:64 | M2-11228-54-05 | https://modelmatic.uk/products/1969-dodge-charger-daytona-hemi-flowtech-exhaust |
+| 11228-54-03 | M2 Machines | 1966 Dodge Charger HEMI (Nos Sniper) | Dodge | 1:64 | M2-11228-54-03 | https://modelmatic.uk/products/1966-dodge-charger-hemi-nos-sniper |
+| 11228-54-02 | M2 Machines | 1958 Chevrolet Apache Step Side (Lakewood) | Chevrolet | 1:64 | M2-11228-54-02 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-lakewood |
+| 11228-54-01 | M2 Machines | 1957 Ford Fairlane 500 (Ingleses) | Ford | 1:64 | M2-11228-54-01 | https://modelmatic.uk/products/1957-ford-fairlane-500-ingleses |
+| 32500-JPN03-06 | M2 Machines | 1971 Nissan Skyline GT-R | Nissan | 1:64 | M2-32500-JPN03-06 | https://modelmatic.uk/products/1971-nissan-skyline-gt-r-6 |
+| 32500-JPN03-05 | M2 Machines | 1971 Nissan Skyline GT-R | Nissan | 1:64 | M2-32500-JPN03-05 | https://modelmatic.uk/products/1971-nissan-skyline-gt-r-5 |
+| 32500-JPN03-04 | M2 Machines | 1969 Datsun Bluebird 1600SSS | Datsun | 1:64 | M2-32500-JPN03-04 | https://modelmatic.uk/products/1969-datsun-bluebird-1600sss-3 |
+| 32500-JPN03-03 | M2 Machines | 1969 Datsun Bluebird 1600SSS | Datsun | 1:64 | M2-32500-JPN03-03 | https://modelmatic.uk/products/1969-datsun-bluebird-1600sss-2 |
+| 32500-JPN03-02 | M2 Machines | 1970 Nissan Fairlady Z432 | Nissan | 1:64 | M2-32500-JPN03-02 | https://modelmatic.uk/products/1970-nissan-fairlady-z432-5 |
+| 32500-JPN03-01 | M2 Machines | 1970 Nissan Fairlady Z432 | Nissan | 1:64 | M2-32500-JPN03-01 | https://modelmatic.uk/products/1970-nissan-fairlady-z432-4 |
+| 11228-53-06 | M2 Machines | 1970 Chevrolet Camaro Z/28 RS | Chevrolet | 1:64 | M2-11228-53-06 | https://modelmatic.uk/products/1970-chevrolet-camaro-z-28-rs-3 |
+| 11228-53-05 | M2 Machines | 1969 Plymouth Road Runner 440-6-Pack | Plymouth | 1:64 | M2-11228-53-05 | https://modelmatic.uk/products/1969-plymouth-road-runner-440-6-pack-4 |
+| 11228-53-04 | M2 Machines | 1968 Chevrolet Camaro SS 350 | Chevrolet | 1:64 | M2-11228-53-04 | https://modelmatic.uk/products/1968-chevrolet-camaro-ss-353 |
+| 11228-53-03 | M2 Machines | 1966 Shelby G.T. 350H | Shelby | 1:64 | M2-11228-53-03 | https://modelmatic.uk/products/1966-shelby-g-t-350h-1 |
+| 11228-53-02 | M2 Machines | 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-11228-53-02 | https://modelmatic.uk/products/1957-chevrolet-bel-air-10 |
+| 11228-53-01 | M2 Machines | 1949 Mercury Custom | Mercury | 1:64 | M2-11228-53-01 | https://modelmatic.uk/products/1949-mercury-custom-6 |
+| 11228-52-06 | M2 Machines | 1971 Dodge Charger RT HEMI (Direct Connection) | Dodge | 1:64 | M2-11228-52-06 | https://modelmatic.uk/products/1971-dodge-charger-rt-hemi-direct-connection |
+| 11228-52-05 | M2 Machines | 1971 Plymouth HEMI Cuda (hemicuda) | Plymouth | 1:64 | M2-11228-52-05 | https://modelmatic.uk/products/1971-plymouth-hemi-cuda-hemicuda |
+| 11228-52-04 | M2 Machines | 1966 Chevrolet Corvette 427 (Edelbrock) | Chevrolet | 1:64 | M2-11228-52-04 | https://modelmatic.uk/products/1966-chevrolet-corvette-427-edelbrock |
+| 11228-52-02 | M2 Machines | 1957 Chevrolet Bel Air (Mooneyes) | Chevrolet | 1:64 | M2-11228-52-02 | https://modelmatic.uk/products/1957-chevrolet-bel-air-mooneyes |
+| 11228-52-01 | M2 Machines | 1956 Ford F-100 Truck (Hooker) | Ford | 1:64 | M2-11228-52-01 | https://modelmatic.uk/products/1956-ford-f-100-truck-hooker |
+| 11228-51-06 | M2 Machines | 1971 Chevrolet Camaro SS 396 (Holley LS Fest) | Chevrolet | 1:64 | M2-11228-51-06 | https://modelmatic.uk/products/1971-chevrolet-camaro-ss-396-holley-ls-fest |
+| 11228-51-05 | M2 Machines | 1970 Ford Mustang BOSS 429 (ZEX) | Ford | 1:64 | M2-11228-51-05 | https://modelmatic.uk/products/1970-ford-mustang-boss-429-zex |
+| 11228-51-04 | M2 Machines | 1969 Chevrolet Camaro SS/RS (Competition Cams) | Chevrolet | 1:64 | M2-11228-51-04 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-competition-cams |
+| 11228-51-03 | M2 Machines | 1969 Plymouth Road Runner 440 (Speed Dawg) | Plymouth | 1:64 | M2-11228-51-03 | https://modelmatic.uk/products/1969-plymouth-road-runner-440-speed-dawg |
+| 11228-51-02 | M2 Machines | 1958 GMC 100 Step Side (Earl's Performance) | GMC | 1:64 | M2-11228-51-02 | https://modelmatic.uk/products/1958-gmc-100-step-side-earls-performance |
+| 11228-51-01 | M2 Machines | 1956 Ford F-100 Truck (Holley) | Ford | 1:64 | M2-11228-51-01 | https://modelmatic.uk/products/1956-ford-f-100-truck-holley |
+| 11228-49-05 | M2 Machines | 1968 Ford Mustang GT 390 (Goodyear Racing) | Ford | 1:64 | M2-11228-49-05 | https://modelmatic.uk/products/1968-ford-mustang-gt-390-goodyear-racing |
+| 11228-49-04 | M2 Machines | 1967 Chevrolet Camaro SS/RS 396 (RHS) | Chevrolet | 1:64 | M2-11228-49-04 | https://modelmatic.uk/products/1967-chevrolet-camaro-ss-rs-396-rhs |
+| 11228-49-02 | M2 Machines | 1957 Chrysler 300C (Edelbrock) | Chrysler | 1:64 | M2-11228-49-02 | https://modelmatic.uk/products/1957-chrysler-300c-edelbrock |
+| 11228-49-01 | M2 Machines | 1956 Ford F-100 Truck (Weiand) | Ford | 1:64 | M2-11228-49-01 | https://modelmatic.uk/products/1956-ford-f-100-truck-weiand |
+| 32500-MN02-06 | M2 Machines | 1969 Dodge Charger Daytona HEMI | Dodge | 1:64 | M2-32500-MN02-06 | https://modelmatic.uk/products/1969-dodge-charger-daytona-hemi-4 |
+| 32500-MN02-05 | M2 Machines | 1969 Chevrolet Camaro Z/28 RS | Chevrolet | 1:64 | M2-32500-MN02-05 | https://modelmatic.uk/products/1969-chevrolet-camaro-z-28-rs-3 |
+| 32500-MN02-04 | M2 Machines | 1959 VW Microbus Deluxe U.S.A. Model | Volkswagen | 1:64 | M2-32500-MN02-04 | https://modelmatic.uk/products/1959-vw-microbus-deluxe-u-s-a-model-4 |
+| 32500-MN02-03 | M2 Machines | 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-32500-MN02-03 | https://modelmatic.uk/products/1957-chevrolet-bel-air-9 |
+| 32500-MN02-02 | M2 Machines | 1956 Ford F100 Truck | Ford | 1:64 | M2-32500-MN02-02 | https://modelmatic.uk/products/1956-ford-f100-truck-1 |
+| 32500-MN02-01 | M2 Machines | 1953 VW Beetle Deluxe Model | Volkswagen | 1:64 | M2-32500-MN02-01 | https://modelmatic.uk/products/1953-vw-beetle-deluxe-model |
+| 11228-50-06 | M2 Machines | 1971 Plymouth HEMI Cuda | Plymouth | 1:64 | M2-11228-50-06 | https://modelmatic.uk/products/1971-plymouth-hemi-cuda-13 |
+| 11228-50-05 | M2 Machines | 1970 Dodge Super Bee 383 | Dodge | 1:64 | M2-11228-50-05 | https://modelmatic.uk/products/1970-dodge-super-bee-390 |
+| 11228-50-04 | M2 Machines | 1970 Ford Torino Cobra | Ford | 1:64 | M2-11228-50-04 | https://modelmatic.uk/products/1970-ford-torino-cobra-5 |
+| 11228-50-03 | M2 Machines | 1969 Pontiac GTO Judge | Pontiac | 1:64 | M2-11228-50-03 | https://modelmatic.uk/products/1969-pontiac-gto-judge-7 |
+| 11228-50-02 | M2 Machines | 1968 Mercury Cougar R-Code | Mercury | 1:64 | M2-11228-50-02 | https://modelmatic.uk/products/1968-mercury-cougar-r-code-4 |
+| 11228-50-01 | M2 Machines | 1968 Chevrolet Camaro Z-28 | Chevrolet | 1:64 | M2-11228-50-01 | https://modelmatic.uk/products/1968-chevrolet-camaro-z-29 |
+| 11228-48-06 | M2 Machines | 1970 Ford Torino GT 429 SCJ (FAST) | Ford | 1:64 | M2-11228-48-06 | https://modelmatic.uk/products/1970-ford-torino-gt-429-scj-fast |
+| 11228-48-04 | M2 Machines | 1957 Chevrolet Bel Air (HOLLEY) | Chevrolet | 1:64 | M2-11228-48-04 | https://modelmatic.uk/products/1957-chevrolet-bel-air-holley |
+| 11228-48-03 | M2 Machines | 1971 Dodge Charger R/T HEMI (Powerhouse) | Dodge | 1:64 | M2-11228-48-03 | https://modelmatic.uk/products/1971-dodge-charger-r-t-hemi-powerhouse |
+| 11228-48-02 | M2 Machines | 1971 Chevrolet Camaro SS 350 (HAYS) | Chevrolet | 1:64 | M2-11228-48-02 | https://modelmatic.uk/products/1971-chevrolet-camaro-ss-350-hays |
+| 11228-47-05 | M2 Machines | 1970 Chevrolet Camaro Z/28 RS. | Chevrolet | 1:64 | M2-11228-47-05 | https://modelmatic.uk/products/1970-chevrolet-camaro-z-28-rs-1 |
+| 11228-47-04 | M2 Machines | 1969 Plymouth Road Runner 440 6-Pack | Plymouth | 1:64 | M2-11228-47-04 | https://modelmatic.uk/products/1969-plymouth-road-runner-440-6-pack-3 |
+| 11228-47-03 | M2 Machines | 1968 Mercury Cougar R-Code | Mercury | 1:64 | M2-11228-47-03 | https://modelmatic.uk/products/1968-mercury-cougar-r-code-3 |
+| 11228-47-02 | M2 Machines | 1968 Chevrolet Camaro SS 350 | Chevrolet | 1:64 | M2-11228-47-02 | https://modelmatic.uk/products/1968-chevrolet-camaro-ss-352 |
+| 11228-47-01 | M2 Machines | 1966 Dodge Charger 383 | Dodge | 1:64 | M2-11228-47-01 | https://modelmatic.uk/products/1966-dodge-charger-387 |
+| 11228-46-06 | M2 Machines | 1971 Chevrolet Camaro SS 396 | Chevrolet | 1:64 | M2-11228-46-06 | https://modelmatic.uk/products/1971-chevrolet-camaro-ss-399 |
+| 11228-46-05 | M2 Machines | 1968 Pontiac Firebird 400 H.O. | Pontiac | 1:64 | M2-11228-46-05 | https://modelmatic.uk/products/1968-pontiac-firebird-400-h-o-4 |
+| 11228-46-04 | M2 Machines | 1966 Ford Mustang Fastback 2+2 | Ford | 1:64 | M2-11228-46-04 | https://modelmatic.uk/products/1966-ford-mustang-fastback-2-3 |
+| 11228-46-03 | M2 Machines | 1966 Chevrolet Corvette 427 | Chevrolet | 1:64 | M2-11228-46-03 | https://modelmatic.uk/products/1966-chevrolet-corvette-430 |
+| 11228-46-02 | M2 Machines | 1966 Dodge Charger HEMI | Dodge | 1:64 | M2-11228-46-02 | https://modelmatic.uk/products/1966-dodge-charger-hemi-4 |
+| 11228-46-01 | M2 Machines | 1950 Studebaker 2R Truck | Other | 1:64 | M2-11228-46-01 | https://modelmatic.uk/products/1950-studebaker-2r-truck-3 |
+| 11228-45-05 | M2 Machines | 1969 Dodge Charger Daytona HEMI "GOODYEAR" | Dodge | 1:64 | M2-11228-45-05 | https://modelmatic.uk/products/1969-dodge-charger-daytona-hemi-goodyear |
+| 11228-45-04 | M2 Machines | 1969 Chevrolet Camaro SS RS 396 "CAMARO FIFTY" | Chevrolet | 1:64 | M2-11228-45-04 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-396-camaro-fifty |
+| 11228-45-03 | M2 Machines | 1958 Chevrolet Apache Step Side "CHEVROLET TRUCKS" | Chevrolet | 1:64 | M2-11228-45-03 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-chevrolet-trucks |
+| 11228-45-02 | M2 Machines | 1957 Ford Fairlane "ACCEL" | Ford | 1:64 | M2-11228-45-02 | https://modelmatic.uk/products/1957-ford-fairlane-accel |
+| 11228-45-01 | M2 Machines | 1949 Mercury Custom "MOONEYES" | Mercury | 1:64 | M2-11228-45-01 | https://modelmatic.uk/products/1949-mercury-custom-mooneyes |
+| 11228-44-06 | M2 Machines | 1969 Pontiac GTO | Pontiac | 1:64 | M2-11228-44-06 | https://modelmatic.uk/products/1969-pontiac-gto-4 |
+| 11228-44-05 | M2 Machines | 1969 Plymouth Road Runner 440 | Plymouth | 1:64 | M2-11228-44-05 | https://modelmatic.uk/products/1969-plymouth-road-runner-440 |
+| 11228-44-04 | M2 Machines | 1968 Mercury Cougar R-Code | Mercury | 1:64 | M2-11228-44-04 | https://modelmatic.uk/products/1968-mercury-cougar-r-code-2 |
+| 11228-44-03 | M2 Machines | 1966 Shelby G.T. 350 | Shelby | 1:64 | M2-11228-44-03 | https://modelmatic.uk/products/1966-shelby-g-t-350 |
+| 11228-44-02 | M2 Machines | 1958 Chevrolet Impala | Chevrolet | 1:64 | M2-11228-44-02 | https://modelmatic.uk/products/1958-chevrolet-impala-4 |
+| 11228-44-01 | M2 Machines | 1957 Chrysler 300C | Chrysler | 1:64 | M2-11228-44-01 | https://modelmatic.uk/products/1957-chrysler-300c-3 |
+| 32500-06-05 | M2 Machines | 1969 Ford F-100 Ranger Truck | Ford | 1:64 | M2-32500-06-05 | https://modelmatic.uk/products/1969-ford-f-100-ranger-truck |
+| 32500-06-04 | M2 Machines | 1968 Ford Mustang Fastback 2+2 | Ford | 1:64 | M2-32500-06-04 | https://modelmatic.uk/products/1968-ford-mustang-fastback-2-2 |
+| 32500-06-06 | M2 Machines | 1971 Chevrolet Camaro SS 396 | Chevrolet | 1:64 | M2-32500-06-06 | https://modelmatic.uk/products/1971-chevrolet-camaro-ss-396 |
+| 32500-06-03 | M2 Machines | 1968 Chevrolet Camaro SS 350 | Chevrolet | 1:64 | M2-32500-06-03 | https://modelmatic.uk/products/1968-chevrolet-camaro-ss-350 |
+| 32500-06-02 | M2 Machines | 1957 Chevrolet Sedan Delivery | Chevrolet | 1:64 | M2-32500-06-02 | https://modelmatic.uk/products/1957-chevrolet-sedan-delivery-1 |
+| 32500-06-01 | M2 Machines | 1955 Chevrolet Bel Air Hardtop Custom | Chevrolet | 1:64 | M2-32500-06-01 | https://modelmatic.uk/products/1955-chevrolet-bel-air-hardtop-custom-2 |
+| 11228-43-06 | M2 Machines | 1970 Dodge Super Bee 383 | Dodge | 1:64 | M2-11228-43-06 | https://modelmatic.uk/products/1970-dodge-super-bee-389 |
+| 11228-43-05 | M2 Machines | 1969 Dodge Charger Daytona HEMI | Dodge | 1:64 | M2-11228-43-05 | https://modelmatic.uk/products/1969-dodge-charger-daytona-hemi-2 |
+| 11228-43-04 | M2 Machines | 1969 Chevrolet Camaro SS/RS | Chevrolet | 1:64 | M2-11228-43-04 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-3 |
+| 11228-43-03 | M2 Machines | 1967 Chevrolet Nova SS | Chevrolet | 1:64 | M2-11228-43-03 | https://modelmatic.uk/products/1967-chevrolet-nova-ss-7 |
+| 11228-43-02 | M2 Machines | 1966 Ford Mustang Fastback 2+2 289 | Ford | 1:64 | M2-11228-43-02 | https://modelmatic.uk/products/1966-ford-mustang-fastback-2-2-290 |
+| 11228-43-01 | M2 Machines | 1950 Studebaker 2R Truck | Other | 1:64 | M2-11228-43-01 | https://modelmatic.uk/products/1950-studebaker-2r-truck-2 |
+| 11228-42-06 | M2 Machines | 1971 Plymouth Cuda 383 | Plymouth | 1:64 | M2-11228-42-06 | https://modelmatic.uk/products/1971-plymouth-cuda-385 |
+| 11228-42-05 | M2 Machines | 1970 Ford Torino Cobra | Ford | 1:64 | M2-11228-42-05 | https://modelmatic.uk/products/1970-ford-torino-cobra-4 |
+| 11228-42-04 | M2 Machines | 1968 Pontiac Firebird 400 H.O. | Pontiac | 1:64 | M2-11228-42-04 | https://modelmatic.uk/products/1968-pontiac-firebird-400-h-o-2 |
+| 11228-42-03 | M2 Machines | 1966 Dodge Charger 383 | Dodge | 1:64 | M2-11228-42-03 | https://modelmatic.uk/products/1966-dodge-charger-386 |
+| 11228-42-02 | M2 Machines | 1958 Chevrolet Apache Step Side | Chevrolet | 1:64 | M2-11228-42-02 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-6 |
+| 11228-42-01 | M2 Machines | 1949 Mercury Custom | Mercury | 1:64 | M2-11228-42-01 | https://modelmatic.uk/products/1949-mercury-custom-5 |
+| 11228-41-06 | M2 Machines | 1971 Plymouth HEMI Cuda | Plymouth | 1:64 | M2-11228-41-06 | https://modelmatic.uk/products/1971-plymouth-hemi-cuda-11 |
+| 11228-41-05 | M2 Machines | 1971 Dodge Charger R/T 440, 6-Pack | Dodge | 1:64 | M2-11228-41-05 | https://modelmatic.uk/products/1971-dodge-charger-r-t-440-6-pack-1 |
+| 11228-41-04 | M2 Machines | 1970 Ford Mustang Mach 1 428 Twister Special | Ford | 1:64 | M2-11228-41-04 | https://modelmatic.uk/products/1970-ford-mustang-mach-1-428-twister-special |
+| 11228-41-03 | M2 Machines | 1958 Chevrolet Apache Step Side | Chevrolet | 1:64 | M2-11228-41-03 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-5 |
+| 11228-41-02 | M2 Machines | 1950 Studebaker 2R Truck | Other | 1:64 | M2-11228-41-02 | https://modelmatic.uk/products/1950-studebaker-2r-truck-1 |
+| 11228-41-01 | M2 Machines | 1949 Mercury Custom | Mercury | 1:64 | M2-11228-41-01 | https://modelmatic.uk/products/1949-mercury-custom-4 |
+| 32500-MN01-06 | M2 Machines | 1968 Plymouth Barracuda HEMI Super Stock | Plymouth | 1:64 | M2-32500-MN01-06 | https://modelmatic.uk/products/mooneyes-1968-plymouth-barracuda-hemi-super-stock |
+| 32500-MN01-05 | M2 Machines | 1965 Ford Econoline Van | Ford | 1:64 | M2-32500-MN01-05 | https://modelmatic.uk/products/mooneyes-1965-ford-econoline-van |
+| 32500-MN01-04 | M2 Machines | 1960 VW Delivery Van | Volkswagen | 1:64 | M2-32500-MN01-04 | https://modelmatic.uk/products/mooneyes-1960-vw-delivery-van |
+| 32500-MN01-03 | M2 Machines | 1957 Chevrolet Sedan Delivery | Chevrolet | 1:64 | M2-32500-MN01-03 | https://modelmatic.uk/products/mooneyes-1957-chevrolet-sedan-delivery |
+| 32500-MN01-02 | M2 Machines | 1956 Ford F100 Truck | Ford | 1:64 | M2-32500-MN01-02 | https://modelmatic.uk/products/mooneyes-1956-ford-f100-truck |
+| 32500-MN01-01 | M2 Machines | 1949 Mercury Custom | Mercury | 1:64 | M2-32500-MN01-01 | https://modelmatic.uk/products/mooneyes-1949-mercury-custom |
+| 32600-TI01-06 | M2 Machines | 1970 Dodge Super Bee HEMI | Dodge | 1:64 | M2-32600-TI01-06 | https://modelmatic.uk/products/1970-dodge-super-bee-hemi-4 |
+| 32600-TI01-05 | M2 Machines | 1971 Plymouth HEMI Cuda | Plymouth | 1:64 | M2-32600-TI01-05 | https://modelmatic.uk/products/1971-plymouth-hemi-cuda-10 |
+| 32600-TI01-04 | M2 Machines | 1966 Dodge L600 Tow Truck | Dodge | 1:64 | M2-32600-TI01-04 | https://modelmatic.uk/products/1966-dodge-l600-tow-truck-1 |
+| 32600-TI01-03 | M2 Machines | 1965 Ford Econoline Delivery Van | Ford | 1:64 | M2-32600-TI01-03 | https://modelmatic.uk/products/1965-ford-econoline-delivery-van-2 |
+| 32600-TI01-02 | M2 Machines | 1960 VW Double Cab Truck USA Model | Volkswagen | 1:64 | M2-32600-TI01-02 | https://modelmatic.uk/products/1960-vw-double-cab-truck-usa-model |
+| 32600-TI01-01 | M2 Machines | 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-32600-TI01-01 | https://modelmatic.uk/products/1957-chevrolet-bel-air-7 |
+| 11228-39-06 | M2 Machines | 1950 Studebaker 2R Truck | Other | 1:64 | M2-11228-39-06 | https://modelmatic.uk/products/1950-studebaker-2r-truck |
+| 11228-39-05 | M2 Machines | 1949 Mercury Custom | Mercury | 1:64 | M2-11228-39-05 | https://modelmatic.uk/products/1949-mercury-custom-2 |
+| 11228-39-04 | M2 Machines | 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-11228-39-04 | https://modelmatic.uk/products/1957-chevrolet-bel-air-5 |
+| 11228-39-02 | M2 Machines | 1957 Ford Fairlane 500 | Ford | 1:64 | M2-11228-39-02 | https://modelmatic.uk/products/1957-ford-fairlane-506 |
+| 11228-39-01 | M2 Machines | 1958 Chevrolet Apache Step Side Truck | Chevrolet | 1:64 | M2-11228-39-01 | https://modelmatic.uk/products/1958-chevrolet-apache-step-side-truck |
+| 11228-40-06 | M2 Machines | 1970 Ford Mustang BOSS 429 | Ford | 1:64 | M2-11228-40-06 | https://modelmatic.uk/products/1970-ford-mustang-boss-430 |
+| 11228-40-05 | M2 Machines | 1971 Dodge Charger R/T HEMI | Dodge | 1:64 | M2-11228-40-05 | https://modelmatic.uk/products/1971-dodge-charger-r-t-hemi-2 |
+| 11228-40-04 | M2 Machines | 1969 Plymouth Road Runner | Plymouth | 1:64 | M2-11228-40-04 | https://modelmatic.uk/products/1969-plymouth-road-runner-2 |
+| 11228-40-03 | M2 Machines | 1969 Chevrolet Camaro SS/RS | Chevrolet | 1:64 | M2-11228-40-03 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-2 |
+| 11228-40-02 | M2 Machines | 1967 Chevrolet Nova SS | Chevrolet | 1:64 | M2-11228-40-02 | https://modelmatic.uk/products/1967-chevrolet-nova-ss-6 |
+| 11228-40-01 | M2 Machines | 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-11228-40-01 | https://modelmatic.uk/products/1957-chevrolet-bel-air-4 |
+| 32500-05-03 | M2 Machines | 1969 Chevrolet Camaro Z/28 | Chevrolet | 1:64 | M2-32500-05-03 | https://modelmatic.uk/products/1969-chevrolet-camaro-z-29 |
+| 32500-05-02 | M2 Machines | 1969 Chevrolet Camaro SS RS 396 | Chevrolet | 1:64 | M2-32500-05-02 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-400 |
+| 32500-05-01 | M2 Machines | 1969 Chevrolet Camaro SS RS 396 | Chevrolet | 1:64 | M2-32500-05-01 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-399 |
+| 32600-04-03 | M2 Machines | 1969 Chevrolet Camaro Z/28 | Chevrolet | 1:64 | M2-32600-04-03 | https://modelmatic.uk/products/1969-chevrolet-camaro-z-28 |
+| 32600-04-02 | M2 Machines | 1969 Chevrolet Camaro SS RS 396 | Chevrolet | 1:64 | M2-32600-04-02 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-398 |
+| 32600-04-01 | M2 Machines | 1969 Chevrolet Camaro SS RS 396 | Chevrolet | 1:64 | M2-32600-04-01 | https://modelmatic.uk/products/1969-chevrolet-camaro-ss-rs-397 |
+| 11228-35-05 | M2 Machines | 1969 Cheverolet Camaro Z-28 RS | Chevrolet | 1:64 | M2-11228-35-05 | https://modelmatic.uk/products/1969-cheverolet-camaro-z-28-rs |
+| 11228-35-04 | M2 Machines | 1967 Chevrolet Nova SS | Chevrolet | 1:64 | M2-11228-35-04 | https://modelmatic.uk/products/1967-chevrolet-nova-ss-3 |
+| 11228-35-03 | M2 Machines | 1966 Dodge Charger HEMI | Dodge | 1:64 | M2-11228-35-03 | https://modelmatic.uk/products/1966-dodge-charger-hemi-1 |
+| 11228-35-01 | M2 Machines | 1957 Chevrolet Bel Air | Chevrolet | 1:64 | M2-11228-35-01 | https://modelmatic.uk/products/1957-chevrolet-bel-air-3 |
+| 11228-35-06 | M2 Machines | 1970 Ford Torino GT 429 SCJ | Ford | 1:64 | M2-11228-35-06 | https://modelmatic.uk/products/1970-ford-torino-gt-429-scj-2 |
+| 33000-06-02 | M2 Machines | 1969 Chevrolet Camaro (Release 6) | Chevrolet | 1:64 | M2-33000-06-02 | https://modelmatic.uk/products/1969-chevrolet-camaro-auto-lift-6 |
+| 33000-06-01 | M2 Machines | 1956 Ford F-100 (Release 6) | Ford | 1:64 | M2-33000-06-01 | https://modelmatic.uk/products/1956-ford-f-100-auto-lift-6 |
+| 33000-08-03 | M2 Machines | 1966 Dodge Charger (Release 8) | Dodge | 1:64 | M2-33000-08-03 | https://modelmatic.uk/products/1966-dodge-charger-auto-lift-8 |
