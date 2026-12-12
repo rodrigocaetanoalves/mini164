@@ -7530,3 +7530,57 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | MS645804 | Mini Station | Mazda RX7 RX-7 VeilSide Metallic Brown with Model Girl Figure | Mazda | 1:64 | yes | https://bigboystudiouk.co.uk/products/mini-station-1-64-mazda-rx7-rx-7-veilside-metallic-brown-with-model-girl-figure | NB06321 |  |
 | SC647506 | Supcar | Scania Flat Bed Trailer Transporter Truck Rexy Green | Scania | 1:64 | yes | https://bigboystudiouk.co.uk/products/supcar-1-64-scania-flat-bed-trailer-transporter-truck-rexy-green-1 | NB06422 |  |
 | SC647507 | Supcar | Scania Flat Bed Trailer Transporter Truck Roxy Pink | Scania | 1:64 | yes | https://bigboystudiouk.co.uk/products/supcar-1-64-scania-flat-bed-trailer-transporter-truck-roxy-pink-1 | NB06423 |  |
+
+## 2026-12-12 23:35 (UK)
+
+### Push: Auto World MiJo exclusives as AWCP codes
+
+- Rodrigo's decision (22:54): add the 32 Auto World MiJo exclusives as AWCP plus the number, matching the existing AWCP7799, AWCP7800 and AWCP7894 rows. Hold all 55 Johnny Lightning MiJo exclusives until a box photo, the maker or a second shop shows the code; do not add them as JLCP. Keep the 30 shop-label Johnny Lightning listings and the ten doubtful codes held.
+- Commit: 4c3aa4d136c4888609841c678b13978f648781d3
+- Patched on top of: p/app-9c093e319059.js
+- New bundle: p/app-7ccaa5b28e30.js
+- Catalogue rows: 87,702 to 87,734 (32 added, all Auto World 1:64)
+- Detail slots: p/d/350.json extended, no new block. DETAIL_BLOCKS stays 351. DETAIL_VER f5083bc58fde to c9a019a50909.
+- Photos added: none
+- catalogue_publish.txt: 32 lines appended
+- Supabase backup note: handover/backups/catalogue_releases_2026-12-12_2332_before_aw_mijo.json
+- Supabase: 32 rows inserted at 23:32, none skipped; table 87,882 to 87,914. Guard fingerprint of code, brand, marque and released flag c82a5c9e65a9e343c3dba783ab249f2c; returned fingerprint of code and marque matches the bundle (f46cae9c7b96456224e682066fad0f26).
+- Codes: Modelmatic stock code AW-MJ-CP7940 gives AWCP7940. Five stock codes carry a bare number (AW-MJ-7483, 7439, 7438, 7432, 7431) and were coded AWCP7483 and so on under the same decision. AWCP7723A and AWCP7723B are Modelmatic's Version A and Version B of the 1978 Chevy Cheyenne 10 Rat Rod, each its own product there. Source modelmatic-sku. Scale 1:64 (the four listings still in stock sit in Modelmatic's 1:64 collection; the others are sold out and sit in no scale collection).
+- Same-car check against existing Auto World 1:64 rows (model year plus 80% of the shorter name's words, or 70% of all words): 13 name matches, all read by eye and added. Eleven matched an existing Modelmatic row with a shorter name (for example AWCP7740 '1966 Chevy Impala SS, Custom Lowriders (Metalic Green)' against 64212-B-05 '1966 Chevrolet Impala SS'); Modelmatic sells both as separate products under separate stock codes, so they are different releases. AWCP7439 (Shell) and AWCP7438 (Texaco) matched AWSP178A, the Petty's Garage tribute, a different livery.
+- needs_code.csv: the 32 Auto World MiJo lines removed (now live). The 55 Johnny Lightning MiJo lines stay, with Rodrigo's condition added to the reason.
+- Local check (1280 px and 390 px): no page errors, same five signed-out console lines, overall count 86,750 to 86,782 (+32), AWCP7940, AWCP7723B and AWCP7431 found by search, AWCP7799 still shown.
+
+| Code | Brand | Name | Marque | Scale | Modelmatic stock code | Source URL |
+|---|---|---|---|---|---|---|
+| AWCP7940 | Auto World | 2019 Dodge Challenger Hellcat, Shark Face Custom | Dodge | 1:64 | AW-MJ-CP7940 | https://modelmatic.uk/products/2019-dodge-challenger-hellcat-shark-face |
+| AWCP7936 | Auto World | 1978 Chevrolet Silverado, Gulf Oil Patina Rust | Chevrolet | 1:64 | AW-MJ-CP7936 | https://modelmatic.uk/products/1978-chevrolet-silverado-gulf-oil-patina-rust |
+| AWCP7935 | Auto World | 1962 Chevrolet Impala, Patina Series | Chevrolet | 1:64 | AW-MJ-CP7935 | https://modelmatic.uk/products/1962-chevrolet-impala-patina-series |
+| AWCP7802 | Auto World | 1980 Chevrolet Silverado (Silver & White) | Chevrolet | 1:64 | AW-MJ-CP7802 | https://modelmatic.uk/products/1980-chevrolet-silverado-silver-white |
+| AWCP7806 | Auto World | 1980 Chevrolet Silverado (Orange) | Chevrolet | 1:64 | AW-MJ-CP7806 | https://modelmatic.uk/products/1980-chevrolet-silverado-orange |
+| AWCP7833 | Auto World | 1980 Chevrolet Silverado Pickup, Pinup Girl Betsy (Chrome) | Chevrolet | 1:64 | AW-MJ-CP7833 | https://modelmatic.uk/products/1980-chevrolet-silverado-pickup-pinup-girl-betsy-chrome |
+| AWCP7720 | Auto World | 1975 Cadillac Eldorado, Custom Lowriders (Blue) | Cadillac | 1:64 | AW-MJ-CP7720 | https://modelmatic.uk/products/1975-cadillac-eldorado-custom-lowriders-blue |
+| AWCP7719 | Auto World | 1975 Cadillac Eldorado, Custom Lowriders (Black) | Cadillac | 1:64 | AW-MJ-CP7719 | https://modelmatic.uk/products/1975-cadillac-eldorado-custom-lowriders-black |
+| AWCP7740 | Auto World | 1966 Chevy Impala SS, Custom Lowriders (Metalic Green) | Chevrolet | 1:64 | AW-MJ-CP7740 | https://modelmatic.uk/products/1966-chevy-impala-ss-custom-lowriders-metalic-green |
+| AWCP7739 | Auto World | 1962 Chevy Impala SS Convertible, Custom Lowriders (Orange) | Chevrolet | 1:64 | AW-MJ-CP7739 | https://modelmatic.uk/products/1962-chevy-impala-ss-convertible-custom-lowriders-orange |
+| AWCP7723B | Auto World | 1978 Chevy Cheyenne 10 Rat Rod, Weathered (Version B) | Chevrolet | 1:64 | AW-MJ-CP7723B | https://modelmatic.uk/products/1978-chevy-cheyenne-10-rat-rod-weathered-version-b |
+| AWCP7723A | Auto World | 1978 Chevy Cheyenne 10 Rat Rod (Version A) | Chevrolet | 1:64 | AW-MJ-CP7723A | https://modelmatic.uk/products/1978-chevy-cheyenne-10-rat-rod |
+| AWCP7658 | Auto World | 1966 Chevy Impala SS, Custom Lowriders (Purple) | Chevrolet | 1:64 | AW-MJ-CP7658 | https://modelmatic.uk/products/1966-chevy-impala-ss-custom-lowriders-purple |
+| AWCP7584 | Auto World | 2017 Ford Mustang (Advan, Yokohama) | Ford | 1:64 | AW-MJ-CP7584 | https://modelmatic.uk/products/2017-ford-mustang-advan-yokohama |
+| AWCP7666 | Auto World | 1970 Chevy Impala Sport Coupe, Custom Lowriders (Metallic Blue) | Chevrolet | 1:64 | AW-MJ-CP7666 | https://modelmatic.uk/products/1970-chevy-impala-sport-coupe-custom-lowriders-metallic-blue |
+| AWCP7662 | Auto World | 1962 Chevy Impala SS Convertible, Custom Lowriders (Blue) | Chevrolet | 1:64 | AW-MJ-CP7662 | https://modelmatic.uk/products/1962-chevy-impala-ss-convertible-custom-lowriders-blue |
+| AWCP7663 | Auto World | 1962 Chevy Impala SS Convertible, Custom Lowriders (Plum) | Chevrolet | 1:64 | AW-MJ-CP7663 | https://modelmatic.uk/products/1962-chevy-impala-ss-convertible-custom-lowriders-plum |
+| AWCP7667 | Auto World | 1970 Chevy Impala Sport Coupe, Custom Lowriders (Metallic Black) | Chevrolet | 1:64 | AW-MJ-CP7667 | https://modelmatic.uk/products/1970-chevy-impala-sport-coupe-custom-lowriders-metallic-black |
+| AWCP7656 | Auto World | 1962 Chevy Impala SS Hardtop, Custom Lowriders (Black & Gold) | Chevrolet | 1:64 | AW-MJ-CP7656 | https://modelmatic.uk/products/1962-chevy-impala-ss-hardtop-custom-lowriders-black-gold |
+| AWCP7657 | Auto World | 1962 Chevy Impala SS Hardtop, Custom Lowriders (Green) | Chevrolet | 1:64 | AW-MJ-CP7657 | https://modelmatic.uk/products/1962-chevy-impala-ss-hardtop-custom-lowriders |
+| AWCP7671 | Auto World | 1973 Chevrolet Cheyenne (Sunoco) | Chevrolet | 1:64 | AW-MJ-CP7671 | https://modelmatic.uk/products/1973-chevrolet-cheyenne-sunoco |
+| AWCP7670 | Auto World | 1973 Chevrolet Cheyenne (Gulf) | Chevrolet | 1:64 | AW-MJ-CP7670 | https://modelmatic.uk/products/1973-chevrolet-cheyenne-gulf |
+| AWCP7661 | Auto World | 1976 Cadillac Coupe DeVille, Custom Lowriders (Red) | Cadillac | 1:64 | AW-MJ-CP7661 | https://modelmatic.uk/products/1976-cadillac-coupe-deville-custom-lowriders-1 |
+| AWCP7660 | Auto World | 1976 Cadillac Coupe DeVille, Custom Lowriders (Red & Gold) | Cadillac | 1:64 | AW-MJ-CP7660 | https://modelmatic.uk/products/1976-cadillac-coupe-deville-custom-lowriders |
+| AWCP7652 | Auto World | 1965 Ford GT 40, #2 (Black, dirty Version) | Ford | 1:64 | AW-MJ-CP7652 | https://modelmatic.uk/products/1965-ford-gt-40-2-black-dirty-version |
+| AWCP7651 | Auto World | 1965 Ford GT 40, #72 (Dark blue, dirty Version) | Ford | 1:64 | AW-MJ-CP7651 | https://modelmatic.uk/products/1965-ford-gt-40-dark-blue-dirty-version |
+| AWCP7650 | Auto World | 1965 Ford GT 40, #1 (Light blue, dirty Version) | Ford | 1:64 | AW-MJ-CP7650 | https://modelmatic.uk/products/1965-ford-gt-40-dirty-version |
+| AWCP7483 | Auto World | 1965 Ford GT 40 | Ford | 1:64 | AW-MJ-7483 | https://modelmatic.uk/products/1965-ford-gt-40 |
+| AWCP7439 | Auto World | 2017 Ford Mustang GT, Shell | Ford | 1:64 | AW-MJ-7439 | https://modelmatic.uk/products/2017-ford-mustang-gt-shell |
+| AWCP7438 | Auto World | 2017 Ford Mustang GT, Texaco | Ford | 1:64 | AW-MJ-7438 | https://modelmatic.uk/products/2017-ford-mustang-gt-texaco |
+| AWCP7432 | Auto World | Ford GT 40 | Ford | 1:64 | AW-MJ-7432 | https://modelmatic.uk/products/ford-gt-42 |
+| AWCP7431 | Auto World | Ford GT 40 | Ford | 1:64 | AW-MJ-7431 | https://modelmatic.uk/products/ford-gt-41 |
