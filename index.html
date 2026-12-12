@@ -332,6 +332,32 @@ button{color:inherit}
   color:var(--tx3);margin:22px 0 9px;padding:0 4px}
 .dr-tools{display:flex;flex-wrap:wrap;gap:7px}
 .dr-tools .iconbtn{padding:7px 11px;font-size:12.5px;height:auto;min-width:0}
+/* LD-66 side menu: current value beside total paid, and a light tidy */
+.dr-card{padding:14px 15px 13px}
+.dr-figs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 12px}
+.dr-fig{display:block;min-width:0}
+.dr-fig + .dr-fig{padding-left:12px;border-left:1px solid var(--line2)}
+.dr-figs .dr-card-k{letter-spacing:.08em;line-height:1.3}
+@media(min-width:1280px){.dr-figs{gap:6px 8px}.dr-fig + .dr-fig{padding-left:8px}.dr-figs .dr-card-k{font-size:8.5px;letter-spacing:.02em;white-space:nowrap}.dr-figs .dr-card-v{font-size:17px}.dr-diff{font-size:9px;letter-spacing:.02em}}
+.dr-figs .dr-card-v{margin-top:4px}
+.dr-figs .dr-card-v{font-size:19px;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dr-figs .dr-card-v2{color:var(--tx)}
+.dr-diff{display:block;font:600 10px/1.3 'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--tx3);margin-top:7px;min-height:0}
+.dr-diff:empty{display:none}
+.dr-diff.up{color:var(--own)}
+.dr-diff.dn{color:var(--acc)}
+.dr-eye{top:auto;bottom:4px;right:4px;transform:none}
+.dr-card .dr-card-n,.dr-diff{padding-right:40px}
+.dr-card .dr-card-n{margin-top:6px}
+.dr-sec{margin:20px 6px 7px;font-size:10.5px;letter-spacing:.14em;opacity:.9;
+  font-family:'JetBrains Mono',monospace;display:flex;align-items:center;gap:8px}
+.dr-sec::after{content:"";flex:1;height:1px;background:var(--line)}
+.dr-nav{gap:2px}
+.dr-item{min-height:48px;padding:7px 10px}
+.dr-item .ic{width:32px;height:32px;flex-basis:32px;border-radius:9px}
+.dr-tools .iconbtn{min-height:44px;padding:8px 12px}
+.dr-me{min-height:48px}
 .dr-note{font-size:11.5px;line-height:1.5;color:var(--tx3);margin:16px 4px 0}
 @media(prefers-reduced-motion:reduce){ .drawer{transition:none} .scrim{animation:none} }
 
@@ -2175,7 +2201,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-e4096ae35b64.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=322,DETAIL_VER="64cd0ac087ad",EXTRA_VER="eaedfdddb5f9";</script>
+<script>var APP_URL="p/app-6cec5c39866a.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=322,DETAIL_VER="64cd0ac087ad",EXTRA_VER="eaedfdddb5f9";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
