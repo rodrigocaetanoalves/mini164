@@ -8572,3 +8572,7 @@ Value and rarity summary on the car page on phones. Block inserted as one line a
 ## 13 Dec 2026: Fix market value label (Claude)
 
 The car page now says "the cheapest of N tracked shops" only when the market value really is the lowest pound price listed; otherwise "recorded figure, not a current shop price". Block inserted as one line after the REDESIGN STEP 7 block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. Data note passed on: many Mini GT rows carry the stored value 31.98 with no checked source. WORKBOARD.md still does not exist.
+
+## 13 Dec 2026: Feature bulk edit (Claude)
+
+Select several cars and change them together (I have it, On the way, Want, Not wanted, Not mine), each saved through the app's own patch(). Block inserted as one line after the FIX MARKET VALUE LABEL block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
