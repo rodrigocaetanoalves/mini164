@@ -8584,3 +8584,10 @@ Import a collection from a CSV file (matches only exact catalogue numbers or bar
 ## 13 Dec 2026: Feature share frames (Claude)
 
 Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (frames Garage, Showroom, Podium, Race ticket, Still hunting); nothing uploaded or stored. Block inserted as one line after the FEATURE CSV IMPORT block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
+
+## 13 Dec 2026: Feature custom lists (Claude)
+
+- index.html only. CHANGE A: inside the FEATURE BULK EDIT block, "var on=false, pick=new Set(), armT=0;" now also defines window.m164BulkPicked. CHANGE B: the FEATURE LISTS block inserted as one line straight after the FEATURE SHARE FRAMES block, before </body>, exactly as given.
+- The table public.user_lists (migration feature_user_lists_20261213) was made by Rodrigo's session, not here.
+- Checked locally at 1280 and 390 px: no new console errors, m164OpenLists and m164BulkPicked both load. Saving and reading lists could not be tested here because Supabase is blocked from this session.
+- WORKBOARD.md still does not exist, so this is logged here.
