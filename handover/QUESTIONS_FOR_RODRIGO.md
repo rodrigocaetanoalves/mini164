@@ -17,3 +17,11 @@ Ready to add the moment you choose: MGT01183, MGT01184, MGT01189, MGT01253, MGT0
 ## 2. Supabase (13 Dec 2026)
 
 Pushes on 12 Dec also inserted each new row into Supabase (public.catalogue_releases). This session follows the rule "patch the live bundle only" and does not write to Supabase, so rows added from 13 Dec (so far MGT01389-BL) are in the bundle and catalogue_publish.txt only. Should new rows also go into Supabase, and if so who does it?
+
+## 3. Mini GT, TSM-Model and TopSpeed release dates: the maker's sites give none (13 Dec 2026)
+
+Mini GT's, TSM-Model's and TopSpeed's own product pages show only item number, scale, marque and a status (Released, Pre-order). No release date or month appears anywhere on them, and Mini GT's news pages give event dates, not release months. diecast.org leaves Date Issued empty for Mini GT, and its Model Year is the year of the real car.
+
+The only date the maker's site carries is the upload time inside each product photo's file name (for example 2026-09-29 for MGT01166). That is when Mini GT posted the product, which is usually the announcement, months before release. Using it would fill year and month for almost every Mini GT, TSM and TopSpeed row, but as an announcement date, not a release date.
+
+Options: (a) leave year and month blank where no source gives a release date (current rule); (b) store the maker's posting month in its own field, shown as "announced", and let "Newest release first" fall back to it (needs an app change); (c) put the posting month into year and month as if it were the release month. I recommend (a) or (b), not (c).

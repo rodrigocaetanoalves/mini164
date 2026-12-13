@@ -8292,3 +8292,24 @@ WORKBOARD.md does not exist yet, so no Claims or Push lock line could be set; pu
 
 - index.html only: the REDESIGN STEP 2 block (one style, phones under 768 px) inserted as one line immediately after the step 1 block, exactly as supplied. Nothing else changed.
 - Live: mymini164.com served redesign-step2, with m164tabs and redesign-step1, about 2 minutes 15 seconds after the push.
+
+## 2026-12-13 (UK), job 2: Kaido House, and the release-dates job so far
+
+### Kaido House against its own shop and Mini GT's pages
+
+- kaidohouse.com products.json read in full (188 products, 104 typed diecast). Every KHMG number it sells is already on the site. Its other diecast items are one-off customs, box-art pieces and Vault samples with no code (not added, codeless); the BLKLTD items in the shop today are display cases only.
+- Mini GT's product pages list 175 KHMG items (highest KHMG328); all are on the site (see the 13 Dec Mini GT check).
+- 38 KHMG numbers between 1 and 328 have no row: 21, 47, 65, 70, 71, 77, 80, 81, 88, 95, 111, 117, 134, 146, 168, 169, 207, 219, 231, 239, 244, 250, 258, 259, 262, 264, 283, 288, 289, 298, 299, 305, 310, 311, 312, 316, 323, 326. None is on Kaido House's shop, Mini GT's pages, the 1-64 Specialist catalogue or diecast.org (68 KHMG entries). Not added.
+
+### Push: Essen Motor Show 2026 exclusives
+
+- Patched on top of: p/app-602a3eb6c22c.js. New bundle: p/app-acbf584e2a5e.js. Two existing rows edited, nothing added.
+- MGT01331 (BMW M3 (E30) Sport Evolution #19 A. Hahne DTM 1992) and KHMG308 (Chevrolet Camaro Kaido Works A5 Wagyu) now carry the exclusive note "Essen Motor Show 2026", country Germany, in the same form as the Malaysia Diecast Expo rows. Source: Mini GT's news of 24 and 29 Nov 2026, which names both as exclusive releases for the show (https://minigt.tsm-models.com/index.php?action=news-detail&id=246 and id=248).
+- Local check: no page errors at 1280 px and 390 px; 88,332 rows.
+
+### Release dates (Rodrigo's job of 13 Dec): first findings
+
+- Field use: the app sorts "Newest release first" on yr then mo and shows "Released <month> <year>". In the live bundle 32,850 rows have no year (the column's gap placeholder decodes to the dictionary's first entry, 1950, which is likely the source of the 32,975 figure), 126 rows hold a real 1950, and 2,322 rows have a month.
+- Mini GT: 997 of 1,379 MGT rows have a year and 675 a month. Mini GT's own site has no release dates (see QUESTIONS_FOR_RODRIGO.md item 3); the same holds for TSM-Model and TopSpeed. No dates were changed.
+- diecast.org: Date Issued empty on the Mini GT entries sampled; not a date source.
+- Largest brands with no year (rows without a year of all rows): Ignition Model 2,837 of 2,837, Greenlight 2,748 of 3,354, Oxford Diecast 1/76 2,439 of 2,503, M2 Machines 2,361 of 2,410, Welly 997 of 1,377, Johnny Lightning 954 of 1,079, American Diorama 771, Norev 767 of 4,167, Majorette Collection 752, Inno64 698, Time Micro 646. Each needs its maker's own site checked for a release date field; not started beyond Ignition Model, which has no official catalogue with dates that could be found.
