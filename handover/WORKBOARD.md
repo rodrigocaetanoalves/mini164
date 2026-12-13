@@ -13,10 +13,11 @@ No force push. No full rebuild from hosted.py.
 - 13 Dec 2026, 22:58 UK: Cursor agent (Step 6, for the Lead Developer). Community tabs and the social profile layout. Files: index.html, handover/WORKBOARD.md, handover/backups/user_privacy_2026-12-13_step6_before.sql. Supabase: additive columns on public.user_privacy (show_score, show_badge_count, show_honour) and function public.profile_face. public.featured_badges checked and left unchanged. Not touching public.user_lists or public.car_reviews.
 - 13 Dec 2026, 23:20 UK: Cursor agent. Carry the Step 6 block into builder/src/blocks and prove a scratch build matches the live files. Files: builder/src, handover/REBUILD.md, handover/WORKBOARD.md, and the Step 6 closing marker in index.html. No catalogue rows. Not touching Claude's blocks.
 - 14 Dec 2026, 23:26 UK: Claude. Redesign step 7B (In your garage card on the car page, phones). Files: index.html, builder/src (via sync_from_live.py), handover/WORKBOARD.md, handover/NEW_ROWS_LOG.md. No catalogue rows.
+- 13 Dec 2026, 23:36 UK: Cursor agent for the Lead Developer, Plan A. Membership switched off (paywall_config.plan_a). Files: index.html, pricing/index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md, handover/REBUILD.md, handover/backups/. Supabase: backup tables, plan_a column, referral tables and functions. Not touching public.user_lists or public.car_reviews. Not touching Claude's blocks. Not touching live Paddle.
 
 ## Push lock
 
-(none)
+- 13 Dec 2026, 23:55 UK: Cursor agent, Plan A membership, branch cursor/plan-a-membership-75c6.
 
 ## Done
 

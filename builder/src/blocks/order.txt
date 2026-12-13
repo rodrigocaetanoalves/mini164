@@ -14,3 +14,4 @@
 14-feature-reviews.html
 15-redesign-step-7b.html
 16-redesign-step-6-start.html
+17-feature-plan-a-start.html
