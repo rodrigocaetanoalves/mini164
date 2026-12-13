@@ -14,9 +14,13 @@ Blocker for the 87 new rows: the app has no "status unknown". A row is either re
 
 Ready to add the moment you choose: MGT01183, MGT01184, MGT01189, MGT01253, MGT01254, MGT01255, MGT01257, MGT01258, MGT01259, MGT01260, MGT01261, MGT01262, MGT01263, MGT01264, MGT01265, MGT01266, MGT01267, MGT01268, MGT01269, MGT01270, MGT01271, MGT01272, MGT01273, MGT01274, MGT01275, MGT01276, MGT01277, MGT01278, MGT01279, MGT01280, MGT01281, MGT01282, MGT01283, MGT01284, MGT01285, MGT01286, MGT01287, MGT01288, MGT01289, MGT01290, MGT01291, MGT01292, MGT01293, MGT01294, MGT01295, MGT01296, MGT01297, MGT01298, MGT01299, MGT01300, MGT01323, MGT01332, MGT01347, MGT01351, MGT01357, MGT01358, MGT01378, MGT01397, MGT01398, MGT01399, MGT01400, MGT01401, MGT01402, MGT01403, MGT01404, MGT01405, MGT01406, MGT01407, MGT01408, MGT01409, MGT01410, MGT01411, MGT01425, MGT01426, MGT01427, MGT01428, MGT01431, MGT01432, MGT01433, MGT01434, MGT01437, MGT01438, MGT01448, MGT01449, MGT01450, MGT01451, MGT01452. Each one is checked on Mini GT's product and news pages, diecast.org, the full 1-64 Specialist catalogue and web search (13 Dec 2026). MGT00731 stays out.
 
-## 2. Supabase (13 Dec 2026)
+## 2. Supabase (13 Dec 2026): answered by the repo, nothing needed
 
-Pushes on 12 Dec also inserted each new row into Supabase (public.catalogue_releases). This session follows the rule "patch the live bundle only" and does not write to Supabase, so rows added from 13 Dec (so far MGT01389-BL) are in the bundle and catalogue_publish.txt only. Should new rows also go into Supabase, and if so who does it?
+The workflow "Publish catalogue to Supabase" runs on every push that changes catalogue_publish.txt and sends it to public.catalogue_releases through publish_catalogue. Every catalogue push this session appends its rows to catalogue_publish.txt, and the runs succeeded (for example the 89 Hot Wheels rows, run 49131907418). So new rows reach Supabase without anyone writing to it by hand. No decision needed unless you want something different.
+
+## 4. BBR: 116 products on the maker's site, release status not readable (13 Dec 2026)
+
+bbrmodels.it lists 116 products not on myMINI164 (54 PROJECT 18, 27 BBR CONCEPT43, 8 CONCEPT 18, 7 BBRSC64 1:64, 6 die-cast 1:18, 5 BBR18, 4 BBR12 and others). The listing tiles give code, name and series, so the scale is known. Released or pre-order is only on each product page, and those pages kept failing from here (the site resets the connection and later stopped answering). I will try them again. If they still fail, the choice is: (a) wait until they can be read; (b) add the 116 as released, which may be wrong for announced cars. I recommend (a).
 
 ## 3. Mini GT, TSM-Model and TopSpeed release dates: the maker's sites give none (13 Dec 2026)
 
