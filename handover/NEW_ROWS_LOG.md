@@ -8599,8 +8599,14 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - Checked locally at 1280 and 390 px: the block loads with no new console errors. Posting, editing and deleting reviews could not be tested here because Supabase is blocked from this session; Rodrigo's session tested them against a mocked endpoint.
 - WORKBOARD.md still does not exist, so this is logged here.
 
-## 14 Dec 2026: Redesign step 7B, In your garage card (Claude)
+## 13 Dec 2026: Redesign step 7B, In your garage card (Claude)
 
 - index.html: the REDESIGN STEP 7B block inserted as one line straight after the FEATURE REVIEWS block, before </body>, exactly as given. Nothing else changed.
 - Following handover/REBUILD.md: sync_from_live.py lifted it into builder/src/blocks/15-redesign-step-7b.html and moved Step 6 to 16 (same bytes). A scratch build matched the checkout byte for byte (diff_live.py exit 0, bundle p/app-15dc45edcdb9.js unchanged, node --check passed).
 - Checked locally at 1280 and 390 px: block loads, no new console errors. Saving copies against Supabase could not be tested here; Rodrigo's session tested it with real data.
+
+## 13 Dec 2026: Redesign wide 1, car page in two columns on computers (Claude)
+
+- index.html, four changes exactly as given: Step 7B phone() returns true; Step 7B media query (max-width:767px) became (min-width:0px); Step 7 #m164val media query the same; the REDESIGN WIDE 1 block inserted as one line after Step 7B, before </body>.
+- sync_from_live.py updated builder/src/blocks (08 and 15 changed, 16-redesign-wide-1.html added, Step 6 moved to 17 with the same bytes). Scratch build matched byte for byte (diff_live.py exit 0, bundle p/app-15dc45edcdb9.js unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors. (The step 7B entry above was first dated 14 Dec by mistake; UK date was 13 Dec.)
