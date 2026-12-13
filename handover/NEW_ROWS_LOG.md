@@ -8560,3 +8560,7 @@ P18270E: Ferrari 296 Speciale A Giallo Tristrato (1:18; sold out; limited editio
 P18272C1: Ferrari Amalfi Rosso Portofino - freni rossi (1:18; sold out; limited edition 12)
 P18276E: Ferrari 849 Testarossa Assetto Fiorano Viola Hong Kong with Yellow livery (1:18; sold out; limited edition 49)
 P18278C1: Ferrari 849 Testarossa Spider Assetto Fiorano Rosso Magma with yellow livery (1:18; sold out; limited edition 24)
+
+## 13 Dec 2026: Redesign step 4B (Claude)
+
+Tidier filter panel and Garage switch spacing on phones. Block inserted as one line after the REDESIGN STEP 4 block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
