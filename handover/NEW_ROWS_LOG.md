@@ -8576,3 +8576,7 @@ The car page now says "the cheapest of N tracked shops" only when the market val
 ## 13 Dec 2026: Feature bulk edit (Claude)
 
 Select several cars and change them together (I have it, On the way, Want, Not wanted, Not mine), each saved through the app's own patch(). Block inserted as one line after the FIX MARKET VALUE LABEL block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
+
+## 13 Dec 2026: Feature CSV import (Claude)
+
+Import a collection from a CSV file (matches only exact catalogue numbers or barcodes, only adds, every change through patch()). Block inserted as one line after the FEATURE BULK EDIT block, exactly as given by Rodrigo's Cowork session; the byte-order-mark character in its first regular expression was kept as U+FEFF. Nothing else in index.html changed. WORKBOARD.md still does not exist.
