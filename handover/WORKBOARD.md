@@ -14,7 +14,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-(none)
+- 13 Dec 2026, 23:16 UK: Cursor agent pushing Step 6. Files: index.html, handover/WORKBOARD.md, handover/backups/user_privacy_2026-12-13_step6_before.sql. Bundle p/app-15dc45edcdb9.js unchanged since c151f2122.
 
 ## Done
 
