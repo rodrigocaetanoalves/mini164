@@ -1,0 +1,46 @@
+-- Backup taken 13 Dec 2026 before Step 6 (community and profile layout).
+-- Scope: public.user_privacy, inspected only. No rows were copied.
+-- The change adds columns and does not rewrite existing privacy choices.
+-- public.user_lists and public.car_reviews were not read or changed.
+--
+-- public.featured_badges was inspected and left unchanged:
+--   columns: user_id uuid not null, badge_id text not null, slot smallint not null
+--   primary key (user_id, badge_id)
+--   check (slot >= 1 and slot <= 6)
+--   foreign key (user_id, badge_id) references user_badges(user_id, badge_id) on delete cascade
+--   foreign key (user_id) references auth.users(id) on delete cascade
+--   RLS on, policy featured_badges_own FOR ALL TO authenticated
+--     using (user_id = (select auth.uid()))
+--     with check (user_id = (select auth.uid()))
+--   row count at inspection: 0
+--   Other collectors already see the chosen badges through public.view_badges
+--   (featured boolean, ordered by slot). No schema change was required.
+
+-- public.user_privacy columns before the change:
+--   user_id uuid not null
+--   collection_visibility text not null default 'private'
+--   wishlist_visibility text not null default 'private'
+--   activity_visibility text not null default 'private'
+--   rankings_opt_in boolean not null default true
+--   value_ranking_opt_in boolean not null default false
+--   excluded_from_rankings boolean not null default false
+--   updated_at timestamptz not null default now()
+
+-- Constraints:
+--   user_privacy_pkey PRIMARY KEY (user_id)
+--   user_privacy_user_id_fkey FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE
+--   user_privacy_collection_visibility_check CHECK (collection_visibility = ANY (ARRAY['private','friends','public']))
+--   user_privacy_wishlist_visibility_check CHECK (wishlist_visibility = ANY (ARRAY['private','friends','public']))
+--   user_privacy_activity_visibility_check CHECK (activity_visibility = ANY (ARRAY['private','friends','followers']))
+
+-- RLS on. Policies (authenticated):
+--   user_privacy_select SELECT using (user_id = (select auth.uid()) OR private.is_admin())
+--   user_privacy_insert INSERT with check (user_id = (select auth.uid()))
+--   user_privacy_update UPDATE using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()))
+
+-- Rollback for the Step 6 addition, if it has to be undone:
+--   drop function if exists public.profile_face(uuid);
+--   alter table public.user_privacy
+--     drop column if exists show_score,
+--     drop column if exists show_badge_count,
+--     drop column if exists show_honour;

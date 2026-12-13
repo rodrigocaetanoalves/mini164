@@ -4,6 +4,8 @@ Levelled against main `df34725ca37f418265423d82d3815b3377ec3f64` (13 December 20
 
 A scratch build from `builder/` matches that commit byte for byte on every file the builder writes, including the bundle hash `p/app-15dc45edcdb9.js`. The comparison covered 383 files. `node --check` passed.
 
+The same check was run again after the Step 6 block was lifted into `builder/src/blocks/15-redesign-step-6-start.html`. The scratch folder still matched the checkout byte for byte, and the bundle name was still `p/app-15dc45edcdb9.js`.
+
 The older compilers (the 16 October source archive and `MINI164_source_recovered_2026-12-08.tgz` on Drive) do not know about the rows and page blocks added after they were saved. Do not run them against this catalogue. The builder that reproduces the live site is `builder/hosted.py`.
 
 ## What the builder writes
@@ -117,8 +119,9 @@ Blocks on this level, in page order:
 12. FEATURE SHARE FRAMES
 13. FEATURE LISTS
 14. FEATURE REVIEWS
+15. REDESIGN STEP 6 START
 
-Step 5 sits before step 4 because that is the order in the live page. Keep that order.
+Step 5 sits before step 4 because that is the order in the live page. Keep that order. The Step 6 block closes with `<!-- /REDESIGN STEP 6 START -->`, which is the marker the builder reads.
 
 ## Checklist before a rebuilt bundle goes live
 

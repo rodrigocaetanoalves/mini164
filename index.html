@@ -4258,5 +4258,597 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
 <!-- FEATURE SHARE FRAMES (13 Dec 2026, Claude, approved by Rodrigo 13 Dec): "Share my top 5" and "Share my want list" in More (phones) and beside Import CSV (desktop). The collector picks the cars each time, picks a frame (Garage, Showroom, Podium, Race ticket; want list: Still hunting), and gets a 1080 x 1920 picture to share or save. Drawn on the device; nothing is uploaded or stored. Undo: delete everything between the two FEATURE SHARE FRAMES markers. --> <style id="feat-share"> #m164shr{position:fixed;inset:0;z-index:96;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6)} #m164shr.on{display:flex} #m164shr .box{width:min(560px,100%);max-height:94vh;overflow:auto;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:22px 22px 0 0;padding:16px 16px 24px} @media (min-width:768px){ #m164shr{align-items:center} #m164shr .box{border-radius:22px} } #m164shr .hd{display:flex;align-items:center;gap:10px;margin-bottom:8px} #m164shr .hd b{flex:1;font:800 18px Inter,system-ui,sans-serif} #m164shr p{margin:0 0 8px;font:500 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)} #m164shr button{appearance:none;min-height:42px;padding:0 16px;border-radius:21px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 14px Inter,system-ui,sans-serif;cursor:pointer} #m164shr .pri{background:var(--acc);border-color:var(--acc);color:var(--onacc,#fff)} #m164shr .pri:disabled{opacity:.45;cursor:default} #m164shr .slots{display:flex;gap:6px;margin:8px 0;overflow-x:auto} #m164shr .slot{flex:0 0 auto;width:64px;height:48px;border-radius:10px;border:1px dashed var(--line);background:var(--card);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font:800 14px Inter,system-ui,sans-serif;color:var(--tx2);padding:0;min-height:0} #m164shr .slot img{width:100%;height:100%;object-fit:cover;background:#fff} #m164shr .slot i{position:absolute;left:3px;top:2px;font:800 11px Inter,system-ui,sans-serif;font-style:normal;color:#fff;text-shadow:0 1px 2px #000} #m164shr input[type=search]{width:100%;box-sizing:border-box;min-height:42px;border-radius:21px;border:1px solid var(--line);background:var(--card);color:var(--tx);padding:0 14px;font:500 14px Inter,system-ui,sans-serif;margin:4px 0 8px} #m164shr .list{display:flex;flex-direction:column;gap:2px;max-height:44vh;overflow:auto} #m164shr .it{display:flex;align-items:center;gap:10px;min-height:52px;padding:4px 6px;border-radius:12px;border:0;background:none;text-align:left;width:100%} #m164shr .it img{width:62px;height:42px;object-fit:cover;border-radius:8px;background:#fff;flex:0 0 62px} #m164shr .it span{flex:1;font:600 13px/1.3 Inter,system-ui,sans-serif;color:var(--tx);overflow:hidden} #m164shr .it small{display:block;font:500 11.5px ui-monospace,Menlo,monospace;color:var(--tx2)} #m164shr .it.on{background:var(--card)} #m164shr .it b{font:800 14px Inter,system-ui,sans-serif;color:var(--acc);min-width:18px} #m164shr .frames{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0} #m164shr .frames.one{grid-template-columns:1fr 3fr} #m164shr .fr{padding:4px;border-radius:12px;min-height:0;display:flex;flex-direction:column;gap:4px;align-items:center;font:600 11.5px Inter,system-ui,sans-serif} #m164shr .fr[aria-pressed="true"]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)} #m164shr .fr canvas{width:100%;height:auto;border-radius:8px;display:block} #m164shr .prev{display:flex;justify-content:center;margin:8px 0} #m164shr .prev canvas{width:min(260px,70%);height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.35)} #m164shr .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} #m164shrd{display:inline-flex} @media (max-width:767px){ #m164shrd,#m164shrw{display:none!important} } </style> <script> (function(){ var W=1080,H=1920, st=null; function el(id){ return document.getElementById(id); } function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); } function src(d){ try{ return imgSrc(d)||""; }catch(e){ return ""; } } var cache={}; function loadImg(u){ if(!u) return Promise.resolve(null); if(cache[u]) return cache[u]; cache[u]=new Promise(function(res){ var im=new Image(); var abs=/^https?:/i.test(u)&&u.indexOf(location.origin)!==0; if(abs) im.crossOrigin="anonymous"; im.onload=function(){ res(im); }; im.onerror=function(){ res(null); }; im.src=u; }); return cache[u]; } function me(){ var nm=(el("menm")&&el("menm").textContent.trim())||""; var av=null, s=el("meav"); if(s){ var x=s.querySelector("img"); if(x&&x.src) av=x.src; else { var b=s.querySelector("[style*=url]"); var m=b&&/url\(["']?([^"')]+)/.exec(b.getAttribute("style")); if(m) av=m[1]; } } var owned=0; try{ DATA.forEach(function(d){ if(d.o===1&&!d.k) owned++; }); }catch(e){} return {name:nm||"My collection", av:av, owned:owned}; } function rr(c,x,y,w,h,r){ c.beginPath(); c.moveTo(x+r,y); c.arcTo(x+w,y,x+w,y+h,r); c.arcTo(x+w,y+h,x,y+h,r); c.arcTo(x,y+h,x,y,r); c.arcTo(x,y,x+w,y,r); c.closePath(); } function pic(c,im,x,y,w,h,r,label){ c.save(); rr(c,x,y,w,h,r); c.clip(); c.fillStyle="#FFFFFF"; c.fillRect(x,y,w,h); if(im){ var s=Math.max(w/im.width,h/im.height), iw=im.width*s, ih=im.height*s; c.drawImage(im,x+(w-iw)/2,y+(h-ih)/2,iw,ih); } else { c.fillStyle="#E6E6EA"; c.fillRect(x,y,w,h); c.fillStyle="#55555F"; c.font="700 "+Math.round(h/7)+"px Inter,system-ui,sans-serif"; c.textAlign="center"; c.textBaseline="middle"; c.fillText(label||"",x+w/2,y+h/2); c.textAlign="left"; c.textBaseline="alphabetic"; } c.restore(); } function lines(c,t,maxW,maxL){ var words=String(t||"").split(/\s+/), out=[], cur=""; words.forEach(function(w){ var tr=cur?cur+" "+w:w; if(c.measureText(tr).width<=maxW) cur=tr; else { if(cur) out.push(cur); cur=w; } }); if(cur) out.push(cur); if(out.length>maxL){ out=out.slice(0,maxL); var l=out[maxL-1]; while(l.length&&c.measureText(l+"…").width>maxW) l=l.slice(0,-1); out[maxL-1]=l+"…"; } return out; } function txt(c,t,x,y,font,col,maxW,maxL,lh){ c.font=font; c.fillStyle=col; var ls=lines(c,t,maxW,maxL||1); ls.forEach(function(l,i){ c.fillText(l,x,y+i*(lh||0)); }); return ls.length; } function word(c,x,y,size,light){ c.font="800 "+size+"px Inter,system-ui,sans-serif"; c.fillStyle=light?"#101012":"#F6F6F8"; c.fillText("mymini",x,y); var w=c.measureText("mymini").width; c.fillStyle="#FF3B30"; c.fillText("164",x+w,y); return w+c.measureText("164").width; } function avatar(c,av,x,y,s,name){ c.save(); c.beginPath(); c.arc(x+s/2,y+s/2,s/2,0,Math.PI*2); c.clip(); if(av){ var k=Math.max(s/av.width,s/av.height); c.drawImage(av,x+(s-av.width*k)/2,y+(s-av.height*k)/2,av.width*k,av.height*k); } else { c.fillStyle="#FF3B30"; c.fillRect(x,y,s,s); c.fillStyle="#fff"; c.font="800 "+Math.round(s*0.42)+"px Inter,system-ui,sans-serif"; c.textAlign="center"; c.textBaseline="middle"; c.fillText((name||"?").charAt(0).toUpperCase(),x+s/2,y+s/2+2); c.textAlign="left"; c.textBaseline="alphabetic"; } c.restore(); } function carsLine(n){ return n+(n===1?" car in the garage":" cars in the garage"); } var FR={ garage:function(c,cars,ims,u,av){ c.fillStyle="#08080A"; c.fillRect(0,0,W,H); var g=c.createRadialGradient(200,0,0,200,0,1100); g.addColorStop(0,"rgba(255,59,48,0.35)"); g.addColorStop(1,"rgba(255,59,48,0)"); c.fillStyle=g; c.fillRect(0,0,W,H); avatar(c,av,60,78,120,u.name); txt(c,u.name,204,128,"800 42px Inter,system-ui,sans-serif","#F6F6F8",800); txt(c,carsLine(u.owned),204,178,"500 33px Inter,system-ui,sans-serif","#A4A4AF",800); txt(c,"My top 5",60,330,"800 102px Inter,system-ui,sans-serif","#F6F6F8",960); var y=390, rh=250; cars.forEach(function(d,i){ c.fillStyle="rgba(255,255,255,0.06)"; rr(c,60,y,960,rh-20,42); c.fill(); txt(c,String(i+1),92,y+138,"800 54px Inter,system-ui,sans-serif","#FF3B30",60); pic(c,ims[i],160,y+18,300,rh-56,30,d.n); var n=txt(c,d.t,490,y+80,"700 40px Inter,system-ui,sans-serif","#F6F6F8",500,2,48); txt(c,d.n,490,y+80+n*48+12,"500 32px ui-monospace,Menlo,monospace","#A4A4AF",500); y+=rh; }); word(c,60,H-80,46,false); c.font="500 33px Inter,system-ui,sans-serif"; c.fillStyle="#A4A4AF"; c.textAlign="right"; c.fillText("mymini164.com",W-60,H-82); c.textAlign="left"; }, showroom:function(c,cars,ims,u,av){ c.fillStyle="#F6F6F8"; c.fillRect(0,0,W,H); txt(c,"MY TOP 5",60,120,"700 36px Inter,system-ui,sans-serif","#55555F",500); c.textAlign="left"; var ww=0; c.font="800 46px Inter,system-ui,sans-serif"; ww=c.measureText("mymini164").width; word(c,W-60-ww,122,46,true); c.save(); c.shadowColor="rgba(16,16,18,0.10)"; c.shadowBlur=60; c.shadowOffsetY=24; c.fillStyle="#FFFFFF"; rr(c,60,170,960,760,54); c.fill(); c.restore(); if(cars[0]){ pic(c,ims[0],90,200,900,520,36,cars[0].n); c.fillStyle="#FF3B30"; c.beginPath(); c.arc(150,260,42,0,Math.PI*2); c.fill(); txt(c,"1",136,276,"800 46px Inter,system-ui,sans-serif","#fff",60); var n=txt(c,cars[0].t,90,790,"800 44px Inter,system-ui,sans-serif","#101012",900,2,52); txt(c,cars[0].n,90,790+n*52,"500 32px ui-monospace,Menlo,monospace","#55555F",900); } for(var i=1;i<cars.length;i++){ var col=(i-1)%2, row=Math.floor((i-1)/2), x=60+col*495, y=980+row*380; pic(c,ims[i],x,y,465,230,30,cars[i].n); c.fillStyle="#101012"; c.beginPath(); c.arc(x+40,y+40,30,0,Math.PI*2); c.fill(); txt(c,String(i+1),x+30,y+52,"800 34px Inter,system-ui,sans-serif","#fff",40); var k=txt(c,cars[i].t,x,y+278,"700 34px Inter,system-ui,sans-serif","#101012",465,2,40); txt(c,cars[i].n,x,y+278+k*40,"500 28px ui-monospace,Menlo,monospace","#55555F",465); } avatar(c,av,60,H-150,90,u.name); txt(c,u.name,170,H-92,"700 36px Inter,system-ui,sans-serif","#101012",520); c.font="500 32px Inter,system-ui,sans-serif"; c.fillStyle="#55555F"; c.textAlign="right"; c.fillText(carsLine(u.owned),W-60,H-92); c.textAlign="left"; }, podium:function(c,cars,ims,u,av){ var g=c.createLinearGradient(0,0,0,H); g.addColorStop(0,"#151A2E"); g.addColorStop(1,"#03081A"); c.fillStyle=g; c.fillRect(0,0,W,H); avatar(c,av,60,78,108,u.name); txt(c,u.name,190,124,"800 40px Inter,system-ui,sans-serif","#ECF2FF",640); txt(c,"My top 5",190,172,"500 33px Inter,system-ui,sans-serif","#9DB4E0",640); c.font="800 42px Inter,system-ui,sans-serif"; var ww=c.measureText("mymini164").width; word(c,W-60-ww,126,42,false); var spots=[[1,330,"#C9D1DD",270],[0,390,"#FCD34D",390],[2,750,"#E3A06B",210]], base=1010; spots.forEach(function(s){ var i=s[0]; if(!cars[i]) return; var x=i===0?390:(i===1?60:720), w=300; pic(c,ims[i],x,base-s[3]-230,w,200,30,cars[i].n); c.fillStyle=s[2]; rr(c,x,base-s[3],w,s[3]+2,30); c.fill(); c.fillRect(x,base-30,w,32); txt(c,String(i+1),x+w/2-22,base-s[3]+100,"800 90px Inter,system-ui,sans-serif","#101012",80); }); if(cars[0]){ c.textAlign="center"; c.font="600 36px Inter,system-ui,sans-serif"; c.fillStyle="#9DB4E0"; lines(c,"1. "+cars[0].t,900,2).forEach(function(l,k){ c.fillText(l,W/2,base+80+k*46); }); c.textAlign="left"; } if(cars.length>3){ c.fillStyle="rgba(255,255,255,0.06)"; rr(c,60,1210,960,(cars.length-3)*210+40,42); c.fill(); for(var i=3;i<cars.length;i++){ var y=1240+(i-3)*210; txt(c,String(i+1),96,y+110,"800 50px Inter,system-ui,sans-serif","#FCD34D",60); pic(c,ims[i],170,y+10,240,160,24,cars[i].n); var n=txt(c,cars[i].t,440,y+70,"700 36px Inter,system-ui,sans-serif","#ECF2FF",540,2,44); txt(c,cars[i].n,440,y+70+n*44+6,"500 30px ui-monospace,Menlo,monospace","#9DB4E0",540); } } c.textAlign="center"; c.font="500 33px Inter,system-ui,sans-serif"; c.fillStyle="#9DB4E0"; c.fillText(carsLine(u.owned)+" · mymini164.com",W/2,H-80); c.textAlign="left"; }, ticket:function(c,cars,ims,u,av){ c.fillStyle="#F5C542"; c.fillRect(0,0,W,H); c.save(); c.strokeStyle="#101012"; c.lineWidth=54; for(var k=-H;k<W+H;k+=108){ c.beginPath(); c.moveTo(k,0); c.lineTo(k+H,H); c.stroke(); } c.restore(); c.fillStyle="#FFFDF5"; rr(c,54,54,W-108,H-108,42); c.fill(); txt(c,"ADMIT ONE · GRID",108,150,"800 33px Inter,system-ui,sans-serif","#101012",600); c.font="900 46px Inter,system-ui,sans-serif"; var ww=c.measureText("mymini164").width; c.font="900 46px Inter,system-ui,sans-serif"; c.fillStyle="#101012"; c.fillText("mymini",W-108-ww,152); c.fillStyle="#FF3B30"; c.fillText("164",W-108-ww+c.measureText("mymini").width,152); txt(c,"My top 5",108,270,"900 90px Inter,system-ui,sans-serif","#101012",860); var y=320; cars.forEach(function(d,i){ txt(c,String(i+1),108,y+140,"900 66px Inter,system-ui,sans-serif","#101012",80); pic(c,ims[i],196,y+36,250,170,24,d.n); var n=txt(c,d.t,476,y+100,"700 38px Inter,system-ui,sans-serif","#101012",470,2,46); txt(c,d.n,476,y+100+n*46+8,"600 30px ui-monospace,Menlo,monospace","#55555F",470); c.save(); c.setLineDash([18,14]); c.strokeStyle="#101012"; c.lineWidth=5; c.beginPath(); c.moveTo(108,y+240); c.lineTo(W-108,y+240); c.stroke(); c.restore(); y+=244; }); avatar(c,av,108,H-220,84,u.name); txt(c,u.name,212,H-164,"800 36px Inter,system-ui,sans-serif","#101012",460); c.font="700 32px Inter,system-ui,sans-serif"; c.fillStyle="#101012"; c.textAlign="right"; c.fillText("mymini164.com",W-108,H-164); c.textAlign="left"; }, hunt:function(c,cars,ims,u,av){ c.fillStyle="#08080A"; c.fillRect(0,0,W,H); var g=c.createRadialGradient(W,0,0,W,0,1200); g.addColorStop(0,"rgba(77,155,255,0.30)"); g.addColorStop(1,"rgba(77,155,255,0)"); c.fillStyle=g; c.fillRect(0,0,W,H); avatar(c,av,60,78,120,u.name); txt(c,u.name,204,128,"800 42px Inter,system-ui,sans-serif","#F6F6F8",800); txt(c,"Want list",204,178,"500 33px Inter,system-ui,sans-serif","#A4A4AF",800); txt(c,"Still hunting",60,330,"800 96px Inter,system-ui,sans-serif","#F6F6F8",960); var cols=3, cw=300, gap=30, top=390; cars.forEach(function(d,i){ var col=i%cols, row=Math.floor(i/cols), x=60+col*(cw+gap), y=top+row*440; pic(c,ims[i],x,y,cw,220,28,d.n); var n=txt(c,d.t,x,y+272,"700 30px Inter,system-ui,sans-serif","#F6F6F8",cw,2,36); txt(c,d.n,x,y+272+n*36+4,"500 26px ui-monospace,Menlo,monospace","#A4A4AF",cw); }); txt(c,"Seen one of these? Find me on mymini164.com",60,H-160,"600 34px Inter,system-ui,sans-serif","#A4A4AF",960); word(c,60,H-80,46,false); } }; var NAMES={garage:"Garage",showroom:"Showroom",podium:"Podium",ticket:"Race ticket",hunt:"Still hunting"}; function draw(canvas,frame,cars){ var c=canvas.getContext("2d"), u=me(); var fl=(document.fonts&&document.fonts.load)?Promise.all([document.fonts.load("800 40px Inter"),document.fonts.load("500 30px Inter")]).catch(function(){}):Promise.resolve(); return Promise.all([Promise.all(cars.map(function(d){ return loadImg(src(d)); })), loadImg(u.av), fl]).then(function(r){ c.setTransform(canvas.width/W,0,0,canvas.height/H,0,0); c.clearRect(0,0,W,H); try{ FR[frame](c,cars,r[0],u,r[1]); }catch(e){} }); } function pool(mode){ var out=[]; try{ DATA.forEach(function(d){ if(!d||d.k) return; if(mode==="want"?(d.w&&d.o!==1):d.o===1) out.push(d); }); }catch(e){} if(mode==="want") out.sort(function(a,b){ return (b.w||0)-(a.w||0)||String(a.n).localeCompare(String(b.n)); }); return out; } function render(){ var body=el("m164shrbody"); if(!body||!st) return; var max=st.mode==="want"?9:5, picked=st.picked; if(st.step===1){ var q=(st.q||"").toLowerCase(); var list=st.pool.filter(function(d){ return !q||String(d.n).toLowerCase().indexOf(q)>=0||String(d.t||"").toLowerCase().indexOf(q)>=0||String(d.m||"").toLowerCase().indexOf(q)>=0; }).slice(0,300); var slots=""; for(var i=0;i<max;i++){ var d=picked[i]; slots+='<button type="button" class="slot" data-s="'+i+'">'+(d?'<img src="'+esc(src(d))+'" alt=""><i>'+(i+1)+'</i>':(i+1))+'</button>'; } body.innerHTML='<p>'+(st.mode==="want"?'Pick up to 9 cars you are hunting. Your priority and grail cars are picked first.':'Pick your 5, in order. Tap a car again to take it out.')+'</p>' +'<div class="slots">'+slots+'</div><input type="search" placeholder="Search your '+(st.mode==="want"?'want list':'garage')+'" value="'+esc(st.q||"")+'" id="m164shrq">' +'<div class="list">'+(list.length?list.map(function(d){ var k=picked.indexOf(d); return '<button type="button" class="it'+(k>=0?' on':'')+'" data-n="'+esc(d.n)+'"><img loading="lazy" src="'+esc(src(d))+'" alt=""><span>'+esc(d.t||d.n)+'<small>'+esc(d.n)+'</small></span><b>'+(k>=0?(k+1):'')+'</b></button>'; }).join(""):'<p>'+(st.mode==="want"?'Your want list is empty. Tap the heart on a car to add it.':'No cars in your garage yet.')+'</p>')+'</div>' +'<div class="row"><button type="button" class="pri" data-g="next"'+(picked.length?'':' disabled')+'>Choose a frame</button></div>'; var qi=el("m164shrq"); if(qi){ qi.addEventListener("input",function(){ st.q=qi.value; var pos=qi.selectionStart; render(); var n=el("m164shrq"); if(n){ n.focus(); try{ n.setSelectionRange(pos,pos); }catch(e){} } }); } return; } var frames=st.mode==="want"?["hunt"]:["garage","showroom","podium","ticket"]; if(frames.indexOf(st.frame)<0) st.frame=frames[0]; body.innerHTML='<div class="frames'+(frames.length===1?' one':'')+'">'+frames.map(function(f){ return '<button type="button" class="fr" data-f="'+f+'" aria-pressed="'+(st.frame===f)+'"><canvas width="216" height="384"></canvas>'+NAMES[f]+'</button>'; }).join("")+'</div>' +'<div class="prev"><canvas id="m164shrc" width="1080" height="1920"></canvas></div>' +'<div class="row"><button type="button" class="pri" data-g="share">Share or save</button><button type="button" data-g="back">Change cars</button></div>'; [].slice.call(body.querySelectorAll(".fr")).forEach(function(b){ draw(b.querySelector("canvas"),b.getAttribute("data-f"),picked); }); draw(el("m164shrc"),st.frame,picked); } function out(){ var cv=el("m164shrc"); if(!cv) return; var name=(st.mode==="want"?"mymini164-want-list":"mymini164-top-5")+".png"; try{ cv.toBlob(function(blob){ if(!blob){ try{ toast("The picture could not be made","bad"); }catch(e){} return; } var file=null; try{ file=new File([blob],name,{type:"image/png"}); }catch(e){} if(file&&navigator.canShare&&navigator.canShare({files:[file]})){ navigator.share({files:[file],title:st.mode==="want"?"My want list":"My top 5"}).catch(function(){}); return; } var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },1500); try{ toast("Picture saved: "+name,"good"); }catch(e){} },"image/png"); }catch(e){ try{ toast("The picture could not be made","bad"); }catch(x){} } } function open(mode){ try{ if(typeof curView==="function"&&curView()==="theirs"){ toast("Sharing is for your own collection","bad"); return; } }catch(e){} var w=el("m164shr"); if(!w){ w=document.createElement("div"); w.id="m164shr"; w.setAttribute("role","dialog"); w.setAttribute("aria-modal","true"); w.innerHTML='<div class="box"><div class="hd"><b id="m164shrt"></b><button type="button" data-g="close">Close</button></div><div id="m164shrbody"></div></div>'; w.addEventListener("click",function(e){ if(e.target===w){ close(); return; } var b=e.target.closest("button"); if(!b||!st) return; var g=b.getAttribute("data-g"), n=b.getAttribute("data-n"), s=b.getAttribute("data-s"), f=b.getAttribute("data-f"), max=st.mode==="want"?9:5; if(g==="close") close(); else if(g==="next"&&st.picked.length){ st.step=2; render(); } else if(g==="back"){ st.step=1; render(); } else if(g==="share") out(); else if(f){ st.frame=f; render(); } else if(s!==null&&s!==undefined&&st.picked[+s]){ st.picked.splice(+s,1); render(); } else if(n){ var d=byNum.get(n); if(!d) return; var k=st.picked.indexOf(d); if(k>=0) st.picked.splice(k,1); else if(st.picked.length<max) st.picked.push(d); else { try{ toast("Take one out first: "+max+" is the most","bad"); }catch(x){} } render(); } }); document.body.appendChild(w); } var p=pool(mode); st={mode:mode,step:1,q:"",pool:p,picked:mode==="want"?p.slice(0,9):[],frame:mode==="want"?"hunt":"garage"}; el("m164shrt").textContent=mode==="want"?"Share my want list":"Share my top 5"; render(); w.classList.add("on"); } function close(){ var w=el("m164shr"); if(w) w.classList.remove("on"); st=null; } window.m164OpenShare=open; function closeDrawer(){ var d=document.querySelector(".drawer.on"), n=el("navbtn"); if(d&&n) n.click(); } function place(){ var more=el("m164more"); if(more&&!el("m164shrm")){ var g=more.querySelector(".grp"); if(g){ var mk=function(id,label,mode,icon){ var b=document.createElement("button"); b.type="button"; b.id=id; b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+icon+'</svg><span>'+label+'</span>'; b.addEventListener("click",function(){ closeDrawer(); open(mode); }); return b; }; var a=mk("m164shrm","Share my top 5","top",'<path d="M12 3l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>'); var b2=mk("m164shrwm","Share my want list","want",'<path d="M12 20s-7.5-4.6-7.5-9.4A4.1 4.1 0 0 1 12 8a4.1 4.1 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>'); var ref=el("m164impm")||g.querySelector('[data-m="export"]'); if(ref){ ref.insertAdjacentElement("afterend",b2); ref.insertAdjacentElement("afterend",a); } else { g.appendChild(a); g.appendChild(b2); } } } var ex=el("m164impd")||el("exportcsv"); if(ex&&el("exportcsv")&&!el("m164shrd")){ var mkd=function(id,label,mode){ var c=el("exportcsv").cloneNode(false); c.id=id; c.removeAttribute("onclick"); c.textContent=label; c.type="button"; c.addEventListener("click",function(){ closeDrawer(); open(mode); }); return c; }; var d1=mkd("m164shrd","Share top 5","top"), d2=mkd("m164shrw","Share want list","want"); ex.insertAdjacentElement("afterend",d2); ex.insertAdjacentElement("afterend",d1); } } document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&st) close(); }); setInterval(place,700); })(); </script> <!-- /FEATURE SHARE FRAMES -->
 <!-- FEATURE LISTS (13 Dec 2026, Claude, approved by Rodrigo 13 Dec): custom lists, for example "Le Mans cars" or "Christmas ideas". Make, rename and delete lists; add cars from the car page or from Select; open a list and tap a car to see it. Kept in the new public.user_lists table, private to the owner (RLS), at most 50 lists. Entry points: Lists in the Garage switches and in More, My lists on desktop. Undo: delete everything between the two FEATURE LISTS markers (the table can stay). --> <style id="feat-lists"> #m164lst{position:fixed;inset:0;z-index:97;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6)} #m164lst.on{display:flex} #m164lst .box{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:22px 22px 0 0;padding:16px 16px 24px} @media (min-width:768px){ #m164lst{align-items:center} #m164lst .box{border-radius:22px} } #m164lst .hd{display:flex;align-items:center;gap:8px;margin-bottom:8px} #m164lst .hd b{flex:1;font:800 18px Inter,system-ui,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} #m164lst p{margin:0 0 8px;font:500 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)} #m164lst button{appearance:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 13.5px Inter,system-ui,sans-serif;cursor:pointer} #m164lst .pri{background:var(--acc);border-color:var(--acc);color:var(--onacc,#fff)} #m164lst .warn{border-color:#ef4444;color:#ef4444} #m164lst .arm{background:#ef4444;color:#fff} #m164lst input{flex:1;min-width:0;min-height:40px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--tx);padding:0 14px;font:500 14px Inter,system-ui,sans-serif} #m164lst .new{display:flex;gap:8px;margin:6px 0 12px} #m164lst .ls{display:flex;flex-direction:column;gap:6px} #m164lst .li{display:flex;align-items:center;gap:10px;width:100%;min-height:58px;padding:6px 10px;border-radius:16px;text-align:left} #m164lst .li span{flex:1;font:700 14.5px/1.3 Inter,system-ui,sans-serif;overflow:hidden} #m164lst .li small{display:block;font:500 12px Inter,system-ui,sans-serif;color:var(--tx2)} #m164lst .li .th{display:flex;gap:3px} #m164lst .li .th img{width:40px;height:28px;object-fit:cover;border-radius:6px;background:#fff} #m164lst .li em{font-style:normal;font:800 16px Inter,system-ui,sans-serif;color:var(--acc);min-width:20px;text-align:center} #m164lst .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px} #m164lst .car{position:relative;display:flex;flex-direction:column;gap:4px;padding:6px;border-radius:14px;text-align:left;min-height:0} #m164lst .car img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;background:#fff} #m164lst .car span{font:600 12.5px/1.3 Inter,system-ui,sans-serif;max-height:2.6em;overflow:hidden} #m164lst .car small{font:500 11px ui-monospace,Menlo,monospace;color:var(--tx2)} #m164lst .car .x{position:absolute;top:10px;right:10px;width:30px;height:30px;min-height:0;padding:0;border-radius:15px;background:rgba(0,0,0,.6);color:#fff;border:0;font:800 14px/30px Inter,system-ui,sans-serif;text-align:center} #m164lst .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} #m164lstc{display:flex;gap:8px;margin:10px 0 0} #m164lstc button{appearance:none;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 13px Inter,system-ui,sans-serif;cursor:pointer} #m164lstd{display:inline-flex} @media (max-width:767px){ #m164lstd{display:none!important} } </style> <script> (function(){ var lists=null, loading=null, st=null, armT=0; function el(id){ return document.getElementById(id); } function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); } function src(d){ try{ return imgSrc(d)||""; }catch(e){ return ""; } } function say(m,k){ try{ toast(m,k||""); }catch(e){} } function signedIn(){ try{ var s=JSON.parse(localStorage.getItem("m164-session")||"null"); return !!(s&&s.access_token)&&typeof AUTH==="object"&&AUTH&&typeof AUTH.restJSON==="function"; }catch(e){ return false; } } function load(force){ if(!signedIn()) return Promise.resolve(lists=[]); if(lists&&!force) return Promise.resolve(lists); if(loading) return loading; loading=AUTH.restJSON("/user_lists?select=id,name,cars,updated_at&order=created_at.asc").then(function(r){ lists=r||[]; loading=null; return lists; },function(){ loading=null; lists=lists||[]; return lists; }); return loading; } function create(name,cars){ return AUTH.restJSON("/user_lists",{method:"POST",headers:{"Prefer":"return=representation"},body:JSON.stringify({name:name,cars:cars||[]})}).then(function(r){ if(r&&r[0]) lists.push(r[0]); return r&&r[0]; }); } function saveCars(l){ return AUTH.restJSON("/user_lists?id=eq."+encodeURIComponent(l.id),{method:"PATCH",headers:{"Prefer":"return=minimal"},body:JSON.stringify({cars:l.cars})}); } function rename(l,name){ return AUTH.restJSON("/user_lists?id=eq."+encodeURIComponent(l.id),{method:"PATCH",headers:{"Prefer":"return=minimal"},body:JSON.stringify({name:name})}).then(function(){ l.name=name; }); } function remove(l){ return AUTH.restJSON("/user_lists?id=eq."+encodeURIComponent(l.id),{method:"DELETE",headers:{"Prefer":"return=minimal"}}).then(function(){ lists=lists.filter(function(x){ return x!==l; }); }); } function fail(e){ var m=String(e&&e.message||""); say(/list_cap_reached/.test(m)?"50 lists is the most":"That did not save. Check the connection and try again","bad"); } function inLists(n){ return (lists||[]).filter(function(l){ return l.cars.indexOf(n)>=0; }); } function openCar(n){ var d=byNum.get(n); if(!d) return; var go=function(){ try{ var saved=current; current=[d]; openCard(0); current=saved; }catch(e){} }; close(); try{ if(typeof detailKnown==="function"&&typeof needDetail==="function"&&!detailKnown(d)){ needDetail([d]).then(go,go); return; } }catch(e){} go(); } function draw(){ var body=el("m164lstbody"), title=el("m164lstt"); if(!body||!st) return; if(!signedIn()){ title.textContent="My lists"; body.innerHTML="<p>Sign in to make lists. They are kept with your account and only you can see them.</p>"; return; } if(lists===null){ body.innerHTML="<p>Loading your lists…</p>"; return; } var newRow='<div class="new"><input id="m164lstn" maxlength="60" placeholder="New list, for example Le Mans cars"><button type="button" class="pri" data-k="create">Create</button></div>'; if(st.mode==="pick"){ var nc=st.cars.length; title.textContent=nc===1?"Add to a list":("Add "+nc+" cars to a list"); body.innerHTML=(nc===1?"<p>Tap a list to add or take out this car.</p>":"<p>Tap a list to add these "+nc+" cars to it.</p>")+newRow +'<div class="ls">'+(lists.length?lists.map(function(l,i){ var has=nc===1&&l.cars.indexOf(st.cars[0])>=0; return '<button type="button" class="li" data-i="'+i+'"><span>'+esc(l.name)+'<small>'+l.cars.length+(l.cars.length===1?" car":" cars")+'</small></span><em>'+(has?"✓":"+")+'</em></button>'; }).join(""):"<p>No lists yet. Name one above.</p>")+'</div>'; return; } if(st.mode==="list"){ var l=st.list; title.textContent=l.name; var cars=l.cars.map(function(n){ return byNum.get(n)||{n:n,t:n}; }); body.innerHTML='<div class="row" style="margin-top:0"><button type="button" data-k="home">‹ All lists</button><button type="button" data-k="rename">Rename</button><button type="button" class="warn" data-k="del">Delete list</button></div>' +(cars.length?'<div class="grid">'+cars.map(function(d){ return '<button type="button" class="car" data-n="'+esc(d.n)+'"><img loading="lazy" src="'+esc(src(d))+'" alt=""><span>'+esc(d.t||d.n)+'</span><small>'+esc(d.n)+'</small><b class="x" data-x="'+esc(d.n)+'" role="button" aria-label="Take out of this list">×</b></button>'; }).join("")+'</div>':'<p style="margin-top:10px">This list is empty. Add cars from a car page (Add to a list) or with Select in the catalogue.</p>'); return; } title.textContent="My lists"; body.innerHTML='<p>Group cars your own way. Only you can see your lists.</p>'+newRow +'<div class="ls">'+(lists.length?lists.map(function(l,i){ var th=l.cars.slice(0,3).map(function(n){ var d=byNum.get(n); return d?'<img loading="lazy" src="'+esc(src(d))+'" alt="">':''; }).join(""); return '<button type="button" class="li" data-i="'+i+'"><span>'+esc(l.name)+'<small>'+l.cars.length+(l.cars.length===1?" car":" cars")+'</small></span><span class="th" style="flex:0 0 auto">'+th+'</span><em>›</em></button>'; }).join(""):"<p>No lists yet. Name one above.</p>")+'</div>'; } function open(mode,cars){ var w=el("m164lst"); if(!w){ w=document.createElement("div"); w.id="m164lst"; w.setAttribute("role","dialog"); w.setAttribute("aria-modal","true"); w.innerHTML='<div class="box"><div class="hd"><b id="m164lstt"></b><button type="button" data-k="close">Close</button></div><div id="m164lstbody"></div></div>'; w.addEventListener("click",function(e){ if(e.target===w){ close(); return; } if(!st) return; var x=e.target.closest("[data-x]"); if(x&&st.mode==="list"){ e.stopPropagation(); var l0=st.list, n0=x.getAttribute("data-x"); l0.cars=l0.cars.filter(function(n){ return n!==n0; }); saveCars(l0).then(function(){ say("Taken out of "+l0.name); paintChip(); },fail); draw(); return; } var b=e.target.closest("button"); if(!b) return; var k=b.getAttribute("data-k"), i=b.getAttribute("data-i"), n=b.getAttribute("data-n"); if(k==="close") close(); else if(k==="home"){ st={mode:"home"}; draw(); } else if(k==="create"){ var inp=el("m164lstn"), nm=(inp&&inp.value||"").trim(); if(!nm){ if(inp) inp.focus(); return; } if(lists.some(function(l){ return l.name.toLowerCase()===nm.toLowerCase(); })){ say("You already have a list called "+nm,"bad"); return; } var with_=st.mode==="pick"?st.cars.slice():[]; create(nm,with_).then(function(l){ if(!l) return; if(st&&st.mode==="pick"){ say((with_.length===1?"Added to ":"Added "+with_.length+" cars to ")+nm,"good"); paintChip(); close(); } else { say("List made: "+nm,"good"); draw(); } },fail); } else if(k==="rename"&&st.mode==="list"){ var cur=st.list;  var body=el("m164lstbody"); body.insertAdjacentHTML("afterbegin",'<div class="new"><input id="m164lstr" maxlength="60" value="'+esc(cur.name)+'"><button type="button" class="pri" data-k="rename2">Save name</button></div>'); var r=el("m164lstr"); if(r){ r.focus(); r.select(); } } else if(k==="rename2"&&st.mode==="list"){ var r2=el("m164lstr"), nm2=(r2&&r2.value||"").trim(); if(!nm2) return; rename(st.list,nm2).then(function(){ draw(); },fail); } else if(k==="del"&&st.mode==="list"){ if(!b.classList.contains("arm")){ b.classList.add("arm"); b.textContent="Tap again to delete"; clearTimeout(armT); armT=setTimeout(function(){ b.classList.remove("arm"); b.textContent="Delete list"; },3500); return; } var gone=st.list; remove(gone).then(function(){ say("List deleted: "+gone.name); st={mode:"home"}; draw(); paintChip(); },fail); } else if(i!==null&&i!==undefined){ var l=lists[+i]; if(!l) return; if(st.mode==="pick"){ var one=st.cars.length===1, c0=st.cars[0]; if(one&&l.cars.indexOf(c0)>=0){ l.cars=l.cars.filter(function(n){ return n!==c0; }); saveCars(l).then(function(){ say("Taken out of "+l.name); paintChip(); },fail); draw(); return; } var add=st.cars.filter(function(n){ return l.cars.indexOf(n)<0; }); if(l.cars.length+add.length>2000){ say("A list holds 2,000 cars at most","bad"); return; } l.cars=l.cars.concat(add); saveCars(l).then(function(){ say(add.length?(one?"Added to "+l.name:"Added "+add.length+" cars to "+l.name):"Already in "+l.name,"good"); paintChip(); },fail); if(one) draw(); else close(); } else { st={mode:"list",list:l}; draw(); } } else if(n&&st.mode==="list"){ openCar(n); } }); w.addEventListener("keydown",function(e){ if(e.key==="Enter"&&e.target&&e.target.id==="m164lstn"){ var c=w.querySelector('[data-k="create"]'); if(c) c.click(); } if(e.key==="Enter"&&e.target&&e.target.id==="m164lstr"){ var c2=w.querySelector('[data-k="rename2"]'); if(c2) c2.click(); } }); document.body.appendChild(w); } st=mode==="pick"?{mode:"pick",cars:cars||[]}:{mode:"home"}; w.classList.add("on"); draw(); load().then(function(){ draw(); }); } function close(){ var w=el("m164lst"); if(w) w.classList.remove("on"); st=null; } window.m164OpenLists=open; function closeDrawer(){ var d=document.querySelector(".drawer.on"), n=el("navbtn"); if(d&&n) n.click(); } function curCar(){ var m=el("modal"), h=m&&m.querySelector(".mhead .mnum"); return h?h.textContent.trim():null; } function paintChip(){ var c=el("m164lstc"); if(!c) return; var n=c.getAttribute("data-n"); var ins=inLists(n); var b=c.querySelector("button"); var t=ins.length?("In "+(ins.length===1?ins[0].name:ins.length+" lists")+" ›"):"Add to a list"; if(b.textContent!==t) b.textContent=t; } function place(){ var more=el("m164more"); if(more&&!el("m164lstm")){ var g=more.querySelector(".grp"); if(g){ var b=document.createElement("button"); b.type="button"; b.id="m164lstm"; b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg><span>My lists</span>'; b.addEventListener("click",function(){ closeDrawer(); open("home"); }); var ref=el("m164shrwm")||el("m164impm"); if(ref) ref.insertAdjacentElement("afterend",b); else g.appendChild(b); } } var ex=el("exportcsv"); if(ex&&!el("m164lstd")){ var c=ex.cloneNode(false); c.id="m164lstd"; c.removeAttribute("onclick"); c.textContent="My lists"; c.type="button"; c.addEventListener("click",function(){ closeDrawer(); open("home"); }); var ref2=el("m164shrw")||el("m164impd")||ex; ref2.insertAdjacentElement("afterend",c); } var row=document.querySelector('#m164views:not([hidden]) .row'); if(row&&row.querySelector('[data-go="value"]')&&!row.querySelector("#m164lstv")){ var v=document.createElement("button"); v.type="button"; v.id="m164lstv"; v.textContent="Lists"; v.addEventListener("click",function(){ open("home"); }); row.appendChild(v); } var bar=el("m164bar"), acts=bar&&bar.querySelector(".acts"); if(acts&&!el("m164lstb")){ var a=document.createElement("button"); a.type="button"; a.id="m164lstb"; a.textContent="Add to list"; a.addEventListener("click",function(e){ e.stopPropagation(); var picked=(typeof window.m164BulkPicked==="function")?window.m164BulkPicked():[].slice.call(document.querySelectorAll(".c.m164pick")).map(function(c){ return c.getAttribute("data-n"); }); if(!picked.length){ say("Tap cars to select them first","bad"); return; } open("pick",picked); }); var nm=acts.querySelector('[data-a="unwant"]'); if(nm) nm.insertAdjacentElement("afterend",a); else acts.appendChild(a); } var m=el("mask"), head=document.querySelector("#modal .mhead"); if(m&&m.classList.contains("on")&&head&&document.querySelector("#modal .mdet")){ var n=curCar(), chip=el("m164lstc"); if(n&&(!chip||chip.getAttribute("data-n")!==n||!head.contains(chip))){ if(chip) chip.remove(); chip=document.createElement("div"); chip.id="m164lstc"; chip.setAttribute("data-n",n); chip.innerHTML='<button type="button">Add to a list</button>'; chip.querySelector("button").addEventListener("click",function(){ if(!signedIn()){ say("Sign in to make lists","bad"); return; } open("pick",[n]); }); head.appendChild(chip); load().then(paintChip); } else if(chip) paintChip(); } } document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&st) close(); }); setInterval(place,600); })(); </script> <!-- /FEATURE LISTS -->
 <!-- FEATURE REVIEWS (13 Dec 2026, Claude, approved by Rodrigo 13 Dec): a Reviews section on every car page, above Details. Signed-in collectors read reviews, give 1 to 5 stars with up to 1,000 characters, edit or delete their own, and choose whether their username shows (otherwise "A collector"). Kept in the new public.car_reviews table (one review per collector per release; an admin can hide one). Every width. Undo: delete everything between the two FEATURE REVIEWS markers (the table can stay). --> <style id="feat-reviews"> #m164rev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin:14px 0} #m164rev h3{margin:0 0 6px;display:flex;align-items:baseline;gap:10px;font:800 15px Inter,system-ui,sans-serif;color:var(--tx)} #m164rev h3 small{font:600 13px Inter,system-ui,sans-serif;color:var(--tx2)} #m164rev .stars{color:var(--gold,#FCD34D);letter-spacing:1px} #m164rev p{margin:0 0 8px;font:500 13px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)} #m164rev .rv{border-top:1px solid var(--line);padding:10px 0 4px} #m164rev .rv .who{display:flex;gap:8px;align-items:baseline;font:700 13px Inter,system-ui,sans-serif;color:var(--tx)} #m164rev .rv .who small{font:500 12px Inter,system-ui,sans-serif;color:var(--tx2)} #m164rev .rv .tx{margin-top:4px;font:500 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--tx);white-space:pre-wrap;overflow-wrap:anywhere} #m164rev button{appearance:none;min-height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--card2,var(--card));color:var(--tx);font:700 13px Inter,system-ui,sans-serif;cursor:pointer} #m164rev .pri{background:var(--acc);border-color:var(--acc);color:var(--onacc,#fff)} #m164rev .warn{border-color:#ef4444;color:#ef4444} #m164rev .arm{background:#ef4444;color:#fff} #m164rev .pick{display:flex;gap:2px;margin:4px 0 8px} #m164rev .pick button{min-height:44px;width:44px;padding:0;border:0;background:none;font:400 28px/44px Inter,system-ui,sans-serif;color:var(--line)} #m164rev .pick button.on{color:var(--gold,#FCD34D)} #m164rev textarea{width:100%;box-sizing:border-box;min-height:90px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--tx);padding:10px 12px;font:500 14px/1.5 Inter,system-ui,sans-serif;resize:vertical} #m164rev label{display:flex;gap:8px;align-items:center;margin:8px 0;font:600 13px Inter,system-ui,sans-serif;color:var(--tx)} #m164rev label input{width:20px;height:20px} #m164rev .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px} #m164rev .cnt{margin-left:auto;font:500 12px Inter,system-ui,sans-serif;color:var(--tx2);align-self:center} </style> <script> (function(){ var cache={}, me=null, myName=null, editing=false, showAll=false, armT=0, curN=null, busy=false; function el(id){ return document.getElementById(id); } function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); } function say(m,k){ try{ toast(m,k||""); }catch(e){} } function sess(){ try{ var s=JSON.parse(localStorage.getItem("m164-session")||"null"); return (s&&s.access_token&&s.user&&s.user.id)?s:null; }catch(e){ return null; } } function ok(){ return !!sess()&&typeof AUTH==="object"&&AUTH&&typeof AUTH.restJSON==="function"; } function stars(n){ var f=Math.max(0,Math.min(5,Math.round(n))); return "★★★★★".slice(0,f)+'<span style="opacity:.28">'+"★★★★★".slice(0,5-f)+"</span>"; } function when(t){ try{ return new Date(t).toLocaleDateString("en-GB",{month:"short",year:"numeric"}); }catch(e){ return ""; } } function load(n,force){ if(!ok()) return Promise.resolve(null); if(cache[n]&&!force) return Promise.resolve(cache[n]); return AUTH.restJSON("/car_reviews?select=id,user_id,rating,body,author,hidden,created_at,updated_at&car_number=eq."+encodeURIComponent(n)+"&order=created_at.desc&limit=200").then(function(r){ cache[n]=r||[]; return cache[n]; },function(){ return cache[n]||[]; }); } function name(){ if(myName!==null) return Promise.resolve(myName); var s=sess(); if(!s) return Promise.resolve(""); return AUTH.restJSON("/profiles?select=username,display_name&id=eq."+encodeURIComponent(s.user.id)).then(function(r){ var p=r&&r[0]; myName=(p&&(p.username||p.display_name))||""; return myName; },function(){ return ""; }); } function paint(){ var box=el("m164rev"); if(!box) return; var n=curN; if(!ok()){ box.innerHTML='<h3>Reviews</h3><p>Sign in to read reviews and write your own.</p>'; return; } var list=cache[n]; if(!list){ box.innerHTML='<h3>Reviews</h3><p>Loading reviews…</p>'; return; } var uid=sess().user.id, mine=list.filter(function(r){ return r.user_id===uid; })[0], others=list.filter(function(r){ return r.user_id!==uid; }); var all=list.filter(function(r){ return !r.hidden; }), avg=all.length?all.reduce(function(a,r){ return a+r.rating; },0)/all.length:0; var h='<h3>Reviews '+(all.length?'<span class="stars" aria-label="'+avg.toFixed(1)+' out of 5">'+stars(avg)+'</span><small>'+avg.toFixed(1)+' from '+all.length+(all.length===1?' review':' reviews')+'</small>':'<small>none yet</small>')+'</h3>'; if(editing){ var r0=mine||{rating:0,body:"",author:null}; h+='<div class="pick" role="radiogroup" aria-label="Your stars">'+[1,2,3,4,5].map(function(i){ return '<button type="button" data-star="'+i+'" class="'+(i<=(box.dataset.star||r0.rating)?'on':'')+'" aria-label="'+i+(i===1?' star':' stars')+'">★</button>'; }).join("")+'</div>' +'<textarea id="m164revt" maxlength="1000" placeholder="What is it like in the hand? Detail, paint, wheels, box, value for money.">'+esc(box.dataset.draft!==undefined?box.dataset.draft:r0.body)+'</textarea>' +'<label><input type="checkbox" id="m164revn"'+(r0.author?' checked':'')+'> Show my username (otherwise it shows as "A collector")</label>' +'<div class="row"><button type="button" class="pri" data-k="save">'+(mine?'Save changes':'Post review')+'</button><button type="button" data-k="cancel">Cancel</button><span class="cnt" id="m164revc"></span></div>'; } else if(mine){ h+='<div class="rv"><div class="who"><span class="stars">'+stars(mine.rating)+'</span>'+esc(mine.author||"A collector")+' <small>your review'+(mine.hidden?', hidden by a moderator':'')+'</small></div>'+(mine.body?'<div class="tx">'+esc(mine.body)+'</div>':'')+'<div class="row"><button type="button" data-k="edit">Edit</button><button type="button" class="warn" data-k="del">Delete</button></div></div>'; } else { h+='<div class="row" style="margin:2px 0 6px"><button type="button" class="pri" data-k="edit">Write a review</button></div>'; } var shown=showAll?others:others.slice(0,4); h+=shown.map(function(r){ return '<div class="rv"><div class="who"><span class="stars">'+stars(r.rating)+'</span>'+esc(r.author||"A collector")+' <small>'+esc(when(r.created_at))+'</small></div>'+(r.body?'<div class="tx">'+esc(r.body)+'</div>':'')+'</div>'; }).join(""); if(!showAll&&others.length>4) h+='<div class="row"><button type="button" data-k="all">Show all '+others.length+' reviews</button></div>'; box.innerHTML=h; var t=el("m164revt"), c=el("m164revc"); if(t&&c){ var up=function(){ c.textContent=t.value.length+" / 1000"; box.dataset.draft=t.value; }; t.addEventListener("input",up); up(); } } function onClick(e){ var box=el("m164rev"); var b=e.target.closest("button"); if(!b||!box.contains(b)) return; var k=b.getAttribute("data-k"), s=b.getAttribute("data-star"), n=curN, uid=sess()&&sess().user.id; if(s){ box.dataset.star=s; paint(); return; } if(k==="edit"){ editing=true; delete box.dataset.star; delete box.dataset.draft; paint(); var t=el("m164revt"); if(t) t.focus(); return; } if(k==="cancel"){ editing=false; delete box.dataset.star; delete box.dataset.draft; paint(); return; } if(k==="all"){ showAll=true; paint(); return; } var mine=(cache[n]||[]).filter(function(r){ return r.user_id===uid; })[0]; if(k==="save"){ if(busy) return; var rating=+(box.dataset.star||(mine&&mine.rating)||0); if(!rating){ say("Pick 1 to 5 stars first","bad"); return; } var body=(el("m164revt").value||"").trim().slice(0,1000), show=el("m164revn").checked; busy=true; name().then(function(nm){ return AUTH.restJSON("/car_reviews?on_conflict=user_id,car_number",{method:"POST",headers:{"Prefer":"resolution=merge-duplicates,return=representation"},body:JSON.stringify({user_id:uid,car_number:n,rating:rating,body:body,author:show&&nm?nm.slice(0,40):null})}); }).then(function(){ editing=false; delete box.dataset.star; delete box.dataset.draft; return load(n,true); }).then(function(){ busy=false; say(mine?"Review updated":"Review posted","good"); paint(); },function(){ busy=false; say("That did not save. Check the connection and try again","bad"); }); return; } if(k==="del"&&mine){ if(!b.classList.contains("arm")){ b.classList.add("arm"); b.textContent="Tap again to delete"; clearTimeout(armT); armT=setTimeout(function(){ b.classList.remove("arm"); b.textContent="Delete"; },3500); return; } AUTH.restJSON("/car_reviews?id=eq."+encodeURIComponent(mine.id),{method:"DELETE",headers:{"Prefer":"return=minimal"}}).then(function(){ return load(n,true); }).then(function(){ say("Review deleted"); paint(); },function(){ say("That did not delete. Try again","bad"); }); } } function place(){ var m=el("mask"); if(!m||!m.classList.contains("on")) return; var det=document.querySelector("#modal .mdet"), num=document.querySelector("#modal .mhead .mnum"); if(!det||!num) return; var n=num.textContent.trim(), box=el("m164rev"); if(!box||box.nextElementSibling!==det||box.getAttribute("data-n")!==n){ if(box) box.remove(); box=document.createElement("section"); box.id="m164rev"; box.setAttribute("aria-label","Reviews"); box.setAttribute("data-n",n); box.addEventListener("click",onClick); det.insertAdjacentElement("beforebegin",box); if(curN!==n){ editing=false; showAll=false; curN=n; } paint(); load(n).then(function(){ if(curN===n) paint(); }); } } setInterval(place,500); })(); </script> <!-- /FEATURE REVIEWS -->
+<!-- REDESIGN STEP 6 START (13 Dec 2026): community tabs and a social profile on phones. Activity, People, Rankings and Events sit at the top of Community. The profile shows a ringed picture, Cars, Followers and Following, the name, the honour banner, collector score and the badge count on their own lines, five featured badges, then Showcase, Garage and Badges over two columns. Pictures from profiles.avatar_url replace initials at every width. Find collectors, Privacy and every other control stay. Undo: delete everything between the two REDESIGN STEP 6 markers. -->
+<style id="redesign-step6">
+#m164face{display:none}
+#m164evtab{display:none}
+#m164pick{position:fixed;inset:0;z-index:96;display:none;align-items:flex-end;justify-content:center;background:color-mix(in srgb, var(--tx) 42%, transparent)}
+#m164pick.on{display:flex}
+#m164pick .box{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:22px 22px 0 0;padding:16px 16px calc(24px + env(safe-area-inset-bottom,0px))}
+#m164pick .hd{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+#m164pick .hd span{flex:1;font:600 18px Inter,system-ui,sans-serif}
+#m164pick p{margin:0 0 10px;font:500 13.5px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)}
+#m164pick .picks{display:flex;flex-wrap:wrap;gap:8px}
+#m164pick button{appearance:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 13.5px Inter,system-ui,sans-serif;cursor:pointer}
+#m164pick button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--onacc,#fff)}
+#m164pick .row{display:flex;gap:8px;margin-top:14px}
+@media (min-width:768px){
+  #m164pick{align-items:center}
+  #m164pick .box{border-radius:22px}
+}
+@media (max-width:767px){
+  #club > .soc-wrap > #clubsub{
+    position:sticky;top:calc(56px + var(--sat,0px));z-index:40;
+    display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:8px 0 10px;
+    background:var(--bg);border-bottom:1px solid var(--line)
+  }
+  #clubsub button[data-k="feed"]{order:1}
+  #clubsub button[data-k="friends"]{order:2}
+  #clubsub button[data-k="rank"]{order:3}
+  #m164evtab{order:4;display:inline-flex}
+  #clubsub button[data-k="people"]{order:5}
+  #clubsub button[data-k="privacy"]{order:6}
+  #clubsub button[data-k="feed"],#clubsub button[data-k="friends"],#clubsub button[data-k="rank"],#m164evtab{
+    flex:1 1 calc(25% - 8px);justify-content:center;min-height:40px;border-radius:12px
+  }
+  #clubsub button[data-k="people"],#clubsub button[data-k="privacy"]{flex:1 1 calc(50% - 6px);justify-content:center}
+  #clubsub button.on{background:var(--acc);border-color:var(--acc);color:var(--onacc,#fff)}
+  #m164face{display:block;margin:2px 0 12px}
+  #cp-head:has(#m164face) .cp-id,
+  #cp-head:has(#m164face) .cp-figs,
+  #cp-head:has(#m164face) .cp-people{display:none}
+  #cp-tabs{display:flex}
+  #cp-tabs [data-cptab="showcase"]{order:1}
+  #cp-tabs [data-cptab="collection"]{order:2}
+  #cp-tabs [data-cptab="badges"]{order:3}
+  #cp-tabs [data-cptab="overview"]{order:4}
+  #cp-tabs [data-cptab="compare"]{order:5}
+  #cp-tabs [data-cptab="activity"]{order:6}
+  #cp-tabs [data-cptab="wants"]{order:7}
+  #who .cp-grid,#who .cp-grid-big{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  html.m164-theirs #grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .m164face .top{display:flex;align-items:center;gap:14px}
+  .m164face .ring{flex:0 0 auto;width:86px;height:86px;border-radius:50%;padding:3px;background:var(--acc)}
+  .m164face .ph{width:100%;height:100%;border-radius:50%;overflow:hidden;border:2px solid var(--bg);background:var(--card2);display:flex;align-items:center;justify-content:center;color:var(--tx);font:600 22px Inter,system-ui,sans-serif}
+  .m164face .ph img{width:100%;height:100%;object-fit:cover;display:block}
+  .m164face .counts{flex:1;display:flex;justify-content:space-around;gap:4px}
+  .m164face .counts button{appearance:none;border:0;background:none;color:var(--tx);min-height:44px;min-width:64px;padding:4px 2px;cursor:pointer;font:inherit}
+  .m164face .counts b{display:block;font:600 18px/1.1 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+  .m164face .counts i{display:block;margin-top:3px;font-style:normal;font:500 12px/1.2 Inter,system-ui,sans-serif;color:var(--tx2)}
+  .m164face .nm{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0 0;color:var(--tx);font:600 18px/1.25 Inter,system-ui,sans-serif}
+  .m164face .banner{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:2px 10px 2px 4px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 13px/1 Inter,system-ui,sans-serif}
+  .m164face .banner svg{display:block}
+  .m164face .line{display:flex;align-items:center;gap:8px;margin-top:8px;min-height:32px;color:var(--tx);font:500 14px/1.3 Inter,system-ui,sans-serif}
+  .m164face .line span{flex:1}
+  .m164face .sw{appearance:none;flex:0 0 auto;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx2);font:600 12px Inter,system-ui,sans-serif;cursor:pointer}
+  .m164face .sw[aria-pressed="true"]{border-color:var(--acc);color:var(--tx)}
+  .m164face .meta{margin:8px 0 0;color:var(--tx2);font:500 12.5px/1.45 Inter,system-ui,sans-serif}
+  .m164face .feats{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none}
+  .m164face .feats::-webkit-scrollbar{display:none}
+  .m164face .feat{flex:0 0 auto;width:72px;padding:0;border:0;background:none;color:var(--tx2);font:600 11px/1.25 Inter,system-ui,sans-serif;text-align:center;cursor:pointer}
+  .m164face .feat i{display:block;font-style:normal;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .m164face .empty{width:56px;height:56px;margin:0 auto;border-radius:50%;border:1px dashed var(--line);background:var(--card)}
+  .m164face .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .m164face .tools button{appearance:none;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+}
+</style>
+<script>
+(function(){
+  function phone(){ return window.matchMedia("(max-width:767px)").matches; }
+  function el(id){ return document.getElementById(id); }
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  function signed(){ return typeof AUTH === "object" && AUTH && AUTH.me && AUTH.me.id && typeof AUTH.restJSON === "function"; }
+  function one(r){ return Array.isArray(r) ? (r[0] || null) : r; }
+  function many(r){ return Array.isArray(r) ? r : (r == null ? [] : [r]); }
+  function rpc(name, args){
+    return AUTH.restJSON("/rpc/" + name, { method:"POST", body: JSON.stringify(args || {}) });
+  }
+  function say(m, k){ try{ if(typeof toast === "function") toast(m, k || ""); }catch(e){} }
+  function num(v){ var n = Number(v); return isNaN(n) ? "" : n.toLocaleString(); }
+
+  var ownPic = "", ownTried = false;
+  function loadOwnPic(){
+    if(ownTried || !signed()) return;
+    ownTried = true;
+    AUTH.restJSON("/profiles?select=avatar_url&id=eq." + encodeURIComponent(AUTH.me.id)).then(function(r){
+      var row = one(r);
+      ownPic = (row && row.avatar_url) || "";
+      paintOwn();
+    }, function(){ ownTried = false; });
+  }
+  function putPic(host){
+    if(!host || !ownPic || host.querySelector("img")) return;
+    var txt = host.querySelector(".av-txt");
+    if(!txt && host.classList && host.classList.contains("av-txt")) txt = host;
+    if(!txt) return;
+    var img = new Image();
+    img.onload = function(){
+      if(!txt.isConnected || host.querySelector("img")) return;
+      var show = document.createElement("img");
+      show.className = "av";
+      show.alt = "";
+      show.src = ownPic;
+      txt.replaceWith(show);
+    };
+    img.src = ownPic;
+  }
+  function paintOwn(){
+    if(!ownPic) return;
+    ["meav","drav","pf-av"].forEach(function(id){ putPic(el(id)); });
+    var pf = el("profile");
+    if(pf) putPic(pf.querySelector(".pfav"));
+  }
+  function paintCardPic(url){
+    if(!url) return;
+    var im = new Image();
+    im.onload = function(){
+      var nodes = document.querySelectorAll("#who .cp-av-t");
+      for(var i = 0; i < nodes.length; i++){
+        var node = nodes[i];
+        node.classList.remove("cp-av-t");
+        node.textContent = "";
+        node.style.backgroundImage = "url(\"" + String(url).replace(/"/g, "%22") + "\")";
+        node.style.backgroundSize = "cover";
+        node.style.backgroundPosition = "center";
+      }
+    };
+    im.src = url;
+  }
+
+  var cache = {}, pending = {}, failed = {}, nudged = "";
+  function loadFace(id, mine){
+    if(cache[id] && (Date.now() - cache[id].at) < 20000) return Promise.resolve(cache[id]);
+    if(pending[id]) return pending[id];
+    if(failed[id] && (Date.now() - failed[id]) < 8000) return Promise.resolve(null);
+    var jobs = [
+      rpc("profile_face", { owner: id }).then(one, function(){ return null; }),
+      rpc("view_badges", { owner: id, limit_n: 300 }).then(many, function(){ return []; }),
+      rpc("collector_card", { owner: id }).then(one, function(){ return null; })
+    ];
+    if(mine) jobs.push(rpc("my_rank", { metric: "score", brand_filter: null }).then(one, function(){ return null; }));
+    pending[id] = Promise.all(jobs).then(function(rs){
+      var face = rs[0] || { show_score: true, show_badge_count: true, show_honour: true, collector_score: null, rankings_on: false };
+      if(mine && rs[3] && rs[3].value != null && face.collector_score == null) face.collector_score = Math.round(Number(rs[3].value));
+      if(mine && rs[3] && rs[3].participating) face.rankings_on = true;
+      var pack = { face: face, badges: rs[1] || [], card: rs[2], at: Date.now() };
+      cache[id] = pack;
+      delete pending[id];
+      return pack;
+    }, function(){
+      delete pending[id];
+      failed[id] = Date.now();
+      return null;
+    });
+    return pending[id];
+  }
+
+  function textOf(node){ return node ? node.textContent.replace(/\s+/g, " ").trim() : ""; }
+  function fig(label){
+    var figs = document.querySelectorAll("#cp-head .cp-fig");
+    for(var i = 0; i < figs.length; i++){
+      var lab = figs[i].querySelector("i");
+      if(lab && textOf(lab) === label) return textOf(figs[i].querySelector("b"));
+    }
+    return "";
+  }
+  function nameOf(){
+    var h = document.querySelector("#cp-head .cp-idtx h2");
+    if(!h) return "";
+    var t = "";
+    for(var i = 0; i < h.childNodes.length; i++){
+      if(h.childNodes[i].nodeType === 3) t += h.childNodes[i].textContent;
+    }
+    return t.replace(/\s+/g, " ").trim();
+  }
+  function lettersOf(name){
+    var p = String(name || "").trim().split(/[\s._-]+/).filter(Boolean);
+    if(!p.length) return "?";
+    if(p.length === 1) return p[0].slice(0, 2).toUpperCase();
+    return (p[0][0] + p[p.length - 1][0]).toUpperCase();
+  }
+  function medal(id, tier, size){
+    var def = null;
+    try{ if(typeof badgeSynthDef === "function") def = badgeSynthDef(id, tier || "signature", ""); }catch(e){}
+    if(!def) def = { id: id, name: id, cat: "honours", tier: tier || "signature", glyph: "anvil", target: 1, manual: true };
+    if(/^honours-/.test(id)) def = Object.assign({}, def, { cat: "honours" });
+    var st = { def: def, earned: true, value: def.target || 1, target: def.target || 1, pct: 1 };
+    try{ if(typeof badgeArt === "function") return badgeArt(def, st, size || 28); }catch(e){}
+    return "";
+  }
+  function badgeName(b){
+    var id = b.badge_id, tier = b.tier;
+    try{
+      var def = (typeof badgeSynthDef === "function") ? badgeSynthDef(id, tier, "") : null;
+      if(def && typeof badgeEventInfo === "function"){
+        var info = badgeEventInfo(id, def.name, tier);
+        if(info && info.title) return info.title;
+      }
+      if(def && def.name) return def.name;
+    }catch(e){}
+    return id;
+  }
+  function honourOf(rows){
+    var list = (rows || []).filter(function(b){ return /^honours-/.test(b.badge_id); });
+    var order = ["honours-founder","honours-early","honours-tester","honours-curator"];
+    for(var i = 0; i < order.length; i++){
+      var hit = list.filter(function(b){ return b.badge_id === order[i]; })[0];
+      if(hit) return hit;
+    }
+    return list[0] || null;
+  }
+  function featuredOf(rows){
+    return (rows || []).filter(function(b){ return b.featured; }).slice(0, 5);
+  }
+
+  function paintFace(){
+    var head = el("cp-head");
+    if(!head || !head.querySelector(".cp-id")) return;
+    var id = window.CP_OWNER || "";
+    var mine = !!head.querySelector(".cp-mine");
+    if(!id || !signed()) return;
+    loadFace(id, mine).then(function(pack){
+      if(!pack) return;
+      if(pack.card && pack.card.avatar_url) paintCardPic(pack.card.avatar_url);
+      if(!phone()){
+        var old = el("m164face");
+        if(old) old.remove();
+        return;
+      }
+      if(el("cp-head") !== head) return;
+      var face = pack.face || {};
+      var honour = honourOf(pack.badges);
+      var feats = featuredOf(pack.badges);
+      var showScore = mine || face.show_score !== false;
+      var showBadges = mine || face.show_badge_count !== false;
+      var showHonour = !!honour && (mine || face.show_honour !== false);
+      var cars = fig("releases") || num(pack.card && pack.card.unique_releases) || "0";
+      var followers = textOf(document.querySelector("#cp-head [data-cppeople='followers'] b")) || num(pack.card && pack.card.followers) || "0";
+      var following = textOf(document.querySelector("#cp-head [data-cppeople='following'] b")) || num(pack.card && pack.card.following) || "0";
+      var pieces = fig("pieces");
+      var cats = fig("catalogues");
+      var nm = nameOf() || (pack.card && (pack.card.display_name || pack.card.username)) || "Collector";
+      var url = (pack.card && pack.card.avatar_url) || (mine ? ownPic : "");
+      var score = face.collector_score == null ? "" : num(face.collector_score);
+      var badgeN = fig("badges") || num(pack.card && pack.card.badges) || "0";
+      var sig = [id, nm, cars, followers, following, url ? "1" : "0", showScore, showBadges, showHonour, score, badgeN, face.show_score, face.show_badge_count, face.show_honour, feats.map(function(b){ return b.badge_id; }).join(","), honour && honour.badge_id, mine ? "m" : "o"].join("|");
+      var box = el("m164face");
+      if(box && box.getAttribute("data-sig") === sig && box.parentNode === head) return;
+      var letters = lettersOf(nm);
+      var pic = url
+        ? "<img src=\"" + esc(url) + "\" alt=\"\">"
+        : esc(letters);
+      var creator = head.querySelector(".cp-chip-c") ? "<span class=\"cp-chip cp-chip-c\">Creator</span>" : "";
+      var banner = "";
+      if(showHonour){
+        banner = "<span class=\"banner\">" + medal(honour.badge_id, honour.tier, 26) + "<span>" + esc(badgeName(honour)) + "</span></span>";
+        if(mine) banner += sw("show_honour", face.show_honour !== false, "Show the honour banner to other collectors");
+      }
+      var lines = "";
+      if(showScore){
+        var scoreTxt = score !== "" ? ("Collector score " + score) : "Collector score";
+        if(mine && face.rankings_on === false) scoreTxt += ", not on the boards";
+        if(mine && face.show_score === false) scoreTxt += ", hidden from other collectors";
+        lines += "<div class=\"line\"><span>" + esc(scoreTxt) + "</span>" + (mine ? sw("show_score", face.show_score !== false, "Show collector score to other collectors") : "") + "</div>";
+      }
+      if(showBadges){
+        var bn = badgeN === "1" ? "1 badge" : (badgeN + " badges");
+        if(mine && face.show_badge_count === false) bn += ", hidden from other collectors";
+        lines += "<div class=\"line\"><span>" + esc(bn) + "</span>" + (mine ? sw("show_badge_count", face.show_badge_count !== false, "Show the badge count to other collectors") : "") + "</div>";
+      }
+      var featHtml = "<div class=\"feats\">";
+      if(feats.length){
+        featHtml += feats.map(function(b){
+          return "<button type=\"button\" class=\"feat\" data-m164feat=\"1\">" + medal(b.badge_id, b.tier, 56) + "<i>" + esc(badgeName(b)) + "</i></button>";
+        }).join("");
+      }
+      if(mine && feats.length < 5){
+        featHtml += "<button type=\"button\" class=\"feat\" data-m164choose=\"1\"><span class=\"empty\"></span><i>Choose</i></button>";
+      }
+      featHtml += "</div>";
+      var tools = "";
+      if(mine){
+        tools = "<div class=\"tools\"><button type=\"button\" data-m164choose=\"1\">Choose five badges</button><button type=\"button\" data-m164shelf=\"1\">Shelf summary</button></div>";
+      }
+      var meta = [pieces ? pieces + " pieces" : "", cats ? cats + " catalogues" : ""].filter(Boolean).join(" · ");
+      var rel = textOf(head.querySelector(".cp-rel"));
+      var meta2 = textOf(head.querySelector(".cp-meta"));
+      var html = "<div class=\"top\"><div class=\"ring\"><div class=\"ph\" data-letters=\"" + esc(letters) + "\">" + pic + "</div></div><div class=\"counts\">"
+        + countBtn("cars", cars, "Cars")
+        + countBtn("followers", followers, "Followers")
+        + countBtn("following", following, "Following")
+        + "</div></div>"
+        + "<div class=\"nm\"><span>" + esc(nm) + "</span>" + creator + banner + "</div>"
+        + lines
+        + (feats.length || mine ? featHtml : "")
+        + tools
+        + (meta2 ? "<p class=\"meta\">" + esc(meta2) + "</p>" : "")
+        + (rel ? "<p class=\"meta\">" + esc(rel) + "</p>" : "")
+        + (meta ? "<p class=\"meta\">" + esc(meta) + "</p>" : "");
+      if(!box){
+        box = document.createElement("div");
+        box.id = "m164face";
+        box.className = "m164face";
+      }
+      box.setAttribute("data-sig", sig);
+      box.innerHTML = html;
+      var top = head.querySelector(".cp-top");
+      if(top && top.nextElementSibling !== box) top.insertAdjacentElement("afterend", box);
+      else if(!top && box.parentNode !== head) head.insertBefore(box, head.firstChild);
+      var col = document.querySelector("#cp-tabs [data-cptab='collection']");
+      if(col && col.textContent !== "Garage") col.textContent = "Garage";
+      if(mine && nudged !== id){
+        var on = document.querySelector("#cp-tabs .on");
+        if(on && on.getAttribute("data-cptab") === "overview"){
+          var sh = document.querySelector("#cp-tabs [data-cptab='showcase']");
+          if(sh){ nudged = id; sh.click(); }
+        } else if(on) nudged = id;
+      }
+    });
+  }
+  function sw(key, on, label){
+    return "<button type=\"button\" class=\"sw\" data-m164flag=\"" + key + "\" aria-pressed=\"" + (on ? "true" : "false") + "\" aria-label=\"" + esc(label) + "\">" + (on ? "On" : "Off") + "</button>";
+  }
+  function countBtn(k, n, label){
+    return "<button type=\"button\" data-m164count=\"" + k + "\"><b>" + esc(n) + "</b><i>" + label + "</i></button>";
+  }
+
+  function saveFlag(key, on){
+    var id = AUTH.me.id;
+    var body = {};
+    body[key] = on;
+    var patch = function(){
+      return AUTH.restJSON("/user_privacy?user_id=eq." + encodeURIComponent(id), {
+        method: "PATCH",
+        headers: { "Prefer": "return=minimal" },
+        body: JSON.stringify(body)
+      });
+    };
+    return rpc("ensure_privacy_row", {}).catch(function(){}).then(patch);
+  }
+
+  var picks = [];
+  function openPicker(){
+    var id = window.CP_OWNER;
+    var pack = cache[id];
+    if(!pack) return;
+    var fams = (typeof badgeFamRows === "function") ? badgeFamRows(pack.badges) : pack.badges.map(function(r){ return { row: r, key: r.badge_id }; });
+    if(!fams.length){ say("No badges yet. They arrive on their own.", "bad"); return; }
+    var chosen = {};
+    featuredOf(pack.badges).forEach(function(b){ chosen[b.badge_id] = true; });
+    picks = Object.keys(chosen);
+    var mask = el("m164pick");
+    if(!mask){
+      mask = document.createElement("div");
+      mask.id = "m164pick";
+      mask.setAttribute("role", "dialog");
+      mask.setAttribute("aria-modal", "true");
+      mask.setAttribute("aria-label", "Five featured badges");
+      document.body.appendChild(mask);
+      mask.addEventListener("click", function(e){
+        if(e.target === mask){ mask.classList.remove("on"); return; }
+        var b = e.target.closest("button");
+        if(!b) return;
+        var k = b.getAttribute("data-m164k");
+        if(k === "close") mask.classList.remove("on");
+        else if(k === "save") savePicks();
+        else if(b.getAttribute("data-m164b")){
+          var idb = b.getAttribute("data-m164b");
+          var i = picks.indexOf(idb);
+          if(i >= 0) picks.splice(i, 1);
+          else if(picks.length >= 5){ say("Five is the most. Take one off first.", "bad"); return; }
+          else picks.push(idb);
+          paintPicks();
+        }
+      });
+    }
+    mask._fams = fams;
+    mask.classList.add("on");
+    paintPicks();
+  }
+  function paintPicks(){
+    var mask = el("m164pick");
+    if(!mask) return;
+    var fams = mask._fams || [];
+    mask.innerHTML = "<div class=\"box\"><div class=\"hd\"><span>Five featured badges</span><button type=\"button\" data-m164k=\"close\">Close</button></div>"
+      + "<p>Pick up to five from the badges you have earned. Other collectors see these on your page.</p>"
+      + "<div class=\"picks\">" + fams.map(function(f){
+          var b = f.row;
+          var on = picks.indexOf(b.badge_id) >= 0;
+          return "<button type=\"button\" data-m164b=\"" + esc(b.badge_id) + "\" aria-pressed=\"" + on + "\">" + esc(badgeName(b)) + "</button>";
+        }).join("") + "</div>"
+      + "<div class=\"row\"><button type=\"button\" data-m164k=\"save\">Save</button><button type=\"button\" data-m164k=\"close\">Cancel</button></div></div>";
+  }
+  function savePicks(){
+    var id = AUTH.me.id;
+    var body = picks.slice(0, 5).map(function(b, i){ return { user_id: id, badge_id: b, slot: i + 1 }; });
+    var rest = (typeof AUTH.rest === "function") ? AUTH.rest : AUTH.restJSON;
+    rest("/featured_badges?user_id=eq." + encodeURIComponent(id), { method: "DELETE", headers: { "Prefer": "return=minimal" } }).then(function(){
+      if(!body.length) return null;
+      return rest("/featured_badges", { method: "POST", headers: { "Prefer": "return=minimal" }, body: JSON.stringify(body) });
+    }).then(function(){
+      delete cache[window.CP_OWNER];
+      var mask = el("m164pick");
+      if(mask) mask.classList.remove("on");
+      say("Saved.", "good");
+      paintFace();
+    }, function(){ say("That did not save. Check the connection and try again.", "bad"); });
+  }
+
+  var evWhen = "upcoming", evOn = false;
+  function armEvents(){
+    var sub = el("clubsub");
+    if(!phone() || !sub){
+      var gone = el("m164evtab");
+      if(gone) gone.remove();
+      if(!phone() && el("m164ev")){
+        var back = document.querySelector("#clubsub button[data-k].on") || document.querySelector("#clubsub button[data-k]");
+        if(back) back.click();
+      }
+      return;
+    }
+    if(el("m164evtab")) return;
+    var b = document.createElement("button");
+    b.type = "button";
+    b.id = "m164evtab";
+    b.textContent = "Events";
+    b.addEventListener("click", function(e){
+      e.preventDefault();
+      e.stopPropagation();
+      showEvents();
+    });
+    sub.appendChild(b);
+  }
+  function showEvents(){
+    evOn = true;
+    var sub = el("clubsub");
+    if(sub){
+      var kids = sub.querySelectorAll("button");
+      for(var i = 0; i < kids.length; i++) kids[i].classList.toggle("on", kids[i].id === "m164evtab");
+    }
+    var body = el("clubbody");
+    if(!body) return;
+    body.innerHTML = "<p class=\"soc-none\">Loading.</p>";
+    rpc("events_feed", { when_filter: evWhen, country_filter: null, limit_n: 60, offset_n: 0 }).then(function(rows){
+      if(!evOn || !el("clubbody")) return;
+      drawEvents(many(rows));
+    }, function(err){
+      if(!el("clubbody")) return;
+      el("clubbody").innerHTML = "<div class=\"soc-card\"><b>That did not load.</b><p class=\"soc-note\">" + esc(err && err.message ? err.message : "Try again.") + "</p></div>";
+    });
+  }
+  function drawEvents(rows){
+    var opts = [["upcoming","Coming up"],["past","Been and gone"],["saved","Ones you saved"],["all","All of them"]];
+    var h = "<div id=\"m164ev\"><div class=\"soc-card\"><div class=\"soc-row\"><select class=\"soc-sel\" id=\"m164evwhen\">"
+      + opts.map(function(o){ return "<option value=\"" + o[0] + "\"" + (o[0] === evWhen ? " selected" : "") + ">" + o[1] + "</option>"; }).join("")
+      + "</select></div></div>";
+    if(!rows.length){
+      h += "<p class=\"soc-none\">Nothing listed. An event appears here only once a real date has been published by the people running it.</p>";
+    } else {
+      h += rows.map(function(e2){
+        var where = [e2.venue, e2.city, e2.country].filter(Boolean).join(", ");
+        var when = e2.starts_on || "Date not announced";
+        return "<div class=\"soc-card\"><div class=\"soc-row\" style=\"align-items:flex-start\"><span class=\"soc-grow\"><span style=\"font-size:15px\">" + esc(e2.name) + "</span>"
+          + "<i style=\"display:block;font-style:normal;color:var(--tx2);font-size:13px;line-height:1.6;margin-top:4px\">" + esc(when) + (where ? " · " + esc(where) : "") + "</i>"
+          + (e2.summary ? "<i style=\"display:block;font-style:normal;color:var(--tx2);font-size:12.5px;line-height:1.55;margin-top:6px\">" + esc(e2.summary) + "</i>" : "")
+          + "<i style=\"display:block;font-style:normal;color:var(--tx2);font-size:12px;margin-top:9px\">"
+          + (e2.official_url ? "<a href=\"" + esc(e2.official_url) + "\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">the organisers</a> · " : "")
+          + "<a href=\"" + esc(e2.source_url) + "\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">where this was read</a></i></span>"
+          + "<span class=\"soc-act\"><button type=\"button\" class=\"soc-btn" + (e2.saved ? " pri" : "") + "\" data-m164save=\"" + esc(e2.id) + "\" data-on=\"" + (e2.saved ? "1" : "0") + "\">" + (e2.saved ? "Saved" : "Save") + "</button></span></div></div>";
+      }).join("");
+    }
+    h += "</div>";
+    var body = el("clubbody");
+    if(body) body.innerHTML = h;
+  }
+  function saveEvent(id, on){
+    var me = AUTH.me && AUTH.me.id;
+    var rest = (typeof AUTH.rest === "function") ? AUTH.rest : AUTH.restJSON;
+    if(on) return rest("/event_saves?event_id=eq." + encodeURIComponent(id), { method: "DELETE", headers: { "Prefer": "return=minimal" } });
+    return rest("/event_saves", {
+      method: "POST",
+      headers: { "Prefer": "resolution=ignore-duplicates,return=minimal" },
+      body: JSON.stringify({ user_id: me, event_id: id })
+    });
+  }
+
+  document.addEventListener("error", function(e){
+    var t = e.target;
+    if(!t || t.tagName !== "IMG" || !t.closest) return;
+    var ph = t.closest(".m164face .ph");
+    if(!ph) return;
+    var letters = ph.getAttribute("data-letters") || "";
+    t.remove();
+    if(!ph.querySelector("img")) ph.textContent = letters;
+  }, true);
+  document.addEventListener("click", function(e){
+    var t = e.target;
+    if(!t || !t.closest) return;
+    var prof = t.closest("#mebtn, #drme");
+    if(prof && phone() && signed() && typeof window.openCollectorProfile === "function"){
+      e.preventDefault();
+      e.stopPropagation();
+      window.openCollectorProfile(AUTH.me.id);
+      return;
+    }
+    if(t.closest("#clubsub button[data-k]")){
+      evOn = false;
+      var ev = el("m164evtab");
+      if(ev) ev.classList.remove("on");
+    }
+    var flag = t.closest("[data-m164flag]");
+    if(flag && !flag.disabled){
+      var key = flag.getAttribute("data-m164flag");
+      var next = flag.getAttribute("aria-pressed") !== "true";
+      flag.disabled = true;
+      saveFlag(key, next).then(function(){
+        delete cache[window.CP_OWNER];
+        flag.disabled = false;
+        say(next ? "Shown to other collectors." : "Hidden from other collectors.", "good");
+        paintFace();
+      }, function(){ flag.disabled = false; say("That did not save.", "bad"); });
+      return;
+    }
+    var count = t.closest("[data-m164count]");
+    if(count){
+      var k = count.getAttribute("data-m164count");
+      if(k === "cars"){
+        var tab = document.querySelector("#cp-tabs [data-cptab='collection']");
+        if(tab) tab.click();
+      } else {
+        var btn = document.querySelector("#cp-head [data-cppeople='" + k + "']");
+        if(btn) btn.click();
+      }
+      return;
+    }
+    if(t.closest("[data-m164feat]")){
+      var badges = document.querySelector("#cp-tabs [data-cptab='badges']");
+      if(badges) badges.click();
+      return;
+    }
+    if(t.closest("[data-m164choose]")){ openPicker(); return; }
+    if(t.closest("[data-m164shelf]")){
+      if(typeof setView === "function") setView("me");
+      return;
+    }
+    var save = t.closest("[data-m164save]");
+    if(save && !save.disabled){
+      var on = save.getAttribute("data-on") === "1";
+      save.disabled = true;
+      saveEvent(save.getAttribute("data-m164save"), on).then(function(){
+        say(on ? "Removed from your list." : "Saved.", "good");
+        showEvents();
+      }, function(){ save.disabled = false; say("That did not save.", "bad"); });
+    }
+  }, true);
+  document.addEventListener("change", function(e){
+    if(e.target && e.target.id === "m164evwhen"){
+      evWhen = e.target.value;
+      showEvents();
+    }
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){
+      var mask = el("m164pick");
+      if(mask && mask.classList.contains("on")) mask.classList.remove("on");
+    }
+  });
+
+  function tick(){
+    loadOwnPic();
+    paintOwn();
+    try{ document.documentElement.classList.toggle("m164-theirs", typeof view !== "undefined" && view === "theirs"); }catch(err){}
+    var colLab = document.querySelector("#cp-tabs [data-cptab='collection']");
+    if(colLab){
+      if(phone() && colLab.textContent !== "Garage") colLab.textContent = "Garage";
+      if(!phone() && colLab.textContent === "Garage") colLab.textContent = "Collection";
+    }
+    armEvents();
+    if(el("cp-head")) paintFace();
+  }
+  setInterval(tick, 500);
+  tick();
+})();
+</script>
+<!-- /REDESIGN STEP 6 START -->
 </body>
 </html>
