@@ -8564,3 +8564,7 @@ P18278C1: Ferrari 849 Testarossa Spider Assetto Fiorano Rosso Magma with yellow 
 ## 13 Dec 2026: Redesign step 4B (Claude)
 
 Tidier filter panel and Garage switch spacing on phones. Block inserted as one line after the REDESIGN STEP 4 block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
+
+## 13 Dec 2026: Redesign step 7 (Claude)
+
+Value and rarity summary on the car page on phones. Block inserted as one line after the REDESIGN STEP 4B block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
