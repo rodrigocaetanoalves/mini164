@@ -15,8 +15,9 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-- 13 Dec 2026, 23:22 UK: Cursor agent pushing the Step 6 builder source. Files: builder/src/blocks/15-redesign-step-6-start.html, builder/src/blocks/order.txt, builder/src/versions.json, handover/REBUILD.md, handover/WORKBOARD.md, index.html (Step 6 marker and scrim only). Bundle p/app-15dc45edcdb9.js unchanged.
+(none)
 
 ## Done
 
 - 13 Dec 2026, 23:16 UK: 7072f0303 on cursor/step6-community-profile-26da (Step 6 commit b5df65fa6, merged onto main c151f2122). Bundle p/app-15dc45edcdb9.js, unchanged. Phone community tabs (Activity, People, Rankings, Events) and the social profile. Supabase: public.user_privacy gained show_score, show_badge_count and show_honour, plus public.profile_face. public.featured_badges was checked and not changed. Backup: handover/backups/user_privacy_2026-12-13_step6_before.sql.
+- 13 Dec 2026, 23:22 UK: 654c0732c on the same branch. The Step 6 block is now builder/src/blocks/15-redesign-step-6-start.html. A scratch build matched the live files byte for byte. Bundle still p/app-15dc45edcdb9.js. Claude's blocks were not edited.
