@@ -8328,3 +8328,9 @@ Codes: HW21-HHG50, HW22-HJV83, HW22-HRY34, HW22-HNY48, HW23-HKC20, HW23-HKC21, H
 ## 13 Dec 2026: Redesign step 3 (Claude)
 
 Garage and Catalogue switches on phones. Block inserted as one line in index.html immediately after the REDESIGN STEP 2 block, exactly as given by Rodrigo's Cowork session; nothing else changed. Undo: delete everything between the two REDESIGN STEP 3 markers. WORKBOARD.md still does not exist, so no claim or lock line could be set.
+
+## 13 Dec 2026: photos (Claude)
+
+Photos from the makers' own pages. Mini GT: the 41 MGT rows without a photo are 27 Unidentified numbers and 14 numbers not on minigt.tsm-models.com at all (MGT00042, 00044, 00118, 00142, 00155, 00174, 00203, 00204, 00223, 00267, 00413, 00444, 00666, 01190, 01412-CHVM), so no maker photo exists for them. Kaido House: KHMG037, 039, 045, 056, 133 and 308 are not in the Kaido House shop or on Mini GT's product pages. None added.
+
+Hot Wheels: 82 of the 89 rows added today now have the first product photo from their creations.mattel.com or shop.mattel.com listing (230 px wide webp in p/i, ph=1). Bundle p/app-f5cd8c7ae239.js. No image on Mattel's listing for HW21-HHG50, HW23-HYH22, HW21-HDB11, HW21-HDB10, HW23-HGW14, HW22-HGT98, HW23-HNG51.
