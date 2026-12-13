@@ -8488,3 +8488,7 @@ P18264GCF: Alfa Romeo 33 Stradale Full carbon Fibre Matt carbon and red coffrain
 P18272A: Ferrari Amalfi Rosso Corsa (1:18; sold out; limited edition 120)
 P18283D: Ferrari 499P Asian Le Mans Series 2026 car 47 Cetilar Racing (1:18; in stock; limited edition 99)
 
+
+## 13 Dec 2026: Redesign step 4 (Claude)
+
+Maker and scale buttons, ranges as tabs, tighter header on phones (Rodrigo chose layout E3). Block inserted as one line after the REDESIGN SETTING block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
