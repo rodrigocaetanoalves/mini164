@@ -8268,3 +8268,27 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 - 87 numbers still have no car behind them. Held, not added: see QUESTIONS_FOR_RODRIGO.md item 1 (Unidentified rows, awaiting Rodrigo's own confirmation). MGT00731 stays out (Rodrigo: never made, became MGT00760).
 - Existing untitled Mini GT rows (27) checked on the same sources: only MGT00939 has a candidate (diecast.org, single user-entered source), logged in corrections.csv, not applied.
 - Mini GT's Essen 2026 news names MGT01331 and KHMG308 as show exclusives; MGT01331 is already on the site, KHMG308 is checked in the Kaido House job.
+
+## 2026-12-13 (UK), redesign steps and Unidentified relabel
+
+WORKBOARD.md does not exist yet, so no Claims or Push lock line could be set; pushes are logged here instead.
+
+### Push: Redesign step 1 (6be756519)
+
+- index.html only: the REDESIGN STEP 1 block (one style, one nav, one script) inserted as one line immediately before </body>, exactly as supplied by Claude in Rodrigo's Cowork session (write-up: main-dev/REDESIGN_STEP1_PATCH.md). Nothing else changed; bundle unchanged (p/app-1bf324dcc53c.js).
+- Local check: no page errors at 1280 px and 390 px, #m164tabs present with 5 buttons (hidden behind the signed-out gate, as designed).
+- Live: mymini164.com served m164tabs about 2 minutes 15 seconds after the push.
+
+### Push: Unidentified relabel (1fab265fb)
+
+- Patched on top of: p/app-1bf324dcc53c.js. New bundle: p/app-602a3eb6c22c.js.
+- 27 existing Mini GT rows with no title now read "Unidentified" (noname flag removed, title set): MGT00712, MGT00791, MGT00840, MGT00862, MGT00911, MGT00927, MGT00930 to MGT00950. Release flags unchanged (all 27 still released). Rodrigo's decision of 13 Dec, relayed by his Cowork session. No rows added; detail blocks, DETAIL_VER and catalogue_publish.txt unchanged.
+- Repair in the same bundle: the 13 Dec MGT01389-BL patch had appended that row to the gap lists of columns ph, yr, hid and sc without adding the 0 placeholder to their value lists. The row decoded correctly, but the columns were one entry short, which would have misaligned the next row added. All four now padded; every non-sparse column is again 88,332 long. Patch script fixed.
+- Local check: no page errors at 1280 px and 390 px; 88,332 rows; the 27 rows decode as "Unidentified".
+- Live: mymini164.com serves p/app-602a3eb6c22c.js; the bundle returns 200 at 15,873,810 bytes, the same as the local file.
+- Held: adding the 87 still unidentified numbers, because the app has no "status unknown" (QUESTIONS_FOR_RODRIGO.md item 1).
+
+### Push: Redesign step 2 (8902c4407)
+
+- index.html only: the REDESIGN STEP 2 block (one style, phones under 768 px) inserted as one line immediately after the step 1 block, exactly as supplied. Nothing else changed.
+- Live: mymini164.com served redesign-step2, with m164tabs and redesign-step1, about 2 minutes 15 seconds after the push.
