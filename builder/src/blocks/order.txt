@@ -12,3 +12,4 @@
 12-feature-share-frames.html
 13-feature-lists.html
 14-feature-reviews.html
+15-redesign-step-6-start.html

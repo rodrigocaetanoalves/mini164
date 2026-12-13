@@ -11,6 +11,7 @@ No force push. No full rebuild from hosted.py.
 ## Claims
 
 - 13 Dec 2026, 22:58 UK: Cursor agent (Step 6, for the Lead Developer). Community tabs and the social profile layout. Files: index.html, handover/WORKBOARD.md, handover/backups/user_privacy_2026-12-13_step6_before.sql. Supabase: additive columns on public.user_privacy (show_score, show_badge_count, show_honour) and function public.profile_face. public.featured_badges checked and left unchanged. Not touching public.user_lists or public.car_reviews.
+- 13 Dec 2026, 23:20 UK: Cursor agent. Carry the Step 6 block into builder/src/blocks and prove a scratch build matches the live files. Files: builder/src, handover/REBUILD.md, handover/WORKBOARD.md, and the Step 6 closing marker in index.html. No catalogue rows. Not touching Claude's blocks.
 
 ## Push lock
 
