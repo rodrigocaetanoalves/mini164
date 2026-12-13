@@ -8591,3 +8591,10 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - The table public.user_lists (migration feature_user_lists_20261213) was made by Rodrigo's session, not here.
 - Checked locally at 1280 and 390 px: no new console errors, m164OpenLists and m164BulkPicked both load. Saving and reading lists could not be tested here because Supabase is blocked from this session.
 - WORKBOARD.md still does not exist, so this is logged here.
+
+## 13 Dec 2026: Feature reviews on the car page (Claude)
+
+- index.html only: the FEATURE REVIEWS block inserted as one line straight after the FEATURE LISTS block, before </body>, exactly as given. Nothing else changed.
+- The table public.car_reviews (migration feature_car_reviews_20261213) was made by Rodrigo's session, not here.
+- Checked locally at 1280 and 390 px: the block loads with no new console errors. Posting, editing and deleting reviews could not be tested here because Supabase is blocked from this session; Rodrigo's session tested them against a mocked endpoint.
+- WORKBOARD.md still does not exist, so this is logged here.
