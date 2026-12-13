@@ -8440,3 +8440,7 @@ Release dates from makers' own sites, other makers:
 ## 13 Dec 2026: Redesign, black and white back for cars not owned, and step 5 (Claude)
 
 Change A (Rodrigo's decision): removed the "1. Cars you do not own keep full colour" rule (.c.miss .ph img{filter:none} .c.miss .t{color:var(--tx)}) from the REDESIGN STEP 1 block, so cars not owned are grey again. Change B: REDESIGN STEP 5 (More becomes account and tools on phones) inserted as one line after the REDESIGN STEP 3 block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist, so no claim or lock line could be set.
+
+## 13 Dec 2026: Setting for cars not owned (Claude)
+
+REDESIGN SETTING block ("Cars you do not own: Black and white / Colour" in the colourway and settings menu; black and white by default, kept on the device) inserted as one line after the REDESIGN STEP 5 block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
