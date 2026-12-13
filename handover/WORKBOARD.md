@@ -14,8 +14,8 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-- 13 Dec 2026, 23:16 UK: Cursor agent pushing Step 6. Files: index.html, handover/WORKBOARD.md, handover/backups/user_privacy_2026-12-13_step6_before.sql. Bundle p/app-15dc45edcdb9.js unchanged since c151f2122.
+(none)
 
 ## Done
 
-(none yet)
+- 13 Dec 2026, 23:16 UK: 7072f0303 on cursor/step6-community-profile-26da (Step 6 commit b5df65fa6, merged onto main c151f2122). Bundle p/app-15dc45edcdb9.js, unchanged. Phone community tabs (Activity, People, Rankings, Events) and the social profile. Supabase: public.user_privacy gained show_score, show_badge_count and show_honour, plus public.profile_face. public.featured_badges was checked and not changed. Backup: handover/backups/user_privacy_2026-12-13_step6_before.sql.
