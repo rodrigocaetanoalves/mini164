@@ -15,7 +15,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-(none)
+- 13 Dec 2026, 23:22 UK: Cursor agent pushing the Step 6 builder source. Files: builder/src/blocks/15-redesign-step-6-start.html, builder/src/blocks/order.txt, builder/src/versions.json, handover/REBUILD.md, handover/WORKBOARD.md, index.html (Step 6 marker and scrim only). Bundle p/app-15dc45edcdb9.js unchanged.
 
 ## Done
 
