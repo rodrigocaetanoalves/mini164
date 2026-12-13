@@ -8436,3 +8436,7 @@ Release dates from makers' own sites, other makers:
 - Greenlight: greenlighttoys.com now redirects to glcollect.com (Waltersons). Product pages give item number, scale and "Model Year", which is the real car's year. No release date. Nothing changed.
 - M2 Machines: its shop has only these 14 products; its archive page points to hobbyDB. No release dates for the existing 2,410 M2 rows.
 - Oxford Diecast and Johnny Lightning: see the entries above.
+
+## 13 Dec 2026: Redesign, black and white back for cars not owned, and step 5 (Claude)
+
+Change A (Rodrigo's decision): removed the "1. Cars you do not own keep full colour" rule (.c.miss .ph img{filter:none} .c.miss .t{color:var(--tx)}) from the REDESIGN STEP 1 block, so cars not owned are grey again. Change B: REDESIGN STEP 5 (More becomes account and tools on phones) inserted as one line after the REDESIGN STEP 3 block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist, so no claim or lock line could be set.
