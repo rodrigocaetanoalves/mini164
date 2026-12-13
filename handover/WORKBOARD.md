@@ -17,10 +17,11 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-- 13 Dec 2026, 23:55 UK: Cursor agent, Plan A membership, branch cursor/plan-a-membership-75c6.
+(none)
 
 ## Done
 
 - 13 Dec 2026, 23:16 UK: 7072f0303 on cursor/step6-community-profile-26da (Step 6 commit b5df65fa6, merged onto main c151f2122). Bundle p/app-15dc45edcdb9.js, unchanged. Phone community tabs (Activity, People, Rankings, Events) and the social profile. Supabase: public.user_privacy gained show_score, show_badge_count and show_honour, plus public.profile_face. public.featured_badges was checked and not changed. Backup: handover/backups/user_privacy_2026-12-13_step6_before.sql.
 - 13 Dec 2026, 23:22 UK: 654c0732c on the same branch. The Step 6 block is now builder/src/blocks/15-redesign-step-6-start.html. A scratch build matched the live files byte for byte. Bundle still p/app-15dc45edcdb9.js. Claude's blocks were not edited.
 - 14 Dec 2026, UK: Claude, "Redesign step 7B: one In your garage card on the car page, one copy at a time (Claude)". Bundle p/app-15dc45edcdb9.js, unchanged. REDESIGN STEP 7B block inserted after FEATURE REVIEWS in index.html; sync_from_live.py lifted it to builder/src/blocks/15-redesign-step-7b.html (Step 6 renumbered to 16, bytes unchanged). Scratch rebuild: diff_live.py exit 0, every compared file byte for byte, node --check passed.
+- 13 Dec 2026, 23:48 UK: ddb0d3bf9 on cursor/plan-a-membership-75c6. Bundle p/app-15dc45edcdb9.js, unchanged. Plan A membership, switched off (paywall_config.plan_a false). Free cap, referral slots and Collector gates do nothing until that column is true. An admin trial (status trialing, period end 12 Jan 2027) is state subscriber and was not changed. Backups: backup.paywall_config_20261213_plana, backup.paywall_plans_20261213_plana, backup.entitlements_20261213_plana. Scratch build matched the checkout byte for byte. Claude's blocks were not edited.
