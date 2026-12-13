@@ -19,7 +19,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-- 13 Dec 2026, 23:51 UK: Cursor agent, Plan A pricing stays on today's wording, branch cursor/plan-a-membership-75c6.
+(none)
 
 ## Done
 
@@ -28,3 +28,4 @@ No force push. No full rebuild from hosted.py.
 - 13 Dec 2026, 23:30 UK: Claude, 6829678c8 "Redesign step 7B: one In your garage card on the car page, one copy at a time (Claude)". Bundle p/app-15dc45edcdb9.js, unchanged. REDESIGN STEP 7B block inserted after FEATURE REVIEWS in index.html; sync_from_live.py lifted it to builder/src/blocks/15-redesign-step-7b.html (Step 6 renumbered to 16, bytes unchanged). Scratch rebuild: diff_live.py exit 0, every compared file byte for byte, node --check passed.
 - 13 Dec 2026, 23:48 UK: ddb0d3bf9 on cursor/plan-a-membership-75c6. Bundle p/app-15dc45edcdb9.js, unchanged. Plan A membership, switched off (paywall_config.plan_a false). Free cap, referral slots and Collector gates do nothing until that column is true. An admin trial (status trialing, period end 12 Jan 2027) is state subscriber and was not changed. Backups: backup.paywall_config_20261213_plana, backup.paywall_plans_20261213_plana, backup.entitlements_20261213_plana. Scratch build matched the checkout byte for byte. Claude's blocks were not edited.
 - 13 Dec 2026, 23:52 UK: Claude, "Redesign wide 1: car page in two columns on computers, In your garage and value summary on every screen (Claude)". Bundle p/app-15dc45edcdb9.js, unchanged. In index.html: Step 7B phone() now always true and its media query min-width:0px; Step 7 #m164val media query min-width:0px; REDESIGN WIDE 1 block inserted after Step 7B. sync_from_live.py: blocks 08 and 15 updated, new 16-redesign-wide-1.html, Step 6 moved to 17 (same bytes). Scratch rebuild: diff_live.py exit 0, node --check passed.
+- 13 Dec 2026, 23:51 UK: 6e46a9cb4 on cursor/plan-a-membership-75c6, merged with main 9039cb6df. Bundle p/app-15dc45edcdb9.js, unchanged. Scratch build matched byte for byte. Today's pricing page stays live. Plan A wording is handover/pricing-plan-a.html. Swap steps are in handover/PRICING_PLAN_A.md. Claude's blocks were not edited.
