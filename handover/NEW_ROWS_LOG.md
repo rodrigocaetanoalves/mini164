@@ -8247,3 +8247,24 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 - Reverse check: every Mini GT item on the maker's site (MGT, KHMG, MGTS, MGTAC, QZ and suffixed forms) already has a row on the site, except four clothing items (MGTOM014 to MGTOM017: hoodie, sweat jacket, two T-shirts), left out as not models.
 - The full item list read from the maker's site is saved as handover/minigt_maker_items_2026-12-13.csv (page id, item no, scale, marque, status, name, URL) for later checks.
 - Bundle not touched: no catalogue rows, detail slots or photos changed. Live bundle stays p/app-db357e8ea8d8.js.
+
+## 2026-12-13 (UK), job 1: Mini GT, the other 88 numbers
+
+- Patched on top of: p/app-db357e8ea8d8.js
+- New bundle: p/app-1bf324dcc53c.js
+- Catalogue rows: 88,331 to 88,332 (1 added, appended at the end)
+- Detail slots: 1 blank slot appended to p/d/353.json (81 to 82). DETAIL_BLOCKS stays 354. DETAIL_VER e515cbc6a366 to f75f79ad9a4f.
+- Photos added: none
+- catalogue_publish.txt: 1 line appended
+- Supabase: not written (this session patches the live bundle only; see QUESTIONS_FOR_RODRIGO.md item 2).
+- Local check (1280 px and 390 px, bundle loaded directly behind the sign-in gate): no page errors; the five console errors are the app's Supabase calls, refused by this session's network; CAT_SRC decodes to 88,332 rows with the new row last, as written.
+
+| Code | Brand shown | Name | Marque | Scale | Released | Exclusive | Source |
+|---|---|---|---|---|---|---|---|
+| MGT01389-BL | Mini GT | Nissan LB-Super Silhouette (S15) SILVIA #555 Fausto Racing 2025 TDGP with Trophy | Nissan | 1:64 | no (pre-order) | Taiwan exclusive | https://www.1-64specialist.com/products/mini-gt-nissan-lb-super-silhouette-s15-silvia-555-fausto-racing-2025-tdgp-with-trophy-scala-1-64-mgt01389-bl-blister-packaging |
+
+- MGT01389-BL rests on one shop (1-64 Specialist, code printed in its title, SKU and description, "Taiwan Exclusive"), with record source label shop. Supporting context from the maker: Mini GT's news of 11 Nov 2026 says it is preparing something special for the TDGP final round in Tainan on 12 and 13 Dec 2026 (https://minigt.tsm-models.com/index.php?action=news-detail&id=244), but does not print the number. Code kept as the shop prints it (-BL), as for MGT01250-BL and MGT01302-BL.
+- Sources searched for all 88 numbers, 13 Dec 2026: Mini GT product pages (ids 1 to 2600) and news pages (ids 1 to 300) on minigt.tsm-models.com; Mini GT's own shop shopminigt.tsm-models.com (merchandise only, no cars); diecast.org part-number search (MGT0nnnn and MGTnnnn forms); the full 1-64 Specialist catalogue (5,133 products, 1,269 Mini GT; titles, handles, SKUs and descriptions); web search. Not reachable: Mijo (official US distributor) and Weye Model Cars refuse automated requests (403), autoevolution serves a bot challenge.
+- 87 numbers still have no car behind them. Held, not added: see QUESTIONS_FOR_RODRIGO.md item 1 (Unidentified rows, awaiting Rodrigo's own confirmation). MGT00731 stays out (Rodrigo: never made, became MGT00760).
+- Existing untitled Mini GT rows (27) checked on the same sources: only MGT00939 has a candidate (diecast.org, single user-entered source), logged in corrections.csv, not applied.
+- Mini GT's Essen 2026 news names MGT01331 and KHMG308 as show exclusives; MGT01331 is already on the site, KHMG308 is checked in the Kaido House job.

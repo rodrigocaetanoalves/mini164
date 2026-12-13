@@ -88331,3 +88331,4 @@ K07021G2|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
 K07021G4|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
 K07021G7|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
 K07021G9|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
+MGT01389-BL|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0
