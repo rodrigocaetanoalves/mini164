@@ -8237,3 +8237,13 @@ Inroad Toys and MiJo at Modelmatic: PlayTape road tape (2 products) and a 12-car
 | K07021G4 | Kyosho | Kyosho |  | Mercedes-Benz G55 AMG (Yellow) | Mercedes-Benz | 1:64 | yes | KYO-K07021G4 | https://modelmatic.uk/products/mercedes-benz-g55-amg-yellow |
 | K07021G7 | Kyosho | Kyosho |  | Mercedes-Benz G55 AMG (Purple) | Mercedes-Benz | 1:64 | yes | KYO-K07021G7 | https://modelmatic.uk/products/mercedes-benz-g55-amg-purple |
 | K07021G9 | Kyosho | Kyosho |  | Mercedes-Benz G55 AMG (Green) | Mercedes-Benz | 1:64 | yes | KYO-K07021G9 | https://modelmatic.uk/products/mercedes-benz-g55-amg-green |
+
+## 2026-12-13 (UK)
+
+### Mini GT numbers with no row, rechecked on minigt.tsm-models.com product pages
+
+- The site's product search no longer works (it returns the same page for any number), so every product-detail page was read instead: index.php?action=product-detail&id=N for N 1 to 2600, Item No. field. 1,447 pages carry an item number (highest id with a product 2479); the rest redirect to the home page. 1,181 distinct MGT numbers, highest MGT01447.
+- None of the 89 numbers in needs_code.csv has a product page, and none appears anywhere in the text of any product page. Nothing added. Their needs_code.csv lines now carry the product page as source and the 13 Dec note; the dead search links were replaced.
+- Reverse check: every Mini GT item on the maker's site (MGT, KHMG, MGTS, MGTAC, QZ and suffixed forms) already has a row on the site, except four clothing items (MGTOM014 to MGTOM017: hoodie, sweat jacket, two T-shirts), left out as not models.
+- The full item list read from the maker's site is saved as handover/minigt_maker_items_2026-12-13.csv (page id, item no, scale, marque, status, name, URL) for later checks.
+- Bundle not touched: no catalogue rows, detail slots or photos changed. Live bundle stays p/app-db357e8ea8d8.js.
