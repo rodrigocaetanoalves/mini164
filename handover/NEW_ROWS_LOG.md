@@ -8334,3 +8334,91 @@ Garage and Catalogue switches on phones. Block inserted as one line in index.htm
 Photos from the makers' own pages. Mini GT: the 41 MGT rows without a photo are 27 Unidentified numbers and 14 numbers not on minigt.tsm-models.com at all (MGT00042, 00044, 00118, 00142, 00155, 00174, 00203, 00204, 00223, 00267, 00413, 00444, 00666, 01190, 01412-CHVM), so no maker photo exists for them. Kaido House: KHMG037, 039, 045, 056, 133 and 308 are not in the Kaido House shop or on Mini GT's product pages. None added.
 
 Hot Wheels: 82 of the 89 rows added today now have the first product photo from their creations.mattel.com or shop.mattel.com listing (230 px wide webp in p/i, ph=1). Bundle p/app-f5cd8c7ae239.js. No image on Mattel's listing for HW21-HHG50, HW23-HYH22, HW21-HDB11, HW21-HDB10, HW23-HGW14, HW22-HGT98, HW23-HNG51.
+
+## 13 Dec 2026: Johnny Lightning release dates from Auto World (Claude)
+
+Source: autoworldstore.com, the Johnny Lightning maker's own shop (products.json). Bundle p/app-def87ffa70e7.js.
+
+- 77 rows get year and month from the due month the maker gives in the product link or text (for example "due-september-2025"). Many of these rows held the real car's year (1965, 1971 and so on) in the release-year field; that is replaced. JLSP386A and JLSP386B left alone because the shop gives them different years (2026 and 2025).
+- JLSP277A and JLSP277B get year 2022 from "2022 Release 3" (no month given).
+- Check: where Auto World names a release wave and the row already had a year, all 23 agreed.
+- Oxford Diecast: its shop tags are stock updates (old models tagged November_2026) and announcement batches (Release 2026_1), so they give no release date. Nothing changed for Oxford.
+- Greenlight and M2 Machines sites are not Shopify stores; not read yet.
+
+JLSP433: November 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-hobby-exclusive-2002-subaru-wrx-evelyn-twisted-metal-in-collector-box-1-64-scale-diecast-due-november-2026
+JLPK025CSRA: October 2026 (was 2026), autoworldstore.com/products/pre-order-johnny-lightning-2026-release-1-csr-racing-a-2-pack-1-64-scale-diecast-due-october-2026
+JLPK025CSRB: October 2026 (was 2026), autoworldstore.com/products/pre-order-johnny-lightning-2026-release-1-csr-racing-b-2-pack-1-64-scale-diecast-due-october-2026
+JLPK025IMPORTA: October 2026 (was 2026), autoworldstore.com/products/pre-order-johnny-lightning-2026-release-1-import-heat-rally-a-2-pack-1-64-scale-diecast-due-october-2026
+JLBT024BARRIS: September 2026 (was 2026), autoworldstore.com/products/pre-order-johnny-lightning-barris-kopper-kart-w-enclosed-car-trailer-1-64-diecast-due-september-2026
+JLBT024SQUIRE60: September 2026 (was 2026), autoworldstore.com/products/pre-order-johnny-lightning-1960-ford-country-squire-mastercraft-boat-1-64-diecast-due-september-2026
+JLBT024VAN77: September 2026 (was 2026), autoworldstore.com/products/pre-order-johnny-lightning-1977-ford-van-w-small-enclosed-trailer-1-64-diecast-due-september-2026
+JLSP375: March 2024 (was 1971), autoworldstore.com/products/pre-order-johnny-lightning-mecum-1971-plymouth-cuda-convertible-1-64-scale-diecast-due-march-2024
+JLSP384A: November 2025 (was 1970), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-mr-norms-1970-dodge-super-bee-hemi-orange-w-black-super-bee-c-stripe-1-64-scale-diecast-due-november-2025
+JLSP384B: November 2025 (was 1970), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-mr-norms-1970-dodge-super-bee-plum-crazy-w-flat-black-roof-white-super-bee-c-stripe-1-64-scale-diecast-due-november-2025
+JLSP385A: November 2025 (was 1987), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1987-pontiac-trans-am-king-of-the-jungle-metallic-red-w-silver-gold-king-of-the-jungle-race-graphics-1-64-scale-diecast-due-november-2025
+JLSF031falcon64yellow: October 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-street-freaks-1964-ford-falcon-delivery-project-in-progress-phoenician-yellow-w-rust-patina-1-64-scale-diecast-due-october-2025
+JLCG033B: October 2025 (was 2025), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-b-6-car-set-1-64-diecast-due-october-2025
+JLCG033A: October 2025 (was 2025), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2025-release-1-set-a-6-car-set-1-64-diecast-due-october-2025
+JLSP417B: October 2025 (was 1971), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1971-dodge-challenger-r-t-butterscotch-w-white-top-1-64-scale-diecast-due-october-2025
+JLSP392B: October 2025 (was 1967), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1967-ford-bronco-glen-green-1-64-scale-diecast-due-october-2025
+JLSP392A: October 2025 (was 1967), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1967-ford-bronco-wimbledon-white-1-64-scale-diecast-due-october-2025
+JLSP391B: October 2025 (was 2000), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2000-chevy-monte-carlo-ss-gloss-black-1-64-scale-diecast-due-october-2025
+JLSP391A: October 2025 (was 2000), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2000-chevy-monte-carlo-ss-torch-red-1-64-scale-diecast-due-october-2025
+JLSP390B: October 2025 (was 1975), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1975-chevy-camaro-cream-beige-w-brown-roof-1-64-scale-diecast-due-october-2025
+JLSP390A: October 2025 (was 1975), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1975-chevy-camaro-dark-red-poly-w-flat-black-roof-1-64-scale-diecast-due-october-2025
+JLSP387B: October 2025 (was 2003), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2003-chevy-corvette-50th-anniversary-anniversary-red-1-64-scale-diecast-due-october-2025
+JLSP387A: October 2025 (was 2003), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2003-chevy-corvette-50th-anniversary-millennium-yellow-1-64-scale-diecast-due-october-2025
+JLCT017chevy65sunset: October 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1965-chevy-2-door-wagon-sunset-metallic-with-collector-tin-1-64-diecast-due-october-2025
+JLCT017CHEVY65BLACK: October 2025 (was 1965), autoworldstore.com/products/pre-order-johnny-lightning-1965-chevy-2-door-wagon-black-with-collector-tin-1-64-diecast-due-october-2025
+JLCG037javelin69green: September 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1969-amc-javelin-big-bad-green-w-white-c-stripe-1-64-scale-diecast-due-september-2025
+JLCG037javelin69blue: September 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1969-amc-javelin-big-bad-blue-w-white-c-stripe-1-64-scale-diecast-due-september-2025
+JLCG037RX785BLUE: September 2025 (was 1985), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1985-mazda-rx-7-v3-tender-blue-1-64-scale-diecast-due-september-2025
+JLCG037RX785SILVER: September 2025 (was 1985), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1985-mazda-rx-7-v9-metallic-silver-1-64-scale-diecast-due-september-2025
+JLCG037ranger87black: September 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1987-ford-ranger-stx-black-w-silver-stx-stripes-1-64-scale-diecast-due-september-2025
+JLCG037ranger87green: September 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1987-ford-ranger-stx-alpine-green-w-gold-stx-stripes-1-64-scale-diecast-due-september-2025
+JLBT022CHEROKEE: September 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-jeep-cherokee-xj-w-tow-dolly-1-64-diecast-due-september-2025
+JLBT022FJ14: September 2025 (was 2014), autoworldstore.com/products/pre-order-johnny-lightning-2014-toyota-fj-cruiser-w-small-open-trailer-1-64-diecast-due-september-2025
+JLMC038shelby67dkblue: August 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1967-shelby-gt-500-gulf-dark-blue-w-orange-stripe-1-64-scale-diecast-due-august-2025
+JLMC038shelby67ltblue: August 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1967-shelby-gt-500-gulf-light-blue-w-orange-stripe-1-64-scale-diecast-due-august-2025
+JLMC038SKYLARK66RED: August 2025 (was 1966), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1966-buick-skylark-gs-riviera-red-poly-1-64-scale-diecast-due-august-2025
+JLMC038skylark66green: August 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1966-buick-skylark-gs-seafoam-green-poly-1-64-scale-diecast-due-august-2025
+JLMC038coronet69silver: August 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1969-dodge-coronet-r-t-convertible-a4-silver-1-64-scale-diecast-due-august-2025
+JLMC038coronet69copper: August 2025 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1969-dodge-coronet-r-t-convertible-t5-copper-1-64-scale-diecast-due-august-2025
+JLML012B: August 2025 (was 2025), autoworldstore.com/products/pre-order-johnny-lightning-military-2025-release-1-set-b-6-piece-sealed-case-diecast-due-august-2025
+JLML012A: August 2025 (was 2025), autoworldstore.com/products/pre-order-johnny-lightning-military-2025-release-1-set-a-6-piece-sealed-case-diecast-due-august-2025
+JLSP414: April 2025 (was 1969), autoworldstore.com/products/pre-order-johnny-lightning-goodyear-blue-streak-1969-dodge-dart-1-64-scale-diecast-due-april-2025
+JLSP413: April 2025 (was 1968), autoworldstore.com/products/pre-order-johnny-lightning-john-wick-1968-dodge-charger-r-t-1-64-scale-diecast-due-april-2025
+JLSP410: April 2025 (was 1969), autoworldstore.com/products/pre-order-johnny-lightning-stuntman-mikes-ride-along-racing-1969-chevy-corvette-atomic-bomb-1-64-scale-diecast-due-april-2025
+JLSP409: April 2025 (was 1965), autoworldstore.com/products/pre-order-johnny-lightning-turtle-wax-1965-volkswagen-21-window-samba-bus-1-64-scale-diecast-due-april-2025
+JLSP408: April 2025 (was 1955), autoworldstore.com/products/pre-order-johnny-lightning-hobby-exclusive-1955-chevrolet-bel-air-red-white-1-64-scale-diecast-due-april-2025
+JLSP400: March 2025 (was 1953), autoworldstore.com/products/pre-order-johnny-lightning-1953-buick-super-w-travel-trailer-1-64-diecast-due-march-2025
+JLML011B: January 2025 (was 2024), autoworldstore.com/products/pre-order-johnny-lightning-military-2024-release-2-set-b-6-piece-sealed-case-diecast-due-january-2025
+JLML011A: January 2025 (was 2024), autoworldstore.com/products/pre-order-johnny-lightning-military-2024-release-2-set-a-6-piece-sealed-case-diecast-due-january-2025
+JLSP394: November 2024 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-rat-fink-dodge-wc54-1-64-scale-diecast-due-november-2024
+JLSP282A: July 2023 (was 2014), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2014-dodge-viper-adrenaline-red-1-64-scale-diecast-due-july-2023
+JLSP282B: July 2023 (was 2014), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-2014-dodge-viper-billet-silver-1-64-scale-diecast-due-july-2023
+JLSP280A: July 2023 (was 1981), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1981-chevrolet-citation-x-11-dark-green-metallic-1-64-scale-diecast-due-july-2023
+JLCT017F15093MOCHA: October 2025 (was 1993), autoworldstore.com/products/pre-order-johnny-lightning-1993-ford-f-150-medium-mocha-poly-with-collector-tin-1-64-diecast-due-october-2025
+JLCT017F15093IRIS: October 2025 (was 1993), autoworldstore.com/products/pre-order-johnny-lightning-1993-ford-f-150-iris-poly-with-collector-tin-1-64-diecast-due-october-2025
+JLSP399: March 2025 (was 1985), autoworldstore.com/products/pre-order-johnny-lightning-1985-toyota-sr5-pickup-w-malibu-speed-boat-1-64-diecast-due-march-2025
+JLSP401: March 2025 (was 1980), autoworldstore.com/products/pre-order-johnny-lightning-1980-toyota-land-cruiser-w-open-car-trailer-1-64-diecast-due-march-2025
+JLSP411: April 2025 (was 1965), autoworldstore.com/products/pre-order-johnny-lightning-rat-fink-1965-chevy-el-camino-zinger-1-64-scale-diecast-due-april-2025
+JLCT020montecarlo02blue: April 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-2002-chevy-monte-carlo-pace-edition-superior-blue-w-silver-graphics-with-collector-tin-1-64-diecast-due-april-2026
+JLCT020montecarlo02yellow: April 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-2002-chevy-monte-carlo-pace-edition-competition-yellow-w-silver-graphics-with-collector-tin-1-64-diecast-due-april-2026
+JLCT020camaro02silver: April 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-2002-chevy-camaro-ss-35th-anniversary-silver-w-black-stripes-with-collector-tin-1-64-diecast-due-april-2026
+JLCT020camaro02black: April 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-2002-chevy-camaro-ss-35th-anniversary-black-w-silver-stripes-with-collector-tin-1-64-diecast-due-april-2026
+JLCT020ventura74bronze: April 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1974-pontiac-ventura-new-tool-fire-coral-bronze-with-collector-tin-1-64-diecast-due-april-2026
+JLCT020ventura74green: April 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1974-pontiac-ventura-new-tool-fernmist-green-with-collector-tin-1-64-diecast-due-april-2026
+JLSP283A: July 2023 (was 1971), autoworldstore.com/products/pre-order-johnny-lightning-classic-gold-1971-pontiac-grand-prix-bronzini-gold-metallic-1-64-scale-diecast-due-july-2023
+JLCT018nissan84white: January 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1984-nissan-300zx-mint-white-with-collector-tin-1-64-diecast-due-january-2026
+JLCT018NISSAN84RED: January 2026 (was 1984), autoworldstore.com/products/pre-order-johnny-lightning-1984-nissan-300zx-regatta-red-with-collector-tin-1-64-diecast-due-january-2026
+JLCT018ranchero70blue: January 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1970-ford-ranchero-500-acapulco-blue-with-collector-tin-1-64-diecast-due-january-2026
+JLCT018ranchero70lime: January 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1970-ford-ranchero-500-medium-lime-poly-with-collector-tin-1-64-diecast-due-january-2026
+JLCT018CAMEO55TEAL: January 2026 (was 1955), autoworldstore.com/products/pre-order-johnny-lightning-1955-chevy-cameo-pickup-teal-pale-gold-with-collector-tin-1-64-diecast-due-january-2026
+JLCT018cameo55yellow: January 2026 (was blank), autoworldstore.com/products/pre-order-johnny-lightning-1955-chevy-cameo-pickup-lemon-yellow-with-collector-tin-1-64-diecast-due-january-2026
+JLMC034A: November 2025 (was 2025), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-a-6-car-sealed-case-1-64-diecast-due-november-2025
+JLMC034B: November 2025 (was 2025), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-usa-2025-release-1-set-b-6-car-sealed-case-1-64-diecast-due-november-2025
+JLSP381A: November 2025 (was 1969), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1969-chevy-camaro-z28-metallic-blue-w-white-stripes-1-64-scale-diecast-due-november-2025
+JLSP381B: November 2025 (was 1969), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1969-chevy-camaro-z28-red-with-white-stripes-1-64-scale-diecast-due-november-2025
+JLSP382A: November 2025 (was 2002), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-nickey-2002-chevy-camaro-zl1-red-w-white-stripes-nicky-logos-1-64-scale-diecast-due-november-2025
+JLSP382B: November 2025 (was 2002), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-nickey-2002-chevy-camaro-zl1-metallic-blue-with-white-stripes-1-64-scale-diecast-due-november-2025
