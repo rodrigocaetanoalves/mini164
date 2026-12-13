@@ -8580,3 +8580,7 @@ Select several cars and change them together (I have it, On the way, Want, Not w
 ## 13 Dec 2026: Feature CSV import (Claude)
 
 Import a collection from a CSV file (matches only exact catalogue numbers or barcodes, only adds, every change through patch()). Block inserted as one line after the FEATURE BULK EDIT block, exactly as given by Rodrigo's Cowork session; the byte-order-mark character in its first regular expression was kept as U+FEFF. Nothing else in index.html changed. WORKBOARD.md still does not exist.
+
+## 13 Dec 2026: Feature share frames (Claude)
+
+Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (frames Garage, Showroom, Podium, Race ticket, Still hunting); nothing uploaded or stored. Block inserted as one line after the FEATURE CSV IMPORT block, exactly as given by Rodrigo's Cowork session. Nothing else in index.html changed. WORKBOARD.md still does not exist.
