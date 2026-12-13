@@ -26,9 +26,9 @@ The only date the maker's site carries is the upload time inside each product ph
 
 Options: (a) leave year and month blank where no source gives a release date (current rule); (b) store the maker's posting month in its own field, shown as "announced", and let "Newest release first" fall back to it (needs an app change); (c) put the posting month into year and month as if it were the release month. I recommend (a) or (b), not (c).
 
-## 4. BBR: 116 products on the maker's site, release status not readable (13 Dec 2026)
+## 4. BBR: 11 announced cars with no status (13 Dec 2026, updated)
 
-bbrmodels.it lists 116 products not on myMINI164 (54 PROJECT 18, 27 BBR CONCEPT43, 8 CONCEPT 18, 7 BBRSC64 1:64, 6 die-cast 1:18, 5 BBR18, 4 BBR12 and others). The listing tiles give code, name and series, so the scale is known. Released or pre-order is only on each product page, and those pages kept failing from here (the site resets the connection and later stopped answering). I will try them again. If they still fail, the choice is: (a) wait until they can be read; (b) add the 116 as released, which may be wrong for announced cars. I recommend (a).
+The product pages loaded in the end, and 101 BBR rows were added on 13 Dec (each page said "N pieces available", "SOLD OUT" or archived). 11 pages show no stock, sold-out or archive line, which probably means announced but not yet made: BBRC177U, BBRC177Z, BBRC1863E, BBRC1863F, BBRC1863G, BBRC1863H, P18121HP, P18121U, P18121V, P18121X, P18121Z. Should these go on as pre-order (s=0), or wait until BBR shows a status? I recommend pre-order, since BBR lists them as current products.
 
 ## 5. About 16,000 rows show the real car's year as the release year (13 Dec 2026)
 
