@@ -8598,3 +8598,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - The table public.car_reviews (migration feature_car_reviews_20261213) was made by Rodrigo's session, not here.
 - Checked locally at 1280 and 390 px: the block loads with no new console errors. Posting, editing and deleting reviews could not be tested here because Supabase is blocked from this session; Rodrigo's session tested them against a mocked endpoint.
 - WORKBOARD.md still does not exist, so this is logged here.
+
+## 14 Dec 2026: Redesign step 7B, In your garage card (Claude)
+
+- index.html: the REDESIGN STEP 7B block inserted as one line straight after the FEATURE REVIEWS block, before </body>, exactly as given. Nothing else changed.
+- Following handover/REBUILD.md: sync_from_live.py lifted it into builder/src/blocks/15-redesign-step-7b.html and moved Step 6 to 16 (same bytes). A scratch build matched the checkout byte for byte (diff_live.py exit 0, bundle p/app-15dc45edcdb9.js unchanged, node --check passed).
+- Checked locally at 1280 and 390 px: block loads, no new console errors. Saving copies against Supabase could not be tested here; Rodrigo's session tested it with real data.
