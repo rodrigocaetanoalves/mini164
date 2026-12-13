@@ -8422,3 +8422,17 @@ JLSP381A: November 2025 (was 1969), autoworldstore.com/products/pre-order-johnny
 JLSP381B: November 2025 (was 1969), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-1969-chevy-camaro-z28-red-with-white-stripes-1-64-scale-diecast-due-november-2025
 JLSP382A: November 2025 (was 2002), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-nickey-2002-chevy-camaro-zl1-red-w-white-stripes-nicky-logos-1-64-scale-diecast-due-november-2025
 JLSP382B: November 2025 (was 2002), autoworldstore.com/products/pre-order-johnny-lightning-muscle-cars-nickey-2002-chevy-camaro-zl1-metallic-blue-with-white-stripes-1-64-scale-diecast-due-november-2025
+
+## 13 Dec 2026: M2 Machines exclusives, and release-date sources checked (Claude)
+
+9 M2 Machines rows added from M2's own shop (m2-machines.myshopify.com, linked from m2machines.com), each with M2's photo. Bundle p/app-b234d95a46cd.js.
+- 31502-SM01, SM02, SM03: 2026 SEMA Show Exclusive two-packs (Tahoe, Impala, Toyota Pickup), released, year 2026.
+- 31502-S01 to S04: Rock Legends two-packs (Alice Cooper, Ozzy Osbourne, Iron Maiden, Motley Crue), released. No year set: the shop gives only its listing date.
+- 32500-S153: Children's Hospital Los Angeles 2026, released, year 2026 (same pattern as the existing S132 and S140 rows).
+- 32600-S64: M2 Auto Club 1974 Chevy Dually Camper, pre-order (shop tag "ACB DEC 26'"), no year set.
+- Not added: Auto Club Box #5, #12 and #20, which have no SKU on the shop.
+
+Release dates from makers' own sites, other makers:
+- Greenlight: greenlighttoys.com now redirects to glcollect.com (Waltersons). Product pages give item number, scale and "Model Year", which is the real car's year. No release date. Nothing changed.
+- M2 Machines: its shop has only these 14 products; its archive page points to hobbyDB. No release dates for the existing 2,410 M2 rows.
+- Oxford Diecast and Johnny Lightning: see the entries above.

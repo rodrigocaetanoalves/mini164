@@ -88421,3 +88421,12 @@ HW26-JRR44|Other|Hot Wheels|Audi|1:64||0|0|0||||0
 HW26-JRR34|Other|Hot Wheels|Mazda|1:64||0|0|0||||0
 HW26-JRR48|Other|Hot Wheels|Subaru|1:64||0|0|0||||0
 HW26-JRR45|Other|Hot Wheels|Ford|1:64||0|0|0||||0
+32600-S64|M2 Machines|M2 Machines|Chevrolet|1:64||0|0|0||||0
+31502-SM01|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
+31502-SM02|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
+31502-SM03|M2 Machines|M2 Machines|Toyota|1:64||1|0|0||||0
+31502-S01|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
+31502-S02|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
+31502-S03|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
+31502-S04|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
+32500-S153|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
