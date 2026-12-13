@@ -120,10 +120,11 @@ Blocks on this level, in page order:
 13. FEATURE LISTS
 14. FEATURE REVIEWS
 15. REDESIGN STEP 7B
-16. REDESIGN STEP 6 START
-17. FEATURE PLAN A START
+16. REDESIGN WIDE 1
+17. REDESIGN STEP 6 START
+18. FEATURE PLAN A START
 
-Step 5 sits before step 4 because that is the order in the live page. Keep that order. Step 7B sits before Step 6 because that is the order in the live page. The Step 6 block closes with `<!-- /REDESIGN STEP 6 START -->`, which is the marker the builder reads. FEATURE PLAN A START is switched off until `paywall_config.plan_a` is true. It does not change the bundle.
+Step 5 sits before step 4 because that is the order in the live page. Keep that order. Step 7B, then Wide 1, then Step 6, is the order in the live page. The Step 6 block closes with `<!-- /REDESIGN STEP 6 START -->`, which is the marker the builder reads. FEATURE PLAN A START is switched off until `paywall_config.plan_a` is true. It does not change the bundle. The pricing page does not read that switch. Today's wording stays in `pricing/index.html`. The Plan A wording and the swap step are in `handover/PRICING_PLAN_A.md`.
 
 ## Checklist before a rebuilt bundle goes live
 
