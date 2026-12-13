@@ -88332,3 +88332,92 @@ K07021G4|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
 K07021G7|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
 K07021G9|Kyosho|Kyosho|Mercedes-Benz|1:64||1|0|0||||0
 MGT01389-BL|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0
+HW21-HHG50|Other|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW22-HJV83|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW22-HRY34|Red Line Club|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW22-HNY48|Other|Hot Wheels|Volkswagen|1:64||1|0|0||||0
+HW23-HKC20|Retro Entertainment|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW23-HKC21|Retro Entertainment|Hot Wheels|Aston Martin|1:64||1|0|0||||0
+HW23-HYH22|Other|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW23-HKC27|Retro Entertainment|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW23-HKC25|Retro Entertainment|Hot Wheels|Ford|1:64||1|0|0||||0
+HW23-HGW13|Elite 64|Hot Wheels|Ford|1:64||1|0|0||||0
+HW23-HGW12|Elite 64|Hot Wheels|Land Rover|1:64||1|0|0||||0
+HW22-HGW10|Elite 64|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW23-HGW11|Elite 64|Hot Wheels|Audi|1:64||1|0|0||||0
+HW23-HNL28|Red Line Club|Hot Wheels|Chevrolet|1:18||1|0|0||||0
+HW24-HNJ59|Elite 64|Hot Wheels|Datsun|1:64||1|0|0||||0
+HW24-HNJ58|Elite 64|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW24-HNJ62|Elite 64|Hot Wheels|Bugatti|1:64||1|0|0||||0
+HW21-HDB11|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW21-HDB10|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW24-HNJ64|Elite 64|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW24-HYP66|Other|Hot Wheels|Ford|1:64||1|0|0||||0
+HW24-HNJ60|Elite 64|Hot Wheels|BMW|1:64||1|0|0||||0
+HW23-HGW14|Elite 64|Hot Wheels|Lamborghini|1:64||1|0|0||||0
+HW23-HTT70|Other|Hot Wheels|Buick|1:64||1|0|0||||0
+HW24-HNJ65|Elite 64|Hot Wheels|Land Rover|1:64||1|0|0||||0
+HW22-HGT98|Other|Hot Wheels|Pontiac|1:64||1|0|0||||0
+HW23-HNG51|Elite 64|Hot Wheels|Mercedes-Benz|1:64||1|0|0||||0
+HW24-HNJ63|Elite 64|Hot Wheels|Freightliner|1:64||1|0|0||||0
+HW23-HPJ27|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW23-HPJ28|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW23-HPJ29|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW24-HPJ30|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW24-HPJ31|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW24-HPJ32|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW24-HPJ33|Other|Hot Wheels|Ford|1:64||1|0|0||||0
+HW23-HPJ34|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW24-HWR90|Elite 64|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW25-HWR91|Elite 64|Hot Wheels|Aston Martin|1:64||1|0|0||||0
+HW25-HWR94|Elite 64|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW25-JKN09|Other|Hot Wheels|Ford|1:64||1|0|0||||0
+HW25-HXD50|Other|Hot Wheels|Ford|1:64||1|0|0||||0
+HW25-JCV06|Elite 64|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW25-HWR93|Elite 64|Hot Wheels|BMW|1:64||1|0|0||||0
+HW25-JGK31|Other|Hot Wheels|Mercedes-Benz|1:64||1|0|0||||0
+HW25-HWR95|Elite 64|Hot Wheels|Scania|1:64||1|0|0||||0
+HW25-JCP44|Elite 64|Hot Wheels|Radford|1:64||1|0|0||||0
+HW25-JGP26|Other|Hot Wheels|Mitsubishi|1:64||1|0|0||||0
+HW25-JGK64|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW25-JCP42|Elite 64|Hot Wheels|BMW|1:64||1|0|0||||0
+HW25-JGL49|Other|Hot Wheels|Jaguar|1:64||1|0|0||||0
+HW25-JCP47|Elite 64|Hot Wheels|Ferrari|1:64||1|0|0||||0
+HW25-JKD80|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0||||0
+HW25-JKD81|Formula 1|Hot Wheels|McLaren|1:64||1|0|0||||0
+HW26-JKD82|Formula 1|Hot Wheels|Alpine|1:64||1|0|0||||0
+HW26-JKD83|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0||||0
+HW26-JKD84|Formula 1|Hot Wheels|Sauber|1:64||1|0|0||||0
+HW26-JKD85|Formula 1|Hot Wheels|Williams|1:64||1|0|0||||0
+HW26-JKD89|Formula 1|Hot Wheels|Sauber|1:64||1|0|0||||0
+HW25-HWR96|Elite 64|Hot Wheels|Jeep|1:64||1|0|0||||0
+HW26-JNR58|Formula 1|Hot Wheels|Other|1:64||1|0|0||||0
+HW26-JNN04|Other|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW26-JNF04|Elite 64|Hot Wheels|Lamborghini|1:64||1|0|0||||0
+HW26-JNF07|Elite 64|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JGV38|Other|Hot Wheels|Volkswagen|1:64||1|0|0||||0
+HW26-HWR92|Elite 64|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW26-JTG62|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JNL72|Other|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW26-JCP43|Elite 64|Hot Wheels|Mazda|1:64||1|0|0||||0
+HW26-JCP45|Elite 64|Hot Wheels|Mercedes-Benz|1:64||1|0|0||||0
+HW26-JWT48|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JWK47|Other|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW26-JWB72|Other|Hot Wheels|Lamborghini|1:64||1|0|0||||0
+HW26-JJY49|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW24-HXT02|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW25-JCP67|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW26-JKC06|Red Line Club|Hot Wheels|Mazda|1:64||1|0|0||||0
+HW26-JJY69|Red Line Club|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JMG42|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JPM47|Red Line Club|Hot Wheels|Datsun|1:64||1|0|0||||0
+HW26-JJY53|Red Line Club|Hot Wheels|Dodge|1:64||1|0|0||||0
+HW26-JJY51|Elite 64|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW26-JJY61|Red Line Club|Hot Wheels|Volkswagen|1:64||1|0|0||||0
+HW25-JGL48|Other|Hot Wheels|Citroën|1:64||1|0|0||||0
+HW26-JPM48|Red Line Club|Hot Wheels|Ferrari|1:64||1|0|0||||0
+HW24-HWF10|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JRR44|Other|Hot Wheels|Audi|1:64||0|0|0||||0
+HW26-JRR34|Other|Hot Wheels|Mazda|1:64||0|0|0||||0
+HW26-JRR48|Other|Hot Wheels|Subaru|1:64||0|0|0||||0
+HW26-JRR45|Other|Hot Wheels|Ford|1:64||0|0|0||||0
