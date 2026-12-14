@@ -14,5 +14,6 @@
 14-feature-reviews.html
 15-redesign-step-7b.html
 16-redesign-wide-1.html
-17-redesign-step-6-start.html
-18-feature-plan-a-start.html
+17-redesign-tab-bar-docked.html
+18-redesign-step-6-start.html
+19-feature-plan-a-start.html

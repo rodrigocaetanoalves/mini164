@@ -8610,3 +8610,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html, four changes exactly as given: Step 7B phone() returns true; Step 7B media query (max-width:767px) became (min-width:0px); Step 7 #m164val media query the same; the REDESIGN WIDE 1 block inserted as one line after Step 7B, before </body>.
 - sync_from_live.py updated builder/src/blocks (08 and 15 changed, 16-redesign-wide-1.html added, Step 6 moved to 17 with the same bytes). Scratch build matched byte for byte (diff_live.py exit 0, bundle p/app-15dc45edcdb9.js unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors. (The step 7B entry above was first dated 14 Dec by mistake; UK date was 13 Dec.)
+
+## 14 Dec 2026: Redesign tab bar docked on phones (Claude)
+
+- index.html: the REDESIGN TAB BAR DOCKED block inserted as one line straight after REDESIGN WIDE 1, before </body>, exactly as given. Nothing else changed.
+- sync_from_live.py added builder/src/blocks/17-redesign-tab-bar-docked.html; Step 6 and Plan A start blocks renumbered to 18 and 19 with the same bytes. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.
