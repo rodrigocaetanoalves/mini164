@@ -8646,3 +8646,10 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html, two changes exactly as given: inside FEATURE REVIEWS each other member's review now carries data-id (and data-hid when hidden); the FEATURE REVIEW REPORTS block inserted as one line at the end, straight after <!-- /FEATURE SHOP PRICES --> and before </body>. Uses the Lead Developer's review_reports table and admin_set_review_hidden RPC.
 - sync_from_live.py updated builder/src/blocks/14-feature-reviews.html and added 24-feature-review-reports.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors. Reporting and hiding need Supabase, which is blocked from this session; Rodrigo's session tested them with mocked rows.
+
+## 14 Dec 2026: Redesign wide 4, Community side column (Claude)
+
+- index.html: the REDESIGN WIDE 4 block inserted as one line at the end, straight after <!-- /FEATURE REVIEW REPORTS --> and before </body>, exactly as given. Nothing else changed. Reads only the existing collector_card, profile_face, my_rank, leaderboard and events_feed functions.
+- sync_from_live.py added builder/src/blocks/25-redesign-wide-4.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors. The column's data needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked rows.
+- After this push index.html is handed to the Lead Developer for Step 8.
