@@ -8634,3 +8634,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the REDESIGN WIDE 3 block inserted as one line at the end, straight after <!-- /FEATURE PLAN A GATES --> and before </body>, exactly as given. Nothing else changed.
 - sync_from_live.py added builder/src/blocks/22-redesign-wide-3.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 14 Dec 2026: Feature shop prices card on the car page (Claude)
+
+- index.html: the FEATURE SHOP PRICES block inserted as one line at the end, straight after <!-- /REDESIGN WIDE 3 --> and before </body>, exactly as given. Nothing else changed. It only reads the Lead Developer's market_retail_metrics and market_observations tables.
+- sync_from_live.py added builder/src/blocks/23-feature-shop-prices.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors. The card itself needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked rows.
