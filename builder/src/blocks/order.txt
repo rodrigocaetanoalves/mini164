@@ -15,5 +15,6 @@
 15-redesign-step-7b.html
 16-redesign-wide-1.html
 17-redesign-tab-bar-docked.html
-18-redesign-step-6-start.html
-19-feature-plan-a-start.html
+18-redesign-wide-2.html
+19-redesign-step-6-start.html
+20-feature-plan-a-start.html

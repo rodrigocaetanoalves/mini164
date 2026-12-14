@@ -8616,3 +8616,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the REDESIGN TAB BAR DOCKED block inserted as one line straight after REDESIGN WIDE 1, before </body>, exactly as given. Nothing else changed.
 - sync_from_live.py added builder/src/blocks/17-redesign-tab-bar-docked.html; Step 6 and Plan A start blocks renumbered to 18 and 19 with the same bytes. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 14 Dec 2026: Redesign wide 2, maker title, range tabs and filters column (Claude)
+
+- index.html: the REDESIGN WIDE 2 block inserted as one line straight after REDESIGN TAB BAR DOCKED, before </body>, exactly as given. Nothing else changed.
+- sync_from_live.py added builder/src/blocks/18-redesign-wide-2.html; Step 6 and Plan A start blocks renumbered to 19 and 20 with the same bytes. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.
