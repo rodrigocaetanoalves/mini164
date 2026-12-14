@@ -21,3 +21,4 @@
 21-feature-plan-a-gates.html
 22-redesign-wide-3.html
 23-feature-shop-prices.html
+24-feature-review-reports.html
