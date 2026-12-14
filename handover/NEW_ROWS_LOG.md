@@ -8676,3 +8676,10 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html, two changes exactly as given: REDESIGN WIDE 3 replaced whole (checked: the only difference is that its cards are now placed after Step 4's #m164views instead of swapping places with it); the REDESIGN WIDE 8 block (garage switch and share button from 1024 px) inserted as one line at the end, after <!-- /FIX STEP 8 SAFE AREA --> and before </body>.
 - sync_from_live.py updated builder/src/blocks/22-redesign-wide-3.html and added 33-redesign-wide-8.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 14 Dec 2026: Garage card, where it is kept, loaned to, all copies, Next car (Claude)
+
+- index.html: the whole REDESIGN STEP 7B block replaced with the new one, exactly as given (it keeps phone() returning true and the min-width:0px rule). Adds per copy "Where it is kept" (cp.loc) and "Loaned to" (cp.ln), a button to give every copy of a version the same condition, price, date, shop and place, and a Next car button in the copy sheet. Nothing else changed.
+- sync_from_live.py updated builder/src/blocks/15-redesign-step-7b.html only. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.
+- Note: the bundle's old "Your copies" panel (now hidden at every width by Step 7B) rebuilds copies with only c, x, pd, v and pdt, so saving from it would drop s, loc and ln. It is not reachable while Step 7B hides it.
