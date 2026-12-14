@@ -8653,3 +8653,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - sync_from_live.py added builder/src/blocks/25-redesign-wide-4.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors. The column's data needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked rows.
 - After this push index.html is handed to the Lead Developer for Step 8.
+
+## 14 Dec 2026: Shop prices outliers, Wide 4 fix, Wide 5 and Wide 6 (Claude)
+
+- index.html, four changes exactly as given: FEATURE SHOP PRICES replaced whole (a listing above 2.5 times the typical price is left out of the range and said so); REDESIGN WIDE 4 replaced whole (the collector card hides when collector_card cannot be read); REDESIGN WIDE 5 (Nearby in this range under the photos, from 1024 px) and REDESIGN WIDE 6 (five main buttons on tablets) inserted as one line each at the end, after the Lead Developer's FEATURE ADMIN CENTRE START block.
+- sync_from_live.py updated builder/src/blocks/23 and 25 and added 28-redesign-wide-5.html and 29-redesign-wide-6.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.

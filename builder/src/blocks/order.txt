@@ -25,3 +25,5 @@
 25-redesign-wide-4.html
 26-redesign-step-8-start.html
 27-feature-admin-centre-start.html
+28-redesign-wide-5.html
+29-redesign-wide-6.html
