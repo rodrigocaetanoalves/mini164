@@ -21,6 +21,7 @@ No force push. No full rebuild from hosted.py.
 - 14 Dec 2026, 01:12 UK: Claude. Plan A gates for Claude's blocks (Select, My lists, car page market value). Files: index.html, builder/src (via sync_from_live.py), handover/WORKBOARD.md, handover/NEW_ROWS_LOG.md. No catalogue rows.
 - 14 Dec 2026, 01:20 UK: Claude. Redesign wide 3 (Closest to done and My lists cards on My garage from 1024 px). Files: index.html, builder/src (via sync_from_live.py), handover/WORKBOARD.md, handover/NEW_ROWS_LOG.md. No catalogue rows.
 - 14 Dec 2026, 01:29 UK: Claude. Feature shop prices card on the car page (reads market_retail_metrics and market_observations). Files: index.html, builder/src (via sync_from_live.py), handover/WORKBOARD.md, handover/NEW_ROWS_LOG.md. No catalogue rows.
+- 14 Dec 2026, 01:27 UK: Cursor agent (Step 8, for the Lead Developer). Phone sign-in screen and the install pop-up. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not touching Claude's blocks or the Plan A blocks. Not touching real member data.
 
 ## Push lock
 
