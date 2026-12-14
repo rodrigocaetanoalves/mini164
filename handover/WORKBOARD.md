@@ -30,10 +30,11 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-- 14 Dec 2026, 02:53 UK: Cursor agent, new release alerts switch. Branch cursor/release-alerts-settings-9b85.
+(none)
 
 ## Done
 
+- 14 Dec 2026, 02:54 UK: push lock cleared after 94b5a6b15 and 5545de073 were pushed on cursor/release-alerts-settings-9b85. Bundle still p/app-15dc45edcdb9.js.
 - 14 Dec 2026, 02:53 UK: 94b5a6b15 on cursor/release-alerts-settings-9b85. Bundle p/app-15dc45edcdb9.js, unchanged. FEATURE RELEASE ALERTS START inserted at the end, after REDESIGN WIDE 6, before </body>, as builder/src/blocks/30-feature-release-alerts-start.html. Settings gains a New release alerts switch, shown only when signed in. It reads release_alerts_enabled when the menu opens and saves with set_release_alerts. A failed save puts the switch back and says so in plain language. Tapping a release alert already opens the first car through the existing notification handler, so this block does not add a second tap. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed on the bundle and on the block script. The 13 signed-in views' controls match. Claude's blocks, #m164rrq and FEATURE ADMIN CENTRE were not edited.
 - 14 Dec 2026, 02:22 UK: 8de5732e5 on cursor/admin-control-centre-631d. Bundle p/app-15dc45edcdb9.js, unchanged. FEATURE ADMIN CENTRE START inserted at the end, after REDESIGN STEP 8 START, before </body>, as builder/src/blocks/27-feature-admin-centre-start.html. A Control centre button sits inside Admin tools and is shown only when AUTH.isAdmin. #m164rrq stays where Claude's block puts it. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed. The 13 signed-in views' controls match for a non-admin. Claude's blocks were not edited.
 - 13 Dec 2026, 23:16 UK: 7072f0303 on cursor/step6-community-profile-26da (Step 6 commit b5df65fa6, merged onto main c151f2122). Bundle p/app-15dc45edcdb9.js, unchanged. Phone community tabs (Activity, People, Rankings, Events) and the social profile. Supabase: public.user_privacy gained show_score, show_badge_count and show_honour, plus public.profile_face. public.featured_badges was checked and not changed. Backup: handover/backups/user_privacy_2026-12-13_step6_before.sql.
