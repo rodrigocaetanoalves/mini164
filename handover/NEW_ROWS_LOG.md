@@ -8689,3 +8689,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the FEATURE VALUE RANGE block inserted as one line at the end, straight after <!-- /REDESIGN WIDE 8 --> and before </body>, exactly as given. Nothing else changed. It only reads market_retail_metrics.
 - sync_from_live.py added builder/src/blocks/34-feature-value-range.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors. The card needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked rows.
+
+## 14 Dec 2026: Feature own photos on the car page (Claude)
+
+- index.html: the FEATURE OWN PHOTOS block inserted as one line at the end, straight after <!-- /FEATURE VALUE RANGE --> (still the last block) and before </body>, exactly as given. Nothing else changed. Uses the Lead Developer's user_photos table, user-photos storage bucket, check-user-photo function and the set_photo_privacy, delete_my_photo and my_paywall_status RPCs.
+- sync_from_live.py added builder/src/blocks/35-feature-own-photos.html and refreshed builder/src/catalogue/prices.json from the daily price refresh (8b337f153). Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors. Uploading needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked storage.

@@ -32,3 +32,4 @@
 32-fix-step-8-safe-area.html
 33-redesign-wide-8.html
 34-feature-value-range.html
+35-feature-own-photos.html
