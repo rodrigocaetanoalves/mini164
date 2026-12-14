@@ -8670,3 +8670,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 
 - index.html: the FIX STEP 8 SAFE AREA block (CSS only, phones) inserted as one line at the end, straight after <!-- /REDESIGN WIDE 7 --> and before </body>, exactly as given. The Lead Developer's Step 8 block was not edited. Cause reported by Rodrigo's session: Step 8 gives #gate.on a 14 px top padding with no iPhone safe-area inset, under a black-translucent status bar with viewport-fit=cover.
 - sync_from_live.py added builder/src/blocks/32-fix-step-8-safe-area.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+
+## 14 Dec 2026: Wide 3 placement fix and Redesign wide 8 (Claude)
+
+- index.html, two changes exactly as given: REDESIGN WIDE 3 replaced whole (checked: the only difference is that its cards are now placed after Step 4's #m164views instead of swapping places with it); the REDESIGN WIDE 8 block (garage switch and share button from 1024 px) inserted as one line at the end, after <!-- /FIX STEP 8 SAFE AREA --> and before </body>.
+- sync_from_live.py updated builder/src/blocks/22-redesign-wide-3.html and added 33-redesign-wide-8.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.
