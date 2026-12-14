@@ -28,10 +28,11 @@ No force push. No full rebuild from hosted.py.
 
 ## Push lock
 
-- 14 Dec 2026, 02:22 UK: Cursor agent, admin control centre, cursor/admin-control-centre-631d.
+(none)
 
 ## Done
 
+- 14 Dec 2026, 02:22 UK: 8de5732e5 on cursor/admin-control-centre-631d. Bundle p/app-15dc45edcdb9.js, unchanged. FEATURE ADMIN CENTRE START inserted at the end, after REDESIGN STEP 8 START, before </body>, as builder/src/blocks/27-feature-admin-centre-start.html. A Control centre button sits inside Admin tools and is shown only when AUTH.isAdmin. #m164rrq stays where Claude's block puts it. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed. The 13 signed-in views' controls match for a non-admin. Claude's blocks were not edited.
 - 13 Dec 2026, 23:16 UK: 7072f0303 on cursor/step6-community-profile-26da (Step 6 commit b5df65fa6, merged onto main c151f2122). Bundle p/app-15dc45edcdb9.js, unchanged. Phone community tabs (Activity, People, Rankings, Events) and the social profile. Supabase: public.user_privacy gained show_score, show_badge_count and show_honour, plus public.profile_face. public.featured_badges was checked and not changed. Backup: handover/backups/user_privacy_2026-12-13_step6_before.sql.
 - 13 Dec 2026, 23:22 UK: 654c0732c on the same branch. The Step 6 block is now builder/src/blocks/15-redesign-step-6-start.html. A scratch build matched the live files byte for byte. Bundle still p/app-15dc45edcdb9.js. Claude's blocks were not edited.
 - 13 Dec 2026, 23:30 UK: Claude, 6829678c8 "Redesign step 7B: one In your garage card on the car page, one copy at a time (Claude)". Bundle p/app-15dc45edcdb9.js, unchanged. REDESIGN STEP 7B block inserted after FEATURE REVIEWS in index.html; sync_from_live.py lifted it to builder/src/blocks/15-redesign-step-7b.html (Step 6 renumbered to 16, bytes unchanged). Scratch rebuild: diff_live.py exit 0, every compared file byte for byte, node --check passed.
