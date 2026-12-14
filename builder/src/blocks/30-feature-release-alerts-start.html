@@ -1,0 +1,133 @@
+<!-- FEATURE RELEASE ALERTS START (14 Dec 2026, Cursor agent for the Lead Developer): a New release alerts switch in Settings, shown only when signed in. It reads public.release_alerts_enabled when the menu opens and saves with public.set_release_alerts. A daily notice of kind catalogue already opens its first car through the app's own notification handler, so this block does not add a second tap. Undo: delete everything between the two FEATURE RELEASE ALERTS START markers. -->
+<style id="feat-release-alerts">
+#m164relrow{flex-direction:column;align-items:stretch;gap:0;padding-bottom:4px}
+#m164relrow[hidden]{display:none!important}
+#m164relrow .skinhead{padding-bottom:2px}
+#m164rel{width:100%;min-height:44px;justify-content:space-between;gap:10px}
+#m164rel .privlab{font:600 13.5px/1.3 Inter,system-ui,sans-serif;color:var(--tx)}
+#m164rel .privsw{margin-left:auto}
+#m164rel[aria-checked="true"] .privdot{background:var(--acc)}
+#m164rel[aria-checked="true"] .privdot::after{transform:translateX(11px)}
+#m164rel:disabled{opacity:.55}
+#m164relhint{margin:0 8px 2px;font:500 12.5px/1.35 Inter,system-ui,sans-serif;color:var(--tx2)}
+#m164relmsg{margin:2px 8px 6px;font:600 12.5px/1.35 Inter,system-ui,sans-serif;color:var(--tx)}
+#m164relmsg:empty{display:none}
+#m164relmsg.bad{color:var(--danger)}
+</style>
+<script>
+(function(){
+  if(typeof AUTH!=="object"||!AUTH||typeof AUTH.restJSON!=="function") return;
+  var row=null, btn=null, msg=null, known=null, busy=false, wasOpen=false, gen=0;
+  function signed(){
+    try{ return !!AUTH.me; }catch(e){ return false; }
+  }
+  function menu(){ return document.getElementById("skinmenu"); }
+  function open(){
+    var m=menu();
+    return !!(m&&m.classList.contains("on"));
+  }
+  function say(t, bad){
+    if(!msg) return;
+    msg.textContent=t||"";
+    msg.className=bad?"bad":"";
+  }
+  function paint(on){
+    if(!btn) return;
+    btn.setAttribute("aria-checked", on?"true":"false");
+  }
+  function place(){
+    var m=menu();
+    if(!m) return;
+    if(!row||!row.isConnected){
+      row=document.createElement("div");
+      row.className="skinrow";
+      row.id="m164relrow";
+      row.hidden=true;
+      row.innerHTML='<p class="skinhead">Notifications</p>'
+        +'<button type="button" class="skinopt" id="m164rel" role="switch" aria-checked="true" aria-describedby="m164relhint" disabled>'
+        +'<span class="privlab">New release alerts</span>'
+        +'<span class="sw privsw" aria-hidden="true"><i class="privdot"></i></span></button>'
+        +'<p id="m164relhint">One notice a day when cars you might like are added to the catalogue.</p>'
+        +'<p id="m164relmsg" role="status" aria-live="polite"></p>';
+      var priv=document.getElementById("privopt");
+      var anchor=priv&&priv.closest(".skinrow");
+      if(anchor&&anchor.parentNode===m) anchor.insertAdjacentElement("afterend", row);
+      else m.appendChild(row);
+      btn=document.getElementById("m164rel");
+      msg=document.getElementById("m164relmsg");
+      btn.addEventListener("click", onToggle);
+    }
+    row.hidden=!signed();
+  }
+  function load(){
+    var n=++gen;
+    known=null;
+    if(btn) btn.disabled=true;
+    say("Reading your setting.");
+    AUTH.restJSON("/rpc/release_alerts_enabled",{method:"POST",body:"{}"}).then(function(v){
+      if(n!==gen) return;
+      if(v!==true&&v!==false){
+        say("Could not read this setting. Open Settings again.", true);
+        return;
+      }
+      known=v;
+      paint(v);
+      if(btn) btn.disabled=false;
+      say("");
+    },function(){
+      if(n!==gen) return;
+      say("Could not read this setting. Open Settings again.", true);
+    });
+  }
+  function onToggle(e){
+    e.preventDefault();
+    e.stopPropagation();
+    if(!btn||btn.disabled||busy||known!==true&&known!==false) return;
+    var prev=known, next=!prev, n=++gen;
+    busy=true;
+    btn.disabled=true;
+    paint(next);
+    say("Saving.");
+    AUTH.restJSON("/rpc/set_release_alerts",{method:"POST",body:JSON.stringify({p_on:next})}).then(function(v){
+      if(n!==gen) return;
+      if(v!==true&&v!==false){
+        known=prev;
+        paint(prev);
+        say(prev?"That did not save. Alerts are still on.":"That did not save. Alerts are still off.", true);
+        return;
+      }
+      known=v;
+      paint(v);
+      say(v?"Saved. Alerts are on.":"Saved. Alerts are off.");
+    },function(){
+      if(n!==gen) return;
+      known=prev;
+      paint(prev);
+      say(prev?"That did not save. Alerts are still on.":"That did not save. Alerts are still off.", true);
+    }).then(function(){
+      if(n!==gen) return;
+      busy=false;
+      if(btn) btn.disabled=false;
+    });
+  }
+  function tick(){
+    place();
+    if(!row) return;
+    if(!signed()){
+      row.hidden=true;
+      known=null;
+      wasOpen=false;
+      gen++;
+      return;
+    }
+    row.hidden=false;
+    var isOpen=open();
+    if(isOpen&&!wasOpen) load();
+    if(!isOpen&&wasOpen){ gen++; known=null; say(""); }
+    wasOpen=isOpen;
+  }
+  setInterval(tick, 400);
+  tick();
+})();
+</script>
+<!-- /FEATURE RELEASE ALERTS START -->

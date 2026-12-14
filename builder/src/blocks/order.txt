@@ -27,3 +27,4 @@
 27-feature-admin-centre-start.html
 28-redesign-wide-5.html
 29-redesign-wide-6.html
+30-feature-release-alerts-start.html
