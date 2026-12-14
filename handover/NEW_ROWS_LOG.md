@@ -8665,3 +8665,8 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the REDESIGN WIDE 7 block (CSS only) inserted as one line at the end, straight after the Lead Developer's <!-- /FEATURE RELEASE ALERTS START --> and before </body>, exactly as given. Nothing else changed.
 - sync_from_live.py added builder/src/blocks/31-redesign-wide-7.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 14 Dec 2026: Fix, phone sign-in screen safe area (Claude)
+
+- index.html: the FIX STEP 8 SAFE AREA block (CSS only, phones) inserted as one line at the end, straight after <!-- /REDESIGN WIDE 7 --> and before </body>, exactly as given. The Lead Developer's Step 8 block was not edited. Cause reported by Rodrigo's session: Step 8 gives #gate.on a 14 px top padding with no iPhone safe-area inset, under a black-translucent status bar with viewport-fit=cover.
+- sync_from_live.py added builder/src/blocks/32-fix-step-8-safe-area.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).

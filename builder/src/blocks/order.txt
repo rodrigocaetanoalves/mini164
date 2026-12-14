@@ -29,3 +29,4 @@
 29-redesign-wide-6.html
 30-feature-release-alerts-start.html
 31-redesign-wide-7.html
+32-fix-step-8-safe-area.html
