@@ -5146,5 +5146,806 @@ html.m164-plana-free .kpi.tap[data-tab="buy"] b{display:none!important}
 })();
 </script>
 <!-- /REDESIGN STEP 8 START -->
+<!-- FEATURE ADMIN CENTRE START (14 Dec 2026): an administrator's control centre, opened from a Control centre button inside the Admin tools sheet. The button is shown only when AUTH.isAdmin. The database still refuses every call for anyone else. Search members, open one, and read their summary, cars, access, titles and history. Every change asks for a confirm and then shows what happened. The car number for a new car is chosen from the catalogue search already in the application, with its name and picture. Undo: delete everything between the two FEATURE ADMIN CENTRE START markers. -->
+<style id="feat-admin-centre">
+#m164accgo{margin:0 0 16px}
+#m164acc{position:fixed;z-index:90;top:0;left:0;right:0;bottom:0;display:none;background:rgba(0,0,0,.55);color:var(--tx)}
+#m164acc.on{display:flex;justify-content:center;align-items:stretch}
+#m164acc .box{background:var(--bg);color:var(--tx);width:min(880px,100%);display:flex;flex-direction:column;min-height:0;min-width:0}
+#m164acc .hd{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);flex:none}
+#m164acc .hd h2{flex:1;min-width:0;margin:0;font:800 17px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#m164acc .hd button,#m164acc .bd button,#m164acc .ask button{appearance:none;cursor:pointer}
+#m164acc .x,#m164acc .back{min-height:42px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 13.5px Inter,system-ui,sans-serif}
+#m164acc .msg{flex:none;margin:0;padding:8px 14px 0;font:600 13.5px/1.4 Inter,system-ui,sans-serif;color:var(--tx)}
+#m164acc .msg:empty{display:none}
+#m164acc .msg.good{color:var(--own)}
+#m164acc .msg.bad{color:var(--danger)}
+#m164acc .bd{flex:1;min-height:0;overflow:auto;padding:12px 14px 20px;-webkit-overflow-scrolling:touch}
+#m164acc .lead{margin:0 0 12px;font:500 13.5px/1.45 Inter,system-ui,sans-serif;color:var(--tx2)}
+#m164acc label{display:block;margin:0 0 4px;font:600 12.5px/1.3 Inter,system-ui,sans-serif;color:var(--tx2)}
+#m164acc input,#m164acc select,#m164acc textarea{width:100%;box-sizing:border-box;min-height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);padding:8px 10px;font:500 14.5px Inter,system-ui,sans-serif}
+#m164acc textarea{min-height:72px;resize:vertical}
+#m164acc .row{display:flex;gap:8px;align-items:center;margin-top:8px}
+#m164acc .row > *{min-width:0}
+#m164acc .grow{flex:1}
+#m164acc button.go,#m164acc button.stop,#m164acc button.quiet{min-height:42px;padding:0 14px;border-radius:12px;border:1px solid var(--line);font:700 14px Inter,system-ui,sans-serif}
+#m164acc button.go{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+#m164acc button.stop{background:transparent;color:var(--danger);border-color:var(--danger)}
+#m164acc button.quiet{background:var(--card);color:var(--tx)}
+#m164acc button.go[disabled],#m164acc button.stop[disabled],#m164acc button.quiet[disabled]{opacity:.55;cursor:default}
+#m164acc .find{display:flex;gap:8px;align-items:flex-end}
+#m164acc .find .grow{flex:1}
+#m164acc .mem,#m164acc .car,#m164acc .act{display:flex;flex-wrap:wrap;gap:10px;align-items:center;width:100%;text-align:left;margin:8px 0 0;padding:10px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--tx)}
+#m164acc .car > button,#m164acc .act > button{flex:none}
+#m164acc button.mem,#m164acc button.car{cursor:pointer}
+#m164acc .mem b,#m164acc .car b,#m164acc .act b{display:block;font:700 14px/1.3 Inter,system-ui,sans-serif}
+#m164acc .mem i,#m164acc .car i,#m164acc .act i{display:block;margin-top:2px;font:500 12.5px/1.35 Inter,system-ui,sans-serif;font-style:normal;color:var(--tx2)}
+#m164acc .mem span,#m164acc .car span{flex:1;min-width:0}
+#m164acc .thumb,#m164acc .ph{width:56px;height:40px;flex:none;border-radius:8px;background:var(--card2);object-fit:contain}
+#m164acc .ph{display:inline-block}
+#m164acc .tabs{display:flex;gap:6px;overflow-x:auto;margin:12px 0;padding-bottom:2px}
+#m164acc .tabs button{flex:none;min-height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx2);font:700 13px Inter,system-ui,sans-serif}
+#m164acc .tabs button.on,#m164acc .chips button.on,#m164acc .hit.on{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+#m164acc .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+#m164acc .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}
+#m164acc .stat i{display:block;font:600 11.5px/1.3 Inter,system-ui,sans-serif;font-style:normal;color:var(--tx2)}
+#m164acc .stat b{display:block;margin-top:2px;font:800 14.5px/1.3 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+#m164acc .block{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+#m164acc .block h3{margin:0 0 8px;font:800 14px/1.3 Inter,system-ui,sans-serif}
+#m164acc .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+#m164acc .chips button{min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 12.5px Inter,system-ui,sans-serif}
+#m164acc .hit{display:flex;gap:10px;align-items:center;width:100%;text-align:left;margin:6px 0 0;padding:8px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--tx);min-height:52px}
+#m164acc .hit b{display:block;font:700 13.5px/1.3 Inter,system-ui,sans-serif}
+#m164acc .hit i{display:block;font:600 12px/1.3 Inter,system-ui,sans-serif;font-style:normal;color:var(--tx2)}
+#m164acc .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#m164acc .ask{flex:none;border-top:1px solid var(--line);background:var(--card);padding:12px 14px 14px}
+#m164acc .ask[hidden]{display:none}
+#m164acc .ask p{margin:0 0 8px;font:700 14px/1.4 Inter,system-ui,sans-serif}
+#m164acc button:focus-visible,#m164acc input:focus-visible,#m164acc select:focus-visible,#m164acc textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (max-width:767px){
+  #m164acc{bottom:max(66px, calc(48px + env(safe-area-inset-bottom, 0px)));background:var(--bg)}
+  body:has(.drawer.on) #m164acc, body:has(#gate.on) #m164acc{bottom:0}
+  #m164acc .box{width:100%;min-height:100%}
+  #m164acc .stats,#m164acc .grid2{grid-template-columns:1fr}
+}
+@media (min-width:768px){
+  #m164acc{align-items:center;padding:24px}
+  #m164acc .box{border:1px solid var(--line);border-radius:22px;max-height:min(860px, calc(100vh - 48px))}
+}
+</style>
+<script>
+(function(){
+  var S = {
+    open:false, q:"", members:null, mtotal:0, moff:0,
+    user:null, overview:null, lists:null, tab:"cars",
+    cars:null, cfilter:"all", csearch:"", coff:0, ctotal:0, removed:null,
+    titles:null, actions:null, atotal:0, aoff:0,
+    showAdd:false, pick:null, hits:[],
+    add:{q:"", state:"owned", qty:"1", paid:"", date:"", condition:"", source:"", note:"", want:"0"},
+    access:{status:"trialing", days:"30", note:"", extra:"0", enote:""},
+    titleNote:"", titleId:"",
+    confirm:null, busy:false, msg:"", kind:"",
+    seq:0, hold:""
+  };
+  var PLAIN = {
+    admin_only:"Only an administrator can do that.",
+    car_already_in_collection:"That car is already in this collection.",
+    billing_row_present:"This member pays through Paddle; use extra car slots instead.",
+    no_admin_access_row:"There is no admin access to change.",
+    title_already_held:"They already hold that title.",
+    title_not_held:"They do not hold that title.",
+    unknown_title:"That title is not one an administrator can grant.",
+    founding_title_protected:"The founding title cannot be changed here.",
+    member_not_found:"No member was found for that account.",
+    car_not_found:"That car is not in this collection.",
+    removal_not_found:"That removed car could not be found.",
+    end_in_the_past:"That end date is in the past.",
+    bad_car_number:"That car number is not valid.",
+    bad_condition:"That condition is too long.",
+    bad_note:"That note is too long.",
+    bad_paid:"That paid amount is not valid.",
+    bad_qty:"Quantity must be from 1 to 999.",
+    bad_source:"That source is too long.",
+    bad_state:"That state is not valid.",
+    bad_want:"Want must be from 0 to 3.",
+    bad_days:"Days must be from 1 to 3,650.",
+    bad_status:"That access status is not valid.",
+    bad_filter:"That filter is not valid.",
+    bad_extra_slots:"Extra slots must be a whole number from 0 to 5,000."
+  };
+  var FILTERS = [["all","All"],["owned","Owned"],["on_order","On order"],["want","Want"],["wishlist","Wishlist"]];
+  var STATES = [["owned","Owned"],["on_order","On order"],["wishlist","Wishlist"]];
+  var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+  function el(id){ return document.getElementById(id); }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function isAdmin(){ try { return typeof AUTH==="object" && !!AUTH && !!AUTH.isAdmin; } catch(e){ return false; } }
+  function signed(){ try { return typeof AUTH==="object" && !!AUTH && !!AUTH.me && typeof AUTH.restJSON==="function"; } catch(e){ return false; } }
+  function asObj(r){
+    if(typeof r==="string"){ try { return JSON.parse(r); } catch(e){ return null; } }
+    return r && typeof r==="object" ? r : null;
+  }
+  function plainError(err){
+    var s = String(err && err.message || err || "");
+    var m = s.match(/\[([^\]]+)\]\s*([\s\S]*)$/);
+    var tail = (m ? m[2] : s).trim();
+    var word = (tail.split(/[\s,;:]+/)[0] || "").replace(/[^a-z0-9_]/gi, "");
+    if(PLAIN[word]) return PLAIN[word];
+    if(PLAIN[tail]) return PLAIN[tail];
+    if(/^bad_/.test(word)) return "That value is not valid.";
+    var found = s.match(/\b(admin_only|car_already_in_collection|billing_row_present|no_admin_access_row|title_already_held|title_not_held|unknown_title|founding_title_protected|member_not_found|car_not_found|removal_not_found|end_in_the_past|bad_[a-z0-9_]+)\b/);
+    if(found && PLAIN[found[1]]) return PLAIN[found[1]];
+    if(found && /^bad_/.test(found[1])) return "That value is not valid.";
+    return "That did not save. Check the connection and try again.";
+  }
+  function rpc(name, args){
+    return AUTH.restJSON("/rpc/" + name, { method:"POST", body: JSON.stringify(args || {}) }).then(asObj);
+  }
+  function num(v){ var n = Number(v); return isFinite(n) ? n.toLocaleString("en-GB") : ""; }
+  function when(s){
+    if(!s) return "";
+    var d = new Date(s);
+    if(isNaN(d.getTime())) return String(s).slice(0, 10);
+    return d.getDate() + " " + MON[d.getMonth()] + " " + d.getFullYear();
+  }
+  function cash(v){
+    if(v==null || v==="") return "";
+    var n = Number(v);
+    if(!isFinite(n)) return String(v);
+    try { if(typeof money==="function") return money(n); } catch(e){}
+    return "\u00a3" + n.toLocaleString("en-GB", { minimumFractionDigits:2, maximumFractionDigits:2 });
+  }
+  function intOf(s, fallback){
+    if(String(s==null?"":s).trim()==="") return fallback;
+    var n = Number(s);
+    return isFinite(n) ? Math.round(n) : NaN;
+  }
+  function textOrNull(s){ s = String(s||"").trim(); return s ? s.slice(0, 500) : null; }
+  function say(text, kind){
+    S.msg = text || ""; S.kind = kind || "";
+    var m = el("m164accmsg");
+    if(!m) return;
+    m.textContent = S.msg;
+    m.className = "msg" + (S.kind ? " " + S.kind : "");
+  }
+  function carRec(n){
+    try { return (typeof byNum!=="undefined" && byNum && byNum.get) ? byNum.get(n) : null; } catch(e){ return null; }
+  }
+  function carName(n){ var d = carRec(n); return (d && d.t) ? d.t : ""; }
+  function safeSrc(s){
+    s = String(s||"");
+    if(/^https?:\/\//i.test(s) || /^p\//.test(s) || /^\//.test(s) || /^data:image\//i.test(s)) return s;
+    return "";
+  }
+  function carImg(n){
+    try { if(typeof imgSrc==="function") return safeSrc(imgSrc(carRec(n))); } catch(e){}
+    return "";
+  }
+  function thumb(src, alt){
+    src = safeSrc(src);
+    return src ? '<img class="thumb" alt="'+esc(alt||"")+'" src="'+esc(src)+'">' : '<span class="ph" aria-hidden="true"></span>';
+  }
+
+  function shell(){
+    if(el("m164acc")) return;
+    var root = document.createElement("div");
+    root.id = "m164acc";
+    root.hidden = true;
+    root.setAttribute("role", "dialog");
+    root.setAttribute("aria-modal", "true");
+    root.setAttribute("aria-label", "Control centre");
+    root.innerHTML = '<div class="box"><div class="hd"><button type="button" class="back" id="m164accback" hidden>Members</button><h2 id="m164acctitle">Control centre</h2><button type="button" class="x" data-act="close">Close</button></div><p class="msg" id="m164accmsg" role="status"></p><div class="bd" id="m164accbd"></div><div class="ask" id="m164accask" hidden></div></div>';
+    document.body.appendChild(root);
+    root.addEventListener("click", onClick);
+    root.addEventListener("input", onInput);
+    root.addEventListener("change", onInput);
+  }
+  function paintAsk(){
+    var box = el("m164accask");
+    if(!box) return;
+    var c = S.confirm;
+    if(!c){ box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    var reason = c.reason ? '<label for="m164accreason">Reason</label><textarea id="m164accreason" maxlength="500" placeholder="Why this change is being made"></textarea>' : "";
+    box.innerHTML = '<p>'+esc(c.text)+'</p>'+reason+'<div class="row"><button type="button" class="go" data-act="confirm"'+(S.busy?' disabled':'')+'>'+(S.busy?'Working\u2026':'Confirm')+'</button><button type="button" class="quiet" data-act="cancel-ask"'+(S.busy?' disabled':'')+'>Cancel</button></div>';
+    if(c.reason){ var t = el("m164accreason"); if(t) t.focus(); }
+  }
+  function ask(text, fn, opts){
+    S.confirm = { text:text, fn:fn, reason: !!(opts && opts.reason) };
+    say("", "");
+    paintAsk();
+  }
+  function runConfirm(){
+    var c = S.confirm;
+    if(!c || S.busy) return;
+    var reason = null;
+    if(c.reason){
+      var t = el("m164accreason");
+      reason = ((t && t.value) || "").trim();
+      if(!reason){ say("Add a short reason first.", "bad"); return; }
+    }
+    S.busy = true; paintAsk();
+    Promise.resolve().then(function(){ return c.fn(reason); }).then(function(){
+      S.confirm = null; S.busy = false; paintAsk();
+    }, function(err){
+      S.confirm = null; S.busy = false; say(plainError(err), "bad"); paintAsk();
+    });
+  }
+
+  function header(){
+    var title = el("m164acctitle"), back = el("m164accback");
+    if(title){
+      var name = "";
+      if(S.user && S.overview && S.overview.profile){
+        name = S.overview.profile.display_name || S.overview.profile.username || S.overview.profile.email || "Member";
+      }
+      title.textContent = name || "Control centre";
+    }
+    if(back) back.hidden = !S.user;
+  }
+  function keepFocus(paintFn){
+    var bd = el("m164accbd");
+    var active = document.activeElement;
+    var aid = (active && bd && bd.contains(active) && active.id) ? active.id : "";
+    var pos = aid ? active.selectionStart : null;
+    paintFn();
+    if(!aid) return;
+    var n = el(aid);
+    if(!n || !n.focus) return;
+    n.focus();
+    try { if(pos!=null && n.setSelectionRange) n.setSelectionRange(pos, pos); } catch(e){}
+  }
+  function paint(){
+    shell();
+    header();
+    var bd = el("m164accbd");
+    if(!bd) return;
+    keepFocus(function(){ bd.innerHTML = S.user ? memberHtml() : searchHtml(); });
+    var msg = el("m164accmsg");
+    if(msg){ msg.textContent = S.msg; msg.className = "msg" + (S.kind ? " " + S.kind : ""); }
+  }
+  function searchHtml(){
+    var list = "";
+    if(S.members===null) list = '<p class="lead">Search by name, username or email. Nothing is listed until you search.</p>';
+    else if(!S.members.length) list = '<p class="lead">No members matched.</p>';
+    else {
+      list = S.members.map(function(m){
+        var sub = [m.username ? "@"+m.username : "", m.email || "", m.role || "", m.account_state || ""].filter(Boolean).join(" · ");
+        var cars = (m.cars_held!=null || m.cars_total!=null) ? (num(m.cars_held||0)+" held · "+num(m.cars_total||0)+" cars") : "";
+        return '<button type="button" class="mem" data-act="open-member" data-id="'+esc(m.id)+'"><span><b>'+esc(m.display_name || m.username || m.email || "Member")+'</b><i>'+esc(sub)+(cars ? " · "+esc(cars) : "")+'</i></span></button>';
+      }).join("");
+      if(S.members.length < S.mtotal) list += '<div class="row"><button type="button" class="quiet" data-act="more-members">Show more</button></div>';
+      list = '<p class="lead">'+num(S.mtotal)+' matched. Read only until you confirm a change.</p>' + list;
+    }
+    return '<p class="lead">Read only until you confirm a change.</p><div class="find"><div class="grow"><label for="m164accq">Find a member</label><input id="m164accq" type="search" autocomplete="off" enterkeyhint="search" value="'+esc(S.q)+'" placeholder="Name, username or email"></div><button type="button" class="go" data-act="search">Search</button></div>' + list;
+  }
+
+  function stat(k, v){ return '<div class="stat"><i>'+esc(k)+'</i><b>'+esc(v||"none")+'</b></div>'; }
+  function allowanceText(a){
+    if(!a) return "Not loaded";
+    if(a.unlimited){
+      var why = a.unlimited_reason ? " ("+a.unlimited_reason+")" : "";
+      return "No limit"+why+". Held "+num(a.held)+".";
+    }
+    var s = "Held "+num(a.held)+" of "+num(a.effective_allowance)+".";
+    if(a.headroom!=null) s += " "+num(a.headroom)+" free.";
+    if(a.extra_slots) s += " Extra slots "+num(a.extra_slots)+".";
+    if(a.enforcing===false) s += " Not being enforced.";
+    return s;
+  }
+  function entitlementText(rows){
+    rows = rows || [];
+    if(!rows.length) return "None";
+    return rows.map(function(e){
+      var bits = [e.status || e.plan_code || "Access"];
+      if(e.plan_code && e.status && e.plan_code!==e.status) bits[0] = e.plan_code+" · "+e.status;
+      if(e.current_period_end) bits.push("until "+when(e.current_period_end));
+      if(e.provider) bits.push(e.provider);
+      if(e.cancel_at_period_end) bits.push("cancels at period end");
+      return bits.join(", ");
+    }).join("; ");
+  }
+  function titleNames(rows){
+    rows = rows || [];
+    if(!rows.length) return "None";
+    return rows.map(function(t){ return t.name || t.badge_id || "Title"; }).join(", ");
+  }
+  function collectionText(c){
+    if(!c) return "Not loaded";
+    return "Owned "+num(c.owned||0)+", on order "+num(c.on_order||0)+", want "+num(c.want||0)+", wishlist "+num(c.wishlist||0)+(c.custom ? ", custom "+num(c.custom) : "")+(c.paid_total!=null ? ". Paid "+cash(c.paid_total) : "");
+  }
+  function summaryHtml(){
+    var o = S.overview;
+    if(!o) return '<p class="lead">Loading this member\u2026</p>';
+    var acct = o.account || {}, prof = o.profile || {};
+    var h = '<div class="stats">';
+    h += stat("State", acct.state || "");
+    h += stat("Allowance", allowanceText(acct.allowance));
+    h += stat("Entitlements", entitlementText(o.entitlements));
+    h += stat("Titles", titleNames(o.titles));
+    h += stat("Collection", collectionText(o.collection));
+    var listLine = "None";
+    if(S.lists && S.lists.length){
+      listLine = S.lists.slice(0, 6).map(function(l){ return (l.name||"List")+" ("+num(l.cars_count||0)+")"; }).join(", ");
+      if(S.lists.length>6) listLine += " +"+(S.lists.length-6)+" more";
+    } else if(o.lists && o.lists.count) listLine = num(o.lists.count);
+    h += stat("Lists", listLine);
+    h += '</div>';
+    var bits = [];
+    if(prof.username) bits.push("@"+prof.username);
+    if(prof.email) bits.push(prof.email);
+    if(prof.role) bits.push(prof.role);
+    if(prof.kind) bits.push(prof.kind);
+    if(bits.length) h += '<p class="lead">'+esc(bits.join(" · "))+'</p>';
+    if(o.plan_a && (o.plan_a.code || o.plan_a.bonus_slots)){
+      h += '<p class="lead">Plan A'+(o.plan_a.code ? ": "+esc(o.plan_a.code) : "")+(o.plan_a.bonus_slots ? ". Bonus slots "+esc(num(o.plan_a.bonus_slots)) : "")+'.</p>';
+    }
+    return h;
+  }
+  function memberHtml(){
+    var tabs = [["cars","Cars"],["access","Access"],["titles","Titles"],["history","History"]].map(function(t){
+      return '<button type="button" data-act="tab" data-tab="'+t[0]+'"'+(S.tab===t[0]?' class="on"':'')+'>'+t[1]+'</button>';
+    }).join("");
+    return summaryHtml() + '<div class="tabs" role="tablist">'+tabs+'</div>' + (S.tab==="cars"?carsHtml():S.tab==="access"?accessHtml():S.tab==="titles"?titlesHtml():historyHtml());
+  }
+  function carsHtml(){
+    var chips = FILTERS.map(function(f){
+      return '<button type="button" data-act="car-filter" data-filter="'+f[0]+'"'+(S.cfilter===f[0]?' class="on"':'')+'>'+f[1]+'</button>';
+    }).join("");
+    var rows = "";
+    if(S.cars===null) rows = '<p class="lead">Loading cars\u2026</p>';
+    else if(!S.cars.length) rows = '<p class="lead">No cars in this filter.</p>';
+    else {
+      rows = S.cars.map(function(r){
+        var name = carName(r.car_number);
+        var meta = [r.status||"", r.qty!=null ? "qty "+r.qty : "", r.want ? "want "+r.want : "", r.paid!=null ? "paid "+cash(r.paid) : "", r.is_custom ? "custom" : ""].filter(Boolean).join(" · ");
+        return '<div class="car"><span>'+thumb(carImg(r.car_number), name||r.car_number)+'</span><span><b>'+esc(name||r.car_number)+'</b><i>'+esc(r.car_number)+(meta?" · "+esc(meta):"")+'</i></span><button type="button" class="stop" data-act="remove-car" data-n="'+esc(r.car_number)+'">Remove</button></div>';
+      }).join("");
+      if(S.cars.length < S.ctotal) rows += '<div class="row"><button type="button" class="quiet" data-act="more-cars">Show more</button></div>';
+    }
+    var gone = "";
+    if(S.removed && S.removed.length){
+      gone = '<div class="block"><h3>Removed cars</h3>'+S.removed.map(function(r){
+        var back = r.restored_at ? '<i>Restored '+esc(when(r.restored_at))+'</i>' : '<button type="button" class="quiet" data-act="restore-car" data-id="'+esc(r.removal_id)+'" data-n="'+esc(r.car_number)+'">Restore</button>';
+        return '<div class="car"><span>'+thumb(carImg(r.car_number), r.car_number)+'</span><span><b>'+esc(carName(r.car_number)||r.car_number)+'</b><i>'+esc(r.car_number)+' · '+esc(r.reason||"No reason")+' · '+esc(when(r.removed_at))+'</i></span>'+back+'</div>';
+      }).join("")+'</div>';
+    } else if(S.removed) gone = '<div class="block"><h3>Removed cars</h3><p class="lead">None waiting to be restored.</p></div>';
+    return '<div class="chips">'+chips+'</div><div class="find"><div class="grow"><label for="m164acccq">Search these cars</label><input id="m164acccq" type="search" autocomplete="off" value="'+esc(S.csearch)+'" placeholder="Number or name"></div></div>'
+      + rows
+      + '<div class="block"><h3>Add a car</h3><p class="lead">Pick the car from the catalogue. The number is taken from that pick, with its name and picture.</p>'
+      + '<label for="m164accat">Catalogue search</label><input id="m164accat" type="search" autocomplete="off" value="'+esc(S.add.q)+'" placeholder="Number or name">'
+      + '<div id="m164acchits">'+hitsHtml()+'</div>'
+      + (S.pick ? '<p class="lead">Picked: '+esc(S.pick.t)+' ('+esc(S.pick.n)+'). <button type="button" class="quiet" data-act="clear-pick">Clear</button></p>' : '<p class="lead">No car picked yet.</p>')
+      + '<div class="grid2"><div><label for="m164accst">State</label><select id="m164accst">'+STATES.map(function(s){ return '<option value="'+s[0]+'"'+(S.add.state===s[0]?' selected':'')+'>'+s[1]+'</option>'; }).join("")+'</select></div>'
+      + '<div><label for="m164accqty">Quantity</label><input id="m164accqty" inputmode="numeric" value="'+esc(S.add.qty)+'"></div>'
+      + '<div><label for="m164accpaid">Paid</label><input id="m164accpaid" inputmode="decimal" value="'+esc(S.add.paid)+'" placeholder="Optional"></div>'
+      + '<div><label for="m164accdate">Date paid</label><input id="m164accdate" type="date" value="'+esc(S.add.date)+'"></div>'
+      + '<div><label for="m164acccond">Condition</label><input id="m164acccond" maxlength="30" value="'+esc(S.add.condition)+'"></div>'
+      + '<div><label for="m164accsrc">Source</label><input id="m164accsrc" maxlength="80" value="'+esc(S.add.source)+'"></div>'
+      + '<div><label for="m164accwant">Want (0 to 3)</label><input id="m164accwant" inputmode="numeric" value="'+esc(S.add.want)+'"></div></div>'
+      + '<label for="m164accnote">Note</label><input id="m164accnote" maxlength="500" value="'+esc(S.add.note)+'">'
+      + '<div class="row"><button type="button" class="go" data-act="add-car">Add this car</button></div></div>'
+      + gone;
+  }
+  function hitsHtml(){
+    if(!S.add.q || S.add.q.trim().length<2) return "";
+    if(!S.hits.length) return '<p class="lead">No catalogue match.</p>';
+    return S.hits.map(function(h, i){
+      var on = S.pick && S.pick.n===h.n;
+      return '<button type="button" class="hit'+(on?' on':'')+'" data-act="pick-car" data-i="'+i+'">'+thumb(h.img, h.t)+'<span><b>'+esc(h.t)+'</b><i>'+esc(h.n)+(h.m?' · '+esc(h.m):'')+'</i></span></button>';
+    }).join("");
+  }
+  function accessHtml(){
+    var a = (S.overview && S.overview.account) || {};
+    if(S.access.extra==="" || S.access.extra==null) S.access.extra = String((a.allowance && a.allowance.extra_slots) || 0);
+    return '<p class="lead">'+esc(entitlementText(S.overview && S.overview.entitlements))+'</p>'
+      + '<div class="block"><h3>Grant access</h3><div class="grid2"><div><label for="m164accstatus">Status</label><select id="m164accstatus"><option value="trialing"'+(S.access.status==="trialing"?' selected':'')+'>Trial</option><option value="active"'+(S.access.status==="active"?' selected':'')+'>Active</option></select></div>'
+      + '<div><label for="m164accdays">Days</label><input id="m164accdays" inputmode="numeric" value="'+esc(S.access.days)+'"></div></div>'
+      + '<label for="m164accanote">Note</label><input id="m164accanote" maxlength="500" value="'+esc(S.access.note)+'">'
+      + '<div class="row"><button type="button" class="go" data-act="grant">Grant access</button><button type="button" class="quiet" data-act="extend">Extend</button><button type="button" class="stop" data-act="end">End access</button></div></div>'
+      + '<div class="block"><h3>Extra car slots</h3><p class="lead">Use this when the member pays through Paddle.</p><div class="grid2"><div><label for="m164accextra">Extra slots (0 to 5,000)</label><input id="m164accextra" inputmode="numeric" value="'+esc(S.access.extra)+'"></div>'
+      + '<div><label for="m164accenote">Note</label><input id="m164accenote" maxlength="500" value="'+esc(S.access.enote)+'"></div></div>'
+      + '<div class="row"><button type="button" class="go" data-act="slots">Set extra slots</button></div></div>';
+  }
+  function titlesHtml(){
+    var held = (S.overview && S.overview.titles) || [];
+    var heldIds = {};
+    held.forEach(function(t){ if(t.badge_id) heldIds[t.badge_id] = 1; });
+    var opts = (S.titles||[]).filter(function(t){ return !heldIds[t.badge_id]; });
+    var grant = opts.length ? '<label for="m164acctitleid">Title</label><select id="m164acctitleid">'+opts.map(function(t){ return '<option value="'+esc(t.badge_id)+'"'+(S.titleId===t.badge_id?' selected':'')+'>'+esc(t.name||t.badge_id)+'</option>'; }).join("")+'</select><label for="m164acctnote">Note</label><input id="m164acctnote" maxlength="500" value="'+esc(S.titleNote)+'"><div class="row"><button type="button" class="go" data-act="grant-title">Grant title</button></div>' : '<p class="lead">Every title that can be granted is already held, or the list is still loading.</p>';
+    var mine = held.length ? held.map(function(t){
+      return '<div class="car"><span><b>'+esc(t.name||t.badge_id)+'</b><i>'+esc(t.blurb||t.badge_id||"")+'</i></span><button type="button" class="stop" data-act="revoke-title" data-id="'+esc(t.badge_id)+'" data-name="'+esc(t.name||t.badge_id)+'">Revoke</button></div>';
+    }).join("") : '<p class="lead">No titles held.</p>';
+    return '<div class="block"><h3>Held</h3>'+mine+'</div><div class="block"><h3>Grant a title</h3>'+grant+'</div>';
+  }
+  function historyHtml(){
+    if(S.actions===null) return '<p class="lead">Loading history\u2026</p>';
+    if(!S.actions.length) return '<p class="lead">No admin actions for this member.</p>';
+    var rows = S.actions.map(function(r){
+      var name = String(r.action||"Action").replace(/_/g, " ");
+      var extra = [r.note||"", brief(r.before), brief(r.after)].filter(Boolean).join(" · ");
+      return '<div class="act"><span><b>'+esc(name)+'</b><i>'+esc(when(r.created_at))+(extra ? " · "+esc(extra) : "")+'</i></span></div>';
+    }).join("");
+    if(S.actions.length < S.atotal) rows += '<div class="row"><button type="button" class="quiet" data-act="more-actions">Show more</button></div>';
+    return '<p class="lead">'+num(S.atotal)+' actions.</p>'+rows;
+  }
+  function brief(v){
+    if(v==null || v==="") return "";
+    if(typeof v!=="object") return String(v).slice(0, 140);
+    var bits = [];
+    ["car_number","status","name","badge_id","state","extra"].forEach(function(k){
+      if(v[k]!=null && typeof v[k]!=="object") bits.push(String(v[k]));
+    });
+    if(bits.length) return bits.join(", ").slice(0, 140);
+    try { return JSON.stringify(v).slice(0, 140); } catch(e){ return ""; }
+  }
+
+  function catalogueHits(text){
+    var q0 = String(text||"").trim();
+    var hits = [], seen = {};
+    function push(d){
+      if(!d || !d.n || d.k || seen[d.n]) return;
+      seen[d.n] = 1;
+      var img = "";
+      try { if(typeof imgSrc==="function") img = safeSrc(imgSrc(d)); } catch(e){}
+      hits.push({ n:d.n, t:d.t || d.n, m:d.m || "", img:img });
+    }
+    if(q0.length<2 || typeof DATA==="undefined" || !DATA) return hits;
+    try {
+      if(typeof byNum!=="undefined" && byNum && byNum.get){
+        push(byNum.get(q0) || byNum.get(q0.toUpperCase()));
+      }
+    } catch(e){}
+    if(typeof matchesQ!=="function" || typeof q==="undefined") return hits.slice(0, 8);
+    var prev = q;
+    q = q0;
+    try { if(typeof clearSearchCache==="function") clearSearchCache(); } catch(e){}
+    try {
+      for(var i=0;i<DATA.length && hits.length<8;i++){
+        var d = DATA[i];
+        if(!d || d.k) continue;
+        if(matchesQ(d)) push(d);
+      }
+    } finally {
+      q = prev;
+      try { if(typeof clearSearchCache==="function") clearSearchCache(); } catch(e){}
+    }
+    return hits.slice(0, 8);
+  }
+  function paintHits(){
+    var box = el("m164acchits");
+    if(box) box.innerHTML = hitsHtml();
+  }
+
+  function loadMembers(reset){
+    if(!isAdmin()){ say(PLAIN.admin_only, "bad"); return; }
+    if(reset) S.moff = 0;
+    var n = ++S.seq, off = S.moff;
+    rpc("admin_search_members", { p_query: S.q.trim() || null, p_limit: 25, p_offset: off }).then(function(r){
+      if(n!==S.seq || S.user) return;
+      r = r || {};
+      var rows = r.members || [];
+      S.mtotal = Number(r.total||rows.length);
+      S.members = off ? (S.members||[]).concat(rows) : rows;
+      S.moff = off + rows.length;
+      paint();
+    }, function(err){ if(n===S.seq) say(plainError(err), "bad"); });
+  }
+  function loadOverview(){
+    var id = S.user, n = ++S.seq;
+    S.overview = null; S.lists = null;
+    return rpc("admin_member_overview", { p_user: id }).then(function(r){
+      if(S.user!==id) return;
+      S.overview = r || {};
+      var extra = S.overview.account && S.overview.account.allowance && S.overview.account.allowance.extra_slots;
+      if(extra!=null && document.activeElement && document.activeElement.id!=="m164accextra") S.access.extra = String(extra);
+      paint();
+      return rpc("admin_member_lists", { p_user: id });
+    }).then(function(r){
+      if(!r || S.user!==id) return;
+      S.lists = (r && r.lists) || [];
+      paint();
+    }, function(err){ if(S.user===id) say(plainError(err), "bad"); });
+  }
+  function loadCars(reset){
+    var id = S.user;
+    if(reset){ S.coff = 0; S.cars = null; }
+    var off = S.coff;
+    return rpc("admin_member_cars", { p_user:id, p_filter:S.cfilter, p_search:S.csearch.trim()||null, p_limit:50, p_offset:off }).then(function(r){
+      if(S.user!==id || S.tab!=="cars") return;
+      r = r || {};
+      var rows = r.rows || [];
+      S.ctotal = Number(r.total||0);
+      S.cars = off ? (S.cars||[]).concat(rows) : rows;
+      S.coff = off + rows.length;
+      paint();
+    }, function(err){ say(plainError(err), "bad"); });
+  }
+  function loadRemoved(){
+    var id = S.user;
+    return rpc("admin_list_removed_cars", { p_user:id, p_limit:50 }).then(function(r){
+      if(S.user!==id) return;
+      S.removed = (r && r.removed) || [];
+      if(S.tab==="cars") paint();
+    }, function(err){ say(plainError(err), "bad"); });
+  }
+  function loadTitles(){
+    if(S.titles) return;
+    rpc("admin_list_titles", {}).then(function(r){
+      S.titles = (r && r.titles) || [];
+      if(S.tab==="titles") paint();
+    }, function(err){ say(plainError(err), "bad"); });
+  }
+  function loadActions(reset){
+    var id = S.user;
+    if(reset){ S.aoff = 0; S.actions = null; }
+    var off = S.aoff;
+    rpc("admin_list_actions", { p_user:id, p_limit:50, p_offset:off }).then(function(r){
+      if(S.user!==id || S.tab!=="history") return;
+      r = r || {};
+      var rows = r.rows || [];
+      S.atotal = Number(r.total||0);
+      S.actions = off ? (S.actions||[]).concat(rows) : rows;
+      S.aoff = off + rows.length;
+      paint();
+    }, function(err){ say(plainError(err), "bad"); });
+  }
+  function openMember(id){
+    S.user = id; S.tab = "cars"; S.confirm = null; S.pick = null; S.hits = [];
+    S.cars = null; S.removed = null; S.cfilter = "all"; S.csearch = ""; S.coff = 0;
+    S.actions = null; S.aoff = 0; S.showAdd = false;
+    say("", "");
+    paint(); paintAsk();
+    loadOverview(); loadCars(true); loadRemoved(); loadTitles();
+  }
+  function refreshAfterWrite(){
+    var tab = S.tab;
+    return Promise.resolve(loadOverview()).then(function(){
+      if(tab==="cars") return Promise.all([loadCars(true), loadRemoved()]);
+      if(tab==="history") return loadActions(true);
+      if(tab==="titles") paint();
+    });
+  }
+
+  function onSearchCars(){
+    S.cars = null; S.coff = 0; paint(); loadCars(true);
+  }
+  var timers = {};
+  function later(key, fn, ms){
+    clearTimeout(timers[key]);
+    timers[key] = setTimeout(fn, ms);
+  }
+  function onInput(e){
+    var t = e.target;
+    if(!t || !t.id) return;
+    if(t.id==="m164accq"){ S.q = t.value; later("mem", function(){ loadMembers(true); }, 280); return; }
+    if(t.id==="m164acccq"){ S.csearch = t.value; later("cars", onSearchCars, 280); return; }
+    if(t.id==="m164accat"){
+      S.add.q = t.value;
+      if(S.pick && t.value!==S.pick.n && t.value!==S.pick.t) S.pick = null;
+      later("hits", function(){ S.hits = catalogueHits(S.add.q); paintHits(); }, 180);
+      return;
+    }
+    var map = { m164accst:"state", m164accqty:"qty", m164accpaid:"paid", m164accdate:"date", m164acccond:"condition", m164accsrc:"source", m164accwant:"want", m164accnote:"note" };
+    if(map[t.id]) S.add[map[t.id]] = t.value;
+    if(t.id==="m164accstatus") S.access.status = t.value;
+    if(t.id==="m164accdays") S.access.days = t.value;
+    if(t.id==="m164accanote") S.access.note = t.value;
+    if(t.id==="m164accextra") S.access.extra = t.value;
+    if(t.id==="m164accenote") S.access.enote = t.value;
+    if(t.id==="m164acctitleid") S.titleId = t.value;
+    if(t.id==="m164acctnote") S.titleNote = t.value;
+  }
+
+  function stateWord(s){ return s==="on_order" ? "on order" : (s==="wishlist" ? "wishlist" : "owned"); }
+  function onAdd(){
+    if(!S.pick || !S.pick.n){ say("Pick a car from the catalogue first.", "bad"); return; }
+    var state = S.add.state || "owned";
+    var qty = intOf(S.add.qty, 1);
+    var want = intOf(S.add.want, 0);
+    var paid = String(S.add.paid||"").trim();
+    if(state!=="wishlist" && (!isFinite(qty) || qty<1 || qty>999)){ say(PLAIN.bad_qty, "bad"); return; }
+    if(!isFinite(want) || want<0 || want>3){ say(PLAIN.bad_want, "bad"); return; }
+    var paidN = null;
+    if(paid){
+      paidN = Number(paid);
+      if(!isFinite(paidN) || paidN<0 || paidN>1000000){ say(PLAIN.bad_paid, "bad"); return; }
+    }
+    var label = S.pick.t + " (" + S.pick.n + ")";
+    var args = {
+      p_user:S.user, p_car_number:S.pick.n, p_state:state, p_qty: state==="wishlist"?1:qty,
+      p_paid:paidN, p_paid_date:S.add.date || null, p_condition:textOrNull(S.add.condition),
+      p_source:textOrNull(S.add.source), p_note:textOrNull(S.add.note), p_want:want
+    };
+    ask("Add "+label+" to this collection as "+stateWord(state)+"?", function(){
+      return rpc("admin_add_car", args).then(function(r){
+        var a = (r && r.allowance) || {};
+        var tail = "";
+        if(a.unlimited) tail = " Held "+num(a.held)+", with no limit.";
+        else if(a.held!=null && a.effective_allowance!=null) tail = " Held "+num(a.held)+" of "+num(a.effective_allowance)+".";
+        say("Car added."+(r && r.over_allowance ? " They are over the allowance." : "")+tail, "good");
+        S.pick = null; S.add.q = ""; S.hits = [];
+        return refreshAfterWrite();
+      });
+    });
+  }
+  function onGrant(){
+    var days = intOf(S.access.days, 30);
+    if(!isFinite(days) || days<1 || days>3650){ say(PLAIN.bad_days, "bad"); return; }
+    var status = S.access.status==="active" ? "active" : "trialing";
+    var note = textOrNull(S.access.note);
+    var word = status==="active" ? "active access" : "a trial";
+    ask("Grant "+word+" for "+days+" days?", function(){
+      return rpc("admin_grant_access", { p_user:S.user, p_status:status, p_days:days, p_note:note }).then(function(){
+        say(status==="active" ? "Active access granted." : "Trial granted.", "good");
+        return refreshAfterWrite();
+      });
+    });
+  }
+  function onExtend(){
+    var days = intOf(S.access.days, 30);
+    if(!isFinite(days) || days<1 || days>3650){ say(PLAIN.bad_days, "bad"); return; }
+    var note = textOrNull(S.access.note);
+    ask("Extend access by "+days+" days?", function(){
+      return rpc("admin_extend_access", { p_user:S.user, p_days:days, p_note:note }).then(function(){
+        say("Access extended.", "good");
+        return refreshAfterWrite();
+      });
+    });
+  }
+  function onEnd(){
+    var note = textOrNull(S.access.note);
+    ask("End this admin access?", function(){
+      return rpc("admin_end_access", { p_user:S.user, p_note:note }).then(function(){
+        say("Access ended.", "good");
+        return refreshAfterWrite();
+      });
+    });
+  }
+  function onSlots(){
+    var n = intOf(S.access.extra, NaN);
+    if(!isFinite(n) || n<0 || n>5000){ say(PLAIN.bad_extra_slots, "bad"); return; }
+    var note = textOrNull(S.access.enote);
+    ask("Set extra car slots to "+n+"?", function(){
+      return rpc("admin_set_extra_slots", { p_user:S.user, p_extra:n, p_note:note }).then(function(){
+        say("Extra slots set to "+n+".", "good");
+        return refreshAfterWrite();
+      });
+    });
+  }
+  function onGrantTitle(){
+    var id = S.titleId || (el("m164acctitleid") && el("m164acctitleid").value);
+    if(!id){ say("Pick a title first.", "bad"); return; }
+    var rec = (S.titles||[]).filter(function(t){ return t.badge_id===id; })[0] || {};
+    var note = textOrNull(S.titleNote);
+    ask("Grant the title "+(rec.name||id)+"?", function(){
+      return rpc("admin_grant_title", { p_user:S.user, p_badge_id:id, p_note:note }).then(function(){
+        say("Title granted.", "good");
+        return refreshAfterWrite();
+      });
+    });
+  }
+
+  function onClick(e){
+    var b = e.target.closest && e.target.closest("[data-act]");
+    if(!b || !el("m164acc").contains(b)) return;
+    var act = b.getAttribute("data-act");
+    if(act==="close"){ close(); return; }
+    if(act==="cancel-ask"){ if(S.busy) return; S.confirm = null; paintAsk(); return; }
+    if(act==="confirm"){ runConfirm(); return; }
+    if(S.confirm) return;
+    if(act==="search"){ loadMembers(true); return; }
+    if(act==="more-members"){ loadMembers(false); return; }
+    if(act==="open-member"){ openMember(b.getAttribute("data-id")); return; }
+    if(act==="back"){ S.user = null; S.confirm = null; paint(); paintAsk(); return; }
+    if(act==="tab"){
+      S.tab = b.getAttribute("data-tab"); paint();
+      if(S.tab==="cars" && S.cars===null){ loadCars(true); loadRemoved(); }
+      if(S.tab==="history" && S.actions===null) loadActions(true);
+      if(S.tab==="titles") loadTitles();
+      return;
+    }
+    if(act==="car-filter"){ S.cfilter = b.getAttribute("data-filter"); onSearchCars(); return; }
+    if(act==="more-cars"){ loadCars(false); return; }
+    if(act==="pick-car"){ S.pick = S.hits[+b.getAttribute("data-i")] || null; if(S.pick) S.add.q = S.pick.n; paint(); return; }
+    if(act==="clear-pick"){ S.pick = null; paint(); return; }
+    if(act==="add-car"){ onAdd(); return; }
+    if(act==="remove-car"){
+      var n = b.getAttribute("data-n");
+      ask("Remove "+(carName(n)||n)+" ("+n+") from this collection?", function(reason){
+        return rpc("admin_remove_car", { p_user:S.user, p_car_number:n, p_reason:reason }).then(function(){
+          say("Car removed. You can restore it from Removed cars.", "good");
+          return refreshAfterWrite();
+        });
+      }, { reason:true });
+      return;
+    }
+    if(act==="restore-car"){
+      var rid = b.getAttribute("data-id"), rn = b.getAttribute("data-n");
+      ask("Restore "+(carName(rn)||rn)+" ("+rn+") to this collection?", function(){
+        return rpc("admin_restore_car", { p_removal_id:rid }).then(function(){
+          say("Car restored.", "good");
+          return refreshAfterWrite();
+        });
+      });
+      return;
+    }
+    if(act==="grant"){ onGrant(); return; }
+    if(act==="extend"){ onExtend(); return; }
+    if(act==="end"){ onEnd(); return; }
+    if(act==="slots"){ onSlots(); return; }
+    if(act==="grant-title"){ onGrantTitle(); return; }
+    if(act==="revoke-title"){
+      var bid = b.getAttribute("data-id"), bname = b.getAttribute("data-name") || bid;
+      ask("Revoke the title "+bname+"?", function(){
+        return rpc("admin_revoke_title", { p_user:S.user, p_badge_id:bid, p_note:textOrNull(S.titleNote) }).then(function(){
+          say("Title revoked.", "good");
+          return refreshAfterWrite();
+        });
+      });
+      return;
+    }
+    if(act==="more-actions") loadActions(false);
+  }
+
+  function open(){
+    if(!isAdmin()) return;
+    try { if(typeof closeDrawer==="function") closeDrawer(); } catch(e){}
+    ["adminx","acctx"].forEach(function(id){
+      var b = el(id), mask = el(id==="adminx" ? "adminmask" : "acctmask");
+      if(b && mask && !mask.hidden) b.click();
+    });
+    shell();
+    S.open = true;
+    S.hold = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    var root = el("m164acc");
+    root.hidden = false;
+    root.classList.add("on");
+    paint();
+    var q = el("m164accq");
+    if(q) q.focus();
+  }
+  function close(){
+    S.open = false; S.confirm = null; S.busy = false;
+    var root = el("m164acc");
+    if(root){ root.classList.remove("on"); root.hidden = true; }
+    document.body.style.overflow = S.hold || "";
+    paintAsk();
+  }
+  function ensureEntry(){
+    var host = el("acctadmin");
+    var btn = el("m164accgo");
+    if(!isAdmin() || !host || !host.parentNode){
+      if(btn) btn.remove();
+      if(S.open) close();
+      return;
+    }
+    if(!btn){
+      btn = document.createElement("div");
+      btn.id = "m164accgo";
+      btn.innerHTML = '<p class="fl">Control centre</p><p class="hint" style="margin:0 0 8px">Look up a member, then their cars, access, titles and history. Nothing changes until you confirm.</p><button type="button" class="iconbtn" id="m164accopen" style="width:100%;min-height:42px">Control centre</button>';
+    }
+    if(btn.parentNode!==host.parentNode || btn.nextElementSibling!==host) host.parentNode.insertBefore(btn, host);
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target && e.target.closest && e.target.closest("#m164accopen");
+    if(!b) return;
+    e.preventDefault();
+    open();
+  });
+  document.addEventListener("keydown", function(e){
+    if(!S.open || e.key!=="Escape") return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    if(S.confirm && !S.busy){ S.confirm = null; paintAsk(); return; }
+    if(!S.busy) close();
+  }, true);
+  var tabs = el("m164tabs");
+  if(tabs) tabs.addEventListener("click", function(){ if(S.open) close(); });
+  setInterval(ensureEntry, 500);
+})();
+</script>
+<!-- /FEATURE ADMIN CENTRE START -->
 </body>
 </html>
