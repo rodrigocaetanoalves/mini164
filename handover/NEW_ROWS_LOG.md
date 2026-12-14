@@ -8683,3 +8683,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - sync_from_live.py updated builder/src/blocks/15-redesign-step-7b.html only. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
 - Note: the bundle's old "Your copies" panel rebuilds copies with only c, x, pd, v and pdt when it saves, so it drops s (shop), loc and ln. Step 7B hides it on ordinary car pages, but sets and version pages still show it, so saving a copy there would lose those three fields. This was already true of s before this push.
+
+## 14 Dec 2026: Feature value range on Portfolio (Claude)
+
+- index.html: the FEATURE VALUE RANGE block inserted as one line at the end, straight after <!-- /REDESIGN WIDE 8 --> and before </body>, exactly as given. Nothing else changed. It only reads market_retail_metrics.
+- sync_from_live.py added builder/src/blocks/34-feature-value-range.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors. The card needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked rows.
