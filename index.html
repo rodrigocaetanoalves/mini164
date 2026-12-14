@@ -4852,5 +4852,215 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
 })();
 </script>
 <!-- /REDESIGN STEP 6 START -->
+<!-- FEATURE PLAN A START (13 Dec 2026, Cursor agent for the Lead Developer): Collector plan, switched off until paywall_config.plan_a is true. While that column is false this block draws nothing and changes no control. window.m164Paid() is true when Plan A is off, when the paywall is not enforcing, or when my_paywall_status.state is not free. The server reports subscriber for an active, trialing or past_due subscription whose period has not ended, including an admin-granted trial, and founding for the lifetime accounts. window.m164Upgrade() opens the existing account sheet. Claude's blocks (Select, lists, reviews, share frames, CSV import, the phone garage card, Value and rarity) should call these two. Undo: delete everything between the two FEATURE PLAN A START markers. -->
+<style id="feat-plan-a">
+html.m164-plana-free .c .money .v,
+html.m164-plana-free .pill.p-buy,
+html.m164-plana-free .pill.p-cv,
+html.m164-plana-free .cvp,
+html.m164-plana-free .cvsvg,
+html.m164-plana-free .cvchart,
+html.m164-plana-free #drvalue,
+html.m164-plana-free #drdiff,
+html.m164-plana-free .kpi.tap[data-tab="value"] b,
+html.m164-plana-free .kpi.tap[data-tab="buy"] b{display:none!important}
+#m164planap{position:fixed;z-index:80;left:12px;right:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:18px;padding:14px 14px 12px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (min-width:768px){#m164planap{left:auto;right:24px;bottom:24px;width:min(360px,calc(100% - 48px))}}
+#m164planap p{margin:0 0 12px;font:600 15px/1.4 Inter,system-ui,sans-serif}
+#m164planap .row{display:flex;gap:8px;flex-wrap:wrap}
+#m164planap button{appearance:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--tx);font:700 14px Inter,system-ui,sans-serif;cursor:pointer}
+#m164planap .go{background:var(--acc);border-color:var(--acc);color:var(--onacc,#fff)}
+#m164planaref{margin-top:12px}
+#m164planaref .hint{color:var(--tx2)}
+</style>
+<script>
+(function(){
+  /* Plan A stays dark until the server says plan_a and the paywall is enforcing.
+     A trialing subscription, including the admin-granted trial, is state
+     "subscriber" and is paid. Founding is paid for life. state "free" is the
+     only gated state, and only while the switch is on. */
+  var serverOn = false;
+  var memberPaid = true;
+  var status = null;
+  var asked = false;
+  var navOk = false;
+  var INVITE = "m164_invite";
+  var VIEWS = { buy:1, value:1, stats:1 };
+  var SHOP_LABELS = {
+    "Value":1, "Buyable now":1, "In stock now":1, "Cheapest all in":1,
+    "Priced at retail":1, "Under your ceiling":1
+  };
+
+  function auth(){
+    return (typeof AUTH === "object" && AUTH && typeof AUTH.restJSON === "function") ? AUTH : null;
+  }
+  window.m164Paid = function(){ return !serverOn || memberPaid; };
+  window.m164Upgrade = function(){
+    var acct = document.getElementById("dracct");
+    if(acct){ acct.click(); return; }
+    var mask = document.getElementById("acctmask");
+    if(mask) mask.hidden = false;
+  };
+
+  function prompt(){
+    var box = document.getElementById("m164planap");
+    if(!box){
+      box = document.createElement("div");
+      box.id = "m164planap";
+      box.setAttribute("role", "dialog");
+      box.setAttribute("aria-label", "Part of the Collector plan");
+      box.innerHTML = '<p>Part of the Collector plan</p><div class="row"><button type="button" class="go" id="m164planago">See the Collector plan</button><button type="button" id="m164planax">Not now</button></div>';
+      document.body.appendChild(box);
+      box.querySelector("#m164planago").onclick = function(){ box.remove(); window.m164Upgrade(); };
+      box.querySelector("#m164planax").onclick = function(){ box.remove(); };
+    }
+  }
+
+  function gatedEl(el){
+    if(!el || !el.closest) return null;
+    var byId = el.closest("#scanbtn, #drscan, #exportcsv, #drport, #m164aiscan");
+    if(byId) return byId;
+    var go = el.closest("[data-v],[data-go],[data-tab],[data-m]");
+    if(!go) return null;
+    var v = go.getAttribute("data-v") || go.getAttribute("data-go") || go.getAttribute("data-tab");
+    if(v && VIEWS[v]) return go;
+    var m = go.getAttribute("data-m");
+    if(m === "scan" || m === "csv") return go;
+    return null;
+  }
+
+  document.addEventListener("click", function(e){
+    if(navOk || window.m164Paid()) return;
+    var hit = gatedEl(e.target);
+    if(!hit) return;
+    e.preventDefault();
+    e.stopPropagation();
+    prompt();
+  }, true);
+
+  function scrub(){
+    if(window.m164Paid()) return;
+    var kpis = document.querySelectorAll("#kpis .kpi");
+    for(var i = 0; i < kpis.length; i++){
+      var lab = kpis[i].querySelector("i");
+      if(!lab || !SHOP_LABELS[(lab.textContent || "").trim()]) continue;
+      var b = kpis[i].querySelector("b");
+      if(b) b.textContent = "";
+    }
+    var heads = document.querySelectorAll("#modal h3");
+    for(var h = 0; h < heads.length; h++){
+      if((heads[h].textContent || "").trim() !== "Where to buy") continue;
+      if(heads[h].getAttribute("data-plana") === "1") continue;
+      heads[h].setAttribute("data-plana", "1");
+      heads[h].hidden = true;
+      var n = heads[h].nextElementSibling;
+      while(n && !(n.tagName === "H3")){
+        if(n.classList && (n.classList.contains("shops") || n.classList.contains("shopfx") || n.classList.contains("sub"))) n.hidden = true;
+        n = n.nextElementSibling;
+      }
+    }
+    var cap = document.getElementById("capplan");
+    if(cap && serverOn){
+      var nCars = (status && status.allowance != null) ? status.allowance : 100;
+      var reload = /Reload the page/.test(cap.textContent) ? " Reload the page to see your garage exactly as it is saved." : "";
+      var text = "The free plan holds up to " + nCars + " cars that you own or have on the way. Your want list does not count. Each friend who joins with your link and adds at least 10 cars gives you 25 more, up to 250. The Collector plan lifts the limit." + reload;
+      if(cap.textContent !== text) cap.textContent = text;
+    }
+  }
+
+  function leavePaidViews(){
+    if(window.m164Paid()) return;
+    var cur = "";
+    try{ cur = (typeof view !== "undefined" && view) ? view : ""; }catch(e){}
+    if(!VIEWS[cur]) return;
+    navOk = true;
+    var b = document.querySelector('#tabs [data-v="all"]');
+    if(b) b.click();
+    navOk = false;
+  }
+
+  function paintInvite(sum){
+    if(!serverOn) return;
+    var host = document.getElementById("acctplan");
+    if(!host) return;
+    var box = document.getElementById("m164planaref");
+    if(!box){
+      box = document.createElement("div");
+      box.id = "m164planaref";
+      host.appendChild(box);
+    }
+    if(!sum || !sum.enabled || !sum.link){
+      box.innerHTML = "";
+      return;
+    }
+    var extra = sum.extra_slots || 0;
+    var allowance = (sum.allowance == null) ? "no limit" : String(sum.allowance);
+    box.innerHTML = '<p class="fl">Invite a friend</p>'
+      + '<p class="hint">Each friend who joins with this link, confirms their email and adds at least 10 cars gives you 25 more free cars, up to 250. One reward for each friend. Your own account does not count.</p>'
+      + '<p class="hint" id="m164planalink"></p>'
+      + '<p class="hint">Rewarded friends: ' + (sum.rewarded || 0) + '. Extra free cars: ' + extra + '. Free allowance: ' + allowance + '.</p>'
+      + '<button type="button" class="iconbtn" id="m164planacopy">Copy your link</button>';
+    var link = document.getElementById("m164planalink");
+    if(link) link.textContent = sum.link;
+    var copy = document.getElementById("m164planacopy");
+    if(copy) copy.onclick = function(){
+      var done = function(){ copy.textContent = "Copied"; };
+      if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(sum.link).then(done, done);
+      else done();
+    };
+  }
+
+  function rememberInvite(){
+    if(!serverOn) return;
+    try{
+      var q = new URLSearchParams(location.search || "");
+      var c = (q.get("invite") || "").replace(/\s/g, "").toUpperCase();
+      if(/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{8}$/.test(c)){
+        localStorage.setItem(INVITE, c);
+        q.delete("invite");
+        var t = q.toString();
+        history.replaceState(null, "", location.pathname + (t ? "?" + t : "") + location.hash);
+      }
+    }catch(e){}
+  }
+
+  function attachInvite(){
+    var A = auth();
+    if(!A || !A.me || !serverOn) return;
+    var c = "";
+    try{ c = localStorage.getItem(INVITE) || ""; }catch(e){}
+    if(!c) return;
+    A.restJSON("/rpc/plan_a_attach", { method:"POST", body: JSON.stringify({ p_code: c }) }).then(function(){
+      try{ localStorage.removeItem(INVITE); }catch(e){}
+    }, function(){});
+  }
+
+  function apply(st){
+    status = st || null;
+    serverOn = !!(st && st.plan_a === true && st.enforcing === true);
+    memberPaid = !st || st.state !== "free";
+    document.documentElement.classList.toggle("m164-plana-free", serverOn && !memberPaid);
+    if(!serverOn) return;
+    rememberInvite();
+    attachInvite();
+    leavePaidViews();
+    var A = auth();
+    if(A && A.me){
+      A.restJSON("/rpc/plan_a_summary", { method:"POST", body: "{}" }).then(paintInvite, function(){});
+    }
+    scrub();
+  }
+
+  function tick(){
+    var A = auth();
+    if(!A || !A.me || asked) return;
+    asked = true;
+    A.restJSON("/rpc/my_paywall_status", { method:"POST", body: "{}" }).then(apply, function(){ asked = false; });
+  }
+  setInterval(function(){ tick(); if(serverOn && !memberPaid) scrub(); }, 700);
+  tick();
+})();
+</script>
+<!-- /FEATURE PLAN A START -->
 </body>
 </html>

@@ -1,0 +1,77 @@
+-- Plan A backups, 13 December 2026, before any Plan A change.
+-- Data (not this file) lives in the database:
+--   backup.paywall_config_20261213_plana   (1 row)
+--   backup.paywall_plans_20261213_plana    (2 rows)
+--   backup.entitlements_20261213_plana     (5 rows)
+-- Each backup table has RLS enabled and forced. Grants are postgres only.
+-- No referral tables existed, so none were copied.
+-- This file records the shape of the source tables at backup time.
+-- It does not contain row values, price ids or keys.
+-- The backup tables were taken before paywall_config.plan_a existed.
+
+-- public.paywall_config
+-- id smallint not null default 1, primary key, check (id = 1)
+-- enforcing boolean not null default false
+-- free_cap integer not null default 25, check (free_cap between 0 and 100000)
+-- founding_from timestamptz not null
+-- founding_until timestamptz not null, check (founding_until > founding_from)
+-- founding_badge_id text not null default 'honours-early', check (founding_badge_id like 'honours-%')
+-- founding_badge_name text not null default 'Founding Collector'
+-- updated_at timestamptz not null default now()
+-- At backup: enforcing true, free_cap 25.
+
+-- public.paywall_plans
+-- code text primary key, check (code in ('monthly','yearly'))
+-- label text not null
+-- amount_minor integer not null, check (amount_minor > 0)
+-- currency text not null default 'gbp', check (currency = lower(currency))
+-- billing_interval text not null, check (billing_interval in ('month','year'))
+-- active boolean not null default true
+-- stripe_price_id text unique
+-- app_store_product_id text unique
+-- google_play_product_id text unique
+-- updated_at timestamptz not null default now()
+-- paddle_price_id text unique
+-- At backup: monthly 199 gbp month, yearly 1499 gbp year, both active.
+-- No lifetime plan row, and the checks do not allow one.
+
+-- public.entitlements
+-- primary key (user_id, kind)
+-- user_id uuid not null references auth.users(id) on delete cascade
+-- kind text not null, check (kind in ('founding','subscription'))
+-- provider text not null, check (provider in ('founding','admin','stripe','paddle','app_store','google_play'))
+-- status text not null default 'active',
+--   check (status in ('active','trialing','past_due','incomplete','canceled','expired'))
+-- plan_code text references paywall_plans(code)
+-- provider_customer_id text
+-- provider_subscription_id text
+-- current_period_end timestamptz
+-- cancel_at_period_end boolean not null default false
+-- source_observed_at timestamptz not null default now()
+-- last_event_id text
+-- reason text
+-- founding_notified_at timestamptz
+-- granted_at timestamptz not null default now()
+-- updated_at timestamptz not null default now()
+-- founding rows must have provider founding, status active, and no period end.
+-- subscription rows must use a billing provider.
+-- At backup: 4 active founding rows (Rodrigo, Godofredo, Dwij, Rodolfo) and
+-- 1 canceled subscription (a Paddle test account, account_state free).
+-- No entitlement row was updated or deleted for Plan A.
+-- After this backup, an admin-granted trial was added by someone else
+-- (kind subscription, provider admin, status trialing, current_period_end
+-- 12 January 2027). That row is not in the backup and was not changed.
+-- account_state_for already returns subscriber for it, and the allowance
+-- is unlimited. The page treats that state as paid.
+
+-- Free collections at backup, cars with status in (1, 2):
+-- 0 free members hold more than 100. The largest free collection is 10.
+-- Founding members are not on the free cap. The largest founding collection is 463.
+
+-- Functions replaced after this backup, previous bodies:
+-- private.collection_allowance(uuid) returned null for an active founding row
+-- or a live subscription, otherwise paywall_config.free_cap.
+-- public.my_paywall_status() returned enforcing, free_cap, social_free, held,
+-- allowance, state and founding_badge_name.
+-- private.enforce_collection_cap() was not replaced. It already refuses a new
+-- counted car at the allowance and never deletes a car.
