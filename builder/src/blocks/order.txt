@@ -19,3 +19,4 @@
 19-redesign-step-6-start.html
 20-feature-plan-a-start.html
 21-feature-plan-a-gates.html
+22-redesign-wide-3.html

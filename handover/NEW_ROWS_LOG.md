@@ -8628,3 +8628,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the FEATURE PLAN A GATES block inserted as one line at the end, straight after <!-- /FEATURE PLAN A START --> and before </body>, exactly as given. Nothing else changed. Uses window.m164Paid() and window.m164Upgrade() from the Lead Developer's Plan A block.
 - sync_from_live.py added builder/src/blocks/21-feature-plan-a-gates.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px with Plan A off: no new console errors.
+
+## 14 Dec 2026: Redesign wide 3, garage summary cards (Claude)
+
+- index.html: the REDESIGN WIDE 3 block inserted as one line at the end, straight after <!-- /FEATURE PLAN A GATES --> and before </body>, exactly as given. Nothing else changed.
+- sync_from_live.py added builder/src/blocks/22-redesign-wide-3.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.
