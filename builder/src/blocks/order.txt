@@ -24,3 +24,4 @@
 24-feature-review-reports.html
 25-redesign-wide-4.html
 26-redesign-step-8-start.html
+27-feature-admin-centre-start.html
