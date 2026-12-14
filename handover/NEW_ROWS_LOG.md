@@ -8659,3 +8659,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html, four changes exactly as given: FEATURE SHOP PRICES replaced whole (a listing above 2.5 times the typical price is left out of the range and said so); REDESIGN WIDE 4 replaced whole (the collector card hides when collector_card cannot be read); REDESIGN WIDE 5 (Nearby in this range under the photos, from 1024 px) and REDESIGN WIDE 6 (five main buttons on tablets) inserted as one line each at the end, after the Lead Developer's FEATURE ADMIN CENTRE START block.
 - sync_from_live.py updated builder/src/blocks/23 and 25 and added 28-redesign-wide-5.html and 29-redesign-wide-6.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 14 Dec 2026: Redesign wide 7, collector profile in two columns (Claude)
+
+- index.html: the REDESIGN WIDE 7 block (CSS only) inserted as one line at the end, straight after the Lead Developer's <!-- /FEATURE RELEASE ALERTS START --> and before </body>, exactly as given. Nothing else changed.
+- sync_from_live.py added builder/src/blocks/31-redesign-wide-7.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.
