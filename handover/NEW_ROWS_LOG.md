@@ -8622,3 +8622,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the REDESIGN WIDE 2 block inserted as one line straight after REDESIGN TAB BAR DOCKED, before </body>, exactly as given. Nothing else changed.
 - sync_from_live.py added builder/src/blocks/18-redesign-wide-2.html; Step 6 and Plan A start blocks renumbered to 19 and 20 with the same bytes. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 14 Dec 2026: Plan A gates for Claude's blocks (Claude)
+
+- index.html: the FEATURE PLAN A GATES block inserted as one line at the end, straight after <!-- /FEATURE PLAN A START --> and before </body>, exactly as given. Nothing else changed. Uses window.m164Paid() and window.m164Upgrade() from the Lead Developer's Plan A block.
+- sync_from_live.py added builder/src/blocks/21-feature-plan-a-gates.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px with Plan A off: no new console errors.
