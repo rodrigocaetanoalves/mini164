@@ -5949,5 +5949,138 @@ html.m164-plana-free .kpi.tap[data-tab="buy"] b{display:none!important}
 <!-- /FEATURE ADMIN CENTRE START -->
 <!-- REDESIGN WIDE 5 (14 Dec 2026, Claude, fills the empty space under the photos on the two-column car page): on screens 1024 px and wider, under a car's photos, "Nearby in this range" shows the four releases numbered just before and after it in the same range, with a tick on the ones you have. Tap one to open it. Phones are unchanged. Nothing removed. Undo: delete everything between the two REDESIGN WIDE 5 markers. --> <style id="redesign-wide5"> #m164near{display:none} #mask.on #modal > #m164near.w5off{visibility:hidden} @media (min-width:1024px){ #mask.on #modal > #m164near{display:block;width:calc(52% - 30px);margin:18px 0 20px 20px} #m164near h3{display:flex;align-items:baseline;gap:8px;margin:0 0 10px;font:800 15px/1.2 Inter,system-ui,sans-serif;color:var(--tx)} #m164near h3 span{font:500 12.5px Inter,system-ui,sans-serif;color:var(--tx2)} #m164near .w5g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px} #m164near .w5t{appearance:none;position:relative;display:flex;flex-direction:column;gap:4px;min-width:0;padding:0 0 6px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);color:var(--tx);text-align:left;cursor:pointer} #m164near .w5t:hover{border-color:var(--acc)} #m164near .w5t.cur{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)} #m164near .w5i{aspect-ratio:4/3;width:100%;background:#fff center/contain no-repeat} #m164near .w5i.none{background:color-mix(in srgb,var(--tx) 8%,transparent)} #m164near .w5n{padding:0 8px;font:700 11px JetBrains Mono,ui-monospace,monospace;color:var(--tx2)} #m164near .w5m{padding:0 8px;font:600 12px/1.3 Inter,system-ui,sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:31px} #m164near .w5k{position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:10px;background:#22c55e;color:#fff;font:800 12px/20px Inter,system-ui,sans-serif;text-align:center} #m164near .w5k.way{background:#eab308} } </style> <script> (function(){ var lastSig=""; function el(id){ return document.getElementById(id); } function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); } function wide(){ return window.matchMedia&&window.matchMedia("(min-width:1024px)").matches; } function car(){ var m=el("modal"), h=m&&m.querySelector(".mhead .mnum"); if(!h) return null; try{ var d=byNum.get(h.textContent.trim()); return (d&&!d.k)?d:null; }catch(e){ return null; } } function maker(d){ try{ return (brandsOf(d)||[])[0]||""; }catch(e){ return ""; } } function pic(d){ try{ return imgSrc(d)||""; }catch(e){ return ""; } } function title(d){ return d.t||d.n; } function near(d){ var lk, mk; try{ lk=lineKeyOf(d); }catch(e){ return null; } mk=maker(d); var list=[]; for(var i=0;i<DATA.length;i++){ var x=DATA[i]; if(!x||x.k||x.vof||(x.xc&&!x.o)) continue; try{ if(heldBack(x)) continue; if(lineKeyOf(x)!==lk) continue; }catch(e){ continue; } if(maker(x)!==mk) continue; list.push(x); } if(list.length<3) return null; list.sort(function(a,b){ return String(a.n).localeCompare(String(b.n),"en",{numeric:true}); }); var at=list.indexOf(d); if(at<0) return null; var rest=list.slice(0,at).concat(list.slice(at+1)), from=Math.max(0,Math.min(at-2,rest.length-4)), out=rest.slice(from,from+4); return {items:out,total:list.length,pos:at+1,name:(function(){ try{ return lineName(lk); }catch(e){ return lk; } })()}; } function openIt(n){ var d; try{ d=byNum.get(n); }catch(e){} if(!d) return; var i=current.indexOf(d); if(i<0){ current.push(d); i=current.length-1; } openCard(i); } function tick(){ var mk=el("mask"), box=el("m164near"); if(!mk||!mk.classList.contains("on")||!wide()){ return; } var modal=el("modal"), d=car(); if(!modal||!d||d.vof||!modal.querySelector(":scope > .big")){ if(box) box.remove(); return; } var sig=d.n+"|"+(typeof qtyOf==="function"?"":"")+DATA.length; var r=near(d); if(!r){ if(box) box.remove(); return; } var own=r.items.map(function(x){ return x.o||0; }).join(""); sig+="|"+own; if(!box){ box=document.createElement("section"); box.id="m164near"; box.setAttribute("aria-label","Nearby in this range"); box.addEventListener("click",function(e){ var b=e.target.closest(".w5t"); if(!b||b.classList.contains("cur")) return; openIt(b.getAttribute("data-n")); }); } if(box.getAttribute("data-sig")!==sig){ box.setAttribute("data-sig",sig); box.innerHTML='<h3>Nearby in this range<span>'+esc(r.name)+' · '+r.pos+' of '+r.total+'</span></h3><div class="w5g">'+r.items.map(function(x){ var p=pic(x); return '<button type="button" class="w5t'+(x===d?' cur':'')+'" data-n="'+esc(x.n)+'" title="'+esc(title(x))+'"'+(x===d?' aria-current="true"':'')+'><div class="w5i'+(p?'':' none')+'"'+(p?' style="background-image:url(&quot;'+esc(p)+'&quot;)"':'')+'></div>'+(x.o===1?'<span class="w5k" aria-label="You have it">✓</span>':x.o===2?'<span class="w5k way" aria-label="On the way">✓</span>':'')+'<span class="w5n">'+esc(x.n)+'</span><span class="w5m">'+esc(title(x))+'</span></button>'; }).join("")+'</div>'; } var strip=modal.querySelector(":scope > .strip")||modal.querySelector(":scope > .big"); if(box.previousElementSibling!==strip) strip.insertAdjacentElement("afterend",box); box.classList.remove("w5off"); var mr=modal.getBoundingClientRect(), br=box.getBoundingClientRect(); if(br.height&&br.bottom>mr.bottom-4) box.classList.add("w5off"); } setInterval(tick,600); window.addEventListener("resize",tick); })(); </script> <!-- /REDESIGN WIDE 5 -->
 <!-- REDESIGN WIDE 6 (14 Dec 2026, Claude, from the tablet mock-up Rodrigo approved): tablets get the same five main buttons as phones (Discover, Catalogue, Garage, Community, More), so nobody has to open the menu to move around. On tablets held upright (768 to 1023 px) they sit along the bottom like on phones; on tablets held sideways and small laptops (1024 to 1279 px) they become a slim column down the left. Computers from 1280 px keep the full sidebar. Same buttons, nothing removed. Undo: delete everything between the two REDESIGN WIDE 6 markers. --> <style id="redesign-wide6"> @media (min-width:768px) and (max-width:1023px){ #m164tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;position:fixed;z-index:58;left:0;right:0;bottom:0;padding:4px 24px max(6px,env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,#000);border-top:1px solid var(--line)} body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))} body:has(#gate.on) #m164tabs,body:has(.drawer.on) #m164tabs{display:none} body:not(:has(#gate.on)) .toast{bottom:calc(88px + var(--sab,0px))} body:not(:has(#gate.on)) .bcheer{bottom:88px} body:not(:has(#gate.on)) #m164bar{bottom:88px} } @media (min-width:1024px) and (max-width:1279px){ #m164tabs{display:flex;flex-direction:column;align-items:stretch;gap:4px;position:fixed;z-index:58;left:0;top:0;bottom:0;width:84px;padding:84px 0 16px;box-sizing:border-box;background:color-mix(in srgb,var(--bg) 94%,#000);border-right:1px solid var(--line)} #m164tabs button{min-height:64px} #m164tabs button[data-go="more"]{margin-top:auto} body{padding-left:84px} body:has(#gate.on) #m164tabs,body:has(.drawer.on) #m164tabs{display:none} body:has(#gate.on){padding-left:0} } </style> <!-- /REDESIGN WIDE 6 -->
+<!-- FEATURE RELEASE ALERTS START (14 Dec 2026, Cursor agent for the Lead Developer): a New release alerts switch in Settings, shown only when signed in. It reads public.release_alerts_enabled when the menu opens and saves with public.set_release_alerts. A daily notice of kind catalogue already opens its first car through the app's own notification handler, so this block does not add a second tap. Undo: delete everything between the two FEATURE RELEASE ALERTS START markers. -->
+<style id="feat-release-alerts">
+#m164relrow{flex-direction:column;align-items:stretch;gap:0;padding-bottom:4px}
+#m164relrow[hidden]{display:none!important}
+#m164relrow .skinhead{padding-bottom:2px}
+#m164rel{width:100%;min-height:44px;justify-content:space-between;gap:10px}
+#m164rel .privlab{font:600 13.5px/1.3 Inter,system-ui,sans-serif;color:var(--tx)}
+#m164rel .privsw{margin-left:auto}
+#m164rel[aria-checked="true"] .privdot{background:var(--acc)}
+#m164rel[aria-checked="true"] .privdot::after{transform:translateX(11px)}
+#m164rel:disabled{opacity:.55}
+#m164relhint{margin:0 8px 2px;font:500 12.5px/1.35 Inter,system-ui,sans-serif;color:var(--tx2)}
+#m164relmsg{margin:2px 8px 6px;font:600 12.5px/1.35 Inter,system-ui,sans-serif;color:var(--tx)}
+#m164relmsg:empty{display:none}
+#m164relmsg.bad{color:var(--danger)}
+</style>
+<script>
+(function(){
+  if(typeof AUTH!=="object"||!AUTH||typeof AUTH.restJSON!=="function") return;
+  var row=null, btn=null, msg=null, known=null, busy=false, wasOpen=false, gen=0;
+  function signed(){
+    try{ return !!AUTH.me; }catch(e){ return false; }
+  }
+  function menu(){ return document.getElementById("skinmenu"); }
+  function open(){
+    var m=menu();
+    return !!(m&&m.classList.contains("on"));
+  }
+  function say(t, bad){
+    if(!msg) return;
+    msg.textContent=t||"";
+    msg.className=bad?"bad":"";
+  }
+  function paint(on){
+    if(!btn) return;
+    btn.setAttribute("aria-checked", on?"true":"false");
+  }
+  function place(){
+    var m=menu();
+    if(!m) return;
+    if(!row||!row.isConnected){
+      row=document.createElement("div");
+      row.className="skinrow";
+      row.id="m164relrow";
+      row.hidden=true;
+      row.innerHTML='<p class="skinhead">Notifications</p>'
+        +'<button type="button" class="skinopt" id="m164rel" role="switch" aria-checked="true" aria-describedby="m164relhint" disabled>'
+        +'<span class="privlab">New release alerts</span>'
+        +'<span class="sw privsw" aria-hidden="true"><i class="privdot"></i></span></button>'
+        +'<p id="m164relhint">One notice a day when cars you might like are added to the catalogue.</p>'
+        +'<p id="m164relmsg" role="status" aria-live="polite"></p>';
+      var priv=document.getElementById("privopt");
+      var anchor=priv&&priv.closest(".skinrow");
+      if(anchor&&anchor.parentNode===m) anchor.insertAdjacentElement("afterend", row);
+      else m.appendChild(row);
+      btn=document.getElementById("m164rel");
+      msg=document.getElementById("m164relmsg");
+      btn.addEventListener("click", onToggle);
+    }
+    row.hidden=!signed();
+  }
+  function load(){
+    var n=++gen;
+    known=null;
+    if(btn) btn.disabled=true;
+    say("Reading your setting.");
+    AUTH.restJSON("/rpc/release_alerts_enabled",{method:"POST",body:"{}"}).then(function(v){
+      if(n!==gen) return;
+      if(v!==true&&v!==false){
+        say("Could not read this setting. Open Settings again.", true);
+        return;
+      }
+      known=v;
+      paint(v);
+      if(btn) btn.disabled=false;
+      say("");
+    },function(){
+      if(n!==gen) return;
+      say("Could not read this setting. Open Settings again.", true);
+    });
+  }
+  function onToggle(e){
+    e.preventDefault();
+    e.stopPropagation();
+    if(!btn||btn.disabled||busy||known!==true&&known!==false) return;
+    var prev=known, next=!prev, n=++gen;
+    busy=true;
+    btn.disabled=true;
+    paint(next);
+    say("Saving.");
+    AUTH.restJSON("/rpc/set_release_alerts",{method:"POST",body:JSON.stringify({p_on:next})}).then(function(v){
+      if(n!==gen) return;
+      if(v!==true&&v!==false){
+        known=prev;
+        paint(prev);
+        say(prev?"That did not save. Alerts are still on.":"That did not save. Alerts are still off.", true);
+        return;
+      }
+      known=v;
+      paint(v);
+      say(v?"Saved. Alerts are on.":"Saved. Alerts are off.");
+    },function(){
+      if(n!==gen) return;
+      known=prev;
+      paint(prev);
+      say(prev?"That did not save. Alerts are still on.":"That did not save. Alerts are still off.", true);
+    }).then(function(){
+      if(n!==gen) return;
+      busy=false;
+      if(btn) btn.disabled=false;
+    });
+  }
+  function tick(){
+    place();
+    if(!row) return;
+    if(!signed()){
+      row.hidden=true;
+      known=null;
+      wasOpen=false;
+      gen++;
+      return;
+    }
+    row.hidden=false;
+    var isOpen=open();
+    if(isOpen&&!wasOpen) load();
+    if(!isOpen&&wasOpen){ gen++; known=null; say(""); }
+    wasOpen=isOpen;
+  }
+  setInterval(tick, 400);
+  tick();
+})();
+</script>
+<!-- /FEATURE RELEASE ALERTS START -->
 </body>
 </html>

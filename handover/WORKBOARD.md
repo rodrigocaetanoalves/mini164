@@ -26,6 +26,7 @@ No force push. No full rebuild from hosted.py.
 - 14 Dec 2026, 01:27 UK: Cursor agent (Step 8, for the Lead Developer). Phone sign-in screen and the install pop-up. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not touching Claude's blocks or the Plan A blocks. Not touching real member data.
 - 14 Dec 2026, 01:41 UK: Claude. Redesign wide 4 (Community side column from 1280 px; reads existing RPCs only). Files: index.html, builder/src (via sync_from_live.py), handover/WORKBOARD.md, handover/NEW_ROWS_LOG.md. No catalogue rows. After this push index.html goes to the Lead Developer for Step 8.
 - 14 Dec 2026, 02:34 UK: Claude. Shop prices outlier fix, Wide 4 hide when unreadable, new Wide 5 (Nearby in this range) and Wide 6 (tablet main buttons). Files: index.html, builder/src (via sync_from_live.py), handover/WORKBOARD.md, handover/NEW_ROWS_LOG.md. No catalogue rows.
+- 14 Dec 2026, 02:44 UK: Cursor agent for the Lead Developer. New release alerts switch in Settings. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not touching Claude's blocks, #m164rrq or FEATURE ADMIN CENTRE. Not changing Supabase.
 
 ## Push lock
 
