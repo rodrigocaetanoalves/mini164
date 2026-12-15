@@ -41,3 +41,4 @@
 41-feature-shop-value.html
 42-feature-shops-by-country.html
 43-fix-garage-all-makers.html
+44-fix-shop-checked-wording.html
