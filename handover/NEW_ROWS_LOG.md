@@ -9065,3 +9065,100 @@ Oxford Diecast source: oxforddiecast.co.uk (rank 1). Of 238 Oxford listings, 222
 | 76105012 | Ford | Oxford Diecast Ford Anglia Monaco Red 1:76 | 1:76 |
 | 76105010 | Ford | Oxford Diecast Ford Anglia Spruce Green | 1:76 |
 | 76VWS007CC | Volkswagen | Oxford Diecast VW T1 Van with bottle Coca Cola | 1:76 |
+
+## 15 Dec 2026: IXO, 3 rows; Spark, 26 rows; LookSmart, 56 rows
+
+IXO source: ixomodels.com product search and product pages (rank 1). Of the 188 IXO numbers that one shop alone listed, 90 are already held under IXO's full reference (the shop drops suffixes such as N.22 and LQ), 95 are not on IXO's site, and 3 are new. Codes are IXO's own references.
+
+| Code | Marque | Title | Scale |
+|---|---|---|---|
+| CLC585N.22 | Dodge | DODGE CHARGER Daytona 1969 | 1:43 |
+| CLC407N | Škoda | ŠKODA 440 Spartak 1955 | 1:43 |
+| RAM664 | Škoda | SKODA Fabia R5 #32 - J. Kopeke-P. Dresler Winner WRC2 Rallye Monte-Carlo 2018 | 1:43 |
+
+Spark and LookSmart source: Spark's own catalogue API behind sparkmodel.com (rank 1). Shop codes were read with the shop prefixes removed (SPA, LOO to LS) and only exact matches on the maker's code were taken; the car number in each shop title matches the maker's. 1:5 helmets were not looked up. Held back: US433 (no brand on the maker's record), LSSET01 and LSSET02 (car and helmet sets), and seven LookSmart models the maker gives no catalogue state for (LSRC121, LSRC123, LSRC198, LSLM135, LSLM149, LSLM151, LSLM152). No photos: the maker's image store refuses direct downloads.
+
+| Code | Line | Marque | Title | Scale |
+|---|---|---|---|---|
+| 64SGT24016 | Spark | Honda | ARTA MUGEN CIVIC TYPE R-GT No.16 ARTA GT500 SUPER GT 2024 H. Otsu - R. Sato | 1:64 |
+| 64SGT24008 | Spark | Honda | ARTA MUGEN CIVIC TYPE R-GT No.8 ARTA GT500 SUPER GT 2024 T. Nojiri - N. Matsushita | 1:64 |
+| 64SGT24017 | Spark | Honda | Astemo CIVIC TYPE R-GT No.17 Astemo REAL RACING GT500 SUPER GT 2024 K. Tsukakoshi - K. Ohta | 1:64 |
+| 64SGT24036 | Spark | Toyota | au TOM'S GR Supra No.36 TGR TEAM au TOM'S GT500 SUPER GT 2024 S. Tsuboi - K. Yamashita | 1:64 |
+| 18LM2004 | Spark | Audi | Audi R8 No.5 Winner Le Mans 24H 2004 S. Ara - R. Capello - T. Kristensen | 1:18 |
+| SJ198 | Spark | BMW | BMW M4 GT3 EVO No.69 Team WRT 7th Suzuka 1000km 2026 A. McIntosh - P. Thompson - D. Harper Limited 300 | 1:43 |
+| 64SGT24048 | Spark | Nissan | Datsumou K's Frontier GO & FUN Neko Neko GT-R No.48 NILZZ RACING GT300 SUPER GT 2024 T. Ida - Y. Shibata - T. Sanada | 1:64 |
+| 64SGT24037 | Spark | Toyota | Deloitte TOM'S GR Supra No.37 TGR TEAM Deloitte TOM'S GT500 SUPER GT 2024 U. Sasahara - G. Alesi | 1:64 |
+| 64SGT24039 | Spark | Toyota | DENSO KOBELCO SARD GR Supra No.39 TGR TEAM SARD GT500 SUPER GT 2024 Y. Sekiguchi - Y. Nakayama | 1:64 |
+| 64SGT24014 | Spark | Toyota | ENEOS X PRIME GR Supra No.14 TGR TEAM ENEOS ROOKIE GT500 SUPER GT 2024 K. Oshima - N. Fukuzumi | 1:64 |
+| 43SPA1972 | Spark | Ford | FORD CAPRI rs 2600 GR2 winner Spa 24h 1972 | 1:43 |
+| 64SGT24062 | Spark | Nissan | HELM MOTORSPORTS GT-R No.62 HELM MOTORSPORTS GT300 SUPER GT 2024 K. Hirate - Y. Hiraki - R. Hiraki | 1:64 |
+| 18LM57 | Spark | Jaguar | Jaguar D Type No.3 Winner Le Mans 24H 1957 I. Bueb - R. Flockhart | 1:18 |
+| 18LM1990 | Spark | Jaguar | Jaguar XJR12 No.3 Winner Le Mans 24H 1990 M. Brundle - J. Nielsen - P. Cobb | 1:18 |
+| 64SGT24038 | Spark | Toyota | KeePer CERUMO GR Supra No.38 TGR TEAM KeePer CERUMO GT500 SUPER GT 2024 H. Ishiura - T. Oyu | 1:64 |
+| 64SGT24065 | Spark | Mercedes-Benz | LEON PYRAMID AMG No.65 K2 R&D LEON RACING GT300 SUPER GT 2024 N. Gamou - T. Shinohara | 1:64 |
+| 64SGT24012 | Spark | Nissan | MARELLI IMPUL Z No.12 TEAM IMPUL GT500 SUPER GT 2024 K. Hiramine - B. Baguette | 1:64 |
+| 64SGT24064 | Spark | Honda | Modulo CIVIC TYPE R-GT No.64 Modulo Nakajima Racing GT500 SUPER GT 2024 T. Izawa - R. Okusa | 1:64 |
+| 64SGT24023 | Spark | Nissan | MOTUL AUTECH Z No.23 NISMO GT500 SUPER GT 2024 K. Chiyo - R. Quintarelli | 1:64 |
+| 64SGT24003 | Spark | Nissan | Niterra MOTUL Z No.3 NISMO NDDP GT500 SUPER GT 2024 M. Takaboshi - A. Miyake | 1:64 |
+| 64SGT24022 | Spark | Mercedes-Benz | R'Qs AMG GT3 No.22 R'Qs MOTOR SPORTS GT300 SUPER GT 2024 H. Wada - M. Jyonai - M. Kano - M. Koyama | 1:64 |
+| 64SGT24024 | Spark | Nissan | REALIZE CORPORATION ADVAN Z No.24 KONDO RACING GT500 SUPER GT 2024 T. Matsuda - T. Natori | 1:64 |
+| 64SGT24056 | Spark | Nissan | REALIZE NISSAN MECHANIC CHALLENGE GT-R No.56 KONDO RACING GT300 SUPER GT 2024 D. Sasaki - J-Paulo Oliveira | 1:64 |
+| 64SGT24360 | Spark | Nissan | RUNUP RIVAUX GT-R No.360 TOMEI SPORTS GT300 SUPER GT 2024 T. Otaki - T. Aoki - R. Arakawa - A. Tanaka | 1:64 |
+| 64SGT24100 | Spark | Honda | STANLEY CIVIC TYPE R-GT No.100 STANLEY TEAM KUNIMITSU GT500 SUPER GT 2024 N. Yamamoto - T. Makino | 1:64 |
+| 64SGT24019 | Spark | Toyota | WedsSport ADVAN GR Supra No.19 TGR TEAM WedsSport BANDOH GT500 SUPER GT 2024 Y. Kunimoto - S. Sakaguchi | 1:64 |
+| LSRC218 | Looksmart | Ferrari | Ferarri 550 Maranello BMS 24H Spa 2004 #2 BMS Scuderia Italia L.Cappellari - F.Gollin - L.Bryner - E.Calderari winner | 1:43 |
+| LS43SGT26045 | Looksmart | Ferrari | PONOS FERRARI 296 EVO PONOS RACING No.45 GT300 SUPER GT 2026 K. Cozzolino - T. Shinohara | 1:43 |
+| LSRC207 | Looksmart | Ferrari | Ferrari 296 GT3 No.50 AF Corse - Francorchamps Motors 4th 24H Spa 2025 E. Donno - A. Fuoco - A. Leclerc | 1:43 |
+| LSRC215 | Looksmart | Ferrari | Ferrari 296 GT3 No.50 AF CORSE Winner Macau GT Cup - FIA GT World Cup 2025 Antonio Fuoco | 1:43 |
+| LS43SGT26007 | Looksmart | Ferrari | CARGUY Ferrari 296 GT3 CARGUY MKS RACING No.7 GT300 SUPER GT 2026 Z. O’Sullivan - K. Umegaki - R. Ito - T. Kimura | 1:43 |
+| LSRC212 | Looksmart | Ferrari | Ferrari 296 GT3 No.10 Emil Frey Racing DTM 2025 Ben Green | 1:43 |
+| LS18LM069 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 150 Richard Mille AF Corse Le Mans 24H 2026 C. Toledo - L. Wadoux - R. Agostini | 1:18 |
+| LSLM224 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 150 Richard Mille AF Corse Le Mans 24H 2026 C. Toledo - L. Wadoux - R. Agostini | 1:43 |
+| LS18LM067 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 21 Vista AF Corse Le Mans 24H 2026 F. Hériau - S. Mann - A. Rovera | 1:18 |
+| LSLM220 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 21 Vista AF Corse Le Mans 24H 2026 F. Hériau - S. Mann - A. Rovera | 1:43 |
+| LSLM221 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 54 Vista AF Corse Le Mans 24H 2026 T. Flohr - F. Castellacci - D. Rigon | 1:43 |
+| LSLM222 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No.57 Kessel Racing Le Mans 24H 2026 T. Kimura - C. Laursen - D. Serra | 1:43 |
+| LS18LM068 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 74 Kessel Racing Le Mans 24H 2026 D. Blattner - L. Patrese - D. Marschall | 1:18 |
+| LSLM223 | Looksmart | Ferrari | Ferrari 296 GT3 Evo - No. 74 Kessel Racing Le Mans 24H 2026 D. Blattner - L. Patrese - D. Marschall | 1:43 |
+| LSRC216 | Looksmart | Ferrari | Ferrari 296 GT3 No.83 Harmony Racing Macau GT Cup - FIA GT World Cup 2025 Ye Yifei | 1:43 |
+| LSRC208 | Looksmart | Ferrari | Ferrari 296 GT3 No.74 Kessel Racing 24H Spa 2025 D. Blattner - Z. Robichon - C. Laursen - D. Marschall | 1:43 |
+| LSRC209 | Looksmart | Ferrari | Ferrari 296 GT3 No.8 Kessel Racing 24H Spa 2025 N. Rosi - D. Di Amato - N. Schirò - D. Fumanelli | 1:43 |
+| LSRC217 | Looksmart | Ferrari | Ferrari 296 GT3 No.37 Winhere Motorsports Macau GT Cup - FIA GT World Cup 2025 Deng Yi | 1:43 |
+| LSRC163 | Looksmart | Ferrari | Ferrari 412P No.26 3rd Daytona 24H 1967 Pedro Rodriguez Jean Guichet | 1:43 |
+| LS18LM064 | Looksmart | Ferrari | Ferrari 499P - No. 50 Ferrari - AF Corse Le Mans 24H 2026 A. Fuoco - N. Nielsen - M. Molina | 1:18 |
+| LSLM217 | Looksmart | Ferrari | Ferrari 499P - No. 50 Ferrari - AF Corse Le Mans 24H 2026 A. Fuoco - N. Nielsen - M. Molina | 1:43 |
+| LS18LM065 | Looksmart | Ferrari | Ferrari 499P - No. 51 Ferrari - AF Corse 5th Le Mans 24H 2026 A. Pier Guidi - J. Calado - A. Giovinazzi | 1:18 |
+| LSLM218 | Looksmart | Ferrari | Ferrari 499P - No. 51 Ferrari - AF Corse 5th Le Mans 24H 2026 A. Pier Guidi - J. Calado - A. Giovinazzi | 1:43 |
+| LS18LM066 | Looksmart | Ferrari | Ferrari 499P - No. 83 AF Corse 7th Le Mans 24H 2026 Y. Ye - R. Kubica - P. Hanson | 1:18 |
+| LSLM219 | Looksmart | Ferrari | Ferrari 499P - No. 83 AF Corse 7th Le Mans 24H 2026 Y. Ye - R. Kubica - P. Hanson | 1:43 |
+| LSLM171 | Looksmart | Ferrari | Ferrari 512 S No.12 5th Le Mans 24H 1970 H. de Fierlant - A. Walker | 1:43 |
+| LSLM179 | Looksmart | Ferrari | Ferrari 512 S No.14 Le Mans 24H 1970 J. Bonnier - R. Wisell | 1:43 |
+| LSLM178 | Looksmart | Ferrari | Ferrari 512 S No.15 Le Mans 24H 1970 M. Parkes - H. Mueller | 1:43 |
+| LSLM176 | Looksmart | Ferrari | Ferrari 512 S No.7 Le Mans 24H 1970 D. Bell - R. Peterson | 1:43 |
+| LSLM174 | Looksmart | Ferrari | Ferrari 512 S No.9 Le Mans 24H 1970 J. Juncadella - J. Fernandez | 1:43 |
+| LS18F1078 | Looksmart | Ferrari | Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc | 1:18 |
+| LSF1078 | Looksmart | Ferrari | Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc | 1:43 |
+| LS18F1089 | Looksmart | Ferrari | Ferrari SF-26 No.16 2nd Belgian GP 2026 Charles Leclerc | 1:18 |
+| LSF1090 | Looksmart | Ferrari | Ferrari SF-26 No.16 2nd Belgian GP 2026 Charles Leclerc | 1:43 |
+| LS18F1094 | Looksmart | Ferrari | Ferrari SF-26 United States GP 2026 - Charles Leclerc 2nd Place | 1:18 |
+| LSF1095 | Looksmart | Ferrari | Ferrari SF-26 United States GP 2026 - Charles Leclerc 2nd Place | 1:43 |
+| LS18F1084 | Looksmart | Ferrari | Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc | 1:18 |
+| LS18F1087 | Looksmart | Ferrari | Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc | 1:18 |
+| LSF1088 | Looksmart | Ferrari | Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc | 1:43 |
+| LS64041 | Looksmart | Ferrari | Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc | 1:64 |
+| LS18F1085 | Looksmart | Ferrari | Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton | 1:18 |
+| LS18F1088 | Looksmart | Ferrari | Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton | 1:18 |
+| LSF1089 | Looksmart | Ferrari | Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton | 1:43 |
+| LS18F1090 | Looksmart | Ferrari | Ferrari SF-26 No.44 Belgian GP 2026 Lewis Hamilton | 1:18 |
+| LSF1091 | Looksmart | Ferrari | Ferrari SF-26 No.44 Belgian GP 2026 Lewis Hamilton | 1:43 |
+| LS18F1095 | Looksmart | Ferrari | Ferrari SF-26 United States GP 2026 - Lewis Hamilton | 1:18 |
+| LSF1096 | Looksmart | Ferrari | Ferrari SF-26 United States GP 2026 - Lewis Hamilton | 1:43 |
+| LS18F1086 | Looksmart | Ferrari | Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner | 1:18 |
+| LSF1080 | Looksmart | Ferrari | Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc | 1:43 |
+| LSF1084 | Looksmart | Ferrari | Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton | 1:43 |
+| LSF1085 | Looksmart | Ferrari | Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc | 1:43 |
+| LSF1087 | Looksmart | Ferrari | Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner | 1:43 |
+| LSF1083 | Looksmart | Ferrari | Ferrari SF-26 No.44 Japanese GP 2026 Lewis Hamilton | 1:43 |
+| LSF1086 | Looksmart | Ferrari | Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton | 1:43 |
+| LS43SGT26006 | Looksmart | Ferrari | UNI-ROBO BLUEGRASS FERRARI VELOREX No.6 GT300 SUPER GT 2026 Y. Katayama - N. Krütten | 1:43 |
+| LSF1082 | Looksmart | Ferrari | Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc | 1:43 |

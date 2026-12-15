@@ -47,6 +47,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 15 Dec 2026: Claude. 3 IXO rows (ixomodels.com), 26 Spark and 56 LookSmart rows (sparkmodel.com catalogue), all rank 1. Bundle app-6c4c1e82dc34.js. New rows only.
 - 15 Dec 2026: Claude. 131 Bburago rows (bburago.com, rank 1) and 7 Oxford Diecast rows (oxforddiecast.co.uk, rank 1). Bundle app-9cea352a395e.js. New rows only.
 - 15 Dec 2026: Claude. 27 Solido rows from solido.com (rank 1), 18 from shop leads and 9 maker-only. Bundle app-2a7bfce99edf.js. New rows only.
 - 15 Dec 2026: Claude. 3 Minichamps rows from minichamps.de (rank 1). Bundle app-c79af62ea154.js. New rows only. TLV: 0, the three numbers are already held as LV-N249f, LV-N280c, LV-N280d.
