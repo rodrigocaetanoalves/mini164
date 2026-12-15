@@ -9603,3 +9603,13 @@ Source: Mattel's own shops (creations.mattel.com and shop.mattel.com, products.j
 Mattel's shops list no single car of the 2026 grid yet, and no Audi or Cadillac car, so none was added. 14 lines went to handover/needs_code.csv: Cadillac #11 and #77, Audi #5 and #27, one line for each of the other nine teams' 2026 cars, and Silver Series Tooned F1. Each is marked upcoming as Mattel's press release of 23 Nov 2026 describes it.
 
 Left out: the Formula 1 track sets (JKM88, JNN32, JNN35, JTN31, JMC90, JNW31, JDY15, JDY16, JLB13), which are not cars, and JMM89, which Mattel describes as a surprise pack holding one of the ten team 2-Packs already added.
+
+## 2026-12-16 02:10 (UK): Hot Wheels F1 singles of the 2026 grid
+
+HW27-JTK02 (Oracle Red Bull Racing RB22 - Max Verstappen) was already in the catalogue from Rodrigo's list, as upcoming, family Formula One Collection. Mattel's own collector listing (Rodrigo's screenshots) was added to its note, and the colour Night Sky to the row. Status stays upcoming: no tracked shop lists it in stock. No photo (the screenshots are not used). Backup: handover/ROW_BACKUP_20261216_HW27-JTK02.json.
+
+| Code | Before | After |
+|---|---|---|
+| HW27-JTK02 | no note, no colour | Mattel's listing in the note, colour Night Sky |
+
+Search for the other Formula One Collection (2027) singles: Mattel's own shops (creations.mattel.com, shop.mattel.com) and all 15 tracked shops' product lists (robots.txt read, 2 seconds between requests) were checked for RB22, MCL40, SF-26, W17, AMR26, FW48, VF-26, A526, VCARB 03, MAC-26, R26 and JTK codes. None lists any other 2026-grid single, in stock or on pre-order. mattel.com only redirects to Mattel's corporate site and the shop. Nothing else added. The 14 lines in handover/needs_code.csv stay.

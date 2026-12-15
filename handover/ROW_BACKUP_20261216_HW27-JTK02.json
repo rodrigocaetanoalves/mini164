@@ -1,0 +1,24 @@
+{
+ "when": "16 Dec 2026",
+ "why": "Mattel's own collector listing details added (note and colour); status and family unchanged",
+ "shelf": {
+  "n": "HW27-JTK02",
+  "s": 0,
+  "k": 0,
+  "m": "Red Bull",
+  "v": 0.0,
+  "e": 0,
+  "br": "Formula 1",
+  "bs": [
+   "Hot Wheels"
+  ],
+  "p": "rodrigo-list",
+  "t": "Hot Wheels Oracle Red Bull Racing RB22 - Max Verstappen",
+  "b": 2027,
+  "yr": 2027,
+  "fam": "Formula One Collection",
+  "tn": "Red Bull"
+ },
+ "shard": "builder/src/catalogue/d/63.json",
+ "snote_before": null
+}

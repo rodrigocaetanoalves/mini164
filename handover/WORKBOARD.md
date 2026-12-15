@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 16 Dec 2026, 01:10 UK: Claude. Hot Wheels F1 single cars of the 2026 grid (Formula One Collection (2027)), starting with HW27-JTK02 from Mattel's collector listing. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only.
 - 16 Dec 2026, 00:30 UK: Claude. Hot Wheels F1: add Mattel-coded F1 products we lack (2026 Season Display Set, team 2-Packs, 5-Pack, 10-Pack, 2025 Creations sets); 2026 grid cars with no Mattel code go to handover/needs_code.csv. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only.
 - 15 Dec 2026, 23:40 UK: Claude. Hidden Hot Wheels rows: give maker codes from Mattel's own shop to exact name and year matches only and unhide those; fix the 16 F1 codes to HW25-JBMxx. Files: builder/src (shelf, d/, catalogue_publish.txt, i.manifest.json, versions.json), index.html, p/, catalogue_publish.txt, handover. Member data not touched.
 - 15 Dec 2026, 20:45 UK: Claude. Maker-confirmed single-shop numbers: Spark (sparkmodel.com, rank 1), then IXO, Minichamps, TLV. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only, no existing row changed.
@@ -49,6 +50,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 16 Dec 2026, 02:15 UK: Claude. Bundle app-8eb4c3bf152a.js. HW27-JTK02: Mattel's collector listing in the note and colour Night Sky; still upcoming. No other 2026-grid Hot Wheels F1 single found at Mattel or the tracked shops. Backup handover/ROW_BACKUP_20261216_HW27-JTK02.json.
 - 16 Dec 2026, 00:50 UK: Claude. Bundle app-123ee92c323e.js. 15 Hot Wheels Formula 1 sets from Mattel's own shops (HW26-JRB41 upcoming, ten team 2-Packs HW26-JMM91 to HW26-JMN00, HW26-JLN11, HW26-JMM24, HW25-JRB39, HW25-JRB40). 14 announced 2026 cars with no Mattel code went to handover/needs_code.csv. New rows only.
 - 15 Dec 2026, 23:58 UK: Claude. Bundle app-e4af9c6b1bf5.js. 10 hidden Hot Wheels twin packs given Mattel's own codes on an exact name, line and year match and shown; 16 F1 codes corrected from JBMxx to HW25-JBMxx (publish lines appended, old kept). Backup handover/ROW_BACKUP_20261215_hidden_hw_codes.json. Member data not touched.
 - 15 Dec 2026: Claude. FEATURE PRICE DATA HEALTH appended as one line before </body>, after /FIX SHOP CHECKED WORDING, byte for byte as supplied (builder/src/blocks/45-feature-price-data-health.html, order.txt). Admin-only card calling admin_price_sources, admin_job_runs, admin_price_coverage. Bundle unchanged p/app-3a05f567aded.js. Scratch rebuild: only index.html differs, by that one line; block script node --check passed.
