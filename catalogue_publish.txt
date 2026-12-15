@@ -88531,3 +88531,28 @@ BBRC336D|BBR|BBR|Ferrari|1:43||1|0|0||||0
 P18245B|BBR|BBR|Pagani|1:18||1|0|0||||0
 P18270A|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P18278C1|BBR|BBR|Ferrari|1:18||1|0|0||||0
+241079A|Trends Hobby|Trends Hobby|Toyota|1:64||1|0|0||||0
+241080J|Trends Hobby|Trends Hobby|McLaren|1:64||1|0|0||||0
+241082E|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+241082G|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+241083C|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+241083D|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+241083F|Trends Hobby|Trends Hobby|Lamborghini|1:64||0|0|0||||0
+241083U|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+241084B|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241084C|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241084H|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241084I|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241084L|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241085B|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241086D|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241090B|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241090C|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+241094E-BL|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+241099A|Trends Hobby|Trends Hobby|Nissan|1:64||1|0|0||||0
+864TH000019|Trends Hobby|Trends Hobby|Lamborghini|1:64||0|0|0||||0
+864TH000020|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+864TH000028|Trends Hobby|Trends Hobby|Bugatti|1:64||0|0|0||||0
+864TH000029|Trends Hobby|Trends Hobby|Bugatti|1:64||0|0|0||||0
+864TH000030|Trends Hobby|Trends Hobby|Lamborghini|1:64||0|0|0||||0
+864TH000031|Trends Hobby|Trends Hobby|Lamborghini|1:64||0|0|0||||0

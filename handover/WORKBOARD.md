@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 15 Dec 2026: Claude. Trends Hobby rows: 6 from Herpa (licensed distributor, rank 2) under Herpa's 864TH numbers, 19 from specialist retailers and Syntax Diecast (rank 3) under Trends Hobby's own 2410xx numbers. Files: builder/src (shelf, d/354.json, catalogue_publish.txt, i.manifest.json, versions.json), index.html, p/, catalogue_publish.txt, handover. No other brand, no existing row changed.
 - 15 Dec 2026, 01:25 UK: Cursor agent. Notes sweep across the signed-in app. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not editing Claude's blocks. Hiding and chips only, in a new FIX NOTES SWEEP block after FEATURE COMMUNITY PHOTOS.
 - 15 Dec 2026, 00:59 UK: Cursor agent for the Lead Developer. Community photo posts, photo reports, and car page photo names. Files: index.html, builder/src/blocks (via sync_from_live.py), supabase/migrations/20261215010000_community_photo_posts.sql, handover/WORKBOARD.md. The migration is in the pull request and is not applied to the live database. No catalogue rows. Not touching Claude's blocks or #m164rrq. Not touching public.user_lists or public.car_reviews.
 - 14 Dec 2026, 01:59 UK: Cursor agent for the Lead Developer. Admin control centre. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not touching Claude's blocks or #m164rrq. Not touching real member data.
@@ -45,6 +46,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 15 Dec 2026: Claude. Data: 25 Trends Hobby rows added (6 Herpa, 19 retailers and Syntax Diecast), 23 with photos. Old rows unchanged. Bundle p/app-a780d5020db0.js to p/app-3afef4e80af5.js. Scratch rebuild: only index.html, p/d/354.json, p/i.manifest.json and catalogue_publish.txt differed; diff_live.py exit 0 after copying; node --check passed. Publish workflow runs on this push.
 - 15 Dec 2026: Claude. Value range and How values work follow the shop value; meter reads the number of shops. FIX DETAIL NOTES and FEATURE VALUE RANGE blocks replaced whole, values/index.html replaced whole. Lead Developer cleared it after FEATURE SHOP VALUE. Bundle unchanged.
 - 15 Dec 2026, 03:45 UK: merged main 0567c8e95 into cursor/notes-sweep-2818. FIX DETAIL NOTES kept exactly as on main (two bars for a typical of several shops' asking prices). FIX NOTES SWEEP stays 39-fix-notes-sweep.html after FEATURE MEMBER PRICES. Bundle p/app-a780d5020db0.js. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed.
 - 15 Dec 2026: Claude. Fix: market value meter shows 2 bars for a typical of several shops' asking prices. One string changed inside FIX DETAIL NOTES (builder/src/blocks/36-fix-detail-notes.html). Bundle unchanged.
