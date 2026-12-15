@@ -45,6 +45,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 15 Dec 2026: Claude. Value range and How values work follow the shop value; meter reads the number of shops. FIX DETAIL NOTES and FEATURE VALUE RANGE blocks replaced whole, values/index.html replaced whole. Lead Developer cleared it after FEATURE SHOP VALUE. Bundle unchanged.
 - 15 Dec 2026, 03:45 UK: merged main 0567c8e95 into cursor/notes-sweep-2818. FIX DETAIL NOTES kept exactly as on main (two bars for a typical of several shops' asking prices). FIX NOTES SWEEP stays 39-fix-notes-sweep.html after FEATURE MEMBER PRICES. Bundle p/app-a780d5020db0.js. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed.
 - 15 Dec 2026: Claude. Fix: market value meter shows 2 bars for a typical of several shops' asking prices. One string changed inside FIX DETAIL NOTES (builder/src/blocks/36-fix-detail-notes.html). Bundle unchanged.
 - 15 Dec 2026, 02:50 UK: merged main 2779b659 into cursor/notes-sweep-2818. FIX NOTES SWEEP now follows FEATURE MEMBER PRICES, as builder/src/blocks/39-fix-notes-sweep.html. A figure with no shop listing and no source note is unsourced, including before that car's details have loaded, so a carried estimate is not shown with a meter or a gain. Bundle p/app-a780d5020db0.js. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed. Step 7B and FEATURE MEMBER PRICES were not edited.
