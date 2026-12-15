@@ -1,6 +1,6 @@
 # Terms and refunds wording, Plan A (15 December 2026)
 
-Status: awaiting Rodrigo's approval before merge. Prepared as a pull request only, not merged and not live.
+Status: approved by Rodrigo and live. Plan A terms approved 08:07 on 15 December 2026 and pushed in 6c0fb0aa3 (08:08 UK). Country privacy wording approved 15:22 on 15 December 2026 and pushed in 0ecb8caca (15:24 UK, Claude). The text below is copied from the live pages, checked against the repo on 15 December 2026 at about 23:00 UK: terms.html, refunds/index.html and privacy.html match the live site byte for byte.
 
 Plan A has been live since 15 December 2026: free accounts hold 100 cars, plus 25 more for each friend who joins through the invite link and adds at least 10 cars, up to 250 in total; the Collector plan (£1.99 a month or £14.99 a year) has no car limit. The terms and refunds pages still described the old 25 car free plan. The new wording follows the live pricing page (pricing/index.html).
 
@@ -43,3 +43,19 @@ Other places that still mention the old 25 car free plan, left unchanged for a s
 - builder/src/app_suffix.js line 6016: the base "The free plan holds up to 25 cars that you own or have on the way..." text for #capplan. The live Plan A block rewrites it when Plan A is on.
 - builder/src/app_suffix.js line 12170: founding message fallback "The free plan now holds " + (p.free_cap || 25) + " cars".
 - handover/PRICING_PLAN_A.md line 3 and handover/pricing-today.html: records of the old pricing page, historical only.
+
+## Live wording, as approved
+
+terms.html
+- Date: MYMINI164 · last updated 15 December 2026
+- Short version: You can use it free for up to 100 cars, plus 25 more for each friend who joins through your link and adds at least 10 cars, up to 250 in total, or subscribe for no limit.
+- Free plan: The free plan holds up to 100 cars that you own or have on the way, plus 25 more for each friend who joins through your link and adds at least 10 cars, up to 250 in total. Your want list does not count towards the 100, and the catalogue and the community features are free for everybody.
+- Subscription ends: If your subscription ends and you hold more cars than your free allowance, nothing is deleted or hidden, but you cannot add another owned car, or one on the way, until you are back within your free allowance or you subscribe again.
+
+refunds/index.html
+- Date: MYMINI164 · last updated 15 December 2026
+- Free and paid plan box: The free plan holds up to 100 cars, plus 25 more for each friend who joins through your link and adds at least 10 cars, up to 250 in total, and costs nothing. The paid plan removes the car limit and costs £1.99 a month or £14.99 a year, including VAT.
+
+privacy.html, country wording for shops by country (approved 15:22 on 15 December 2026)
+- Your country | So Where to buy can show shops in your country first, with every other shop still listed below. It is filled in with a guess from your device's time zone and language when you join, and you can change it at any time in Settings. | Legitimate interests: showing you shops that can sell to you.
+- What is not stored: The only location kept is the country you choose.
