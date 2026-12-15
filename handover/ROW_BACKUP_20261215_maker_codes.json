@@ -1,0 +1,580 @@
+{
+ "when": "15 Dec 2026",
+ "why": "codes changed to the maker's own codes",
+ "rows": {
+  "HW-F1-2024-31": {
+   "shelf": {
+    "n": "HW-F1-2024-31",
+    "s": 1,
+    "k": 0,
+    "m": "Alpine",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - BWT Alpine F1 Team - A524 (#31)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "BWT Alpine F1 Team",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-31|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "d557e1f0f2b8028f843ce435a25b548f52c1a4a209f41229b6656e112693619e",
+    6060
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-20": {
+   "shelf": {
+    "n": "HW-F1-2024-20",
+    "s": 1,
+    "k": 0,
+    "m": "Haas",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - MoneyGram Haas F1 Team - VR-24 (#20)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "MoneyGram Haas F1 Team",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-20|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "1566419a939d702d965259696649ddebe13c25d92d268f28c96f9f402b18d61e",
+    5750
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-04": {
+   "shelf": {
+    "n": "HW-F1-2024-04",
+    "s": 1,
+    "k": 0,
+    "m": "McLaren",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Lando Norris (#4)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-04|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "bacaaf2bc0e23f9116f3d06814e9a50e4c1ca19dc01fe508237062366ca50972",
+    6298
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-01": {
+   "shelf": {
+    "n": "HW-F1-2024-01",
+    "s": 1,
+    "k": 0,
+    "m": "Red Bull",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Oracle Red Bull Racing - RB20 (#1)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "Oracle Red Bull Racing",
+     "season": 2024
+    },
+    "nocode": 1,
+    "tn": "Red Bull"
+   },
+   "publish_line": "HW-F1-2024-01|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "3fa33a79388ab9833de580a2bf9438974b4107179abf6639c0fc926f5ddd8fdf",
+    5650
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-77": {
+   "shelf": {
+    "n": "HW-F1-2024-77",
+    "s": 1,
+    "k": 0,
+    "m": "Sauber",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - KICK Sauber F1 Team Bottas (#77)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-77|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "f952d628b48531cfb63b6f813101a3c5d5c1882bd52dcab37da220213d0d5c19",
+    5636
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-22": {
+   "shelf": {
+    "n": "HW-F1-2024-22",
+    "s": 1,
+    "k": 0,
+    "m": "RB",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#22)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-22|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "45f1fb3d7783fd749b2b79a03eca9c4678cfa7a13a5b304a599f915320023086",
+    6240
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-23": {
+   "shelf": {
+    "n": "HW-F1-2024-23",
+    "s": 1,
+    "k": 0,
+    "m": "Williams",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Williams Racing F1 Team - FW46 (#23)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-23|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "9990b4ccd57b8cd6e6bd9acaea3b4ba905ab7512b6155e91d790c21fb278f848",
+    5940
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-44": {
+   "shelf": {
+    "n": "HW-F1-2024-44",
+    "s": 1,
+    "k": 0,
+    "m": "Mercedes-Benz",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Mercedes-AMG PETRONAS F1 Team (#44)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-44|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "91117870ce0ac4ece2d90ca33da1641cb46870dfc75ee1ca578bed387ab5ab5d",
+    5850
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-63": {
+   "shelf": {
+    "n": "HW-F1-2024-63",
+    "s": 1,
+    "k": 0,
+    "m": "Mercedes-Benz",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Mercedes-AMG PETRONAS F1 Team (#63)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-63|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "414fc5d26d5d9b3dd540fb8a5262791831e48ce0bf0b014b0d5a603db0948c70",
+    5854
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-11": {
+   "shelf": {
+    "n": "HW-F1-2024-11",
+    "s": 1,
+    "k": 0,
+    "m": "Red Bull",
+    "v": 11.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      11.99,
+      ""
+     ]
+    ],
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Oracle Red Bull Racing - RB20 (#11)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "Oracle Red Bull Racing",
+     "season": 2024
+    },
+    "nocode": 1,
+    "tn": "Red Bull"
+   },
+   "publish_line": "HW-F1-2024-11|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "21a5bd11453bcd8f97e727384ea0d2d84bdc2264d089356128117f393f1be7c1",
+    5866
+   ],
+   "prices": {
+    "Modelmatic/in": [
+     11.99,
+     "https://modelmatic.uk/products/hot-wheels-premium-2024-formula-1-oracle-red-bull-racing-rb20-11"
+    ]
+   },
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-43": {
+   "shelf": {
+    "n": "HW-F1-2024-43",
+    "s": 1,
+    "k": 0,
+    "m": "Williams",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Williams Racing F1 Team - FW46 (#43)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-43|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "30699fcd4773238afd296de55ebbed470347035a2893642940cd9d6b5baebd7d",
+    5842
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-10": {
+   "shelf": {
+    "n": "HW-F1-2024-10",
+    "s": 1,
+    "k": 0,
+    "m": "Alpine",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - BWT Alpine F1 Team - A524 (#10)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "BWT Alpine F1 Team",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-10|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "2abb4d4b0b9f5209ad1cb84790018c6b68b9d3cbe67d2f98331ae8e1e07a9463",
+    5808
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-27": {
+   "shelf": {
+    "n": "HW-F1-2024-27",
+    "s": 1,
+    "k": 0,
+    "m": "Haas",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - MoneyGram Haas F1 Team - VF24 (#27)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "MoneyGram Haas F1 Team",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-27|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "c86eee2053351c09e2d3b128f25ed41fa219fae898a704f2f031f3ad4e685810",
+    5736
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-24": {
+   "shelf": {
+    "n": "HW-F1-2024-24",
+    "s": 1,
+    "k": 0,
+    "m": "Sauber",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - KICK Sauber F1 Team (#24)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-24|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "5cf56a5572c0542c56fe2d703a7ce9aa460ef8f75784c288c78e04eabf5d1a1f",
+    5714
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-30": {
+   "shelf": {
+    "n": "HW-F1-2024-30",
+    "s": 1,
+    "k": 0,
+    "m": "RB",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#30)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-30|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "679438f659990578c477ec0d9593837fe5e47ac7d9ec09c62e618548d3e21f66",
+    6342
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "HW-F1-2024-81": {
+   "shelf": {
+    "n": "HW-F1-2024-81",
+    "s": 1,
+    "k": 0,
+    "m": "McLaren",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Oscar Piastri (#81)",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    },
+    "nocode": 1
+   },
+   "publish_line": "HW-F1-2024-81|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "2e5571969f193141b93e0dde3b59592d54fd868c739aa127a67e321843166093",
+    6406
+   ],
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  },
+  "MGT01389-BL": {
+   "shelf": {
+    "n": "MGT01389-BL",
+    "s": 0,
+    "k": 0,
+    "m": "Nissan",
+    "v": 0.0,
+    "e": 0,
+    "br": "Mini GT",
+    "bs": [
+     "Mini GT"
+    ],
+    "p": "shop",
+    "t": "Nissan LB-Super Silhouette (S15) SILVIA #555 Fausto Racing 2025 TDGP with Trophy",
+    "b": 1389,
+    "ex": {
+     "c": "Taiwan",
+     "w": "Taiwan exclusive"
+    }
+   },
+   "publish_line": "MGT01389-BL|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0",
+   "manifest": null,
+   "prices": {},
+   "price_seed": null,
+   "shop_titles": null
+  }
+ }
+}

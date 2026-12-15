@@ -9527,3 +9527,32 @@ Source rank 1: the maker's own site, uk.corgi.co.uk, product pages listed in its
 | VA15701 | Range Rover | Range Rover, The First Production Range Rover, Tuscan Blue, (British Motor Museum) | 1:43 | upcoming |
 | VA15702 | Range Rover | Range Rover "In Vogue", Automatic (Series 2), Nevada Gold | 1:43 | upcoming |
 | VA16101 | Ford | Ford GT40 Mk1, Maroon (P/1018) | 1:43 | upcoming |
+
+## 15 Dec 2026, existing rows: maker codes applied (Claude)
+
+Backup of every affected row before the change: handover/ROW_BACKUP_20261215_maker_codes.json (shelf row, publish line, photo index entry, prices, seed and shop title entries).
+
+- 2024 F1 Hot Wheels: Mattel's own shop (creations.mattel.com, rank 1) lists the 16 cars as JBM09 to JBM25 (no JBM17), each "Scale: 1:64", car numbers matching one to one. The 16 codeless rows now carry those codes; number-unconfirmed and held-back flags cleared (they were held only for having no code); source research-official; titles, values, photos unchanged (photos renamed with the code).
+- MGT01389: Mini GT's own site lists it without a suffix (SILVIA #555 Fausto Racing 2025 TDGP w/ Trophy). Row MGT01389-BL renamed MGT01389, source mgtofficial; title, Taiwan exclusive note and pre-order state unchanged.
+- Supabase: the new codes are appended to catalogue_publish.txt and the 17 old lines are left in place, so the publish removes nothing. Collection entries keyed by an old code are not moved; mapping below if Rodrigo wants to move them.
+- Trends Hobby 864TH numbering: not changed. No Trends Hobby site exists (rank 1 unavailable); the six rodrigo-list rows 864TH000089, 114, 123, 127, 129, 141 are not Herpa numbers (Herpa runs 001 to 031) and three may duplicate Herpa rows (114 and 001; 127 and 011, 026 or 030; 141 and 019 or 020). No maker evidence settles which.
+
+| Before | After | Title |
+|---|---|---|
+| HW-F1-2024-31 | JBM09 | Hot Wheels Premium 2024 Formula 1 - BWT Alpine F1 Team - A524 (#31) |
+| HW-F1-2024-20 | JBM10 | Hot Wheels Premium 2024 Formula 1 - MoneyGram Haas F1 Team - VR-24 (#20) |
+| HW-F1-2024-04 | JBM11 | Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Lando Norris (#4) |
+| HW-F1-2024-01 | JBM12 | Hot Wheels Premium 2024 Formula 1 - Oracle Red Bull Racing - RB20 (#1) |
+| HW-F1-2024-77 | JBM13 | Hot Wheels Premium 2024 Formula 1 - KICK Sauber F1 Team Bottas (#77) |
+| HW-F1-2024-22 | JBM14 | Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#22) |
+| HW-F1-2024-23 | JBM15 | Hot Wheels Premium 2024 Formula 1 - Williams Racing F1 Team - FW46 (#23) |
+| HW-F1-2024-44 | JBM16 | Hot Wheels Premium 2024 Formula 1 - Mercedes-AMG PETRONAS F1 Team (#44) |
+| HW-F1-2024-63 | JBM18 | Hot Wheels Premium 2024 Formula 1 - Mercedes-AMG PETRONAS F1 Team (#63) |
+| HW-F1-2024-11 | JBM19 | Hot Wheels Premium 2024 Formula 1 - Oracle Red Bull Racing - RB20 (#11) |
+| HW-F1-2024-43 | JBM20 | Hot Wheels Premium 2024 Formula 1 - Williams Racing F1 Team - FW46 (#43) |
+| HW-F1-2024-10 | JBM21 | Hot Wheels Premium 2024 Formula 1 - BWT Alpine F1 Team - A524 (#10) |
+| HW-F1-2024-27 | JBM22 | Hot Wheels Premium 2024 Formula 1 - MoneyGram Haas F1 Team - VF24 (#27) |
+| HW-F1-2024-24 | JBM23 | Hot Wheels Premium 2024 Formula 1 - KICK Sauber F1 Team (#24) |
+| HW-F1-2024-30 | JBM24 | Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#30) |
+| HW-F1-2024-81 | JBM25 | Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Oscar Piastri (#81) |
+| MGT01389-BL | MGT01389 | Nissan LB-Super Silhouette (S15) SILVIA #555 Fausto Racing 2025 TDGP with Trophy |
