@@ -88576,3 +88576,17 @@ T64S-019-84LM47|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
 30272|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
 41165-A|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 68040-E|Greenlight|Greenlight|Jeep|1:64||1|0|0||||0
+HW24-JGN95|Formula 1|Hot Wheels|Other|1:64||1|0|0||||0
+HW25-JKD78|Formula 1|Hot Wheels|Haas|1:64||1|0|0||||0
+HW25-JKD79|Formula 1|Hot Wheels|Racing Bulls|1:64||1|0|0||||0
+HW25-JKD88|Formula 1|Hot Wheels|McLaren|1:64||1|0|0||||0
+HW26-JKD87|Formula 1|Hot Wheels|Aston Martin|1:64||1|0|0||||0
+HW26-JKD90|Formula 1|Hot Wheels|Haas|1:64||1|0|0||||0
+HW26-JKD91|Formula 1|Hot Wheels|Racing Bulls|1:64||1|0|0||||0
+HW26-JKD92|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0||||0
+HW26-JKD94|Formula 1|Hot Wheels|Alpine|1:64||1|0|0||||0
+HW26-JKD95|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0||||0
+HW26-JKD96|Formula 1|Hot Wheels|Williams|1:64||1|0|0||||0
+HW26-JKD97|Formula 1|Hot Wheels|Aston Martin|1:64||1|0|0||||0
+HW26-JNF06|Elite 64|Hot Wheels|Datsun|1:64||1|0|0||||0
+HW26-JTV49|Formula 1|Hot Wheels|Other|1:64||1|0|0||||0

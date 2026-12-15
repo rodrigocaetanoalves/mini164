@@ -8757,3 +8757,14 @@ Greenlight's own site (greenlighttoys.com, now glcollect.com) shows a bot check,
 
 Held back, Karson only: 27 further numbers (46170-F, 97170-D, 30564-D, 35310-D, 38080-B, 43050-E/F, 35300-F, 41165-D, 13350-A, 53050-D, 54060-D, 30548, 30527, 30566, 30508, 30395, 30478, 30374, 30411, 30360, 30327, 30133, 30330, 30227, 30200, 30230). Skipped: CHASE versions, -BLANK, -GL suffixes, Outback Toys and Midwest exclusives, wheel and tire packs, and numbers with a 3000toys -SP twin in the catalogue (possible duplicates). diecastmodelswholesale.com disallows Claude crawlers in robots.txt.
 
+
+## 2026-12-15 Hot Wheels premium, 14 rows
+
+Source: creations.mattel.com products.json (robots allows it), rank 1; driver names cross-read on shop.mattel.com. Codes in the HWyy-CODE form, yy the year Mattel first listed the product, not a release date. All 1:64, with Mattel's photos.
+
+- Premium 2025 Formula 1 singles: HW25-JKD78 Haas #31, HW25-JKD79 Racing Bulls #30, HW25-JKD88 McLaren #4, HW26-JKD87 Aston Martin #18, HW26-JKD90 Haas #87, HW26-JKD91 Racing Bulls #6, HW26-JKD92 Mercedes #12, HW26-JKD94 Alpine #43, HW26-JKD95 Red Bull #22, HW26-JKD96 Williams #23, HW26-JKD97 Aston Martin #14 (Mattel's variant label says #17; title and shop.mattel.com say Fernando Alonso #14)
+- HW26-JNF06 Elite 64 Pandem Datsun 280ZX
+- HW26-JTV49 Disney x Formula 1 car, HW24-JGN95 Formula 1 car
+
+Left out, as in the earlier Hot Wheels batch: the F1 2-packs (JMM91 to JMM99, JMN00), 6-car and 4-car premium packs, surprise packs, Brick Shop sets, RacerVerse, R/C, tracks. The 2024 JBM codes are the same cars as the 16 HW-F1-2024 rows (codeless shop rows). Car Culture, Boulevard, RLC and Matchbox Collectors on Mattel's shops had no gaps.
+
