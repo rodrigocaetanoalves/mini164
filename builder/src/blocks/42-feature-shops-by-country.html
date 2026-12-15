@@ -1,0 +1,291 @@
+<!-- FEATURE SHOPS BY COUNTRY (15 Dec 2026, Lead Developer, Rodrigo: "shops should be grouped by their country, so that when a user from its country creates an account they see the relevant shops for them"): in Where to buy on a car's page the shops are grouped by country. The member's own country comes first, headed "Shops in United Kingdom" (for example) and marked "Your country"; every other shop still shows underneath, under its own country heading, and a shop with no country on file goes last under "Other shops". Nothing is hidden. Prices, the "*" on converted prices and the footnote "* Converted to pounds from the shop's own currency" are untouched: the block only moves the existing shop rows. The country comes from the shop list the app already reads (p/prices.json, field cc on each shop), with a small built-in list for shops that have none yet. Create account gets a "Your country" box, filled in with the device's guess (time zone first, then the language's region) and required; the choice is saved to the account the first time the member is signed in (set_my_country). Settings (the garage menu) gets "Your country", changeable at any time because people move and travel; signed-out visitors use the device's guess. The "Choose your country" notification, when one is sent, lands on that setting when tapped. Reads and writes member_settings.country through my_country and set_my_country only. Independent of FEATURE SHOP VALUE. Nothing removed. Undo: delete everything between the two FEATURE SHOPS BY COUNTRY markers. -->
+<style id="feat-shops-country">
+#m164fld-country{margin-bottom:13px}
+#gate #m164fld-country{margin-bottom:8px}
+#m164fld-country select{width:100%;box-sizing:border-box;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:500 14px/1.2 Inter,system-ui,sans-serif;min-height:44px}
+#m164fld-country select:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:var(--acc)}
+@media (pointer:coarse){#m164fld-country select{font-size:16px}}
+.skinmenu #m164country{max-width:60%;text-overflow:ellipsis}
+.skinmenu #m164countrynote:empty{display:none}
+.shops .m164cch{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:12px 2px 0;font:700 12px/1.3 Inter,system-ui,sans-serif;color:var(--tx2)}
+.shops .m164cch:first-child{margin-top:2px}
+.shops .m164cch.mine{color:var(--tx)}
+.shops .m164cch i{font-style:normal;font-weight:500;font-size:11px;color:var(--tx2);white-space:nowrap}
+.shops .m164cch.mine i{color:var(--tx2)}
+.shops .m164ccnone{margin:0 2px;font:500 12px/1.4 Inter,system-ui,sans-serif;color:var(--tx2)}
+</style>
+<script>
+(function(){
+  "use strict";
+  var KEY = "m164-country", PEND = "m164-country-pending";
+  var FALLBACK = {"Modelmatic":"GB","Jadlam":"GB","AGR Models":"GB","Diecast Model Centre":"GB","KRW Models":"GB","Mini Toy Sensei":"GB","PK Diecast":"GB","Spider-Lily Toys":"GB","Mach Run":"GB","Gadsby's":"GB","Minicar Specials":"GB","1-64 Specialist":"IT","Mobile Garage HK":"HK","Driven By":"HK","Hobbyco":"AU","MJ Toys":"US"};
+  var CODES = "AD AE AF AG AI AL AM AO AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BW BY BZ CA CD CF CG CH CI CK CL CM CN CO CR CU CV CW CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GT GU GW GY HK HN HR HT HU ID IE IL IM IN IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW".split(" ");
+  var OVR = {HK:"Hong Kong",MO:"Macao",PS:"Palestine",GB:"United Kingdom",US:"United States",TW:"Taiwan",KR:"South Korea",KP:"North Korea",RU:"Russia",CZ:"Czechia",MM:"Myanmar",LA:"Laos",VN:"Vietnam",SY:"Syria",IR:"Iran",MD:"Moldova",TZ:"Tanzania",BO:"Bolivia",VE:"Venezuela",CD:"DR Congo",CG:"Congo"};
+  var TZ = {"Europe/London":"GB","Europe/Belfast":"GB","Europe/Jersey":"JE","Europe/Guernsey":"GG","Europe/Isle_of_Man":"IM","Europe/Dublin":"IE","Europe/Lisbon":"PT","Atlantic/Madeira":"PT","Atlantic/Azores":"PT","Europe/Madrid":"ES","Atlantic/Canary":"ES","Europe/Paris":"FR","Europe/Brussels":"BE","Europe/Amsterdam":"NL","Europe/Luxembourg":"LU","Europe/Berlin":"DE","Europe/Zurich":"CH","Europe/Vienna":"AT","Europe/Rome":"IT","Europe/Malta":"MT","Europe/Copenhagen":"DK","Europe/Stockholm":"SE","Europe/Oslo":"NO","Europe/Helsinki":"FI","Europe/Warsaw":"PL","Europe/Prague":"CZ","Europe/Bratislava":"SK","Europe/Budapest":"HU","Europe/Athens":"GR","Europe/Bucharest":"RO","Europe/Sofia":"BG","Europe/Zagreb":"HR","Europe/Belgrade":"RS","Europe/Ljubljana":"SI","Europe/Tallinn":"EE","Europe/Riga":"LV","Europe/Vilnius":"LT","Europe/Kyiv":"UA","Europe/Kiev":"UA","Europe/Istanbul":"TR","Europe/Moscow":"RU","Atlantic/Reykjavik":"IS","Asia/Hong_Kong":"HK","Asia/Macau":"MO","Asia/Shanghai":"CN","Asia/Taipei":"TW","Asia/Tokyo":"JP","Asia/Seoul":"KR","Asia/Singapore":"SG","Asia/Kuala_Lumpur":"MY","Asia/Bangkok":"TH","Asia/Jakarta":"ID","Asia/Manila":"PH","Asia/Ho_Chi_Minh":"VN","Asia/Kolkata":"IN","Asia/Calcutta":"IN","Asia/Dubai":"AE","Asia/Riyadh":"SA","Asia/Jerusalem":"IL","Australia/Sydney":"AU","Australia/Melbourne":"AU","Australia/Brisbane":"AU","Australia/Perth":"AU","Australia/Adelaide":"AU","Australia/Hobart":"AU","Australia/Darwin":"AU","Pacific/Auckland":"NZ","America/New_York":"US","America/Chicago":"US","America/Denver":"US","America/Los_Angeles":"US","America/Phoenix":"US","America/Anchorage":"US","Pacific/Honolulu":"US","America/Toronto":"CA","America/Vancouver":"CA","America/Edmonton":"CA","America/Winnipeg":"CA","America/Halifax":"CA","America/Mexico_City":"MX","America/Sao_Paulo":"BR","America/Argentina/Buenos_Aires":"AR","America/Santiago":"CL","America/Bogota":"CO","America/Lima":"PE","Africa/Johannesburg":"ZA","Africa/Cairo":"EG","Africa/Lagos":"NG","Africa/Nairobi":"KE"};
+  var st = { server: undefined, tried: 0, map: {}, mapv: 0, mapAsked: false, up: false, uid: "" };
+  var dn = null;
+  try{ dn = new Intl.DisplayNames(["en-GB"], { type: "region" }); }catch(e){}
+
+  function cname(c){
+    if(OVR[c]) return OVR[c];
+    if(dn){ try{ var n = dn.of(c); if(n && n !== c) return n; }catch(e){} }
+    return c;
+  }
+  function valid(c){ return typeof c === "string" && CODES.indexOf(c) > -1; }
+  function guess(){
+    try{
+      var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if(tz && TZ[tz]) return TZ[tz];
+    }catch(e){}
+    try{
+      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+      for(var i = 0; i < langs.length; i++){
+        var m = /^[A-Za-z]{2,3}[-_]([A-Za-z]{2})(?:$|[-_])/.exec(String(langs[i] || ""));
+        if(m && valid(m[1].toUpperCase())) return m[1].toUpperCase();
+      }
+    }catch(e){}
+    return "";
+  }
+  function lget(k){ try{ return localStorage.getItem(k) || ""; }catch(e){ return ""; } }
+  function lset(k, v){ try{ if(v) localStorage.setItem(k, v); else localStorage.removeItem(k); }catch(e){} }
+  function auth(){ return (typeof AUTH !== "undefined" && AUTH && AUTH.me) ? AUTH : null; }
+  /* The member's own choice: the saved one when signed in, the one made on this device when not. */
+  function chosen(){
+    var a = auth();
+    if(a) return st.server === undefined ? "" : (st.server || "");
+    var l = lget(KEY); return valid(l) ? l : "";
+  }
+  function ccNow(){ return chosen() || guess(); }
+  function sorted(){
+    var l = CODES.map(function(c){ return [c, cname(c)]; });
+    l.sort(function(a, b){ return a[1].localeCompare(b[1], "en"); });
+    return l;
+  }
+  function options(first, firstLabel, cur){
+    var h = '<option value="' + first + '">' + firstLabel + "</option>";
+    sorted().forEach(function(p){ h += '<option value="' + p[0] + '"' + (p[0] === cur ? " selected" : "") + ">" + p[1] + "</option>"; });
+    return h;
+  }
+  function rpc(name, body){
+    return AUTH.restJSON("/rpc/" + name, { method: "POST", body: JSON.stringify(body || {}) });
+  }
+
+  /* ---------- the member's country: load, save, apply the one chosen at sign-up ---------- */
+  function loadServer(){
+    var a = auth();
+    if(!a){ if(st.uid){ st.uid = ""; st.server = undefined; st.tried = 0; } return; }
+    var uid = String((a.me && (a.me.id || a.me.sub)) || "x");
+    if(st.uid !== uid){ st.uid = uid; st.server = undefined; st.tried = 0; }
+    if(st.server !== undefined || st.busy || Date.now() - st.tried < 30000) return;
+    st.busy = true; st.tried = Date.now();
+    rpc("my_country").then(function(v){
+      st.busy = false; st.server = (typeof v === "string" && valid(v)) ? v : null;
+      applyPending(); paintAll();
+    }, function(){ st.busy = false; });
+  }
+  function applyPending(){
+    var p = lget(PEND); if(!p) return;
+    if(!auth() || st.server === undefined) return;
+    if(st.server || !valid(p)){ lset(PEND, ""); return; }
+    rpc("set_my_country", { p_country: p }).then(function(v){
+      st.server = (typeof v === "string" && valid(v)) ? v : st.server; lset(PEND, ""); paintAll();
+    }, function(){});
+  }
+  function save(v){
+    lset(KEY, v);
+    var a = auth(), note = document.getElementById("m164countrynote");
+    if(!a){ paintAll(); return; }
+    rpc("set_my_country", { p_country: v }).then(function(r){
+      st.server = (typeof r === "string" && valid(r)) ? r : null; paintAll();
+      var n = document.getElementById("m164countrynote"); if(n) n.textContent = "Saved. " + n.textContent;
+    }, function(){
+      if(note) note.textContent = "That did not save. Check the connection and try again.";
+    });
+  }
+
+  /* ---------- Settings: Your country ---------- */
+  function noteText(){
+    var c = chosen(), g = guess();
+    if(c) return "Shops in " + cname(c) + " come first in Where to buy. Change it any time, for example when you move or travel.";
+    if(g) return "Not chosen yet, so we are using your device's guess, " + cname(g) + ". Choose a country to keep it.";
+    return "Choose a country and the shops there come first in Where to buy.";
+  }
+  function placeSettings(){
+    var menu = document.getElementById("skinmenu"); if(!menu) return;
+    var row = document.getElementById("m164countryrow");
+    if(!row){
+      var anchor = document.getElementById("curnote") || menu.querySelector(".skinrow:last-of-type");
+      if(!anchor || !anchor.parentNode) return;
+      row = document.createElement("div"); row.className = "skinrow"; row.id = "m164countryrow";
+      row.innerHTML = '<p class="skinhead"><label for="m164country">Your country</label></p><select id="m164country" class="curpick" aria-describedby="m164countrynote"></select>';
+      var note = document.createElement("p"); note.className = "curnote"; note.id = "m164countrynote";
+      anchor.parentNode.insertBefore(row, anchor.nextSibling);
+      row.parentNode.insertBefore(note, row.nextSibling);
+      row.querySelector("select").addEventListener("change", function(e){ save(e.target.value); });
+    }
+    paintSettings();
+  }
+  function paintSettings(){
+    var sel = document.getElementById("m164country"); if(!sel) return;
+    var sig = chosen() + "|" + guess() + "|" + (auth() ? "i" : "o");
+    if(sel.getAttribute("data-sig") === sig) return;
+    sel.setAttribute("data-sig", sig);
+    var g = guess();
+    sel.innerHTML = options("", g ? "Not chosen (device guess: " + cname(g) + ")" : "Not chosen", chosen());
+    var n = document.getElementById("m164countrynote"); if(n) n.textContent = noteText();
+  }
+  function openSettings(){
+    var m = document.getElementById("skinmenu"), b = document.getElementById("skinbtn");
+    if(m && !m.classList.contains("on") && b) b.click();
+    placeSettings();
+    setTimeout(function(){
+      var s = document.getElementById("m164country");
+      if(s){ try{ s.scrollIntoView({ block: "center" }); }catch(e){} s.focus(); }
+    }, 90);
+  }
+
+  /* ---------- Create account: a country box, filled in with the device's guess ---------- */
+  function placeGate(){
+    var form = document.getElementById("gateform"), name = document.getElementById("fld-name");
+    if(!form || !name) return;
+    var f = document.getElementById("m164fld-country");
+    if(!f){
+      f = document.createElement("div"); f.className = "fld"; f.id = "m164fld-country"; f.hidden = true;
+      f.innerHTML = '<label for="g-country">Your country</label><select id="g-country" name="country" autocomplete="country"></select><p class="hint">Shops in your country come first. You can change it any time in Settings.</p>';
+      name.parentNode.insertBefore(f, name.nextSibling);
+      var sel = f.querySelector("select");
+      sel.innerHTML = options("", "Choose your country", guess());
+      sel.addEventListener("change", function(){ lset(PEND, sel.value); lset(KEY, sel.value); });
+    }
+    var up = !name.hidden;
+    if(f.hidden === up) f.hidden = !up;
+  }
+  function gateSubmit(e){
+    var name = document.getElementById("fld-name"), sel = document.getElementById("g-country");
+    if(!name || name.hidden || !sel) return;
+    if(!sel.value){
+      e.preventDefault(); e.stopImmediatePropagation();
+      var msg = document.getElementById("gatemsg");
+      if(msg){ msg.textContent = "Choose your country first, so the shops near you come first."; msg.className = "gatemsg bad on"; }
+      sel.focus(); return;
+    }
+    lset(PEND, sel.value); lset(KEY, sel.value);
+  }
+
+  /* ---------- Where to buy: shops grouped by country, the member's own first ---------- */
+  function shopName(a){
+    var nm = a.querySelector(".nm"); if(!nm) return "";
+    var f = nm.firstChild;
+    return ((f && f.nodeType === 3) ? f.nodeValue : nm.textContent || "").trim();
+  }
+  function ccOf(name){ return st.map[name] || FALLBACK[name] || ""; }
+  function askMap(){
+    if(st.mapAsked) return; st.mapAsked = true;
+    var url = (typeof PRICES_URL !== "undefined" && PRICES_URL) ? PRICES_URL : "p/prices.json";
+    fetch(url).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+      if(!j || !j.shops) return;
+      var n = 0;
+      Object.keys(j.shops).forEach(function(s){ var c = j.shops[s] && j.shops[s].cc; if(valid(c)){ st.map[s] = c; n++; } });
+      if(n){ st.mapv++; regroupAll(); }
+    }).catch(function(){});
+  }
+  function countWord(n){ return n + (n === 1 ? " shop" : " shops"); }
+  function regroup(box){
+    var items = [];
+    for(var i = 0; i < box.children.length; i++){
+      var el = box.children[i];
+      if(el.classList && el.classList.contains("shop")) items.push(el);
+    }
+    if(!items.length) return;
+    var mine = ccNow(), sig = mine + "|" + st.mapv + "|" + items.length;
+    if(box.getAttribute("data-m164cc") === sig) return;
+    var old = box.querySelectorAll(".m164cch,.m164ccnone");
+    for(var o = 0; o < old.length; o++) old[o].parentNode.removeChild(old[o]);
+    items.forEach(function(el, n){ if(!el.hasAttribute("data-m164i")) el.setAttribute("data-m164i", String(n)); });
+    items.sort(function(a, b){ return (+a.getAttribute("data-m164i")) - (+b.getAttribute("data-m164i")); });
+    var groups = {}, known = 0;
+    items.forEach(function(el){
+      var c = ccOf(shopName(el)); if(c) known++;
+      (groups[c] = groups[c] || []).push(el);
+    });
+    box.setAttribute("data-m164cc", sig);
+    if(!known){ items.forEach(function(el){ box.appendChild(el); }); return; }
+    var codes = Object.keys(groups).filter(function(c){ return c && c !== mine; });
+    codes.sort(function(a, b){ return cname(a).localeCompare(cname(b), "en"); });
+    var order = [];
+    if(mine) order.push(mine);
+    order = order.concat(codes);
+    if(groups[""]) order.push("");
+    var frag = document.createDocumentFragment();
+    order.forEach(function(c){
+      var list = groups[c] || [];
+      var on = list.filter(function(el){ return !el.classList.contains("off"); });
+      var off = list.filter(function(el){ return el.classList.contains("off"); });
+      var h = document.createElement("div");
+      h.className = "m164cch" + (c && c === mine ? " mine" : "");
+      h.setAttribute("role", "heading"); h.setAttribute("aria-level", "4");
+      var t = document.createElement("span"); t.textContent = c ? "Shops in " + cname(c) : "Other shops";
+      var cnt = document.createElement("i");
+      cnt.textContent = (c && c === mine ? "Your country, " : "") + (list.length ? countWord(list.length) : "");
+      if(!list.length) cnt.textContent = "Your country";
+      h.appendChild(t); h.appendChild(cnt); frag.appendChild(h);
+      if(!list.length){
+        var tracked = false;
+        Object.keys(FALLBACK).forEach(function(s){ if(ccOf(s) === c) tracked = true; });
+        Object.keys(st.map).forEach(function(s){ if(st.map[s] === c) tracked = true; });
+        var p = document.createElement("p"); p.className = "m164ccnone";
+        p.textContent = tracked ? "No shop in " + cname(c) + " has this one listed." : "We do not track a shop in " + cname(c) + " yet. Shops in other countries are below.";
+        frag.appendChild(p);
+      }
+      on.concat(off).forEach(function(el){ frag.appendChild(el); });
+    });
+    box.appendChild(frag);
+  }
+  function regroupAll(){
+    var boxes = document.querySelectorAll(".shops");
+    if(boxes.length) askMap();
+    for(var i = 0; i < boxes.length; i++) regroup(boxes[i]);
+  }
+
+  /* ---------- the notification "Choose your country": tap it to land on the setting ---------- */
+  var MARK = /^\s*(News:\s*)?Choose your country/i;
+  function watchNotes(){
+    var rows = document.querySelectorAll("#nlist .nrow:not([data-m164cc])");
+    for(var i = 0; i < rows.length; i++){
+      var tx = rows[i].querySelector(".ntx");
+      if(tx && MARK.test(tx.textContent || "")){
+        rows[i].setAttribute("data-m164cc", "1");
+        var f = tx.firstChild;
+        if(f && f.nodeType === 3) f.nodeValue = f.nodeValue.replace(/^\s*News:\s*/, "");
+      }else rows[i].setAttribute("data-m164cc", "0");
+    }
+  }
+  function noteTap(e){
+    if(e.type === "keydown" && e.key !== "Enter" && e.key !== " ") return;
+    var row = e.target && e.target.closest ? e.target.closest('.nrow[data-m164cc="1"]') : null;
+    if(!row) return;
+    var prev = ""; try{ prev = (typeof view !== "undefined") ? view : ""; }catch(x){}
+    /* The tray marks it read and closes; this puts the member back where they were and opens the setting. */
+    setTimeout(function(){
+      try{ if(prev && typeof setView === "function") setView(prev); }catch(x){}
+      openSettings();
+    }, 90);
+  }
+
+  function paintAll(){ paintSettings(); regroupAll(); }
+  var queued = false;
+  function run(){
+    queued = false;
+    loadServer(); placeSettings(); placeGate(); regroupAll(); watchNotes();
+    if(auth() && st.server !== undefined) applyPending();
+  }
+  function schedule(){ if(queued) return; queued = true; (window.requestAnimationFrame || setTimeout)(run); }
+  var gate = document.getElementById("gate");
+  if(gate) gate.addEventListener("submit", gateSubmit, true);
+  document.addEventListener("click", noteTap, true);
+  document.addEventListener("keydown", noteTap, true);
+  new MutationObserver(schedule).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["hidden"] });
+  schedule();
+})();
+</script>
+<!-- /FEATURE SHOPS BY COUNTRY -->

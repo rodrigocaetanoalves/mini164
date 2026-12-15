@@ -60,6 +60,15 @@ SHOPS = {
     "PK Diecast": "pkdiecast.com",
     "Spider-Lily Toys": "spiderlilytoys.co.uk",
 }
+# shop name -> ISO 3166 alpha-2 country of the shop, checked against each shop's own site
+# (contact page or /meta.json). The app groups Where to buy by this. Never used to hide a shop.
+SHOP_COUNTRY = {
+    "Modelmatic": "GB", "Jadlam": "GB", "AGR Models": "GB", "Diecast Model Centre": "GB",
+    "KRW Models": "GB", "Mini Toy Sensei": "GB", "PK Diecast": "GB", "Spider-Lily Toys": "GB",
+    "Mach Run": "GB", "Gadsby's": "GB", "Minicar Specials": "GB",
+    "1-64 Specialist": "IT", "Mobile Garage HK": "HK", "Driven By": "HK",
+    "Hobbyco": "AU", "MJ Toys": "US",
+}
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
     "Minicar Specials": "the shop has no product list to read, so it is not checked",
@@ -813,6 +822,9 @@ def main():
         for s, st in sorted(tt["stats"].items()):
             print("  %-22s titles kept: %4d | products %5d, with a catalogue code %5d, skipped (no code) %5d"
                   % (s, len(fresh[s]), st["products"], st["matched"], st["unmatched"]))
+    for _s, _v in result["shops"].items():
+        if SHOP_COUNTRY.get(_s):
+            _v["cc"] = SHOP_COUNTRY[_s]
     tmp = a.out + ".tmp"
     with open(tmp, "w") as f:
         json.dump(result, f, separators=(",", ":"), ensure_ascii=False)

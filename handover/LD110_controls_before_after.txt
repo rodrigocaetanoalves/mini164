@@ -1,0 +1,26 @@
+LD110 control list, before and after, signed in, 390x844, dark, 16 data-v views plus home, settings and a car page
+Counts are visible controls. Differences listed in full.
+
+signedin_home: 315 -> 315 lost 0 new 0
+settings: 331 -> 332 lost 0 new 1
+views: all, own, order, want, miss, buy, dupe, exc, value, stats, badge, me, who, theirs, club, news
+view_all: 315 -> 315 lost 0 new 0
+view_own: 46 -> 45 lost 1 new 0
+view_order: 45 -> 45 lost 0 new 0
+view_want: 45 -> 45 lost 0 new 0
+view_miss: 315 -> 315 lost 0 new 0
+view_buy: 315 -> 315 lost 0 new 0
+view_dupe: 48 -> 47 lost 1 new 0
+view_exc: 337 -> 337 lost 0 new 0
+view_value: 45 -> 45 lost 0 new 0
+view_stats: 45 -> 45 lost 0 new 0
+view_badge: 177 -> 177 lost 0 new 0
+view_me: 21 -> 21 lost 0 new 0
+view_who: 21 -> 21 lost 0 new 0
+view_theirs: 43 -> 43 lost 0 new 0
+view_club: 26 -> 27 lost 0 new 1
+view_news: 24 -> 24 lost 0 new 0
+carpage: 330 -> 330 lost 0 new 0
+
+Added: settings gets select m164country (Your country). Sign-up form gets select g-country (hidden on Sign in).
+Own, Duplicates and Club differences in the first pass (Lists, Events buttons) were timing: a second pass with 2.5 s waits shows both builds identical.
