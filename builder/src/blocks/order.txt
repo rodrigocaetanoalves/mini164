@@ -34,3 +34,4 @@
 34-feature-value-range.html
 35-feature-own-photos.html
 36-fix-detail-notes.html
+37-feature-community-photos.html

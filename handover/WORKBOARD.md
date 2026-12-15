@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 15 Dec 2026, 00:59 UK: Cursor agent for the Lead Developer. Community photo posts, photo reports, and car page photo names. Files: index.html, builder/src/blocks (via sync_from_live.py), supabase/migrations/20261215010000_community_photo_posts.sql, handover/WORKBOARD.md. The migration is in the pull request and is not applied to the live database. No catalogue rows. Not touching Claude's blocks or #m164rrq. Not touching public.user_lists or public.car_reviews.
 - 14 Dec 2026, 01:59 UK: Cursor agent for the Lead Developer. Admin control centre. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not touching Claude's blocks or #m164rrq. Not touching real member data.
 - 13 Dec 2026, 22:58 UK: Cursor agent (Step 6, for the Lead Developer). Community tabs and the social profile layout. Files: index.html, handover/WORKBOARD.md, handover/backups/user_privacy_2026-12-13_step6_before.sql. Supabase: additive columns on public.user_privacy (show_score, show_badge_count, show_honour) and function public.profile_face. public.featured_badges checked and left unchanged. Not touching public.user_lists or public.car_reviews.
 - 13 Dec 2026, 23:20 UK: Cursor agent. Carry the Step 6 block into builder/src/blocks and prove a scratch build matches the live files. Files: builder/src, handover/REBUILD.md, handover/WORKBOARD.md, and the Step 6 closing marker in index.html. No catalogue rows. Not touching Claude's blocks.
