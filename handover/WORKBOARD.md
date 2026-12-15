@@ -46,6 +46,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- - 2026-12-15 Claude: 6 Majorette DTM Deluxe rows (8502101004Q01 to Q06) from majorette.com (rank 1), no photos, bundle app-4127deff7174.js.
 - - 2026-12-15 Claude: 13 MotorHelix 1:64 rows from motorhelix.co (rank 1).
 - - 2026-12-15 Claude: 26 Inno64 rows from inno-models.com (rank 1), bundle app-6b277d07c925.js.
 - - 2026-12-15 Claude: 14 Hot Wheels rows (HW25-JKD78, JKD79, JKD88; HW26-JKD87, 90, 91, 92, 94, 95, 96, 97, JNF06, JTV49; HW24-JGN95), creations.mattel.com, rank 1, bundle app-3f7ca7ff025a.js.

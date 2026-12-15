@@ -8786,3 +8786,12 @@ M65214, M65429, M65428, M65344, M62244, M60210L, M60210R, M68202, MH64010MBM, M6
 
 Left out and flagged: MGB814 (Integra DC5 Mugen, prefix unlike any other MotorHelix 1:64 number, likely a typo on the maker's site), MH64010MBM-1 (Nardo Grey car under the Mythos Black code plus -1), M90601 (Lancer Evo VI, number sits among the maker's accessories). About 25 1:64 listings on the maker's site carry no number, so they were not added. The maker writes "Integta" for the Integra.
 
+
+## 2026-12-15 Majorette, 6 rows
+
+Source: www.majorette.com category pages (robots allows them; search pages not used; host approved by Rodrigo today), rank 1. In stock, so released; the maker gives the scale as approx. 1:64. No photos: the maker's images are on image-cache.simba-dickie.com, which is not on the allowlist.
+
+8502101004Q01 BMW M4 GT3 Green, Q02 BMW M4 GT3 Blue, Q03 Porsche 911 GT3 R Yellow, Q04 Porsche 911 GT3 R Purple, Q05 Ford Mustang GT3 Blue, Q06 Ford Mustang GT3.
+
+Held back: 8502000001Q04 Vintage Premium Trabant 601, 8502000001Q05 Vintage Premium BMW 2002 Turbo grey, 8503000002Q03 City Premium Mercedes-Benz Taxi, 8503000003Q03 SOS BMW X5M Competition (the maker's pages state no scale, and the build tool would write 1:64). Five older numbers linked from the site now go to the maker's 404 page (212052010Q07, 212053051Q08, 212053153Q04, 212084009Q30, 212084012Q03). Gift packs and sets skipped.
+
