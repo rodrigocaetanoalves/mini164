@@ -8748,3 +8748,12 @@ Source: tarmacworks.com products.json (robots.txt allows it), rank 1 (official m
 
 Blister SKUs (-B) are recorded as versions inside their parent rows. T64S-010-HK was already in the catalogue as T64S-010-HK(GREEN). Suffix variants ((ST), (MIJO)) and non-car items (pins, figures, display cases, bundles) were skipped. No ROAD64 rows were missing.
 
+
+## 2026-12-15 Greenlight, 8 rows
+
+Greenlight's own site (greenlighttoys.com, now glcollect.com) shows a bot check, so it was not read. Rows below are confirmed by two independent specialist retailers each (rank 3): Karson Diecast (karsondiecast.com products.json, robots allowed, crawl delay 10 s kept) plus 1-64 Specialist, Hobbyco, Jadlam or Modelmatic (the last three from the Lead Developer's unmatched listings of 15 Dec). Photos from Karson. Released (on sale); no release dates given.
+
+28180-D, 28160-C, 41165-A, 13360-B, 13360-C, 13350-F, 68040-E, 30272.
+
+Held back, Karson only: 27 further numbers (46170-F, 97170-D, 30564-D, 35310-D, 38080-B, 43050-E/F, 35300-F, 41165-D, 13350-A, 53050-D, 54060-D, 30548, 30527, 30566, 30508, 30395, 30478, 30374, 30411, 30360, 30327, 30133, 30330, 30227, 30200, 30230). Skipped: CHASE versions, -BLANK, -GL suffixes, Outback Toys and Midwest exclusives, wheel and tire packs, and numbers with a 3000toys -SP twin in the catalogue (possible duplicates). diecastmodelswholesale.com disallows Claude crawlers in robots.txt.
+

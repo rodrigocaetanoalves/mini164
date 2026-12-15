@@ -88568,3 +88568,11 @@ T64G-073-RE|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-074-GY|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-084-RB|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64S-019-84LM47|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
+13350-F|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+13360-B|GreenLight Muscle|Greenlight|Ford|1:64||1|0|0||||0
+13360-C|GreenLight Muscle|Greenlight|Plymouth|1:64||1|0|0||||0
+28160-C|Anniversary Collection|Greenlight|Dodge|1:64||1|0|0||||0
+28180-D|Anniversary Collection|Greenlight|Plymouth|1:64||1|0|0||||0
+30272|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
+41165-A|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+68040-E|Greenlight|Greenlight|Jeep|1:64||1|0|0||||0
