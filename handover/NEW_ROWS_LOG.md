@@ -8809,3 +8809,13 @@ Tarmac Works, 2 rows, rank 3 (two independent retailers each; not on Tarmac's ow
 
 Checked with no rows to add: Mini GT (63 numbers at two shops, all -L or -R hand-drive versions of numbers already held), Greenlight and Inno64 (no missing number at two shops), BM Creations, Time Micro.
 
+
+## 2026-12-15 Leads: Hot Wheels and Matchbox
+
+35 numbers were listed by two or more shops. Screened out: model names caught by the pattern (BNR32, KDR30, MCL39, SRT10) and assortment or case codes (FLF56, FPY86, GJT68, HNR88, HNW46, GDG44, HRT81, JKY47).
+
+Hot Wheels, 14 rows, rank 3 (AGR Models with Jadlam or KRW Models), line Themed Automotive, no photos (shop images on hosts not on the allowlist). Code prefix HW26 is the series year the shops print. Rally Racers: HW26-JKX61, JKX62, JKX64, JNF48. Exotics: HW26-JKX76, JKX77, JKX78. Vintage Club: HW26-JKY26, JKY27, JKY29, JKY30, JKY35. Pantone: HW26-JKY57, JKY65.
+Held back: JBY87, JBY88, JBY90 (National Icons, no shop prints a year for the code prefix); JKY33 (one shop only).
+
+Matchbox, 7 rows, rank 3 (1-64 Specialist and AGR Models), photos from 1-64 Specialist: HLJ61, JBR37, JBR50, JBR84, JBT00, JBT01, JBT19. Held back: HMV16 (shops print only "2021 Mazda MX").
+

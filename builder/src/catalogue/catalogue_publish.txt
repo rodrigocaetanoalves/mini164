@@ -88642,3 +88642,24 @@ PR640516|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
 PR640574|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
 T64G-042-SCB|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64G-102-SL|GLOBAL64|Tarmac Works|Citroën|1:64||1|0|0||||0
+HLJ61|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+HW26-JKX61|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0||||0
+HW26-JKX62|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0||||0
+HW26-JKX64|Themed Automotive|Hot Wheels|Datsun|1:64||1|0|0||||0
+HW26-JKX76|Themed Automotive|Hot Wheels|Pagani|1:64||1|0|0||||0
+HW26-JKX77|Themed Automotive|Hot Wheels|Czinger|1:64||1|0|0||||0
+HW26-JKX78|Themed Automotive|Hot Wheels|McLaren|1:64||1|0|0||||0
+HW26-JKY26|Themed Automotive|Hot Wheels|BMW|1:64||1|0|0||||0
+HW26-JKY27|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0||||0
+HW26-JKY29|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
+HW26-JKY30|Themed Automotive|Hot Wheels|Alfa Romeo|1:64||1|0|0||||0
+HW26-JKY35|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0||||0
+HW26-JKY57|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW26-JKY65|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
+HW26-JNF48|Themed Automotive|Hot Wheels|Lancia|1:64||1|0|0||||0
+JBR37|Matchbox|Matchbox|Alfa Romeo|1:64||1|0|0||||0
+JBR50|Matchbox|Matchbox|Citroën|1:64||1|0|0||||0
+JBR84|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+JBT00|Matchbox|Matchbox|Porsche|1:64||1|0|0||||0
+JBT01|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+JBT19|Matchbox|Matchbox|Other|1:64||1|0|0||||0
