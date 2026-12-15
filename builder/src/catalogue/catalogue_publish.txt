@@ -88635,3 +88635,8 @@ MH64010MBM|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 8502101004Q04|Majorette Collection|Majorette|Porsche|1:64||1|0|0||||0
 8502101004Q05|Majorette Collection|Majorette|Ford|1:64||1|0|0||||0
 8502101004Q06|Majorette Collection|Majorette|Ford|1:64||1|0|0||||0
+PR640024|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640025|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640194|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640516|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
+PR640574|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0

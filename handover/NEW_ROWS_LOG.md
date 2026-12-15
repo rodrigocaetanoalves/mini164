@@ -8795,3 +8795,10 @@ Source: www.majorette.com category pages (robots allows them; search pages not u
 
 Held back: 8502000001Q04 Vintage Premium Trabant 601, 8502000001Q05 Vintage Premium BMW 2002 Turbo grey, 8503000002Q03 City Premium Mercedes-Benz Taxi, 8503000003Q03 SOS BMW X5M Competition (the maker's pages state no scale, and the build tool would write 1:64). Five older numbers linked from the site now go to the maker's 404 page (212052010Q07, 212053051Q08, 212053153Q04, 212084009Q30, 212084012Q03). Gift packs and sets skipped.
 
+
+## 2026-12-15 Pop Race, 5 rows
+
+No maker or distributor source on record or reachable. Each row is listed by two or more independent specialist retailers in the Lead Developer's unmatched listings of 15 Dec (rank 3, source research-specialist-retailers): PR640024 Toyota GR86 Advan (Hobbyco, Jadlam), PR640025 Toyota GR86 Endless (Hobbyco, Mini Toy Sensei), PR640194 Skyline GT-R R32 #23 Macau Guia 1990 (Hobbyco, KRW Models), PR640516 RX-7 RE Super G TMCS 2026 (KRW Models, Mobile Garage HK), PR640574 Pandem QR32 Metal Grey CDX (AGR Models, KRW Models, PK Diecast). No photos: the shops' images are on hosts not on the allowlist. 16 more missing Pop Race numbers appear at one shop only and were held back.
+
+Also checked the same way: BM Creations (8 missing numbers, only 64B0192 at two shops, and it is already held as 64B0192-RHD), Time Micro (no missing numbers), Era Car (listings carry shop numbers only, no maker numbers).
+
