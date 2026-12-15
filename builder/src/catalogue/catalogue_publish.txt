@@ -88955,3 +88955,38 @@ LSRC217|Looksmart|Looksmart|Ferrari|1:43||0|0|0||||0
 LSRC218|Looksmart|Looksmart|Ferrari|1:43||0|0|0||||0
 RAM664|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
 SJ198|Spark|Spark|BMW|1:43||0|0|0||||0
+KKDC120214-1|KK Scale|KK Scale|Nissan|1:12||1|0|0||||0
+KKDC120214-2|KK Scale|KK Scale|Nissan|1:12||1|0|0||||0
+KKDC120215-1|KK Scale|KK Scale|Nissan|1:12||1|0|0||||0
+KKDC120215-2|KK Scale|KK Scale|Nissan|1:12||1|0|0||||0
+KKDC181484|KK Scale|KK Scale|Lincoln|1:18||1|0|0||||0
+KKDC181485|KK Scale|KK Scale|Lincoln|1:18||1|0|0||||0
+KKDC181491|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181492|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181493|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181515|KK Scale|KK Scale|Maserati|1:18||1|0|0||||0
+KKDC181516|KK Scale|KK Scale|Maserati|1:18||1|0|0||||0
+KKDC181545|KK Scale|KK Scale|Other|1:18||1|0|0||||0
+KKDC181546|KK Scale|KK Scale|Other|1:18||1|0|0||||0
+KKDC181571|KK Scale|KK Scale|Oldsmobile|1:18||0|0|0||||0
+KKDC181572|KK Scale|KK Scale|Oldsmobile|1:18||0|0|0||||0
+KKDC181573|KK Scale|KK Scale|Oldsmobile|1:18||0|0|0||||0
+KKDC181574|KK Scale|KK Scale|Oldsmobile|1:18||0|0|0||||0
+KKDC181611|KK Scale|KK Scale|Buick|1:18||1|0|0||||0
+KKDC181612|KK Scale|KK Scale|Buick|1:18||1|0|0||||0
+KKDC181613|KK Scale|KK Scale|Buick|1:18||1|0|0||||0
+KKDC181614|KK Scale|KK Scale|Buick|1:18||1|0|0||||0
+KKDC181624|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
+KKDC181625|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
+KKDC181641|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181642|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181643|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181644|KK Scale|KK Scale|Cadillac|1:18||0|0|0||||0
+KKDC181721|KK Scale|KK Scale|Buick|1:18||0|0|0||||0
+KKDC181722|KK Scale|KK Scale|Buick|1:18||0|0|0||||0
+KKDC181723|KK Scale|KK Scale|Buick|1:18||0|0|0||||0
+KKDC181724|KK Scale|KK Scale|Buick|1:18||0|0|0||||0
+KKDC181781|KK Scale|KK Scale|Lincoln|1:18||1|0|0||||0
+KKDC181782|KK Scale|KK Scale|Lincoln|1:18||1|0|0||||0
+KKDC181783|KK Scale|KK Scale|Lincoln|1:18||0|0|0||||0
+KKDC181784|KK Scale|KK Scale|Lincoln|1:18||1|0|0||||0

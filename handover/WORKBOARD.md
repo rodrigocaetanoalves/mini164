@@ -48,6 +48,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 15 Dec 2026: Claude. 35 KK Scale rows from kk-scale.de (31 at 1:18, 4 at 1:12; 16 upcoming as pre-orders), with the maker's photos. Bundle p/app-3fe702f84445.js. Scratch rebuild matched byte for byte, 35 catalogue lines added and none removed, node --check passed.
 - 15 Dec 2026: Claude. handover/TOMICA_REGULAR_HELD_20261215.md, 14 regular Tomica releases held back (no scale from the maker). No catalogue change.
 - 15 Dec 2026: Claude. 3 IXO rows (ixomodels.com), 26 Spark and 56 LookSmart rows (sparkmodel.com catalogue), all rank 1. Bundle app-6c4c1e82dc34.js. New rows only.
 - 15 Dec 2026: Claude. 131 Bburago rows (bburago.com, rank 1) and 7 Oxford Diecast rows (oxforddiecast.co.uk, rank 1). Bundle app-9cea352a395e.js. New rows only.

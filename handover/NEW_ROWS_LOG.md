@@ -9162,3 +9162,45 @@ Spark and LookSmart source: Spark's own catalogue API behind sparkmodel.com (ran
 | LSF1086 | Looksmart | Ferrari | Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton | 1:43 |
 | LS43SGT26006 | Looksmart | Ferrari | UNI-ROBO BLUEGRASS FERRARI VELOREX No.6 GT300 SUPER GT 2026 Y. Katayama - N. Krütten | 1:43 |
 | LSF1082 | Looksmart | Ferrari | Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc | 1:43 |
+
+## 15 Dec 2026, KK Scale (Claude)
+
+Source rank 1: the maker's own site, kk-scale.de. New rows only, titles as the maker writes them. 16 marked upcoming because the maker shows them as pre-orders (lieferbar ab Dezember or Januar); no dates given. Photos from the maker's own image folder. Accessories, figures and trailers left out.
+
+| Code | Marque | Title | Scale | State |
+|---|---|---|---|---|
+| KKDC120214-1 | Nissan | Nissan Skyline GT-R R34 V-Spec II OEM Felgen 2001 violett-metallic | 1:12 | released |
+| KKDC120214-2 | Nissan | Nissan Skyline GT-R R34 V-Spec II BBS Felgen 2001 violett-metallic | 1:12 | released |
+| KKDC120215-1 | Nissan | Nissan Skyline GT-R R34 V-Spec II OEM Felgen 2001 schwarz | 1:12 | released |
+| KKDC120215-2 | Nissan | Nissan Skyline GT-R R34 V-Spec II BBS Felgen 2001 schwarz | 1:12 | released |
+| KKDC181484 | Lincoln | Lincoln Continental Sedan 1963 rosa | 1:18 | released |
+| KKDC181485 | Lincoln | Lincoln Continental Sedan 1963 weiß | 1:18 | released |
+| KKDC181491 | Cadillac | Cadillac Series 61 Club Coupe 1948 schwarz | 1:18 | upcoming |
+| KKDC181492 | Cadillac | Cadillac Series 61 Club Coupe 1948 grünmetallic | 1:18 | upcoming |
+| KKDC181493 | Cadillac | Cadillac Series 61 Club Coupe 1948 hellblau-metallic | 1:18 | upcoming |
+| KKDC181515 | Maserati | Maserati Quattroporte I 1965 goldmetallic | 1:18 | released |
+| KKDC181516 | Maserati | Maserati Quattroporte I 1965 grünmetallic | 1:18 | released |
+| KKDC181545 | Other | DeSoto Fireflite Sedan 1955 weiß/rot | 1:18 | released |
+| KKDC181546 | Other | DeSoto Fireflite Sedan 1955 rosa/weiß | 1:18 | released |
+| KKDC181571 | Oldsmobile | Oldsmobile Super 88 4-Door Sedan 1956 weiß/rosa | 1:18 | upcoming |
+| KKDC181572 | Oldsmobile | Oldsmobile Super 88 4-Door Sedan 1956 türkis/grünmetallic | 1:18 | upcoming |
+| KKDC181573 | Oldsmobile | Oldsmobile Super 88 4-Door Sedan 1956 rot/weiß | 1:18 | upcoming |
+| KKDC181574 | Oldsmobile | Oldsmobile Super 88 4-Door Sedan 1956 weiß/blau | 1:18 | upcoming |
+| KKDC181611 | Buick | Buick Riviera 1973 graumetallic/weiß | 1:18 | released |
+| KKDC181612 | Buick | Buick Riviera The Rockford Files TV Series 1973 rotmetallic/schwarz | 1:18 | released |
+| KKDC181613 | Buick | Buick Riviera X-Men - Days of Future Past Movie 1973 grün | 1:18 | released |
+| KKDC181614 | Buick | Buick Riviera Red Rock West Movie 1973 schwarz | 1:18 | released |
+| KKDC181624 | BMW | BMW M5 E39 1998 violett-metallic | 1:18 | released |
+| KKDC181625 | BMW | BMW M5 E39 1998 rot | 1:18 | released |
+| KKDC181641 | Cadillac | Cadillac Series 62 Four Window Movie - Catch Me If You Can 1960 weiß | 1:18 | upcoming |
+| KKDC181642 | Cadillac | Cadillac Series 62 Four Window Movie - Tatort Altes Eisen 1960 schwarz | 1:18 | upcoming |
+| KKDC181643 | Cadillac | Cadillac Series 62 Four Window Elvis Tribute 1960 rosa/weiß | 1:18 | upcoming |
+| KKDC181644 | Cadillac | Cadillac Series 62 Four Window 1960 rotmetallic | 1:18 | upcoming |
+| KKDC181721 | Buick | Buick Wildcat Convertible mit abnehmbarem Softtop 1963 rot | 1:18 | upcoming |
+| KKDC181722 | Buick | Buick Wildcat Convertible mit abnehmbarem Softtop 1963 weiß | 1:18 | upcoming |
+| KKDC181723 | Buick | Buick Wildcat Convertible mit abnehmbarem Softtop 1963 hellblau-metallic | 1:18 | upcoming |
+| KKDC181724 | Buick | Buick Wildcat Convertible mit abnehmbarem Softtop 1963 hellgrün-metallic | 1:18 | upcoming |
+| KKDC181781 | Lincoln | Lincoln Town Car The Lincoln Lawyer Movie 1985 schwarz | 1:18 | released |
+| KKDC181782 | Lincoln | Lincoln Town Car Point Break Movie 1985 rotmetallic | 1:18 | released |
+| KKDC181783 | Lincoln | Lincoln Town Car Miami Vice TV Series 1985 weiß | 1:18 | upcoming |
+| KKDC181784 | Lincoln | Lincoln Town Car Air Movie 1985 silber/dunkelgrau | 1:18 | released |
