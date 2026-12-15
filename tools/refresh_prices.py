@@ -31,6 +31,12 @@ Standard library only, so the GitHub Action needs no install step.
 import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+# >>> LD-109 brand matcher hook (15 Dec 2026): all the logic is in tools/brand_matcher.py
+try:
+    import brand_matcher
+except ImportError:
+    brand_matcher = None
+# <<< LD-109
 import shop_robots
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
@@ -44,7 +50,7 @@ ROBOTS = {}          # host -> robots.txt text
 # shop name on the site -> host
 SHOPS = {
     "Modelmatic": "modelmatic.uk",
-    "Jadlam": ("www.jadlamracingmodels.com", ["minigt", "kaido-house-minigt", "minigt-ayrton-senna-collection", "pop-race"]),
+    "Jadlam": ("www.jadlamracingmodels.com", ["minigt", "kaido-house-minigt", "minigt-ayrton-senna-collection", "pop-race", "1-64-diecast"]),
     "AGR Models": "agrmodels.uk",
     "Diecast Model Centre": "diecastmodelcentre.co.uk",
     "KRW Models": "krwmodels.uk",
@@ -266,6 +272,10 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
                 add(by_sku, m.group(1), rec)      # MGT00321-R is the shop's SKU for MGT00321
         for c in tokens((p.get("title") or "") + " " + h + " " + " ".join(s for s, _, _ in vs), catalogue):
             add(by_token, c, rec)
+    # >>> LD-109 brand matcher hook
+    if brand_matcher:
+        brand_matcher.apply(shop, products, catalogue, by_handle, by_sku, by_token, single=False)
+    # <<< LD-109
     url_of = lambda h: "https://%s/products/%s" % (host, h)
     ins, outs = {}, {}
     stats = {"in": 0, "sold_out": 0, "not_listed": 0, "new": 0}
@@ -590,6 +600,10 @@ def main():
                     by_sku.setdefault(sku, rec)
             for c in tokens((p.get("title") or "") + " " + h + " " + " ".join(s for s, _, _ in vs), catalogue):
                 by_token.setdefault(c, []).append(rec)
+        # >>> LD-109 brand matcher hook
+        if brand_matcher:
+            brand_matcher.apply(shop, products, catalogue, by_handle, by_sku, by_token, single=True)
+        # <<< LD-109
         url_of = lambda h: "https://%s/products/%s" % (host, h)
         ins, outs = {}, {}
         stats = {"in": 0, "sold_out": 0, "not_listed": 0, "new": 0}
