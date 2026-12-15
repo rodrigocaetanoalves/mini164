@@ -68,6 +68,7 @@ SHOP_COUNTRY = {
     "Mach Run": "GB", "Gadsby's": "GB", "Minicar Specials": "GB",
     "1-64 Specialist": "IT", "Mobile Garage HK": "HK", "Driven By": "HK",
     "Hobbyco": "AU", "MJ Toys": "US",
+    "The Model Car Shop": "MY", "Scale Arts": "IN", "Hobby Shoppy": "IN",
 }
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
@@ -84,6 +85,13 @@ FX_SHOPS = {
     "Driven By": ("drivenby.co", "HKD"),
     "Hobbyco": ("www.hobbyco.com.au", "AUD", ["diecast-models"]),
     # <<< world shops
+    # >>> asia shops (15 Dec 2026, Rodrigo approved 17:40): The Model Car Shop (MY, MYR), Scale Arts (IN, INR)
+    # and Hobby Shoppy (IN, INR). Shopify public products.json, whole list. Network Shuttle, GTZ Diecast,
+    # Diecast Grail and MG Minis were not approved and are not added.
+    "The Model Car Shop": ("themodelcarshop.co", "MYR"),
+    "Scale Arts": ("scalearts.in", "INR"),
+    "Hobby Shoppy": ("www.hobbyshoppy.in", "INR"),
+    # <<< asia shops
 }
 RATES_URL = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=%s"
 
@@ -356,7 +364,7 @@ class Collector:
 
 
 # >>> world shops (15 Dec 2026)
-WORLD_BRAND_CHECK = {"Driven By", "Hobbyco"}
+WORLD_BRAND_CHECK = {"Driven By", "Hobbyco", "The Model Car Shop", "Scale Arts", "Hobby Shoppy"}
 BRAND_OF = {}
 BRAND_ALIAS = {"hj64": "hobby japan", "hjd": "hobby japan", "oxford": "oxford diecast", "kokusai boeki": "ixo models",
                "sparky": "spark", "spark model": "spark", "spark models": "spark", "bbr models": "bbr",

@@ -1,0 +1,953 @@
+{
+ "markas.my": {
+  "key": "markas.my",
+  "region": "MY",
+  "robots_status": 403,
+  "home_status": 403,
+  "home_url": "https://markas.my/",
+  "challenge": true,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "www.1999.co.jp": {
+  "key": "www.1999.co.jp",
+  "region": "JP",
+  "robots_status": 200,
+  "home_status": 403,
+  "home_url": "https://www.1999.co.jp/",
+  "challenge": true,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "my64.com.my": {
+  "key": "my64.com.my",
+  "region": "MY",
+  "robots_status": 0,
+  "error": "RemoteDisconnected:Remote end closed connection without response"
+ },
+ "carloverdiecast.com": {
+  "key": "carloverdiecast.com",
+  "region": "CN",
+  "robots_status": 404,
+  "home_status": 0,
+  "home_url": "https://carloverdiecast.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "tinycarhaven.com": {
+  "key": "tinycarhaven.com",
+  "region": "MY",
+  "robots_status": 0,
+  "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+ },
+ "carloverdiecast.cn": {
+  "key": "carloverdiecast.cn",
+  "region": "CN",
+  "robots_status": 0,
+  "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+ },
+ "omundodasminis.com.br": {
+  "key": "omundodasminis.com.br",
+  "region": "BR",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.omundodasminis.com.br/",
+  "challenge": true,
+  "shopify": false,
+  "woo": false,
+  "generator": [
+   "Nuvemshop"
+  ],
+  "title": "O Mundo das Minis | Miniaturas 1:64, Mini GT, Kaido House e Diopads",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "thediecaststore.in": {
+  "key": "thediecaststore.in",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.thediecaststore.in/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "The Diecast Store | Premium Diecast Cars &amp; Scale Models India",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.thediecaststore.in/terms-of-service",
+    "chars": 2383,
+    "ban_hits": [
+     "ficial Merchant Entity Disclaimer The Diecast Store legally operates under the registered commercial entity suchsreejan LLP . Shipment tracking communications, automated invoices, and logistics messages sent via partners like Shiprocket will indicate suchsreejan LLP as the official merchant. 04. GOV"
+    ]
+   }
+  ]
+ },
+ "hobbydigi.com": {
+  "key": "hobbydigi.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.hobbydigi.com/zh_hant_hk/",
+  "challenge": true,
+  "shopify": false,
+  "woo": false,
+  "generator": [
+   "Magento",
+   "BASE"
+  ],
+  "title": "HobbyDigi.com 電購網 | HobbyDigi.com 電購網",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.hobbydigi.com/zh_hant_hk/digi-wallet-terms",
+    "chars": 8963,
+    "ban_hits": [
+     "模型 合金模型 景品模型公仔 熱門 景品模型 景品毛公仔 Banpresto 景品 Taito 景品 Sega 景品 Furyu 景品 Bushiroad 景品 動漫周邊產品 一番賞 18+ 設計師玩具 盲盒｜盒玩 配件/支架 品牌分類 萬代 Bandai S.H.Figuarts (SHF) Metal Build Robot 魂 Chogokin超合金 C.S.M. Ultra Replica Figuarts ZERO 聖鬥士聖衣神話 Figuarts Mini NXEdge Style 電子玩具 其他產品 Good Smile Company 黏土人 黏土娃 驚喜黏土人 黏土人Plus"
+    ]
+   }
+  ]
+ },
+ "orangeboxminiaturas.com.br": {
+  "key": "orangeboxminiaturas.com.br",
+  "region": "BR",
+  "robots_status": 0,
+  "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+ },
+ "gtzdiecast.com": {
+  "key": "gtzdiecast.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://gtzdiecast.com/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "BASE"
+  ],
+  "title": "Gtz Diecast\n &ndash; GTZ Diecast Store",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://gtzdiecast.com/products/inno64-164-top-secret-thailand-350z-in64-350ztst-tstos",
+    "chars": 4051,
+    "ban_hits": []
+   },
+   {
+    "url": "https://gtzdiecast.com/policies/subscription-policy",
+    "chars": 3223,
+    "ban_hits": []
+   }
+  ]
+ },
+ "themodelcarshop.co": {
+  "key": "themodelcarshop.co",
+  "region": "MY",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://themodelcarshop.co/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [],
+  "title": "My Model Car Shop | Malaysia Diecast Store | Johor Taman Mount Austin\n &ndash; The Model Car Shop",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://themodelcarshop.co/policies/terms-of-service",
+    "chars": 6187,
+    "ban_hits": []
+   }
+  ]
+ },
+ "hs-tamtam.co.jp": {
+  "key": "hs-tamtam.co.jp",
+  "region": "JP",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://hs-tamtam.co.jp/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [
+   "BASE"
+  ],
+  "title": "ホビーショップ タムタム（TamTam タムタム）  |  鉄道模型・プラモデル・ラジコン・ガン・ミリタリー・フィギュア・ミニカー 玩具(おもちゃ) の通販サイト",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://hs-tamtam.co.jp/terms/",
+    "chars": 12581,
+    "ban_hits": []
+   },
+   {
+    "url": "https://hs-tamtam.co.jp/404.html",
+    "chars": 1318,
+    "ban_hits": [
+     "-> オンラインショップ --> 店舗受取専用サイト --> 閉じる 鉄道模型 ラジコン ミリタリー ミニカー スケールプラモデル ミリタリープラモデル キャラクタープラモデル フィギュア カラー工具 玩具 --> 404 ERROR FILE NOT FOUND 指定されたページ(URL)は見つかりません。 5秒後に自動的に新しいページに移動します。 もし、移動しない場合は、恐れ入りますが下のURLをクリックして下さい。 https://hs-tamtam.co.jp/ 大変申し訳ございません。 お客様のアクセスしたページ(URL)を、見つけることができません。 お探しのページは現在アクセス"
+    ]
+   }
+  ]
+ },
+ "minifygram.com": {
+  "key": "minifygram.com",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://minifygram.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "Minifygram — 1:64 Diecast, Mini GT &amp; Hot Wheels India",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://minifygram.com/terms",
+    "chars": 1096,
+    "ban_hits": []
+   }
+  ]
+ },
+ "artminis.com.br": {
+  "key": "artminis.com.br",
+  "region": "BR",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.artminis.com.br/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "Artminis.com.br",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "diecastgrail.com": {
+  "key": "diecastgrail.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://diecastgrail.com/",
+  "challenge": true,
+  "shopify": false,
+  "woo": true,
+  "generator": [],
+  "title": "DiecastGrail | 1:64 Model Cars &amp; Event Exclusives",
+  "shopify_api": false,
+  "woo_api": true,
+  "terms": [
+   {
+    "url": "https://diecastgrail.com/terms-conditions/",
+    "chars": 14909,
+    "ban_hits": [
+     "s to gain unauthorized access to the website or another user’s account Interferes with website security or operation Introduces malicious software or code Uses automated systems to excessively scrape or disrupt the website Attempts to conduct fraudulent transactions Misuses our content, services, or",
+     "the website or another user’s account Interferes with website security or operation Introduces malicious software or code Uses automated systems to excessively scrape or disrupt the website Attempts to conduct fraudulent transactions Misuses our content, services, or systems We may restrict access w"
+    ]
+   },
+   {
+    "url": "https://diecastgrail.com/terms-conditions/",
+    "chars": 14909,
+    "ban_hits": [
+     "s to gain unauthorized access to the website or another user’s account Interferes with website security or operation Introduces malicious software or code Uses automated systems to excessively scrape or disrupt the website Attempts to conduct fraudulent transactions Misuses our content, services, or",
+     "the website or another user’s account Interferes with website security or operation Introduces malicious software or code Uses automated systems to excessively scrape or disrupt the website Attempts to conduct fraudulent transactions Misuses our content, services, or systems We may restrict access w"
+    ]
+   }
+  ]
+ },
+ "dreamdiecast.in": {
+  "key": "dreamdiecast.in",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://dreamdiecast.in/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "DreamDiecast | Premium 1/64 Diecast Collectibles",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://dreamdiecast.in/terms",
+    "chars": 4937,
+    "ban_hits": []
+   }
+  ]
+ },
+ "store-starhobby.com": {
+  "key": "store-starhobby.com",
+  "region": "JP",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://store-starhobby.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": true,
+  "generator": [
+   "shop-pro",
+   "colorme"
+  ],
+  "title": "�������ۥӡ��ߥ˥������ȥ�/�ߥ˥����ȥ��졼������ƥꥢ���ߤ��������Υ�����",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "mactoys.com.br": {
+  "key": "mactoys.com.br",
+  "region": "BR",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://mactoys.com.br/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "BASE"
+  ],
+  "title": "MAC Toys | Minis Colecionáveis Premium 1:64 | Várias marcas",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": []
+ },
+ "1isto64.com": {
+  "key": "1isto64.com",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://1isto64.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "Diecast Cars &amp; Diecast Toy Cars in India – 1:64 Model Cars | 1ISTO64",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://1isto64.com/pages/terms-amp-conditions",
+    "chars": 4807,
+    "ban_hits": []
+   },
+   {
+    "url": "https://1isto64.com/pages/terms-amp-conditions",
+    "chars": 4807,
+    "ban_hits": []
+   }
+  ]
+ },
+ "paulodavenda.com.br": {
+  "key": "paulodavenda.com.br",
+  "region": "BR",
+  "robots_status": 0,
+  "error": "URLError:<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+ },
+ "toystreethk.com": {
+  "key": "toystreethk.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://toystreethk.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "Toy Street HK 玩具街 | 元朗玩具店 · 合金模型 · Diecast · Figure 專門店",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "dailydiecast.shop": {
+  "key": "dailydiecast.shop",
+  "region": "MY",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://dailydiecast.shop/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "Daily Diecast Store",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://dailydiecast.shop/pages/terms",
+    "chars": 1976,
+    "ban_hits": []
+   }
+  ]
+ },
+ "www.kidbox.co.jp": {
+  "key": "www.kidbox.co.jp",
+  "region": "JP",
+  "robots_status": 404,
+  "home_status": 200,
+  "home_url": "https://www.kidbox.co.jp/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "ミニカー専門店 キッドボックス",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "harlahotwheelsdiecast.com": {
+  "key": "harlahotwheelsdiecast.com",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://harlahotwheelsdiecast.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": true,
+  "generator": [
+   "WooCommerce"
+  ],
+  "title": "Harla Hotwheels Diecast | Buy 1:64 Diecast Cars India",
+  "shopify_api": false,
+  "woo_api": true,
+  "terms": []
+ },
+ "hobbydigi.com/my": {
+  "key": "hobbydigi.com/my",
+  "region": "MY",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.hobbydigi.com/my/",
+  "challenge": true,
+  "shopify": false,
+  "woo": false,
+  "generator": [
+   "Magento",
+   "BASE"
+  ],
+  "title": "HobbyDigi.com 電購網 | HobbyDigi.com Malaysia",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.hobbydigi.com/my/digi-wallet-terms",
+    "chars": 16483,
+    "ban_hits": [
+     "ice Tamagotchi Detective Conan Disney Doraemon Frozen Minions Despicable Me Pokemon Sailor Moon Toy Story Future GPX Cyber Formula Sanrio Sumikko Gurashi Other Robot Evangelion Gundam Mashin Hero Wataru Mado King Granzort Mazinger Z Getter Robo Tetsujin 28-go The Super Dimension Fortress Macross Tra",
+     "mon Sailor Moon Toy Story Future GPX Cyber Formula Sanrio Sumikko Gurashi Other Robot Evangelion Gundam Mashin Hero Wataru Mado King Granzort Mazinger Z Getter Robo Tetsujin 28-go The Super Dimension Fortress Macross Transformers Other Hot Spirited Attack on Titan DAN DA DAN Dragonball One Piece Fri",
+     "ize Sega Prize Furyu Prize Bushiroad Prize Anime Goods Ichibankuji 18+ Designer Toys Blind Box/Box Toys Accessories Brand Bandai S.H.Figuarts (SHF) Metal Build Robot Spirits Chogokin C.S.M. Ultra Replica Figuarts ZERO Saint Cloth Myth Figuarts Mini NXEdge Style Digital Toys Other Good Smile Company "
+    ]
+   }
+  ]
+ },
+ "mgminis.com": {
+  "key": "mgminis.com",
+  "region": "BR",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://mgminis.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": true,
+  "generator": [
+   "WooCommerce"
+  ],
+  "title": "MgMinis Diecast &#8211; Tudo no Brasil",
+  "shopify_api": false,
+  "woo_api": true,
+  "terms": []
+ },
+ "cocolandtoys.com": {
+  "key": "cocolandtoys.com",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://cocolandtoys.com/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "BASE"
+  ],
+  "title": "Cocolandtoys\n| Cocoland Toys",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://cocolandtoys.com/policies/terms-of-service",
+    "chars": 6994,
+    "ban_hits": []
+   },
+   {
+    "url": "https://cocolandtoys.com/pages/terms-and-conditions",
+    "chars": 7019,
+    "ban_hits": []
+   }
+  ]
+ },
+ "www.tarmac-shop.com": {
+  "key": "www.tarmac-shop.com",
+  "region": "JP",
+  "robots_status": 404,
+  "home_status": 200,
+  "home_url": "https://www.tarmac-shop.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [
+   "makeshop"
+  ],
+  "title": "ターマックジャパンオンラインショップ |",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.tarmac-shop.com/view/policy",
+    "chars": 2605,
+    "ban_hits": []
+   },
+   {
+    "url": "https://www.tarmac-shop.com/view/guide",
+    "chars": 2044,
+    "ban_hits": []
+   }
+  ]
+ },
+ "www.dreamtoys.com.hk": {
+  "key": "www.dreamtoys.com.hk",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.dreamtoys.com.hk/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "shopline"
+  ],
+  "title": "Dream Toys Online Shop",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.dreamtoys.com.hk/about/terms",
+    "chars": 10908,
+    "ban_hits": []
+   }
+  ]
+ },
+ "miniaturestore.shop": {
+  "key": "miniaturestore.shop",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://miniaturestore.shop/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [],
+  "title": "MiniatureStore India | 1:64 Diecast &amp; Resin Collectibles | Built by Co\n &ndash; Miniature Store",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://miniaturestore.shop/policies/terms-of-service",
+    "chars": 3252,
+    "ban_hits": []
+   },
+   {
+    "url": "https://miniaturestore.shop/pages/terms-conditions",
+    "chars": 1886,
+    "ban_hits": []
+   }
+  ]
+ },
+ "networkshuttle.com": {
+  "key": "networkshuttle.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://networkshuttle.com/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "shopline"
+  ],
+  "title": "Network Shuttle Diecast Model",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://networkshuttle.com/policies/terms-of-service",
+    "chars": 20161,
+    "ban_hits": [
+     "ice or of any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Servic",
+     "f any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any",
+     "ted website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any related w"
+    ]
+   }
+  ]
+ },
+ "tarmacbrasil.com.br": {
+  "key": "tarmacbrasil.com.br",
+  "region": "BR",
+  "robots_status": 404,
+  "home_status": 200,
+  "home_url": "https://minigtbrasil.com.br/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "MINI GT BRASIL — Distribuidora de miniaturas para revendedores",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "www.themodelhubhk.com": {
+  "key": "www.themodelhubhk.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.themodelhubhk.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.themodelhubhk.com/policies/terms-of-service",
+    "chars": 15,
+    "ban_hits": []
+   },
+   {
+    "url": "https://www.themodelhubhk.com/pages/terms-of-service",
+    "chars": 15,
+    "ban_hits": []
+   }
+  ]
+ },
+ "scalearts.in": {
+  "key": "scalearts.in",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://scalearts.in/",
+  "challenge": true,
+  "shopify": true,
+  "woo": true,
+  "generator": [
+   "BASE"
+  ],
+  "title": "Scale Arts In online scale model hobby miniature store",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://scalearts.in/policies/terms-of-service",
+    "chars": 78754,
+    "ban_hits": [
+     "y canceled without prior notice or explanation. We reserve the right to reject such orders at our sole discretion. 5. Invoice & Tax Calculations Disclaimer The automated order confirmation email, checkout page invoice, or any preliminary calculation displayed after placing an order shall not be trea",
+     "to gift it to someone, you must provide the correct contact details of the recipient, including their mobile number for delivery purposes. Please note that the automated communication, including tracking and delivery updates, will be sent to the contact number provided for delivery. The seller canno"
+    ]
+   }
+  ]
+ },
+ "ig-model.com": {
+  "key": "ig-model.com",
+  "region": "JP",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://ig-model.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [
+   "shop-pro"
+  ],
+  "title": "[公式] ignition model - すべてはミニチュアカーコレクターのために。",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ },
+ "ogmini.com": {
+  "key": "ogmini.com",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://ogmini.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://ogmini.com/policies/terms-of-service",
+    "chars": 1286,
+    "ban_hits": []
+   },
+   {
+    "url": "https://ogmini.com/pages/terms-of-service",
+    "chars": 1286,
+    "ban_hits": []
+   }
+  ]
+ },
+ "hobbyshoppy.in": {
+  "key": "hobbyshoppy.in",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.hobbyshoppy.in/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [],
+  "title": "Hobby Shoppy | Buy Premium Licensed Diecast in India at Hobby Shoppy",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.hobbyshoppy.in/policies/terms-of-service",
+    "chars": 6766,
+    "ban_hits": []
+   },
+   {
+    "url": "https://www.hobbyshoppy.in/pages/terms-of-service",
+    "chars": 6768,
+    "ban_hits": []
+   }
+  ]
+ },
+ "hobbytoys.co": {
+  "key": "hobbytoys.co",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.hobbytoys.co/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [],
+  "title": "Hobbytoys - Diecast Scale Models, Toy Cars, Trucks, Airplanes &ndash; Hobbytoys.co",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.hobbytoys.co/pages/terms",
+    "chars": 19263,
+    "ban_hits": [
+     "ice or of any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Servic",
+     "f any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any",
+     "ted website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any related w"
+    ]
+   },
+   {
+    "url": "https://www.hobbytoys.co/pages/order-return-policy",
+    "chars": 19484,
+    "ban_hits": []
+   }
+  ]
+ },
+ "toykoo.in": {
+  "key": "toykoo.in",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://toykoo.in/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "BASE"
+  ],
+  "title": "Diecast Scale Model Toy Store to Buy Collectibles Online &ndash; Toykoo",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://toykoo.in/policies/terms-of-service",
+    "chars": 12319,
+    "ban_hits": []
+   }
+  ]
+ },
+ "karzanddolls.com": {
+  "key": "karzanddolls.com",
+  "region": "IN",
+  "robots_status": 404,
+  "home_status": 200,
+  "home_url": "https://www.karzanddolls.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.karzanddolls.com/termsandcondition",
+    "chars": 21608,
+    "ban_hits": []
+   }
+  ]
+ },
+ "thepeppystore.in": {
+  "key": "thepeppystore.in",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://thepeppystore.in/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [
+   "BASE"
+  ],
+  "title": "India&#39;s #1 Diecast Store | Hot Wheels, Bburago, Mini GT &amp; More.",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://thepeppystore.in/policies/terms-of-service",
+    "chars": 25630,
+    "ban_hits": [
+     "ice or of any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Servic",
+     "f any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any",
+     "ted website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any related w"
+    ]
+   },
+   {
+    "url": "https://thepeppystore.in/pages/terms-and-conditions",
+    "chars": 8975,
+    "ban_hits": []
+   }
+  ]
+ },
+ "miniaturetoyshop.com": {
+  "key": "miniaturetoyshop.com",
+  "region": "IN",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://miniaturetoyshop.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": true,
+  "generator": [
+   "WooCommerce"
+  ],
+  "title": "Shop Diecast Model Cars, Bikes and More -Miniature Toy Shop",
+  "shopify_api": false,
+  "woo_api": true,
+  "terms": [
+   {
+    "url": "https://miniaturetoyshop.com/terms-and-conditions/",
+    "chars": 18846,
+    "ban_hits": []
+   },
+   {
+    "url": "https://miniaturetoyshop.com/terms-and-conditions/",
+    "chars": 18846,
+    "ban_hits": []
+   }
+  ]
+ },
+ "www.moonroadhk.com": {
+  "key": "www.moonroadhk.com",
+  "region": "HK",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.moonroadhk.com/",
+  "challenge": true,
+  "shopify": true,
+  "woo": false,
+  "generator": [],
+  "title": "香港卡牌及收藏品專門店｜寶可夢・符文戰場・運動卡\n    \n    \n    \n      &ndash; MOONROAD CARD STORE",
+  "shopify_api": true,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.moonroadhk.com/policies/terms-of-service",
+    "chars": 15930,
+    "ban_hits": []
+   }
+  ]
+ },
+ "www.my64.com.my": {
+  "key": "www.my64.com.my",
+  "region": "MY",
+  "robots_status": 200,
+  "home_status": 200,
+  "home_url": "https://www.my64.com.my/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "Model Cars Online Malaysia :: Diecast Scale Model Cars | inno64 | Johor JB",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": [
+   {
+    "url": "https://www.my64.com.my/usr/pagesub.aspx?pgid=11&amp;lang=en",
+    "chars": 20747,
+    "ban_hits": []
+   },
+   {
+    "url": "https://www.my64.com.my/usr/pagesub.aspx?pgid=1001&amp;lang=en",
+    "chars": 20465,
+    "ban_hits": [
+     "ice or of any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Servic",
+     "f any related website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any",
+     "ted website, other websites, or the Internet; (h) to collect or track the personal information of others; (i) to spam, phish, pharm, pretext, spider, crawl, or scrape; (j) for any obscene or immoral purpose; or (k) to interfere with or circumvent the security features of the Service or any related w"
+    ]
+   }
+  ]
+ },
+ "www.carloverdiecast.com": {
+  "key": "www.carloverdiecast.com",
+  "region": "CN",
+  "robots_status": 404,
+  "home_status": 0,
+  "home_url": "https://www.carloverdiecast.com/",
+  "challenge": false,
+  "shopify": false,
+  "woo": false,
+  "generator": [],
+  "title": "",
+  "shopify_api": false,
+  "woo_api": false,
+  "terms": []
+ }
+}
