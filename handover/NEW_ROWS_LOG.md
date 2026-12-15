@@ -8701,3 +8701,20 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the FIX DETAIL NOTES block inserted as one line at the end, straight after <!-- /FEATURE OWN PHOTOS --> and before </body>, exactly as given. Nothing else changed. Hides the grey notes and note-only rows, adds three-bar confidence meters, and hides a market value with no source on file (in Details and in Value and rarity).
 - sync_from_live.py added builder/src/blocks/36-fix-detail-notes.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors.
+
+## 15 Dec 2026: Data, Mini GT 31.98 market values (Claude, Rodrigo approved 15 Dec)
+
+- 99 Mini GT rows had a market value of 31.98 with no source. No rows added or removed (88,531 shelf rows).
+- 17 set to one shop's asking price, basis "one shop's asking price, 14 Dec 2026" (MGTS0008: "typical of 2 shops' asking prices, 14 Dec 2026"): MGT00009 44.99, MGT00012 20.06, MGT00013 34.99, MGT00016 64.99, MGT00018 39.99, MGT00020 64.99, MGT00033-R 149.00, MGT00043 44.99, MGT00046 45.99, MGT00057 33.00, MGT00063 119.00, MGT00064 99.00, MGT00069 149.00, MGT00093 119.00, MGT00094 49.99, MGT00096-R 44.99, MGTS0008 102.99.
+- 82 cleared (shown as not recorded).
+- Edited in builder/src: shelf.json (v), catalogue/d/0.json and d/4.json (vs set and vu removed for the 17), catalogue/catalogue_publish.txt (field 12). Field 13 left at 0; the basis text is in the detail vs only. The estimated flag (e) and shop list (sh) were not touched.
+- Backup of the 99 rows before the change: handover/backups/minigt_3198_values_2026-12-15_before.json.
+- New bundle p/app-a780d5020db0.js (was p/app-15dc45edcdb9.js). Scratch rebuild: only index.html (bundle name), p/d/0.json, p/d/4.json and catalogue_publish.txt differed, and only those rows' value fields. After copying, diff_live.py exit 0, node --check passed.
+
+## 15 Dec 2026: Feature member prices, How values work page and privacy notice (Claude)
+
+- index.html: the REDESIGN STEP 7B block replaced whole (adds I sold this copy, which records the sale privately through record_sale and then removes the copy). The FEATURE MEMBER PRICES block inserted as one line at the end, straight after <!-- /FEATURE COMMUNITY PHOTOS --> and before </body>, exactly as given. Nothing else changed.
+- New page values/index.html (How values work), exactly as given.
+- privacy.html: last updated 15 December 2026, short version wording, two new table rows (photos, prices you report), the ranking sentence, and a new Price guide section before What your browser fetches from elsewhere.
+- sync_from_live.py updated builder/src/blocks/15-redesign-step-7b.html and added 38-feature-member-prices.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged p/app-a780d5020db0.js, node --check passed).
+- Local check at 390 and 1280 px: no page errors; /values/ returns 200. The RPCs (record_sale, members_price_metrics, report_seen_price, my_share_prices, set_share_prices, admin_list_price_reports, admin_set_price_report) need Supabase and were not called from this session.

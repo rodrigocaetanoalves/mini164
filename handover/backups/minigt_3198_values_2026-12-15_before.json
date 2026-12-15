@@ -1,0 +1,1380 @@
+{
+ "made": "15 Dec 2026, before \"Data: Mini GT 31.98 values replaced or cleared (Rodrigo approved 15 Dec)\"",
+ "base_commit": "28082a4ca2713a820ccd859e74e6df303e583431",
+ "rows": [
+  {
+   "code": "MGT00001",
+   "shelf_index": 0,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00001|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00002",
+   "shelf_index": 1,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00002|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00003",
+   "shelf_index": 2,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00003|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00004",
+   "shelf_index": 3,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00004|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00005",
+   "shelf_index": 4,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00005|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00006-R",
+   "shelf_index": 5,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00006-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00007-R",
+   "shelf_index": 6,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00007-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00008-MJ",
+   "shelf_index": 7,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00008-MJ|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00009",
+   "shelf_index": 8,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00009|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00010",
+   "shelf_index": 9,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00010|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00011-R",
+   "shelf_index": 10,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00011-R|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00012",
+   "shelf_index": 11,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": [
+     [
+      "Mobile Garage HK",
+      19.45,
+      "https://www.mobilegaragehk.com/products/mini-gt-12-honda-civic-type-r-fk8-rallye-red-rhd"
+     ]
+    ]
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00012|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00013",
+   "shelf_index": 12,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00013|Mini GT|Mini GT|McLaren|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00014",
+   "shelf_index": 13,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00014|Mini GT|Mini GT|Toyota|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00016",
+   "shelf_index": 15,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00016|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00018",
+   "shelf_index": 17,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00018|Mini GT|Mini GT|McLaren|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00019",
+   "shelf_index": 18,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00019|Mini GT|Mini GT|McLaren|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00020",
+   "shelf_index": 19,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00020|Mini GT|Mini GT|McLaren|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00021",
+   "shelf_index": 20,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00021|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00022-L",
+   "shelf_index": 21,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00022-L|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00023-L",
+   "shelf_index": 22,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00023-L|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00025-L",
+   "shelf_index": 24,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00025-L|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00026-L",
+   "shelf_index": 25,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00026-L|Mini GT|Mini GT|Acura|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00027-L",
+   "shelf_index": 26,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00027-L|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00028-L",
+   "shelf_index": 27,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00028-L|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00029-R",
+   "shelf_index": 28,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00029-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|30|2|31.98|0"
+  },
+  {
+   "code": "MGT00030-MJ",
+   "shelf_index": 29,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00030-MJ|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00031",
+   "shelf_index": 30,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00031|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00032-R",
+   "shelf_index": 31,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00032-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00033-R",
+   "shelf_index": 32,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00033-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00034-MJ",
+   "shelf_index": 33,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00034-MJ|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00035-L",
+   "shelf_index": 34,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00035-L|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00036",
+   "shelf_index": 35,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00036|Mini GT|Mini GT|Honda|1:64||1|0|0|30|2|31.98|0"
+  },
+  {
+   "code": "MGT00037",
+   "shelf_index": 36,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00037|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00039-R",
+   "shelf_index": 38,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00039-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00040-R",
+   "shelf_index": 39,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00040-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00041",
+   "shelf_index": 40,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00041|Mini GT|Mini GT|BMW|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00043",
+   "shelf_index": 41,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00043|Mini GT|Mini GT|BMW|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00045",
+   "shelf_index": 42,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00045|Mini GT|Mini GT|Toyota|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00046",
+   "shelf_index": 43,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00046|Mini GT|Mini GT|Toyota|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00047-MJ",
+   "shelf_index": 44,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00047-MJ|Mini GT|Mini GT|Acura|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00048-MJ",
+   "shelf_index": 45,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00048-MJ|Mini GT|Mini GT|Acura|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00049",
+   "shelf_index": 46,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00049|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00050",
+   "shelf_index": 47,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00050|Mini GT|Mini GT|Pagani|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00051",
+   "shelf_index": 48,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00051|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00052",
+   "shelf_index": 49,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00052|Mini GT|Mini GT|Acura|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00053",
+   "shelf_index": 50,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00053|Mini GT|Mini GT|Pagani|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00054-R",
+   "shelf_index": 51,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00054-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00055-L",
+   "shelf_index": 52,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00055-L|Mini GT|Mini GT|BMW|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00056",
+   "shelf_index": 53,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00056|Mini GT|Mini GT|BMW|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00057",
+   "shelf_index": 54,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00057|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00059",
+   "shelf_index": 55,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00059|Mini GT|Mini GT|Honda|1:64||1|0|0|30|2|31.98|0"
+  },
+  {
+   "code": "MGT00063",
+   "shelf_index": 56,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00063|Mini GT|Mini GT|Porsche|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00064",
+   "shelf_index": 57,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00064|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00065",
+   "shelf_index": 58,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00065|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00066",
+   "shelf_index": 59,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00066|Mini GT|Mini GT|Nissan|1:64||1|0|0|30|2|31.98|0"
+  },
+  {
+   "code": "MGT00067",
+   "shelf_index": 60,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00067|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00068",
+   "shelf_index": 61,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00068|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00069",
+   "shelf_index": 62,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00069|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00070",
+   "shelf_index": 63,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00070|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00072",
+   "shelf_index": 64,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00072|Mini GT|Mini GT|Acura|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00074",
+   "shelf_index": 65,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00074|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00075",
+   "shelf_index": 66,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00075|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00076",
+   "shelf_index": 67,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00076|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00077",
+   "shelf_index": 68,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00077|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00078",
+   "shelf_index": 69,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00078|Mini GT|Mini GT|Pagani|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00081",
+   "shelf_index": 70,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00081|Mini GT|Mini GT|McLaren|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00085",
+   "shelf_index": 71,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00085|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00086",
+   "shelf_index": 72,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00086|Mini GT|Mini GT|Porsche|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00087",
+   "shelf_index": 73,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00087|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00088",
+   "shelf_index": 74,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00088|Mini GT|Mini GT|Bentley|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00089",
+   "shelf_index": 75,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00089|Mini GT|Mini GT|BMW|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00091",
+   "shelf_index": 76,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00091|Mini GT|Mini GT;Pop Race|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00092",
+   "shelf_index": 77,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00092|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00093",
+   "shelf_index": 78,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00093|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00094",
+   "shelf_index": 79,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00094|Mini GT|Mini GT|Bentley|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00095",
+   "shelf_index": 80,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00095|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00096-R",
+   "shelf_index": 81,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00096-R|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00097",
+   "shelf_index": 82,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00097|Mini GT|Mini GT|Honda|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00098-L",
+   "shelf_index": 83,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00098-L|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00099-L",
+   "shelf_index": 84,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vs": null,
+    "vu": 1
+   },
+   "publish_line": "MGT00099-L|Mini GT|Mini GT|Nissan|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0001",
+   "shelf_index": 1159,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0001|Mini GT|Mini GT|Ford|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0002",
+   "shelf_index": 1160,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0002|Mini GT|Mini GT|Lancia|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0003",
+   "shelf_index": 1161,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0003|Mini GT|Mini GT|Mercedes-Benz|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0004",
+   "shelf_index": 1162,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0004|Mini GT|Mini GT|Other|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0006",
+   "shelf_index": 1164,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0006|Mini GT|Mini GT|Land Rover|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0007",
+   "shelf_index": 1165,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0007|Mini GT|Mini GT|Red Bull|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0008",
+   "shelf_index": 1166,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0008|Mini GT|Mini GT|Red Bull|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0009",
+   "shelf_index": 1167,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0009|Mini GT|Mini GT|Chevrolet|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0010",
+   "shelf_index": 1168,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0010|Mini GT|Mini GT|Ford|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0012",
+   "shelf_index": 1170,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0012|Mini GT|Mini GT|Nissan|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0013",
+   "shelf_index": 1171,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0013|Mini GT|Mini GT|Other|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0017",
+   "shelf_index": 1174,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0017|Mini GT|Mini GT|Other|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0018",
+   "shelf_index": 1175,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0018|Mini GT|Mini GT|Other|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0022",
+   "shelf_index": 1178,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0022|Mini GT|Mini GT|Nissan|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0023",
+   "shelf_index": 1179,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0023|Mini GT|Mini GT|Other|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGTS0024",
+   "shelf_index": 1180,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGTS0024|Mini GT|Mini GT|Porsche|1:64||1|1|0|||31.98|0"
+  },
+  {
+   "code": "MGT00510",
+   "shelf_index": 2605,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGT00510|Mini GT|Mini GT|Land Rover|1:64||1|0|0|||31.98|0"
+  },
+  {
+   "code": "MGT00738",
+   "shelf_index": 2613,
+   "shelf": {
+    "v": 31.98,
+    "e": 1,
+    "sh": []
+   },
+   "detail": {
+    "vu": 1
+   },
+   "publish_line": "MGT00738|Mini GT|Mini GT|Porsche|1:64||1|0|0|||31.98|0"
+  }
+ ]
+}
