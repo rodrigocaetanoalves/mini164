@@ -89349,3 +89349,18 @@ HW25-JBM22|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1
 HW25-JBM23|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1
 HW25-JBM24|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1
 HW25-JBM25|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1
+HW25-JRB39|Formula 1|Hot Wheels|Other|1:64||1|1|0||||0
+HW25-JRB40|Formula 1|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JLN11|Formula 1|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JMM24|Formula 1|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JMM91|Formula 1|Hot Wheels|McLaren|1:64||1|1|0||||0
+HW26-JMM92|Formula 1|Hot Wheels|Sauber|1:64||1|1|0||||0
+HW26-JMM93|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|1|0||||0
+HW26-JMM94|Formula 1|Hot Wheels|Racing Bulls|1:64||1|1|0||||0
+HW26-JMM95|Formula 1|Hot Wheels|Red Bull|1:64||1|1|0||||0
+HW26-JMM96|Formula 1|Hot Wheels|Alpine|1:64||1|1|0||||0
+HW26-JMM97|Formula 1|Hot Wheels|Haas|1:64||1|1|0||||0
+HW26-JMM98|Formula 1|Hot Wheels|Williams|1:64||1|1|0||||0
+HW26-JMM99|Formula 1|Hot Wheels|Ferrari|1:64||1|1|0||||0
+HW26-JMN00|Formula 1|Hot Wheels|Aston Martin|1:64||1|1|0||||0
+HW26-JRB41|Formula 1|Hot Wheels|Other|1:64||0|1|0||||0

@@ -9577,3 +9577,29 @@ Three more rows matched Mattel exactly but the code is already on the site as it
 | HW-CC-TWIN2024-TOYOTA-SPRINTER | HW24-HRR76 | 2024 | Hot Wheels Premium Car Culture 2-Pack - '05 Toyota Land Cruiser Prado & Mercedes Benz Sprinter Tourer |
 
 Correction: the 16 F1 rows renamed earlier tonight were given bare codes (JBM09 and so on). The handover rule is HWyy-CODE, with yy the year Mattel first listed the product (2025 for all 16). They are now HW25-JBM09, HW25-JBM10, HW25-JBM11, HW25-JBM12, HW25-JBM13, HW25-JBM14, HW25-JBM15, HW25-JBM16, HW25-JBM18, HW25-JBM19, HW25-JBM20, HW25-JBM21, HW25-JBM22, HW25-JBM23, HW25-JBM24 and HW25-JBM25. Publish lines are appended and the old lines are kept, as before. Photos, the images index, prices and shop titles follow the new codes. HW25-JBM37 is untouched.
+
+## 2026-12-16 00:45 (UK): Hot Wheels Formula 1 products from Mattel's own shops
+
+Source: Mattel's own shops (creations.mattel.com and shop.mattel.com, products.json, which robots.txt allows), fetched again tonight with 2 seconds between requests. Mattel's product photos were taken from the shops' own domain. 15 new rows, all sets, all 1:64, in the HWyy-CODE form (yy is the year Mattel first listed the product). Names are Mattel's titles with the registered and trade mark signs removed. Nothing existing was changed.
+
+| Code | Mattel's name | Kind | Status |
+|---|---|---|---|
+| HW26-JRB41 | Hot Wheels 2026 Formula 1 Season Display Set | set | upcoming (pre-order) |
+| HW25-JRB39 | Hot Wheels 2025 Formula 1 Team Factory-Sealed Set | set | sold out at Mattel |
+| HW25-JRB40 | Hot Wheels 2025 Formula 1 Podium Set | set | sold out at Mattel |
+| HW26-JMM91 | Hot Wheels Premium McLaren 2025 Formula 1 Team #81 & Team #4 | set | on sale |
+| HW26-JMM92 | Hot Wheels Premium KICK Sauber 2025 Formula 1 Team #27 Nico Hülkenberg & Team #5 Gabriel Bortoleto | set | on sale |
+| HW26-JMM93 | Hot Wheels Premium Mercedes 2025 Formula 1 Team #63 & Team #12 | set | on sale |
+| HW26-JMM94 | Hot Wheels Premium Visa Cash App Racing Bulls 2025 Formula 1 Team #30 & Team #6 | set | on sale |
+| HW26-JMM95 | Hot Wheels Premium Oracle Red Bull Racing 2025 Formula 1 Team #22 Yuki Tsunoda & Team #1 Max Verstappen | set | on sale |
+| HW26-JMM96 | Hot Wheels Premium 2025 Formula 1 BWT #10 Pierre Gasly & #43 Franco Colapinto 2-Pack | set | on sale |
+| HW26-JMM97 | Hot Wheels Premium MoneyGram Haas 2025 Formula 1 Team #31 & Team #87 | set | on sale |
+| HW26-JMM98 | Hot Wheels Premium Atlassian Williams Racing 2025 Formula 1 Team #23 Alex Albon & Team #55 Carlos Sainz | set | on sale |
+| HW26-JMM99 | Hot Wheels Premium 2025 Formula 1 Scuderia Ferrari HP #44 Lewis Hamilton and #16 Charles Leclerc | set | on sale |
+| HW26-JMN00 | Hot Wheels Premium 2025 Formula 1 Aston Martin #18 Lance Stroll and #14 Fernando Alonso | set | on sale |
+| HW26-JLN11 | Hot Wheels 1:64 Scale 5-Pack Formula 1 Die-Cast Toy Cars | set | sold out at Mattel |
+| HW26-JMM24 | Hot Wheels Formula 1 10-Pack, Set Of 10 1:64 Scale Toy Cars With Each 2025 F1 Racing Team | set | sold out at Mattel |
+
+Mattel's shops list no single car of the 2026 grid yet, and no Audi or Cadillac car, so none was added. 14 lines went to handover/needs_code.csv: Cadillac #11 and #77, Audi #5 and #27, one line for each of the other nine teams' 2026 cars, and Silver Series Tooned F1. Each is marked upcoming as Mattel's press release of 23 Nov 2026 describes it.
+
+Left out: the Formula 1 track sets (JKM88, JNN32, JNN35, JTN31, JMC90, JNW31, JDY15, JDY16, JLB13), which are not cars, and JMM89, which Mattel describes as a surprise pack holding one of the ten team 2-Packs already added.
