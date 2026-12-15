@@ -2,7 +2,7 @@
 
 Source: Takara Tomy's monthly new-release pages, takaratomy.co.jp/products/tomica/new/YYMM.htm (rank 1), read for January 2025 to January 2027. These regular Tomica are not in the catalogue. They are held, not added, because Takara Tomy does not state a scale for regular Tomica on these pages and the builder fills a blank scale with 1:64. Rodrigo decided on 15 Dec 2026 to keep them held.
 
-Two more need a check against existing rows and were not counted here: No.117 Suzuki Super Carry (maker: October 2025; we hold TOM-no-117-suzuki-super-carry dated 2023) and No.75 Honda NSX patrol car (maker: January 2026; we hold TOM-no-75-honda-nsx-police-car dated 2024).
+The table lists 16 rows. The first two (No.117 and No.75) are not counted in the 14; they need a check against existing rows: No.117 Suzuki Super Carry (maker: October 2025; we hold TOM-no-117-suzuki-super-carry dated 2023) and No.75 Honda NSX patrol car (maker: January 2026; we hold TOM-no-75-honda-nsx-police-car dated 2024).
 
 | No. | Maker's name (Japanese) | Maker's release month | Price line from the maker's page |
 |---|---|---|---|
