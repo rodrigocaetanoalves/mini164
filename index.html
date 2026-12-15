@@ -6503,16 +6503,22 @@ html.m164-plana-free .kpi.tap[data-tab="buy"] b{display:none!important}
 })();
 </script>
 <!-- /FIX LD99 PLAN A TEXT -->
-<!-- FEATURE SHOP VALUE (15 Dec 2026, Lead Developer, Rodrigo: "a car that still exists in retailer stock is obviously at that price, especially if it is in plenty of stores"): a car that shops have in stock today takes its market value from those shops. The value is the typical (median) of the prices in its in-stock shops, using only shops checked in the last 2 days (the 48 hour rule); a price converted from another currency is counted at its pound figure and noted with a star. Confidence follows the number of shops: 1 shop is low, 2 to 4 medium, 5 or more high (the existing three-bar meter reads the wording this block gives the value). Cars no shop has in stock today keep the catalogue value as before. Collection totals, card values, the Value view and the CSV all use it. Movement: on a car's page, a line says how the shop value moved since the check before; for signed-in members the Collection card in the menu adds how the whole collection moved on shop prices since the check before (hidden for free Plan A members like the other money figures). Both compare like with like: the previous value is the median of the same shops' previous check (public.market_value_shop_basis). Signing in rebuilds the catalogue and drops the shop prices the app had just laid over it, so this block lays the same prices over it again when that happens. Nothing is written: the catalogue value is only swapped in while the page draws, never stored, so it cannot end up in a member's saved copy; a value a member typed in themselves is never replaced. Shop asking prices stay apart from sold and paid prices. Nothing removed. Undo: delete everything between the two FEATURE SHOP VALUE markers. -->
+<!-- FEATURE SHOP VALUE (15 Dec 2026, Lead Developer, Rodrigo: "a car that still exists in retailer stock is obviously at that price, especially if it is in plenty of stores"): a car that shops have in stock today takes its market value from those shops. The value is the typical (median) of the prices in its in-stock shops, using only shops checked in the last 2 days (the 48 hour rule); a price converted from another currency is counted at its pound figure and noted with a star. Confidence follows the number of shops: 1 shop is low, 2 to 4 medium, 5 or more high (the existing three-bar meter reads the wording this block gives the value). Cars no shop has in stock today keep the catalogue value as before. Collection totals, card values, the Value view and the CSV all use it. Movement: on a car's page, a line says how the shop value moved since the check before; for signed-in members the Collection card in the menu adds how the whole collection moved on shop prices since the check before (hidden for free Plan A members like the other money figures). Both compare like with like: the previous value is the median of the same shops' previous check (public.market_value_shop_basis). Signing in rebuilds the catalogue and drops the shop prices the app had just laid over it, so this block lays the same prices over it again when that happens. Nothing is written: the catalogue value is only swapped in while the page draws, never stored, so it cannot end up in a member's saved copy; a value a member typed in themselves is never replaced. Special listings (chase, signed, set or bundle, opened or pre-owned, damaged) are kept but marked: the shop prices file lists them apart, they are never part of the median or the collection total, and a car’s page shows each as its own labelled line (for example "Chase: £154.35 (1 shop)"). Shop asking prices stay apart from sold and paid prices. Nothing removed. Undo: delete everything between the two FEATURE SHOP VALUE markers. -->
 <style id="feat-shop-value">
 #m164mvl{display:block;margin:-4px 2px 12px;font:600 12.5px/1.45 Inter,system-ui,sans-serif;color:var(--tx2)}
 #m164mvl b{font-weight:800;color:var(--tx)}
 #m164mvl small{display:block;margin-top:2px;font:500 11.5px/1.4 Inter,system-ui,sans-serif;color:var(--tx2)}
-html.m164-plana-free #m164mvtot{display:none!important}
+#m164msp{display:block;margin:-4px 2px 12px;font:600 12.5px/1.45 Inter,system-ui,sans-serif;color:var(--tx2)}
+#m164msp b{font-weight:800;color:var(--tx)}
+#m164msp span{display:block}
+#m164msp small{display:block;margin-top:2px;font:500 11.5px/1.4 Inter,system-ui,sans-serif;color:var(--tx2)}
+html.m164-plana-free #m164mvtot,html.m164-plana-free #m164msp{display:none!important}
 </style>
 <script>
 (function(){
-  var LIST = [], DB = {}, dbKey = "", dbAt = 0, busy = false, wrapped = {}, LASTJ = null, REF = null;
+  var LIST = [], DB = {}, dbKey = "", dbAt = 0, busy = false, wrapped = {}, LASTJ = null, REF = null, SP = {};
+  var TAGS = { chase: "Chase", signed: "Signed", set_bundle: "Set", opened_preowned: "Opened", damaged: "Damaged" };
+  var TAGORDER = ["chase", "signed", "set_bundle", "opened_preowned", "damaged"];
   function ref(){ return (typeof DATA !== "undefined" && DATA.length) ? DATA[Math.min(100, DATA.length - 1)] : null; }
   function ymd(t){ return new Date(t).toISOString().slice(0, 10); }
   function r2(x){ return Math.round((x + 1e-9) * 100) / 100; }
@@ -6531,8 +6537,30 @@ html.m164-plana-free #m164mvtot{display:none!important}
     if(d.vsc) w += ", " + d.vsc + " priced from another currency*";
     return w;
   }
+  /* Special listings from the prices file (the "sp" list of each shop): kept apart, one price per shop for each kind, never part of the value. Same 2 day rule. */
+  function buildSP(){
+    var out = {}, cut = ymd(Date.now() - 2 * 864e5), j = LASTJ;
+    if(j && j.shops){
+      Object.keys(j.shops).forEach(function(shop){
+        var s = j.shops[shop] || {};
+        if(!s.ok || s.stale || !s.sp || !(s.checked >= cut)) return;
+        Object.keys(s.sp).forEach(function(code){
+          (s.sp[code] || []).forEach(function(x){
+            if(!x || !(+x[0] > 0) || !TAGS[x[3]]) return;
+            var o = out[code] = out[code] || {};
+            var t = o[x[3]] = o[x[3]] || { p: [], c: 0, s: {} };
+            if(t.s[shop]) return;
+            t.s[shop] = 1; t.p.push(+x[0]);
+            if(s.fx && x[2] != null) t.c++;
+          });
+        });
+      });
+    }
+    SP = out;
+  }
   /* The value from the shops: only rows checked in the last 2 days, not marked as not re-read. */
   function stamp(){
+    try{ buildSP(); }catch(e){ SP = {}; }
     var i, d, cut = ymd(Date.now() - 2 * 864e5), out = [];
     for(i = 0; i < LIST.length; i++){ d = LIST[i]; delete d.vsv; delete d.vsn; delete d.vsc; delete d.vsd; }
     if(typeof DATA === "undefined") return;
@@ -6653,6 +6681,29 @@ html.m164-plana-free #m164mvtot{display:none!important}
     if(tile && tile.parentNode) tile.parentNode.insertBefore(el, tile.nextSibling); else dl.parentNode.insertBefore(el, dl);
     if(signed() && !(d.n in DB)) fetchRows([d.n], function(){ var e = document.getElementById("m164mvl"); if(e) e.removeAttribute("data-k"); });
   }
+  function paintSpecial(){
+    var old = document.getElementById("m164msp");
+    var mk = document.getElementById("mask");
+    var d = (mk && mk.classList.contains("on")) ? car() : null;
+    var sp = d ? SP[d.n] : null, priv = false;
+    try{ priv = moneyIsPrivate(); }catch(e){}
+    var tags = sp ? TAGORDER.filter(function(t){ return sp[t] && sp[t].p.length; }) : [];
+    if(!d || !tags.length || priv){ if(old) old.remove(); return; }
+    var dl = document.querySelector("#modal .mdet dl"); if(!dl) return;
+    var key = d.n + "|" + tags.map(function(t){ return t + ":" + r2(median(sp[t].p)) + ":" + sp[t].p.length + ":" + sp[t].c; }).join(",");
+    var anchor = document.getElementById("m164mvl") || document.getElementById("m164val");
+    if(old && old.getAttribute("data-k") === key && old.isConnected && (anchor ? old.previousElementSibling === anchor : true)) return;
+    if(old) old.remove();
+    var conv = 0;
+    var el = document.createElement("p"); el.id = "m164msp"; el.setAttribute("data-k", key);
+    el.innerHTML = tags.map(function(t){
+      var o = sp[t], n = o.p.length; conv += o.c;
+      return "<span>" + TAGS[t] + ": <b>" + cash(r2(median(o.p))) + (o.c ? "*" : "") + "</b> (" + n + (n === 1 ? " shop)" : " shops)") + "</span>";
+    }).join("")
+      + (conv ? "<small>* converted to pounds from the shop\u2019s own currency at that day\u2019s rate.</small>" : "")
+      + "<small>Also in stock, kept apart: not counted in the market value or your collection total.</small>";
+    if(anchor && anchor.parentNode) anchor.parentNode.insertBefore(el, anchor.nextSibling); else dl.parentNode.insertBefore(el, dl);
+  }
   function paintTotal(){
     var diff = document.getElementById("drdiff"); if(!diff || !signed()) return;
     var el = document.getElementById("m164mvtot");
@@ -6686,7 +6737,7 @@ html.m164-plana-free #m164mvtot{display:none!important}
     try{ applyPrices(LASTJ); }catch(e){ return; }
     try{ if(typeof clearSearchCache === "function") clearSearchCache(); recount(); render(); paintFilters(); }catch(e){}
   }
-  function tick(){ try{ install(); relay(); paintCar(); paintTotal(); }catch(e){} }
+  function tick(){ try{ install(); relay(); paintCar(); paintSpecial(); paintTotal(); }catch(e){} }
   setInterval(tick, 700); tick();
 })();
 </script>

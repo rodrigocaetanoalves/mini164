@@ -31,7 +31,14 @@ Standard library only, so the GitHub Action needs no install step.
 import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+# >>> LD-109 brand matcher hook (15 Dec 2026): all the logic is in tools/brand_matcher.py
+try:
+    import brand_matcher
+except ImportError:
+    brand_matcher = None
+# <<< LD-109
 import shop_robots
+import listing_tags
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
       "Accept": "application/json"}
@@ -39,12 +46,13 @@ DELAY = 2.0          # seconds between two requests to the same shop (never less
 MAX_PAGES = 100      # pages of 250 products read from one list, at most
 TITLE_OF = {}        # (host, handle) -> product title, filled while crawling
 TITLES = {}          # shop -> {code: [title, sku]} for the rows written
+DESC_FLAGS = {}      # (host, handle) -> what the shop's description says: opened, damaged, bundle
 STATS = {}           # shop -> {"products": n, "matched": n, "unmatched": n}
 ROBOTS = {}          # host -> robots.txt text
 # shop name on the site -> host
 SHOPS = {
     "Modelmatic": "modelmatic.uk",
-    "Jadlam": ("www.jadlamracingmodels.com", ["minigt", "kaido-house-minigt", "minigt-ayrton-senna-collection", "pop-race"]),
+    "Jadlam": ("www.jadlamracingmodels.com", ["minigt", "kaido-house-minigt", "minigt-ayrton-senna-collection", "pop-race", "1-64-diecast"]),
     "AGR Models": "agrmodels.uk",
     "Diecast Model Centre": "diecastmodelcentre.co.uk",
     "KRW Models": "krwmodels.uk",
@@ -158,6 +166,9 @@ def crawl(host, cache=None, collections=None, currency=None):
                     seen.add(p.get("id"))
                     out.append(p)
                     TITLE_OF[(host, p.get("handle") or "")] = (p.get("title") or "").strip()
+                    fl = listing_tags.desc_flags(p.get("body_html"))
+                    if fl:
+                        DESC_FLAGS[(host, p.get("handle") or "")] = fl
             page += 1
     return out
 
@@ -179,7 +190,7 @@ def tokens(text, catalogue):
 
 
 def read_product(p):
-    """-> (handle, preorder, [(sku, price, available)])"""
+    """-> (handle, preorder, [(sku, price, available, variant name, variant id)])"""
     title = p.get("title") or ""
     tags = p.get("tags") or []
     if isinstance(tags, str):
@@ -191,26 +202,26 @@ def read_product(p):
             price = float(v.get("price"))
         except (TypeError, ValueError):
             price = None
-        vs.append(((v.get("sku") or "").strip().upper(), price, bool(v.get("available"))))
+        vs.append(((v.get("sku") or "").strip().upper(), price, bool(v.get("available")),
+                   (v.get("title") or "").strip(), v.get("id")))
     return p.get("handle") or "", pre, vs
 
 
 HWKEY = re.compile(r"^HW\d{2}[A-Z]?-(.+)$")
+SET_ENTRY = re.compile(r"^(MGTS|MGTAC)\d|-SET$")            # a catalogue entry that is itself a set
+CAR_NO = re.compile(r"^(MGT|KHMG)(\d+)")
+SKIP_VARIANT = ("default title", "default")
 
 
-def best_sku(vs, code):
-    """SKU of the variant that gives the price written (the cheapest one in stock)."""
-    mine = [v for v in vs if v[0] == code or v[0].startswith(code + "-")] or vs
-    live = [v for v in mine if v[2] and v[1] and v[1] > 0]
-    return min(live, key=lambda v: v[1])[0] if live else ""
+def is_set_entry(code):
+    """The set words in a title (set, bundle, case) mark a bundle only on a Mini GT or Kaido House
+    car. A catalogue entry that is itself a set, accessory or pack (MGTS, MGTAC, -SET, figures,
+    Hot Wheels packs) is sold as that, so its own listing is the ordinary one."""
+    return bool(SET_ENTRY.search(code)) or not CAR_NO.match(code)
 
 
-def note_title(shop, host, code, rec, key=None):
-    """Keep the shop's own title and SKU for a row that is written, for market_observations.title."""
-    h, pre, vs = rec
-    title = TITLE_OF.get((host, h), "")
-    if title:
-        TITLES.setdefault(shop, {})[code] = [title[:200], best_sku(vs, key or code)]
+def car_code(prefix, n):
+    return prefix + str(n).zfill(5 if prefix == "MGT" else 3)
 
 
 def count_matched(shop, products, recs_lists):
@@ -220,12 +231,113 @@ def count_matched(shop, products, recs_lists):
     STATS[shop] = {"products": n, "matched": min(n, len(handles)), "unmatched": max(0, n - len(handles))}
 
 
-def best(vs, code):
-    # a shop often sells one car as two packagings (MGT01169 and MGT01169-BL): the cheapest one
-    # that is in stock is the "from" price
-    mine = [v for v in vs if v[0] == code or v[0].startswith(code + "-")] or vs
-    live = [v for v in mine if v[2] and v[1] and v[1] > 0]
-    return min(v[1] for v in live) if live else None
+class Collector:
+    """Turns the products found for each catalogue code into rows.
+
+    Every variant in stock is one listing with its own tag (listing_tags). Only normal listings are
+    written to "in" (the price the page and the market value use). Chase, signed, set, opened and
+    damaged listings are kept, one per tag, in "sp". A choice that names another car (#800 on a
+    page shared by #798, #799 and #800) is placed on that car if it is in the catalogue, and
+    dropped if it is not; one that names no car on a shared page is not placed (never guessed)."""
+
+    def __init__(self, shop, host, catalogue, orig_of):
+        self.shop, self.host, self.catalogue, self.orig_of = shop, host, catalogue, orig_of
+        self.items = {}        # code -> (recs, was_known, key)
+        self.ins, self.outs, self.sp = {}, {}, {}
+        self.stats = {"in": 0, "sold_out": 0, "not_listed": 0, "new": 0, "special": 0, "moved": 0, "dropped": 0}
+
+    def url_of(self, h):
+        return "https://%s/products/%s" % (self.host, h)
+
+    def add(self, code, recs, was_known=True, key=None):
+        self.items[code] = (recs, was_known, key)
+
+    def listings(self, rec, code, key, nums_here, redirect):
+        h, pre, vs = rec
+        if pre:
+            return []
+        k = key or code
+        mine = [v for v in vs if v[0] == k or v[0].startswith(k + "-")]
+        by_sku = bool(mine)
+        mine = mine or vs
+        title = TITLE_OF.get((self.host, h), "")
+        flags = DESC_FLAGS.get((self.host, h), ())
+        own = CAR_NO.match(code)
+        shared = len(nums_here) > 1
+        out = []
+        for sku, price, avail, vname, vid in mine:
+            if not (avail and price and price > 0):
+                continue
+            tag = listing_tags.classify(title, vname, flags, set_entry=is_set_entry(code))
+            if not by_sku and own and not is_set_entry(code):
+                named = listing_tags.car_numbers(vname)
+                tnums = set(listing_tags.car_numbers(title))
+                known = nums_here | (tnums if int(own.group(2)) in tnums and len(tnums) >= 2 else set())
+                named = [n for n in named if n in known]
+                if named:
+                    if int(own.group(2)) not in named:
+                        for n in named:         # the choice belongs to another car on the page
+                            redirect[(h, vid, car_code(own.group(1), n))] = (price, tag, vname, sku, h)
+                        continue
+                    if len(named) > 1 and tag == "normal":
+                        tag = "set_bundle"
+                elif shared and tag == "normal":
+                    continue                    # one of several cars on the page, which one is not said
+            out.append((price, tag, vname, sku, h))
+        return out
+
+    def run(self):
+        users = {}
+        for code, (recs, _, _) in self.items.items():
+            m = CAR_NO.match(code)
+            for r in recs:
+                users.setdefault(r[0], set())
+                if m:
+                    users[r[0]].add(int(m.group(2)))
+        redirect, found = {}, {}
+        for code, (recs, was, key) in self.items.items():
+            found[code] = []
+            for rec in recs:
+                found[code] += [x for x in self.listings(rec, code, key, users.get(rec[0], set()), redirect)]
+        for (h, vid, car), x in redirect.items():
+            if car not in self.catalogue:
+                self.stats["dropped"] += 1       # names a car the catalogue does not have: never guessed
+                continue
+            if car in self.items and any(r[0] == h for r in self.items[car][0]):
+                continue                         # that car already read this page itself
+            found.setdefault(car, []).append(x)
+            self.stats["moved"] += 1
+        for code, L in found.items():
+            recs, was, key = self.items.get(code, ([], False, None))
+            normal = [x for x in L if x[1] == "normal"]
+            if normal:
+                price, tag, vname, sku, h = min(normal, key=lambda x: x[0])
+                row = self.orig_of(price, self.url_of(h))
+                if vname and vname.lower() not in SKIP_VARIANT:
+                    row = row + ([None] if len(row) == 2 else []) + [vname[:60]]
+                self.ins[code] = row
+                t = TITLE_OF.get((self.host, h), "")
+                if t:
+                    TITLES.setdefault(self.shop, {})[code] = [t[:200], sku]
+                self.outs.pop(code, None)
+                self.stats["in" if was else "new"] += 1
+            elif was and code not in self.ins and recs:
+                self.outs[code] = self.url_of(recs[0][0])
+                self.stats["sold_out"] += 1
+            for tg in sorted({x[1] for x in L if x[1] != "normal"}):
+                price, tag, vname, sku, h = min([x for x in L if x[1] == tg], key=lambda x: x[0])
+                row = self.orig_of(price, self.url_of(h))
+                row = row + ([None] if len(row) == 2 else []) + [tg, (vname if vname.lower() not in SKIP_VARIANT else "")[:60],
+                                                                 TITLE_OF.get((self.host, h), "")[:200], sku]
+                self.sp.setdefault(code, []).append(row)
+                self.stats["special"] += 1
+
+    def entry(self, today, products):
+        e = {"ok": True, "checked": today, "products": products,
+             "in": dict(sorted(self.ins.items())), "out": dict(sorted(self.outs.items()))}
+        if self.sp:
+            e["sp"] = dict(sorted(self.sp.items()))
+        return e
 
 
 def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of):
@@ -255,7 +367,7 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
         h, pre, vs = read_product(p)
         rec = (h, pre, vs)
         by_handle[h] = rec
-        for sku, _, _ in vs:
+        for sku in (x[0] for x in vs):
             if not sku:
                 continue
             by_raw.setdefault(sku, rec)
@@ -264,33 +376,13 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
             m = re.match(r"^((?:MGTS|MGTAC|MGT|KHMG)\d+)(?:-[A-Z0-9]+)?$", sku)
             if m and m.group(1) in catalogue:
                 add(by_sku, m.group(1), rec)      # MGT00321-R is the shop's SKU for MGT00321
-        for c in tokens((p.get("title") or "") + " " + h + " " + " ".join(s for s, _, _ in vs), catalogue):
+        for c in tokens((p.get("title") or "") + " " + h + " " + " ".join(x[0] for x in vs), catalogue):
             add(by_token, c, rec)
-    url_of = lambda h: "https://%s/products/%s" % (host, h)
-    ins, outs = {}, {}
-    stats = {"in": 0, "sold_out": 0, "not_listed": 0, "new": 0}
-
-    def pick(recs, code, key):
-        """Several products can carry one code (RHD and LHD, blister and box): the cheapest in stock."""
-        best_one = None
-        for rec in recs:
-            h, pre, vs = rec
-            price = None if pre else best(vs, key or code)
-            if price is not None and (best_one is None or price < best_one[0]):
-                best_one = (price, rec)
-        return best_one or (None, recs[0])
-
-    def decide(code, recs, was_known=True, key=None):
-        price, rec = pick(recs, code, key)
-        if price is not None:
-            ins[code] = orig_of(price, url_of(rec[0]))
-            note_title(shop, host, code, rec, key)
-            outs.pop(code, None)
-            stats["in" if was_known else "new"] += 1
-        elif was_known and code not in ins:
-            outs[code] = url_of(rec[0])
-            stats["sold_out"] += 1
-
+    # >>> LD-109 brand matcher hook
+    if brand_matcher:
+        brand_matcher.apply(shop, products, catalogue, by_handle, by_sku, by_token, single=False)
+    # <<< LD-109
+    col = Collector(shop, host, catalogue, orig_of)
     for code, url in known.items():
         m = re.search(r"/products/([^/?#]+)", url or "")
         recs = [by_handle[m.group(1)]] if m and m.group(1) in by_handle else None
@@ -304,20 +396,19 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
             key = hw.group(1)
             recs = [by_raw[key]] if key in by_raw else None
         if recs is None:
-            outs[code] = url
-            stats["not_listed"] += 1
+            col.outs[code] = url
+            col.stats["not_listed"] += 1
         else:
-            decide(code, recs, True, key)
+            col.add(code, recs, True, key)
     for code, recs in by_sku.items():
         if code not in known:
-            decide(code, recs, False)
+            col.add(code, recs, False)
     for code, recs in by_token.items():
         if code not in known and code not in by_sku and len(recs) == 1:
-            decide(code, recs, False)
+            col.add(code, recs, False)
+    col.run()
     count_matched(shop, products, list(by_sku.values()) + list(by_token.values()))
-    entry = {"ok": True, "checked": today, "products": len(products),
-             "in": dict(sorted(ins.items())), "out": dict(sorted(outs.items()))}
-    return entry, stats
+    return col.entry(today, len(products)), col.stats
 
 
 def fx_refresh(a, catalogue, seed, prev, today, result):
@@ -355,10 +446,15 @@ def fx_refresh(a, catalogue, seed, prev, today, result):
             kept["out"] = old.get("out", {})
             kept["stale"] = True
             if rate:
-                kept["in"] = {c: [to_gbp(v[2], rate), v[1], v[2]] for c, v in old.get("in", {}).items() if len(v) > 2}
+                kept["in"] = {c: [to_gbp(v[2], rate), v[1], v[2]] + list(v[3:]) for c, v in old.get("in", {}).items() if len(v) > 2}
+                if old.get("sp"):
+                    kept["sp"] = {c: [[to_gbp(x[2], rate) if len(x) > 2 and x[2] else x[0], x[1], x[2]] + list(x[3:]) for x in rows]
+                                  for c, rows in old["sp"].items()}
                 kept.update({"rate": rate, "rate_date": rate_date, "rate_source": "ECB reference rate via frankfurter.dev"})
             else:
                 kept["in"] = old.get("in", {})
+                if old.get("sp"):
+                    kept["sp"] = old["sp"]
                 kept.update({"rate": old.get("rate"), "rate_date": old.get("rate_date")})
         else:
             # never read by this refresh: the rows baked into the page stay as they are
@@ -492,7 +588,8 @@ def machrun_refresh(a, catalogue, marques, prev, today, result):
                 return None
         return hit[0] if len(hit) == 1 else None
 
-    ins, matched, unmatched, skipped = {}, 0, 0, 0
+    ins, sp, matched, unmatched, skipped = {}, {}, 0, 0, 0
+    cand = {}       # code -> tag -> [price, url, name, sku]
     for p in products:
         prices = p.get("prices") or {}
         if (prices.get("currency_code") or "GBP") != "GBP":
@@ -513,10 +610,20 @@ def machrun_refresh(a, catalogue, marques, prev, today, result):
             continue
         if price <= 0:
             continue
-        url = p.get("permalink")
-        if code not in ins or price < ins[code][0]:
-            ins[code] = [round(price, 2), url]
-            TITLES.setdefault(shop, {})[code] = [_html.unescape(p.get("name") or "")[:200], (p.get("sku") or "").strip().upper()]
+        name = _html.unescape(p.get("name") or "")
+        flags = listing_tags.desc_flags((p.get("short_description") or "") + " " + (p.get("description") or ""))
+        tag = listing_tags.classify(name, "", flags, set_entry=is_set_entry(code))
+        row = [round(price, 2), p.get("permalink"), name[:200], (p.get("sku") or "").strip().upper()]
+        cur = cand.setdefault(code, {}).get(tag)
+        if cur is None or row[0] < cur[0]:
+            cand[code][tag] = row
+    for code, tags in cand.items():
+        for tag, (price, url, name, sku) in tags.items():
+            if tag == "normal":
+                ins[code] = [price, url]
+                TITLES.setdefault(shop, {})[code] = [name, sku]
+            else:
+                sp.setdefault(code, []).append([price, url, None, tag, "", name, sku])
     outs = {}
     for c, row in (old.get("in") or {}).items():
         if c not in ins:
@@ -527,6 +634,8 @@ def machrun_refresh(a, catalogue, marques, prev, today, result):
     STATS[shop] = {"products": len(products), "matched": matched, "unmatched": unmatched}
     result["shops"][shop] = {"ok": True, "checked": today, "products": len(products),
                              "in": dict(sorted(ins.items())), "out": dict(sorted(outs.items()))}
+    if sp:
+        result["shops"][shop]["sp"] = dict(sorted(sp.items()))
     print("%-22s %5d products | %4d matched a catalogue car | %4d in stock and priced | %4d not matched | %4d skipped"
           % (shop, len(products), matched, len(ins), unmatched, skipped))
 
@@ -578,32 +687,22 @@ def main():
             print(shop, "SHORT", len(products), file=sys.stderr)
             continue
         by_handle, by_sku, by_token, by_raw = {}, {}, {}, {}
-        cur_ok = True
         for p in products:
             h, pre, vs = read_product(p)
             rec = (h, pre, vs)
             by_handle[h] = rec
-            for sku, _, _ in vs:
+            for sku in (x[0] for x in vs):
                 if sku:
                     by_raw.setdefault(sku, rec)
                 if sku in catalogue:
                     by_sku.setdefault(sku, rec)
-            for c in tokens((p.get("title") or "") + " " + h + " " + " ".join(s for s, _, _ in vs), catalogue):
+            for c in tokens((p.get("title") or "") + " " + h + " " + " ".join(x[0] for x in vs), catalogue):
                 by_token.setdefault(c, []).append(rec)
-        url_of = lambda h: "https://%s/products/%s" % (host, h)
-        ins, outs = {}, {}
-        stats = {"in": 0, "sold_out": 0, "not_listed": 0, "new": 0}
-        def decide(code, rec, was_known=True, key=None):
-            h, pre, vs = rec
-            price = None if pre else best(vs, key or code)
-            if price is not None:
-                ins[code] = [round(price, 2), url_of(h)]
-                note_title(shop, host, code, rec, key)
-                outs.pop(code, None)
-                stats["in" if was_known else "new"] += 1
-            elif was_known and code not in ins:
-                outs[code] = url_of(h)          # a shop we listed, now without it in stock
-                stats["sold_out"] += 1
+        # >>> LD-109 brand matcher hook
+        if brand_matcher:
+            brand_matcher.apply(shop, products, catalogue, by_handle, by_sku, by_token, single=True)
+        # <<< LD-109
+        col = Collector(shop, host, catalogue, lambda price, url: [round(price, 2), url])
         for code, url in known.items():
             m = re.search(r"/products/([^/?#]+)", url or "")
             rec = by_handle.get(m.group(1)) if m else None
@@ -617,19 +716,20 @@ def main():
                 key = hw.group(1)            # Hot Wheels: HW23-HKB89 is the shop's HKB89
                 rec = by_raw.get(key)
             if rec is None:
-                outs[code] = url            # not listed any more: keep the shop, no price
-                stats["not_listed"] += 1
+                col.outs[code] = url            # not listed any more: keep the shop, no price
+                col.stats["not_listed"] += 1
             else:
-                decide(code, rec, True, key)
+                col.add(code, [rec], True, key)
         for code, rec in by_sku.items():
             if code not in known:
-                decide(code, rec, False)
+                col.add(code, [rec], False)
         for code, recs in by_token.items():
             if code not in known and code not in by_sku and len(recs) == 1:
-                decide(code, recs[0], False)
+                col.add(code, [recs[0]], False)
+        col.run()
+        stats = col.stats
         count_matched(shop, products, [[r] for r in by_sku.values()] + list(by_token.values()))
-        result["shops"][shop] = {"ok": True, "checked": today, "products": len(products),
-                                 "in": dict(sorted(ins.items())), "out": dict(sorted(outs.items()))}
+        result["shops"][shop] = col.entry(today, len(products))
         print("%-22s %5d products | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock"
               % (shop, len(products), stats["in"], stats["sold_out"], stats["not_listed"], stats["new"]))
     fx_refresh(a, catalogue, seed, prev, today, result)
