@@ -8802,3 +8802,10 @@ No maker or distributor source on record or reachable. Each row is listed by two
 
 Also checked the same way: BM Creations (8 missing numbers, only 64B0192 at two shops, and it is already held as 64B0192-RHD), Time Micro (no missing numbers), Era Car (listings carry shop numbers only, no maker numbers).
 
+
+## 2026-12-15 Leads from the unmatched listings (part one)
+
+Tarmac Works, 2 rows, rank 3 (two independent retailers each; not on Tarmac's own site today): T64G-042-SCB Mercedes-AMG GT Black Series Safety Car British GP 2025 (1-64 Specialist, Driven By; blister T64G-042-SCB-B recorded as a version), T64G-102-SL Citroën Type H Silver 1969 (1-64 Specialist, Jadlam). Photos are Tarmac's artwork as shown by 1-64 Specialist.
+
+Checked with no rows to add: Mini GT (63 numbers at two shops, all -L or -R hand-drive versions of numbers already held), Greenlight and Inno64 (no missing number at two shops), BM Creations, Time Micro.
+

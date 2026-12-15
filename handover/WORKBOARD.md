@@ -46,6 +46,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- - 2026-12-15 Claude: 2 Tarmac Works rows from leads (T64G-042-SCB, T64G-102-SL), two independent retailers each (rank 3).
 - - 2026-12-15 Claude: 5 Pop Race rows (PR640024, PR640025, PR640194, PR640516, PR640574), two or more independent retailers each (rank 3), no photos, bundle app-128ac76c51be.js.
 - - 2026-12-15 Claude: 6 Majorette DTM Deluxe rows (8502101004Q01 to Q06) from majorette.com (rank 1), no photos, bundle app-4127deff7174.js.
 - - 2026-12-15 Claude: 13 MotorHelix 1:64 rows from motorhelix.co (rank 1).

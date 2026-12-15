@@ -88640,3 +88640,5 @@ PR640025|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
 PR640194|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
 PR640516|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
 PR640574|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+T64G-042-SCB|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
+T64G-102-SL|GLOBAL64|Tarmac Works|Citroën|1:64||1|0|0||||0
