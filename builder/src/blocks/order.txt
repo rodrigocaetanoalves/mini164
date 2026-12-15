@@ -36,3 +36,4 @@
 36-fix-detail-notes.html
 37-feature-community-photos.html
 38-feature-member-prices.html
+39-fix-notes-sweep.html
