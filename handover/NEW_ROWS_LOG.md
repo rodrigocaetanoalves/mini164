@@ -8819,3 +8819,10 @@ Held back: JBY87, JBY88, JBY90 (National Icons, no shop prints a year for the co
 
 Matchbox, 7 rows, rank 3 (1-64 Specialist and AGR Models), photos from 1-64 Specialist: HLJ61, JBR37, JBR50, JBR84, JBT00, JBT01, JBT19. Held back: HMV16 (shops print only "2021 Mazda MX").
 
+
+## 2026-12-15 Leads: Tomica, TLV, M2, IXO, Spark, Norev, Minichamps
+
+Norev, 1 row, rank 3: 187830 Alfa Romeo Giulia GT 1300 Junior Zagato 1969 Rosso Zagato, 1:18 (Diecast Model Centre, KRW Models). No photo.
+
+No missing number listed by two shops: TLV (3 missing, one shop each), M2 (688 numbered listings, 1 missing), IXO (188 missing across all scales, one shop each), Spark (38), Minichamps (19), Norev (37 more). Regular Tomica: only 4 of 1028 listings carry a maker-style number (the rest print only the No. in the range), so none could be confirmed.
+

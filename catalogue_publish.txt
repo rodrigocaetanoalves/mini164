@@ -88663,3 +88663,4 @@ JBR84|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
 JBT00|Matchbox|Matchbox|Porsche|1:64||1|0|0||||0
 JBT01|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
 JBT19|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+187830|Norev|Norev|Alfa Romeo|1:18||1|0|0||||0
