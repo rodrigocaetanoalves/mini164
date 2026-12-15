@@ -67,6 +67,12 @@ NOT_FETCHED = {
 FX_SHOPS = {
     "1-64 Specialist": ("www.1-64specialist.com", "EUR"),
     "Mobile Garage HK": ("www.mobilegaragehk.com", "USD"),
+    # >>> world shops (15 Dec 2026, Rodrigo approved 12:18): Driven By (HK, HKD) and Hobbyco (AU, AUD).
+    # Hobbyco's whole list is over Shopify's 100 page limit, so only its Diecast Models collection is read.
+    # A third entry names the collections to read. MJ Toys is not added: its public prices are trade prices.
+    "Driven By": ("drivenby.co", "HKD"),
+    "Hobbyco": ("www.hobbyco.com.au", "AUD", ["diecast-models"]),
+    # <<< world shops
 }
 RATES_URL = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=%s"
 
@@ -234,7 +240,60 @@ def best(vs, code):
     return min(v[1] for v in live) if live else None
 
 
-def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of):
+# >>> world shops (15 Dec 2026)
+WORLD_BRAND_CHECK = {"Driven By", "Hobbyco"}
+BRAND_OF = {}
+BRAND_ALIAS = {"hj64": "hobby japan", "hjd": "hobby japan", "oxford": "oxford diecast", "kokusai boeki": "ixo models",
+               "sparky": "spark", "spark model": "spark", "spark models": "spark", "bbr models": "bbr",
+               "tsm model": "tsm", "looksmart models": "looksmart", "kaido house x mini gt": "mini gt"}
+
+
+def drop_brand_conflicts(shop, products, catalogue, by_sku, by_token):
+    """Drop a matched code when the shop product that carries it names another brand."""
+    if not BRAND_OF:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalogue_publish.txt")
+        for ln in open(path, encoding="utf-8"):
+            parts = ln.rstrip(chr(10)).split("|")
+            if parts[0]:
+                BRAND_OF[parts[0]] = (parts + [""] * 4)[2]
+    brands = set()
+    for b in BRAND_OF.values():
+        for part in (b or "").split(";"):
+            part = part.strip().lower()
+            if len(part) >= 3 and part != "other":
+                brands.add(part)
+
+    def named(text):
+        t = (text or "").lower()
+        if t.strip() in BRAND_ALIAS:
+            return {BRAND_ALIAS[t.strip()]}
+        return {b for b in brands if re.search(r"(?<![a-z0-9])" + re.escape(b) + r"(?![a-z0-9])", t)}
+
+    where = {}
+    for p in products:
+        where[p.get("handle") or ""] = p
+    dropped = []
+    for table in (by_sku, by_token):
+        for code in list(table):
+            keep = []
+            want = {b.strip().lower() for b in (BRAND_OF.get(code) or "").split(";") if b.strip()}
+            for rec in table[code]:
+                p = where.get(rec[0]) or {}
+                says = named(p.get("vendor")) | named(p.get("title"))
+                if want and says and not (says & want) and not any(a in b or b in a for a in says for b in want):
+                    dropped.append((code, (p.get("title") or "")[:70], p.get("vendor"), BRAND_OF.get(code)))
+                else:
+                    keep.append(rec)
+            if keep:
+                table[code] = keep
+            else:
+                del table[code]
+    for d in dropped:
+        print("  %s: doubtful, not written: %s | %s | vendor %s | catalogue brand %s" % ((shop,) + d))
+    return len(dropped)
+# <<< world shops
+
+def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of, collections=None):
     """Crawl one foreign-currency shop and sort its rows into in stock and not in stock.
     orig_of(price, url) makes the stored row. Returns (entry, stats) or (None, why)."""
     old = prev.get("shops", {}).get(shop, {})
@@ -244,7 +303,7 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     for c, url in (old.get("out") or {}).items():
         known.setdefault(c, url)
     try:
-        products = crawl(host, cache, None, currency)
+        products = crawl(host, cache, collections, currency)
     except Exception as e:
         return None, "the crawl failed (%s)" % e
     minimum = max(30, int(0.5 * old.get("products", 0)))
@@ -276,6 +335,12 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     if brand_matcher:
         brand_matcher.apply(shop, products, catalogue, by_handle, by_sku, by_token, single=False)
     # <<< LD-109
+    # >>> world shops (15 Dec 2026): doubtful matches are never written for the new shops. A code whose
+    # product names a different brand in its vendor or title (Hobbyco SKU COKE059 is an Inno64 car, the
+    # catalogue code COKE059 is a Tiny car) is dropped. Only Driven By and Hobbyco are checked.
+    if shop in WORLD_BRAND_CHECK:
+        drop_brand_conflicts(shop, products, catalogue, by_sku, by_token)
+    # <<< world shops
     url_of = lambda h: "https://%s/products/%s" % (host, h)
     ins, outs = {}, {}
     stats = {"in": 0, "sold_out": 0, "not_listed": 0, "new": 0}
@@ -341,14 +406,16 @@ def fx_refresh(a, catalogue, seed, prev, today, result):
             if s in prev.get("shops", {}):
                 result["shops"][s] = prev["shops"][s]
         return
-    rate_date, rates = fx_rates({c for _, c in todo.values()})
-    for shop, (host, cur) in todo.items():
+    rate_date, rates = fx_rates({v[1] for v in todo.values()})
+    for shop, spec in todo.items():
+        host, cur = spec[0], spec[1]
+        collections = spec[2] if len(spec) > 2 else None
         old = prev.get("shops", {}).get(shop, {})
         rate = rates.get(cur)
         entry, info = (None, "the exchange rate could not be read")
         if rate:
             entry, info = read_shop(shop, host, cur, catalogue, seed, prev, today, a.cache,
-                                    lambda price, url: [to_gbp(price, rate), url, round(price, 2)])
+                                    lambda price, url: [to_gbp(price, rate), url, round(price, 2)], collections)
         if entry is not None:
             entry.update({"fx": True, "currency": cur, "rate": rate, "rate_date": rate_date,
                           "rate_source": "ECB reference rate via frankfurter.dev"})
