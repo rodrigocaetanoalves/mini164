@@ -8915,3 +8915,153 @@ Source: Solido's own collection at solido.com (rank 1, research-official), read 
 | S1804315 | Nissan | Nissan Skyline GT-R (BNR34) 2FAST2FURIOUS – BRIAN – 1999 | 1:18 | shop lead |
 | S1807609 | Toyota | Toyota Supra Mk4 (A80) FAST AND FURIOUS 1 – BRIAN OPEN ROOF – 2001 | 1:18 | maker only |
 | S1812205 | Nissan | Nissan Silvia (S15) Spec-S TOKYO DRIFT – MONA LISA – 2006 | 1:18 | shop lead |
+
+## 15 Dec 2026: Bburago, 131 rows; Oxford Diecast, 7 rows
+
+Bburago source: Bburago's own shop at bburago.com (rank 1, research-official). The catalogue held only Bburago 1:64 before; these are the 1:18, 1:24, 1:43 and two 1:64 cars the maker's shop lists. Three of them (18-36853H, 18-36853L, 18-38177N) were shop leads; the rest are maker-only. Left out: model kits, remote-control cars, pit stop playsets, transporters, two-car packs and double-livery boxes, motorbikes, and products whose code is not a plain 18-NNNNN number or that share a code with another product (18-16022, 18-36316). The 310 Bburago codes in the unmatched listings are shop stock codes; none of them is held, and only the three above are on the maker's shop. No release dates are given.
+
+| Code | Marque | Title | Scale |
+|---|---|---|---|
+| 18-36915B | Ferrari | Ferrari F80 Matte Black with display case 1:43 - Esclusiva Webshop | 1:43 |
+| 18-36872H | Ferrari | Ferrari SF-26 2026 #44 Lewis Hamilton 1:43 | 1:43 |
+| 18-36872L | Ferrari | Ferrari SF-26 2026 #16 Charles Leclerc 1:43 | 1:43 |
+| 18-36871H | Ferrari | Ferrari SF-26 #44 Lewis Hamilton 1:43 with Helmet and Display Case | 1:43 |
+| 18-38601 | Ferrari | Ferrari F2004 Michael Schumacher 1:43 | 1:43 |
+| 18-38283R | Mercedes-Benz | Mercedes-AMG F1 W17 2026 #63 George Russell 1:43 | 1:43 |
+| 18-21116 | Lamborghini | Lamborghini Temerario Yellow 1:24 with Display Case - Webshop exclusive | 1:24 |
+| 18-38283A | Mercedes-Benz | Mercedes-AMG F1 W17 2026 #12 Andrea Kimi Antonelli 1:43 | 1:43 |
+| 18-21111C | Land Rover | LAND ROVER DEFENDER 110 CARABINIERI 1:24 | 1:24 |
+| 18-56805H | Ferrari | Ferrari SF-25 Livrea Monza #44 Lewis Hamilton 1:64 with Collector Box - Web Exclusive | 1:64 |
+| 18-56805L | Ferrari | Ferrari SF-25 Livrea Monza #16 Charles Leclerc 1:64 with Collector Box - Web Exclusive | 1:64 |
+| 18-36915R | Ferrari | Ferrari F80 Red with display case 1:43 - Esclusiva Webshop | 1:43 |
+| 18-21085P | Alfa Romeo | ALFA ROMEO GIULIA POLICE 1:24 | 1:24 |
+| 18-21111P | Land Rover | LAND ROVER DEFENDER 110 POLICE 1:24 | 1:24 |
+| 18-21085C | Alfa Romeo | ALFA ROMEO GIULIA CARABINIERI 1:24 | 1:24 |
+| 18-21115P | Alfa Romeo | ALFA ROMEO TONALE POLICE 1:24 | 1:24 |
+| 18-21115C | Alfa Romeo | ALFA ROMEO TONALE CARABINIERI 1:24 | 1:24 |
+| 18-21110W | Fiat | Fiat 500e 2023 White 1:24 | 1:24 |
+| 18-21099GN | Lamborghini | Lamborghini Sian FKP 37 Green 1:24 | 1:24 |
+| 18-21102W | Lamborghini | Lamborghini Countach White 1:24 | 1:24 |
+| 18-22098 | Fiat | Fiat 500F 1965 Yellow 1:24 | 1:24 |
+| 18-21110B | Fiat | Fiat 500e 2023 Blue 1:24 | 1:24 |
+| 18-22092 | Bugatti | Bugatti Atlantic Silver 1:24 Silver | 1:24 |
+| 18-21112G | BMW | BMW M3 Touring 2023 Grey 1:24 | 1:24 |
+| 18-16018 | Ferrari | Ferrari 296 GTB Red Scale 1:18 | 1:18 |
+| 18-26030B | Ferrari | Ferrari Purosangue Blue 1:24 with display case - Esclusiva Webshop | 1:24 |
+| 18-16023 | Ferrari | Ferrari F40 Red 1:18 | 1:18 |
+| 18-16020 | Ferrari | Ferrari SF90XX Exclusive Series 1:18 Matte Black - Web exclusive | 1:18 |
+| 18-38312 | Chevrolet | 2020 Chevrolet Corvette C8.R 1:43 metallic gray with display case | 1:43 |
+| 18-12044 | Jaguar | Jaguar E-type Coupe 1:18 metallic light blue | 1:18 |
+| 18-16022Y | Ferrari | F80 Giallo Modena R&P 1:18 | 1:18 |
+| 18-12046 | Jaguar | Jaguar E-type Cabriolet 1:18 green | 1:18 |
+| 18-11046W | Lamborghini | Lamborghini Sian FKP 37 1:18 white | 1:18 |
+| 18-28071A | Aston Martin | F1 ASTON MARTIN AMR 25 2025 #14 1:24 WITH DRIVER ALONSO | 1:24 |
+| 18-28069R | Mercedes-Benz | F1 MERCEDES-AMG W15 E PERFORMANCE 2024 #63 1:24 WITH DRIVER RUSSELL | 1:24 |
+| 18-28060V | Red Bull | F1 RED BULL RACING RB20 2024 #1 1:24 WITH DRIVER VERSTAPPEN | 1:24 |
+| 18-26823L | Ferrari | F1 FERRARI SF-24 2024 #16 1:24 WITH DRIVER LECLERC | 1:24 |
+| 18-01965 | Ferrari | Ferrari 499P #83 24h Le Mans Hypercar 2024 – Diecast Model Car 1:43 | 1:43 |
+| 18-16817H | Ferrari | F1 FERRARI SF-26 #44 HAMILTON 1:18 | 1:18 |
+| 18-16817L | Ferrari | F1 Ferrari SF-26 #16 Leclerc 1:18 | 1:18 |
+| 18-18027A | Mercedes-Benz | Mercedes-AMG Petronas F1 W17 #12 Kimi Antonelli 1:18 with Display Case | 1:18 |
+| 18-18006A | Mercedes-Benz | Mercedes-AMG Petronas F1 W17 #12 Kimi Antonelli 1:18 | 1:18 |
+| 18-26034B | Ferrari | Ferrari F80 1:24 Matt Black with display case - Web exclusive | 1:24 |
+| 18-26032R | Ferrari | Ferrari SF90XX 1:24 Red with Display Case - Web exclusive | 1:24 |
+| 18-26033R | Ferrari | Ferrari 12Cilindri 1:24 Rosso Imola with Display Case - Web exclusive | 1:24 |
+| 18-26319 | Ferrari | FERRARI 499P 24h LMS Hypercar 2025 Le Mans Champion N.83 1:24 | 1:24 |
+| 18-28023 | Lamborghini | Lamborghini Essenza SCV12 1:24 black and white | 1:24 |
+| 18-18005 | Red Bull | F1 Red Bull Racing RB21 2025 #1 Verstappen 1:18 Japan livery | 1:18 |
+| 18-16308 | Ferrari | Ferrari 499P 24H LMH Hypercar 2025 Bburago 1:18 No. 83 | 1:18 |
+| 18-38322 | Toyota | Toyota GR010 Hybrid 2024 #7 1:43 with display case | 1:43 |
+| 18-38324 | Toyota | Toyota GR Yaris Rally 1 Hybrid #69 1:43 with display case | 1:43 |
+| 18-38323 | Toyota | Toyota GR Yaris Rally 1 Hybrid #17 1:43 with display case | 1:43 |
+| 18-38317 | Porsche | Porsche 963 #12 1:43 with display case | 1:43 |
+| 18-38319 | Porsche | Porsche 963 #6 1:43 with display case | 1:43 |
+| 18-38305 | Lamborghini | Lamborghini Huracán Super Trofeo EVO2 1:43 metallic green with display case | 1:43 |
+| 18-38306 | Bugatti | Bugatti Bolide 1:43 blue/black with display case | 1:43 |
+| 18-36321 | Ferrari | FERRARI 499P 24H LMH Hypercar 2025 #83 1:43 with display case | 1:43 |
+| 18-38234J1 | Red Bull | F1 RedBull Racing RB21 Livrea Giappone 2025 #1 Verstappen scala 1:43 con teca espositiva | 1:43 |
+| 18-11052B | Lamborghini | Lamborghini Temerario 1:18 blu | 1:18 |
+| 18-11052O | Lamborghini | Lamborghini Temerario 1:18 arancione | 1:18 |
+| 18-11051Y | Bugatti | Bugatti Mistral 1:18 | 1:18 |
+| 18-11045 | Bugatti | Bugatti Divo 1:18 dark grey | 1:18 |
+| 18-16307 | Ferrari | Ferrari 499P 24H LMH Hypercar 2025 n°51 1:18 | 1:18 |
+| 18-26317 | Ferrari | FERRARI 499P 2025 24h Le Mans Hypercar N.51 1:24 | 1:24 |
+| 18-36319 | Ferrari | FERRARI 499P 24H LMH Hypercar 2025 n° 51 1:43 con teca espositiva | 1:43 |
+| 18-38251A | Aston Martin | Aston Martin AMR25 2025 #14 Alonso 1:43 with helmet and display case | 1:43 |
+| 18-38178A | Aston Martin | F1 Aston Martin AMR 25 2025 #14 Alonso 1:43 | 1:43 |
+| 18-16921 | Ferrari | Ferrari Daytona SP3 1:18 – Limited Edition 50th Anniversary Bburago – Carbon Fiber Finish (500 pieces) | 1:18 |
+| 18-38175C | Alpine | F1 BWT Alpine A525 2025 #43 Franco Colapinto – Scale 1:43 | 1:43 |
+| 18-38175G | Alpine | F1 BWT Alpine A525 2025 #10 Pierre Gasly – Scale 1:43 | 1:43 |
+| 18-38177P | McLaren | F1 McLaren F1 MCL39 2025 #81 Oscar Piastri – Scale 1:43 | 1:43 |
+| 18-38177N | McLaren | F1 McLaren MCL39 2025 #4 Lando Norris – Scale 1:43 | 1:43 |
+| 18-38176A | Mercedes-Benz | F1 Mercedes-AMG W16 2025 #12 Kimi Antonelli – 1:43 Scale | 1:43 |
+| 18-38176R | Mercedes-Benz | F1 Mercedes-AMG W16 2025 #63 George Russell – Scale 1:43 | 1:43 |
+| 18-38174V | Red Bull | F1 Red Bull Racing RB21 2025 #1 Max Verstappen – Scale 1:43 | 1:43 |
+| 18-38174T | Red Bull | F1 Red Bull Racing RB21 2025 #22 Yuki Tsunoda – Scale 1:43 | 1:43 |
+| 18-38249N | McLaren | McLaren F1 MCL39 2025 #4 Lando Norris – 1:43 Scale with base and display case | 1:43 |
+| 18-38234V | Red Bull | F1 Red Bull Racing RB21 2025 #1 Max Verstappen – 1:43 scale with base and display case | 1:43 |
+| 18-38238R | Mercedes-Benz | Mercedes-AMG W16 2025 #63 George Russell – Scala 1:43 con basetta e teca espositiva | 1:43 |
+| 18-38238A | Mercedes-Benz | F1 Mercedes-AMG W16 2025 #12 Kimi Antonelli – 1:43 Scale with Base and Display Case | 1:43 |
+| 18-38249P | McLaren | F1 McLaren F1 MCL39 2025 #81 Oscar Piastri – 1:43 Scale with Base and Display Case | 1:43 |
+| 18-26308 | Ferrari | 488 CHALLENGE (FORMULA RACING 2017) 1:24 | 1:24 |
+| 18-28029 | Porsche | PORSCHE 911 DAKAR - 1:24 | 1:24 |
+| 18-26310 | Ferrari | Ferrari 330 P4 Daytona (1967) 1:24 | 1:24 |
+| 18-26001 | Ferrari | Ferrari LaFerrari 1:24 | 1:24 |
+| 18-36853H | Ferrari | Ferrari SF-25 #44 Lewis Hamilton F1 2025 – 1:43 Scale Diecast Model with Official License | 1:43 |
+| 18-36853L | Ferrari | Ferrari SF-25 #16 Charles Leclerc F1 2025 – 1:43 Diecast Model with Official License | 1:43 |
+| 18-36852H | Ferrari | Ferrari SF-25 Lewis Hamilton #44 F1 2025 – 1:43 Diecast Model with Display Case | 1:43 |
+| 18-36852L | Ferrari | Ferrari SF-25 Charles Leclerc #16 F1 2025 – 1:43 Diecast Model with Display Case | 1:43 |
+| 18-16812H | Ferrari | Ferrari SF-23 #44 Hamilton Test Fiorano 1:18 – Diecast Model with Official License | 1:18 |
+| 18-16816H | Ferrari | Ferrari SF-25 Lewis Hamilton #44 F1 2025 – 1:18 Diecast Model with Official License | 1:18 |
+| 18-16816L | Ferrari | F1 Ferrari SF-25 #16 Charles Leclerc F1 2025 – 1:18 Diecast Model with Official License | 1:18 |
+| 18-16019 | Ferrari | Ferrari 812 Competizione 2021 Red 1:18 | 1:18 |
+| 18-16814 | Ferrari | Ferrari 312 T4 #12 Gilles Villeneuve – Winner South Africa GP 1979 – 1:18 Scale with driver | 1:18 |
+| 18-28017 | Lamborghini | Lamborghini Essenza SCV12 1:24 Race Green and Black | 1:24 |
+| 18-16303 | Ferrari | Ferrari 499P LMH n°50 (2024 24h LeMans Champion) 1:18 | 1:18 |
+| 18-21088 | Renault | Renault 5 Turbo - 1:24 | 1:24 |
+| 18-21092 | Lamborghini | Lamborghini Huracan Performante 1:24 orange | 1:24 |
+| 18-21106 | Lamborghini | Lamborghini Revuelto 1:24 orange | 1:24 |
+| 18-22106 | Fiat | Fiat 500 (2007) 1:24 White | 1:24 |
+| 18-22099 | Fiat | FIAT 500L (1968) 1:24 Red | 1:24 |
+| 18-11044 | Bugatti | Bugatti Chiron Sport 1:18 | 1:18 |
+| 18-11045RD | Bugatti | BUGATTI DIVO 1:18 Red | 1:18 |
+| 18-11047B | Bugatti | BUGATTI BOLIDE 1:18 | 1:18 |
+| 18-11049R | Alfa Romeo | ALFA ROMEO GIULIA GTAm 1:18 | 1:18 |
+| 18-11048 | Alfa Romeo | ALFA ROMEO GIULIA GTA 2020 1:18 Red | 1:18 |
+| 18-11052P | Lamborghini | Lamborghini Temerario 1:18 Metallic Purple | 1:18 |
+| 18-11046GN | Lamborghini | Lamborghini Sian FKP 37 1:18 Green | 1:18 |
+| 18-36836H | Ferrari | Ferrari SF-23 Test Fiorano #44 Lewis Hamilton – 1:43 Scale Diecast Model with Official License | 1:43 |
+| 18-38214P | McLaren | McLaren MCL38 #81 Oscar Piastri F1 2024 – Scale Model 1:43 Diecast | 1:43 |
+| 18-26033 | Ferrari | Ferrari 12 Cilindri R&P – Diecast Model 1:24 | 1:24 |
+| 18-36835H | Ferrari | Ferrari SF-23 Test Fiorano – 1:43 Diecast Model Lewis Hamilton with Display Case | 1:43 |
+| 18-38214N | McLaren | McLaren MCL38 2024 #4 Lando Norris F1 2024 – 1:43 Diecast Model | 1:43 |
+| 18-36317 | Ferrari | Ferrari 499P #83 – 24 Hours of Le Mans 2024 – 1:43 Diecast Model with Display Case | 1:43 |
+| 18-28042 | Porsche | Porsche Penske 963 #6 – 1:24 Scale Diecast Model | 1:24 |
+| 18-28040N | McLaren | McLaren MCL38 Lando Norris #4 F1 2024 – 1:24 Scale Diecast Model with Driver | 1:24 |
+| 18-28037H | Mercedes-Benz | Mercedes W14 E Performance #44 Lewis Hamilton F1 2023 – 1:24 Diecast Model with Driver | 1:24 |
+| 18-28036V | Red Bull | Red Bull RB19 #1 Max Verstappen F1 2023 – 1:24 Diecast Model with Driver | 1:24 |
+| 18-26313 | Ferrari | Ferrari 499P 24H Le Mans Hypercar 2024 #83 – 1:24 Scale Diecast Model | 1:24 |
+| 18-26312 | Ferrari | Ferrari 499P 2024 24h Le Mans Champion #50 – 1:24 Scale Diecast Model | 1:24 |
+| 18-26032 | Ferrari | Ferrari SF90 XX Stradale – 1:24 Diecast Model Car | 1:24 |
+| 18-26030 | Ferrari | Ferrari Purosangue R&P – Diecast Model Scale 1:24 | 1:24 |
+| 18-26029 | Ferrari | Ferrari Roma R&P 1:24 Red | 1:24 |
+| 18-26028 | Ferrari | Ferrari SF90 Stradale 1:24 Red | 1:24 |
+| 18-26026 | Ferrari | Ferrari 488 Pista R&P 1:24 Red | 1:24 |
+| 18-26022 | Ferrari | LaFerrari Aperta R&P 1:24 | 1:24 |
+| 18-16304 | Ferrari | Ferrari 499P #83 – 24 Hours of Le Mans 2024 – 1:18 Scale Diecast Model with Opening Doors | 1:18 |
+| 18-16021 | Ferrari | Ferrari SF90 Stradale Le Mans Livery 1:18 | 1:18 |
+| 18-16001 | Ferrari | LaFerrari R&P 1:18 Red – Diecast Model | 1:18 |
+| 18-26027 | Ferrari | Ferrari Monza SP1 R&P 1:24 Black | 1:24 |
+| 18-26809L | Ferrari | Ferrari SF-23 Charles Leclerc #16 – 1:24 Scale Diecast Model with Driver | 1:24 |
+
+Oxford Diecast source: oxforddiecast.co.uk (rank 1). Of 238 Oxford listings, 222 are held once the shop's OXF prefix is removed. 8 more are on the maker's shop; SP184A (a trailer on its own) was left out. AC014 is an aircraft and was not added.
+
+| Code | Marque | Title | Scale |
+|---|---|---|---|
+| DAF01REC | Other | Oxford Diecast M8 Recovery DAF 105 (SS) Boniface Recovery - 1:76 Scale | 1:76 |
+| SP017 | Other | Oxford Diecast Ken Williams DAF Recovery Truck - 1:76 Scale | 1:76 |
+| DSP003 | Other | Oxford Diecast Daimler SP250 Hood Ivory/Red - 1:43 Scale | 1:43 |
+| 76105005 | Ford | Oxford Diecast Anglia - Morocco Beige - 1:76 Scale | 1:76 |
+| 76105012 | Ford | Oxford Diecast Ford Anglia Monaco Red 1:76 | 1:76 |
+| 76105010 | Ford | Oxford Diecast Ford Anglia Spruce Green | 1:76 |
+| 76VWS007CC | Volkswagen | Oxford Diecast VW T1 Van with bottle Coca Cola | 1:76 |
