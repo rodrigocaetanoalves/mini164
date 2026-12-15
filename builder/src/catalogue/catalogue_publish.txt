@@ -88616,3 +88616,16 @@ IN64-RX7TS-SECRET7|Inno64|Inno64|Mazda|1:64||1|0|0||||0
 IN64-S2000JS-SNK|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-STANS-GR86P-NFS26|Inno64|Inno64|Toyota|1:64||1|0|0||||0
 IN64-ZL86-TASMY26|Inno64|Inno64|Toyota|1:64||1|0|0||||0
+M60210L|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
+M60210R|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
+M61112|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
+M61252|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
+M62244|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
+M63460|MotorHelix|MotorHelix|Nissan|1:64||1|0|0||||0
+M65214|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M65344|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M65425|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M65428|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M65429|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M68202|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
+MH64010MBM|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0

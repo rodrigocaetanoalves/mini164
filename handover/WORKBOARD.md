@@ -46,6 +46,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- - 2026-12-15 Claude: 13 MotorHelix 1:64 rows from motorhelix.co (rank 1).
 - - 2026-12-15 Claude: 26 Inno64 rows from inno-models.com (rank 1), bundle app-6b277d07c925.js.
 - - 2026-12-15 Claude: 14 Hot Wheels rows (HW25-JKD78, JKD79, JKD88; HW26-JKD87, 90, 91, 92, 94, 95, 96, 97, JNF06, JTV49; HW24-JGN95), creations.mattel.com, rank 1, bundle app-3f7ca7ff025a.js.
 - - 2026-12-15 Claude: 8 Greenlight 1:64 rows (28180-D, 28160-C, 41165-A, 13360-B, 13360-C, 13350-F, 68040-E, 30272), two independent retailers each (rank 3), bundle app-190a29873098.js.

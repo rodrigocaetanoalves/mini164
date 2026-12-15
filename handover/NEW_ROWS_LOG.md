@@ -8777,3 +8777,12 @@ IN64-LBWK-R32-01, IN64-MM-RX7-APAXPO26, IN64-MM-LB308-APXPO26, IN64-LBWK-RX7-BOX
 
 Notes: IN64-EF9-JDM04 is printed by the maker as "IN64-EF9 JDM04". IN64-R32-MDX22: the maker's number says R32 but its title says R34. Already held under the same code once dashes are normalised: IN64-LBWK-RX7-09-TDE26, IN64-P10-MGP20HS, IN64-CL7-MGP20NT, IN64-CL7-MGP20JS. Left out: two-car box sets (IN64-LBWK308-MM-BS, IN64-LBWK-SDCC26-BS, IN64-LBWK-HKTS26-BS), "IN64-EF9-Dinner Car" (code looks like a description), 10 listings with no number, a "Not For Sale" listing and dioramas.
 
+
+## 2026-12-15 MotorHelix, 13 rows
+
+Source: motorhelix.co WooCommerce store list (robots allows it; host approved by Rodrigo today), rank 1. Maker's photos; in stock there, so released; no release dates given.
+
+M65214, M65429, M65428, M65344, M62244, M60210L, M60210R, M68202, MH64010MBM, M65425, M63460, M61112, M61252.
+
+Left out and flagged: MGB814 (Integra DC5 Mugen, prefix unlike any other MotorHelix 1:64 number, likely a typo on the maker's site), MH64010MBM-1 (Nardo Grey car under the Mythos Black code plus -1), M90601 (Lancer Evo VI, number sits among the maker's accessories). About 25 1:64 listings on the maker's site carry no number, so they were not added. The maker writes "Integta" for the Integra.
+
