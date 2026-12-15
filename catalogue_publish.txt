@@ -88664,3 +88664,41 @@ JBT00|Matchbox|Matchbox|Porsche|1:64||1|0|0||||0
 JBT01|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
 JBT19|Matchbox|Matchbox|Other|1:64||1|0|0||||0
 187830|Norev|Norev|Alfa Romeo|1:18||1|0|0||||0
+18S1038|Spark|Spark|Other|1:18||0|0|0||||0
+18S1045|Spark|Spark|Nissan|1:18||0|0|0||||0
+18S1200|Spark|Spark|McLaren|1:18||0|0|0||||0
+18S1238|Spark|Spark|Nissan|1:18||0|0|0||||0
+18S1240|Spark|Spark|Nissan|1:18||0|0|0||||0
+18S1363|Spark|Spark|Jaguar|1:18||0|0|0||||0
+18S1365|Spark|Spark|Porsche|1:18||0|0|0||||0
+18S1366|Spark|Spark|Porsche|1:18||0|0|0||||0
+18S1367|Spark|Spark|Porsche|1:18||0|0|0||||0
+18S1368|Spark|Spark|Porsche|1:18||0|0|0||||0
+18S1373|Spark|Spark|Sauber|1:18||0|0|0||||0
+18S1395|Spark|Spark|BMW|1:18||0|0|0||||0
+18S1396|Spark|Spark|Porsche|1:18||0|0|0||||0
+18S1428|Spark|Spark|Porsche|1:18||0|0|0||||0
+43DA88|Spark|Spark|Jaguar|1:43||0|0|0||||0
+S8336|Spark|Spark|Other|1:43||0|0|0||||0
+S8436|Spark|Spark|Mercedes-Benz|1:43||0|0|0||||0
+S8437|Spark|Spark|Red Bull|1:43||0|0|0||||0
+S8438|Spark|Spark|Cadillac|1:43||0|0|0||||0
+S8439|Spark|Spark|McLaren|1:43||0|0|0||||0
+S8440|Spark|Spark|Haas|1:43||0|0|0||||0
+S8441|Spark|Spark|Alpine|1:43||0|0|0||||0
+S8442|Spark|Spark|Aston Martin|1:43||0|0|0||||0
+S8443|Spark|Spark|Haas|1:43||0|0|0||||0
+S8444|Spark|Spark|Cadillac|1:43||0|0|0||||0
+S8445|Spark|Spark|Mercedes-Benz|1:43||0|0|0||||0
+S8446|Spark|Spark|Red Bull|1:43||0|0|0||||0
+S8447|Spark|Spark|Audi|1:43||0|0|0||||0
+S8448|Spark|Spark|Alpine|1:43||0|0|0||||0
+S8671|Spark|Spark|Chrysler|1:43||0|0|0||||0
+S8674|Spark|Spark|Chrysler|1:43||0|0|0||||0
+S9637|Spark|Spark|Racing Bulls|1:43||1|0|0||||0
+S9671|Spark|Spark|Racing Bulls|1:43||1|0|0||||0
+S9792|Spark|Spark|Porsche|1:43||0|0|0||||0
+S9913|Spark|Spark|Porsche|1:43||0|0|0||||0
+S9915|Spark|Spark|Porsche|1:43||0|0|0||||0
+S9922|Spark|Spark|Porsche|1:43||0|0|0||||0
+S9949|Spark|Spark|Porsche|1:43||0|0|0||||0

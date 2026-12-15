@@ -8826,3 +8826,48 @@ Norev, 1 row, rank 3: 187830 Alfa Romeo Giulia GT 1300 Junior Zagato 1969 Rosso 
 
 No missing number listed by two shops: TLV (3 missing, one shop each), M2 (688 numbered listings, 1 missing), IXO (188 missing across all scales, one shop each), Spark (38), Minichamps (19), Norev (37 more). Regular Tomica: only 4 of 1028 listings carry a maker-style number (the rest print only the No. in the range), so none could be confirmed.
 
+
+## 15 Dec 2026: Spark, 38 rows (maker-confirmed single-shop numbers)
+
+Source: Spark's own catalogue at sparkmodel.com (rank 1, research-official). Each number was listed by one shop only (Diecast Model Centre) and the maker lists every one. 36 are marked in development by Spark (upcoming), S9637 and S9671 are in its catalogue (released). No photos: Spark's image store refuses direct downloads.
+
+| Code | Marque | Title | Scale |
+|---|---|---|---|
+| S8442 | Aston Martin | Aston Martin Aramco F1 Team AMR26 No.14 USA GP 2026 Fernando Alonso - Honda Racing 500th Race | 1:43 |
+| S8447 | Audi | Audi Revolut F1 Team R26 No.27 Singapore GP 2026 Nico Hulkenberg | 1:43 |
+| 18S1395 | BMW | BMW 3.0 CSL No.72 Le Mans 24H 1977 T. Walkinshaw - E. Joosen - C. deWael | 1:18 |
+| S8441 | Alpine | BWT Alpine F1 Team A526 No.43 Mexico GP 2026 Franco Colapinto | 1:43 |
+| S8448 | Alpine | BWT Alpine F1 Team A526 No.43 Singapore GP 2026 Franco Colapinto - 43 Race start | 1:43 |
+| S8438 | Cadillac | Cadillac Formula One Team MA26 No.11 Mexico GP 2026 Sergio Perez - 300th Race (With pit board) | 1:43 |
+| S8444 | Cadillac | Cadillac Formula One Team MA26 No.11 USA GP 2026 Sergio Perez | 1:43 |
+| S8674 | Chrysler | Chrysler Viper GTS-R #50 15th 24H Le Mans 1999 P. Mello-Breyner - M. Mello-Breyner - T. Mello-Breyner | 1:43 |
+| S8671 | Chrysler | Chrysler Viper GTS-R #53 11th 24H Le Mans 1998 J. Bell - L. Drudi - D. Donohue | 1:43 |
+| 18S1038 | Other | Courage C41 No.24 Le Mans 24H 1998 Y. Terada - F. Fréon - O. Thévenin | 1:18 |
+| S8336 | Other | DB HBR 5 #57 Le Mans 1957 B. Deviterne - M. Laillier | 1:43 |
+| 43DA88 | Jaguar | Jaguar XJR-9 No.60 Jaguar Racing Winner Daytona 24H 1988 M. Brundle - R. Boesel - J. Nielsen | 1:43 |
+| 18S1363 | Jaguar | Jaguar XJR-9 No.22 4th Le Mans 24H 1988 D. Daly - K. Cogan - L. Perkins | 1:18 |
+| 18S1200 | McLaren | McLaren F1 GTR No.41 Gulf Team Davidoff 2nd Le Mans 24H 1997 A. Olofsson - P-H. Raphanel - J-M. Gounon | 1:18 |
+| S8439 | McLaren | McLaren Mastercard F1 MCL40 No.1 Mexico GP 2026 Lando Norris | 1:43 |
+| S8445 | Mercedes-Benz | Mercedes AMG Petronas F1 Team No.12 Winner USA GP 2026 Kimi Antonelli (With pit board) | 1:43 |
+| S8436 | Mercedes-Benz | Mercedes AMG Petronas F1 Team No.12 3rd Mexico GP 2026 2026 F1 Drivers’ World Champion Kimi Antonelli (Big base, Figurine, World Champion board and Grande Kimi board) | 1:43 |
+| 18S1045 | Nissan | Nissan R390 GT1 No.31 Nissan Motorsports 6th Le Mans 24H 1998 A. Montermini - E. Comas - J. Lammers | 1:18 |
+| 18S1238 | Nissan | Nissan R390 GT1 No.33 Nissan Motorsport 10th Le Mans 24H 1998 S. Motoyama - M. Kageyama - T. Kurosawa | 1:18 |
+| 18S1240 | Nissan | NISSAN R390 GT1 - Le Mans test 1998 | 1:18 |
+| S8437 | Red Bull | Oracle Red Bull Racing RB22 No.3 Winner Mexico GP Max Verstappen (With 2 pit board) | 1:43 |
+| S8446 | Red Bull | Oracle Red Bull Racing RB22 No.3 Winner Singapore GP 2026 Max Verstappen - 250th GP (With 2 pit board) | 1:43 |
+| S9792 | Porsche | PORSCHE 911 RSR Turbo N22 2nd Le Mans 1974 G. van Lennep - H. Mueller | 1:43 |
+| S9922 | Porsche | PORSCHE GT2 n65 22nd Le Mans 1998 D. Warnock - R. Schirle - A. Ahrle | 1:43 |
+| S9913 | Porsche | PORSCHE GT2 N79 Le Mans 1997 M. Ligonnet - T Seiler - L. Schumacher | 1:43 |
+| S9915 | Porsche | Porsche 911 GT2 No.84 Le Mans 24H 1997 E. Calderari - L. Bryner - A. Zadra | 1:43 |
+| 18S1365 | Porsche | Porsche 956 No.21 3rd Le Mans 24H 1983 M. Adretti - M. Andretti - P. Alliot | 1:18 |
+| 18S1366 | Porsche | Porsche 956 No.26 2nd Le Mans 24H 1984 J. Rondeau - P. Henn - J. Paul Jr | 1:18 |
+| 18S1367 | Porsche | Porsche 956 No.33 3rd Le Mans 24H 1984 D. Hobbs - P. Streiff - S. van der Merwe | 1:18 |
+| 18S1368 | Porsche | Porsche 956 No.47 Le Mans 24H 1984 J. Lassig - G. Fouche - J. Graham | 1:18 |
+| S9949 | Porsche | PORSCHE GT3 RS n74 17th Le Mans 2001 L. Alphand - M. Ligonet - L. Marques | 1:43 |
+| 18S1428 | Porsche | Porsche Carrera RSR 2.8 No.45 8th Le Mans 24H 1973 E. Kremer - C. Schickentanz - P. Keller | 1:18 |
+| 18S1396 | Porsche | Porsche Carrera RSR 2.8 No.63 10th Le Mans 24H 1973 G. Loos - J. Barth | 1:18 |
+| 18S1373 | Sauber | Sauber C9 No.62 Le Mans 24H 1987 C. Ganassi - J. Dumfries | 1:18 |
+| S8443 | Haas | TGR Haas F1 Team VF-26 No.87 USA GP 2026 Oliver Bearman | 1:43 |
+| S8440 | Haas | TGR Haas F1 Team VF-26 No.50 Mexico GP 2026 Ryō Hirakawa - First F1 debut | 1:43 |
+| S9637 | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team 3rd Dutch GP 2025 Isack Hadjar (with pit board) | 1:43 |
+| S9671 | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team 6th Las Vegas GP 2025 Isack Hadjar | 1:43 |
