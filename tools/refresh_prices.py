@@ -28,7 +28,7 @@ which the nightly price capture stores in market_observations.title. Products wi
 code in their SKU, barcode field or title are skipped and counted, never guessed.
 Standard library only, so the GitHub Action needs no install step.
 """
-import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.request
+import argparse, datetime, json, os, re, sys, tempfile, time, urllib.error, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # >>> LD-109 brand matcher hook (15 Dec 2026): all the logic is in tools/brand_matcher.py
@@ -67,8 +67,11 @@ SHOP_COUNTRY = {
     "KRW Models": "GB", "Mini Toy Sensei": "GB", "PK Diecast": "GB", "Spider-Lily Toys": "GB",
     "Mach Run": "GB", "Gadsby's": "GB", "Minicar Specials": "GB",
     "1-64 Specialist": "IT", "Mobile Garage HK": "HK", "Driven By": "HK",
-    "Hobbyco": "AU", "MJ Toys": "US",
+    "Hobbyco": "AU",
     "The Model Car Shop": "MY", "Scale Arts": "IN", "Hobby Shoppy": "IN",
+    # >>> LD-111 product page shops (15 Dec 2026, Rodrigo approved 17:40 UK)
+    "KidBox": "JP", "Minicar FS": "JP", "Romu Romu": "JP", "Modellautos Dresden": "DE",
+    # <<< LD-111
 }
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
@@ -547,6 +550,114 @@ def fx_refresh(a, catalogue, seed, prev, today, result):
         result["shops"][shop] = kept
 
 
+# >>> LD-111 product page shops (15 December 2026, Rodrigo approved 17:40 UK)
+# KidBox, Minicar FS and Romu Romu (Japan, yen) and Modellautos Dresden (Germany, euro) have no product feed,
+# only public catalogue pages. tools/product_page_reader.py reads those pages (robots.txt first, 2 seconds or the
+# shop's Crawl-delay between requests, public pages only) and returns Shopify-shaped products, so read_shop judges
+# them exactly like every other shop: exact SKU, token, brand matcher (Tomica stays off), listing tags, and the
+# vendor and brand clash check. Then every priced code is checked again against the catalogue name and scale, and a
+# doubtful one is not written. A shop whose pages did not all come back keeps its last good rows, marked stale.
+PAGE_CACHE = os.path.join(tempfile.gettempdir(), "mymini164_product_pages")
+
+
+def check_names(entry, products):
+    # Second look at every priced code: name and scale against the catalogue. Doubtful codes are removed from
+    # "in" and "sp". Returns (verified, code_only, doubtful) code lists. code_only: the maker number is exact but the
+    # catalogue has no title to compare (mostly Kyosho), kept but listed as lower confidence.
+    m = brand_matcher._matcher() if brand_matcher else None
+    if m is None:
+        return [], [], []
+    by_url = {p["url"]: p for p in products}
+    verified, code_only, doubtful = [], [], []
+    for table in ("in", "sp"):
+        for c, rw in list((entry.get(table) or {}).items()):
+            row = rw[0] if table == "sp" else rw
+            ci = m.cat.get(c) or {}
+            t = (by_url.get(row[1]) or {}).get("title", "")
+            ov = brand_matcher.overlap(t, ci.get("title") or "")
+            ss, cs = brand_matcher.scale_of(t), brand_matcher.cat_scale(ci.get("scale"))
+            if ss and cs and abs(ss - cs) > 3:
+                doubtful.append(c)
+            elif ov is None:
+                code_only.append(c)
+            elif ov < brand_matcher.MIN_OVERLAP:
+                doubtful.append(c)
+            else:
+                verified.append(c)
+            if c in doubtful:
+                del entry[table][c]
+        if table == "sp" and table in entry and not entry[table]:
+            del entry[table]
+    return sorted(set(verified)), sorted(set(code_only) - set(verified)), sorted(set(doubtful))
+
+
+def page_refresh(a, catalogue, seed, prev, today, result):
+    try:
+        import product_page_reader as ppr
+    except Exception as e:
+        print("product page shops OFF (%s)" % e, file=sys.stderr)
+        return
+    todo = [s for s in ppr.LIVE if not a.only or a.only == s]
+    if not todo:
+        return
+    rate_date, rates = fx_rates({ppr.SHOPS[s]["currency"] for s in todo})
+    WORLD_BRAND_CHECK.update(todo)
+    saved_crawl, saved_url = crawl, Collector.url_of
+    for shop in todo:
+        cfg = ppr.SHOPS[shop]
+        host, cur = cfg["host"], cfg["currency"]
+        old = prev.get("shops", {}).get(shop, {})
+        rate = rates.get(cur)
+        entry, info, products = None, "the exchange rate could not be read", []
+        if rate:
+            try:
+                products, pinfo = ppr.crawl_shop(shop, PAGE_CACHE, fresh=True)
+            except Exception as e:
+                products, pinfo = [], {"complete": False, "errors": [type(e).__name__]}
+            if not pinfo.get("complete"):
+                info = "the shop's pages did not all come back (%s)" % ("; ".join(pinfo.get("errors") or pinfo.get("refused") or ["incomplete"])[:160])
+            else:
+                url_of_map = {}
+                for p in products:
+                    url_of_map[(host, p["handle"])] = p["url"]
+                    TITLE_OF[(host, p["handle"])] = p["title"]
+                globals()["crawl"] = lambda h, cache=None, collections=None, currency=None, _p=products: _p
+                Collector.url_of = lambda self, h, _m=url_of_map: _m.get((self.host, h), "https://%s/%s" % (self.host, h))
+                try:
+                    entry, info = read_shop(shop, host, cur, catalogue, seed, prev, today, None,
+                                            lambda price, url, _r=rate: [to_gbp(price, _r), url, round(price, 2)], None)
+                finally:
+                    globals()["crawl"] = saved_crawl
+                    Collector.url_of = saved_url
+        if entry is not None:
+            verified, code_only, doubtful = check_names(entry, products)
+            if doubtful:
+                print("  %s: %d doubtful by name or scale, not written" % (shop, len(doubtful)))
+            entry.update({"fx": True, "currency": cur, "rate": rate, "rate_date": rate_date,
+                          "rate_source": "ECB reference rate via frankfurter.dev"})
+            if code_only:
+                entry["lowconf"] = code_only       # maker number exact, no catalogue title to compare: lower confidence
+            result["shops"][shop] = entry
+            print("%-22s %5d products | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock | %s, %.4f per GBP (%s)"
+                  % (shop, entry["products"], info["in"], info["sold_out"], info["not_listed"], info["new"], cur, rate, rate_date))
+            continue
+        print(shop, "NOT READ:", info, file=sys.stderr)
+        kept = {"ok": False, "fx": True, "currency": cur, "why": info}
+        if old.get("ok") or (old.get("in") and old.get("checked")):
+            kept["checked"] = old.get("checked")
+            kept["out"] = old.get("out", {})
+            kept["stale"] = True
+            for k in ("in", "sp", "lowconf"):
+                if k in old:
+                    kept[k] = old[k]
+            kept.update({"rate": old.get("rate"), "rate_date": old.get("rate_date")})
+        else:
+            kept["fx"] = False
+            kept["asof"] = old.get("asof")
+        result["shops"][shop] = kept
+# <<< LD-111
+
+
 # ---- Mach Run (WooCommerce) --------------------------------------------------
 MACHRUN_CATEGORY = 46   # product-category/model-cars/mini-gt
 MR_MAKES = r'(porsche|datsun|nissan|skyline|ferrari|mclaren|lamborghini|ford|bmw|toyota|mazda|honda|mercedes|maybach|lancia|pagani|bentley|bugatti|ruf|chevrolet|audi|land rover|acura)'
@@ -819,6 +930,7 @@ def main():
     fx_refresh(a, catalogue, seed, prev, today, result)
 
     machrun_refresh(a, catalogue, marques, prev, today, result)
+    page_refresh(a, catalogue, seed, prev, today, result)
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}
