@@ -46,6 +46,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- - 2026-12-15 Claude: 9 Tarmac Works releases (T64G-074-GY, T64G-027-GR, T64G-066-BL, T64G-067-GR, T64G-073-RE, T64G-084-RB, T64-084-25MGP11, T64-043-25MGP36, T64S-019-84LM47), source tarmacworks.com, rank 1, bundle app-30e103242cd4.js.
 - 15 Dec 2026: Claude. Data: Mini GT MGT01465, MGT01466, MGT01467 (Hyundai, pre-order) from minigt.tsm-models.com, with photos. Bundle app-96dfcc922404.js. diff_live.py: only the 3 new rows; exit 0 after copying.
 - 15 Dec 2026: Claude. Fix: My garage opens on every maker. FIX GARAGE ALL MAKERS inserted at the end after FEATURE SHOPS BY COUNTRY. Bundle unchanged.
 - 15 Dec 2026: Claude. Data: 25 Trends Hobby rows added (6 Herpa, 19 retailers and Syntax Diecast), 23 with photos. Old rows unchanged. Bundle p/app-a780d5020db0.js to p/app-3afef4e80af5.js. Scratch rebuild: only index.html, p/d/354.json, p/i.manifest.json and catalogue_publish.txt differed; diff_live.py exit 0 after copying; node --check passed. Publish workflow runs on this push.

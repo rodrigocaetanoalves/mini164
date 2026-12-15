@@ -8737,3 +8737,14 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - MGT01389: the maker now lists it without a suffix (SILVIA #555 Fausto Racing 2025 TDGP w/ Trophy). The catalogue has the same car as MGT01389-BL from a shop. Not added, to avoid a duplicate; for Rodrigo.
 - Not found on the maker's site: MGT01448 to MGT01452 and MGT01459 to MGT01464. Mini GT's shop (shopminigt.tsm-models.com) now answers with a bot check page, so it was not read.
 - Gap check of the 13 Dec maker list against the catalogue: nothing missing (the 34 apparent gaps are lower-case or mistyped codes on the maker's list, apparel, or QZ items stored without the list's 001 - prefix).
+
+## 2026-12-15 Tarmac Works, 9 rows
+
+Source: tarmacworks.com products.json (robots.txt allows it), rank 1 (official maker). All listed as New Release on the maker's site, so released. Every row has the maker's photo.
+
+- GLOBAL64: T64G-074-GY Nissan VeilSide FFZ400 Fairlady Z Grey (TOC Members Only), T64G-027-GR Mercedes-Benz SLS AMG Black Series Green Special Edition, T64G-066-BL Toyota GR Corolla Blue, T64G-067-GR Saab 900 Turbo Convertible Green, T64G-073-RE Nissan S-Cargo Red, T64G-084-RB Porsche 928 GTS Rubystone Red
+- HOBBY64: T64-084-25MGP11 Porsche 911 GT3 R Macau GT Cup 2025 #11, T64-043-25MGP36 Audi R8 LMS GT3 evo II Macau 2025 #13 Cinnamoroll with Tarmac Cards
+- COLLAB64: T64S-019-84LM47 Porsche 956 Le Mans 1984 #47 (Tarmac Works × Schuco)
+
+Blister SKUs (-B) are recorded as versions inside their parent rows. T64S-010-HK was already in the catalogue as T64S-010-HK(GREEN). Suffix variants ((ST), (MIJO)) and non-car items (pins, figures, display cases, bundles) were skipped. No ROAD64 rows were missing.
+

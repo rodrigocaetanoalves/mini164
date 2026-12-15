@@ -88559,3 +88559,12 @@ P18278C1|BBR|BBR|Ferrari|1:18||1|0|0||||0
 MGT01465|Mini GT|Mini GT|Hyundai|1:64||0|0|0||||0
 MGT01466|Mini GT|Mini GT|Hyundai|1:64||0|0|0||||0
 MGT01467|Mini GT|Mini GT|Hyundai|1:64||0|0|0||||0
+T64-043-25MGP36|HOBBY64|Tarmac Works|Audi|1:64||1|0|0||||0
+T64-084-25MGP11|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64G-027-GR|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
+T64G-066-BL|GLOBAL64|Tarmac Works|Toyota|1:64||1|0|0||||0
+T64G-067-GR|GLOBAL64|Tarmac Works|Saab|1:64||1|0|0||||0
+T64G-073-RE|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
+T64G-074-GY|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
+T64G-084-RB|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64S-019-84LM47|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
