@@ -1,0 +1,66 @@
+<!-- FIX LD99 PLAN A TEXT (15 Dec 2026, Lead Developer): three small text and accessibility fixes, all additive and phone and desktop alike. 1) The limit sheet ("You have reached the free plan limit") is built by the app with a built-in line that says 25 cars. Plan A is 100 cars, plus 25 for each friend who joins and adds 10 cars, up to 250. This block rewrites that built-in line to the Plan A wording before the sheet is painted, so it is right even when the server status has not loaded. It only touches the exact built-in 25 line, so the FEATURE PLAN A block (which writes the member's own allowance) is left alone and the two never fight. 2) The founding-member notice in the bell list says "The free plan now holds 25 cars" when the stored notice still carries free_cap 25 (or none). It is rewritten to 100 in the list. Once ld99_free_cap_migration is applied the stored notice says 100 and this does nothing. 3) The Settings menu skin and Light or dark options (the buttons that carry data-skin or data-mode, not the other switches in that menu, which keep their own roles) had a role of menuitem and showed the chosen one with a tick only. They become menuitemradio with aria-checked kept in step with the tick. Nothing is removed, no control is added or moved, no colours are set, and nothing sits under the tab bar. Undo: delete everything between the two FIX LD99 PLAN A TEXT markers. -->
+<script>
+(function(){
+  var OLD_START = "The free plan holds up to 25 cars that you own or have on the way. Your want list is free";
+  var PLAN_A_LINE = "The free plan holds up to 100 cars that you own or have on the way. Your want list does not count. Each friend who joins with your link and adds at least 10 cars gives you 25 more, up to 250. The Collector plan lifts the limit.";
+  var RELOAD = " Reload the page to see your garage exactly as it is saved.";
+  var NOTICE_OLD = "The free plan now holds 25 cars";
+  var NOTICE_NEW = "The free plan now holds 100 cars";
+  var scheduled = false;
+
+  function fixLimitSheet(){
+    var cap = document.getElementById("capplan");
+    if(!cap) return;
+    var t = cap.textContent || "";
+    if(t.indexOf(OLD_START) !== 0) return;
+    cap.textContent = PLAN_A_LINE + (t.indexOf("Reload the page") > -1 ? RELOAD : "");
+  }
+
+  function fixNotice(){
+    var host = document.getElementById("nlist");
+    if(!host || (host.textContent || "").indexOf(NOTICE_OLD) < 0) return;
+    var w = document.createTreeWalker(host, NodeFilter.SHOW_TEXT, null);
+    var n;
+    while((n = w.nextNode())){
+      if(n.nodeValue && n.nodeValue.indexOf(NOTICE_OLD) > -1) n.nodeValue = n.nodeValue.replace(NOTICE_OLD, NOTICE_NEW);
+    }
+  }
+
+  function syncTheme(){
+    var opts = document.querySelectorAll("#skinmenu .skinopt[data-skin], #skinmenu .skinopt[data-mode]");
+    for(var i = 0; i < opts.length; i++){
+      var b = opts[i];
+      if(b.getAttribute("role") !== "menuitemradio") b.setAttribute("role", "menuitemradio");
+      var on = b.classList.contains("on") ? "true" : "false";
+      if(b.getAttribute("aria-checked") !== on) b.setAttribute("aria-checked", on);
+    }
+  }
+
+  var menuWatched = false;
+  function watchTheme(){
+    var menu = document.getElementById("skinmenu");
+    if(!menu){ menuWatched = false; return; }
+    if(!menuWatched || !menu.getAttribute("data-m164ld99")){
+      menu.setAttribute("data-m164ld99", "1");
+      menuWatched = true;
+      new MutationObserver(syncTheme).observe(menu, { subtree:true, childList:true, attributes:true, attributeFilter:["class"] });
+    }
+    syncTheme();
+  }
+
+  function run(){
+    scheduled = false;
+    fixLimitSheet();
+    fixNotice();
+    watchTheme();
+  }
+  function schedule(){
+    if(scheduled) return;
+    scheduled = true;
+    (window.requestAnimationFrame || setTimeout)(run);
+  }
+  new MutationObserver(schedule).observe(document.documentElement, { subtree:true, childList:true, characterData:true });
+  schedule();
+})();
+</script>
+<!-- /FIX LD99 PLAN A TEXT -->
