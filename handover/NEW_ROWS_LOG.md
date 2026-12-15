@@ -8871,3 +8871,13 @@ Source: Spark's own catalogue at sparkmodel.com (rank 1, research-official). Eac
 | S8440 | Haas | TGR Haas F1 Team VF-26 No.50 Mexico GP 2026 Ryō Hirakawa - First F1 debut | 1:43 |
 | S9637 | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team 3rd Dutch GP 2025 Isack Hadjar (with pit board) | 1:43 |
 | S9671 | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team 6th Las Vegas GP 2025 Isack Hadjar | 1:43 |
+
+## 15 Dec 2026: Minichamps, 3 rows (maker-confirmed single-shop numbers)
+
+Source: minichamps.de product pages found through the maker's sitemap (rank 1, research-official). 3 of the 19 single-shop numbers appear on the maker's site; the other 16 are not in its sitemap and were not added. Search pages are blocked by the maker's robots.txt, so they were not used.
+
+| Code | Marque | Title | Scale |
+|---|---|---|---|
+| 530258704 | McLaren | MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - WC - ABU DHABI GP 2025 W.STAN. FIGURINE.+ 2 PITBOARDS | 1:64 |
+| 410242444 | Mercedes-Benz | MERCEDES-AMG PETRONAS FORMULA ONE TEAM F1 W15 E PERFORMANCE - LEWIS HAMILTON - LAST RACE MERCEDES GP - ABU DHABI GP 2024 W/FIGURINE | 1:43 |
+| 530934305 | McLaren | MCLAREN FORD MP4/8 - SEBASTIAN VETTEL - TRIBUTE IMOLA 19.05.24 W FIGURINE AND FLAG | 1:43 |

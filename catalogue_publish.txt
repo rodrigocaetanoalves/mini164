@@ -88702,3 +88702,6 @@ S9913|Spark|Spark|Porsche|1:43||0|0|0||||0
 S9915|Spark|Spark|Porsche|1:43||0|0|0||||0
 S9922|Spark|Spark|Porsche|1:43||0|0|0||||0
 S9949|Spark|Spark|Porsche|1:43||0|0|0||||0
+410242444|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+530258704|Minichamps 1/64|Minichamps|McLaren|1:64||1|0|0||||0
+530934305|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
