@@ -8710,3 +8710,11 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - Edited in builder/src: shelf.json (v), catalogue/d/0.json and d/4.json (vs set and vu removed for the 17), catalogue/catalogue_publish.txt (field 12). Field 13 left at 0; the basis text is in the detail vs only. The estimated flag (e) and shop list (sh) were not touched.
 - Backup of the 99 rows before the change: handover/backups/minigt_3198_values_2026-12-15_before.json.
 - New bundle p/app-a780d5020db0.js (was p/app-15dc45edcdb9.js). Scratch rebuild: only index.html (bundle name), p/d/0.json, p/d/4.json and catalogue_publish.txt differed, and only those rows' value fields. After copying, diff_live.py exit 0, node --check passed.
+
+## 15 Dec 2026: Feature member prices, How values work page and privacy notice (Claude)
+
+- index.html: the REDESIGN STEP 7B block replaced whole (adds I sold this copy, which records the sale privately through record_sale and then removes the copy). The FEATURE MEMBER PRICES block inserted as one line at the end, straight after <!-- /FEATURE COMMUNITY PHOTOS --> and before </body>, exactly as given. Nothing else changed.
+- New page values/index.html (How values work), exactly as given.
+- privacy.html: last updated 15 December 2026, short version wording, two new table rows (photos, prices you report), the ranking sentence, and a new Price guide section before What your browser fetches from elsewhere.
+- sync_from_live.py updated builder/src/blocks/15-redesign-step-7b.html and added 38-feature-member-prices.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged p/app-a780d5020db0.js, node --check passed).
+- Local check at 390 and 1280 px: no page errors; /values/ returns 200. The RPCs (record_sale, members_price_metrics, report_seen_price, my_share_prices, set_share_prices, admin_list_price_reports, admin_set_price_report) need Supabase and were not called from this session.
