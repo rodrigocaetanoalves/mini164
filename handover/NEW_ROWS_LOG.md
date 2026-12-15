@@ -8695,3 +8695,9 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - index.html: the FEATURE OWN PHOTOS block inserted as one line at the end, straight after <!-- /FEATURE VALUE RANGE --> (still the last block) and before </body>, exactly as given. Nothing else changed. Uses the Lead Developer's user_photos table, user-photos storage bucket, check-user-photo function and the set_photo_privacy, delete_my_photo and my_paywall_status RPCs.
 - sync_from_live.py added builder/src/blocks/35-feature-own-photos.html and refreshed builder/src/catalogue/prices.json from the daily price refresh (8b337f153). Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
 - Local check at 1280 and 390 px: no new console errors. Uploading needs Supabase, which is blocked from this session; Rodrigo's session tested it with mocked storage.
+
+## 15 Dec 2026: Fix, car page detail notes (Claude)
+
+- index.html: the FIX DETAIL NOTES block inserted as one line at the end, straight after <!-- /FEATURE OWN PHOTOS --> and before </body>, exactly as given. Nothing else changed. Hides the grey notes and note-only rows, adds three-bar confidence meters, and hides a market value with no source on file (in Details and in Value and rarity).
+- sync_from_live.py added builder/src/blocks/36-fix-detail-notes.html. Scratch build matched byte for byte (diff_live.py exit 0, bundle unchanged, node --check passed).
+- Local check at 1280 and 390 px: no new console errors.

@@ -33,3 +33,4 @@
 33-redesign-wide-8.html
 34-feature-value-range.html
 35-feature-own-photos.html
+36-fix-detail-notes.html
