@@ -1,0 +1,232 @@
+<!-- FIX NOTES SWEEP (15 Dec 2026, Cursor, Rodrigo: "so many notes looks amateur", the same rule as the car page details): grey notes on grid and list cards, such as "not valued", "paid: not set", "est" and the each-price aside, are hidden. A title that was only a note becomes a No name chip. An estimated price keeps its figure with the three-bar confidence meter. A figure with no source on file is hidden, because the caveat is hidden too. No source means no shop listing and no source note, including before that car's details have loaded, so a carried estimate is not shown with a meter. The long explanations under the headers of My garage, Portfolio, Statistics and the catalogue are hidden. The More button still opens the extra figures. On Portfolio, the explanations under the figures become short chips or the same three-bar meter, and a value with no source is not shown on its own. Nothing is deleted. No button, link or control is removed. Undo: delete everything between the two FIX NOTES SWEEP markers. -->
+<style id="fix-notes-sweep">
+#ptext,#brandnote,#drnote{display:none!important}
+#stats p.sub{display:none!important}
+#value > p.vnote:not(.privnote),
+#cvport p.vnote,#cvport p.cvfoot,
+#value .panel > p.sub,
+#value .vc > small,
+#cvp > p.cvfoot,#cvp > p.cvlab{display:none!important}
+#grid .c .est{display:none!important}
+#grid .c .noimg:not(.pending){font-size:0!important;line-height:0!important;color:transparent!important}
+#grid .c .pill.p-note,#grid .c .pill.p-scale-none{font-style:normal!important;border-style:solid!important;color:var(--tx2)!important}
+#grid .c .money .v[data-m164hide],#grid .c .money .p[data-m164hide]{display:none!important}
+#grid .c .money:not(:has(.v:not([data-m164hide]))):not(:has(.p:not([data-m164hide]))):not(:has(.m164conf)):not(:has(.m164chip)){display:none!important}
+#value .est[data-m164hide],#value [data-m164hide].est,#cvp [data-m164hide]{display:none!important}
+#value td[data-m164fig]{color:transparent!important}
+#value td[data-m164fig] > *{display:none!important}
+#value .vc:has(> small):not([data-m164ready]) > b{visibility:hidden}
+#value .vc > b[data-m164hide]{display:none!important}
+#value > p.vnote.privnote{display:flex!important;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px!important;padding:0!important;border:0!important;max-width:none;color:var(--tx2)}
+.m164chip{display:inline-flex;align-items:center;margin:0 6px 0 0;padding:2px 7px;border-radius:999px;border:1px solid var(--line);background:var(--card2);color:var(--tx2);font:600 10px/1.35 Inter,system-ui,sans-serif;font-style:normal;letter-spacing:0;vertical-align:middle;white-space:nowrap}
+#value .vc .m164chip,#value .panel h3 .m164chip{margin-top:8px}
+</style>
+<script>
+(function(){
+  function txt(e){ return e ? (e.textContent || "").replace(/\s+/g, " ").trim() : ""; }
+  function plain(el){
+    if(!el) return "";
+    var c = el.cloneNode(true);
+    [].slice.call(c.querySelectorAll(".est,[data-m164hide],.m164conf,.m164chip")).forEach(function(x){ x.remove(); });
+    return txt(c);
+  }
+  function meter(host, l){
+    if(!host || host.querySelector(".m164conf")) return;
+    var w = ["", "Low", "Medium", "High"][l] + " confidence";
+    var s = document.createElement("span");
+    s.className = "m164conf";
+    s.setAttribute("data-l", String(l));
+    s.setAttribute("title", w);
+    s.setAttribute("role", "img");
+    s.setAttribute("aria-label", w);
+    s.innerHTML = "<i></i><i></i><i></i>";
+    host.appendChild(s);
+  }
+  function chip(host, label){
+    if(!host || !label) return;
+    var have = host.querySelectorAll(":scope > .m164chip");
+    for(var i = 0; i < have.length; i++) if(have[i].textContent === label) return;
+    var s = document.createElement("span");
+    s.className = "m164chip";
+    s.textContent = label;
+    host.appendChild(s);
+  }
+  function car(n){
+    try{ return (typeof byNum !== "undefined" && byNum) ? byNum.get(n) : null; }catch(e){ return null; }
+  }
+  function unsourced(d){
+    if(!d || !(+d.v || 0)) return false;
+    if(d.sh && d.sh.length) return false;
+    if(d.vs != null && String(d.vs).trim()) return false;
+    return true;
+  }
+  function ownedUnsourced(){
+    var n = 0;
+    try{
+      var list = (typeof DATA !== "undefined") ? DATA : [];
+      for(var i = 0; i < list.length; i++) if(list[i] && list[i].o === 1 && unsourced(list[i])) n++;
+    }catch(e){}
+    return n;
+  }
+  function syncUnsourced(host, n){
+    if(!host) return;
+    var chips = host.querySelectorAll(":scope > .m164chip"), found = null;
+    for(var i = 0; i < chips.length; i++){
+      if(!/unsourced/i.test(chips[i].textContent)) continue;
+      if(!found) found = chips[i];
+      else chips[i].remove();
+    }
+    if(!n){ if(found) found.remove(); return; }
+    var label = n + " unsourced";
+    if(found) found.textContent = label;
+    else chip(host, label);
+  }
+  function hideFigure(td, on){
+    if(!td) return;
+    if(on){
+      td.setAttribute("data-m164fig", "1");
+      var meterEl = td.querySelector(".m164conf");
+      if(meterEl) meterEl.remove();
+    } else td.removeAttribute("data-m164fig");
+  }
+  function chipsFrom(t){
+    var out = [];
+    function add(s){ if(s && out.indexOf(s) < 0 && out.length < 4) out.push(s); }
+    var m;
+    m = t.match(/(\d+)\s+estimated/);
+    if(m && m[1] !== "0") add(m[1] + " estimated");
+    m = t.match(/(\d+)\s+carry a figure with no source/);
+    if(m && m[1] !== "0") add(m[1] + " unsourced");
+    m = t.match(/(\d+)\s+cars? have no price/);
+    if(m && m[1] !== "0") add(m[1] + " unpriced");
+    if(/retail price instead/i.test(t)) add("Retail excluded");
+    if(/priced at what they sold for new/i.test(t)) add("Estimate");
+    if(/only the cars with a receipt/i.test(t)) add("Receipts only");
+    if(/not part of the collection/i.test(t)) add("Not arrived");
+    if(/no receipts/i.test(t)) add("No receipts");
+    if(/needs a receipt/i.test(t)) add("Needs a receipt");
+    m = t.match(/(\d+) of (\d+)/);
+    if(m) add(m[1] + " of " + m[2]);
+    m = t.match(/from (\d+) receipts?/);
+    if(m && m[1] !== "0") add(m[1] + (m[1] === "1" ? " receipt" : " receipts"));
+    m = t.match(/across the (\d+)/);
+    if(m && m[1] !== "0") add(m[1] + (m[1] === "1" ? " receipt" : " receipts"));
+    if(/asking prices, not sales/i.test(t)) add("Asking, not sales");
+    if(/none of your cars/i.test(t)) add("None today");
+    if(/checking today/i.test(t)) add("Checking");
+    if(/no source on file/i.test(t) && !out.some(function(s){ return /unsourced/.test(s); })) add("Unsourced");
+    return out;
+  }
+  function sweepCards(){
+    var cards = document.querySelectorAll("#grid .c");
+    for(var i = 0; i < cards.length; i++){
+      var card = cards[i];
+      var d = car(card.getAttribute("data-n"));
+      var title = card.querySelector(".t");
+      if(title && !plain(title) && title.querySelector(".est")) chip(title, "No name");
+      var v = card.querySelector(".money .v");
+      if(v){
+        var estNow = d && d.e || [].some.call(v.querySelectorAll(".est"), function(e){ return txt(e) === "est"; });
+        if(unsourced(d)){
+          v.setAttribute("data-m164hide", "1");
+          var gone = v.querySelector(".m164conf");
+          if(gone) gone.remove();
+        } else {
+          v.removeAttribute("data-m164hide");
+          if(plain(v) && estNow) meter(v, 2);
+          else if(!plain(v)) v.setAttribute("data-m164hide", "1");
+        }
+      }
+      var p = card.querySelector(".money .p");
+      if(p){
+        if(/^paid:\s*not set$/i.test(txt(p))) p.setAttribute("data-m164hide", "1");
+        var gap = p.querySelector(".est");
+        var gm = gap && txt(gap).match(/^\+(\d+)\s+unpriced$/i);
+        if(gm) chip(p, gm[1] + " unpriced");
+      }
+    }
+  }
+  function sweepValueCards(){
+    var cards = document.querySelectorAll("#value .vc");
+    for(var i = 0; i < cards.length; i++){
+      var vc = cards[i];
+      var small = vc.querySelector(":scope > small");
+      if(!small) continue;
+      var t = txt(small);
+      var labels = chipsFrom(t);
+      if(vc.getAttribute("data-m164s") !== t || (labels.length && !vc.querySelector(":scope > .m164chip"))){
+        [].slice.call(vc.querySelectorAll(":scope > .m164chip")).forEach(function(c){ c.remove(); });
+        labels.forEach(function(label){ chip(vc, label); });
+        vc.setAttribute("data-m164s", t);
+      }
+      var lab = txt(vc.querySelector("i"));
+      if(/filled in at retail/i.test(lab)) meter(vc.querySelector("b"), 2);
+      var b = vc.querySelector("b");
+      if(b) b.removeAttribute("data-m164hide");
+      vc.setAttribute("data-m164ready", "1");
+      if(/^collection value$/i.test(lab)) syncUnsourced(vc, ownedUnsourced());
+    }
+    var live = ownedUnsourced();
+    var panels = document.querySelectorAll("#value .panel");
+    for(var j = 0; j < panels.length; j++){
+      var head = panels[j].querySelector("thead");
+      if(!head || !/value/i.test(txt(head))) continue;
+      var h = panels[j].querySelector("h3");
+      if(h && /by catalogue|by marque/i.test(txt(h))) syncUnsourced(h, live);
+    }
+  }
+  function sweepTables(){
+    var tables = document.querySelectorAll("#value table.t");
+    for(var t = 0; t < tables.length; t++){
+      var heads = [].slice.call(tables[t].querySelectorAll("thead th")).map(function(th){ return txt(th).toLowerCase(); });
+      var rows = tables[t].querySelectorAll("tbody tr");
+      for(var r = 0; r < rows.length; r++){
+        var row = rows[r];
+        var d = car(txt(row.cells[0]));
+        var uns = unsourced(d);
+        for(var c = 0; c < row.cells.length; c++){
+          var td = row.cells[c];
+          var head = heads[c] || "";
+          var est = td.querySelector(".est");
+          var et = est ? txt(est) : "";
+          if(uns && (head === "value" || head === "gain" || head === "avg" || et === "est")){ hideFigure(td, true); continue; }
+          hideFigure(td, false);
+          if(et === "est"){ est.setAttribute("data-m164hide", "1"); if(plain(td)) meter(td, 2); }
+          else if(et === "retail"){ est.setAttribute("data-m164hide", "1"); chip(td, "Retail"); }
+          else if(et === "no price"){ est.setAttribute("data-m164hide", "1"); chip(td, "No price"); }
+        }
+      }
+    }
+  }
+  function sweepPriv(){
+    var p = document.querySelector("#value > p.vnote.privnote");
+    if(!p || p.getAttribute("data-m164note") === "1") return;
+    [].slice.call(p.childNodes).forEach(function(n){ if(n.nodeType === 3) n.parentNode.removeChild(n); });
+    chip(p, "Values hidden");
+    p.setAttribute("data-m164note", "1");
+  }
+  function sweepCollector(){
+    var big = document.querySelector("#cvp .cvbig");
+    if(big && plain(big) && !/^n\/a$/i.test(plain(big))) meter(big, 3);
+  }
+  var queued = false;
+  function tick(){
+    try{ sweepCards(); sweepValueCards(); sweepTables(); sweepPriv(); sweepCollector(); }
+    catch(e){}
+  }
+  function schedule(){
+    if(queued) return;
+    queued = true;
+    requestAnimationFrame(function(){ queued = false; tick(); });
+  }
+  function watch(id){
+    var el = document.getElementById(id);
+    if(!el || el.getAttribute("data-m164watch") === "1") return;
+    el.setAttribute("data-m164watch", "1");
+    new MutationObserver(schedule).observe(el, {childList:true, subtree:true});
+  }
+  tick();
+  setInterval(function(){ watch("grid"); watch("value"); tick(); }, 400);
+})();
+</script>
+<!-- /FIX NOTES SWEEP -->
