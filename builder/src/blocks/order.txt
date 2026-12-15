@@ -38,3 +38,4 @@
 38-feature-member-prices.html
 39-fix-notes-sweep.html
 40-fix-ld99-plan-a-text.html
+41-feature-shop-value.html
