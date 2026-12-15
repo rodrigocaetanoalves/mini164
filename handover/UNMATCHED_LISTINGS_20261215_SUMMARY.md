@@ -355,6 +355,10 @@ Left out: listings that are out of stock or pre-order, and damaged, B-stock, pre
 
 Columns of the CSV: brand_guess, status, shop, country, title, sku, price, currency, product_url, image_url. Sorted by brand_guess, then unmatched before doubtful.
 
+## Where the rows are
+
+The full list is 5.4 MB, too large for one upload, so it is split into five files in this folder: UNMATCHED_LISTINGS_20261215_part1.csv to part5.csv. Each part has the same header row. Joined together in order they are the complete list, 15,745 rows. UNMATCHED_LISTINGS_20261215.csv itself is a short pointer, not the data. To join them: keep the header of part 1, then add the rows of parts 1 to 5.
+
 ## Notes
 
 - The list holds every product the shops sell that the matcher could not place, so it also contains things that are not model cars (clothing, signs, aircraft, kits, figures). Filter by brand_guess.
