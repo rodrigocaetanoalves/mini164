@@ -33,14 +33,15 @@ jobs:
             --catalogue catalogue_publish.txt \
             --seed tools/price_seed.json \
             --prev p/prices.json \
-            --out p/prices.json
+            --out p/prices.json \
+            --titles-out p/shop_titles.json
 
       - name: Commit when something changed
         id: commit
         run: |
           git config user.name "myMINI164 price refresh"
           git config user.email "support@mymini164.com"
-          git add p/prices.json
+          git add p/prices.json p/shop_titles.json
           if git diff --cached --quiet; then
             echo "changed=no" >> "$GITHUB_OUTPUT"
             exit 0

@@ -21,13 +21,26 @@ Rules, in order of importance:
     parameter, and converted to pounds with the European Central Bank reference rate for the day
     (api.frankfurter.dev). Each converted row keeps the original amount, the currency, the rate and
     the rate date. If the rate cannot be read, nothing is converted.
+Each shop's robots.txt is read first and /products.json is only read when it allows it (and the
+shop's Crawl-delay is kept). Requests to one shop are at least two seconds apart, one at a time.
+The product title and SKU of every row written are also saved to --titles-out (p/shop_titles.json),
+which the nightly price capture stores in market_observations.title. Products with no catalogue
+code in their SKU, barcode field or title are skipped and counted, never guessed.
 Standard library only, so the GitHub Action needs no install step.
 """
 import argparse, datetime, json, os, re, sys, time, urllib.error, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shop_robots
+
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
       "Accept": "application/json"}
-DELAY = 1.0
+DELAY = 2.0          # seconds between two requests to the same shop (never less)
+MAX_PAGES = 100      # pages of 250 products read from one list, at most
+TITLE_OF = {}        # (host, handle) -> product title, filled while crawling
+TITLES = {}          # shop -> {code: [title, sku]} for the rows written
+STATS = {}           # shop -> {"products": n, "matched": n, "unmatched": n}
+ROBOTS = {}          # host -> robots.txt text
 # shop name on the site -> host
 SHOPS = {
     "Modelmatic": "modelmatic.uk",
@@ -86,15 +99,44 @@ def get(url, tries=4):
     raise RuntimeError(last or "failed")
 
 
+def robots_text(host):
+    """robots.txt of a shop. Missing (404 or other 4xx) means no rules; a server error or no answer
+    means the shop is not read today (RuntimeError)."""
+    if host in ROBOTS:
+        return ROBOTS[host]
+    try:
+        with urllib.request.urlopen(urllib.request.Request("https://%s/robots.txt" % host, headers=UA), timeout=45) as r:
+            text = r.read(500000).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if 400 <= e.code < 500:
+            text = ""
+        else:
+            raise RuntimeError("robots.txt HTTP %s" % e.code)
+    except Exception as e:
+        raise RuntimeError("robots.txt unreadable (%s)" % type(e).__name__)
+    ROBOTS[host] = text
+    time.sleep(DELAY)
+    return text
+
+
+def check_robots(host, path):
+    """Returns the delay to keep between requests; raises when robots.txt does not allow the path."""
+    text = robots_text(host)
+    if not shop_robots.allowed(text, path):
+        raise RuntimeError("robots.txt does not allow %s" % path)
+    return max(DELAY, shop_robots.crawl_delay(text))
+
+
 def crawl(host, cache=None, collections=None, currency=None):
     """Every published product, 250 a page. A shop too big to walk whole (Jadlam, over
     the 100 page limit) is read through the named collections instead."""
     out, seen = [], set()
     for coll in (collections or [None]):
         base = "https://%s/%sproducts.json" % (host, "collections/%s/" % coll if coll else "")
+        delay = check_robots(host, "/%sproducts.json" % ("collections/%s/" % coll if coll else ""))
         tag = "%s%s%s" % (host, "_" + coll if coll else "", "_" + currency if currency else "")
         page = 1
-        while page <= 100:
+        while page <= MAX_PAGES:
             cf = cache and os.path.join(cache, "%s_%03d.json" % (tag, page))
             if cf and os.path.exists(cf):
                 d = json.load(open(cf))
@@ -107,7 +149,7 @@ def crawl(host, cache=None, collections=None, currency=None):
                     raise
                 if cf:
                     json.dump(d, open(cf, "w"))
-                time.sleep(DELAY)
+                time.sleep(delay)
             ps = d.get("products") or []
             if not ps:
                 break
@@ -115,6 +157,7 @@ def crawl(host, cache=None, collections=None, currency=None):
                 if p.get("id") not in seen:
                     seen.add(p.get("id"))
                     out.append(p)
+                    TITLE_OF[(host, p.get("handle") or "")] = (p.get("title") or "").strip()
             page += 1
     return out
 
@@ -153,6 +196,28 @@ def read_product(p):
 
 
 HWKEY = re.compile(r"^HW\d{2}[A-Z]?-(.+)$")
+
+
+def best_sku(vs, code):
+    """SKU of the variant that gives the price written (the cheapest one in stock)."""
+    mine = [v for v in vs if v[0] == code or v[0].startswith(code + "-")] or vs
+    live = [v for v in mine if v[2] and v[1] and v[1] > 0]
+    return min(live, key=lambda v: v[1])[0] if live else ""
+
+
+def note_title(shop, host, code, rec, key=None):
+    """Keep the shop's own title and SKU for a row that is written, for market_observations.title."""
+    h, pre, vs = rec
+    title = TITLE_OF.get((host, h), "")
+    if title:
+        TITLES.setdefault(shop, {})[code] = [title[:200], best_sku(vs, key or code)]
+
+
+def count_matched(shop, products, recs_lists):
+    """Products whose SKU, barcode field or title carries a catalogue code, against the rest."""
+    handles = {r[0] for recs in recs_lists for r in recs}
+    n = len(products)
+    STATS[shop] = {"products": n, "matched": min(n, len(handles)), "unmatched": max(0, n - len(handles))}
 
 
 def best(vs, code):
@@ -219,6 +284,7 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
         price, rec = pick(recs, code, key)
         if price is not None:
             ins[code] = orig_of(price, url_of(rec[0]))
+            note_title(shop, host, code, rec, key)
             outs.pop(code, None)
             stats["in" if was_known else "new"] += 1
         elif was_known and code not in ins:
@@ -248,6 +314,7 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     for code, recs in by_token.items():
         if code not in known and code not in by_sku and len(recs) == 1:
             decide(code, recs, False)
+    count_matched(shop, products, list(by_sku.values()) + list(by_token.values()))
     entry = {"ok": True, "checked": today, "products": len(products),
              "in": dict(sorted(ins.items())), "out": dict(sorted(outs.items()))}
     return entry, stats
@@ -306,11 +373,12 @@ MR_MAKES = r'(porsche|datsun|nissan|skyline|ferrari|mclaren|lamborghini|ford|bmw
 
 
 def machrun_fetch():
-    """The public WooCommerce Store API, 100 a page, one request a second."""
+    """The public WooCommerce Store API, 100 a page, one request every two seconds, if robots.txt allows."""
+    delay = check_robots("mach-run.co.uk", "/wp-json/wc/store/v1/products")
     out, page = [], 1
     while page <= 30:
         d = get("https://mach-run.co.uk/wp-json/wc/store/v1/products?category=%d&per_page=100&page=%d" % (MACHRUN_CATEGORY, page))
-        time.sleep(DELAY)
+        time.sleep(delay)
         if not isinstance(d, list) or not d:
             break
         out.extend(d)
@@ -448,6 +516,7 @@ def machrun_refresh(a, catalogue, marques, prev, today, result):
         url = p.get("permalink")
         if code not in ins or price < ins[code][0]:
             ins[code] = [round(price, 2), url]
+            TITLES.setdefault(shop, {})[code] = [_html.unescape(p.get("name") or "")[:200], (p.get("sku") or "").strip().upper()]
     outs = {}
     for c, row in (old.get("in") or {}).items():
         if c not in ins:
@@ -455,6 +524,7 @@ def machrun_refresh(a, catalogue, marques, prev, today, result):
     for c, url in (old.get("out") or {}).items():
         if c not in ins:
             outs.setdefault(c, url)
+    STATS[shop] = {"products": len(products), "matched": matched, "unmatched": unmatched}
     result["shops"][shop] = {"ok": True, "checked": today, "products": len(products),
                              "in": dict(sorted(ins.items())), "out": dict(sorted(outs.items()))}
     print("%-22s %5d products | %4d matched a catalogue car | %4d in stock and priced | %4d not matched | %4d skipped"
@@ -470,6 +540,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--cache")
     ap.add_argument("--only")
+    ap.add_argument("--titles-out", help="write each written row's shop title and SKU here (p/shop_titles.json)")
     a = ap.parse_args()
     if a.cache:
         os.makedirs(a.cache, exist_ok=True)
@@ -527,6 +598,7 @@ def main():
             price = None if pre else best(vs, key or code)
             if price is not None:
                 ins[code] = [round(price, 2), url_of(h)]
+                note_title(shop, host, code, rec, key)
                 outs.pop(code, None)
                 stats["in" if was_known else "new"] += 1
             elif was_known and code not in ins:
@@ -555,6 +627,7 @@ def main():
         for code, recs in by_token.items():
             if code not in known and code not in by_sku and len(recs) == 1:
                 decide(code, recs[0], False)
+        count_matched(shop, products, [[r] for r in by_sku.values()] + list(by_token.values()))
         result["shops"][shop] = {"ok": True, "checked": today, "products": len(products),
                                  "in": dict(sorted(ins.items())), "out": dict(sorted(outs.items()))}
         print("%-22s %5d products | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock"
@@ -563,6 +636,16 @@ def main():
 
     machrun_refresh(a, catalogue, marques, prev, today, result)
 
+    if a.titles_out:
+        fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}
+        tt = {"v": 1, "updated": result["updated"], "shops": fresh,
+              "stats": {s: STATS[s] for s in fresh if s in STATS}}
+        with open(a.titles_out + ".tmp", "w") as f:
+            json.dump(tt, f, separators=(",", ":"), ensure_ascii=False)
+        os.replace(a.titles_out + ".tmp", a.titles_out)
+        for s, st in sorted(tt["stats"].items()):
+            print("  %-22s titles kept: %4d | products %5d, with a catalogue code %5d, skipped (no code) %5d"
+                  % (s, len(fresh[s]), st["products"], st["matched"], st["unmatched"]))
     tmp = a.out + ".tmp"
     with open(tmp, "w") as f:
         json.dump(result, f, separators=(",", ":"), ensure_ascii=False)
