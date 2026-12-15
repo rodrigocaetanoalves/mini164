@@ -88556,3 +88556,6 @@ P18278C1|BBR|BBR|Ferrari|1:18||1|0|0||||0
 864TH000029|Trends Hobby|Trends Hobby|Bugatti|1:64||0|0|0||||0
 864TH000030|Trends Hobby|Trends Hobby|Lamborghini|1:64||0|0|0||||0
 864TH000031|Trends Hobby|Trends Hobby|Lamborghini|1:64||0|0|0||||0
+MGT01465|Mini GT|Mini GT|Hyundai|1:64||0|0|0||||0
+MGT01466|Mini GT|Mini GT|Hyundai|1:64||0|0|0||||0
+MGT01467|Mini GT|Mini GT|Hyundai|1:64||0|0|0||||0

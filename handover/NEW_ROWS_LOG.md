@@ -8729,3 +8729,11 @@ Share my top 5 and my want list as a 1080 x 1920 picture drawn on the device (fr
 - Photos: 23 of 25, from Herpa or the retailer's own copy of Trends Hobby's product sheet (real-car photos were not used). No photo for 241080J and 241082E: Syntax Diecast's images are on a host not allowed here.
 - Not used: rcmart.com (robots.txt returns 403), diecastmodelswholesale.com and diecastmodeler.com (no maker numbers printed), shopdiecastgarage.com (not read).
 - Numbering: Trends Hobby's product sheets carry a three-digit number (for example 088 on 241079A, 119 on 241084H). Rodrigo's list rows 864TH000089, 114, 123, 127, 129 and 141 appear to use that sequence (089 would be 241079B, Land Cruiser 250 blue), while Herpa's 864TH000001 to 031 are Herpa's own sequence. The two clash from 001 to 031. Not changed; for Rodrigo to decide.
+
+## 15 Dec 2026: Data, Mini GT new releases (Claude)
+
+- 3 rows from Mini GT's own site (rank 1), product ids 2491 to 2493: MGT01465 Hyundai PORTER Box Truck DHL, MGT01466 Hyundai IONIQ 5 TAXI, MGT01467 Hyundai STARIA Ambulance. All Pre-Order, no date printed. Photos from the maker.
+- The site's other new pages (ids 2490, 2494 to 2499) are MGT01389 and MGT01453 to MGT01458, already in the catalogue. Ids 2480 to 2489 and 2500 to 2524 do not exist yet.
+- MGT01389: the maker now lists it without a suffix (SILVIA #555 Fausto Racing 2025 TDGP w/ Trophy). The catalogue has the same car as MGT01389-BL from a shop. Not added, to avoid a duplicate; for Rodrigo.
+- Not found on the maker's site: MGT01448 to MGT01452 and MGT01459 to MGT01464. Mini GT's shop (shopminigt.tsm-models.com) now answers with a bot check page, so it was not read.
+- Gap check of the 13 Dec maker list against the catalogue: nothing missing (the 34 apparent gaps are lower-case or mistyped codes on the maker's list, apparel, or QZ items stored without the list's 001 - prefix).
