@@ -40,3 +40,4 @@
 40-fix-ld99-plan-a-text.html
 41-feature-shop-value.html
 42-feature-shops-by-country.html
+43-fix-garage-all-makers.html

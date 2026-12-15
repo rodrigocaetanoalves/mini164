@@ -46,6 +46,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 15 Dec 2026: Claude. Fix: My garage opens on every maker. FIX GARAGE ALL MAKERS inserted at the end after FEATURE SHOPS BY COUNTRY. Bundle unchanged.
 - 15 Dec 2026: Claude. Data: 25 Trends Hobby rows added (6 Herpa, 19 retailers and Syntax Diecast), 23 with photos. Old rows unchanged. Bundle p/app-a780d5020db0.js to p/app-3afef4e80af5.js. Scratch rebuild: only index.html, p/d/354.json, p/i.manifest.json and catalogue_publish.txt differed; diff_live.py exit 0 after copying; node --check passed. Publish workflow runs on this push.
 - 15 Dec 2026: Claude. Value range and How values work follow the shop value; meter reads the number of shops. FIX DETAIL NOTES and FEATURE VALUE RANGE blocks replaced whole, values/index.html replaced whole. Lead Developer cleared it after FEATURE SHOP VALUE. Bundle unchanged.
 - 15 Dec 2026, 03:45 UK: merged main 0567c8e95 into cursor/notes-sweep-2818. FIX DETAIL NOTES kept exactly as on main (two bars for a typical of several shops' asking prices). FIX NOTES SWEEP stays 39-fix-notes-sweep.html after FEATURE MEMBER PRICES. Bundle p/app-a780d5020db0.js. Scratch rebuild: diff_live.py exit 0, 383 files byte for byte, node --check passed.
