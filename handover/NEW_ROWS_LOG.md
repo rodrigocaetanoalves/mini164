@@ -9613,3 +9613,11 @@ HW27-JTK02 (Oracle Red Bull Racing RB22 - Max Verstappen) was already in the cat
 | HW27-JTK02 | no note, no colour | Mattel's listing in the note, colour Night Sky |
 
 Search for the other Formula One Collection (2027) singles: Mattel's own shops (creations.mattel.com, shop.mattel.com) and all 15 tracked shops' product lists (robots.txt read, 2 seconds between requests) were checked for RB22, MCL40, SF-26, W17, AMR26, FW48, VF-26, A526, VCARB 03, MAC-26, R26 and JTK codes. None lists any other 2026-grid single, in stock or on pre-order. mattel.com only redirects to Mattel's corporate site and the shop. Nothing else added. The 14 lines in handover/needs_code.csv stay.
+
+## 2026-12-16 02:35 (UK): HW27-JTK02 status in the publish file
+
+The site showed HW27-JTK02 as upcoming, but its catalogue_publish.txt line (sent to Supabase) said released. Rodrigo's rule is released only when a tracked shop lists it in stock, and none does, so the publish line now says 0. Name (Hot Wheels Oracle Red Bull Racing RB22 - Max Verstappen), brand Formula 1, marque Red Bull and family Formula One Collection are unchanged and match Mattel's listing. Backup: handover/ROW_BACKUP_20261216_HW27-JTK02_publish.json.
+
+| Field | Before | After |
+|---|---|---|
+| released (publish line) | 1 | 0 |

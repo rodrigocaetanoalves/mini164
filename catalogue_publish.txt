@@ -15980,7 +15980,7 @@ HW26-JKD93|Formula 1|Hot Wheels|Ferrari|1:64|Formula One Collection Mix 4|1|0|0|
 HW27-JNY28|Mainline|Hot Wheels|Other|1:64|HW Heavyweights|1|0|0|6|1||0
 HW27-JNY39|Mainline|Hot Wheels|Nissan|1:64|Then And Now|1|0|0|6|1||0
 HW27-JNX32|Mainline|Hot Wheels|Honda|1:64|Throwback Cruisers|1|0|0|6|1||0
-HW27-JTK02|Formula 1|Hot Wheels|Red Bull|1:64|Formula One Collection|1|0|0||||0
+HW27-JTK02|Formula 1|Hot Wheels|Red Bull|1:64|Formula One Collection|0|0|0||||0
 HW27-JNY04|Mainline|Hot Wheels|Other|1:64|X-Raycers|1|0|0|6|1||0
 HW27-JNX85|Mainline|Hot Wheels|Other|1:64|X-Raycers|1|0|0|6|1||0
 HW27-JPD61|Mainline|Hot Wheels|Porsche|1:64|HW Fan Driven|1|0|0|6|1||0
