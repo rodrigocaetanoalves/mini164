@@ -8881,3 +8881,37 @@ Source: minichamps.de product pages found through the maker's sitemap (rank 1, r
 | 530258704 | McLaren | MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - WC - ABU DHABI GP 2025 W.STAN. FIGURINE.+ 2 PITBOARDS | 1:64 |
 | 410242444 | Mercedes-Benz | MERCEDES-AMG PETRONAS FORMULA ONE TEAM F1 W15 E PERFORMANCE - LEWIS HAMILTON - LAST RACE MERCEDES GP - ABU DHABI GP 2024 W/FIGURINE | 1:43 |
 | 530934305 | McLaren | MCLAREN FORD MP4/8 - SEBASTIAN VETTEL - TRIBUTE IMOLA 19.05.24 W FIGURINE AND FLAG | 1:43 |
+
+## 15 Dec 2026: Solido, 27 rows
+
+Source: Solido's own collection at solido.com (rank 1, research-official), read through its public WordPress product list. Of 128 Solido numbers in the unmatched shop listings that we did not hold, 18 are on the maker's site and are added; the other 110 are not on the maker's site, and only one (S4314402) is at two shops, so none of those were added. 9 more are maker-only (on solido.com, not in the listings, not in the catalogue). S2400508 (tarpaulin trailer) was left out as not a car. No release dates are given by the maker.
+
+| Code | Marque | Title | Scale | Lead |
+|---|---|---|---|---|
+| S1803920 | BMW | BMW M3 Coupe PANDEM – BLUE ESTORIL – 1990 | 1:18 | maker only |
+| S1803921 | BMW | BMW M3 Coupe PANDEM – SUN YELLOW – 1990 | 1:18 | maker only |
+| S1815402 | Abarth | Fiat 595 ABARTH LIBERTY WALK BODY KIT – RALLY TRIBUTO – 2025 | 1:18 | maker only |
+| S1815002 | Other | Alpine Racing A424 LMDh – LE MANS – 2025 – MILESI / HABSBURG / CHATIN # 35 | 1:18 | maker only |
+| S1808605 | BMW | BMW 1602 – GULF YELLOW – 1973 | 1:18 | shop lead |
+| S1810907 | Other | COOL COMBI – BZH – 2024 | 1:18 | maker only |
+| S4316003 | BMW | BMW M4 Competition – ALPINE WHITE – 2023 | 1:43 | maker only |
+| S4314804 | Porsche | Porsche 911 (992) GT3 RS with WEISSACH PACK – Lizard Green – 2023 | 1:43 | shop lead |
+| S4313305 | Audi | Audi S8 (D3) – DAYTONA GREY – 2010 | 1:43 | shop lead |
+| S4318104 | Renault | Renault Clio V6 Ph.2 – ACID YELLOW – 2004 | 1:43 | shop lead |
+| S4318103 | Renault | Renault Clio V6 Ph.2 – Gris Titane 647 – 2004 | 1:43 | shop lead |
+| S4310310 | Dodge | Dodge Challenger SRT Hellcat Redeye Widebody Custom – metallic blue – 2020 | 1:43 | shop lead |
+| S4314007 | Toyota | Toyota Supra Mk.4 – Super Bright Yellow – 2001 | 1:43 | shop lead |
+| S4314806 | Porsche | Porsche 911 GT3 RS Christmas Edition #25 – 2026 | 1:43 | shop lead |
+| S4317301 | Mercedes-Benz | Mercedes-Benz AMG GT Black Series – AMG MAGMA BEAM ORANGE – 2022 | 1:43 | shop lead |
+| S4316102 | Porsche | Porsche 911 (992) Sport Classic – Enzian Blue – 2023 | 1:43 | maker only |
+| S4319502 | BMW | BMW 850 CSI – BRILLIANT ROT – 1990 | 1:43 | shop lead |
+| S4319501 | BMW | BMW 850 CSI – DAKAR YELLOW – 1990 | 1:43 | shop lead |
+| S1802709 | Other | Meyers Manx Buggy – 1968 | 1:18 | shop lead |
+| S1804823 | Citroën | Citroën Type HY GUIDO PIZZA – 1969 | 1:18 | maker only |
+| S1812111 | Porsche | Porsche 911 GT3 RS CHRISTMAS EDITION #25 – 2026 | 1:18 | shop lead |
+| S1801633 | Alpine | Alpine A110 RGT+ – RALLYE DE LA VIENNE – 2025 – #9 N.HERNANDEZ / M.MAURIN | 1:18 | shop lead |
+| S1814502 | BMW | BMW M4 PERFORMANCE PARTS – WHITE & M DECO – 2025 | 1:18 | shop lead |
+| S1810610 | Mazda | Mazda RX7 FD3RS FAST AND FURIOUS 1 – DOM – 1999 | 1:18 | shop lead |
+| S1804315 | Nissan | Nissan Skyline GT-R (BNR34) 2FAST2FURIOUS – BRIAN – 1999 | 1:18 | shop lead |
+| S1807609 | Toyota | Toyota Supra Mk4 (A80) FAST AND FURIOUS 1 – BRIAN OPEN ROOF – 2001 | 1:18 | maker only |
+| S1812205 | Nissan | Nissan Silvia (S15) Spec-S TOKYO DRIFT – MONA LISA – 2006 | 1:18 | shop lead |
