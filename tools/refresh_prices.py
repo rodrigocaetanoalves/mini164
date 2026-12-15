@@ -72,6 +72,9 @@ SHOP_COUNTRY = {
     # >>> LD-111 product page shops (15 Dec 2026, Rodrigo approved 17:40 UK)
     "KidBox": "JP", "Minicar FS": "JP", "Romu Romu": "JP", "Modellautos Dresden": "DE",
     # <<< LD-111
+    # >>> LD-113 (15 Dec 2026, Rodrigo approved 19:55 UK): KidBX, Berlin. Not the Japanese KidBox.
+    "KidBX": "DE",
+    # <<< LD-113
 }
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",

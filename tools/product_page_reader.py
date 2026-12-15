@@ -316,6 +316,69 @@ def shopware5_page(t):
     return out
 
 
+# ---------------------------------------------------------------- platform: PrestaShop (KidBX, Berlin)
+def euro(s):
+    """A price written as €1,249.00 or €27.48."""
+    m = re.search(r"(\d[\d.,]*)", (s or "").replace("\u00a0", " "))
+    if not m:
+        return None
+    n = m.group(1).replace(",", "")
+    try:
+        return float(n)
+    except ValueError:
+        return None
+
+
+def prestashop_list(t, base):
+    """KidBX category pages: one <article> per product, brand, title, price, a Sold Out flag and a Preorder label.
+    A preorder's listed price is only the 30% deposit, so preorders are marked and never priced.
+    -> list of dicts and the page count."""
+    out = []
+    for a in re.findall(r"<article\b.*?</article>", t, re.S):
+        m = re.search(r'<a href="([^"]+)" class="thumbnail', a)
+        tm = re.search(r'class="h3 product-title"><a[^>]*>(.*?)</a>', a, re.S)
+        if not m or not tm:
+            continue
+        b = re.search(r'class="product-brand">(.*?)<', a, re.S)
+        pm = re.search(r'<span class="price">([^<]*)<', a)
+        flags = re.findall(r'class="product-flag ([^"]+)"', a)
+        pre = "presta_pre_order_label" in a or "30% deposit" in a
+        out.append({"url": urllib.parse.urljoin(base, _html.unescape(m.group(1))), "title": clean(tm.group(1)),
+                    "brand": clean(b.group(1)) if b else "", "price": euro(_html.unescape(pm.group(1))) if pm else None,
+                    "avail": "out_of_stock" not in flags, "pre": pre})
+    pg = [int(x) for x in re.findall(r"[?&]page=(\d+)", t)]
+    return out, (max(pg) if pg else 1)
+
+
+def prestashop_page(t):
+    """The shop's reference (maker number) and stock on a KidBX product page."""
+    m = re.search(r'"sku":\s*"([^"]*)"', t)
+    code = _html.unescape(m.group(1)).strip() if m else ""
+    if not code:
+        m = re.search(r'product-reference">\s*<label[^>]*>\s*Reference\s*:?\s*</label>\s*<span[^>]*>\s*([^<]*?)\s*<', t)
+        code = _html.unescape(m.group(1)).strip() if m else ""
+    av = re.search(r'"availability":\s*"([^"]+)"', t)
+    avail = ("InStock" in av.group(1)) if av else True
+    pre = "presta_pre_order_label" in t or "Preorder Price" in t
+    return {"code": code, "avail": avail, "pre": pre}
+
+
+def load_refs(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception:
+        return {}
+
+
+def save_refs(path, refs):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(refs, f, ensure_ascii=False, indent=0, sort_keys=True)
+    os.replace(tmp, path)
+
+
 # ---------------------------------------------------------------- the shops read by the daily refresh (LD-111)
 # Rodrigo approved adding KidBox, Minicar FS, Modellautos Dresden and Romu Romu on 15 December 2026 at 17:40 UK.
 # Grand Prix 21 was in the trial but is not approved, so it is not read.
@@ -333,8 +396,18 @@ SHOPS = {
     "Modellautos Dresden": dict(host="modellautos-dresden.de", country="DE", currency="EUR", platform="shopware5",
         cap=260, lists=[("/modellautos/norev/", 3), ("/modellautos/kyosho/", 2), ("/modellautos/maxichamps/", 2),
                ("/modellautos/greenlight/", 1), ("/modellautos/hot-wheels/", 1), ("/modellautos/minigt/", 1)], pages=3),
+    # >>> LD-113 (15 Dec 2026, Rodrigo approved 19:55 UK): KidBX, Berlin, euro. Not the Japanese KidBox.
+    # Model Cars and Model Trucks only. Sold out and preorder items are skipped: a preorder's listed price is the 30% deposit.
+    # The reference code is only on each product page, so those are read once and kept in refs (tools/kidbx_refs.json).
+    "KidBX": dict(host="kidbx.com", country="DE", currency="EUR", platform="prestashop",
+        lists=["/19-Model-Cars", "/20-Model-Trucks"], pages=60, cap=3000, refs="kidbx_refs.json"),
+    # <<< LD-113
 }
-LIVE = ("KidBox", "Minicar FS", "Romu Romu", "Modellautos Dresden")
+LIVE = ("KidBox", "Minicar FS", "Romu Romu", "Modellautos Dresden", "KidBX")
+
+
+def cfg_prestashop_path(path):
+    return bool(re.match(r"^/\d+-[A-Za-z-]+$", path))
 
 
 def paged(path, n):
@@ -343,6 +416,8 @@ def paged(path, n):
         return path
     if path.endswith("/list.html"):
         return path[:-len("list.html")] + "list%d.html" % n
+    if cfg_prestashop_path(path):
+        return path + "?page=%d" % n
     if path.startswith("/shopbrand/"):
         return path.rstrip("/") + "/page%d/" % n
     return path + ("&" if "?" in path else "?") + "p=%d" % n
@@ -369,6 +444,8 @@ def crawl_shop(name, outdir, log=print, cached_only=False, fresh=False):
     info = {"shop": name, "host": host, "country": cfg["country"], "currency": cfg["currency"], "lists": 0, "detail_pages": 0,
             "refused": [], "errors": [], "complete": True}
     products, seen = [], set()
+    refs_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), cfg["refs"]) if cfg.get("refs") else None
+    refs = load_refs(refs_path) if refs_path else {}
     base = "https://%s/" % host
     try:
         f.read_robots()
@@ -386,7 +463,9 @@ def crawl_shop(name, outdir, log=print, cached_only=False, fresh=False):
                 break
             info["lists"] += 1
             pl = cfg["platform"]
-            if pl == "shopserve":
+            if pl == "prestashop":
+                rows, total = prestashop_list(t, base)
+            elif pl == "shopserve":
                 rows, total = shopserve_list(t, base)
             elif pl == "shopserve2":
                 rows, total = shopserve_list2(t, base)
@@ -402,7 +481,27 @@ def crawl_shop(name, outdir, log=print, cached_only=False, fresh=False):
                 if r["url"] in seen:
                     continue
                 seen.add(r["url"])
-                if pl == "shopware5":
+                if pl == "prestashop":
+                    # Sold out and preorder items are skipped: not priced, and their product page is not read.
+                    if r["pre"] or not r["avail"]:
+                        products.append(product(r["url"], r["title"], "", r["price"], False, vendor=r.get("brand", ""), pre=r["pre"]))
+                        continue
+                    code = refs.get(r["url"], "")
+                    if code:
+                        info["refs_cached"] = info.get("refs_cached", 0) + 1
+                        products.append(product(r["url"], r["title"], code, r["price"], bool(r["price"]), vendor=r.get("brand", "")))
+                        continue
+                    d = f.get(r["url"])
+                    if d is None:
+                        info["detail_failed"] = info.get("detail_failed", 0) + 1
+                        continue
+                    info["detail_pages"] += 1
+                    x = prestashop_page(d)
+                    if x["code"]:
+                        refs[r["url"]] = x["code"]
+                    products.append(product(r["url"], r["title"], x["code"], r["price"], x["avail"] and not x["pre"] and bool(r["price"]),
+                                            vendor=r.get("brand", ""), pre=x["pre"]))
+                elif pl == "shopware5":
                     d = f.get(r["url"])
                     if d is None:
                         continue
@@ -419,6 +518,15 @@ def crawl_shop(name, outdir, log=print, cached_only=False, fresh=False):
                 info["capped"] = info.get("capped", 0) + 1   # the page cap stopped the list before its end: fewer products, still a good read
     if f.refused or f.errors:
         info["complete"] = False
+    if refs_path:
+        # keep only references of products still listed, and save what was learnt for the next daily run
+        listed = {p["url"] for p in products}
+        refs = {u: c for u, c in refs.items() if u in listed} if info["complete"] and listed else refs
+        try:
+            save_refs(refs_path, refs)
+        except Exception as e:
+            info["errors"].append("refs not saved (%s)" % type(e).__name__)
+        info["refs_saved"] = len(refs)
     info["refused"] = f.refused[:10]
     info["errors"] += f.errors[:10]
     info["requests"] = f.live + (0)

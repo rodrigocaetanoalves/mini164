@@ -23,7 +23,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 300   # LD-113: KidBX reads each in-stock product page once (about 2 hours the first time)
     steps:
       - uses: actions/checkout@v4
 
@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "myMINI164 price refresh"
           git config user.email "support@mymini164.com"
-          git add p/prices.json p/shop_titles.json
+          git add p/prices.json p/shop_titles.json tools/kidbx_refs.json   # LD-113: KidBX reference codes learnt today
           if git diff --cached --quiet; then
             echo "changed=no" >> "$GITHUB_OUTPUT"
             exit 0

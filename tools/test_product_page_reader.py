@@ -49,5 +49,57 @@ class Reader(unittest.TestCase):
         self.assertEqual(len(f.refused), 1)
 
 
+def _kb_article(pid, title, brand, price, sold=False, pre=False):
+    flags = '<li class="product-flag new">New</li>' + ('<li class="product-flag out_of_stock">Sold Out</li>' if sold else '')
+    detail = '<div class="product-detail"><p>Reserve this model today with only a 30% deposit.</p></div>' if pre else '<div class="product-detail"></div>'
+    label = '<div class="presta_pre_order_label"> <span class="presta_pre_order_label_span">Preorder</span></div>' if pre else ''
+    url = 'https://kidbx.com/Model-Cars/%d-x.html' % pid
+    return ('<article class="product_item"><div class="product-miniature" data-id-product="%d"><a href="%s" class="thumbnail product-thumbnail"></a>'
+            '<ul class="product-flags js-product-flags">%s</ul><span class="product-brand">%s</span>'
+            '<span class="h3 product-title"><a href="%s" content="%s">%s</a></span>%s'
+            '<div class="product-price-and-shipping"> <span class="price">%s</span>%s</div></article>'
+            % (pid, url, flags, brand, url, url, title, detail, price, label))
+
+
+KIDBX = (_kb_article(1, 'Norev Mercedes S Class AMG 2021 1:18 Model Car White', 'Norev', '&euro;108.40')
+         + _kb_article(2, 'Mr Collection LAMBORGHINI COUNTACH 2021 1:18 Model Car RED', 'Mr Collection', '&euro;503.36', sold=True)
+         + _kb_article(3, 'GT Spirit Porsche RWB 2025 1:18 Model Car Red', 'GT Spirit', '&euro;27.48', pre=True)
+         + '<a href="https://kidbx.com/19-Model-Cars?page=2">2</a><a href="https://kidbx.com/19-Model-Cars?page=37">37</a>')
+
+
+class KidBX(unittest.TestCase):
+    def test_list(self):
+        rows, pages = R.prestashop_list(KIDBX, 'https://kidbx.com/')
+        self.assertEqual((len(rows), pages), (3, 37))
+        self.assertEqual((rows[0]['price'], rows[0]['brand'], rows[0]['avail'], rows[0]['pre']), (108.40, 'Norev', True, False))
+        self.assertFalse(rows[1]['avail'])                   # sold out is skipped
+        self.assertTrue(rows[2]['pre'])                      # a preorder price is the 30% deposit, so it is skipped
+        self.assertEqual(R.euro('&euro;1,249.00'.replace('&euro;', '\u20ac')), 1249.0)
+
+    def test_product_page_reference(self):
+        page = '<script>{"@type": "Product", "sku": "183807", "offers": {"availability": "https://schema.org/InStock"}}</script>'
+        self.assertEqual(R.prestashop_page(page), {'code': '183807', 'avail': True, 'pre': False})
+        page2 = '<div class="product-reference"> <label class="label">Reference :</label> <span itemprop="sku">GP168CWD</span></div>'
+        self.assertEqual(R.prestashop_page(page2)['code'], 'GP168CWD')
+
+    def test_paging(self):
+        self.assertEqual(R.paged('/19-Model-Cars', 2), '/19-Model-Cars?page=2')
+        self.assertEqual(R.paged('/20-Model-Trucks', 1), '/20-Model-Trucks')
+        self.assertEqual(R.paged('/modellautos/norev/', 2), '/modellautos/norev/?p=2')
+
+    def test_shop_is_live_and_distinct_from_kidbox(self):
+        self.assertIn('KidBX', R.LIVE)
+        self.assertEqual(R.SHOPS['KidBX']['host'], 'kidbx.com')
+        self.assertEqual(R.SHOPS['KidBox']['host'], 'www.kidbox.co.jp')
+        self.assertEqual(R.SHOPS['KidBX']['lists'], ['/19-Model-Cars', '/20-Model-Trucks'])
+
+    def test_refs_roundtrip(self):
+        import tempfile
+        f = os.path.join(tempfile.mkdtemp(), 'refs.json')
+        R.save_refs(f, {'https://kidbx.com/a.html': 'A1'})
+        self.assertEqual(R.load_refs(f), {'https://kidbx.com/a.html': 'A1'})
+        self.assertEqual(R.load_refs(f + '.missing'), {})
+
+
 if __name__ == "__main__":
     unittest.main()
