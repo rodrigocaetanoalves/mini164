@@ -10,7 +10,6 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
-- 15 Dec 2026, 22:30 UK: Claude. Step 3 maker sites one brand at a time: Para64, Kyosho, GT Spirit, KK Scale, Sun Star, Welly, Maisto, Corgi, Matrix, Model Car Group, Kess. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only.
 - 15 Dec 2026, 20:45 UK: Claude. Maker-confirmed single-shop numbers: Spark (sparkmodel.com, rank 1), then IXO, Minichamps, TLV. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only, no existing row changed.
 - 15 Dec 2026: Claude. Trends Hobby rows: 6 from Herpa (licensed distributor, rank 2) under Herpa's 864TH numbers, 19 from specialist retailers and Syntax Diecast (rank 3) under Trends Hobby's own 2410xx numbers. Files: builder/src (shelf, d/354.json, catalogue_publish.txt, i.manifest.json, versions.json), index.html, p/, catalogue_publish.txt, handover. No other brand, no existing row changed.
 - 15 Dec 2026, 01:25 UK: Cursor agent. Notes sweep across the signed-in app. Files: index.html, builder/src/blocks (via sync_from_live.py), handover/WORKBOARD.md. No catalogue rows. Not editing Claude's blocks. Hiding and chips only, in a new FIX NOTES SWEEP block after FEATURE COMMUNITY PHOTOS.
@@ -48,6 +47,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 15 Dec 2026: Claude. Step 3 maker sites finished, claim cleared. Added: KK Scale 35 (35a3dd03f). No rows: Welly (every lead's base number already held or not on wellydiecast.com; all 190 of the maker's New Items already held; colour-letter shop codes are versions of held numbers). Skipped: Para64, GT Spirit, Sun Star, Model Car Group (no official maker site found); Kyosho (dc.kyosho.com answers 403 to everything); Maisto (maisto.com terms forbid gathering material with a spider, bot or any automatic or manual device); Corgi (uk.corgi.co.uk terms say no content may be used or reproduced without written consent, so left for Rodrigo); Matrix (both matrixscalemodels.com addresses fail the secure connection); Kess (www.kessmodel.it resets every connection). Not done for Welly: 8 shop-only numbers not on the maker's site (19868, 24127, 24132, 24133, 24134, 24135, 24137, 49720).
 - 15 Dec 2026: Claude. 35 KK Scale rows from kk-scale.de (31 at 1:18, 4 at 1:12; 16 upcoming as pre-orders), with the maker's photos. Bundle p/app-3fe702f84445.js. Scratch rebuild matched byte for byte, 35 catalogue lines added and none removed, node --check passed.
 - 15 Dec 2026: Claude. handover/TOMICA_REGULAR_HELD_20261215.md, 14 regular Tomica releases held back (no scale from the maker). No catalogue change.
 - 15 Dec 2026: Claude. 3 IXO rows (ixomodels.com), 26 Spark and 56 LookSmart rows (sparkmodel.com catalogue), all rank 1. Bundle app-6c4c1e82dc34.js. New rows only.
