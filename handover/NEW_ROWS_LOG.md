@@ -9556,3 +9556,24 @@ Backup of every affected row before the change: handover/ROW_BACKUP_20261215_mak
 | HW-F1-2024-30 | JBM24 | Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#30) |
 | HW-F1-2024-81 | JBM25 | Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Oscar Piastri (#81) |
 | MGT01389-BL | MGT01389 | Nissan LB-Super Silhouette (S15) SILVIA #555 Fausto Racing 2025 TDGP with Trophy |
+
+## 2026-12-15 23:55 (UK): hidden Hot Wheels rows, maker codes on exact matches
+
+421 Hot Wheels rows were still hidden for having no code (437 at the start, less the 16 F1 rows done earlier). Each was checked against the products Mattel lists on its own shops (creations.mattel.com and shop.mattel.com, products.json, which robots.txt allows). A code was given only where Mattel's title names the same cars, in the same line, first listed in the same year. 10 rows matched, all Car Culture twin packs, and are now shown. Everything else stays hidden. Backup: handover/ROW_BACKUP_20261215_hidden_hw_codes.json.
+
+Three more rows matched Mattel exactly but the code is already on the site as its own row (HW26-JHW77, HW25-JBK79, HW24-HRT94), so those three hidden rows stay hidden as duplicates.
+
+| Before | After | Year | Mattel title |
+|---|---|---|---|
+| HW-CC-TWIN2026-MIX2-FORD | HW26-JHW50 | 2026 | Hot Wheels Premium Car Culture 2-Pack Custom / Personnalisé '64 Galaxie 500 &  '67 Ford Anglia Racer Voiture De Course |
+| HW-CC-TWIN2026-MIX2-BTTF | HW26-JHW48 | 2026 | Hot Wheels Premium Car Culture 2-Pack Back to the Future Time Machine & 1987 Toyota Pickup Truck / Camionnette |
+| HW-CC-TWIN2025-SPECTRE | HW25-JBL04 | 2025 | Hot Wheels Premium Car Culture James Bond Spectre 007 2-Pack Jaguar C-X75 & Aston Martin DB10 |
+| HW-CC-TWIN2025-OFFROAD | HW25-JBK98 | 2025 | Hot Wheels Premium Car Culture 2-Pack Subaru Crosstrek & 2018 Toyota 4Runner |
+| HW-CC-TWIN2025-BMWRACE | HW25-JBK99 | 2025 | Hot Wheels Premium Car Culture 2-Pack BMW 320 Group 5 & 2001 BMW M3 GTR |
+| HW-CC-TWIN2025-MARCELLO | HW25-JBL02 | 2025 | Hot Wheels Premium Car Culture 2-Pack, Lamborghini Countach LP5000 QV & Lancia Stratos Zero |
+| HW-CC-TWIN2025-SILVIA | HW25-JBK96 | 2025 | Hot Wheels Premium Car Culture 2-Pack '96 NISSAN 180SX TYPE X & NISSAN SilEighty |
+| HW-CC-TWIN2024-FORDTRUCKS | HW24-HRR77 | 2024 | Hot Wheels Premium Car Culture 2-Pack Ford Bronco R & '17 Ford F-150 Raptor |
+| HW-CC-TWIN2024-MAZDA | HW24-HRR75 | 2024 | Hot Wheels Premium Car Culture 2-Pack - '04 Mazda Mazdaspeed Miata & Mazda RX7 FC Pandem |
+| HW-CC-TWIN2024-TOYOTA-SPRINTER | HW24-HRR76 | 2024 | Hot Wheels Premium Car Culture 2-Pack - '05 Toyota Land Cruiser Prado & Mercedes Benz Sprinter Tourer |
+
+Correction: the 16 F1 rows renamed earlier tonight were given bare codes (JBM09 and so on). The handover rule is HWyy-CODE, with yy the year Mattel first listed the product (2025 for all 16). They are now HW25-JBM09, HW25-JBM10, HW25-JBM11, HW25-JBM12, HW25-JBM13, HW25-JBM14, HW25-JBM15, HW25-JBM16, HW25-JBM18, HW25-JBM19, HW25-JBM20, HW25-JBM21, HW25-JBM22, HW25-JBM23, HW25-JBM24 and HW25-JBM25. Publish lines are appended and the old lines are kept, as before. Photos, the images index, prices and shop titles follow the new codes. HW25-JBM37 is untouched.

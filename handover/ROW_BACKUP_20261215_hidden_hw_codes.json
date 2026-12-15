@@ -1,0 +1,790 @@
+{
+ "when": "15 Dec 2026",
+ "why": "hidden Hot Wheels rows given Mattel's own codes on an exact name and year match; F1 codes given the HW25- prefix",
+ "rows": {
+  "HW-CC-TWIN2026-MIX2-FORD": {
+   "shelf": {
+    "n": "HW-CC-TWIN2026-MIX2-FORD",
+    "s": 1,
+    "k": 1,
+    "m": "Ford",
+    "v": 19.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      19.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - Custom '64 Galaxie 500 / '67 Ford Anglia Racer - Ford Racers",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2026-MIX2-FORD|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||19.99|1",
+   "manifest": [
+    "f88837955d613472f8a5204ce2d682a744137910d4ef0e091f0a2e0f1ecd923f",
+    8138
+   ]
+  },
+  "HW-CC-TWIN2026-MIX2-BTTF": {
+   "shelf": {
+    "n": "HW-CC-TWIN2026-MIX2-BTTF",
+    "s": 1,
+    "k": 1,
+    "m": "Toyota",
+    "v": 24.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      24.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - Time Machine / 1987 Toyota Pickup Truck - Back to the Future",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2026-MIX2-BTTF|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||24.99|1",
+   "manifest": [
+    "5d9ddd84d4fcf71989afb00fad035ff9ef774a7b69ae5cfe029b0b5ec79bdd65",
+    7820
+   ]
+  },
+  "HW-CC-TWIN2025-SPECTRE": {
+   "shelf": {
+    "n": "HW-CC-TWIN2025-SPECTRE",
+    "s": 1,
+    "k": 1,
+    "m": "Aston Martin",
+    "v": 22.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      22.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - Aston Martin DB10 / Jaguar C-X75 - Spectre",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1,
+    "bond": 1
+   },
+   "publish_line": "HW-CC-TWIN2025-SPECTRE|Car Culture|Hot Wheels|Aston Martin|1:64||1|1|0|||22.99|1",
+   "manifest": [
+    "7c38cbc01d32a9462c62f6604f8bfee815cbbd7d1de6d770cb301fdc989e789b",
+    8734
+   ]
+  },
+  "HW-CC-TWIN2025-OFFROAD": {
+   "shelf": {
+    "n": "HW-CC-TWIN2025-OFFROAD",
+    "s": 1,
+    "k": 1,
+    "m": "Toyota",
+    "v": 19.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      19.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - Subaru Crosstrek / 2018 Toyota 4Runner - Off-Road",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2025-OFFROAD|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|1",
+   "manifest": [
+    "f1f5ce5d75e2a4311f8e3de5aac004e31396c9b16f063336b38bf5141171d8df",
+    8318
+   ]
+  },
+  "HW-CC-TWIN2025-BMWRACE": {
+   "shelf": {
+    "n": "HW-CC-TWIN2025-BMWRACE",
+    "s": 1,
+    "k": 1,
+    "m": "BMW",
+    "v": 22.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      22.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - BMW 320 Group 5 / 2001 BMW M3 GTR - BMW Race Cars",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2025-BMWRACE|Car Culture|Hot Wheels|BMW|1:64||1|1|0|||22.99|1",
+   "manifest": [
+    "c3ac69668f2508f3592d31c17acdabcd37171d04d29675b5f5edb1cc6c2e9cb8",
+    8310
+   ]
+  },
+  "HW-CC-TWIN2025-MARCELLO": {
+   "shelf": {
+    "n": "HW-CC-TWIN2025-MARCELLO",
+    "s": 1,
+    "k": 1,
+    "m": "Lamborghini",
+    "v": 22.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      22.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - Lamborghini Countach LP5000 QV / Lancia Stratos Zero - Marcello Gandini",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2025-MARCELLO|Car Culture|Hot Wheels|Lamborghini|1:64||1|1|0|||22.99|1",
+   "manifest": [
+    "3fa2777e7ffe056571f9332c97127e9054cb91a84ccede1b0c9615bdd15d6ed8",
+    7936
+   ]
+  },
+  "HW-CC-TWIN2025-SILVIA": {
+   "shelf": {
+    "n": "HW-CC-TWIN2025-SILVIA",
+    "s": 1,
+    "k": 1,
+    "m": "Nissan",
+    "v": 19.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      19.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - '96 Nissan 180SX Type X / Nissan SilEighty - Nissan Silvia",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2025-SILVIA|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||19.99|1",
+   "manifest": [
+    "3efbcbd7e272b459949a1ef299a87168d56d9855b48b8c730b41652a0e1770a8",
+    6304
+   ]
+  },
+  "HW-CC-TWIN2024-FORDTRUCKS": {
+   "shelf": {
+    "n": "HW-CC-TWIN2024-FORDTRUCKS",
+    "s": 1,
+    "k": 1,
+    "m": "Ford",
+    "v": 24.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      24.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - Ford Bronco R / '17 Ford F-150 Raptor - Ford Trucks",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2024-FORDTRUCKS|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||24.99|1",
+   "manifest": [
+    "98f62388eed885882507d5ca91f608261e3b33bf5fa15ce0f37628109ded94f7",
+    8052
+   ]
+  },
+  "HW-CC-TWIN2024-MAZDA": {
+   "shelf": {
+    "n": "HW-CC-TWIN2024-MAZDA",
+    "s": 1,
+    "k": 1,
+    "m": "Mazda",
+    "v": 19.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      19.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - '04 Mazda Mazdaspeed Miata / Mazda RX7 FC Pandem - Mazda Street",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2024-MAZDA|Car Culture|Hot Wheels|Mazda|1:64||1|1|0|||19.99|1",
+   "manifest": [
+    "21f8e1d323e07db3f5d56e35a5cf028b558dbd81cf25f2444bf597f00ef78706",
+    6794
+   ]
+  },
+  "HW-CC-TWIN2024-TOYOTA-SPRINTER": {
+   "shelf": {
+    "n": "HW-CC-TWIN2024-TOYOTA-SPRINTER",
+    "s": 1,
+    "k": 1,
+    "m": "Toyota",
+    "v": 19.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      19.99,
+      ""
+     ]
+    ],
+    "br": "Car Culture",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "shopcat",
+    "t": "Car Culture Twin Pack - '05 Toyota Land Cruiser Prado / Mercedes-Benz Sprinter Tourer - Off-Road",
+    "ph": 1,
+    "b": 0,
+    "hid": 1,
+    "nocode": 1
+   },
+   "publish_line": "HW-CC-TWIN2024-TOYOTA-SPRINTER|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|1",
+   "manifest": [
+    "fe49724f43eb352016d1c4320db84e1d7d1098e2423d8315135bd851048db245",
+    7676
+   ]
+  },
+  "JBM09": {
+   "shelf": {
+    "n": "JBM09",
+    "s": 1,
+    "k": 0,
+    "m": "Alpine",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - BWT Alpine F1 Team - A524 (#31)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "BWT Alpine F1 Team",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM09|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "d557e1f0f2b8028f843ce435a25b548f52c1a4a209f41229b6656e112693619e",
+    6060
+   ]
+  },
+  "JBM10": {
+   "shelf": {
+    "n": "JBM10",
+    "s": 1,
+    "k": 0,
+    "m": "Haas",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - MoneyGram Haas F1 Team - VR-24 (#20)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "MoneyGram Haas F1 Team",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM10|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "1566419a939d702d965259696649ddebe13c25d92d268f28c96f9f402b18d61e",
+    5750
+   ]
+  },
+  "JBM11": {
+   "shelf": {
+    "n": "JBM11",
+    "s": 1,
+    "k": 0,
+    "m": "McLaren",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Lando Norris (#4)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM11|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "bacaaf2bc0e23f9116f3d06814e9a50e4c1ca19dc01fe508237062366ca50972",
+    6298
+   ]
+  },
+  "JBM12": {
+   "shelf": {
+    "n": "JBM12",
+    "s": 1,
+    "k": 0,
+    "m": "Red Bull",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Oracle Red Bull Racing - RB20 (#1)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "Oracle Red Bull Racing",
+     "season": 2024
+    },
+    "tn": "Red Bull"
+   },
+   "publish_line": "JBM12|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "3fa33a79388ab9833de580a2bf9438974b4107179abf6639c0fc926f5ddd8fdf",
+    5650
+   ]
+  },
+  "JBM13": {
+   "shelf": {
+    "n": "JBM13",
+    "s": 1,
+    "k": 0,
+    "m": "Sauber",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - KICK Sauber F1 Team Bottas (#77)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM13|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "f952d628b48531cfb63b6f813101a3c5d5c1882bd52dcab37da220213d0d5c19",
+    5636
+   ]
+  },
+  "JBM14": {
+   "shelf": {
+    "n": "JBM14",
+    "s": 1,
+    "k": 0,
+    "m": "RB",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#22)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM14|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "45f1fb3d7783fd749b2b79a03eca9c4678cfa7a13a5b304a599f915320023086",
+    6240
+   ]
+  },
+  "JBM15": {
+   "shelf": {
+    "n": "JBM15",
+    "s": 1,
+    "k": 0,
+    "m": "Williams",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Williams Racing F1 Team - FW46 (#23)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM15|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "9990b4ccd57b8cd6e6bd9acaea3b4ba905ab7512b6155e91d790c21fb278f848",
+    5940
+   ]
+  },
+  "JBM16": {
+   "shelf": {
+    "n": "JBM16",
+    "s": 1,
+    "k": 0,
+    "m": "Mercedes-Benz",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Mercedes-AMG PETRONAS F1 Team (#44)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM16|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "91117870ce0ac4ece2d90ca33da1641cb46870dfc75ee1ca578bed387ab5ab5d",
+    5850
+   ]
+  },
+  "JBM18": {
+   "shelf": {
+    "n": "JBM18",
+    "s": 1,
+    "k": 0,
+    "m": "Mercedes-Benz",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Mercedes-AMG PETRONAS F1 Team (#63)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM18|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "414fc5d26d5d9b3dd540fb8a5262791831e48ce0bf0b014b0d5a603db0948c70",
+    5854
+   ]
+  },
+  "JBM19": {
+   "shelf": {
+    "n": "JBM19",
+    "s": 1,
+    "k": 0,
+    "m": "Red Bull",
+    "v": 11.99,
+    "e": 0,
+    "sh": [
+     [
+      "Modelmatic",
+      11.99,
+      ""
+     ]
+    ],
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Oracle Red Bull Racing - RB20 (#11)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "Oracle Red Bull Racing",
+     "season": 2024
+    },
+    "tn": "Red Bull"
+   },
+   "publish_line": "JBM19|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "21a5bd11453bcd8f97e727384ea0d2d84bdc2264d089356128117f393f1be7c1",
+    5866
+   ]
+  },
+  "JBM20": {
+   "shelf": {
+    "n": "JBM20",
+    "s": 1,
+    "k": 0,
+    "m": "Williams",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Williams Racing F1 Team - FW46 (#43)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM20|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "30699fcd4773238afd296de55ebbed470347035a2893642940cd9d6b5baebd7d",
+    5842
+   ]
+  },
+  "JBM21": {
+   "shelf": {
+    "n": "JBM21",
+    "s": 1,
+    "k": 0,
+    "m": "Alpine",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - BWT Alpine F1 Team - A524 (#10)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "BWT Alpine F1 Team",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM21|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "2abb4d4b0b9f5209ad1cb84790018c6b68b9d3cbe67d2f98331ae8e1e07a9463",
+    5808
+   ]
+  },
+  "JBM22": {
+   "shelf": {
+    "n": "JBM22",
+    "s": 1,
+    "k": 0,
+    "m": "Haas",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - MoneyGram Haas F1 Team - VF24 (#27)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "team": "MoneyGram Haas F1 Team",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM22|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "c86eee2053351c09e2d3b128f25ed41fa219fae898a704f2f031f3ad4e685810",
+    5736
+   ]
+  },
+  "JBM23": {
+   "shelf": {
+    "n": "JBM23",
+    "s": 1,
+    "k": 0,
+    "m": "Sauber",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - KICK Sauber F1 Team (#24)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM23|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "5cf56a5572c0542c56fe2d703a7ce9aa460ef8f75784c288c78e04eabf5d1a1f",
+    5714
+   ]
+  },
+  "JBM24": {
+   "shelf": {
+    "n": "JBM24",
+    "s": 1,
+    "k": 0,
+    "m": "RB",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - Visa Cash App RB F1 Team (#30)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM24|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "679438f659990578c477ec0d9593837fe5e47ac7d9ec09c62e618548d3e21f66",
+    6342
+   ]
+  },
+  "JBM25": {
+   "shelf": {
+    "n": "JBM25",
+    "s": 1,
+    "k": 0,
+    "m": "McLaren",
+    "v": 11.99,
+    "e": 0,
+    "br": "Formula 1",
+    "bs": [
+     "Hot Wheels"
+    ],
+    "p": "research-official",
+    "t": "Hot Wheels Premium 2024 Formula 1 - McLaren F1 Team Oscar Piastri (#81)",
+    "ph": 1,
+    "b": 0,
+    "ms": {
+     "read": 1,
+     "series": "Formula One",
+     "season": 2024
+    }
+   },
+   "publish_line": "JBM25|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1",
+   "manifest": [
+    "2e5571969f193141b93e0dde3b59592d54fd868c739aa127a67e321843166093",
+    6406
+   ]
+  }
+ }
+}

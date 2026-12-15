@@ -89323,3 +89323,29 @@ JBM23|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1
 JBM24|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1
 JBM25|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1
 MGT01389|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0
+HW26-JHW50|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||19.99|1
+HW26-JHW48|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||24.99|1
+HW25-JBL04|Car Culture|Hot Wheels|Aston Martin|1:64||1|1|0|||22.99|1
+HW25-JBK98|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|1
+HW25-JBK99|Car Culture|Hot Wheels|BMW|1:64||1|1|0|||22.99|1
+HW25-JBL02|Car Culture|Hot Wheels|Lamborghini|1:64||1|1|0|||22.99|1
+HW25-JBK96|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||19.99|1
+HW24-HRR77|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||24.99|1
+HW24-HRR75|Car Culture|Hot Wheels|Mazda|1:64||1|1|0|||19.99|1
+HW24-HRR76|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|1
+HW25-JBM09|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1
+HW25-JBM10|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1
+HW25-JBM11|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1
+HW25-JBM12|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1
+HW25-JBM13|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1
+HW25-JBM14|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1
+HW25-JBM15|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|1
+HW25-JBM16|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||11.99|1
+HW25-JBM18|Formula 1|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||11.99|1
+HW25-JBM19|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1
+HW25-JBM20|Formula 1|Hot Wheels|Williams|1:64||1|0|0|||11.99|1
+HW25-JBM21|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1
+HW25-JBM22|Formula 1|Hot Wheels|Haas|1:64||1|0|0|||11.99|1
+HW25-JBM23|Formula 1|Hot Wheels|Sauber|1:64||1|0|0|||11.99|1
+HW25-JBM24|Formula 1|Hot Wheels|RB|1:64||1|0|0|||11.99|1
+HW25-JBM25|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1
