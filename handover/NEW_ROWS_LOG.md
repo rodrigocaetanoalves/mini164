@@ -9207,7 +9207,7 @@ Source rank 1: the maker's own site, kk-scale.de. New rows only, titles as the m
 
 ## 15 Dec 2026, Corgi (Claude)
 
-Source rank 1: the maker's own site, uk.corgi.co.uk, product pages listed in its sitemap (robots.txt blocks query-string URLs, none used). Corgi codes and the maker's model names only, at Rodrigo's choice after the terms check: no photos, no descriptions. Road vehicles only; aircraft, space, ships, tanks and half-tracks, trams and rail, motorcycles, trailers, construction machines and multi-car packs left out. 13 marked upcoming because the maker lists them as pre-orders; no dates given. Held, no scale stated by the maker: CC00605, CC15212, CC96308, GS82298, GS99727, OM46618A, RT22801, VA09013, VA11706.
+Source rank 1: the maker's own site, uk.corgi.co.uk, product pages listed in its sitemap (robots.txt blocks query-string URLs, none used). Corgi codes and the maker's model names only, at Rodrigo's choice after the terms check: no photos, no descriptions. Road vehicles only; aircraft, space, ships, tanks and half-tracks, trams and rail, motorcycles, trailers, construction machines and multi-car packs left out. 13 marked upcoming because the maker lists them as pre-orders; no dates given. Held, no scale stated by the maker (11): CC00605, CC15212, CC96308, GS82298, GS99727 (a Stearman aeroplane, would be left out anyway), OM46618A, RT22801, RT32001, RT33001, VA09013, VA11706.
 
 | Code | Marque | Title | Scale | State |
 |---|---|---|---|---|
