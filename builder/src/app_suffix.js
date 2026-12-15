@@ -349,7 +349,9 @@ queuePhotos(); }
           cc.textContent = `Collaborations (${nCollab})`; }
 }
 
-const SHOPN=new Set(DATA.flatMap(d=>(d.sh||[]).map(s=>s[0]))).size;   
+function shopN(){ const S=new Set(); for(const d of DATA){ for(const r of d.sh||[]) S.add(r[0]); for(const r of d.shx||[]) S.add(r[0]); } return S.size; }
+const SHOP_CK={}; let SHOP_CK_LOADED=false; const SHOP_UNDATED_FALLBACK=new Set(["Gadsby's"]);
+function shopUndated(nm){ return SHOP_CK_LOADED ? (nm in SHOP_CK && !SHOP_CK[nm]) : SHOP_UNDATED_FALLBACK.has(nm); }   
 
 
 
@@ -4776,7 +4778,7 @@ function openCard(i){
 
     ["Market value", !d.v ? `<span class='est'>not recorded</span>` : gbp(d.v)+` <span class='est'>${
       d.vs ? (/secondary/i.test(d.vs) ? "from secondary listings"
-             : /^(the|a) /.test(d.vs) ? d.vs : "live retail at "+d.vs)
+             : /^(the|a) /.test(d.vs) ? d.vs : shopUndated(d.vs) ? "earlier "+d.vs+" price, date not recorded" : "live retail at "+d.vs)
       : (d.sh&&d.sh.length) ? "the cheapest of "+d.sh.length+" tracked shop"+(d.sh.length>1?"s":"")
       : "no source on file: carried forward from an earlier import and not a figure anybody has checked"}</span>`],
   ];
@@ -5048,7 +5050,7 @@ function openCard(i){
       `<a class="shop off" href="${url}" target="_blank" rel="noopener"><span class="nm">${nm}<span class="chk">not in stock at last check${ck?", "+shopDay(ck):""}</span></span><span class="pr">no price</span><span class="go">open ↗</span></a>`).join("");
     const _fn=_fx?`<p class="sub shopfx" style="font-size:11.5px;color:var(--tx3);margin:6px 0 0">* Converted to pounds from the shop's own currency</p>`:"";
     if(d.sh.length) return _hd+'<div class="shops">'+_in+_out+'</div>'+_fn;
-    return _hd+`<p class="sub" style="font-size:12.5px;color:var(--tx2);margin:0">None of the ${SHOPN} tracked shops has this in stock. It is an eBay hunt.</p>`+(_out?'<div class="shops">'+_out+'</div>':"");
+    return _hd+`<p class="sub" style="font-size:12.5px;color:var(--tx2);margin:0">None of the ${shopN()} tracked shops has this in stock. It is an eBay hunt.</p>`+(_out?'<div class="shops">'+_out+'</div>':"");
   })();
   const shopnote = d.x && d.sh.length
     ? `<p class="sub" style="font-size:12px;color:var(--tx2);margin:6px 0 0">These listings are for the standard release. Yours is the ${d.x}, which trades well above them.</p>` : "";
@@ -13141,6 +13143,7 @@ function applyPrices(j){
   let n=0;
   for(const shop of Object.keys(j.shops)){
     const s=j.shops[shop]||{};
+    SHOP_CK[shop]=s.checked||null; SHOP_CK_LOADED=true;
     const usable=s.ok||(s.fx&&s.stale&&s.in);
     if(!usable){
       for(const d of DATA){
