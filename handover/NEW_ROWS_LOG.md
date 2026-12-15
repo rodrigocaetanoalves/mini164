@@ -8768,3 +8768,12 @@ Source: creations.mattel.com products.json (robots allows it), rank 1; driver na
 
 Left out, as in the earlier Hot Wheels batch: the F1 2-packs (JMM91 to JMM99, JMN00), 6-car and 4-car premium packs, surprise packs, Brick Shop sets, RacerVerse, R/C, tracks. The 2024 JBM codes are the same cars as the 16 HW-F1-2024 rows (codeless shop rows). Car Culture, Boulevard, RLC and Matchbox Collectors on Mattel's shops had no gaps.
 
+
+## 2026-12-15 Inno64, 26 rows
+
+Source: www.inno-models.com WooCommerce store list (robots allows it; host approved by Rodrigo today), rank 1. Maker's photos. Mostly event and special editions, sold out on the maker's site, so released; no release dates given.
+
+IN64-LBWK-R32-01, IN64-MM-RX7-APAXPO26, IN64-MM-LB308-APXPO26, IN64-LBWK-RX7-BOXSET, IN64-R33TST-GOLD, IN64-STANS-GR86P-NFS26, IN64-S2000JS-SNK, IN64-LBWK240Z-ESSEN26, IN64-CD6-WH96, IN64-R32-MDX22, IN64-R32P-TASMY26-BS, IN64-R34PB-TASMY26, IN64-LBWK9970CDE26, IN64-RWB997-CDE26, IN64-ZL86-TASMY26, IN64-RX7TS-SECRET7, IN64-RWB993-IDE13-DC, IN64-GR86-MAAYA, IN64-AE86P-IDE13-LuckyDraw, IN64-RWB-BC-IDE26, IN64-LBWKR35-ACGHK26, IN64-LBWK308-DCB, IN64-R34-ACGHK26, IN64-LBMIURA-03-USAT26, IN64-EF9-JDM04, IN64-R34ZT-MDX23FC
+
+Notes: IN64-EF9-JDM04 is printed by the maker as "IN64-EF9 JDM04". IN64-R32-MDX22: the maker's number says R32 but its title says R34. Already held under the same code once dashes are normalised: IN64-LBWK-RX7-09-TDE26, IN64-P10-MGP20HS, IN64-CL7-MGP20NT, IN64-CL7-MGP20JS. Left out: two-car box sets (IN64-LBWK308-MM-BS, IN64-LBWK-SDCC26-BS, IN64-LBWK-HKTS26-BS), "IN64-EF9-Dinner Car" (code looks like a description), 10 listings with no number, a "Not For Sale" listing and dioramas.
+
