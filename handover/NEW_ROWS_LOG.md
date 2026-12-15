@@ -9204,3 +9204,326 @@ Source rank 1: the maker's own site, kk-scale.de. New rows only, titles as the m
 | KKDC181782 | Lincoln | Lincoln Town Car Point Break Movie 1985 rotmetallic | 1:18 | released |
 | KKDC181783 | Lincoln | Lincoln Town Car Miami Vice TV Series 1985 weiß | 1:18 | upcoming |
 | KKDC181784 | Lincoln | Lincoln Town Car Air Movie 1985 silber/dunkelgrau | 1:18 | released |
+
+## 15 Dec 2026, Corgi (Claude)
+
+Source rank 1: the maker's own site, uk.corgi.co.uk, product pages listed in its sitemap (robots.txt blocks query-string URLs, none used). Corgi codes and the maker's model names only, at Rodrigo's choice after the terms check: no photos, no descriptions. Road vehicles only; aircraft, space, ships, tanks and half-tracks, trams and rail, motorcycles, trailers, construction machines and multi-car packs left out. 13 marked upcoming because the maker lists them as pre-orders; no dates given. Held, no scale stated by the maker: CC00605, CC15212, CC96308, GS82298, GS99727, OM46618A, RT22801, VA09013, VA11706.
+
+| Code | Marque | Title | Scale | State |
+|---|---|---|---|---|
+| CC01201 | Volkswagen | Coca-Cola Volkswagen Beetle | 1:43 | released |
+| CC02722 | Ford | Ford Transit Mk1 - "Bodgit and Scarper" | 1:43 | released |
+| CC02725 | Ford | Coca-Cola 1970's Ford Transit Mk1 | 1:43 | released |
+| CC02726 | Other | Sherlock Ohms Electrician | 1:43 | released |
+| CC02727 | Ford | Ford Transit Jimmy Riddles Plumbers | 1:48 | released |
+| CC02728 | Ford | Ford Transit Wood & Leggit Chippy | 1:48 | released |
+| CC02730 | Volkswagen | Volkswagen Campervan - Peace Love and Music | 1:43 | released |
+| CC02731 | Volkswagen | Volkswagen Campervan - Peace Love and Wishes | 1:43 | released |
+| CC02732 | Volkswagen | Coca-Cola Early 1960's Volkswagen Campervan | 1:43 | released |
+| CC02733 | Volkswagen | Coca-Cola Late 1960's Volkswagen Campervan | 1:43 | released |
+| CC02734 | Volkswagen | Volkswagen Campervan Happy Birthday | 1:43 | released |
+| CC02735 | Volkswagen | Volkswagen Campervan Happy Anniversary | 1:43 | released |
+| CC02736 | Volkswagen | Volkswagen Campervan Congratulations | 1:43 | released |
+| CC02737 | Volkswagen | Volkswagen Campervan Just Married | 1:43 | released |
+| CC02738 | Volkswagen | Volkswagen Campervan Peace Love and Freedom | 1:43 | released |
+| CC02739 | Volkswagen | Volkswagen Campervan Peace Love and Rainbows | 1:43 | released |
+| CC02740 | Volkswagen | Coca-Cola Volkswagen Campervan Type 2 (T1) Split Screen - Giant Coke Bottle | 1:43 | released |
+| CC02744 | Volkswagen | Coca-Cola Volkswagen Campervan - Zing | 1:43 | released |
+| CC02745 | Volkswagen | Coca-Cola Volkswagen Campervan - Diamond | 1:43 | released |
+| CC02746 | Volkswagen | Coca-Cola Volkswagen Campervan Type 2 (T2) Bay Window - Surf Van | 1:43 | released |
+| CC02747 | Volkswagen | Diet Coke Volkswagen Type 2 (T1) Split Screen Panel Campervan - Giant Coke Bottle | 1:43 | released |
+| CC03502 | Other | Chitty Chitty Bang Bang | 1:43 | released |
+| CC03803 | Aston Martin | James Bond Aston Martin DBS 'Casino Royale' | 1:36 | released |
+| CC03805 | Aston Martin | Aston Martin DBS - James Bond 'Quantum of Solace' | 1:36 | released |
+| CC03806 | Aston Martin | Aston Martin DBS - James Bond 'Casino Royale' (20th Anniversary) | 1:36 | upcoming |
+| CC04311 | Aston Martin | James Bond Aston Martin DB5 'GoldenEye' | 1:36 | released |
+| CC04314 | Aston Martin | Aston Martin DB5 - James Bond 'No Time To Die' | 1:36 | released |
+| CC04315 | Aston Martin | Aston Martin DB5 - James Bond 'Casino Royale' (20th Anniversary) | 1:36 | upcoming |
+| CC04705 | Lotus | James Bond Lotus Esprit Turbo 'For Your Eyes Only' | 1:36 | released |
+| CC04804 | Aston Martin | James Bond Aston Martin V8 Vantage Volante'The Living Daylights' | 1:36 | released |
+| CC04805 | Aston Martin | Aston Martin V8 - James Bond 'No Time To Die' | 1:36 | released |
+| CC04905 | BMW | James Bond BMW Z3 'GoldenEye' | 1:36 | released |
+| CC05503 | DeLorean | Back to the Future - DeLorean Time Machine | 1:36 | released |
+| CC06806 | Other | Wedding Car | 1:36 | released |
+| CC06807 | Other | Rolls Royce Sedanca de Ville - James Bond 'Goldfinger' | 1:36 | released |
+| CC07003 | Aston Martin | Aston Martin DBS - James Bond 'On Her Majesty's Secret Service' | 1:36 | released |
+| CC07103 | AMC | James Bond AMC Hornet 'The Man With The Golden Gun' | 1:36 | released |
+| CC08001 | Aston Martin | James Bond Aston Martin DB10 - 'Spectre' 1:36 | 1:36 | released |
+| CC08003 | Aston Martin | Aston Martin DB10 - James Bond 'Spectre' | 1:36 | released |
+| CC08101 | Aston Martin | Aston Martin Valhalla - James Bond '007 First Light' | 1:36 | released |
+| CC09003 | Other | Dad's Army J. Jones Thornycroft Van & Mr Jones Figurine | 1:50 | released |
+| CC12841 | Other | Coca-Cola Classic Truck | 1:50 | released |
+| CC12842 | Other | Coca-Cola Christmas Truck | 1:50 | released |
+| CC42419 | Other | The Beatles Magical Mystery Tour Bus | 1:76 | released |
+| CC55701 | Other | Heavy Metal Trucks - Motorhead | 1:50 | released |
+| CC55702 | Other | Heavy Metal Trucks - Iron Maiden | 1:50 | released |
+| CC55703 | Other | Heavy Metal Trucks - Motorhead 'Bomber' | 1:50 | released |
+| CC55704 | Other | Heavy Metal Trucks - Iron Maiden 'Powerslave' | 1:50 | released |
+| CC58001 | Other | Formula E Gen3 - Championship Livery | 1:43 | released |
+| CC80506 | Other | Wallace & Gromit Austin A35 Van - Cheese Please! Delivery Van | 1:43 | released |
+| CC82114 | Mini | Mr Bean Mini Do-It-Yourself Mr. Bean | 1:36 | released |
+| CC82115 | Mini | Mr Bean Mini - 30 years of Mr Bean | 1:36 | released |
+| CC82330 | Other | Best of British Edinburgh Bus | 1:43 | released |
+| CC82331 | Other | Paddington London Bus | 1:64 | released |
+| CC82333 | Other | The Beatles - London Bus - 'Yellow Submarine' | 1:64 | released |
+| CC82339 | Other | The Beatles London Bus - Sgt. Pepper's Lonely Hearts Club Band | 1:64 | released |
+| CC82340 | Other | The Beatles London Bus - Revolver | 1:64 | released |
+| CC82341 | Other | The Beatles London Bus - Let It Be | 1:64 | released |
+| CC82342 | Other | The Beatles London Bus - Please Please Me | 1:64 | released |
+| CC82343 | Other | The Beatles London Bus - Magical Mystery Tour | 1:64 | released |
+| CC82344 | Other | The Beatles London Bus - Beatles For Sale | 1:64 | released |
+| CC82345 | Other | The Beatles London Bus, Rubber Soul | 1:64 | released |
+| CC82346 | Other | The Beatles London Bus, The White Album | 1:64 | released |
+| CC82347 | Other | The Beatles London Bus, Abbey Road | 1:64 | released |
+| CC85803 | Other | Only Fools & Horses Del Boy's Reliant Regal | 1:36 | released |
+| CC85804 | Other | Mr Bean Reliant Regal - 30 years of Mr Bean | 1:36 | released |
+| CC85925 | Other | Paddington Bear London Taxi | 1:36 | released |
+| CC85926 | Other | The Beatles London Taxi - Let it Be | 1:36 | released |
+| CC85927 | Other | The Beatles London Taxi - Twist and Shout | 1:36 | released |
+| CC85928 | Other | The Beatles London Taxi - Hey Jude | 1:36 | released |
+| CC85930 | Other | The Beatles London Taxi - Hello, Goodbye | 1:36 | released |
+| CC85931 | Other | The Beatles London Taxi - Ob-La-Di, Ob-La-Da | 1:36 | released |
+| CC85932 | Other | The Beatles London Taxi - Lady Madonna | 1:36 | released |
+| CC85933 | Other | The Beatles - Christmas Taxi | 1:36 | released |
+| CC85934 | Other | The Beatles London Taxi - I Want To Hold Your | 1:36 | released |
+| CC85935 | Other | The Beatles London Taxi - Can't Buy Me Love | 1:36 | released |
+| CC85936 | Other | The Beatles London Taxi - Yellow Submarine / Eleanor Rigby | 1:36 | released |
+| CC89205 | Other | Coronation of King Charles III - New Routemaster | 1:76 | released |
+| CC89206 | Other | Paddington 3 - New Routemaster | 1:76 | released |
+| CC99189 | Ford | Only Fools & Horses Del Boy's Reliant Regal & Ford Capri Mk3 | 1:36 | released |
+| CC99725 | Ford | Harry Potter Flying Ford Anglia | 1:43 | released |
+| CC99726 | Other | Harry Potter Knight Bus | 1:76 | released |
+| DG044047 | Other | Scammell Rigid Six - Post Office Stores Department | 1:76 | released |
+| DG200017 | Ford | Ford Transit Mk1 - Express Dairy | 1:76 | released |
+| DG201017 | Other | Morris LD Van - Devon General | 1:76 | released |
+| DG223004 | Other | Dennis F12 Pump Escape - City of Coventry Fire Service | 1:76 | released |
+| DG226003 | Other | Coles Crane - Rail Freight | 1:76 | released |
+| GS82109 | Mini | Best of British Classic Mini Red | 1:36 | released |
+| GS82112 | Mini | Best of British Classic Mini Green | 1:36 | released |
+| GS82113 | Mini | Best of British Classic Mini Blue | 1:36 | released |
+| GS82328 | Other | Best of British Routemaster | 1:64 | released |
+| GS82331 | Other | Coca-Cola Christmas London Bus | 1:64 | released |
+| GS82332 | Other | Coca-Cola London Bus | 1:64 | released |
+| GS82336 | Other | Best of British London Bus | 1:64 | released |
+| GS82337 | Other | London Bus Rainbow | 1:64 | released |
+| GS82801 | Range Rover | Best of British Range Rover | 1:36 | released |
+| GS85924 | Other | Best of British Taxi | 1:36 | released |
+| GS85929 | Other | London Taxi Rainbow | 1:36 | released |
+| GS87104 | Other | Best of British Fire Engine | 1:50 | released |
+| GS89202 | Other | Best of British New Routemaster for London | 1:76 | upcoming |
+| OM40821A | Other | Bristol Lodekka- Wilts and Dorset- 38A Salisbury Limited Stop | 1:76 | released |
+| OM40821B | Other | Bristol Lodekka- Wilts & and Dorset - 38A - Bournemouth Limited Stop | 1:76 | released |
+| OM41417B | Other | Daimler ROE- Glasgow Corporation- 48A Priesthill | 1:76 | released |
+| OM41914 | Other | Leyland PD3 'Queen Mary' - Southdown | 1:76 | released |
+| OM43917A | Other | Guy Utility Bus- Burton Corporation- 6 Anglesey Rd via Station & Uxbridge St. | 1:76 | released |
+| OM43917B | Other | Guy Utility Bus - Burton Corporation- 6 - Calais Rd Via Station & Belvedere Road | 1:76 | released |
+| OM46313A | Other | Routemaster - London & Country - 406 - Epsom | 1:76 | released |
+| OM46313B | Other | Routemaster - London & Country- Route 414 - Leatherhead | 1:76 | released |
+| OM46315A | Other | AEC Type RM - London Transport - 359 CLT - Route 88 Acton Green - 'Boulogne, The motorway to Europe' | 1:76 | released |
+| OM46315B | Other | AEC Type RM - London Transport - 359 CLT - Route 88 Mitcham Cricketers - 'Boulogne, The motorway to Europe' | 1:76 | released |
+| OM46316B | Other | AEC Type RM, ALM 50B, Heritage Route 15 Trafalgar Square, 'MAMMA MIA!' | 1:76 | released |
+| OM46317 | Other | AEC RM - Blackpool Transport, Pontins | 1:76 | released |
+| OM46318 | Other | AEC RM 1000th Routemaster | 1:76 | released |
+| OM46411 | Other | Caetano Levante - East Yorkshire | 1:76 | released |
+| OM46619B | Other | New Routemaster- Go Ahead London- 88 Clapham Common | 1:76 | released |
+| OM46623 | Other | New Routemaster - London United - LTZ 1148 - Route 10 - Kings Cross - Coca-Cola | 1:76 | released |
+| OM46625A | Other | New Routemaster, Stagecoach London, LTZ 1406/LT406, Route N8 Tottenham Court Road, Supporting World Environment Day | 1:76 | released |
+| OM46625B | Other | New Routemaster, Stagecoach London, LTZ 1406/LT406, Route N8 Hainault: The Lowe, Supporting World Environment Day | 1:76 | released |
+| OM46627A | Other | Wrightbus New Routemaster - Go-Ahead London - LTZ 1394 - Route 15 Blackwall - Royal Fusilliers | 1:76 | released |
+| OM46627B | Other | Wrightbus New Routemaster - Go-Ahead London - LTZ 1394 - Route 15 Stepney Arbour Square - Royal Fusilliers | 1:76 | released |
+| OM46629 | Other | Wrightbus New Routemaster, London United, LTZ 1148, Route 10 Hammersmith, Coca Cola | 1:76 | released |
+| OM46631A | Other | Wrightbus New Routemaster - Arriva London - LTZ 1120 - Route 59 Euston - Seedlip | 1:76 | released |
+| OM46631B | Other | Wrightbus New Routemaster - Arriva London - LTZ 1120 - Route 59 Streatham Hill - Seedlip | 1:76 | released |
+| OM46632A | Other | Wrightbus New Routemaster Arriva London LTZ 1230 Hackney Central Sehba Basras Our Hillingdon | 1:76 | released |
+| OM46632B | Other | Wrightbus New Routemaster Arriva London LTZ 1230 Route 38 Victoria Sehba Basras Our Hillingdon | 1:76 | released |
+| OM46633A | Other | Wrightbus New Routemaster, 'Only Fools and Horses Stage Show', Route 55 Walthamstow Central | 1:76 | released |
+| OM46634 | Other | New Routemaster Arriva/London Transport, LTZ1002, Route 38, 'London Country Bus' | 1:76 | released |
+| OM46635 | Other | New Routemaster - West Yorkshire | 1:76 | released |
+| OM46638B | Other | Wrightbus New Routemaster 'Release the Kraken'- Special Edition Route B | 1:76 | released |
+| OM46713B | Other | Wright Eclipse II (Single Deck)- Transdev The Shuttle 662 Bradford via Bingley | 1:76 | released |
+| RT26101S | Aston Martin | Corgi Toys 261 - Original James Bond Aston Martin DB5 (Reissue, Silver) | 1:43 | released |
+| RT26701 | Other | Corgi Toys 267 - 1966 Batmobile With Batman & Robin (Reissue) | 1:46 | released |
+| RT41701S | Land Rover | Retro Land Rover - Breakdown Truck | 1:43 | released |
+| RT70007 | Aston Martin | Corgi Toys - James Bond Aston Martin DB5 Classic Collection | 1:43 | released |
+| VA00131 | Ford | Ford Anglia 1200 Super, Platinum Grey and Ermine White | 1:43 | released |
+| VA01207 | Volkswagen | VW Beetle, Coral Oval Rear Window Saloon | 1:43 | released |
+| VA01316 | Mini | Austin Mini Se7en Deluxe, Farina Grey, The 4th Oldest Surviving Mini | 1:43 | released |
+| VA01318 | Mini | Austin Mini 850, RAF Police. | 1:43 | released |
+| VA01319 | Mini | Austin Mini 850, RAF Station Commander | 1:43 | released |
+| VA01427 | Mini | Morris Mini Van, The Red Arrows | 1:43 | released |
+| VA02537 | Mini | Morris Mini Cooper Mk1 998cc, Tweed Grey and Old English White | 1:43 | released |
+| VA02540 | Mini | Austin Mini Cooper S Durham Constabulary | 1:43 | released |
+| VA02541 | Mini | Austin Mini Cooper S Mk1 1275cc Almond Green | 1:43 | released |
+| VA02624 | Other | Hillman Imp Mk2 Super, Grasshopper Metallic | 1:43 | released |
+| VA03306 | Ford | Ford 300E Thames Van - Gates Ford Dealers | 1:43 | released |
+| VA03407 | Ford | Ford Consul Capri 335 (109E) - Lime Green & Ermine White | 1:43 | released |
+| VA04120 | Ford | Ford Cortina Mk2 Lotus, Anchor Blue | 1:43 | released |
+| VA04121 | Ford | Ford Cortina Mk2 Lotus - Fern Green | 1:43 | released |
+| VA05408 | Other | Morris Oxford Series VI, Deep Pink | 1:43 | released |
+| VA05808 | Other | Morris Minor 1000, Highway Yellow - 60th Anniversary Collection | 1:43 | released |
+| VA05809 | Other | Morris Minor 1000 The Lothians and Peebles Constabulary | 1:43 | released |
+| VA05811 | Other | Morris Minor 1000 - Snowberry White | 1:43 | released |
+| VA06310 | Other | Morris Marina 1.8 TC 'Jubilee', Citron | 1:43 | released |
+| VA06519 | Rover | Rover P6 3500 VIP, Brasilia - 60th Anniversary Collection | 1:43 | released |
+| VA06521 | Rover | Rover P6 3500 V8 Richlieu Red | 1:43 | released |
+| VA06713 | Other | Triumph Spitfire, Mk3 Saffron | 1:43 | released |
+| VA07006 | Alpine | Sunbeam Alpine, Seacrest Green, Pre-Production Prototype, XRW302 | 1:43 | released |
+| VA07105 | Other | Morris Minor 1000 Convertible, Maroon 'B' | 1:43 | released |
+| VA08506 | Other | Wolseley Six, Rheingold Metallic | 1:43 | released |
+| VA08622 | Jaguar | Jaguar XJ6 Series 1, Warwick Grey | 1:43 | released |
+| VA09014 | Rover | Rover SD1 3500 V8 Vitesse White | 1:43 | released |
+| VA09015 | Rover | Rover 3500 SE SD1, Oporto Red | 1:43 | released |
+| VA09206 | Rover | Rover 75 V6 Contemporary SE, Ski Blue | 1:43 | released |
+| VA09307 | MG | MG ZT+, Monogram Caledonian | 1:43 | released |
+| VA09525 | Ford | Ford Escort Mk1 1300E - Sahara Beige | 1:43 | released |
+| VA09530 | Ford | Ford Escort Mk1 RS2000 - Stardust Silver | 1:43 | released |
+| VA09532 | Ford | Ford Escort MkI Twin Cam, Ermine White (Ford Press Car) | 1:43 | released |
+| VA09534 | Ford | Ford Escort Mk1 1300 GT, Marine Blue | 1:43 | released |
+| VA10014 | Ford | Ford Sierra Sapphire RS Cosworth 4x4, Sussex Police | 1:43 | released |
+| VA10015 | Ford | Ford Sierra Sapphire RS Cosworth 4x4 - Mallard Green | 1:43 | released |
+| VA10016 | Ford | Ford Sierra Sapphire RS Cosworth - Radiant Red | 1:43 | upcoming |
+| VA10112 | Other | Triumph Stag Mk2 - Sapphire Blue | 1:43 | released |
+| VA10113 | Other | Triumph Stag Mk1, Signal Red | 1:43 | released |
+| VA10117 | Other | Triumph Stag Mk1 Pre-Production Car (LD17) Wedgewood Blue | 1:43 | released |
+| VA10208 | Other | Leyland Princess 2200 HL, Sandglow | 1:43 | released |
+| VA10320 | Ford | Ford Cortina Mk3 2.0 GXL - Daytona Yellow | 1:43 | released |
+| VA10322 | Ford | Ford Cortina Mk3 2.0 GXL - Tawny | 1:43 | released |
+| VA10409 | Other | Hillman Avenger 1.6DL, Sunseeker Special Edition, Orange Blossom | 1:43 | released |
+| VA10410 | Other | Hillman Avenger Tiger II, Sundance Yellow (County Classics Motor Museum) | 1:43 | released |
+| VA10410A | Other | Hillman Avenger Tiger II - Sundance Yellow (County Classics Motor Museum) | 1:43 | upcoming |
+| VA10510 | Other | Triumph TR7 2.0 FHC, Persian Aqua | 1:43 | released |
+| VA10710 | MG | MGB, 1966 Marathon de la Route, Outright Winner, Hedges & Vernaeve | 1:43 | released |
+| VA10712 | MG | MGB Roadster MkIII Acconite Purple | 1:43 | released |
+| VA10713 | MG | MGB Mk1 Roadster, Mineral Blue | 1:43 | released |
+| VA10818 | Ford | Ford Capri Mk3 3.0S Tibetan Gold | 1:43 | released |
+| VA10822 | Ford | Ford Capri Mk3 2.8 Injection Special - Paris Blue | 1:43 | released |
+| VA10824 | Ford | Ford Capri Mk3 2.0S, Imperial Red | 1:43 | released |
+| VA11011 | Ford | Ford Escort Mk3 XR3 Prairie Yellow | 1:43 | released |
+| VA11012 | Ford | Ford Escort Mk3 XR3i - Durham Constabulary | 1:43 | released |
+| VA11017 | Ford | Ford Escort Mk3 XR3i - Strato Silver | 1:43 | released |
+| VA11118 | Land Rover | Land-Rover Series 1 80" - Poppy Red | 1:43 | released |
+| VA11119 | Land Rover | Land Rover Series I 80" - Light Green (Weathered) | 1:43 | released |
+| VA11209 | Other | A40 Farina Mk1 'Alf', 1960 Monte Carlo Rally, Winner: Coupe des Dames, Pat Moss & Ann Wisdom | 1:43 | released |
+| VA11406 | Other | Vauxhall Nova 1.3 SR, Monaco Blue | 1:43 | released |
+| VA11510 | Other | Triumph TR5 - Signal Red | 1:43 | released |
+| VA11916 | Ford | Ford Cortina Mk4 - Hawaiian Blue 2.0 Ghia | 1:43 | released |
+| VA11917 | Ford | Ford Cortina Mk4 1.6 GL - Arizona Gold | 1:43 | released |
+| VA11918 | Ford | Ford Cortina Mk4 2.3 Ghia - Regency Green | 1:43 | released |
+| VA11919 | Ford | Ford Cortina Mk4 2.0S, Venetian Red | 1:43 | released |
+| VA12010 | Volkswagen | Volkswagen Golf MkI GTI, Inari Silver | 1:43 | released |
+| VA12107 | Subaru | SUBARU IMPREZA WRX STi Ver. II Pure Sports Sedan - Sports Blue | 1:43 | released |
+| VA12207 | Ford | Ford Sierra XR4i - Caspian Blue | 1:43 | upcoming |
+| VA12417 | Ford | Ford Granada Mk2 2.8i S - Dove Grey (RUC Centenary) | 1:43 | released |
+| VA12418 | Ford | Ford Granada Mk2 (Series 2) 2.8 Injection, Caspian Blue | 1:43 | released |
+| VA12509 | Ford | Ford Fiesta Mk1 'Festival', Prairie Yellow | 1:43 | released |
+| VA12513 | Ford | Ford Fiesta Mk I, 1.1 Ghia, Signal Yellow | 1:43 | released |
+| VA12514 | Ford | Ford Fiesta Mk1 1300 Supersport, Diamond White | 1:43 | released |
+| VA12612 | Ford | Ford Escort Mk2 RS Mexico Signal Yellow (Tarmac Arches) | 1:43 | released |
+| VA12617 | Ford | Ford Escort Mk2 1600 Sport - Signal Orange | 1:43 | released |
+| VA12618 | Ford | Ford Escort Mk2 1.3 Ghia, Jade Green | 1:43 | released |
+| VA12622 | Ford | Ford Escort Mk2 1600 Sport - Roman Bronze | 1:43 | released |
+| VA12623 | Ford | Ford Escort Mk2 1300 Sport, Jupiter Red | 1:43 | released |
+| VA12624 | Ford | Ford Escort Mk2 RS1800 - Diamond White | 1:43 | released |
+| VA12710 | Peugeot | Peugeot 205 GTI Griffe - Laser Green | 1:43 | released |
+| VA12906 | Audi | Audi quattro, Sable Brown Metallic | 1:43 | released |
+| VA13004 | MG | MGB, Pageant Blue | 1:43 | released |
+| VA13208 | Other | Vauxhall Astra GTE 16V - Carmine Red | 1:43 | released |
+| VA13209 | Other | Vauxhall Astra Mk2 GTE 16V, Rembrandt Silver | 1:43 | released |
+| VA13310 | Ford | Ford Capri Mk1 1600GT XLR, Fern Green Metallic | 1:43 | released |
+| VA13319 | Ford | Ford Capri MkI 3.0 GXL - Daytona Yellow (Richard Hammond's The Smallest Cog) | 1:43 | released |
+| VA13320 | Ford | Ford Capri Mk1 1600 GT XLR, Glacier Blue | 1:43 | released |
+| VA13321 | Ford | Ford Capri MkI 3.0 GXL - Fern Green (County Classics Motor Museum) | 1:43 | released |
+| VA13406 | BMW | BMW E30 325i M-Tech 2, Brilliant Red | 1:43 | released |
+| VA13506 | Mini | Austin Morris Mini Clubman 1100, Reynard Metallic | 1:43 | released |
+| VA13507 | Mini | Mini 1275GT Special Tuning, Press Launch Car, Auto Car Magazine | 1:43 | released |
+| VA13508 | Mini | Mini 1275GT, Black Tulip | 1:43 | released |
+| VA13606 | Volkswagen | VW Golf Mk2 GTI 16V - Monza Blue | 1:43 | released |
+| VA13802 | BMW | BMW (E30) 323i. Platanen Green | 1:43 | released |
+| VA13900 | Other | Daimler Sovereign (Series 2) Double Six Vanden Plas, Caramel (metallic) | 1:43 | released |
+| VA13901 | Jaguar | Jaguar XJ6 Series 2 4.2-litre, Avon & Somerset Constabulary | 1:43 | released |
+| VA13902 | Jaguar | Jaguar XJ12 Series 2 LWB, Juniper Green. | 1:43 | released |
+| VA13903 | Other | Daimler Double-Six Series 2 Vanden Plas. Coral | 1:43 | released |
+| VA13904 | Jaguar | Jaguar XJ6 (Series 2) 4.2. Thames Valley Police | 1:43 | released |
+| VA13905 | Jaguar | Jaguar XJ6 Series 2, 4.2-litre, Strathclyde Police | 1:43 | released |
+| VA13906 | Jaguar | Jaguar XJ6 Series 2, Dark Blue | 1:43 | released |
+| VA14005 | Other | Vauxhall Carlton 2.6Li, West Mercia Constabulary | 1:43 | released |
+| VA14203 | Lotus | Lotus Esprit Series 1 - Colin Chapman's car - Silver Diamond Metallic | 1:43 | released |
+| VA14301 | Ford | Ford Escort Mk4 RS Turbo Black | 1:43 | released |
+| VA14304 | Ford | Ford Escort Mk4 RS Turbo 1990 Specification - Mercury Grey | 1:43 | released |
+| VA14307A | Ford | Ford Escort Mk4 XR3i, Black | 1:43 | released |
+| VA14307B | Ford | Ford Escort Mk4 XR3i, Black | 1:43 | released |
+| VA14401 | Ford | Ford Fiesta Mk2 XR2, Radiant Red | 1:43 | released |
+| VA14402 | Ford | Ford Fiesta Mk2 1.1 Popular Plus, Maritime Blue | 1:43 | released |
+| VA14403 | Ford | Ford Fiesta Mk2 XR2 - Diamond White | 1:43 | released |
+| VA14404 | Ford | Ford Fiesta Mk2 1.1L, Citrine Yellow | 1:43 | released |
+| VA14405 | Ford | Ford Fiesta Mk2 1.4 Ghia, Willow Green | 1:43 | released |
+| VA14500 | Volkswagen | Volkswagen Devon Caravette Type 2 1500 SP, Pearl White and Velvet Green | 1:43 | released |
+| VA14501 | Volkswagen | Volkswagen Campervan Type 2 1500, Rat Look Mango Green and Seagull Grey | 1:43 | released |
+| VA14502 | Volkswagen | Volkswagen Campervan Type 2 (T1), Palm Green and Sand Green | 1:43 | released |
+| VA14503 | Volkswagen | Volkswagen Type 2 (T1) Panel Van, Foxon Park | 1:43 | released |
+| VA14600 | Volkswagen | Volkswagen Campervan Type 2 Bay Window, Marino Yellow and Pastel White | 1:43 | released |
+| VA14601 | Volkswagen | Volkswagen Campervan Type 2 (T2) Bay Window [Rat Look] | 1:43 | released |
+| VA14602 | Volkswagen | Volkswagen Type 2 (T2) Transporter Delivery Van, BRS Truck Rental | 1:43 | released |
+| VA14700 | Other | Triumph TR6. Damson | 1:43 | released |
+| VA14701 | Other | Triumph TR6 Magenta | 1:43 | released |
+| VA14702 | Other | Triumph TR6 (Hard Top) - Mimosa Yellow | 1:43 | released |
+| VA14703 | Other | Triumph TR6, French Blue | 1:43 | released |
+| VA14800 | Ford | Ford Mk5 Escort Cosworth - Diamond White | 1:43 | released |
+| VA14802 | Ford | Ford Escort RS Cosworth - Luxury Imperial Blue | 1:43 | released |
+| VA14803 | Ford | Ford Escort RS Cosworth Monte Carlo - Jewel Violet | 1:43 | released |
+| VA14806 | Ford | Ford Escort RS Cosworth, Moondust Silver | 1:43 | released |
+| VA14807 | Ford | Ford Escort RS Cosworth - Ash Black | 1:43 | released |
+| VA14808 | Ford | Ford Escort RS Cosworth - Auralis Blue | 1:43 | released |
+| VA14900 | Ford | Ford Escort Mk2 RS2000 Custom, Signal Yellow | 1:43 | released |
+| VA14902 | Ford | Ford Escort Mk2 RS2000 Series X (X-Pack), Venetian Red | 1:43 | released |
+| VA14903 | Ford | Ford Escort Mk2 RS2000 Series X, Diamond White | 1:43 | released |
+| VA14904 | Ford | Ford Escort Mk2 RS2000, Merseyside Police | 1:43 | released |
+| VA14906 | Ford | Ford Escort Mk2 RS2000 Custom, Black | 1:43 | released |
+| VA14907 | Ford | Ford Escort Mk2 RS2000, Signal Green | 1:43 | released |
+| VA14909 | Ford | Ford Escort Mk2 RS2000, Midnight Blue (Richard Hammond's The Smallest Cog) | 1:43 | released |
+| VA14910 | Ford | Ford Escort Mk2 RS2000, Carnival Red | 1:43 | released |
+| VA14911 | Ford | Ford Escort Mk2 RS2000 Custom, Tuscan Beige | 1:43 | released |
+| VA15001 | Ford | Ford Cortina Mk5 Crusader 1600 'The Last Cortina' Strato Silver | 1:43 | released |
+| VA15002 | Ford | Ford Cortina Mk5 1.6L - Cardinal Red | 1:43 | released |
+| VA15003 | Ford | Ford Cortina Mk5 - Essex Police | 1:43 | released |
+| VA15004 | Ford | Ford Cortina Mk5 2.0 Ghia S, Solar Gold | 1:43 | released |
+| VA15005 | Ford | Ford Cortina Mk5 1.6 Carousel, Forrest & Crystal Green | 1:43 | released |
+| VA15006 | Ford | Ford Cortina Mk5 1.6 GL, Terracotta | 1:43 | released |
+| VA15007 | Ford | Ford Cortina Mk5 2.3 Ghia - Titan Blue | 1:43 | released |
+| VA15008 | Ford | Ford Cortina Mk5 2.0 GLS, Signal Yellow | 1:43 | released |
+| VA15009 | Ford | Ford Cortina Mk5 2.0 Ghia S - Sirius Red | 1:43 | released |
+| VA15101 | Ford | Ford Transit Custom Sport - Orange Glow | 1:43 | released |
+| VA15102 | Ford | Ford Transit Custom Trail, Race Red | 1:43 | released |
+| VA15103 | Ford | Ford Transit Custom Leader, West Yorkshire Police | 1:43 | released |
+| VA15104 | Ford | Ford Transit Custom Sport, Chrome Blue | 1:43 | released |
+| VA15105 | Ford | Ford Transit Custom 300L1, Shadow Black (Richard Hammond's The Smallest Cog) | 1:43 | released |
+| VA15201 | Ford | Ford Ranger Raptor Special Edition - Ford Performance Blue | 1:43 | released |
+| VA15202 | Ford | Ford Ranger Raptor - Police Demonstrator | 1:43 | released |
+| VA15203 | Ford | Ford Ranger Raptor X, Frozen White | 1:43 | released |
+| VA15204 | Ford | Ford Ranger Raptor X SE, True Red | 1:43 | released |
+| VA15205 | Ford | Ford Ranger Raptor, Conquer Grey | 1:43 | released |
+| VA15301 | Ford | Ford Focus Mk3 RS, Nitrous Blue | 1:43 | released |
+| VA15302 | Ford | Ford Focus Mk3 ST - Tangerine Scream | 1:43 | released |
+| VA15303 | Ford | Ford Focus Mk3 ST, Race Red | 1:43 | released |
+| VA15304 | Ford | Ford Focus Mk3 RS, Police Demonstrator | 1:43 | released |
+| VA15305 | Ford | Ford Focus Mk3 RS, Shadow Black | 1:43 | released |
+| VA15306 | Ford | Ford Focus Mk3 RS Heritage Edition, Deep Orange | 1:43 | released |
+| VA15307 | Ford | Ford Focus Mk3 ST, Deep Impact Blue | 1:43 | released |
+| VA15308 | Ford | Ford Focus Mk3 RS - Magnetic Grey | 1:43 | upcoming |
+| VA15309 | Ford | Ford Focus Mk3 ST2 - Frozen White | 1:43 | upcoming |
+| VA15401 | Ford | Ford Capri Mk2 3-litre Ghia Automatic, Sebring Red | 1:43 | released |
+| VA15402 | Ford | Ford Capri Mk2 X-Pack, Signal Orange | 1:43 | released |
+| VA15405 | Ford | Ford Capri Mk2 3.0S X-Pack, Signal Green | 1:43 | released |
+| VA15406 | Ford | Ford Capri Mk2 3.0 Ghia - Saturn Gold | 1:43 | released |
+| VA15407 | Ford | Ford Capri Mk2 1.6 XL, Purple Velvet | 1:43 | released |
+| VA15410 | Ford | Ford Capri Mk2 1.6 - Signal Yellow | 1:43 | released |
+| VA15412 | Ford | Ford Capri Mk2 3.0S "Spezial" X-Pack - Diamond White | 1:43 | upcoming |
+| VA15501 | Ford | Ford Mustang Mk6 Mach 1, Fighter Jet Gray | 1:43 | released |
+| VA15502 | Ford | Ford Mustang Mk6 GT Fastback, Orange Fury | 1:43 | released |
+| VA15503 | Ford | Ford Mustang Mk6 GT Fastback, Race Red | 1:43 | released |
+| VA15504 | Ford | Ford Mustang Mk6 Mach 1, Grabber Yellow | 1:43 | released |
+| VA15505 | Ford | Ford Mustang55 5.0-V8, Grabber Lime | 1:43 | upcoming |
+| VA15506 | Ford | Ford Mustang Mach 1 - Grabber Blue | 1:43 | upcoming |
+| VA15701 | Range Rover | Range Rover, The First Production Range Rover, Tuscan Blue, (British Motor Museum) | 1:43 | upcoming |
+| VA15702 | Range Rover | Range Rover "In Vogue", Automatic (Series 2), Nevada Gold | 1:43 | upcoming |
+| VA16101 | Ford | Ford GT40 Mk1, Maroon (P/1018) | 1:43 | upcoming |
