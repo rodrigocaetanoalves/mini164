@@ -54,6 +54,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 overnight: queue item 2, Spark: 49 upcoming rows flipped to released because Spark's own catalogue now lists them as CATALOGUE or LATESTMODELS. Shelf only; the publish file already had them released. Backup handover/ROW_BACKUP_20261216_spark_released_flip.json. Bundle app-791d0c5ffb2e.
 - 2026-12-16 overnight: KK Scale, Oxford Diecast 0 new. Tomica Premium: 3 new products on Takara Tomy's February 2027 page, no maker codes, so logged in needs_code.csv, not added. No catalogue change.
 - 2026-12-16 overnight: Catalogue and Garage open on All makers (brand and line "__all" at start-up) instead of the first pinned maker or TSM Model. Pins unchanged; picking a maker still filters for the session. Bundle app-29b437e861d5.
 - 2026-12-16 overnight: photo fix. AUTH.rest("/../storage/v1" and AUTH.rest("/../functions/v1/check-user-photo" now use /../../ (2 of each in index.html, one per block, plus builder/src/blocks 35 and 37), so upload reaches /storage/v1/object/user-photos/ and the check /functions/v1/check-user-photo instead of 404 under /rest/. No bundle change.

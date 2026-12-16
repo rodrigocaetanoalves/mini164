@@ -9778,3 +9778,60 @@ Scale left blank where the maker's page does not state it (CLC and RAM), as for 
 KK Scale: kk-scale.de start page (Mitte.php) is byte-for-byte the size of the 15 Dec read and lists the same 850 article codes; 0 new. The 32 codes on it that we do not hold were already there on 15 Dec.
 Oxford Diecast: oxforddiecast.co.uk products.json, 6,905 products, 0 new since the 15 Dec snapshot.
 Tomica Premium: takaratomy.co.jp monthly new-release pages. 2612 and 2701 unchanged since 15 Dec; 2702 and 2703 are new. 2702 has 3 Tomica Premium products, all planned for February 2027: No. 37 Nissan Fairlady Z (RZ34) 1:60; Ferrari Cars 3 Models Collection (365 GTS4, 512 TR, F355); Tomica Premium Racing Mazda 787B test car (Takara Tomy Mall original). Takara Tomy prints no product code for them, so they went to needs_code.csv and were not added. 2703 has no Tomica Premium.
+
+## 2026-12-16 overnight, queue item 2: Spark pre-orders now released
+
+Evidence: Spark's own catalogue API (rapi.sparkmodel.com), the 1,000 newest products read tonight. 49 rows we showed as upcoming are in Spark's catalogue (CATALOGUE) or among its latest models (LATESTMODELS), so they now show as released. The publish file already had all 49 as released, so only the site's shelf changed; Supabase is not touched. No status notes needed changing. Backup of the old values: handover/ROW_BACKUP_20261216_spark_released_flip.json.
+Left as upcoming: 43U00209 Schuco VW T1 Bus Christmas Edition 2026, as Spark's catalogue is not Schuco's own site. 762 other upcoming Spark and LookSmart rows are still INDEVELOPMENT or COMINGSOON.
+
+| Code | Spark state | Title |
+|---|---|---|
+| 18S1116 | CATALOGUE | Oracle Red Bull Racing RB21 No.1 Winner Las Vegas GP 2025 Max Verstappen (with pit board) |
+| 18S1121 | CATALOGUE | Lancia Stratos Street Car - Red |
+| 18S1205 | CATALOGUE | Porsche 930 Turbo 3.0 1976 |
+| 18S1206 | CATALOGUE | Porsche 911 3.3 Turbo 1978 Black |
+| 18S1213 | CATALOGUE | Porsche 964 RS street Rubystar 1992 |
+| 18S1214 | CATALOGUE | Porsche 964 RS street Maritimeblue 1992 |
+| 18S1251 | CATALOGUE | Racing Bulls VCARB 02 No.22 Visa Cash App Racing Bulls Formula One Team 12th Australian GP 2025 Yuki Tsunoda |
+| 18S1252 | CATALOGUE | Racing Bulls VCARB 02 No.30 Visa Cash App Racing Bulls Formula One Team Japanese GP 2025 Liam Lawson |
+| 18S1253 | CATALOGUE | Mercedes-AMG PETRONAS Formula One Team No.12 F1 W16 E Performance Sprint Qualifying Pole Miami GP 2025 Kimi Antonelli |
+| 64S150 | CATALOGUE | Lancia LC2 No.4 6th Le Mans 24H 1985 B. Wollek - A. Nannini - L. Cesario |
+| 64S151 | CATALOGUE | Lancia LC2 No.5 7th Le Mans 24H 1985 H. Pescarolo - M. Baldi |
+| 64S152 | LATESTMODELS | Lancia Beta Montecarlo Turbo No.67 Le Mans 24H 1981 B. Gabbiani - E. Pirro |
+| 64S153 | LATESTMODELS | Lancia Beta Montecarlo Turbo No.66 Le Mans 24H 1981 R. Patrese - H. Heyer - P. Ghinzani |
+| 64S154 | LATESTMODELS | Lancia Beta Montecarlo Turbo No.65 Le Mans 24H 1981 E. Cheever - M. Alboreto - C. Facetti |
+| 64S155 | LATESTMODELS | Lancia Beta Montecarlo Turbo No.53 Le Mans 24H 1980 C. Facetti - M. Finotto |
+| 64S156 | LATESTMODELS | Lancia Beta Montecarlo Turbo No.52 Le Mans 24H 1980 G. Brancatelli - P.Ghinzani - M. Alen |
+| 64S157 | LATESTMODELS | Lancia Beta Montecarlo Turbo No.51 Le Mans 24H 1980 B. Darniche - H. Heyer - T. Fabi |
+| 64S234 | CATALOGUE | Porsche 917/20 No.20 Le Mans Test 1970 |
+| SP826 | CATALOGUE | Peugeot 205 T16 No.2 Winner Monte Carlo Rally 1985 A. Vatanen - T. Harryman |
+| SG979 | CATALOGUE | BMW M3 Touring 24H Presentation |
+| SG980 | CATALOGUE | BMW M3 Touring 24H NLS Presentation |
+| S9672 | CATALOGUE | Atlassian Williams F1 Team FW47 No.55 5th Las Vegas GP 2025 Carlos Sainz Jr. |
+| 43SGT26012 | LATESTMODELS | TRS IMPUL with SDG Z TEAM IMPUL No.12 GT500 SUPER GT 2026 K. Hiramine - B. Baguette |
+| 43SGT26018 | LATESTMODELS | Mercedes-AMG GT3 TEAM UPGARAGE No.18 GT300 SUPER GT 2026 T. Kobayashi - K. Shimbara |
+| 43SGT26022 | LATESTMODELS | Mercedes-AMG GT3 R’Qs MOTOR SPORTS No.22 GT300 SUPER GT 2026 H. Wada - M. Kano - M. Jyonai |
+| 43SGT26024 | LATESTMODELS | REALIZE CORPORATION Z KONDO RACING No.24 GT500 SUPER GT 2026 T. Natori - A. Miyake |
+| 43SGT26032 | LATESTMODELS | Mercedes-AMG GT3 ENEOS X PRIME TEAM ENEOS ROOKIE No.32 GT300 SUPER GT 2026 H. Ishiura - T. Suzuki |
+| 43SGT26065 | LATESTMODELS | Mercedes-AMG GT3 - K2 R&D LEON RACING - No.65 GT300 SUPER GT 2026 N. Gamou - T. Suganami |
+| 43SGT26087 | LATESTMODELS | JLOC Lamborghini GT3 JLOC No.87 GT300 SUPER GT 2026 Y. Motojima - K. Matsuura - K. Kawaai |
+| 43SGT26088 | LATESTMODELS | VENTENY Lamborghini GT3 JLOC No.88 GT300 SUPER GT 2026 T. Kogure - D. Kvyat - N. Sakaguchi |
+| 43SGT26666 | LATESTMODELS | seven x seven PORSCHE GT3R EVO seven x seven Racing No.666 GT300 SUPER GT 2026 S. Muller - K. Fujinami - T. Watarai |
+| 43SGT26777 | LATESTMODELS | D'station Vantage GT3 D’station Racing No.777 GT300 SUPER GT 2026 T. Fujii - C. Fagg |
+| S6913 | LATESTMODELS | TOYOTA GR Yaris Rally1 No.33 TOYOTA GAZOO Racing WRT Monte Carlo Rally 2026 E. Evans - S. Martin |
+| S6915 | LATESTMODELS | TOYOTA GR Yaris Rally1 No.5 TOYOTA GAZOO Racing WRT2 Monte Carlo Rally 2026 S. Pajari - M. Salminen |
+| S6916 | LATESTMODELS | TOYOTA GR Yaris Rally1 No.99 TOYOTA GAZOO Racing WRT Winner Monte Carlo Rally 2026 O. Solberg - E. Edmondson |
+| S8394 | CATALOGUE | Cadillac V-Series.R No.38 CADILLAC HERTZ TEAM JOTA Le Mans 24H 2026 S. Bourdais – E. Bamber – J. Aitken |
+| S9366 | CATALOGUE | BWT Alpine Formula One Team A526 No.10 6th Chinese GP 2026 Pierre Gasly |
+| S9367 | CATALOGUE | BWT Alpine Formula One Team A526 No.43 10th Chinese GP 2026 Franco Colapinto With pit board |
+| S9378 | CATALOGUE | McLaren Mastercard F1 Team MCL40 No.1 Australian GP 2026 Lando Norris |
+| S9388 | CATALOGUE | Mercedes-AMG PETRONAS F1 Team W17 No.63 4th Japanese GP 2026 George Russell |
+| S9389 | CATALOGUE | Mercedes-AMG PETRONAS F1 Team W17 No.12 Winner Japanese GP 2026 Kimi Antonelli |
+| SB877 | LATESTMODELS | Aston Martin Vantage AMR GT3 EVO No.34 natural elements by Walkenhorst Motorsport 7th 24H Spa 2026 H. Chaves - C. Krognes - J. Day Limited 500 |
+| SB895 | LATESTMODELS | Aston Martin Vantage AMR GT3 EVO No.7 Comtoyou Racing 24H Spa 2026 M. Drudi - M. Sorensen - N. Thiim Limited 300 |
+| SB896 | LATESTMODELS | Aston Martin Vantage AMR GT3 EVO No.11 Comtoyou Racing 24H Spa 2026 M. Tomasoni - A. Muss - K. Marcelli - F. Jelmini Limited 300 |
+| SB898 | LATESTMODELS | Aston Martin Vantage AMR GT3 EVO No.21 Comtoyou Racing 24H Spa 2026 O. Söderström - S. Baud - K. Pauwels - A. Dorison Limited 300 |
+| SB902 | LATESTMODELS | Aston Martin Vantage AMR GT3 EVO No.700 Comtoyou Racing 24H Spa 2026 N. Baert - X. Knauf - G. Servais - S. Bovy Limited 300 |
+| 5HF255 | LATESTMODELS | Visa Cash App Racing Bulls Formula One Team - Liam Lawson - 2026 |
+| 5HF258 | CATALOGUE | Mercedes-AMG PETRONAS F1 Team - Kimi Antonelli - Japanese GP 2026 |
+| S9365 | LATESTMODELS | Mercedes-AMG PETRONAS F1 Team W17 No.12 Winner Japanese GP 2026 Kimi Antonelli (With figurine) |

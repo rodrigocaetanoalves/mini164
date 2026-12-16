@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-16",
+ "why": "Spark catalogue (rapi.sparkmodel.com, read 16 Dec 2026 overnight) lists these as CATALOGUE or LATESTMODELS; flipped upcoming to released",
+ "rows": [
+  {
+   "code": "18S1116",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28936,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1116|Spark|Spark|Red Bull|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1121",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28941,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1121|Spark|Spark|Lancia|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1205",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28952,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1205|Spark|Spark|Porsche|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1206",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28953,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1206|Spark|Spark|Porsche|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1213",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28960,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1213|Spark|Spark|Porsche|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1214",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28961,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1214|Spark|Spark|Porsche|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1251",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28974,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1251|Spark|Spark|Racing Bulls|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1252",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28975,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1252|Spark|Spark|Racing Bulls|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "18S1253",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 28976,
+   "shelf_s": 0,
+   "publish_lines": [
+    "18S1253|Spark|Spark|Mercedes-Benz|1:18||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S150",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 30095,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S150|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S151",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 30096,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S151|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S152",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 30097,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S152|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S153",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 30098,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S153|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S154",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 30099,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S154|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S155",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 30100,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S155|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S156",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 30101,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S156|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S157",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 30102,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S157|Spark|Spark|Lancia|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "64S234",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 30139,
+   "shelf_s": 0,
+   "publish_lines": [
+    "64S234|Spark|Spark|Porsche|1:64||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SP826",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 33844,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SP826|Spark|Spark|Peugeot|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SG979",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 34786,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SG979|Spark|Spark|BMW|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SG980",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 34787,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SG980|Spark|Spark|BMW|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9672",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 38732,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9672|Spark|Spark|Williams|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26012",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38858,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26012|Spark|Spark|Nissan|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26018",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38862,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26018|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26022",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38865,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26022|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26024",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38867,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26024|Spark|Spark|Nissan|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26032",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38872,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26032|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26065",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38884,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26065|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26087",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38885,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26087|Spark|Spark|Lamborghini|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26088",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38886,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26088|Spark|Spark|Lamborghini|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26666",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38890,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26666|Spark|Spark|Porsche|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "43SGT26777",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38891,
+   "shelf_s": 0,
+   "publish_lines": [
+    "43SGT26777|Spark|Spark|Aston Martin|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S6913",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38909,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S6913|Spark|Spark|Toyota|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S6915",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38911,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S6915|Spark|Spark|Toyota|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S6916",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 38912,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S6916|Spark|Spark|Toyota|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S8394",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 38942,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S8394|Spark|Spark|Cadillac|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9366",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 39010,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9366|Spark|Spark|Other|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9367",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 39011,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9367|Spark|Spark|Other|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9378",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 39022,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9378|Spark|Spark|McLaren|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9388",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 39031,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9388|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9389",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 39032,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9389|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SB877",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39050,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SB877|Spark|Spark|Aston Martin|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SB895",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39068,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SB895|Spark|Spark|Aston Martin|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SB896",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39069,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SB896|Spark|Spark|Aston Martin|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SB898",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39071,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SB898|Spark|Spark|Aston Martin|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "SB902",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39075,
+   "shelf_s": 0,
+   "publish_lines": [
+    "SB902|Spark|Spark|Aston Martin|1:43||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "5HF255",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39766,
+   "shelf_s": 0,
+   "publish_lines": [
+    "5HF255|Spark|Spark|Other|1:5||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "5HF258",
+   "spark_state": "CATALOGUE",
+   "shelf_index": 39769,
+   "shelf_s": 0,
+   "publish_lines": [
+    "5HF258|Spark|Spark|Mercedes-Benz|1:5||1|0|0||||0"
+   ]
+  },
+  {
+   "code": "S9365",
+   "spark_state": "LATESTMODELS",
+   "shelf_index": 39833,
+   "shelf_s": 0,
+   "publish_lines": [
+    "S9365|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0"
+   ]
+  }
+ ]
+}
