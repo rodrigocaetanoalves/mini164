@@ -9899,3 +9899,17 @@ Source: inno-models.com WooCommerce store list, all 622 products, read tonight. 
 - IN64-LBWK-SDCC26-BS Liberty Walk LB-Silhouette Works Miura GT & LB-Works F40, Singapore Diecast Collectors Convention 2026
 - IN64-LBWK-HKTS26-BS Liberty Walk Silhouette Works Collection "Miura GT X GT-RR R35", Hong Kong Toy Car Salon 2026
 Still left out: "IN64-EF9-DINNER CAR" (the code reads as a description), 10 listings with no number, the "NOT FOR SALE" listing, and the dioramas DIO64-001SP and DIO64-002.
+
+## 2026-12-16 reconciliation, MotorHelix (all scales)
+
+Source: motorhelix.co store list as read on 15 Dec while robots.txt still allowed /wp-json/ (249 products; tonight robots.txt disallows it and the product sitemap shows no new products). The 15 Dec run took 1:64 only; tonight every scale was compared. Added 9 at 1:18, in stock on the maker's site so released, photos from the maker's media folder:
+- M83445 Nissan Skyline GT-R (R34) Customized Bayside Blue w/ GT Aero Kit, 1:18
+- M83449 Nissan Skyline GT-R (R34) Customized Lightning Yellow w/ GT Aero Kit, 1:18
+- MH035LW Aston Martin DB12 Volante Open Roof Lunar White, 1:18
+- MH035GG Aston Martin DB12 Volante Open Roof Ghillies Green, 1:18
+- MH035FGB Aston Martin DB12 Volante Open Roof Frosted Glass Blue, 1:18
+- MH035CG Aston Martin DB12 Volante Open Roof China Grey, 1:18
+- MH035JBK Aston Martin DB12 Volante Open Roof Jet Black, 1:18
+- M80803 LB-SILHOUETTE WORKS GT NISSAN 35GT-RR VER.1, 1:18
+- M80801 LB-SILHOUETTE WORKS GT NISSAN 35GT-RR VER.2, 1:18
+Not added: MHO35CN (DB12 Volante Chameleon; the maker's code has a letter O where the range has a zero) and MHOЗ0ISM (Audi A8 W12; the maker's code contains a Cyrillic letter), both left for a code from the maker; M90802, M90603, M90216 (frame, diorama, shop scene; not cars); and the 15 Dec exclusions (MGB814, MH64010MBM-1, M90601).

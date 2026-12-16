@@ -89561,3 +89561,12 @@ JC64-012-MJ|COLLAB64|Tarmac Works|Nissan|1:64||1|0|0||||0
 IN64-LBWK-HKTS26-BS|Inno64|Inno64|Other|1:64||1|1|0||||0
 IN64-LBWK-SDCC26-BS|Inno64|Inno64|Other|1:64||1|1|0||||0
 IN64-LBWK308-MM-BS|Inno64|Inno64|Ferrari|1:64||1|1|0||||0
+M80801|MotorHelix|MotorHelix|Nissan|1:18||1|0|0||||0
+M80803|MotorHelix|MotorHelix|Nissan|1:18||1|0|0||||0
+M83445|MotorHelix|MotorHelix|Nissan|1:18||1|0|0||||0
+M83449|MotorHelix|MotorHelix|Nissan|1:18||1|0|0||||0
+MH035CG|MotorHelix|MotorHelix|Aston Martin|1:18||1|0|0||||0
+MH035FGB|MotorHelix|MotorHelix|Aston Martin|1:18||1|0|0||||0
+MH035GG|MotorHelix|MotorHelix|Aston Martin|1:18||1|0|0||||0
+MH035JBK|MotorHelix|MotorHelix|Aston Martin|1:18||1|0|0||||0
+MH035LW|MotorHelix|MotorHelix|Aston Martin|1:18||1|0|0||||0
