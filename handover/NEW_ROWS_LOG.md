@@ -9847,3 +9847,40 @@ Item 3, needs_code.csv: no maker prints a new code for a held item tonight. Matt
 creations.mattel.com (2,853 products) and shop.mattel.com (9,436) read again at the end of the night: no product added since the 15 Dec 23:24 snapshot. Every Hot Wheels F1 product with a code we do not hold is a track set (JNW31, JMC90, JTN31, JNN35, JNN32, JKM88, JDY15, JDY16, JLB13), the JMM89 surprise pack, the HRV11 case assortment, or the JGF58 F1-themed 5-pack of January 2025 (not the Formula One Collection; left as a lead). No Formula One Collection 2027 single other than HW27-JTK02, which we hold.
 
 Hosts not allowed or not usable tonight, for the morning: Norev's site (not on the allowed list); kk-scale.com and www.kkscale.com (refused; kk-scale.de works); takaratomy.co.jp without www (refused; www works); about.mattel.com (mattel.com redirects there); cdn.shopify.com (Mattel images taken through the store domain instead); image-cache.simba-dickie.com; greenlighttoys.com shows a bot check; motorhelix.co disallows /wp-json/ in robots.txt (its sitemap was used).
+
+## 2026-12-16 reconciliation, Spark and LookSmart (full catalogue)
+
+Source: Spark's own catalogue API (rapi.sparkmodel.com), every Spark and LookSmart model in catalogue state CATALOGUE or LATESTMODELS, read in parts by scale and year to get past the 1,000-result limit (10,053 models, 2 seconds apart). Compared with our catalogue: 39 not held. 9 are 1:5 helmets (LSHEL011, 013, 017, 018, 020, 021, 026, 028, 031), left out as not cars. Added 30, released, no photos (the maker's image store refuses downloads). Titles as the maker writes them, line breaks joined. 76SJ01 and 76SJ02 are labelled LookSmart, as the maker lists them, although our older 76SJ rows say Spark.
+
+| Code | Brand | Marque | Title | Scale |
+|---|---|---|---|---|
+| HP26 | Spark | Brabham | Brabham BT30 #34 2nd Pau GP 1970 Henri Pescarolo | 1:43 |
+| HP25 | Spark | Brabham | Brabham BT38 No.11 Vainqueur GP F2 de la Méditerranée 1972 Henri Pescarolo | 1:43 |
+| US241 | Spark | Porsche | Porsche 935 JLP-3 No.46 Winner Road Atlanta 500km 1982 J. Paul - J. Paul Jr. Limited 500 | 1:43 |
+| US243 | Spark | Porsche | Porsche 962 C No.2 4th 24H Daytona 1990 H. Grohs - H-J. Stuck - H. Haywood - R. Herzog Limited 500 | 1:43 |
+| 100SPA12 | Spark | BMW | BMW M3 E30 No.43 Luby Sport Alpina 24H Spa 1992 I. Khan - D. van de Poele - M. Kimoto Limited 324 | 1:43 |
+| 100SPA14 | Spark | BMW | BMW M3 E36 No.4 BMW Fina 24H Spa 1997 Fl. Duez - V. Ickx - K. Rafanelli Limited 324 | 1:43 |
+| 100SPA20 | Spark | Aston Martin | Aston Martin DBR9 No.29 Prodrive - Aston Martin Racing 5th 24H Spa 2005 M. Goossens - P. Kox - P. Lamy Limited 240 | 1:43 |
+| 100SPA21 | Spark | Audi | Audi R8 LMS No.111 Phoenix Racing 3rd 24H Spa 2009 H. Moser - M. Fässler - A. Margaritis - M. Basseng Limited 240 | 1:43 |
+| S9642 | Spark | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team US GP 2025 Isack Hadjar | 1:43 |
+| S9635 | Spark | Red Bull | Red Bull Racing RB21 No.22 Oracle Red Bull Racing 6th Azerbaijan GP 2025 Yuki Tsunoda (with pit board) | 1:43 |
+| S9618 | Spark | Red Bull | Red Bull Racing RB21 No.22 Oracle Red Bull Racing Canadian GP 2025 Yuki Tsunoda Yuki’s 100th Race | 1:43 |
+| S9599 | Spark | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team British GP 2025 Isack Hadjar | 1:43 |
+| SP139 | Spark | Renault | Renault Clio Spark Motorsport | 1:43 |
+| LS18F1079 | Looksmart | Ferrari | Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton | 1:18 |
+| LSF1079 | Looksmart | Ferrari | Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton | 1:43 |
+| LSF1077 | Looksmart | Ferrari | Ferrari SF-25 Miami GP 2025 - Lewis Hamilton | 1:43 |
+| LSF1076 | Looksmart | Ferrari | Ferrari SF-25 Miami GP 2025 - Charles Leclerc | 1:43 |
+| LSLM197 | Looksmart | Ferrari | Ferrari 296 LMGT3 No.193 ZIGGO SPORT TEMPESTA Le Mans 24H 2025 J. Hui - C. Froggatt - E. Cheever | 1:43 |
+| LSLM196 | Looksmart | Ferrari | Ferrari 296 LMGT3 No.150 RICHARD MILLE AF CORSE Le Mans 24H 2025 C. Toledo - L. Wadoux - R. Agostini | 1:43 |
+| LSLM195 | Looksmart | Ferrari | Ferrari 296 LMGT3 No.57 KESSEL RACING Le Mans 24H 2025 T. Kimura - D. Serra - C. Stevenson | 1:43 |
+| LSLM190 | Looksmart | Ferrari | Ferrari 499P No.83 AF CORSE Winner Le Mans 24H 2025 R. Kubica - Y. Ye - P. Hanson | 1:43 |
+| 76SJ02 | Looksmart | Ferrari | Ferrari 312T2 No.2 5th Japanese GP 1976 Clay Regazzoni | 1:43 |
+| 76SJ01 | Looksmart | Ferrari | Ferrari 312T2 No.1 Japanese GP 1976 Niki Lauda | 1:43 |
+| LS64025 | Looksmart | Ferrari | Ferrari SF-25 No.44 Winner China Sprint Race 2025 Lewis Hamilton | 1:64 |
+| LS64019LM | Looksmart | Ferrari | Ferrari 296 GT3 No.55 Vista AF Corse Le Mans 24H 2024 F. Heriau - S. Mann - A. Rovera | 1:64 |
+| LS64018LM | Looksmart | Ferrari | Ferrari 296 GT3 No.54 Vista AF Corse Le Mans 24H 2024 T. Flohr - F. Castellacci - D. Rigon | 1:64 |
+| LS64017LM | Looksmart | Ferrari | Ferrari 296 GT3 No.86 GR Racing Le Mans 24H 2024 M. Wainwright - D. Serra - R. Pera | 1:64 |
+| LS64015 | Looksmart | Ferrari | Ferrari 296 GT3 No.51 AF Corse - Francorchamps Motors 2nd 24H Spa 2024 A. Rovera - D. Rigon - A. Pier Guidi | 1:64 |
+| LS64009LM | Looksmart | Ferrari | Ferrari 499P No.51 FERRARI - AF CORSE 3rd Le Mans 24H 2025 A. Pier Guidi - J. Calado - A. Giovinazzi | 1:64 |
+| LS64008LM | Looksmart | Ferrari | Ferrari 499P No.50 FERRARI - AF CORSE Le Mans 24H 2025 A. Fuoco - N. Nielsen - M. Molina | 1:64 |
