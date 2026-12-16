@@ -5,10 +5,19 @@
 # (tools/refresh_prices.py). It needs no secret: it uses the workflow's own token, so
 # it does not depend on SUPABASE_SERVICE_KEY. A shop that cannot be read is recorded as
 # such and the page keeps the last prices it had for it, marked as not re-checked.
+#
+# LD-118 (16 Dec 2026): GitHub has been starting the scheduled run about 11 hours late
+# (the 00:01 runs on 13 and 14 Dec started at 10:54 and 11:40; the 22:17 run for 15 Dec
+# started at 09:49 on 16 Dec), and the job now takes about 1 hour 40 minutes with KidBX.
+# So the main run is scheduled at 11:17 UTC, which with that delay starts about 22:50 and
+# finishes before the 01:35 capture. The old 22:17 UTC slot stays as a fallback: a
+# scheduled run skips itself when p/prices.json was already refreshed in the last 12 hours.
+# A manual run never skips.
 name: Refresh shop prices
 
 on:
   schedule:
+    - cron: '17 11 * * *'
     - cron: '17 22 * * *'
   workflow_dispatch:
 
@@ -27,7 +36,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # LD-118: fallback runs skip when the prices are already fresh.
+      - name: Skip a scheduled run when prices.json is already fresh
+        id: fresh
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          echo "skip=no" >> "$GITHUB_OUTPUT"
+          if [ "$EVENT_NAME" != "schedule" ] || [ ! -f p/prices.json ]; then
+            exit 0
+          fi
+          age=$(python3 -c "import json,datetime; u=json.load(open('p/prices.json')).get('updated'); t=datetime.datetime.fromisoformat(u.replace('Z','+00:00')); print(int((datetime.datetime.now(datetime.timezone.utc)-t).total_seconds()//60))" || echo "")
+          echo "p/prices.json age in minutes: ${age:-unknown}"
+          if [ -n "$age" ] && [ "$age" -lt 720 ]; then
+            echo "Already refreshed in the last 12 hours, skipping this scheduled run."
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Read the shops
+        if: steps.fresh.outputs.skip != 'yes'
         run: |
           python3 tools/refresh_prices.py \
             --catalogue catalogue_publish.txt \
@@ -38,6 +65,7 @@ jobs:
 
       - name: Commit when something changed
         id: commit
+        if: steps.fresh.outputs.skip != 'yes'
         run: |
           git config user.name "myMINI164 price refresh"
           git config user.email "support@mymini164.com"
@@ -54,7 +82,7 @@ jobs:
       # A push made with the workflow token does not start other workflows, so ask for
       # the site deploy by name.
       - name: Publish the site
-        if: steps.commit.outputs.changed == 'yes'
+        if: steps.fresh.outputs.skip != 'yes' && steps.commit.outputs.changed == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pages.yml --ref main
