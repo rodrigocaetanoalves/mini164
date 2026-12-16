@@ -1,0 +1,84 @@
+LD-121 messaging dry test, 16 Dec 2026 (UK time), project zxemttgikhcusnxlfhjs
+Method: one execute_sql call: begin; migration; DO block with 27 fake auth users acting via request.jwt.claims and role authenticated/anon; the block ends with RAISE so everything rolls back; then rollback.
+Afterwards checked: no conversations or messages tables, no message_privacy column, no ld121 users, notifications constraint unchanged, realtime publication still empty.
+Result: 73 PASS, 0 FAIL.
+
+profiles made: 6
+PASS default privacy everyone
+PASS can_message A to B is request
+PASS first send is request
+PASS second message before accept MS003
+PASS can_message now no request_pending
+PASS A inbox shows pending request
+PASS empty body 22023
+PASS body over 2000 22001
+PASS message to self 22023
+PASS one message_request notification for B
+PASS body trimmed
+PASS B requests box 1
+PASS B inbox 0
+PASS B badge 1
+PASS B can read the request via RLS
+PASS C sees no conversations (RLS)
+PASS C sees no messages (RLS)
+PASS C sees no member state (RLS)
+PASS C reads A-B messages via RPC P0002
+PASS C reports A message 42501
+PASS C declines A-B P0002
+PASS C selects message_reports 42501
+PASS C inserts message directly 42501
+PASS requester accepts own request 42501
+PASS B declines
+PASS declined gone from B requests
+PASS declined gone from B badge
+PASS A still sees pending after decline
+PASS A still one message only MS003
+PASS A not told of decline
+PASS recipient reply makes active
+PASS B inbox shows it again
+PASS A badge 1
+PASS newest first
+PASS paging p_before
+PASS inbox row fields
+PASS mark read clears badge
+PASS no extra notification per message
+PASS bad privacy level 22023
+PASS friends-only gives no
+PASS friends-only send MS002
+PASS fof, not fof gives no
+PASS fof send MS002
+PASS friend of friend gives request
+PASS friends give yes
+PASS fof request created
+PASS becoming friends activates
+PASS blocked A to C MS001
+PASS blocked conversation out of inbox
+PASS blocked C to A MS001
+PASS B accepts
+PASS archived out of inbox
+PASS archived box has it
+PASS new message unarchives
+PASS B reports A message
+PASS report twice 23505
+PASS bad reason 22023
+PASS report own message 42501
+PASS non-admin list reports 42501
+PASS non-admin hide 42501
+PASS admin sees no conversations directly
+PASS admin report list 1
+PASS admin hides
+PASS hidden message left out
+PASS hidden message out of RLS
+PASS admin actions logged (2)
+PASS 31st message in a minute MS004
+PASS 21st request in a day MS004
+PASS anon select messages 42501
+PASS anon send_message 42501
+PASS anon can_message 42501
+PASS deleting A removes A messages
+PASS deleting A removes A conversations
+
+Also tested: rollback script not run live (it only drops what the migration adds).
+
+Live rerun after apply_migration ld121_messaging (16 Dec 2026, about 13:40 UK): same DO block against the live objects inside begin ... rollback. 73 PASS, 0 FAIL. Afterwards 0 conversations, 0 messages, 0 ld121 test users.
+Advisors: no anon-executable functions; the 15 public RPCs are SECURITY DEFINER, search_path '', authenticated only (by design, each checks auth.uid()); private.msg_* not executable by anon or authenticated; message_reports has RLS with no policy on purpose (admin RPC only); backup.*_20261216_ld121 tables have no primary key (not exposed, grants revoked).
