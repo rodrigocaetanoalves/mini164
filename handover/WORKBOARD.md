@@ -55,6 +55,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 overnight: queue items 2 and 3. Mini GT: MGT01318 flipped to released (maker shows Released); the other 164 upcoming Mini GT rows still Pre-Order on the maker's site. needs_code re-check: no maker prints a new code tonight. Backup handover/ROW_BACKUP_20261216_MGT01318_released.json. Bundle app-df2ecc74cf5f.
 - 2026-12-16 overnight: FIX PHOTO METADATA block added before </body> (builder/src/blocks/46-fix-photo-metadata.html): canvas.toBlob for JPEG drops APP1 (EXIF, XMP) and APP13 (IPTC) so check-user-photo accepts iPhone photos. No bundle change.
 - 2026-12-16 overnight: queue item 2, Spark: 49 upcoming rows flipped to released because Spark's own catalogue now lists them as CATALOGUE or LATESTMODELS. Shelf only; the publish file already had them released. Backup handover/ROW_BACKUP_20261216_spark_released_flip.json. Bundle app-791d0c5ffb2e.
 - 2026-12-16 overnight: KK Scale, Oxford Diecast 0 new. Tomica Premium: 3 new products on Takara Tomy's February 2027 page, no maker codes, so logged in needs_code.csv, not added. No catalogue change.

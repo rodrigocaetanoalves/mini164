@@ -9835,3 +9835,9 @@ Left as upcoming: 43U00209 Schuco VW T1 Bus Christmas Edition 2026, as Spark's c
 | 5HF255 | LATESTMODELS | Visa Cash App Racing Bulls Formula One Team - Liam Lawson - 2026 |
 | 5HF258 | CATALOGUE | Mercedes-AMG PETRONAS F1 Team - Kimi Antonelli - Japanese GP 2026 |
 | S9365 | LATESTMODELS | Mercedes-AMG PETRONAS F1 Team W17 No.12 Winner Japanese GP 2026 Kimi Antonelli (With figurine) |
+
+## 2026-12-16 overnight, queue item 2 (other makers) and item 3
+
+Item 2, Mini GT: the 165 upcoming Mini GT rows that have a product page on minigt.tsm-models.com were each read again tonight (2 seconds apart). 164 still say Pre-Order. MGT01318 McLaren F1 GTR 1995 Presentation (id 2255) says Released, so it now shows as released (shelf only; the publish line already said released). Backup: handover/ROW_BACKUP_20261216_MGT01318_released.json. 22 upcoming Mini GT rows have no product page and were left as they are.
+Item 2, other makers: Spark done in the previous push (49 rows). KK Scale's page is unchanged since 15 Dec, so its 16 pre-orders stand. Kaido House's shop shows availability but no pre-order or released mark, and few of its products carry our codes as SKUs, so that is not maker evidence of release; left as they are. Minichamps rows were added tonight as pre-order. HW27-JTK02 stays pre-order as agreed.
+Item 3, needs_code.csv: no maker prints a new code for a held item tonight. Mattel's shops are unchanged since the 15 Dec evening snapshot (the Matchbox name matches there are other releases of the same castings, or playsets and foreign-language listings held before); Mini GT has no new product pages (ids 2500 to 2530 empty), so the 88 Mini GT numbers without a page still have none; Takara Tomy prints no codes (3 Tomica Premium items added to needs_code tonight).

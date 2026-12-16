@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-16",
+ "why": "Mini GT's own site (product-detail id 2255) shows Status Released; flipped upcoming to released (shelf only, publish line already released)",
+ "rows": [
+  {
+   "code": "MGT01318",
+   "shelf_index": 1113,
+   "shelf_s": 0,
+   "publish_lines": [
+    "MGT01318|Mini GT|Mini GT|McLaren|1:64||1|0|0|||12.99|0"
+   ]
+  }
+ ]
+}
