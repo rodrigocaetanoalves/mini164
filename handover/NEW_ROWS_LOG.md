@@ -9937,7 +9937,7 @@ Source: www.majorette.com category pages model-vehicles, collection, car-sets an
 - 8504105006 Mini 5 Pieces Giftpack, Approx. 1:64
 Not added: 8504105001 Graffiti 5 Pieces Giftpack (no scale printed and the build would write 1:64, as with the four held 15 Dec variant codes 8502000001Q04, 8502000001Q05, 8503000002Q03, 8503000003Q03); 8 car gift packs the maker shows out of stock (212051031, 212053188, 212053189, 212054035, 8502105003, 8502105013, 8503105001, 8504106000), as out of stock does not show whether they were released; 36 assortment numbers (6-asst. and range listings, which are not one model); farm, construction, bus, aircraft and trailer packs and transporters.
 
-## 2026-12-16 03:10 (UK): reconciliation, Hot Wheels premium and Matchbox Collectors (Mattel shops)
+## 2026-12-16 02:48 (UK): reconciliation, Hot Wheels premium and Matchbox Collectors (Mattel shops)
 
 Source: creations.mattel.com (2,853 products) and shop.mattel.com (9,436), read 15 Dec; codes not held compared by SKU. Code year is the year Mattel first listed the SKU (earliest created_at across both shops). All 1:64 as printed, all added as sets, released. Photos from creations.mattel.com.
 
@@ -9953,7 +9953,7 @@ Kaido House (logged late): 0 to add. Products not held are a two-pack, a bundle,
 
 Correction to the Majorette entry above: 57 Majorette numbers in the shop are not held, not 36 assortment numbers. They are 1 with no printed scale (8504105001), 8 out-of-stock gift packs, and the rest assortments, non-car packs or transporters.
 
-## 2026-12-16 04:10 (UK): reconciliation, IXO (ixomodels.com full category list)
+## 2026-12-16 03:10 (UK): reconciliation, IXO (ixomodels.com full category list)
 
 Source: every category page of ixomodels.com (49 categories, 4,328 products, 2 seconds apart; no robots.txt on the host). Compared by IXO's reference.
 
@@ -9966,7 +9966,7 @@ Fix: CLC606N.22, RAM1000-LM1.22 and RAM1000-LM2.22, added earlier tonight withou
 
 Also checked: Solido, 0 to add (none of the 110 leads is on solido.com, which lists 1,178 products; S1812111B and S4314806B repeat held models; S2400508 is a trailer). KK Scale, 0 to add (the 13 KKDC...A numbers on kk-scale.de are second photo file names of held models).
 
-## 2026-12-16 04:25 (UK): reconciliation, Minichamps (minichamps.de product pages)
+## 2026-12-16 03:11 (UK): reconciliation, Minichamps (minichamps.de product pages)
 
 Source: minichamps.de sitemap (14,572 product URLs). 2,116 numbers there are not held; most are other brands the shop distributes. The 474 nine-digit Minichamps numbers among them were each read from the maker's product page, 2 seconds apart (properties table: Marke, Massstab, Jahr, Verfuegbarkeit; breadcrumb for the product kind). Announcement pages 01 to 17.2026 had already been used; there are none for 2025 on the site, and the paged lists are disallowed by robots.txt.
 

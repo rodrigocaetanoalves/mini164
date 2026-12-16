@@ -10,9 +10,9 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
-- 2026-12-16 04:20 UK, Claude (cloud): reconciliation, Minichamps (sitemap product pages, cars only).
-- 2026-12-16 04:05 UK, Claude (cloud): reconciliation, IXO full category crawl; blank scale fix for three IXO rows added tonight.
-- 2026-12-16 03:05 UK, Claude (cloud): reconciliation, Hot Wheels premium sets and Car Culture 2-packs from Mattel's shops.
+- 2026-12-16 03:10 UK, Claude (cloud): reconciliation, Minichamps (sitemap product pages, cars only).
+- 2026-12-16 03:00 UK, Claude (cloud): reconciliation, IXO full category crawl; blank scale fix for three IXO rows added tonight.
+- 2026-12-16 02:45 UK, Claude (cloud): reconciliation, Hot Wheels premium sets and Car Culture 2-packs from Mattel's shops.
 - 2026-12-16 overnight (Claude): FIX PHOTO METADATA block (strip EXIF/XMP/IPTC from canvas JPEGs), on its own push.
 - 2026-12-16 overnight (Claude): Catalogue and Garage open on All makers, on its own push.
 - 2026-12-16 overnight (Claude): photo upload path fix in FEATURE OWN PHOTOS and FEATURE COMMUNITY PHOTOS, on its own push.
@@ -58,9 +58,9 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
-- 2026-12-16 04:25 UK, Claude (cloud): Minichamps reconciliation, 81 rows added (app-657f9c75bf51).
-- 2026-12-16 04:10 UK, Claude (cloud): IXO reconciliation, 6 rows added; CLC606N.22, RAM1000-LM1.22, RAM1000-LM2.22 scale set to blank (app-473085d7fb84).
-- 2026-12-16 03:10 UK, Claude (cloud): Hot Wheels premium reconciliation, 21 rows added as sets (app-3e5e7768b3a2).
+- 2026-12-16 03:11 UK, Claude (cloud): Minichamps reconciliation, 81 rows added (app-657f9c75bf51).
+- 2026-12-16 03:10 UK, Claude (cloud): IXO reconciliation, 6 rows added; CLC606N.22, RAM1000-LM1.22, RAM1000-LM2.22 scale set to blank (app-473085d7fb84).
+- 2026-12-16 02:48 UK, Claude (cloud): Hot Wheels premium reconciliation, 21 rows added as sets (app-3e5e7768b3a2).
 - 2026-12-16 reconciliation: Majorette 18 car gift packs in stock on majorette.com added as set rows; assortments, out-of-stock packs and non-car packs left out. Bundle app-6896a3ea2de0.
 - 2026-12-16 reconciliation: MotorHelix 9 1:18 models not held (15 Dec run covered 1:64 only). Bundle app-cf4ffa23718d.
 - 2026-12-16 reconciliation: Inno64 3 box sets added as set rows (IN64-LBWK308-MM-BS, IN64-LBWK-SDCC26-BS, IN64-LBWK-HKTS26-BS); rest of inno-models.com already held. Bundle app-7800188a465d.
