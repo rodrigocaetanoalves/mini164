@@ -1132,8 +1132,16 @@ function rangeIsForeign(d){
   const owner = rangeOwnerOf(d);
   return !!owner && !brandSpeaksFor(owner);
 }
+/* A range named only by its scale ("Minichamps 1/43", "Bburago 1/18 Race") is shown as the maker's
+   range ("Minichamps", "Bburago Race"); the scale button does the splitting. The data keeps the full
+   name, so scales, badges and search are unchanged (Rodrigo, 16 Dec 2026). */
+function mergedLine(br){
+  if(typeof br !== "string") return br;
+  const m = /^(.*?) 1\/\d+(?: (.+))?$/.exec(br);
+  return m ? m[1] + (m[2] ? " " + m[2] : "") : br;
+}
 function lineKeyOf(d){
-  return rangeIsForeign(d) ? CROSS_PREFIX + rangeOwnerOf(d) : d.br;
+  return rangeIsForeign(d) ? CROSS_PREFIX + rangeOwnerOf(d) : mergedLine(d.br);
 }
 
 
@@ -1544,7 +1552,7 @@ function lineName(l){ return isCross(l) ? "\u00d7 " + crossMaker(l) : l; }
 function inLineOnly(d){
   return line==="__all" ? true
        : isCross(line) ? (rangeIsForeign(d) && rangeOwnerOf(d) === crossMaker(line))
-       : (d.br===line && !rangeIsForeign(d));
+       : (mergedLine(d.br)===line && !rangeIsForeign(d));
 }
 
 
@@ -1558,8 +1566,8 @@ function gapsFor(l){
 }
 
 
-const cnt=b=>DATA.filter(d=>d.br===b&&isOwned(d)).length;
-const tot=b=>DATA.filter(d=>d.br===b&&isRelease(d)).length;
+const cnt=b=>DATA.filter(d=>mergedLine(d.br)===b&&isOwned(d)).length;
+const tot=b=>DATA.filter(d=>mergedLine(d.br)===b&&isRelease(d)).length;
 
 
 const bcnt=b=>DATA.filter(d=>(b==="__all"||brandKeys(d).indexOf(b)>-1)&&isOwned(d)).length;
@@ -3673,8 +3681,8 @@ function card(d,idx){
   if(d.bond) pills.push(`<span class="pill p-bond" title="${brandsOf(d).includes("Mini GT")?"part of the Mini GT 007 line":"a car from the James Bond films"}">007</span>`);
   
 
-  if(d.br && line==="__all" && (brand==="__all" || d.br !== brand))
-    pills.push(`<span class="pill p-series">${esc(d.br)}</span>`);
+  if(d.br && line==="__all" && (brand==="__all" || mergedLine(d.br) !== brand))
+    pills.push(`<span class="pill p-series">${esc(mergedLine(d.br))}</span>`);
   
 
   if(brandsOf(d).length>1)
@@ -4767,7 +4775,7 @@ function openCard(i){
           + " <span class='est'>a separate catalogue out of the same house</span>"]];
       return [];
     })(),
-    ...(d.br && !_bs.includes(d.br) ? [["Range",d.br]] : []),
+    ...(d.br && !_bs.includes(mergedLine(d.br)) ? [["Range",mergedLine(d.br)]] : []),
     ...(d.cb ? [["Collaboration", esc(d.cb)
         + (d.cbnote ? ` <span class='est'>${esc(d.cbnote)}</span>` : "")]] : []),
     ["Release status",d.s?"Released":"Pre-order"],
@@ -5068,7 +5076,7 @@ function openCard(i){
       <div class="mchips">
         ${scalePill(d)}
         ${d.m?`<span class="pill p-series">${esc(d.m)}</span>`:""}
-        ${d.br&&!_bs2.includes(d.br)?`<span class="pill p-series">${esc(d.br)}</span>`:""}
+        ${d.br&&!_bs2.includes(mergedLine(d.br))?`<span class="pill p-series">${esc(mergedLine(d.br))}</span>`:""}
         ${d.hand&&/^(LHD|RHD|LHD\/RHD)$/i.test(String(d.hand).trim())?`<span class="pill p-series">${esc(d.hand.trim().toUpperCase())}</span>`:""}
         ${d.o===1?'<span class="pill p-own">in your collection</span>':d.o===2?'<span class="pill p-ord">on the way</span>':""}
         ${d.w&&!d.o?`<span class="pill p-want">${["","want","priority","grail"][d.w]}</span>`:""}
