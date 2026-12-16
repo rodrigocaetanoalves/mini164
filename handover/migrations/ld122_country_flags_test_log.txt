@@ -1,0 +1,85 @@
+LD-122 country flags and per-country rankings test log, 16 Dec 2026 (UK time), project zxemttgikhcusnxlfhjs
+Method: one execute_sql call: begin; [migration, dry run only]; snapshot of the global boards for the 4 real ranked members; DO block with 15 fake auth users acting via request.jwt.claims and role authenticated/anon; the block ends with RAISE so everything rolls back; then rollback.
+
+Dry run (before apply, migration inside the rolled-back transaction): 71 PASS, 0 FAIL.
+Live retest (after migration ld122_country_flags_rankings, rolled back): 71 PASS, 0 FAIL (same script, same output).
+Note: in the live retest the snapshot is taken on the live objects, so the "identical to the snapshot" check there shows that calls with no country still give the global board; the dry run is the one that compared against the boards as they were before the migration.
+Afterwards checked: 0 ld122 test users, member_settings 10 rows identical to backup.member_settings_20261216_ld122 (all show_flag true), one overload each of leaderboard and my_rank, grants authenticated and service_role only.
+Rollback script checked in a rolled-back transaction: restores leaderboard(text,text,integer,integer) and my_rank(text,text) byte-identical (md5 136c7df35a18812c1de5240119bdda87 and 97671f151e55ef7fc6e254b6535a5ee8, same as before) with the original grants, and drops show_flag and the new functions.
+
+Output (dry run and live retest):
+PASS show_flag boolean not null default true
+PASS existing member_settings rows all show_flag true
+PASS leaderboard one overload, 5 args
+PASS my_rank one overload, 3 args
+PASS leaderboard return columns unchanged
+PASS my_rank return columns unchanged
+PASS collector_countries returns (user_id uuid, country text)
+PASS ranking_countries returns (country text, ranked integer)
+PASS grants authenticated only: public.leaderboard(text,text,integer,integer,text)
+PASS grants authenticated only: public.my_rank(text,text,text)
+PASS grants authenticated only: public.collector_countries(uuid[])
+PASS grants authenticated only: public.ranking_countries()
+PASS grants authenticated only: public.my_show_flag()
+PASS grants authenticated only: public.set_show_flag(boolean)
+PASS my_show_flag and set_show_flag security invoker like my_country
+INFO snapshot entries: 200, real ranked members: 4
+PASS global leaderboard and my_rank identical to the snapshot (all 10 metrics, Mini GT brand board, paging)
+PASS blank or spaces p_country gives the global board
+PASS my_show_flag true with no member_settings row
+PASS NN sets country PT
+PASS set_show_flag(false) returns false
+PASS my_show_flag false after hiding
+PASS set_show_flag keeps country
+PASS set_show_flag(true) and country still PT
+PASS set_show_flag(null) 22023
+PASS set_show_flag inserts a row when none exists
+PASS RLS stops a member changing another member's show_flag
+PASS my_show_flag null when not signed in (authenticated role, no uid)
+PASS set_show_flag no uid 28000
+PASS collector_countries and ranking_countries empty when not signed in
+INFO FR ranked showing flags: 6, DE: 4, GB: 5
+INFO ranking_countries: FR=6,GB=5
+PASS ranking_countries lists FR (6) and GB (5), not DE (4)
+PASS collector_countries returns members showing flags (6 FR and 1 DE), not the hidden one or one without a row
+PASS collector_countries returns the country code
+PASS collector_countries null ids gives 0 rows
+PASS collector_countries empty ids gives 0 rows
+PASS collector_countries ignores ids past the first 200
+PASS collector_countries cap counts distinct non-null ids (200th kept, 201st dropped)
+PASS collector_countries hides a member who blocked the caller
+PASS collector_countries hides a member the caller blocked
+PASS FR unique board 6 rows numbered 1 to 6, hidden-flag member left out
+PASS FR board ordered by value, lower case fr accepted
+PASS country trimmed
+PASS FR boards for all 10 metrics return the 6 FR members showing flags, numbered 1 to 6
+PASS FR Mini GT brand board 6 rows numbered 1 to 6
+PASS DE board (4 ranked) returns 0 rows, floor of 5
+PASS GB board (5 ranked) returns 5 rows
+PASS UA board (1 ranked) returns 0 rows
+PASS invalid country FRA returns 0 rows
+PASS invalid country F returns 0 rows
+PASS invalid country F1 returns 0 rows
+PASS invalid country 12 returns 0 rows
+PASS invalid country France returns 0 rows
+PASS unknown metric still returns 0 rows
+PASS FR board paging limit 2 offset 2 starts at rank 3
+PASS global unique board still lists every ranked member, all countries
+PASS my_rank FR matches the FR board position, eligible 6
+PASS my_rank global matches the global board
+PASS my_rank FR Mini GT brand board eligible 6
+PASS my_rank FR value board eligible 6
+PASS my_rank DE (below floor) returns 0 rows
+PASS my_rank invalid country returns 0 rows
+PASS my_rank DE below floor returns 0 rows even for a member not taking part
+INFO rankings recomputed after privacy update, reseeding synthetic aggregates
+PASS my_rank FR for a member hiding the flag returns 0 rows
+PASS FR drops below 5 when two hide flags: board, my_rank and ranking_countries all empty for FR
+PASS FR back to 5 showing flags: board returns 5 rows
+PASS anon my_show_flag refused 42501
+PASS anon set_show_flag refused 42501
+PASS anon collector_countries refused 42501
+PASS anon ranking_countries refused 42501
+PASS anon leaderboard refused 42501
+PASS anon leaderboard global refused 42501
+PASS anon my_rank refused 42501
