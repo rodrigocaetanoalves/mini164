@@ -9748,3 +9748,15 @@ Source: Spark's own catalogue (rapi.sparkmodel.com, the API behind sparkmodel.co
 | LS18RC040 | Looksmart | Ferrari | Ferrari 296 GT3 No.50 AF CORSE Winner Macau GT Cup - FIA GT World Cup 2025 Antonio Fuoco | 1:18 | upcoming |
 
 Held: LSSET03 (set with a 1:5 helmet or display); 64SP085 (no catalogue state on the maker's site); SP903 (no catalogue state on the maker's site); 18SP408 (no catalogue state on the maker's site); SP837 (no catalogue state on the maker's site); 18SP409 (no catalogue state on the maker's site); 6020081948 (no catalogue state on the maker's site); 6020081951 (no catalogue state on the maker's site); 87AC002 (no catalogue state on the maker's site); 6020081952 (no catalogue state on the maker's site); LS1223 (umbrella entry; the lettered colour codes are added instead); LS1222 (umbrella entry; the lettered colour codes are added instead); LS1221 (umbrella entry; the lettered colour codes are added instead); LS1220 (umbrella entry; the lettered colour codes are added instead); LS1219 (umbrella entry; the lettered colour codes are added instead); LS1218 (umbrella entry; the lettered colour codes are added instead); LS1217 (umbrella entry; the lettered colour codes are added instead); 43AC030 (accessory, not a car); LSSET02 (set with a 1:5 helmet or display); LSSET01 (set with a 1:5 helmet or display).
+
+## 2026-12-16 overnight, Minichamps (minichamps.de)
+
+Source: Neuankuendigungen pages Ankuendigung-15.2026, 16-2026 and 17.2026 and each product's detail page (robots.txt allows /detail/; query strings avoided), 2 seconds apart. 39 products, none already in the catalogue.
+
+Added 38, all upcoming (pre-order, vorbestellbar), no photos (the detail pages carry none):
+- F1 2026: Williams FW48 Albon and Sainz, Spanish GP (1:43, 1:64); Audi R26 Bortoleto and Hulkenberg, Brazil and Singapore GPs (1:18, 1:43, 1:64); McLaren MCL40 Norris, Hungary and Zandvoort wins with figurine (1:18, 1:43, 1:64); Mercedes W17 Antonelli, 2nd Bahrain GP in Malaysia (1:18) and World Champion Mexico GP (1:12, 1:18, 1:43, 1:64).
+- 640261263 2-car set Mercedes W17 Antonelli and Russell (1:64), set row.
+- BMW M4 GT3 Team WRT, Valentino Rossi cars, 10 at 1:64 (2023 and 2024 races).
+Titles as the maker prints them (the Williams rows say ALTASSIAN on minichamps.de).
+
+Held: 800261912 Mercedes W17 Antonelli World Champion with figurine, pitboard and trophy; the page gives no scale.

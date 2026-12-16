@@ -89482,3 +89482,41 @@ SJ196|Spark|Spark|Ford|1:43||0|0|0||||0
 SJ197|Spark|Spark|Chevrolet|1:43||0|0|0||||0
 UK066|Spark|Spark|Toyota|1:43||0|0|0||||0
 UK067|Spark|Spark|Toyota|1:43||0|0|0||||0
+117261612|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||0|0|0||||0
+117261705|Minichamps 1/18|Minichamps|Audi|1:18||0|0|0||||0
+117261727|Minichamps 1/18|Minichamps|Audi|1:18||0|0|0||||0
+117261912|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||0|0|0||||0
+117262005|Minichamps 1/18|Minichamps|Audi|1:18||0|0|0||||0
+117262027|Minichamps 1/18|Minichamps|Audi|1:18||0|0|0||||0
+127261912|Minichamps 1/12|Minichamps|Mercedes-Benz|1:12||0|0|0||||0
+417261423|Minichamps 1/43|Minichamps|Williams|1:43||0|0|0||||0
+417261455|Minichamps 1/43|Minichamps|Williams|1:43||0|0|0||||0
+417261705|Minichamps 1/43|Minichamps|Audi|1:43||0|0|0||||0
+417261727|Minichamps 1/43|Minichamps|Audi|1:43||0|0|0||||0
+417261912|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||0|0|0||||0
+417262005|Minichamps 1/43|Minichamps|Audi|1:43||0|0|0||||0
+417262027|Minichamps 1/43|Minichamps|Audi|1:43||0|0|0||||0
+530267404|Minichamps 1/64|Minichamps|McLaren|1:64||0|0|0||||0
+530267504|Minichamps 1/64|Minichamps|McLaren|1:64||0|0|0||||0
+537262804|Minichamps 1/18|Minichamps|McLaren|1:18||0|0|0||||0
+537262904|Minichamps 1/18|Minichamps|McLaren|1:18||0|0|0||||0
+537265304|Minichamps 1/43|Minichamps|McLaren|1:43||0|0|0||||0
+537265404|Minichamps 1/43|Minichamps|McLaren|1:43||0|0|0||||0
+640232046|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640232246|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640232446|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640232546|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640232646|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640232746|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640232846|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640242346|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640242546|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640242746|Minichamps 1/64|Minichamps|BMW|1:64||0|0|0||||0
+640261263|Minichamps 1/64|Minichamps|Mercedes-Benz|1:64||0|1|0||||0
+640261423|Minichamps 1/64|Minichamps|Williams|1:64||0|0|0||||0
+640261455|Minichamps 1/64|Minichamps|Williams|1:64||0|0|0||||0
+640261705|Minichamps 1/64|Minichamps|Audi|1:64||0|0|0||||0
+640261727|Minichamps 1/64|Minichamps|Audi|1:64||0|0|0||||0
+640261912|Minichamps 1/64|Minichamps|Mercedes-Benz|1:64||0|0|0||||0
+640262005|Minichamps 1/64|Minichamps|Audi|1:64||0|0|0||||0
+640262027|Minichamps 1/64|Minichamps|Audi|1:64||0|0|0||||0
