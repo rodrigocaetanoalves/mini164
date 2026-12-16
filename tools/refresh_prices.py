@@ -75,6 +75,10 @@ SHOP_COUNTRY = {
     # >>> LD-113 (15 Dec 2026, Rodrigo approved 19:55 UK): KidBX, Berlin. Not the Japanese KidBox.
     "KidBX": "DE",
     # <<< LD-113
+    # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
+    "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
+    "O Mundo das Minis": "BR", "Artminis": "BR", "Star Hobby": "JP",
+    # <<< LD-111 page-only shops
 }
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
@@ -661,6 +665,82 @@ def page_refresh(a, catalogue, seed, prev, today, result):
 # <<< LD-111
 
 
+# >>> LD-111 page-only shops (16 December 2026, Rodrigo approved 13:34 UK)
+# Daily Diecast (SG), DreamDiecast and 1isto64 (IN), O Mundo das Minis and Artminis (BR) and Star Hobby (JP) have no
+# product feed either. tools/page_only_reader.py reads their public pages with the same rules (robots.txt first,
+# 2 seconds between requests, stop on a block), returns the same Shopify-shaped products, and marks the trial holds
+# (giftpacks, playsets, accessories, bundles with a shirt, pin or trophy, placeholder prices). They are judged by the
+# same read_shop and name and scale check as the LD-111 page shops above.
+def page_only_refresh(a, catalogue, seed, prev, today, result):
+    try:
+        import page_only_reader as por
+    except Exception as e:
+        print("page-only shops OFF (%s)" % e, file=sys.stderr)
+        return
+    todo = [s for s in por.LIVE if not a.only or a.only == s]
+    if not todo:
+        return
+    rate_date, rates = fx_rates({por.SHOPS[s]["currency"] for s in todo})
+    WORLD_BRAND_CHECK.update(todo)
+    saved_crawl, saved_url = crawl, Collector.url_of
+    for shop in todo:
+        cfg = por.SHOPS[shop]
+        host, cur = cfg["host"], cfg["currency"]
+        old = prev.get("shops", {}).get(shop, {})
+        rate = rates.get(cur)
+        entry, info, products = None, "the exchange rate could not be read", []
+        if rate:
+            try:
+                products, pinfo = por.crawl_shop(shop, PAGE_CACHE, fresh=True)
+            except Exception as e:
+                products, pinfo = [], {"complete": False, "errors": [type(e).__name__]}
+            if not pinfo.get("complete") or len(products) < 30:
+                info = "the shop's pages did not all come back (%s)" % ("; ".join(pinfo.get("errors") or pinfo.get("refused") or [pinfo.get("stopped") or "incomplete"])[:160])
+            else:
+                url_of_map = {}
+                for p in products:
+                    url_of_map[(host, p["handle"])] = p["url"]
+                    TITLE_OF[(host, p["handle"])] = p["title"]
+                    fl = listing_tags.desc_flags(p.get("body_html"))
+                    if fl:
+                        DESC_FLAGS[(host, p["handle"])] = fl
+                globals()["crawl"] = lambda h, cache=None, collections=None, currency=None, _p=products: _p
+                Collector.url_of = lambda self, h, _m=url_of_map: _m.get((self.host, h), "https://%s/%s" % (self.host, h))
+                try:
+                    entry, info = read_shop(shop, host, cur, catalogue, seed, prev, today, None,
+                                            lambda price, url, _r=rate: [to_gbp(price, _r), url, round(price, 2)], None)
+                finally:
+                    globals()["crawl"] = saved_crawl
+                    Collector.url_of = saved_url
+        if entry is not None:
+            verified, code_only, doubtful = check_names(entry, products)
+            if doubtful:
+                print("  %s: %d doubtful by name or scale, not written" % (shop, len(doubtful)))
+            entry.update({"fx": True, "currency": cur, "rate": rate, "rate_date": rate_date,
+                          "rate_source": "ECB reference rate via frankfurter.dev"})
+            if code_only:
+                entry["lowconf"] = code_only
+            result["shops"][shop] = entry
+            print("%-22s %5d products | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock | %s, %.4f per GBP (%s)"
+                  % (shop, entry["products"], info["in"], info["sold_out"], info["not_listed"], info["new"], cur, rate, rate_date))
+            continue
+        print(shop, "NOT READ:", info, file=sys.stderr)
+        kept = {"ok": False, "fx": True, "currency": cur, "why": info}
+        if old.get("ok") or (old.get("in") and old.get("checked")):
+            kept["checked"] = old.get("checked")
+            kept["out"] = old.get("out", {})
+            kept["stale"] = True
+            for k in ("in", "sp", "lowconf"):
+                if k in old:
+                    kept[k] = old[k]
+            kept.update({"rate": old.get("rate"), "rate_date": old.get("rate_date")})
+        else:
+            kept["fx"] = False
+            kept["asof"] = old.get("asof")
+        result["shops"][shop] = kept
+# <<< LD-111 page-only shops
+
+
 # ---- Mach Run (WooCommerce) --------------------------------------------------
 MACHRUN_CATEGORY = 46   # product-category/model-cars/mini-gt
 MR_MAKES = r'(porsche|datsun|nissan|skyline|ferrari|mclaren|lamborghini|ford|bmw|toyota|mazda|honda|mercedes|maybach|lancia|pagani|bentley|bugatti|ruf|chevrolet|audi|land rover|acura)'
@@ -984,6 +1064,7 @@ def main():
 
     machrun_refresh(a, catalogue, marques, prev, today, result)
     page_refresh(a, catalogue, seed, prev, today, result)
+    page_only_refresh(a, catalogue, seed, prev, today, result)   # LD-111 page-only shops (16 Dec 2026)
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}
