@@ -1,0 +1,15 @@
+<!-- FIX IOS ZOOM (16 Dec 2026, Claude; Rodrigo saw clipped and zoomed screens in the iPhone app): iPhone and iPad (Safari, the home-screen app and the myMINI164 app) zoom the page in when a text box under 16px is tapped and then stay zoomed, which pushes the right-hand side of sheets and cards off the screen. On Apple touch devices only, the viewport is held at the page width (maximum-scale=1). Safari still lets people pinch to zoom; double-tap zoom is turned off with touch-action: manipulation so taps on buttons stay taps. Other phones and computers are not touched. -->
+<style>
+html.m164-iosz{touch-action:manipulation}
+</style>
+<script>
+(function(){
+  var ua=navigator.userAgent||"", ios=/iP(hone|ad|od)/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)||(function(){ try{ return !!(window.Capacitor&&window.Capacitor.getPlatform&&window.Capacitor.getPlatform()==="ios"); }catch(e){ return false; } })();
+  if(!ios) return;
+  document.documentElement.classList.add("m164-iosz");
+  var m=document.querySelector('meta[name="viewport"]');
+  if(!m){ m=document.createElement("meta"); m.setAttribute("name","viewport"); document.head.appendChild(m); }
+  m.setAttribute("content","width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover");
+})();
+</script>
+<!-- /FIX IOS ZOOM -->

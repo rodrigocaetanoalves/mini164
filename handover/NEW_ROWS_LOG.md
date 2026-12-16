@@ -10008,3 +10008,9 @@ Checked 15:00 to 15:07 UK, 2 seconds between requests. No rows added.
 - Kaido House: every KHMG number in the shop is held. The newest item not held is the DGK 3 pack bundle (KHMG324, KHMG201, both held, and an enamel pin), a shop bundle, not added.
 - Hot Wheels premium: creations.mattel.com (2,853 products) and shop.mattel.com (9,436) have no product added since last night's snapshot. JBY87, JBY88, JBY90, JKY33 and HMV16 are still not on either shop.
 - Minichamps: no announcement after 17.2026; the sitemap has the same 15,600 URLs as on 15 Dec.
+
+## 16 Dec 2026, 23:10 UK: Claude (Cowork), HW26-JTK03
+
+| Code | Title | Source | State |
+| --- | --- | --- | --- |
+| HW26-JTK03 | Hot Wheels TGR Haas F1 Team VF-26 - Esteban Ocon | Rodrigo's copy: card front and back photographed 16 Dec (JTK03, Asst. HRV11, F1 2026, (c)2026 Mattel) | released |

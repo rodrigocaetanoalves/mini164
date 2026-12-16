@@ -1,0 +1,20 @@
+{
+  "code": "HW26-JTK03",
+  "brand": "Formula 1",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "marque": "Haas",
+  "title": "Hot Wheels TGR Haas F1 Team VF-26 - Esteban Ocon",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2026,
+  "box": 2026,
+  "family": "Formula One Collection",
+  "source": "rodrigo-list",
+  "photo": false,
+  "brands": "Hot Wheels",
+  "extra": {
+    "fam": "Formula One Collection"
+  }
+}
