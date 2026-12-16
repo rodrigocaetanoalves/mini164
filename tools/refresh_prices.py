@@ -838,6 +838,56 @@ def machrun_refresh(a, catalogue, marques, prev, today, result):
           % (shop, len(products), matched, len(ins), unmatched, skipped))
 
 
+# >>> LD-119 (16 Dec 2026): drop price keys that are no longer in the live catalogue.
+# catalogue_publish.txt still holds renamed keys that were held back (HW-F1-2024-11 and the
+# 9 old Car Culture twin pack keys), so they kept a price. The live catalogue is the bundle
+# that index.html loads (APP_URL). If that bundle cannot be read, nothing is dropped.
+def live_catalogue_codes(catalogue):
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    try:
+        html = open(os.path.join(root, "index.html"), encoding="utf-8").read()
+        m = re.search(r'APP_URL\s*=\s*"(p/app-[0-9a-f]+\.js)"', html)
+        if not m:
+            return None
+        bundle = open(os.path.join(root, m.group(1)), encoding="utf-8").read()
+    except OSError:
+        return None
+    live = {c for c in catalogue if c and c in bundle}
+    return live if len(live) > len(catalogue) // 2 else None   # a bad read never empties the file
+
+
+def drop_keys_not_live(result, titles_path, catalogue):
+    live = live_catalogue_codes(catalogue)
+    if live is None:
+        print("live catalogue bundle not read, no keys dropped")
+        return
+    gone = set()
+    for shop, v in result.get("shops", {}).items():
+        if not isinstance(v, dict):
+            continue
+        for sect in ("in", "out", "sp"):
+            if isinstance(v.get(sect), dict):
+                for c in [c for c in v[sect] if c not in live]:
+                    del v[sect][c]
+                    gone.add(c)
+        if isinstance(v.get("lowconf"), list):
+            keep = [c for c in v["lowconf"] if not isinstance(c, str) or c in live]
+            gone.update(c for c in v["lowconf"] if isinstance(c, str) and c not in live)
+            v["lowconf"] = keep
+    if titles_path and os.path.exists(titles_path):
+        t = json.load(open(titles_path, encoding="utf-8"))
+        for shop, rows in (t.get("shops") or {}).items():
+            if isinstance(rows, dict):
+                for c in [c for c in rows if c not in live]:
+                    del rows[c]
+                    gone.add(c)
+        with open(titles_path + ".tmp", "w", encoding="utf-8") as f:
+            json.dump(t, f, separators=(",", ":"), ensure_ascii=False)
+        os.replace(titles_path + ".tmp", titles_path)
+    print("keys not in the live catalogue dropped: %d %s" % (len(gone), " ".join(sorted(gone))))
+# <<< LD-119
+
+
 def main():
 
     ap = argparse.ArgumentParser()
@@ -948,6 +998,7 @@ def main():
     for _s, _v in result["shops"].items():
         if SHOP_COUNTRY.get(_s):
             _v["cc"] = SHOP_COUNTRY[_s]
+    drop_keys_not_live(result, a.titles_out, catalogue)   # LD-119
     tmp = a.out + ".tmp"
     with open(tmp, "w") as f:
         json.dump(result, f, separators=(",", ":"), ensure_ascii=False)
