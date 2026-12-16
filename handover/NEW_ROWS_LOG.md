@@ -9621,3 +9621,130 @@ The site showed HW27-JTK02 as upcoming, but its catalogue_publish.txt line (sent
 | Field | Before | After |
 |---|---|---|
 | released (publish line) | 1 | 0 |
+
+## 2026-12-16 03:20 (UK): Spark and LookSmart, 118 rows (overnight sweep)
+
+Source: Spark's own catalogue (rapi.sparkmodel.com, the API behind sparkmodel.com; 10 pages of 100, 2 seconds apart), rank 1. The morning's Spark and LookSmart rows came from shop leads checked against this catalogue; tonight the maker's newest 1,000 models were read directly and every Spark and LookSmart car not in the catalogue was added. 117 are upcoming (the maker marks them in development or coming soon), 1 released (among its latest models). No photos, as with the morning rows. Lettered colour codes (LS1217A and so on) are their own rows, as 64SP007-A to -F already are. Schuco models and 1:5 helmets were left out.
+
+| Code | Brand | Marque | Maker's name | Scale | Status |
+|---|---|---|---|---|---|
+| LS1237B | Looksmart | Bugatti | Bugatti Tourbillon - Doré | 1:12 | upcoming |
+| LS1226B | Looksmart | Lamborghini | Lamborghini Revuelto SV - Azzurro Tethys | 1:12 | upcoming |
+| LS1226A | Looksmart | Lamborghini | Lamborghini Revuelto SV - Rosso Efesto | 1:12 | upcoming |
+| LS1237C | Looksmart | Bugatti | Bugatti Tourbillon - Argent | 1:12 | upcoming |
+| LS1237A | Looksmart | Bugatti | Bugatti Tourbillon - Launch Version | 1:12 | upcoming |
+| LS1236 | Looksmart | Bugatti | Bugatti FKP Hommage - Launch Version | 1:12 | upcoming |
+| LS1232 | Looksmart | Bugatti | Bugatti Destrier - Sapphier Celeste | 1:12 | upcoming |
+| LS1235 | Looksmart | Ferrari | Ferrari 296 Challenge Evo - Launch Livery | 1:12 | upcoming |
+| LS18RC053 | Looksmart | Ferrari | Ferrari 296 Challenge Evo - Launch Livery | 1:18 | upcoming |
+| LSRC302 | Looksmart | Ferrari | Ferrari 296 Challenge Evo - Launch Livery | 1:43 | upcoming |
+| LS18RC052 | Looksmart | Ferrari | Ferrari 499P - No. 90 Asian Le Mans Series 2026 - Winner Le Castellet 4h L. Perez Companc - Y. Ye - N. Nielsen | 1:18 | upcoming |
+| LSRC301 | Looksmart | Ferrari | Ferrari 499P - No. 90 Asian Le Mans Series 2026 - Winner Le Castellet 4h L. Perez Companc - Y. Ye - N. Nielsen | 1:43 | upcoming |
+| LS64047 | Looksmart | Ferrari | Ferrari 499P - No. 90 Asian Le Mans Series 2026 - Winner Le Castellet 4h L. Perez Companc - Y. Ye - N. Nielsen | 1:64 | upcoming |
+| LS1231 | Looksmart | Bugatti | Bugatti Brouillard | 1:12 | upcoming |
+| SJ197 | Spark | Chevrolet | Chevrolet Corvette Z06 GT3.R No.2 Johor Motorsports Racing - JMR 4th Suzuka 1000km 2026 A. Sims - S. McLaughlin - N. Catsburg Limited 300 | 1:43 | upcoming |
+| SJ196 | Spark | Ford | Ford Mustang GT3 EVO No.64 Miedecke Motorsport By Team MPC 2nd Suzuka 1000km 2026 C. Mies - D. Olsen - F. Vervisch Limited 300 | 1:43 | upcoming |
+| 12SP014 | Spark | Porsche | Porsche GT3 R No.8 AO Racing Winner Suzuka 1000km 2026 L. Heinrich - A. Picariello - J. Andlauer (With pit board) | 1:12 | upcoming |
+| LS18F1093 | Looksmart | Ferrari | Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc | 1:18 | upcoming |
+| LSF1094 | Looksmart | Ferrari | Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc | 1:43 | upcoming |
+| LS64046 | Looksmart | Ferrari | Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc | 1:64 | upcoming |
+| 18S1357 | Spark | Oreca | Oreca 07 - Gibson No.24 NIELSEN RACING Le Mans 24H 2026 E. Pearson - D. H. Hansson - J. Doohan | 1:18 | upcoming |
+| LS64045 | Looksmart | Ferrari | Ferrari SF-26 No.16 Italian GP 2026 Charles Leclerc | 1:64 | upcoming |
+| LS64044 | Looksmart | Ferrari | Ferrari SF-26 No.44 Italian GP 2026 Lewis Hamilton | 1:64 | upcoming |
+| LS18RC047 | Looksmart | Ferrari | Ferrari 296 GT Modificata - Launch Version | 1:18 | upcoming |
+| LSRC234 | Looksmart | Ferrari | Ferrari 296 GT Modificata - Launch Version | 1:43 | upcoming |
+| LS18F1092 | Looksmart | Ferrari | Ferrari SF-26 No.16 Italian GP 2026 Charles Leclerc | 1:18 | upcoming |
+| LSF1093 | Looksmart | Ferrari | Ferrari SF-26 No.16 Italian GP 2026 Charles Leclerc | 1:43 | upcoming |
+| LS18F1091 | Looksmart | Ferrari | Ferrari SF-26 No.44 Italian GP 2026 Lewis Hamilton | 1:18 | upcoming |
+| LSF1092 | Looksmart | Ferrari | Ferrari SF-26 No.44 Italian GP 2026 Lewis Hamilton | 1:43 | upcoming |
+| S5426 | Spark | Porsche | Porsche 930 Turbo 3.0 silver | 1:43 | upcoming |
+| S5424 | Spark | Porsche | Porsche 964 Carrera RS red | 1:43 | upcoming |
+| S5423 | Spark | Porsche | Porsche 964 Turbo S Lightweight Speedyellow | 1:43 | upcoming |
+| LSRC232 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.70 AF Corse 24H Spa 2026 C. Toledo - M. Molina - M. Vaxivière - P. Dempsey | 1:43 | upcoming |
+| LSRC231 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.60 JMW Motorsport 24H Spa 2026 T. Kiefer - R. Ineichen - T. Heinemann - P.-L. Chovet | 1:43 | upcoming |
+| LSRC230 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.71 Selected Car Racing 24H Spa 2026 F. Schandorff - M. Ebdrup - S. Birch - C. Laursen | 1:43 | upcoming |
+| LSRC229 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.52 AF Corse 24H Spa 2026 M. Zagazeta - J. Machiels - G. Stadsbader - F. Braschi | 1:43 | upcoming |
+| LSRC228 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.45 Rinaldi Racing 24H Spa 2026 R. Duran - D. Medler - D. Perel - A. Balzan | 1:43 | upcoming |
+| LSRC227 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.74 Kessel Racing 10th 24H Spa 2026 D. Blattner - M. Jaubert - D. Marschall - B. Tuck | 1:43 | upcoming |
+| LSRC226 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.50 AF Corse 5th 24H Spa 2026 L. Wadoux - A. Leclerc - S. Gelael | 1:43 | upcoming |
+| LS18RC045 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.51 AF Corse 3rd 24H Spa 2026 A. Rovera - N. Nielsen - T. Mosca | 1:18 | upcoming |
+| LSRC225 | Looksmart | Ferrari | Ferrari 296 GT3 EVO No.51 AF Corse 3rd 24H Spa 2026 A. Rovera - N. Nielsen - T. Mosca | 1:43 | upcoming |
+| 64S231 | Spark | Ford | Ford MK2 No.8 Le Mans 24H 1966 F. Gardner - J. Whitmore | 1:64 | upcoming |
+| 64S230 | Spark | Ford | Ford MK2 No.7 Le Mans 24H 1966 G. Hill - B. Muir | 1:64 | upcoming |
+| 64S229 | Spark | Ford | Ford MK2 No.6 Le Mans 24H 1966 M. Andretti - L. Bianchi | 1:64 | upcoming |
+| 64S228 | Spark | Ford | Ford MK2 No.4 Le Mans 24H 1966 M. Donohue - P. Hawkins | 1:64 | upcoming |
+| 64S227 | Spark | Ford | Ford MK2 No.3 Le Mans 24H 1966 D. Gurney - J. Grant | 1:64 | upcoming |
+| 64S226 | Spark | Ford | Ford MK2 No.5 3rd Le Mans 24H 1966 R. Bucknum - D. Hutcherson | 1:64 | upcoming |
+| 64S225 | Spark | Ford | Ford MK2 No.1 2nd Le Mans 24H 1966 K. Miles - D. Hulme | 1:64 | upcoming |
+| 64LM66 | Spark | Ford | Ford MK2 No.2 Winner Le Mans 24H 1966 B. McLaren - C. Amon | 1:64 | upcoming |
+| SF373 | Spark | Renault | Renault 5 Turbo No.4 Tour Auto 1980 J. Ragnotti - JM. Andrié Limited 300 | 1:43 | upcoming |
+| LS1230 | Looksmart | Ferrari | Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc | 1:12 | upcoming |
+| LS64040LM | Looksmart | Ferrari | Ferrari 499P - No. 83 AF Corse 7th Le Mans 24H 2026 Y. Ye - R. Kubica - P. Hanson | 1:64 | upcoming |
+| LS64039LM | Looksmart | Ferrari | Ferrari 499P - No. 51 Ferrari - AF Corse 5th Le Mans 24H 2026 A. Pier Guidi - J. Calado - A. Giovinazzi | 1:64 | upcoming |
+| LS64038LM | Looksmart | Ferrari | Ferrari 499P - No. 50 Ferrari - AF Corse Le Mans 24H 2026 A. Fuoco - N. Nielsen - M. Molina | 1:64 | upcoming |
+| LS1228 | Looksmart | Ferrari | Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner | 1:12 | upcoming |
+| LS64036 | Looksmart | Ferrari | Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton | 1:64 | upcoming |
+| SF267 | Spark | Peugeot | Peugeot 505 No.17 'Hertz' production 1982 AC Verney Limited 300 | 1:43 | upcoming |
+| LS18F1083 | Looksmart | Ferrari | Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton | 1:18 | upcoming |
+| SF353 | Spark | Renault | Renault 5 Alpine No.35 Production 1600 1980 Joël Gouhier Limited 300 | 1:43 | upcoming |
+| LS1221A | Looksmart | Ferrari | Ferrari 458 Speciale - Rosso Corsa with Nart Livery | 1:12 | upcoming |
+| LS1220C | Looksmart | Ferrari | Ferrari 296 Speciale A - Blu Corsa | 1:12 | upcoming |
+| LS1220B | Looksmart | Ferrari | Ferrari 296 Speciale A - Rosso Magma with white livery | 1:12 | upcoming |
+| LSRC222 | Looksmart | Ferrari | Ferrari 296 GT3 Evo No.14 Emil Frey Racing DTM 2026 Matteo Cairoli | 1:43 | upcoming |
+| SG596 | Spark | Lamborghini | Lamborghini Temerario GT3 No.130 Red Bull Team Abt DTM 2026 Luca Engstler Limited 300 | 1:43 | upcoming |
+| SG593 | Spark | Mercedes-Benz | Mercedes-AMG GT3 Evo No.84 Mercedes-AMG Team Landgraf DTM 2026 Tom Kalender Limited 300 | 1:43 | upcoming |
+| SG590 | Spark | Lamborghini | Lamborghini Temerario GT3 No.63 TGI Team Lamborghini by GRT DTM 2026 Mirko Bortolotti Limited 300 | 1:43 | upcoming |
+| SG589 | Spark | Mercedes-Benz | Mercedes-AMG GT3 Evo No.48 Mercedes-AMG Team Mann-Filter DTM 2026 Jules Gounon Limited 300 | 1:43 | upcoming |
+| SG586 | Spark | McLaren | McLaren 720S GT3 Evo No.25 Dörr Motorsport DTM 2026 Ben Dörr Limited 300 | 1:43 | upcoming |
+| SG585 | Spark | Mercedes-Benz | Mercedes-AMG GT3 Evo No.22 Mercedes-AMG Team Landgraf DTM 2026 Lucas Auer Limited 300 | 1:43 | upcoming |
+| SG584 | Spark | Lamborghini | Lamborghini Temerario GT3 No.19 TGI Team Lamborghini by GRT DTM 2026 Maximilian Paul Limited 300 | 1:43 | upcoming |
+| SG583 | Spark | McLaren | McLaren 720S GT3 Evo No.16 Dörr Motorsport DTM 2026 Timo Glock Limited 300 | 1:43 | upcoming |
+| SG582 | Spark | BMW | BMW M4 GT3 Evo No.11 Schubert Motorsport DTM 2026 Marco Wittmann Limited 300 | 1:43 | upcoming |
+| SG581 | Spark | Lamborghini | Lamborghini Temerario GT3 No.10 Red Bull Team Abt DTM 2026 Marco Mapelli Limited 300 | 1:43 | upcoming |
+| SG580 | Spark | Aston Martin | Aston Martin Vantage AMR GT3 Evo No.8 Comtoyou Racing DTM 2026 Nicolas Baert Limited 300 | 1:43 | upcoming |
+| SG579 | Spark | Aston Martin | Aston Martin Vantage AMR GT3 Evo No.7 Comtoyou Racing DTM 2026 Nicki Thiim Limited 300 | 1:43 | upcoming |
+| SG578 | Spark | BMW | BMW M4 GT3 Evo No.3 Schubert Motorsport DTM 2026 Kelvin van der Linde Limited 300 | 1:43 | upcoming |
+| LS1223C | Looksmart | Ferrari | Ferrari F12 TDF - Azzurro La Plata with French Livery | 1:12 | upcoming |
+| LS1223B | Looksmart | Ferrari | Ferrari F12 TDF - Rosso Corsa | 1:12 | upcoming |
+| LS1223A | Looksmart | Ferrari | Ferrari F12 TDF - Giallo Tristrato | 1:12 | upcoming |
+| LS1222C | Looksmart | Ferrari | Ferrari 458 Speciale A - Bianco Fuji with Nart Livery | 1:12 | upcoming |
+| LS1222B | Looksmart | Ferrari | Ferrari 458 Speciale A - Rosso Corsa with Nart Livery | 1:12 | upcoming |
+| LS1222A | Looksmart | Ferrari | Ferrari 458 Speciale A - Giallo Tristrato with Nart Livery | 1:12 | upcoming |
+| LS1221C | Looksmart | Ferrari | Ferrari 458 Speciale - Bianco Fuji with Italian Tricolore Livery | 1:12 | upcoming |
+| LS1221B | Looksmart | Ferrari | Ferrari 458 Speciale - Giallo Modena with Racing Livery | 1:12 | upcoming |
+| LS1220A | Looksmart | Ferrari | Ferrari 296 Speciale A - Rosso Dino | 1:12 | upcoming |
+| LS1219C | Looksmart | Ferrari | Ferrari 296 Speciale - Bianco Artico with Red Livery | 1:12 | upcoming |
+| LS1219B | Looksmart | Ferrari | Ferrari 296 Speciale - Piloti Ferrari | 1:12 | upcoming |
+| LS1219A | Looksmart | Ferrari | Ferrari 296 Speciale - Verde Nurburgring with White Livery | 1:12 | upcoming |
+| LS1218C | Looksmart | Ferrari | Ferrari 849 Testarossa Spider - Grigio Competizione | 1:12 | upcoming |
+| LS1218B | Looksmart | Ferrari | Ferrari 849 Testarossa Spider - Rosso Corsa | 1:12 | upcoming |
+| LS1218A | Looksmart | Ferrari | Ferrari 849 Testarossa Spider - Giallo Modena | 1:12 | upcoming |
+| LS1217C | Looksmart | Ferrari | Ferrari 849 Testarossa - Rosso Corsa | 1:12 | upcoming |
+| LS1217B | Looksmart | Ferrari | Ferrari 849 Testarossa - Giallo Ambra | 1:12 | upcoming |
+| LS1217A | Looksmart | Ferrari | Ferrari 849 Testarossa - Rosso Fiammante | 1:12 | upcoming |
+| UK067 | Spark | Toyota | Speedworks Corolla Racing - No.7 - Toyota Corolla GR Sport BTCC - 2026 Ryan Bensley Limited 500 | 1:43 | upcoming |
+| UK066 | Spark | Toyota | Speedworks Corolla Racing - No.66 - Toyota Corolla GR Sport BTCC - 2026 Josh Cook Limited 500 | 1:43 | upcoming |
+| LS18F1082 | Looksmart | Ferrari | Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc | 1:18 | upcoming |
+| LS64033 | Looksmart | Ferrari | Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc | 1:64 | upcoming |
+| LS64031 | Looksmart | Ferrari | Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc | 1:64 | upcoming |
+| LS64032 | Looksmart | Ferrari | Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton | 1:64 | upcoming |
+| LS64030 | Looksmart | Ferrari | Ferrari 296 GT3 No.83 Harmony Racing Macau GT Cup - FIA GT World Cup 2025 Ye Yifei | 1:64 | upcoming |
+| LS64029 | Looksmart | Ferrari | Ferrari 296 GT3 No.50 AF CORSE Winner Macau GT Cup - FIA GT World Cup 2025 Antonio Fuoco | 1:64 | upcoming |
+| LS18F1081 | Looksmart | Ferrari | Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton | 1:18 | upcoming |
+| LSF1081 | Looksmart | Ferrari | Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton | 1:43 | upcoming |
+| LS18F1080 | Looksmart | Ferrari | Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc | 1:18 | upcoming |
+| SG1039 | Spark | BMW | BMW 325i E36 No.184 33rd Nurburgring 24H 1992 T. Voigt - C. Mühlberger - D. Möller-Sonntag Limited 300 | 1:43 | upcoming |
+| SG1038 | Spark | Porsche | Porsche 911 964 Carrera RS No.7 9th Nurburgring 24H 1992 W. Röhrl - A. Bovensiepen - R. Kussmaul - G. Memminger Limited 300 | 1:43 | upcoming |
+| 64SP006-F | Spark | Porsche | Porsche 911(993) RS (White) | 1:64 | upcoming |
+| 64SP006-E | Spark | Porsche | Porsche 911(964) 3.6 RS (White) | 1:64 | upcoming |
+| 64SP006-D | Spark | Porsche | Porsche 911 3.0 RSR (White with black wheels) | 1:64 | upcoming |
+| 64SP006-C | Spark | Porsche | Porsche 911 3.0 RS (White with gold stripe) | 1:64 | upcoming |
+| 64SP006-B | Spark | Porsche | Porsche 911 2.8 RSR (White with red stripe) | 1:64 | upcoming |
+| 64SP006-A | Spark | Porsche | Porsche 911 2.7 RS Lightweight (White with green stripe) | 1:64 | upcoming |
+| S9681 | Spark | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team Abu Dhabi GP 2025 Isack Hadjar (with pit board) | 1:43 | released |
+| S7785 | Spark | Aston Martin | Aston Martin Valhalla 2026 | 1:43 | upcoming |
+| LS1216 | Looksmart | Ferrari | Ferrari SF-25 No.16 2nd Monaco GP 2025 Charles Leclerc | 1:12 | upcoming |
+| 18S1117 | Spark | Racing Bulls | Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team 6th Las Vegas GP 2025 Isack Hadjar | 1:18 | upcoming |
+| LS18RC040 | Looksmart | Ferrari | Ferrari 296 GT3 No.50 AF CORSE Winner Macau GT Cup - FIA GT World Cup 2025 Antonio Fuoco | 1:18 | upcoming |
+
+Held: LSSET03 (set with a 1:5 helmet or display); 64SP085 (no catalogue state on the maker's site); SP903 (no catalogue state on the maker's site); 18SP408 (no catalogue state on the maker's site); SP837 (no catalogue state on the maker's site); 18SP409 (no catalogue state on the maker's site); 6020081948 (no catalogue state on the maker's site); 6020081951 (no catalogue state on the maker's site); 87AC002 (no catalogue state on the maker's site); 6020081952 (no catalogue state on the maker's site); LS1223 (umbrella entry; the lettered colour codes are added instead); LS1222 (umbrella entry; the lettered colour codes are added instead); LS1221 (umbrella entry; the lettered colour codes are added instead); LS1220 (umbrella entry; the lettered colour codes are added instead); LS1219 (umbrella entry; the lettered colour codes are added instead); LS1218 (umbrella entry; the lettered colour codes are added instead); LS1217 (umbrella entry; the lettered colour codes are added instead); 43AC030 (accessory, not a car); LSSET02 (set with a 1:5 helmet or display); LSSET01 (set with a 1:5 helmet or display).

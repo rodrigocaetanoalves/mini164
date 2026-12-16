@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 16 Dec 2026, 03:10 UK: Claude. Overnight queue (Cowork, for Rodrigo): new-releases sweep maker by maker from the makers' own sites, then pre-order flips, needs_code re-check, Hot Wheels F1 singles. One maker per push. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only unless noted. Member data not touched.
 - 16 Dec 2026, 02:30 UK: Claude. HW27-JTK02 publish line: released 1 to 0 to match the site (upcoming; no tracked shop has it in stock). Files: catalogue_publish.txt (root and builder/src), handover. No other row changed.
 - 16 Dec 2026, 01:10 UK: Claude. Hot Wheels F1 single cars of the 2026 grid (Formula One Collection (2027)), starting with HW27-JTK02 from Mattel's collector listing. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only.
 - 16 Dec 2026, 00:30 UK: Claude. Hot Wheels F1: add Mattel-coded F1 products we lack (2026 Season Display Set, team 2-Packs, 5-Pack, 10-Pack, 2025 Creations sets); 2026 grid cars with no Mattel code go to handover/needs_code.csv. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only.
@@ -51,6 +52,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 16 Dec 2026, 03:20 UK: Claude. Bundle app-f9c15ce13d03.js. Spark 44 and LookSmart 74 rows from Spark's own catalogue, 117 upcoming, 1 released. New rows only.
 - 16 Dec 2026, 02:35 UK: Claude. No bundle change (app-8eb4c3bf152a.js). HW27-JTK02 publish line released 1 to 0, matching the site's upcoming status; no tracked shop has it in stock. Backup handover/ROW_BACKUP_20261216_HW27-JTK02_publish.json.
 - 16 Dec 2026, 02:15 UK: Claude. Bundle app-8eb4c3bf152a.js. HW27-JTK02: Mattel's collector listing in the note and colour Night Sky; still upcoming. No other 2026-grid Hot Wheels F1 single found at Mattel or the tracked shops. Backup handover/ROW_BACKUP_20261216_HW27-JTK02.json.
 - 16 Dec 2026, 00:50 UK: Claude. Bundle app-123ee92c323e.js. 15 Hot Wheels Formula 1 sets from Mattel's own shops (HW26-JRB41 upcoming, ten team 2-Packs HW26-JMM91 to HW26-JMN00, HW26-JLN11, HW26-JMM24, HW25-JRB39, HW25-JRB40). 14 announced 2026 cars with no Mattel code went to handover/needs_code.csv. New rows only.
