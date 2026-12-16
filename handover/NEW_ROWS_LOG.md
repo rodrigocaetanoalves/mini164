@@ -9952,3 +9952,16 @@ Matchbox Collectors: 0 to add. All 15 Matchbox codes not held are playsets, RC, 
 Kaido House (logged late): 0 to add. Products not held are a two-pack, a bundle, merchandise and codeless customs.
 
 Correction to the Majorette entry above: 57 Majorette numbers in the shop are not held, not 36 assortment numbers. They are 1 with no printed scale (8504105001), 8 out-of-stock gift packs, and the rest assortments, non-car packs or transporters.
+
+## 2026-12-16 04:10 (UK): reconciliation, IXO (ixomodels.com full category list)
+
+Source: every category page of ixomodels.com (49 categories, 4,328 products, 2 seconds apart; no robots.txt on the host). Compared by IXO's reference.
+
+IXO Models: 193 references not held. Added 6, released: 18RMC269A.22, 18RMC269B.22, 18RMC270A.22, 18RMC270B.22 (1:18, Rallye Monte-Carlo 2026, scale printed on the product page), CLC693N.22 Mercedes-Benz 200T (S123) Taxi Germany and RAM980LQ.22 Alpine A110 RGT #67 (no scale printed; scale left blank, as for the rest of the CLC and RAM ranges). Photos from the maker's product images for four; the other two have none on the site.
+
+Not added: 92 motorbikes (1:24 and 1:12 ranges, Museum Motorbikes), 31 La Storia Ferrari F1 references (their codes contain a slash, e.g. SF01/56, which cannot be a catalogue code or photo file name; left as leads), wheel sets and figurine sets, and two PRX (Premium X) references.
+Other brands on the IXO site (Premium X 314, J-Collection 269, IST Models 153 not held) are not IXO and were not added.
+
+Fix: CLC606N.22, RAM1000-LM1.22 and RAM1000-LM2.22, added earlier tonight without a printed scale, had been written as 1:64 by the build (it fills a missing scale with 1:64). Their scale is now blank in the shelf and in catalogue_publish.txt, as for the other rows in those ranges. No other field changed.
+
+Also checked: Solido, 0 to add (none of the 110 leads is on solido.com, which lists 1,178 products; S1812111B and S4314806B repeat held models; S2400508 is a trailer). KK Scale, 0 to add (the 13 KKDC...A numbers on kk-scale.de are second photo file names of held models).

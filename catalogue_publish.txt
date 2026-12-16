@@ -89523,9 +89523,9 @@ UK067|Spark|Spark|Toyota|1:43||0|0|0||||0
 18RMC261.22|IXO Models|IXO Models|Opel|1:18||1|0|0||||0
 18RMC271.22|IXO Models|IXO Models|Ford|1:18||1|0|0||||0
 18RMC272A.22|IXO Models|IXO Models|Ford|1:18||1|0|0||||0
-CLC606N.22|IXO Models|IXO Models|Wartburg|1:64||1|0|0||||0
-RAM1000-LM1.22|IXO Models|IXO Models|Toyota|1:64||1|0|0||||0
-RAM1000-LM2.22|IXO Models|IXO Models|Toyota|1:64||1|0|0||||0
+CLC606N.22|IXO Models|IXO Models|Wartburg|||1|0|0||||0
+RAM1000-LM1.22|IXO Models|IXO Models|Toyota|||1|0|0||||0
+RAM1000-LM2.22|IXO Models|IXO Models|Toyota|||1|0|0||||0
 100SPA12|Spark|Spark|BMW|1:43||1|0|0||||0
 100SPA14|Spark|Spark|BMW|1:43||1|0|0||||0
 100SPA20|Spark|Spark|Aston Martin|1:43||1|0|0||||0
@@ -89609,3 +89609,9 @@ HW26-JHW53|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
 HW26-JHW54|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
 HW26-JHW56|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
 HW26-JNR93|Other|Hot Wheels|Volkswagen|1:64||1|1|0||||0
+18RMC269A.22|IXO Models|IXO Models|Toyota|1:18||1|0|0||||0
+18RMC269B.22|IXO Models|IXO Models|Toyota|1:18||1|0|0||||0
+18RMC270A.22|IXO Models|IXO Models|Hyundai|1:18||1|0|0||||0
+18RMC270B.22|IXO Models|IXO Models|Hyundai|1:18||1|0|0||||0
+CLC693N.22|IXO Models|IXO Models|Mercedes-Benz|||1|0|0||||0
+RAM980LQ.22|IXO Models|IXO Models|Alpine|||1|0|0||||0
