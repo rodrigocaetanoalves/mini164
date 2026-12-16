@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 12:35 UK, Claude (cloud): REDESIGN SETTING block replaced (third choice, Colour on hover).
 - 2026-12-16 12:25 UK, Claude (cloud): Oxford Diecast listings without a scale, checked against the maker's scale collections.
 - 2026-12-16 03:35 UK, Claude (cloud): reconciliation, Oxford Diecast (full shop against the catalogue).
 - 2026-12-16 03:10 UK, Claude (cloud): reconciliation, Minichamps (sitemap product pages, cars only).
@@ -60,6 +61,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 12:40 UK, Claude (cloud): REDESIGN SETTING block replaced with Cowork's three-choice version (Colour on hover); index.html and builder/src/blocks/05-redesign-setting.html, nothing else.
 - 2026-12-16 12:30 UK, Claude (cloud): Oxford no-scale listings checked against the maker's scale collections; SP162 added (app-ea5ee871c9f3).
 - 2026-12-16 03:50 UK, Claude (cloud): Oxford Diecast RM055 added (left out of the previous push by a word filter).
 - 2026-12-16 03:40 UK, Claude (cloud): Oxford Diecast reconciliation, 827 rows added (app-61abf6295de7).
