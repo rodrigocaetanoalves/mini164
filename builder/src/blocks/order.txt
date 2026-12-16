@@ -45,3 +45,5 @@
 45-feature-price-data-health.html
 46-fix-photo-metadata.html
 47-feature-messages.html
+48-feature-admin-mode.html
+49-feature-country-flags.html

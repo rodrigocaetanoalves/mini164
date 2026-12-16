@@ -9605,6 +9605,21 @@ function paintProfileEditor(){
     const count = new Map(); for(const p of out.values()) count.set(p, (count.get(p) || 0) + 1);
     return { pos: id => out.get(id), joint: id => (count.get(out.get(id)) || 0) > 1 };
   }
+  let MYCC = null, MYCC_AT = 0;
+  async function myCountryCode(){
+    if(MYCC_AT && Date.now() - MYCC_AT < 60000) return MYCC;
+    try{
+      const r = await AUTH.restJSON("/member_settings?select=country&user_id=eq." + encodeURIComponent(AUTH.me.id));
+      MYCC = (Array.isArray(r) && r[0] && /^[A-Z]{2}$/.test(r[0].country || "")) ? r[0].country : null;
+    }catch(e){ MYCC = null; }
+    MYCC_AT = Date.now();
+    return MYCC;
+  }
+  function countryLabel(cc){
+    const name = typeof window.m164CountryName === "function" ? window.m164CountryName(cc) : cc;
+    const flag = typeof window.m164FlagCC === "function" ? window.m164FlagCC(cc) : "";
+    return flag + E(name);
+  }
   async function viewRank(){
     const brands = many(await rpc("ranking_brands", {}));
     const onBrand = !!st.rankBrand;
@@ -9612,9 +9627,15 @@ function paintProfileEditor(){
     if(onBrand && !BRAND_METRICS.some(m => m[0] === st.rankMetric)) st.rankMetric = "unique";
     if(!onBrand && !METRICS.some(m => m[0] === st.rankMetric)) st.rankMetric = "score";
 
+    const [rankCountries, myCountry] = await Promise.all([
+      rpc("ranking_countries", {}).then(many, () => []),
+      myCountryCode()
+    ]);
+    const countryOpen = !!(myCountry && rankCountries.some(c => c.country === myCountry));
+    if(!countryOpen) st.rankCountry = null;
     const [board, mine, summary, published] = await Promise.all([
-      rpc("leaderboard", { metric: st.rankMetric, brand_filter: st.rankBrand || null, limit_n: 50, offset_n: 0 }),
-      rpc("my_rank", { metric: st.rankMetric, brand_filter: st.rankBrand || null }),
+      rpc("leaderboard", { metric: st.rankMetric, brand_filter: st.rankBrand || null, limit_n: 50, offset_n: 0, p_country: st.rankCountry || null }),
+      rpc("my_rank", { metric: st.rankMetric, brand_filter: st.rankBrand || null, p_country: st.rankCountry || null }),
       rpc("my_ranking_summary", {}),
       
 
@@ -9647,7 +9668,7 @@ function paintProfileEditor(){
       const place = tie ? Number(tie.rank) : Number(me.rank);
       const jointMe = !!tie || rows.some(r => !r.is_me && Number(r.value) === Number(me.value));
       standing = `<div class="soc-card"><b>You are ${jointMe ? "joint " : ""}${E(ordinal(place))} of ${
-        Number(me.eligible).toLocaleString()} ${Number(me.eligible) === 1 ? "collector" : "collectors"}</b><i class="soc-note" style="display:block">${
+        Number(me.eligible).toLocaleString()} ${Number(me.eligible) === 1 ? "collector" : "collectors"}${st.rankCountry ? " in " + E(typeof window.m164CountryIn === "function" ? window.m164CountryIn(st.rankCountry) : st.rankCountry) : ""}</b><i class="soc-note" style="display:block">${
         E(label)}: ${Number(me.value).toLocaleString()}${st.rankBrand ? " in " + E(st.rankBrand) : ""}.</i></div>`;
     }else if(st.rankMetric === "value" && sum && sum.value_ranking_opt_in === false){
       standing = `<div class="soc-card"><b>You are not on the value board.</b>
@@ -9671,7 +9692,8 @@ function paintProfileEditor(){
     const places = sharedPlaces(rows);
     const hasMgt = brands.some(b => b.brand === "Mini GT");
     const scope = `<div class="soc-sub" id="rankscope" style="border:0;padding:0;margin:0 0 10px">
-      <button type="button" data-rs="all"${st.rankScope !== "friends" ? ' class="on"' : ""}>Everyone</button>
+      <button type="button" data-rs="all"${st.rankScope !== "friends" && !st.rankCountry ? ' class="on"' : ""}>Everyone</button>
+      ${countryOpen ? `<button type="button" data-rs="country"${st.rankCountry && st.rankScope !== "friends" ? ' class="on"' : ""}>${countryLabel(myCountry)}</button>` : ""}
       <button type="button" data-rs="friends"${st.rankScope === "friends" ? ' class="on"' : ""}>Friends</button>
       ${hasMgt ? `<button type="button" data-rs="mgt"${st.rankBrand === "Mini GT" && st.rankMetric === "completion" ? ' class="on"' : ""}>Mini GT completeness</button>` : ""}</div>`;
     
@@ -9708,7 +9730,8 @@ function paintProfileEditor(){
       if(sc) sc.onclick = e => {
         const x = e.target.closest("button[data-rs]"); if(!x) return;
         if(x.dataset.rs === "mgt"){ st.rankBrand = "Mini GT"; st.rankMetric = "completion"; }
-        else st.rankScope = x.dataset.rs;
+        else if(x.dataset.rs === "country"){ st.rankCountry = myCountry; st.rankScope = "all"; }
+        else { st.rankScope = x.dataset.rs; st.rankCountry = null; }
         paintClub();
       };
     }, 0);
