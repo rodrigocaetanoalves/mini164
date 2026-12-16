@@ -9965,3 +9965,13 @@ Other brands on the IXO site (Premium X 314, J-Collection 269, IST Models 153 no
 Fix: CLC606N.22, RAM1000-LM1.22 and RAM1000-LM2.22, added earlier tonight without a printed scale, had been written as 1:64 by the build (it fills a missing scale with 1:64). Their scale is now blank in the shelf and in catalogue_publish.txt, as for the other rows in those ranges. No other field changed.
 
 Also checked: Solido, 0 to add (none of the 110 leads is on solido.com, which lists 1,178 products; S1812111B and S4314806B repeat held models; S2400508 is a trailer). KK Scale, 0 to add (the 13 KKDC...A numbers on kk-scale.de are second photo file names of held models).
+
+## 2026-12-16 04:25 (UK): reconciliation, Minichamps (minichamps.de product pages)
+
+Source: minichamps.de sitemap (14,572 product URLs). 2,116 numbers there are not held; most are other brands the shop distributes. The 474 nine-digit Minichamps numbers among them were each read from the maker's product page, 2 seconds apart (properties table: Marke, Massstab, Jahr, Verfuegbarkeit; breadcrumb for the product kind). Announcement pages 01 to 17.2026 had already been used; there are none for 2025 on the site, and the paged lists are disallowed by robots.txt.
+
+Added 81 cars, scale as printed: 35 released (ausverkauft or sofort verfuegbar), 46 pre-order (vorbestellbar). Model year from Jahr. 537268104 (McLaren MCL40 2-car set, Monaco 2026) added as a set. 800261912 (Mercedes-AMG W17, K. Antonelli, World Champion Mexico 2026), held back earlier for want of a scale, now prints 1:8 on its product page and is added under Minichamps 1/8. No photos: the product pages carry no model image the shop names for the model, and the pre-order pages have none.
+
+Not added: 362 figures and helmets, 16 motorbikes, 12 wheels and steering wheels, 3 accessories.
+
+Correction to the IXO entry above: IXO Models had 195 references not held before the push (not 193). Besides the 6 added, they are 127 motorbikes (1:24, 1:12 and Museum Motorbikes), 31 La Storia Ferrari F1 references with a slash in the code, 25 wheel sets, 4 figurine sets and 2 PRX references.
