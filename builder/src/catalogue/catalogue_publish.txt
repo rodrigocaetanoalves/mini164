@@ -89520,3 +89520,9 @@ UK067|Spark|Spark|Toyota|1:43||0|0|0||||0
 640261912|Minichamps 1/64|Minichamps|Mercedes-Benz|1:64||0|0|0||||0
 640262005|Minichamps 1/64|Minichamps|Audi|1:64||0|0|0||||0
 640262027|Minichamps 1/64|Minichamps|Audi|1:64||0|0|0||||0
+18RMC261.22|IXO Models|IXO Models|Opel|1:18||1|0|0||||0
+18RMC271.22|IXO Models|IXO Models|Ford|1:18||1|0|0||||0
+18RMC272A.22|IXO Models|IXO Models|Ford|1:18||1|0|0||||0
+CLC606N.22|IXO Models|IXO Models|Wartburg|1:64||1|0|0||||0
+RAM1000-LM1.22|IXO Models|IXO Models|Toyota|1:64||1|0|0||||0
+RAM1000-LM2.22|IXO Models|IXO Models|Toyota|1:64||1|0|0||||0

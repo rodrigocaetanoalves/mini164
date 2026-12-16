@@ -52,6 +52,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 overnight: IXO 6 new rows from ixomodels.com Latest Releases, released, maker photos. Solido and Bburago 0 new. Bundle app-b22ac32d988b.
 - 2026-12-16 overnight: Minichamps 38 new rows (announcements 15 to 17/2026, all pre-order so upcoming; 2-car set as set; no photos on maker pages). Held 800261912 (no scale on the page). Bundle app-aa454057db57.
 - 16 Dec 2026, 03:20 UK: Claude. Bundle app-f9c15ce13d03.js. Spark 44 and LookSmart 74 rows from Spark's own catalogue, 117 upcoming, 1 released. New rows only.
 - 16 Dec 2026, 02:35 UK: Claude. No bundle change (app-8eb4c3bf152a.js). HW27-JTK02 publish line released 1 to 0, matching the site's upcoming status; no tracked shop has it in stock. Backup handover/ROW_BACKUP_20261216_HW27-JTK02_publish.json.

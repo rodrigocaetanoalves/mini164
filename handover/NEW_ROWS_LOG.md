@@ -9760,3 +9760,15 @@ Added 38, all upcoming (pre-order, vorbestellbar), no photos (the detail pages c
 Titles as the maker prints them (the Williams rows say ALTASSIAN on minichamps.de).
 
 Held: 800261912 Mercedes W17 Antonelli World Champion with figurine, pitboard and trophy; the page gives no scale.
+
+## 2026-12-16 overnight, IXO (ixomodels.com); Solido and Bburago checked
+
+Solido: solido.com WordPress product list, newest 100, 0 products added since the 15 Dec read. Bburago: bburago.com products.json (217 products), 0 new since the 15 Dec snapshot.
+
+IXO source: ixomodels.com home page Latest Releases (12 products), each product page read 2 seconds apart (no robots.txt on the host). 6 already held (18RMC260.22, CLC623N.22, RAC452A.22, RAC452B.22; two entries had no product). Added 6, released, photos from the maker's product images:
+- 18RMC261.22 Opel Manta 400 #10 Fisher and Frazer, RAC Rally 1984 (1:18)
+- 18RMC271.22 Ford Puma Rally1 #13 Munster and Louka, Monte-Carlo 2026 (1:18)
+- 18RMC272A.22 Ford Puma Rally1 #55 McErlean and Treacy, Monte-Carlo 2026 (1:18)
+- CLC606N.22 Wartburg 353 Tourist 1975, brown
+- RAM1000-LM1.22 and RAM1000-LM2.22 Toyota GR Yaris Rally1 #17 Ogier, winner Rally de Chile 2025, with driver inside and with figurine (own maker references, so own rows; RAM1000.22 is the plain car)
+Scale left blank where the maker's page does not state it (CLC and RAM), as for the existing CLC and RAM rows.
