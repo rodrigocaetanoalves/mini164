@@ -86,6 +86,17 @@ def main():
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='') as fh:
         fh.write(page)
 
+    # Catalogue for the native iPhone and iPad app (17 Dec 2026): the same packed shelf the
+    # bundle carries in CAT_SRC, as plain JSON, plus a small meta file the app checks first.
+    import hashlib
+    app_version = hashlib.sha256(shelf_json.encode('utf-8')).hexdigest()[:12]
+    with open(os.path.join(out, 'p', 'catalogue-app.json'), 'w', encoding='utf-8', newline='') as fh:
+        fh.write(shelf_json)
+    with open(os.path.join(out, 'p', 'catalogue-app.meta.json'), 'w', encoding='utf-8', newline='') as fh:
+        fh.write(json.dumps({'version': app_version, 'rows': shelf['n'], 'detail_ver': detail_ver,
+                             'detail_blocks': detail_blocks, 'bundle': 'p/' + name,
+                             'file': 'p/catalogue-app.json'}, separators=(',', ':')) + '\n')
+
     for filename in lib.STATIC_FILES:
         src_file = os.path.join(repo, filename)
         if os.path.isfile(src_file):
