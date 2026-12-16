@@ -43,3 +43,4 @@
 43-fix-garage-all-makers.html
 44-fix-shop-checked-wording.html
 45-feature-price-data-health.html
+46-fix-photo-metadata.html

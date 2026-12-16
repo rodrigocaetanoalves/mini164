@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 overnight (Claude): FIX PHOTO METADATA block (strip EXIF/XMP/IPTC from canvas JPEGs), on its own push.
 - 2026-12-16 overnight (Claude): Catalogue and Garage open on All makers, on its own push.
 - 2026-12-16 overnight (Claude): photo upload path fix in FEATURE OWN PHOTOS and FEATURE COMMUNITY PHOTOS, on its own push.
 - 16 Dec 2026, 03:10 UK: Claude. Overnight queue (Cowork, for Rodrigo): new-releases sweep maker by maker from the makers' own sites, then pre-order flips, needs_code re-check, Hot Wheels F1 singles. One maker per push. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only unless noted. Member data not touched.
@@ -54,6 +55,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 overnight: FIX PHOTO METADATA block added before </body> (builder/src/blocks/46-fix-photo-metadata.html): canvas.toBlob for JPEG drops APP1 (EXIF, XMP) and APP13 (IPTC) so check-user-photo accepts iPhone photos. No bundle change.
 - 2026-12-16 overnight: queue item 2, Spark: 49 upcoming rows flipped to released because Spark's own catalogue now lists them as CATALOGUE or LATESTMODELS. Shelf only; the publish file already had them released. Backup handover/ROW_BACKUP_20261216_spark_released_flip.json. Bundle app-791d0c5ffb2e.
 - 2026-12-16 overnight: KK Scale, Oxford Diecast 0 new. Tomica Premium: 3 new products on Takara Tomy's February 2027 page, no maker codes, so logged in needs_code.csv, not added. No catalogue change.
 - 2026-12-16 overnight: Catalogue and Garage open on All makers (brand and line "__all" at start-up) instead of the first pinned maker or TSM Model. Pins unchanged; picking a maker still filters for the session. Bundle app-29b437e861d5.
