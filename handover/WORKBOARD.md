@@ -55,6 +55,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 reconciliation: Majorette 18 car gift packs in stock on majorette.com added as set rows; assortments, out-of-stock packs and non-car packs left out. Bundle app-6896a3ea2de0.
 - 2026-12-16 reconciliation: MotorHelix 9 1:18 models not held (15 Dec run covered 1:64 only). Bundle app-cf4ffa23718d.
 - 2026-12-16 reconciliation: Inno64 3 box sets added as set rows (IN64-LBWK308-MM-BS, IN64-LBWK-SDCC26-BS, IN64-LBWK-HKTS26-BS); rest of inno-models.com already held. Bundle app-7800188a465d.
 - 2026-12-16 reconciliation: Tarmac Works 2 new rows (JC64-011-OR, JC64-012-MJ) from tarmacworks.com, full shop compared. Bundle app-6a04525fce01.

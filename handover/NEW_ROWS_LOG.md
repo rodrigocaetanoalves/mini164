@@ -9913,3 +9913,26 @@ Source: motorhelix.co store list as read on 15 Dec while robots.txt still allowe
 - M80803 LB-SILHOUETTE WORKS GT NISSAN 35GT-RR VER.1, 1:18
 - M80801 LB-SILHOUETTE WORKS GT NISSAN 35GT-RR VER.2, 1:18
 Not added: MHO35CN (DB12 Volante Chameleon; the maker's code has a letter O where the range has a zero) and MHOЗ0ISM (Audi A8 W12; the maker's code contains a Cyrillic letter), both left for a code from the maker; M90802, M90603, M90216 (frame, diorama, shop scene; not cars); and the 15 Dec exclusions (MGB814, MH64010MBM-1, M90601).
+
+## 2026-12-16 reconciliation, Majorette (full category listing)
+
+Source: www.majorette.com category pages model-vehicles, collection, car-sets and gift-packs, every page (?lp= paging, allowed by robots.txt), 217 products; each candidate gift pack's page read for availability (schema.org InStock/OutOfStock) and scale, 2 seconds apart. 75 numbers not held. Added 18 car gift packs that the maker shows in stock, as set rows (released), labelled Majorette Collection with marque Other as the existing gift-pack rows are; scale approx. 1:64 as printed; no photos (image-cache.simba-dickie.com is not allowed):
+- 212054039 Limited Edition 11, 5 Pieces Giftpack
+- 8501004000 Street Cars Giftpack, 5 Pieces, Approx. 1:64
+- 8501004001 Street Cars 12 Pieces Value Pack, Approx. 1:64
+- 8502005000 Black Edition 5 Pieces Giftpack, Approx. 1:64
+- 8502005001 Vintage Racing 5 Pieces Giftpack
+- 8502105000 Mercedes-AMG 5 Pieces Giftpack, Approx. 1:64
+- 8502105001 Lamborghini 5 Pieces Giftpack, Approx. 1:64
+- 8502105002 Porsche 5 Pieces Giftpack
+- 8502105005 BMW 5 Pieces Giftpack, Approx. 1:64
+- 8502105006 Nissan 5 Pieces Giftpack, Approx. 1:64
+- 8502105007 Golf GTI 5 Pieces Giftpack, Approx. 1:64
+- 8502105008 Alpine 5 Pieces Giftpack, Approx. 1:64
+- 8503105004 Tune it Safe 5 Pieces Giftpack
+- 8504003001 Monster Rockerz Double Pack Giftpack, Approx. 1:64
+- 8504105000 JDM Legends Anime 5 Pieces Giftpack
+- 8504105002 CastHeads 5 Pieces Giftpack
+- 8504105003 Volkswagen 5 Pieces Giftpack
+- 8504105006 Mini 5 Pieces Giftpack, Approx. 1:64
+Not added: 8504105001 Graffiti 5 Pieces Giftpack (no scale printed and the build would write 1:64, as with the four held 15 Dec variant codes 8502000001Q04, 8502000001Q05, 8503000002Q03, 8503000003Q03); 8 car gift packs the maker shows out of stock (212051031, 212053188, 212053189, 212054035, 8502105003, 8502105013, 8503105001, 8504106000), as out of stock does not show whether they were released; 36 assortment numbers (6-asst. and range listings, which are not one model); farm, construction, bus, aircraft and trailer packs and transporters.
