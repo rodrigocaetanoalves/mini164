@@ -44,3 +44,4 @@
 44-fix-shop-checked-wording.html
 45-feature-price-data-health.html
 46-fix-photo-metadata.html
+47-feature-messages.html
