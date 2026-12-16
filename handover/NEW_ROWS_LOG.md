@@ -9975,3 +9975,11 @@ Added 81 cars, scale as printed: 35 released (ausverkauft or sofort verfuegbar),
 Not added: 362 figures and helmets, 16 motorbikes, 12 wheels and steering wheels, 3 accessories.
 
 Correction to the IXO entry above: IXO Models had 195 references not held before the push (not 193). Besides the 6 added, they are 127 motorbikes (1:24, 1:12 and Museum Motorbikes), 31 La Storia Ferrari F1 references with a slash in the code, 25 wheel sets, 4 figurine sets and 2 PRX references.
+
+## 2026-12-16 03:40 (UK): reconciliation, Oxford Diecast (oxforddiecast.co.uk)
+
+Source: oxforddiecast.co.uk products.json (6,905 products, read 15 Dec; no product added since). Compared by the shop's SKU, and also against our codes with a scale prefix (76, 43, N, 87, 148, 120, 18, 24, OR76, OR43) and against our Oxford titles, so a model held under its prefixed code is not added twice (203 by code, 26 by title).
+
+Added 827, released, titles as the maker gives them, scale from the shop's scale tag: 537 at 1:76, 282 at 1:43, 7 at 1:148, 1 at 1:87. 65 sets and multi-piece packs added as sets. Marque from the shop's make tag where it names one marque in our list, otherwise from the title, otherwise Other. Photos for 818 from the maker's own store domain; 9 have none.
+
+Not added: 942 Oxford vehicle listings with no scale tag; 34 SKUs with spaces or underscores (SET 5 to SET 28, TX4001 LTI, the _C and _T truck variants, NUT003_1), which cannot be catalogue codes as written; scales with no Oxford label in the catalogue (2 at 1:24, 1 at 1:72, 1 at 1:32, 1 at 1:1200); a figure, a Welly model, a cab and a retailer bundle; and every listing without a vehicle tag (aircraft, figures, books, cigarette cards, gifts, other makers such as Cararama, Welly and Triang).

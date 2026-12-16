@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 03:35 UK, Claude (cloud): reconciliation, Oxford Diecast (full shop against the catalogue).
 - 2026-12-16 03:10 UK, Claude (cloud): reconciliation, Minichamps (sitemap product pages, cars only).
 - 2026-12-16 03:00 UK, Claude (cloud): reconciliation, IXO full category crawl; blank scale fix for three IXO rows added tonight.
 - 2026-12-16 02:45 UK, Claude (cloud): reconciliation, Hot Wheels premium sets and Car Culture 2-packs from Mattel's shops.
@@ -58,6 +59,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 03:40 UK, Claude (cloud): Oxford Diecast reconciliation, 827 rows added (app-61abf6295de7).
 - 2026-12-16 03:11 UK, Claude (cloud): Minichamps reconciliation, 81 rows added (app-657f9c75bf51).
 - 2026-12-16 03:10 UK, Claude (cloud): IXO reconciliation, 6 rows added; CLC606N.22, RAM1000-LM1.22, RAM1000-LM2.22 scale set to blank (app-473085d7fb84).
 - 2026-12-16 02:48 UK, Claude (cloud): Hot Wheels premium reconciliation, 21 rows added as sets (app-3e5e7768b3a2).
