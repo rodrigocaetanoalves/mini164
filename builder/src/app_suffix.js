@@ -12145,7 +12145,8 @@ function paintProfileEditor(){
     friend_accepted: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.3"/><path d="M3.5 19c0-3.3 2.9-5.2 6.5-5.2"/><path d="M14.5 16.2l2 2 4-4.2"/></svg>',
     follow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="8" r="3.3"/><path d="M5 19.5c0-3.4 3.1-5.5 7-5.5s7 2.1 7 5.5"/></svg>',
     badge: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><circle cx="12" cy="9.5" r="5.5"/><path d="M8.6 14l-1.6 7 5-2.6 5 2.6-1.6-7"/></svg>',
-    news: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5h13v14H5a1 1 0 0 1-1-1z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12.5h7"/></svg>'
+    news: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 5h13v14H5a1 1 0 0 1-1-1z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12.5h7"/></svg>',
+    message_request: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c-4.9 0-8.5 3.4-8.5 7.7 0 2.4 1.1 4.5 3 5.9V20.5l3.2-1.8c.7.2 1.5.3 2.3.3 4.9 0 8.5-3.4 8.5-7.8S16.9 3.5 12 3.5z"/><path d="M8 12.6l2.6-2.7 2.3 1.9 3.1-3"/></svg>'
   };
   function who(r){ return "<b>" + E(r.actor_name || (r.actor_username ? "@" + r.actor_username : "A collector")) + "</b>"; }
   function line(r){
@@ -12168,6 +12169,7 @@ function paintProfileEditor(){
       case "catalogue":       return E(p.text || "There is an update on a car you reported.");
       case "founding":        return "You are a <b>Founding Collector</b>. The free plan now holds " + E(p.free_cap || 25) + " cars, and your full access stays yours for life.";
       case "ranking":         return p.rank ? "You are now <b>number " + E(p.rank) + "</b> in the rankings" : "Your place in the rankings changed";
+      case "message_request": return p.msg ? who(r) + " sent you a message" + (p.text ? ": " + E(String(p.text).slice(0, 80)) : "") : who(r) + " sent you a message request";
       default:                return "Something new in the community";
     }
   }
@@ -12247,6 +12249,7 @@ function paintProfileEditor(){
     if(typeof closeDrawer === "function") closeDrawer();
     switch(r.kind){
       case "friend_request": return goPeople("requests");
+      case "message_request": if(typeof window.m164OpenChat === "function") return void window.m164OpenChat(p.conversation_id || null, r.actor_id || null); if(r.actor_id && typeof window.openCollector === "function") return void window.openCollector(r.actor_id); return;
       case "badge":          if(typeof setView === "function") setView("badge"); return;
       case "news": case "event": if(typeof setView === "function") setView("news"); return;
       case "like": case "comment":

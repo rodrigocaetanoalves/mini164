@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 19:35 UK, Claude (cloud): FEATURE MESSAGES header Messages icon and m164OpenChat (index.html block 47) plus message_request bell rows (app_suffix.js), one commit.
 - 2026-12-16 15:00 UK, Claude (cloud): new-releases sweep (Mini GT, Tarmac Works, Inno64, Kaido House, Hot Wheels premium, Minichamps).
 - 2026-12-16 12:55 UK, Claude (cloud): privacy.html six edits and the FEATURE MESSAGES block, one commit.
 - 2026-12-16 12:35 UK, Claude (cloud): REDESIGN SETTING block replaced (third choice, Colour on hover).
@@ -63,6 +64,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 19:45 UK: FEATURE MESSAGES block, four edits (Messages icon beside the bell, window.m164OpenChat); app_suffix.js, message_request icon, bell line and tap action. Bundle app-c70207612e68.js.
 - 2026-12-16 15:08 UK: log only, 15:00 new-releases sweep, 0 rows added for all six makers (NEW_ROWS_LOG). No bundle change.
 - 2026-12-16 13:00 UK, Claude (cloud): privacy.html six edits (messages, public default for new members, administrator exception) and the FEATURE MESSAGES block (new builder block 47-feature-messages.html, before </body> after FIX PHOTO METADATA), one commit.
 - 2026-12-16 12:40 UK, Claude (cloud): REDESIGN SETTING block replaced with Cowork's three-choice version (Colour on hover); index.html and builder/src/blocks/05-redesign-setting.html, nothing else.
