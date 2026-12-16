@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 overnight (Claude): Catalogue and Garage open on All makers, on its own push.
 - 2026-12-16 overnight (Claude): photo upload path fix in FEATURE OWN PHOTOS and FEATURE COMMUNITY PHOTOS, on its own push.
 - 16 Dec 2026, 03:10 UK: Claude. Overnight queue (Cowork, for Rodrigo): new-releases sweep maker by maker from the makers' own sites, then pre-order flips, needs_code re-check, Hot Wheels F1 singles. One maker per push. Files: builder/src, index.html, p/, catalogue_publish.txt, handover. New rows only unless noted. Member data not touched.
 - 16 Dec 2026, 02:30 UK: Claude. HW27-JTK02 publish line: released 1 to 0 to match the site (upcoming; no tracked shop has it in stock). Files: catalogue_publish.txt (root and builder/src), handover. No other row changed.
@@ -53,6 +54,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 overnight: Catalogue and Garage open on All makers (brand and line "__all" at start-up) instead of the first pinned maker or TSM Model. Pins unchanged; picking a maker still filters for the session. Bundle app-29b437e861d5.
 - 2026-12-16 overnight: photo fix. AUTH.rest("/../storage/v1" and AUTH.rest("/../functions/v1/check-user-photo" now use /../../ (2 of each in index.html, one per block, plus builder/src/blocks 35 and 37), so upload reaches /storage/v1/object/user-photos/ and the check /functions/v1/check-user-photo instead of 404 under /rest/. No bundle change.
 - 2026-12-16 overnight: IXO 6 new rows from ixomodels.com Latest Releases, released, maker photos. Solido and Bburago 0 new. Bundle app-b22ac32d988b.
 - 2026-12-16 overnight: Minichamps 38 new rows (announcements 15 to 17/2026, all pre-order so upcoming; 2-car set as set; no photos on maker pages). Held 800261912 (no scale on the page). Bundle app-aa454057db57.

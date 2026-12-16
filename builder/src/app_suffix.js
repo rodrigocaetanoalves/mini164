@@ -130,7 +130,7 @@ function noPriceCount(list){ return ownedIn(list).filter(d => !paidOf(d)).length
 
 
 let view="all", q="", marque="", sort="num", relOnly=false, chaseOnly=false, chaseMade=false, chaseHunt=false, showCanc=true, line="__all";    
-let brand="TSM Model";   
+let brand="__all";   
 
 
 var PIN_KEY = "m164-pins";
@@ -7070,11 +7070,8 @@ async function loadPhotos(){
 
 
 
-if(BRANDS.length && BRANDS.indexOf(brand) < 0) brand = BRANDS[0];
-if(typeof pinnedBrands === "function"){
-  const _first = pinnedBrands()[0];
-  if(_first && BRANDS.indexOf(_first) > -1) brand = _first;
-}
+if(brand !== "__all" && BRANDS.length && BRANDS.indexOf(brand) < 0) brand = BRANDS[0];
+brand = "__all"; line = "__all";
 noteFilterDefaults();
 recount();
 paintViewMode();
