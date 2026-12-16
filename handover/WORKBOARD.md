@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 15:00 UK, Claude (cloud): new-releases sweep (Mini GT, Tarmac Works, Inno64, Kaido House, Hot Wheels premium, Minichamps).
 - 2026-12-16 12:55 UK, Claude (cloud): privacy.html six edits and the FEATURE MESSAGES block, one commit.
 - 2026-12-16 12:35 UK, Claude (cloud): REDESIGN SETTING block replaced (third choice, Colour on hover).
 - 2026-12-16 12:25 UK, Claude (cloud): Oxford Diecast listings without a scale, checked against the maker's scale collections.
@@ -62,6 +63,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 15:08 UK: log only, 15:00 new-releases sweep, 0 rows added for all six makers (NEW_ROWS_LOG). No bundle change.
 - 2026-12-16 13:00 UK, Claude (cloud): privacy.html six edits (messages, public default for new members, administrator exception) and the FEATURE MESSAGES block (new builder block 47-feature-messages.html, before </body> after FIX PHOTO METADATA), one commit.
 - 2026-12-16 12:40 UK, Claude (cloud): REDESIGN SETTING block replaced with Cowork's three-choice version (Colour on hover); index.html and builder/src/blocks/05-redesign-setting.html, nothing else.
 - 2026-12-16 12:30 UK, Claude (cloud): Oxford no-scale listings checked against the maker's scale collections; SP162 added (app-ea5ee871c9f3).

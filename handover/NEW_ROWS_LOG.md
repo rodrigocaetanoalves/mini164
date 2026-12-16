@@ -9997,3 +9997,14 @@ The 942 Oxford vehicle listings with no scale tag were checked against the maker
 Added 1: SP162 Scania S Series Jenkinson. Its shop title is only the code; the product description reads Scania S Series Jenkinson 1:76 Scale, which is used as the title and scale. Released, photo from the maker's store.
 
 Left: 868 are in no scale collection and print no scale; most are Oxford Originals and other promotional models (BULL, CIG, CS, FB, CC, ROY and similar ranges), and many titles say Non Scale Model. The 72 Chevrolet promotional models C001 to C072 sit in the maker's 1:87 collection, but several of their own titles say Non Scale Model, so the maker's site contradicts itself and they were not added. SLW001 (Showmans Living Wagon) is a trailer and was not added.
+
+## 2026-12-16 15:08 (UK): new-releases sweep, 15:00
+
+Checked 15:00 to 15:07 UK, 2 seconds between requests. No rows added.
+
+- Mini GT: the product list is unchanged since this morning; its newest product page (id 2499) is MGT01458, already held; ids 2500 to 2512, 2531 and 2540 are empty.
+- Tarmac Works: newest product 14 Dec. Codes not held are blister (-B) versions of held models, cards, hobby boxes and apparel.
+- Inno64: the 30 newest products on inno-models.com are all held.
+- Kaido House: every KHMG number in the shop is held. The newest item not held is the DGK 3 pack bundle (KHMG324, KHMG201, both held, and an enamel pin), a shop bundle, not added.
+- Hot Wheels premium: creations.mattel.com (2,853 products) and shop.mattel.com (9,436) have no product added since last night's snapshot. JBY87, JBY88, JBY90, JKY33 and HMV16 are still not on either shop.
+- Minichamps: no announcement after 17.2026; the sitemap has the same 15,600 URLs as on 15 Dec.
