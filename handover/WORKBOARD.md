@@ -55,6 +55,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 reconciliation: Tarmac Works 2 new rows (JC64-011-OR, JC64-012-MJ) from tarmacworks.com, full shop compared. Bundle app-6a04525fce01.
 - 2026-12-16 reconciliation: Spark and LookSmart 30 released models not held (Spark 13, LookSmart 17), from Spark's full catalogue. 1:5 helmets left out. Bundle app-340bd62f751d.js.
 - 2026-12-16 overnight: queue item 4, Hot Wheels Formula One Collection 2027 singles: creations.mattel.com (2,853) and shop.mattel.com (9,436) re-read, no new products since the 15 Dec 23:24 snapshot, no 2027 single beyond HW27-JTK02. Overnight queue finished.
 - 2026-12-16 overnight: queue items 2 and 3. Mini GT: MGT01318 flipped to released (maker shows Released); the other 164 upcoming Mini GT rows still Pre-Order on the maker's site. needs_code re-check: no maker prints a new code tonight. Backup handover/ROW_BACKUP_20261216_MGT01318_released.json. Bundle app-df2ecc74cf5f.

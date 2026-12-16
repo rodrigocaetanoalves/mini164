@@ -9884,3 +9884,10 @@ Source: Spark's own catalogue API (rapi.sparkmodel.com), every Spark and LookSma
 | LS64015 | Looksmart | Ferrari | Ferrari 296 GT3 No.51 AF Corse - Francorchamps Motors 2nd 24H Spa 2024 A. Rovera - D. Rigon - A. Pier Guidi | 1:64 |
 | LS64009LM | Looksmart | Ferrari | Ferrari 499P No.51 FERRARI - AF CORSE 3rd Le Mans 24H 2025 A. Pier Guidi - J. Calado - A. Giovinazzi | 1:64 |
 | LS64008LM | Looksmart | Ferrari | Ferrari 499P No.50 FERRARI - AF CORSE Le Mans 24H 2025 A. Fuoco - N. Nielsen - M. Molina | 1:64 |
+
+## 2026-12-16 reconciliation, Tarmac Works (full shop)
+
+Source: www.tarmacworks.com products.json, all 408 products, every die-cast variant SKU compared with our catalogue after removing the shop's own suffixes (-B for blister pack, (ST), (BUNDLE), colour notes in brackets). Added 2, released (tagged New Release), photos from the maker's shop:
+- JC64-011-OR Toyota Celica 1600GT TA22 Orange, J Collection COLLAB64, 1:64
+- JC64-012-MJ Nissan Skyline GT-R R34 Millenium Jade, J Collection COLLAB64, 1:64 (the blister-pack JC64-012-MJ-B is a version of it, noted on the row)
+Not added: T64G-061-SEAN WITH PL and T64S-005-ME1 PL (car with pin badge, versions of held rows), T64S-010-HK (GREEN)(ST (cut-off stock code of held T64S-010-HK(GREEN)), the New York Sunshine bundle set and the Vertex discount bundles (bundles of other products), the Carpsule bag charm, Tarmac Cards, apparel and display bases (not cars).

@@ -89556,3 +89556,5 @@ S9642|Spark|Spark|Racing Bulls|1:43||1|0|0||||0
 SP139|Spark|Spark|Renault|1:43||1|0|0||||0
 US241|Spark|Spark|Porsche|1:43||1|0|0||||0
 US243|Spark|Spark|Porsche|1:43||1|0|0||||0
+JC64-011-OR|COLLAB64|Tarmac Works|Toyota|1:64||1|0|0||||0
+JC64-012-MJ|COLLAB64|Tarmac Works|Nissan|1:64||1|0|0||||0
