@@ -9891,3 +9891,11 @@ Source: www.tarmacworks.com products.json, all 408 products, every die-cast vari
 - JC64-011-OR Toyota Celica 1600GT TA22 Orange, J Collection COLLAB64, 1:64
 - JC64-012-MJ Nissan Skyline GT-R R34 Millenium Jade, J Collection COLLAB64, 1:64 (the blister-pack JC64-012-MJ-B is a version of it, noted on the row)
 Not added: T64G-061-SEAN WITH PL and T64S-005-ME1 PL (car with pin badge, versions of held rows), T64S-010-HK (GREEN)(ST (cut-off stock code of held T64S-010-HK(GREEN)), the New York Sunshine bundle set and the Vertex discount bundles (bundles of other products), the Carpsule bag charm, Tarmac Cards, apparel and display bases (not cars).
+
+## 2026-12-16 reconciliation, Inno64 (full store)
+
+Source: inno-models.com WooCommerce store list, all 622 products, read tonight. Every numbered car is held except the three box sets left out on 15 Dec; under tonight's rule (sets as sets) they are now set rows, released (sold out on the maker's site, as with the 15 Dec rows), photos from the maker:
+- IN64-LBWK308-MM-BS MAD MIKE Wild Style BOSO "308GTB LIABUL" Limited Edition Boxset
+- IN64-LBWK-SDCC26-BS Liberty Walk LB-Silhouette Works Miura GT & LB-Works F40, Singapore Diecast Collectors Convention 2026
+- IN64-LBWK-HKTS26-BS Liberty Walk Silhouette Works Collection "Miura GT X GT-RR R35", Hong Kong Toy Car Salon 2026
+Still left out: "IN64-EF9-DINNER CAR" (the code reads as a description), 10 listings with no number, the "NOT FOR SALE" listing, and the dioramas DIO64-001SP and DIO64-002.
