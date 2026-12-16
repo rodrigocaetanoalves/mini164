@@ -10,6 +10,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Claims
 
+- 2026-12-16 22:03 UK, Claude (cloud): FEATURE COUNTRY FLAGS, flag as a span so it sits in front of the name.
 - 2026-12-16 21:05 UK, Claude (cloud): FEATURE ADMIN MODE and FEATURE COUNTRY FLAGS blocks, country rankings in app_suffix.js, privacy.html four edits, one commit.
 - 2026-12-16 19:35 UK, Claude (cloud): FEATURE MESSAGES header Messages icon and m164OpenChat (index.html block 47) plus message_request bell rows (app_suffix.js), one commit.
 - 2026-12-16 15:00 UK, Claude (cloud): new-releases sweep (Mini GT, Tarmac Works, Inno64, Kaido House, Hot Wheels premium, Minichamps).
@@ -65,6 +66,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 22:03 UK: FEATURE COUNTRY FLAGS block, flag drawn as a span (in front of names, not above). Bundle unchanged, app-8ad992fbc1e8.js.
 - 2026-12-16 21:06 UK: new blocks 48-feature-admin-mode.html and 49-feature-country-flags.html (before </body>, after FEATURE MESSAGES); app_suffix.js country button in the rankings (ranking_countries, p_country); privacy.html four edits. Bundle app-8ad992fbc1e8.js.
 - 2026-12-16 19:36 UK: FEATURE MESSAGES block, four edits (Messages icon beside the bell, window.m164OpenChat); app_suffix.js, message_request icon, bell line and tap action. Bundle app-c70207612e68.js.
 - 2026-12-16 15:08 UK: log only, 15:00 new-releases sweep, 0 rows added for all six makers (NEW_ROWS_LOG). No bundle change.

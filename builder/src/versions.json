@@ -4,8 +4,8 @@
   "detail_ver": "0403d035cee8",
   "extra_ver": "eaedfdddb5f9",
   "extra_sha256": "ca3c8841cba6bd5920a1b75adc3a945fea6039d1e5e1f08fd47186e381823771",
-  "level_commit": "ca995f18d240e9cc2cab045666ca20f1feb6e14a",
-  "bundle": "app-c70207612e68.js",
+  "level_commit": "633aa978699113ea8e1c1279eb9c1dc9de0fcfd5",
+  "bundle": "app-8ad992fbc1e8.js",
   "shelf_rows": 90482,
   "publish_lines": 90527
 }
