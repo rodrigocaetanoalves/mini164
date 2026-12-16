@@ -9936,3 +9936,19 @@ Source: www.majorette.com category pages model-vehicles, collection, car-sets an
 - 8504105003 Volkswagen 5 Pieces Giftpack
 - 8504105006 Mini 5 Pieces Giftpack, Approx. 1:64
 Not added: 8504105001 Graffiti 5 Pieces Giftpack (no scale printed and the build would write 1:64, as with the four held 15 Dec variant codes 8502000001Q04, 8502000001Q05, 8503000002Q03, 8503000003Q03); 8 car gift packs the maker shows out of stock (212051031, 212053188, 212053189, 212054035, 8502105003, 8502105013, 8503105001, 8504106000), as out of stock does not show whether they were released; 36 assortment numbers (6-asst. and range listings, which are not one model); farm, construction, bus, aircraft and trailer packs and transporters.
+
+## 2026-12-16 03:10 (UK): reconciliation, Hot Wheels premium and Matchbox Collectors (Mattel shops)
+
+Source: creations.mattel.com (2,853 products) and shop.mattel.com (9,436), read 15 Dec; codes not held compared by SKU. Code year is the year Mattel first listed the SKU (earliest created_at across both shops). All 1:64 as printed, all added as sets, released. Photos from creations.mattel.com.
+
+Added (21): HW23-HKF49, HW23-HKF51, HW23-HKF56, HW24-HRR74, HW25-JHW46, HW25-JHW47, HW25-JHW51, HW26-JHW52, HW26-JHW53, HW26-JHW54, HW26-JHW56 (Car Culture 2-packs whose listing names the two cars); HW23-HKC16, HW25-JBM07, HW25-JBM08, HW25-JHW42, HW26-JHW43 (Premium Collector Display Sets whose listing names the theme); HW22-HFF49 Forza Motorsport Premium 5-Pack; HW22-HRG98 DeLorean DMC-12 and Alpha5 set; HW26-JNR93 Herbie set of 4; HW24-JBX17 85th Anniversary Batmobile Collection; HW25-JKG05 Back to the Future 40th Anniversary Set.
+
+Note: HW24-HRR74 and HW26-JHW54 are the same packs as two hidden codeless rows (HW-CC-TWIN2024-NISSANRACE, HW-CC-TWIN2026-MIX3-MUSCLE). The hidden rows were not touched.
+
+Not added: generic listings whose contents Mattel does not name (Car Culture 2-pack listings HKF50, HKF53, HKF54, HKF55, HKF58, HKF59, JBL01; display set listings HKC15, HRT54, JBM05, JBM06, JHW44, JHW45); surprise and assortment packs; RLC factory-sealed and Super Treasure Hunt sets; membership car, wheel and decal packs, pins, posters; JHY20 Jaws set and JRB43 Top Gun set (boat and aircraft); Collector multipacks and 80th Anniversary packs (not premium); RacerVerse and character cars.
+
+Matchbox Collectors: 0 to add. All 15 Matchbox codes not held are playsets, RC, assortments or basic packs.
+
+Kaido House (logged late): 0 to add. Products not held are a two-pack, a bundle, merchandise and codeless customs.
+
+Correction to the Majorette entry above: 57 Majorette numbers in the shop are not held, not 36 assortment numbers. They are 1 with no printed scale (8504105001), 8 out-of-stock gift packs, and the rest assortments, non-car packs or transporters.

@@ -89588,3 +89588,24 @@ MH035LW|MotorHelix|MotorHelix|Aston Martin|1:18||1|0|0||||0
 8504105002|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
 8504105003|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
 8504105006|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
+HW22-HFF49|Other|Hot Wheels|Other|1:64||1|1|0||||0
+HW22-HRG98|Other|Hot Wheels|DeLorean|1:64||1|1|0||||0
+HW23-HKC16|Other|Hot Wheels|Nissan|1:64||1|1|0||||0
+HW23-HKF49|Car Culture|Hot Wheels|Nissan|1:64||1|1|0||||0
+HW23-HKF51|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW23-HKF56|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW24-HRR74|Car Culture|Hot Wheels|Nissan|1:64||1|1|0||||0
+HW24-JBX17|Other|Hot Wheels|Other|1:64||1|1|0||||0
+HW25-JBM07|Other|Hot Wheels|Other|1:64||1|1|0||||0
+HW25-JBM08|Other|Hot Wheels|Honda|1:64||1|1|0||||0
+HW25-JHW42|Other|Hot Wheels|Other|1:64||1|1|0||||0
+HW25-JHW46|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW25-JHW47|Car Culture|Hot Wheels|Dodge|1:64||1|1|0||||0
+HW25-JHW51|Car Culture|Hot Wheels|Porsche|1:64||1|1|0||||0
+HW25-JKG05|Other|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JHW43|Other|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JHW52|Car Culture|Hot Wheels|McLaren|1:64||1|1|0||||0
+HW26-JHW53|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JHW54|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JHW56|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW26-JNR93|Other|Hot Wheels|Volkswagen|1:64||1|1|0||||0
