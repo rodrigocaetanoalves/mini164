@@ -59,6 +59,7 @@ No force push. No full rebuild from hosted.py.
 
 ## Done
 
+- 2026-12-16 03:50 UK, Claude (cloud): Oxford Diecast RM055 added (left out of the previous push by a word filter).
 - 2026-12-16 03:40 UK, Claude (cloud): Oxford Diecast reconciliation, 827 rows added (app-61abf6295de7).
 - 2026-12-16 03:11 UK, Claude (cloud): Minichamps reconciliation, 81 rows added (app-657f9c75bf51).
 - 2026-12-16 03:10 UK, Claude (cloud): IXO reconciliation, 6 rows added; CLC606N.22, RAM1000-LM1.22, RAM1000-LM2.22 scale set to blank (app-473085d7fb84).
