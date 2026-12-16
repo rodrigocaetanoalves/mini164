@@ -9772,3 +9772,9 @@ IXO source: ixomodels.com home page Latest Releases (12 products), each product 
 - CLC606N.22 Wartburg 353 Tourist 1975, brown
 - RAM1000-LM1.22 and RAM1000-LM2.22 Toyota GR Yaris Rally1 #17 Ogier, winner Rally de Chile 2025, with driver inside and with figurine (own maker references, so own rows; RAM1000.22 is the plain car)
 Scale left blank where the maker's page does not state it (CLC and RAM), as for the existing CLC and RAM rows.
+
+## 2026-12-16 overnight, KK Scale, Oxford Diecast, Tomica Premium (no rows)
+
+KK Scale: kk-scale.de start page (Mitte.php) is byte-for-byte the size of the 15 Dec read and lists the same 850 article codes; 0 new. The 32 codes on it that we do not hold were already there on 15 Dec.
+Oxford Diecast: oxforddiecast.co.uk products.json, 6,905 products, 0 new since the 15 Dec snapshot.
+Tomica Premium: takaratomy.co.jp monthly new-release pages. 2612 and 2701 unchanged since 15 Dec; 2702 and 2703 are new. 2702 has 3 Tomica Premium products, all planned for February 2027: No. 37 Nissan Fairlady Z (RZ34) 1:60; Ferrari Cars 3 Models Collection (365 GTS4, 512 TR, F355); Tomica Premium Racing Mazda 787B test car (Takara Tomy Mall original). Takara Tomy prints no product code for them, so they went to needs_code.csv and were not added. 2703 has no Tomica Premium.
