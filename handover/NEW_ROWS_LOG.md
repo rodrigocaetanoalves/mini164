@@ -9989,3 +9989,11 @@ Not added: 942 Oxford vehicle listings with no scale tag; 34 SKUs with spaces or
 RM055 Oxford Diecast Blue Triangle (AEC Routemaster, 1:76, released, photo from the maker's store) is added. The previous push left it out because the filter for Triang models also matched the word Triangle.
 
 Correction to the Oxford entry above, the not-added list: the scales with no Oxford label are 72BE002 (1:72, an aircraft), OF32POL001 (1:32, the figure), WE002CC (Volkswagen Beetle Coca-Cola, 1:24), 24063WBLUE (the Welly model, 1:24) and LD010 (London Eye, 1:1200); the other two left out are the VWBUNDLE retailer bundle and 76WHMERCAB (a cab). WE002CC is an Oxford car with a printed scale and is a lead if an Oxford Diecast 1/24 label is wanted.
+
+## 2026-12-16 12:30 (UK): Oxford Diecast, listings without a scale tag
+
+The 942 Oxford vehicle listings with no scale tag were checked against the maker's own scale collections on oxforddiecast.co.uk (every collection titled with a scale: 1:76, 1:43, 1:148, 1:87, 1:120, 1:18, 1:24, 1:32, 1:50, 1:72, 1:1200; read 16 Dec, 2 seconds apart) and against each product's own description.
+
+Added 1: SP162 Scania S Series Jenkinson. Its shop title is only the code; the product description reads Scania S Series Jenkinson 1:76 Scale, which is used as the title and scale. Released, photo from the maker's store.
+
+Left: 868 are in no scale collection and print no scale; most are Oxford Originals and other promotional models (BULL, CIG, CS, FB, CC, ROY and similar ranges), and many titles say Non Scale Model. The 72 Chevrolet promotional models C001 to C072 sit in the maker's 1:87 collection, but several of their own titles say Non Scale Model, so the maker's site contradicts itself and they were not added. SLW001 (Showmans Living Wagon) is a trailer and was not added.
