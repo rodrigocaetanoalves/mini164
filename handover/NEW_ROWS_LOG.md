@@ -10035,3 +10035,45 @@ No photos.
 
 Source: handover/POP_RACE_GAPS_20261216.csv (shop listings of 15 and 16 Dec). Each code is listed by two or more independent specialist shops whose titles agree on the car and colour (rank 3, as the 15 Dec Pop Race rows; Pop Race has no maker site on record). Titles written from the shops' agreeing wording; event names and years only where two shops give them. released 0 where every shop lists it as a pre-order. Left out because the shops disagree on what the code is: PR640006, PR640007, PR640011, PR640014, PR640022, PR640032, PR640517, PR640569, PR640570; and PR640567 (a figure set, not a car). No photos. Codes:
 PR64-GFM2-VWM PR64-GR86-OR01 PR64-SBRZ-GR01 PR64-SBRZ-WH01 PR64-TVIO22CP PR640009 PR640015 PR640028 PR640034 PR640038 PR640039 PR640041 PR640042 PR640054 PR640055 PR640063 PR640071 PR640078 PR640091 PR640109 PR640131 PR640152 PR640247 PR640383 PR640415 PR640424 PR640425 PR640444 PR640454 PR640458 PR640507 PR640514 PR640515 PR640518 PR640520 PR640521 PR640522 PR640530 PR640531 PR640532 PR640534 PR640551 PR640560 PR640562 PR640563 PR640571 PR640577 PR640581 PR640583 PR640584 PR640591 PR640594 PR640597 PR640613 PR640615 PR640618 PR640619 PR640620 PR640624 PR640625 PR640626 PR640631 PR640633 PR640634 PR640635 PRB001 PRB002 PRB004 PRDC017 PRDC018 PRDC019 PRDC020 PRE004 PRE005 PRE010 PRE013 PRE040 PRE041 PRE042 PRT011 PRT012 
+
+## 2026-12-17 22:45 (UK)
+
+- Batch: Mini GT & Kaido House official catalogue additions (5 new pre-order rows) and official photo backfill (21 existing rows: 1 Mini GT full photo + thumbnail, 20 Kaido House detail.i official source URLs)
+- Authority: https://minigt.tsm-models.com (every row and image URL verified HTTP 200)
+- Applied via: builder/src/incoming/*.json + sibling *.webp -> builder/apply_incoming.py + detail shard d/*.json & MGT01389 webp/manifest patch -> builder/hosted.py
+
+### New entries (5)
+
+| Code | Maker | Brand shown | Name | Scale | Released | Source URL |
+|---|---|---|---|---|---|---|
+| MGT01253 | Mini GT | Mini GT | Honda S2000 VeilSide Millenium "The Fast and the Furious" - Johnny Tran | 1:64 | 0 | https://minigt.tsm-models.com/index.php?action=product-detail&id=2480 |
+| MGT01255 | Mini GT | Mini GT | Dodge Charger "Fast & Furious" - Dominic Toretto | 1:64 | 0 | https://minigt.tsm-models.com/index.php?action=product-detail&id=2481 |
+| KHMG316 | Kaidohouse | Mini GT | Volkswagen T1 TAMIYA x KAIDO HOUSE "Sand Scorcher" | 1:64 | 0 | https://minigt.tsm-models.com/index.php?action=product-detail&id=2500 |
+| KHMG329 | Kaidohouse | Mini GT | Nissan Skyline GT-R R34 Kaido Works (V2 Aero) RS V1 | 1:64 | 0 | https://minigt.tsm-models.com/index.php?action=product-detail&id=2501 |
+| KHMG335 | Kaidohouse | Mini GT | Subaru WRX STI Geometric V1 | 1:64 | 0 | https://minigt.tsm-models.com/index.php?action=product-detail&id=2503 |
+
+### Official photo backfill (21 existing rows)
+
+| Code | Brand | Patch type | Official photo URL | Source URL |
+|---|---|---|---|---|
+| MGT01389 | Mini GT | p/i webp + ph=1 + i.manifest + detail.i | https://minigt.tsm-models.com/upload/picfile/2026/12/20261214043800760.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=2490 |
+| KHMG008 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1633824018_357150.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=303 |
+| KHMG032 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1658856582_492301.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=317 |
+| KHMG016 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1646330869_411413.JPG | https://minigt.tsm-models.com/index.php?action=product-detail&id=357 |
+| KHMG017 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1646331627_412498.JPG | https://minigt.tsm-models.com/index.php?action=product-detail&id=358 |
+| KHMG023 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1656286581_476727.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=423 |
+| KHMG033 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1658856794_493245.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=440 |
+| KHMG041 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1661188383_506389.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=454 |
+| KHMG042 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1661188626_507568.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=455 |
+| KHMG046 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1668112292_543625.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=491 |
+| KHMG035 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1670362629_557596.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=505 |
+| KHMG048 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1672441289_565610.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=513 |
+| KHMG049 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1672441538_566733.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=514 |
+| KHMG036 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1675275421_57557.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=522 |
+| KHMG052 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1675276296_576927.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=523 |
+| KHMG054 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1677782642_586437.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=531 |
+| KHMG055 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1677783016_587256.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=532 |
+| KHMG062 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1680628120_612482.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=557 |
+| KHMG063 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1680628549_613477.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=558 |
+| KHMG068 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1683051754_625638.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=570 |
+| KHMG079 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1683051851_626551.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=571 |

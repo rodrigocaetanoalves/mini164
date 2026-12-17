@@ -90633,3 +90633,8 @@ PRE041|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
 PRE042|Pop Race|Pop Race|Mitsubishi|1:64||0|0|0||||0
 PRT011|Pop Race|Pop Race|Mazda|1:64||0|0|0||||0
 PRT012|Pop Race|Pop Race|Porsche|1:64||0|0|0||||0
+KHMG316|Kaidohouse|Mini GT|Volkswagen|1:64||0|0|0||||0
+KHMG329|Kaidohouse|Mini GT|Nissan|1:64||0|0|0||||0
+KHMG335|Kaidohouse|Mini GT|Subaru|1:64||0|0|0||||0
+MGT01253|Mini GT|Mini GT|Honda|1:64||0|0|0||||0
+MGT01255|Mini GT|Mini GT|Dodge|1:64||0|0|0||||0
