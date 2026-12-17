@@ -6148,10 +6148,18 @@ function paintSync(){
  
 
 
+/* An owned car (o 1) whose copies list was saved empty still holds q copies, at least
+   one: the list was never filled in, the car is on the shelf (Rodrigo, 17 Dec 2026). A car
+   on the way or not owned keeps the old reading. */
+function cpList(d){
+  if(!Array.isArray(d.cp)) return null;
+  const a=d.cp.filter(c => c && typeof c === "object");
+  return (a.length===0 && num(d.o)===1) ? null : a;
+}
 function copiesOf(d){
   
 
-  if(Array.isArray(d.cp)) return d.cp.filter(c => c && typeof c === "object");
+  if(cpList(d)) return cpList(d);
   if(!d.o) return [];
   
 
@@ -6165,16 +6173,16 @@ function copiesOf(d){
 
 function qtyOf(d){
   if(!d.o) return 0;
-  if(Array.isArray(d.cp)){ let n=0; for(const c of d.cp) if(c&&typeof c==="object") n++; return n; }
+  const L=cpList(d); if(L) return L.length;
   const qn=num(d.q);
   return Math.min(999, Math.max(1, (qn!=null&&qn>0)?Math.floor(qn):1));
 }
 function valOf(d){
   const rv=num(d.v)||0;
   if(!d.o) return 0;
-  if(!Array.isArray(d.cp)) return rv*qtyOf(d);       
+  if(!cpList(d)) return rv*qtyOf(d);       
   let t=0;
-  for(const c of d.cp){ if(!c||typeof c!=="object") continue;
+  for(const c of cpList(d)){
     const cv=(c.v!=null)?num(c.v):null; t+=(cv!=null?cv:rv); }
   return t;
 }
@@ -6185,10 +6193,9 @@ function paidOf(d){
 
   if(!d.o) return 0;
   const rowPd=num(d.pd);
-  if(!Array.isArray(d.cp)) return rowPd||0;          
+  if(!cpList(d)) return rowPd||0;          
   let t=0, usedRow=false;
-  for(const c of d.cp){
-    if(!c||typeof c!=="object") continue;
+  for(const c of cpList(d)){
     const cp = c.pd!=null ? num(c.pd) : null;
     if(cp!=null) t+=cp;
     else if(!usedRow && rowPd){ t+=rowPd; usedRow=true; }
