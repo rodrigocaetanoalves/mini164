@@ -1172,12 +1172,12 @@ MGTS0012|Mini GT|Mini GT|Nissan|1:64||1|1|0||||0
 MGTS0013|Mini GT|Mini GT|Other|1:64||1|1|0||||0
 MGTS0014|Mini GT|Mini GT|Red Bull|1:64||0|1|0|||139.99|0
 MGTS0016|Mini GT|Mini GT|Mercedes-Benz|1:64||1|1|0|||195.0|0
-MGTS0017|Mini GT|Mini GT|Other|1:64||1|1|0||||0
-MGTS0018|Mini GT|Mini GT|Other|1:64||1|1|0||||0
+MGTS0017|Mini GT|Mini GT|Nissan|1:64||1|1|0||||0
+MGTS0018|Mini GT|Mini GT|Nissan|1:64||1|1|0||||0
 MGTS0019|Mini GT|Mini GT|Porsche|1:64||0|1|0|||38.99|0
 MGTS0021|Mini GT|Mini GT|Porsche|1:64||1|1|0|||59.95|0
 MGTS0022|Mini GT|Mini GT|Nissan|1:64||1|1|0||||0
-MGTS0023|Mini GT|Mini GT|Other|1:64||1|1|0||||0
+MGTS0023|Mini GT|Mini GT|BMW|1:64||1|1|0||||0
 MGTS0024|Mini GT|Mini GT|Porsche|1:64||1|1|0||||0
 MGTS0026|Mini GT|Mini GT|Lamborghini|1:64||1|1|0|||47.88|0
 KHMG319|Kaidohouse|Mini GT|Chevrolet|1:64||0|0|0|||24.0|0
@@ -4554,7 +4554,7 @@ MGT00791|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00840|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00862|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00911|Mini GT|Mini GT|Other|1:64||1|0|0||||0
-MGT00921|Mini GT|Mini GT|Other|1:64||0|0|0||||0
+MGT00921|Mini GT|Mini GT|AMC|1:64||0|0|0||||0
 MGT00926|Mini GT|Mini GT|Aston Martin|1:64||0|0|0||||0
 MGT00927|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00928|Mini GT|Mini GT|Ford|1:64||0|0|0||||0
@@ -4620,7 +4620,7 @@ MGT01424|Mini GT|Mini GT|Lamborghini|1:64||0|0|0||||0
 MGT01429|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 MGT01435|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 MGT01436|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
-MGTS0027|Mini GT|Mini GT|Other|1:64||0|0|0||||0
+MGTS0027|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0
 MGTS0028|Mini GT|Mini GT|Other|1:64||0|0|0||||0
 QZ00303|QubeCarz|Mini GT|Nissan|1:64||0|0|0||||0
 QZ00603|QubeCarz|Mini GT|Toyota|1:64||0|0|0||||0

@@ -10077,3 +10077,11 @@ PR64-GFM2-VWM PR64-GR86-OR01 PR64-SBRZ-GR01 PR64-SBRZ-WH01 PR64-TVIO22CP PR64000
 | KHMG063 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1680628549_613477.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=558 |
 | KHMG068 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1683051754_625638.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=570 |
 | KHMG079 | Kaidohouse | detail.i source URL (p/i webp & ph=1 already present) | https://minigt.tsm-models.com/upload/mini_gt/products_gif/product_pic_big/1683051851_626551.jpg | https://minigt.tsm-models.com/index.php?action=product-detail&id=571 |
+
+## 2026-12-17 23:14 (UK)
+
+Detail backfill, no rows added or removed (shelf stays 90,595). 165 existing Mini GT and Kaido House rows, 176 fields, all verified against minigt.tsm-models.com.
+
+- Mini GT: 18 years, 151 colours, 5 marques
+- Kaido House: 2 colours (KHMG164 Flo Yellow, KHMG243 Pale Pink Metallic)
+- Marques set from Other: MGT00921 AMC, MGTS0017 Nissan, MGTS0018 Nissan, MGTS0023 BMW, MGTS0027 Nissan. Those five lines in catalogue_publish.txt are updated to the same marque. Year and colour are shelf columns only; catalogue_publish.txt and the detail shards do not store them.
