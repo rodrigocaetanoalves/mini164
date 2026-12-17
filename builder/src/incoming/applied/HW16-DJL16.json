@@ -1,0 +1,20 @@
+{
+  "code": "HW16-DJL16",
+  "brand": "Pop Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Pagani",
+  "title": "Hot Wheels Gran Turismo Pagani Huayra Metalflake Dark Blue (4/8)",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2016,
+  "box": 2016,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Gran Turismo",
+    "hwpos": "4"
+  }
+}

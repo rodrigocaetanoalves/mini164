@@ -10014,3 +10014,24 @@ Checked 15:00 to 15:07 UK, 2 seconds between requests. No rows added.
 | Code | Title | Source | State |
 | --- | --- | --- | --- |
 | HW26-JTK03 | Hot Wheels TGR Haas F1 Team VF-26 - Esteban Ocon | Rodrigo's copy: card front and back photographed 16 Dec (JTK03, Asst. HRV11, F1 2026, (c)2026 Mattel) | released |
+
+## 17 Dec 2026, Claude (Cowork): Pop Race x BAPE, from a member's report
+
+Member report in the app's messages (UnhingedBulldog): the BAPE NSX and Aston Martin were missing.
+- PR640027 BAPE x Pop Race Honda NSX GT3 EVO22 KCMG Bathing Ape ABC Camo, 1:64, 2025. Code and name: shop-beltempo.jp/SHOP/PR640027.html (型番 PR640027, JAN 4562129858000) and carbromc.com; launch Apr 19 2025 at BAPE STORE and us.bape.com (BAPE's own post).
+- PR64-AMBA-21GN, PR64-AMBA-21PK, PR64-AMBA-21BL BAPE x Pop Race Aston Martin Vantage GT3 ABC Camo, green, pink, blue, 1:64, 2022. Three colourways and ABC camo from us.bape.com/blogs/news/bape-x-aston-martin-gt3 (launched 26 Nov 2022, US$39); codes from horizondiecast.com (image names PR64-AMBA-21GN, -21BL, -21PK). The page lists the three colours without pairing them to codes: GN green, PK pink, BL blue is read from the code endings. Acrylic display case in the box.
+Source tag "shop" (Recovered from a retailer, medium). No photos (none from the maker yet). Not added: the three Hot Wheels Gran Turismo sets the same member named (no Mattel codes found in any source read; waiting for Rodrigo on sources).
+
+## 17 Dec 2026, Claude (Cowork): Hot Wheels Gran Turismo sets and a Color Shifters R32, from the same member's report
+
+Rodrigo: "Go check whatever you need and get it done". Range Pop Culture, family Gran Turismo, hwpos = number in the set. Source tag "shop".
+- 2016 Gran Turismo (8, hobby exclusive): HW16-DJL13 to HW16-DJL20, Nissan Skyline GT-R (R32), Jaguar XJ220, Ford GT LM, Pagani Huayra, '05 Dodge Viper SRT10, Aston Martin One-77, Lamborghini Gallardo LP 570-4 Superleggera, Lamborghini Aventador LP 700-4. Toy numbers and colours from hotwheels.fandom.com/wiki/Gran_Turismo_Series, cross-checked against 164custom.com/gran-turismo-series_series.html (all eight agree); car list also matches orangetrackdiecast.com 5 Apr 2016.
+- 2018 Gran Turismo (8): HW18-FKF27 to HW18-FKF34, Nissan Skyline GT-R (R34), Renault Sport R.S. 01, 2008 Lancer Evolution, '14 Corvette Stingray, Renault Megane Trophy, BMW M4 (M Performance Safety Car), Ford GT, McLaren F1 GTR. From the same wiki page only; Lamley's 2018 article confirms the 8-car set and names the McLaren, R.S. 01 and BMW.
+- 2024 Gran Turismo (5, silver series, assortment HWR61): HW24-HRV63 '73 BMW 3.0 CSL Race Car orange, HW24-HRV64 2017 Nissan GT-R (R35) white, HW24-HRV65 Porsche 911 GT3 RS yellow, HW24-HRV66 '20 Ford Mustang Shelby GT500 blue, HW24-HRV67 '20 Toyota GR Supra white. Codes from toys-shop.gr (HRV63, HRV66, HRV67 with HWR61), 99diecast.com (HRV64 2/5, HRV65 3/5) and hunt64.app (HRV67 5/5); colours from t-hunted.blogspot.com and those shops.
+- HW25-JCM38 Hot Wheels Color Shifters Nissan Skyline GT-R (R32), red, 2025 (case C of BHR15, orangetrackdiecast.com 3 Sep 2025). Toy number from kimland.pl and catalog.hwcollectorsnews.com. The member reported it as BHR15, which is the Color Shifters assortment code.
+No photos.
+
+## 17 Dec 2026, Claude (Cowork): Pop Race, 81 rows from the Lead Developer's Pop Race gap list
+
+Source: handover/POP_RACE_GAPS_20261216.csv (shop listings of 15 and 16 Dec). Each code is listed by two or more independent specialist shops whose titles agree on the car and colour (rank 3, as the 15 Dec Pop Race rows; Pop Race has no maker site on record). Titles written from the shops' agreeing wording; event names and years only where two shops give them. released 0 where every shop lists it as a pre-order. Left out because the shops disagree on what the code is: PR640006, PR640007, PR640011, PR640014, PR640022, PR640032, PR640517, PR640569, PR640570; and PR640567 (a figure set, not a car). No photos. Codes:
+PR64-GFM2-VWM PR64-GR86-OR01 PR64-SBRZ-GR01 PR64-SBRZ-WH01 PR64-TVIO22CP PR640009 PR640015 PR640028 PR640034 PR640038 PR640039 PR640041 PR640042 PR640054 PR640055 PR640063 PR640071 PR640078 PR640091 PR640109 PR640131 PR640152 PR640247 PR640383 PR640415 PR640424 PR640425 PR640444 PR640454 PR640458 PR640507 PR640514 PR640515 PR640518 PR640520 PR640521 PR640522 PR640530 PR640531 PR640532 PR640534 PR640551 PR640560 PR640562 PR640563 PR640571 PR640577 PR640581 PR640583 PR640584 PR640591 PR640594 PR640597 PR640613 PR640615 PR640618 PR640619 PR640620 PR640624 PR640625 PR640626 PR640631 PR640633 PR640634 PR640635 PRB001 PRB002 PRB004 PRDC017 PRDC018 PRDC019 PRDC020 PRE004 PRE005 PRE010 PRE013 PRE040 PRE041 PRE042 PRT011 PRT012 

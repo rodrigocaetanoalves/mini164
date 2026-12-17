@@ -90526,3 +90526,110 @@ VOL06REC|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
 RM055|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 SP162|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 HW26-JTK03|Formula 1|Hot Wheels|Haas|1:64|Formula One Collection|1|0|0||||0
+HW16-DJL13|Pop Culture|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW16-DJL14|Pop Culture|Hot Wheels|Jaguar|1:64||1|0|0||||0
+HW16-DJL15|Pop Culture|Hot Wheels|Ford|1:64||1|0|0||||0
+HW16-DJL16|Pop Culture|Hot Wheels|Pagani|1:64||1|0|0||||0
+HW16-DJL17|Pop Culture|Hot Wheels|Dodge|1:64||1|0|0||||0
+HW16-DJL18|Pop Culture|Hot Wheels|Aston Martin|1:64||1|0|0||||0
+HW16-DJL19|Pop Culture|Hot Wheels|Lamborghini|1:64||1|0|0||||0
+HW16-DJL20|Pop Culture|Hot Wheels|Lamborghini|1:64||1|0|0||||0
+HW18-FKF27|Pop Culture|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW18-FKF28|Pop Culture|Hot Wheels|Renault|1:64||1|0|0||||0
+HW18-FKF29|Pop Culture|Hot Wheels|Mitsubishi|1:64||1|0|0||||0
+HW18-FKF30|Pop Culture|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW18-FKF31|Pop Culture|Hot Wheels|Renault|1:64||1|0|0||||0
+HW18-FKF32|Pop Culture|Hot Wheels|BMW|1:64||1|0|0||||0
+HW18-FKF33|Pop Culture|Hot Wheels|Ford|1:64||1|0|0||||0
+HW18-FKF34|Pop Culture|Hot Wheels|McLaren|1:64||1|0|0||||0
+HW24-HRV63|Pop Culture|Hot Wheels|BMW|1:64||1|0|0||||0
+HW24-HRV64|Pop Culture|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW24-HRV65|Pop Culture|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW24-HRV66|Pop Culture|Hot Wheels|Ford|1:64||1|0|0||||0
+HW24-HRV67|Pop Culture|Hot Wheels|Toyota|1:64||1|0|0||||0
+HW25-JCM38|Other|Hot Wheels|Nissan|1:64||1|0|0||||0
+PR64-AMBA-21BL|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
+PR64-AMBA-21GN|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
+PR64-AMBA-21PK|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
+PR64-GFM2-VWM|Pop Race|Pop Race|Volkswagen|1:64||1|0|0||||0
+PR64-GR86-OR01|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR64-SBRZ-GR01|Pop Race|Pop Race|Subaru|1:64||1|0|0||||0
+PR64-SBRZ-WH01|Pop Race|Pop Race|Subaru|1:64||1|0|0||||0
+PR64-TVIO22CP|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640009|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640015|Pop Race|Pop Race|Volkswagen|1:64||1|0|0||||0
+PR640027|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PR640028|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640034|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PR640038|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640039|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640041|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640042|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640054|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
+PR640055|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640063|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640071|Pop Race|Pop Race|Volkswagen|1:64||1|0|0||||0
+PR640078|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640091|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640109|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PR640131|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640152|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
+PR640247|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640383|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PR640415|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PR640424|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640425|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640444|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640454|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
+PR640458|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640507|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640514|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640515|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640518|Pop Race|Pop Race|Ford|1:64||1|0|0||||0
+PR640520|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640521|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
+PR640522|Pop Race|Pop Race|Mitsubishi|1:64||1|0|0||||0
+PR640530|Pop Race|Pop Race|Porsche|1:64||0|0|0||||0
+PR640531|Pop Race|Pop Race|Lamborghini|1:64||0|0|0||||0
+PR640532|Pop Race|Pop Race|Lamborghini|1:64||0|0|0||||0
+PR640534|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640551|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640560|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PR640562|Pop Race|Pop Race|Mercedes-Benz|1:64||0|0|0||||0
+PR640563|Pop Race|Pop Race|Mercedes-Benz|1:64||0|0|0||||0
+PR640571|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640577|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640581|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PR640583|Pop Race|Pop Race|Suzuki|1:64||0|0|0||||0
+PR640584|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640591|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR640594|Pop Race|Pop Race|Nissan|1:64||0|0|0||||0
+PR640597|Pop Race|Pop Race|Toyota|1:64||0|0|0||||0
+PR640613|Pop Race|Pop Race|BMW|1:64||0|0|0||||0
+PR640615|Pop Race|Pop Race|Mazda|1:64||0|0|0||||0
+PR640618|Pop Race|Pop Race|Suzuki|1:64||0|0|0||||0
+PR640619|Pop Race|Pop Race|Mercedes-Benz|1:64||0|0|0||||0
+PR640620|Pop Race|Pop Race|Mercedes-Benz|1:64||0|0|0||||0
+PR640624|Pop Race|Pop Race|Nissan|1:64||0|0|0||||0
+PR640625|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PR640626|Pop Race|Pop Race|Toyota|1:64||0|0|0||||0
+PR640631|Pop Race|Pop Race|Porsche|1:64||0|0|0||||0
+PR640633|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PR640634|Pop Race|Pop Race|Lamborghini|1:64||0|0|0||||0
+PR640635|Pop Race|Pop Race|Datsun|1:64||0|0|0||||0
+PRB001|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PRB002|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PRB004|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PRDC017|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PRDC018|Pop Race|Pop Race|Nissan|1:64||0|0|0||||0
+PRDC019|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PRDC020|Pop Race|Pop Race|Porsche|1:64||0|0|0||||0
+PRE004|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PRE005|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PRE010|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PRE013|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PRE040|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PRE041|Pop Race|Pop Race|Honda|1:64||0|0|0||||0
+PRE042|Pop Race|Pop Race|Mitsubishi|1:64||0|0|0||||0
+PRT011|Pop Race|Pop Race|Mazda|1:64||0|0|0||||0
+PRT012|Pop Race|Pop Race|Porsche|1:64||0|0|0||||0

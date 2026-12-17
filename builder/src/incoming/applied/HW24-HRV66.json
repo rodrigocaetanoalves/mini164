@@ -1,0 +1,20 @@
+{
+  "code": "HW24-HRV66",
+  "brand": "Pop Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Ford",
+  "title": "Hot Wheels Gran Turismo '20 Ford Mustang Shelby GT500 Blue (4/5)",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2024,
+  "box": 2024,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Gran Turismo",
+    "hwpos": "4"
+  }
+}

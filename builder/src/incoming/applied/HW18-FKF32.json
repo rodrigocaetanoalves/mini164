@@ -1,0 +1,20 @@
+{
+  "code": "HW18-FKF32",
+  "brand": "Pop Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "BMW",
+  "title": "Hot Wheels Gran Turismo BMW M4 M Performance Safety Car White (6/8)",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2018,
+  "box": 2018,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Gran Turismo",
+    "hwpos": "6"
+  }
+}

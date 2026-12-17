@@ -1,0 +1,20 @@
+{
+  "code": "HW16-DJL13",
+  "brand": "Pop Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Nissan",
+  "title": "Hot Wheels Gran Turismo Nissan Skyline GT-R (R32) Red (1/8)",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2016,
+  "box": 2016,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Gran Turismo",
+    "hwpos": "1"
+  }
+}

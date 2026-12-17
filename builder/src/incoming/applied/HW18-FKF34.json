@@ -1,0 +1,20 @@
+{
+  "code": "HW18-FKF34",
+  "brand": "Pop Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "McLaren",
+  "title": "Hot Wheels Gran Turismo McLaren F1 GTR Orange (8/8)",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2018,
+  "box": 2018,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Gran Turismo",
+    "hwpos": "8"
+  }
+}

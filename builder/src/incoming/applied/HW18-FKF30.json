@@ -1,0 +1,20 @@
+{
+  "code": "HW18-FKF30",
+  "brand": "Pop Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Chevrolet",
+  "title": "Hot Wheels Gran Turismo '14 Corvette Stingray Blue (4/8)",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2018,
+  "box": 2018,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Gran Turismo",
+    "hwpos": "4"
+  }
+}
