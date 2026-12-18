@@ -1,0 +1,20 @@
+{
+  "code": "HW26-JKY62",
+  "brand": "Themed Automotive",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Land Rover",
+  "title": "Pantone - Land Rover Defender 90",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2026,
+  "box": 2026,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Silver Series Pantone (Mix 2)",
+    "hwpos": "5"
+  }
+}

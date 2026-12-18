@@ -90670,3 +90670,36 @@ JKK49|Matchbox|Matchbox|Chevrolet|1:64|The Movie|1|0|0||||0
 MAI-PB-BMW-3.0CSL-HOMMAGE|Maisto|Maisto|BMW|||1|0|0||||0
 MAI-PB-BMW-M6|Maisto|Maisto|BMW|||1|0|0||||0
 MAI-PB-BMW-X6M|Maisto|Maisto|BMW|||1|0|0||||0
+HW25-JBY86|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW25-JBY87|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
+HW25-JBY88|Themed Automotive|Hot Wheels|Fiat|1:64||1|0|0||||0
+HW25-JBY89|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW25-JBY90|Themed Automotive|Hot Wheels|Jaguar|1:64||1|0|0||||0
+HW25-JBY91|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JKL04|Hot Wheels XL|Hot Wheels|BMW|1:43||1|0|0||||0
+HW26-JKL05|Hot Wheels XL|Hot Wheels|Ford|1:43||1|0|0||||0
+HW26-JKL06|Hot Wheels XL|Hot Wheels|Chevrolet|1:43||1|0|0||||0
+HW26-JKL07|Hot Wheels XL|Hot Wheels|Lamborghini|1:43||1|0|0||||0
+HW26-JKL08|Hot Wheels XL|Hot Wheels|Mercedes-Benz|1:43||1|0|0||||0
+HW26-JKL09|Hot Wheels XL|Hot Wheels|Porsche|1:43||1|0|0||||0
+HW26-JKL10|Hot Wheels XL|Hot Wheels|Toyota|1:43||1|0|0||||0
+HW26-JKL11|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
+HW26-JKL12|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
+HW26-JKL14|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
+HW26-JKY28|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JKY48|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
+HW26-JKY49|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0||||0
+HW26-JKY50|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW26-JKY51|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+HW26-JKY52|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW26-JKY53|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW26-JKY54|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+HW26-JKY60|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0||||0
+HW26-JKY62|Themed Automotive|Hot Wheels|Land Rover|1:64||1|0|0||||0
+HW26-JKY64|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+HW26-JLJ46|Hot Wheels XL|Hot Wheels|Land Rover|1:43||1|0|0||||0
+HW26-JLJ47|Hot Wheels XL|Hot Wheels|Acura|1:43||1|0|0||||0
+HW26-JLJ48|Hot Wheels XL|Hot Wheels|Ford|1:43||1|0|0||||0
+HW26-JLJ49|Hot Wheels XL|Hot Wheels|Chevrolet|1:43||1|0|0||||0
+HW26-JLJ50|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
+HW26-JLJ51|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0

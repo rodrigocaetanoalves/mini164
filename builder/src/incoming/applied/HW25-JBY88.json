@@ -1,0 +1,20 @@
+{
+  "code": "HW25-JBY88",
+  "brand": "Themed Automotive",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Fiat",
+  "title": "National Icons - '60s Fiat 500 D Modificado",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2025,
+  "box": 2025,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Silver Series National Icons",
+    "hwpos": "3"
+  }
+}

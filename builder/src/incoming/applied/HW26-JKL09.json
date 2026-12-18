@@ -1,0 +1,20 @@
+{
+  "code": "HW26-JKL09",
+  "brand": "Hot Wheels XL",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Porsche",
+  "title": "Hot Wheels XL 1977 Porsche 934.5",
+  "scale": "1:43",
+  "released": 1,
+  "year": 2026,
+  "box": 2026,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Hot Wheels XL 2026",
+    "hwpos": "1"
+  }
+}

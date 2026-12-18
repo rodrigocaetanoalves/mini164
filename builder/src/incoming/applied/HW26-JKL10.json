@@ -1,0 +1,20 @@
+{
+  "code": "HW26-JKL10",
+  "brand": "Hot Wheels XL",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Toyota",
+  "title": "Hot Wheels XL 1994 Toyota Supra Mk4",
+  "scale": "1:43",
+  "released": 1,
+  "year": 2026,
+  "box": 2026,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Hot Wheels XL 2026",
+    "hwpos": "2"
+  }
+}

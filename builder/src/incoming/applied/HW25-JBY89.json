@@ -1,0 +1,20 @@
+{
+  "code": "HW25-JBY89",
+  "brand": "Themed Automotive",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Nissan",
+  "title": "National Icons - '71 Nissan Skyline HT 2000 GT-R",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2025,
+  "box": 2025,
+  "source": "shop",
+  "photo": false,
+  "extra": {
+    "fam": "Silver Series National Icons",
+    "hwpos": "4"
+  }
+}

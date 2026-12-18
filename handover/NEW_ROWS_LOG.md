@@ -10179,3 +10179,13 @@ Shelf 90,615 to 90,627. Bundle `p/app-bff9d6768590.js`. Detail ver `78784d3eafce
 Not added: Hot Wheels mainline `074299057854`, Matchbox mainline `027084086263`, and the shared BMW pullback code `80425A51996`. `80442447939` is the MINI catalogue number, 11 digits, not a barcode. `194735337333` (HW26-JHX09) and `194735337123` (HW26-JHW84) fail the GS1 check digit, so they are not in the map.
 
 `p/i/KS-078-446.webp` replaced with the white-background redo (30,086 bytes). Images index updated.
+
+## 18 Dec 2026, Claude (Cowork): Hot Wheels Silver Series and Hot Wheels XL, 33 rows (Jadlam check, Rodrigo: "every diecast")
+
+Leads from Jadlam's diecast collection (read 18 Dec 2026 through its public products.json, robots.txt allows it, 2 seconds between pages). Toy numbers and set order from Orange Track Diecast case reports (photos of the cards, file names carry Mattel's numbers) and Jadlam's own listings, which agree wherever both show a car; names for XL Mix 4 also from Entertainment Earth. Existing convention kept: range Themed Automotive, titles "Pantone - ...", "Vintage Club - ...", "National Icons - ..."; fantasy castings take marque Other.
+- Silver Series Pantone 2026 Mix 1: HW26-JKY48 to HW26-JKY53 (orangetrackdiecast.com 5 Mar 2026; JKY48 also Jadlam 2/6).
+- Silver Series Pantone 2026 Mix 2: HW26-JKY54, JKY60, JKY62, JKY64 (orangetrackdiecast.com 1 Jun 2026; JKY54 3/6 and JKY64 4/6 also Jadlam). JKY57 and JKY65 were already in.
+- Silver Series Vintage Racing Club 2026: HW26-JKY28 Porsche 356 Outlaw 5/5 (OTD 20 Feb 2026 and Jadlam). JKY26, 27, 29, 30 were already in.
+- Silver Series National Icons 2025: HW25-JBY86 to HW25-JBY91, JBY91 the spectraflame red chase of the '67 Porsche 911 R (OTD 2 Jun 2025).
+- Hot Wheels XL 1:43, 2026 (new range "Hot Wheels XL"): HW26-JKL04 to JKL12 and JKL14 with set numbers 1, 2, 3, 6 to 12 of 24 (Jadlam for JKL06, 09, 10, 12; OTD 12 Mar 2026 for JKL04, 05, 07, 08, 11, 14); HW26-JLJ46 to JLJ51 (Jadlam codes, Entertainment Earth Mix 4 names). Not added: XL El Segundo Coupe and 1990 Nissan Skyline R32 (no toy number found).
+Held as single-shop leads (Jadlam only): Silver Series JKY31, JKY32, JKX56, JKX79, JKX80, JCB73; Mario Kart GBG26, GBG28, GRN25, HDB34; Car Culture 2-Packs JHW49, JHW55, JHW57; 1:64 Monster Trucks. No photos.
