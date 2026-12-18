@@ -1,0 +1,18 @@
+{
+  "code": "XCT-T26-05",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Hongqi",
+  "title": "XCarToys Hongqi Guoya Black",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "Black"
+  }
+}

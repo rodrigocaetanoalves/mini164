@@ -90703,3 +90703,11 @@ HW26-JLJ48|Hot Wheels XL|Hot Wheels|Ford|1:43||1|0|0||||0
 HW26-JLJ49|Hot Wheels XL|Hot Wheels|Chevrolet|1:43||1|0|0||||0
 HW26-JLJ50|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
 HW26-JLJ51|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
+XCT-S3-06|XCarToys|Pop Race;XCarToys|Volkswagen|1:64||1|0|0||||0
+XCT-T15-04|XCarToys|XCarToys|Yangwang|1:64||1|0|0||||0
+XCT-T26-11|XCarToys|XCarToys|Hongqi|1:64||1|0|0||||0
+XCT-T26-05|XCarToys|XCarToys|Hongqi|1:64||1|0|0||||0
+XCT-W1-HEC2026|XCarToys|XCarToys|Mitsubishi|1:64||1|0|0||||0
+XCT-T1-19|XCarToys|XCarToys|Lynk & Co|1:64||1|0|0||||0
+XCT-Y20-04|XCarToys|XCarToys|Audi|1:64||1|0|0||||0
+XCT-S33-02|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0

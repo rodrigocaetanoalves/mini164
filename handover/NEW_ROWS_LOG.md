@@ -10189,3 +10189,22 @@ Leads from Jadlam's diecast collection (read 18 Dec 2026 through its public prod
 - Silver Series National Icons 2025: HW25-JBY86 to HW25-JBY91, JBY91 the spectraflame red chase of the '67 Porsche 911 R (OTD 2 Jun 2025).
 - Hot Wheels XL 1:43, 2026 (new range "Hot Wheels XL"): HW26-JKL04 to JKL12 and JKL14 with set numbers 1, 2, 3, 6 to 12 of 24 (Jadlam for JKL06, 09, 10, 12; OTD 12 Mar 2026 for JKL04, 05, 07, 08, 11, 14); HW26-JLJ46 to JLJ51 (Jadlam codes, Entertainment Earth Mix 4 names). Not added: XL El Segundo Coupe and 1990 Nissan Skyline R32 (no toy number found).
 Held as single-shop leads (Jadlam only): Silver Series JKY31, JKY32, JKX56, JKX79, JKX80, JCB73; Mario Kart GBG26, GBG28, GRN25, HDB34; Car Culture 2-Packs JHW49, JHW55, JHW57; 1:64 Monster Trucks. No photos.
+
+## 2026-12-18 wave 2, 8 XCarToys cars, photos, and 34 barcodes
+
+Shelf 90,660 to 90,668. Bundle `p/app-10d114d5d7d2.js`. Detail ver `6d4186c927bb`. Detail shard `d/362.json` 160 to 168. All 8 have `ph` 1, source `rodrigo-list`, scale 1:64. Folded with `builder/apply_incoming.py` in the wave-2 list order. Photographs are the prepared white-background WebPs (long side 600). `p/prices.json` left as it is.
+
+| Code | Brand shown | Name | Colour |
+|---|---|---|---|
+| XCT-S3-06 | Pop Race;XCarToys | XCarToys x Pop Race Volkswagen Golf GTI Mk2 Windrush Red | Red |
+| XCT-T15-04 | XCarToys | XCarToys Custom Yangwang U9 Silver | Silver |
+| XCT-T26-11 | XCarToys | XCarToys Hongqi GuoYue Black | Black |
+| XCT-T26-05 | XCarToys | XCarToys Hongqi Guoya Black | Black |
+| XCT-W1-HEC2026 | XCarToys | XCarToys Mitsubishi Lancer Evolution VI Tommi Makinen Edition Red | Red |
+| XCT-T1-19 | XCarToys | XCarToys Shell Teamwork Lynk & Co Racing No.9 TCR Asia 2022 | Red and white |
+| XCT-Y20-04 | XCarToys | XCarToys Audi 100 (C3) Police White and Blue | White and blue |
+| XCT-S33-02 | Pop Race;XCarToys | XCarToys x Pop Race Porsche Singer DLS Turbo Grey with Red Stripe | Grey |
+
+34 barcodes added to `var BARCODES`. None of the keys were already in the map, every target code is in the shelf, and every key passes the GS1 check digit. Count 977 to 1,011. The eight new cars are included. The other 26 point at cars already on the shelf.
+
+Not added: Hot Wheels mainline assortment barcode `074299057854` (shared, not unique to one car).

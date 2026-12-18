@@ -1,0 +1,18 @@
+{
+  "code": "XCT-W1-HEC2026",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Mitsubishi",
+  "title": "XCarToys Mitsubishi Lancer Evolution VI Tommi Makinen Edition Red",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "Red"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "code": "XCT-Y20-04",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Audi",
+  "title": "XCarToys Audi 100 (C3) Police White and Blue",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "White and blue"
+  }
+}

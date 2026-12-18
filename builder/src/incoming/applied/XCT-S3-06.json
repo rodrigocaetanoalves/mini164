@@ -1,0 +1,20 @@
+{
+  "code": "XCT-S3-06",
+  "brand": "XCarToys",
+  "brands_list": [
+    "Pop Race",
+    "XCarToys"
+  ],
+  "brands": "Pop Race;XCarToys",
+  "marque": "Volkswagen",
+  "title": "XCarToys x Pop Race Volkswagen Golf GTI Mk2 Windrush Red",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "Red",
+    "cb": "XCarToys × Pop Race"
+  }
+}
