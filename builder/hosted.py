@@ -22,6 +22,53 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
 
 
+def js_object_literal(source, name):
+    """The object literal assigned to `var <name> = {...};` in the app source, as text."""
+    import re
+    found = list(re.finditer(r'\bvar\s+' + re.escape(name) + r'\s*=\s*', source))
+    if len(found) != 1:
+        lib.die('expected one `var %s =` in the app source, found %d' % (name, len(found)))
+    i = found[0].end()
+    if source[i] != '{':
+        lib.die('%s is not an object literal' % name)
+    depth = 0
+    quote = None
+    j = i
+    while j < len(source):
+        ch = source[j]
+        if quote:
+            if ch == '\\':
+                j += 2
+                continue
+            if ch == quote:
+                quote = None
+        elif ch in '"\'':
+            quote = ch
+        elif ch in '{[':
+            depth += 1
+        elif ch in '}]':
+            depth -= 1
+            if depth == 0:
+                return source[i:j + 1]
+        j += 1
+    lib.die('%s has no closing brace' % name)
+
+
+def app_extras_json(prefix, extra_ver):
+    """Small catalogue extras for the native app: the lookup tables and rates the web
+    bundle carries in its prefix, plus EXTRA_VER, so the app need not download the bundle."""
+    import json
+    extras = {}
+    for name in ('CAT_ALIAS', 'BRAND_GROUP', 'BARCODES', 'RATES'):
+        literal = js_object_literal(prefix, name)
+        try:
+            extras[name] = json.loads(literal)
+        except ValueError:
+            lib.die('%s in the app source is not plain JSON' % name)
+    extras['EXTRA_VER'] = extra_ver
+    return json.dumps(extras, separators=(',', ':'), ensure_ascii=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description='Build myMINI164 from builder/src')
     parser.add_argument('--out', required=True, help='scratch directory to write')
@@ -92,10 +139,20 @@ def main():
     app_version = hashlib.sha256(shelf_json.encode('utf-8')).hexdigest()[:12]
     with open(os.path.join(out, 'p', 'catalogue-app.json'), 'w', encoding='utf-8', newline='') as fh:
         fh.write(shelf_json)
+    # Extras for the native app (18 Dec 2026): CAT_ALIAS, BRAND_GROUP, BARCODES, RATES and
+    # EXTRA_VER, taken from the same prefix the bundle is built from.
+    extras_json = app_extras_json(prefix, extra_ver)
+    extras_version = hashlib.sha256(extras_json.encode('utf-8')).hexdigest()[:12]
+    extras_bytes = len(extras_json.encode('utf-8'))
+    with open(os.path.join(out, 'p', 'catalogue-app.extras.json'), 'w', encoding='utf-8', newline='') as fh:
+        fh.write(extras_json)
     with open(os.path.join(out, 'p', 'catalogue-app.meta.json'), 'w', encoding='utf-8', newline='') as fh:
         fh.write(json.dumps({'version': app_version, 'rows': shelf['n'], 'detail_ver': detail_ver,
                              'detail_blocks': detail_blocks, 'bundle': 'p/' + name,
-                             'file': 'p/catalogue-app.json'}, separators=(',', ':')) + '\n')
+                             'file': 'p/catalogue-app.json',
+                             'extras_file': 'p/catalogue-app.extras.json',
+                             'extras_version': extras_version,
+                             'extras_bytes': extras_bytes}, separators=(',', ':')) + '\n')
 
     for filename in lib.STATIC_FILES:
         src_file = os.path.join(repo, filename)

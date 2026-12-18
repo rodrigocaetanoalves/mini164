@@ -2201,7 +2201,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-dae78b0cfee5.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=363,DETAIL_VER="adfaa0a1233e",EXTRA_VER="eaedfdddb5f9";</script>
+<script>var APP_URL="p/app-383e6871a29d.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=363,DETAIL_VER="adfaa0a1233e",EXTRA_VER="eaedfdddb5f9";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
@@ -3827,6 +3827,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         <button type="button" class="iconbtn" id="a-managego" style="width:100%;min-height:42px">Manage subscription</button>
         <p class="hint" style="margin:6px 0 0">Change your card, see your invoices or cancel. This opens Paddle's secure page. Paddle is our reseller and handles payments and VAT.</p>
       </div>
+      <p class="hint" id="a-applenote" hidden style="margin:6px 0 0">You subscribed in the iPhone or iPad app. Manage your subscription in Apple Settings.</p>
       <div class="gatemsg" id="planmsg" role="status" aria-live="polite"></div>
     </div>
     <div id="acctreferral" hidden>
@@ -4004,10 +4005,16 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     not_signed_in: "Sign in first."
   };
   const rpcCall = (name, args) => AUTH.restJSON("/rpc/" + name, { method:"POST", body: JSON.stringify(args || {}) });
+  /* APPLE SUBSCRIPTIONS (18 Dec 2026). An active subscription bought in the iPhone or iPad
+     app is billed by Apple. The website never offers Paddle checkout or Paddle's portal to
+     it. Until my_paywall_status returns billing_source, this is never true. */
+  let appleBilled = false;
+  const isAppleBilled = st => !!(st && st.billing_source === "apple" && st.state === "subscriber");
   async function paintPlanAndReferral(){
     if(!PAYWALL_UI || !AUTH || !AUTH.me) return;
     let st = null, rs = null;
     try{ st = await rpcCall("my_paywall_status"); }catch(e){}
+    appleBilled = isAppleBilled(st);
     if(REFERRAL_UI){ try{ rs = await rpcCall("my_referral_summary"); }catch(e){} }   // migration not applied: nothing shown
     const plan = g("acctplan");
     if(plan){
@@ -4017,8 +4024,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         const names = { founding:"Founding Collector, full access for life", subscriber:"Subscribed", free:"Free" };
         g("a-planval").textContent = names[st.state] || "Free";
         g("a-heldval").textContent = st.allowance == null ? (st.held + ", no limit") : (st.held + " of " + st.allowance);
-        g("a-subbtns").hidden = st.state !== "free";
-        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber";
+        g("a-subbtns").hidden = st.state !== "free" || appleBilled;
+        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber" || appleBilled;
+        if(g("a-applenote")) g("a-applenote").hidden = !appleBilled;
       }
     }
     const box = g("acctreferral");
@@ -4031,12 +4039,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(!saved && refRemembered() && !g("a-code").value) g("a-code").value = refRemembered();
   }
   async function subscribeFrom(plan){
+    if(appleBilled){ msg("planmsg", "You subscribed in the iPhone or iPad app. Manage your subscription in Apple Settings."); return; }
     msg("planmsg", "One moment…", "good");
     const r = await AUTH.checkout(plan);
     if(r.url){ location.href = r.url; return; }
     msg("planmsg", r.error);
   }
   if(g("a-managego")) g("a-managego").onclick = async () => {
+    if(appleBilled){ msg("planmsg", "You subscribed in the iPhone or iPad app. Manage your subscription in Apple Settings."); return; }
     msg("planmsg", "One moment…", "good");
     const r = await AUTH.portal();
     if(r.url){ location.href = r.url; return; }
@@ -4098,20 +4108,31 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   };
   /* Typing the word is the confirmation. A second "are you sure" dialog trains people
      to click through it; writing DELETE does not. */
+  const PADDLE_DELETE_BLOCK = "You have an active website subscription. Cancel it first with Manage subscription, then delete your account. Deleting the account does not cancel it.";
   g("a-del").onclick = async () => {
+    let st = null;
     if(PAYWALL_UI){
-      let st = null; try{ st = await rpcCall("my_paywall_status"); }catch(e){}
-      if(st && st.state === "subscriber"){
-        msg("acctmsg", "You have an active subscription. Cancel it first with Manage subscription, then delete your account. Deleting the account does not cancel it.");
+      try{ st = await rpcCall("my_paywall_status"); }catch(e){}
+      /* Deletion is blocked only for a website subscription billed by Paddle. An Apple
+         subscription never blocks it; the confirmation below reminds them to cancel it. */
+      if(st && st.billing_source === "paddle"){
+        msg("acctmsg", PADDLE_DELETE_BLOCK);
         return;
       }
     }
+    const appleNote = st && st.billing_source === "apple"
+      ? "You subscribed in the iPhone or iPad app. Deleting your account does not cancel your Apple subscription. Cancel it in Apple Settings > Subscriptions.\n\n"
+      : "";
     const typed = prompt("This deletes your account and your whole collection, permanently.\n\n"
+      + appleNote
       + "If you have not downloaded your data yet, cancel and use \"Download my data first\".\n\n"
       + "Type DELETE to confirm.");
     if(typed !== "DELETE") return;
     try{ await AUTH.deleteAccount(); }
-    catch(e){ msg("acctmsg", e.message || String(e)); }
+    catch(e){
+      const why = (e && e.message) || String(e);
+      msg("acctmsg", why.indexOf("active_paddle_subscription") >= 0 ? PADDLE_DELETE_BLOCK : why);
+    }
   };
 
   /* ---- a missing car, or a correction ---- */
