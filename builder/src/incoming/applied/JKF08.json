@@ -1,0 +1,20 @@
+{
+  "code": "JKF08",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Cadillac",
+  "title": "Matchbox 2021 Cadillac CT5-V",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2026,
+  "extra": {
+    "pnum": "108",
+    "col": "Blue",
+    "cyr": 2021
+  }
+}

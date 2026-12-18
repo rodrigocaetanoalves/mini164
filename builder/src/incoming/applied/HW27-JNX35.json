@@ -1,0 +1,24 @@
+{
+  "code": "HW27-JNX35",
+  "brand": "Mainline",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Ferrari",
+  "title": "Hot Wheels '77 Ferrari 308 GTS",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2027,
+  "box": 2027,
+  "family": "Ferrari",
+  "extra": {
+    "fam": "Ferrari",
+    "hwpos": "1/5",
+    "pnum": "033",
+    "col": "Red",
+    "cyr": 1977
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "code": "HW27-JPD10",
+  "brand": "Mainline",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Other",
+  "title": "Hot Wheels El Segundo Coupe",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2027,
+  "box": 2027,
+  "family": "HW Hall Of Famers",
+  "extra": {
+    "fam": "HW Hall Of Famers",
+    "hwpos": "1/5",
+    "pnum": "018",
+    "col": "Yellow #66"
+  }
+}

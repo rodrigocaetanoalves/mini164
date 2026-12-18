@@ -1,0 +1,22 @@
+{
+  "code": "HW26-JKX79",
+  "brand": "Themed Automotive",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Lamborghini",
+  "title": "Exotics - Lamborghini Veneno",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2026,
+  "box": 2026,
+  "family": "Exotics",
+  "extra": {
+    "fam": "Exotics",
+    "hwpos": "4/5",
+    "col": "Black"
+  }
+}

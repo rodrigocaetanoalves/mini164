@@ -10134,3 +10134,48 @@ New catalogue row. Shelf fields match the other KS- GCD rows: brand GCD, brands 
 - Detail shard `d/362.json` 114 to 115. No detail image URL; the photograph is the file below.
 - Photo: `p/i/KS-078-446.webp` and `builder/src/catalogue/new_images/KS-078-446.webp` (WebP, 300 by 124, 6,438 bytes). Images index updated.
 - Live `p/prices.json` left as it is.
+
+## 2026-12-18 12 cars from Rodrigo's cards
+
+Shelf 90,615 to 90,627. Bundle `p/app-bff9d6768590.js`. Detail ver `78784d3eafce`. Detail shard `d/362.json` 115 to 127. All 12 have `ph` 1, none are hidden, source `rodrigo-list`. The four Maisto pullbacks state no scale on the box, so `sc` is omitted and the publish scale is blank, the same as the other Maisto rows. `p/prices.json` left as it is.
+
+| Code | Range | Name | Notes |
+|---|---|---|---|
+| HW27-JNX35 | Mainline | Hot Wheels '77 Ferrari 308 GTS | red, Ferrari 1/5, collector 033, 2027 |
+| HW27-JPD10 | Mainline | Hot Wheels El Segundo Coupe | yellow #66, HW Hall Of Famers 1/5, collector 018, 2027 |
+| HW26-JKX79 | Themed Automotive | Exotics - Lamborghini Veneno | black, Exotics 4/5, 2026, card GDG44 |
+| JHN40 | Matchbox | Matchbox 2024 Audi RS 5 Sportback | green, no.91, car 2024, line 2026 |
+| JHN37 | Matchbox | Matchbox 2024 Audi RS 3 Sportback | green, no.104, car 2024, line 2026 |
+| JKK49 | Matchbox | Matchbox The Movie Chevy Stock-Car #35 | black, The Movie 6/12, 2026 |
+| JKF08 | Matchbox | Matchbox 2021 Cadillac CT5-V | blue, no.108, car 2021, line 2026. Separate from HW26-JKF08 |
+| JHN33 | Matchbox | Matchbox 2021 Koenigsegg Gemera | blue, no.107, car 2021, line 2026 |
+| 80442447939 | Maisto | MINI Cooper S Pullback Red with White Roof | scale not stated |
+| MAI-PB-BMW-3.0CSL-HOMMAGE | Maisto | BMW 3.0 CSL Hommage Pullback White with Gold Wheels | scale not stated. Box code 80425A51996 is shared, not stored as a barcode |
+| MAI-PB-BMW-X6M | Maisto | BMW X6 M Pullback Blue | scale not stated. Same shared box code |
+| MAI-PB-BMW-M6 | Maisto | BMW M6 Pullback Red | scale not stated. Same shared box code |
+
+`CAT_ALIAS` no longer maps bare `JKF08` to `HW26-JKF08`. `p/i/JKF08.webp` had been a byte copy of the Mercedes photograph; it is now the Cadillac. `p/i/HW26-JKF08.webp` is unchanged.
+
+15 barcodes added to `var BARCODES`. None of the keys were already in the map, every target code is in the shelf, and every key passes the GS1 check digit, as every barcode already on file does. Count 962 to 977.
+
+| Barcode | Code |
+|---|---|
+| 194735336708 | HW26-JHW24 |
+| 194735348015 | HW26-JKF00 |
+| 194735262748 | HW26-JBL27 |
+| 194735347896 | HW26-JKF42 |
+| 194735348152 | HW26-JKF08 |
+| 194735426119 | HW27-JRP81 |
+| 194735426164 | HW27-JRP82 |
+| 194735425839 | HW27-JRP71 |
+| 194735347810 | HW26-JKD86 |
+| 194735348305 | HW26-JKF38 |
+| 194735050956 | HW24-HGK75 |
+| 9580006132529 | Y252 |
+| 9580006130525 | Y052 |
+| 6973027527949 | XCT-T3-4 |
+| 194735358885 | HW26-JKX79 |
+
+Not added: Hot Wheels mainline `074299057854`, Matchbox mainline `027084086263`, and the shared BMW pullback code `80425A51996`. `80442447939` is the MINI catalogue number, 11 digits, not a barcode. `194735337333` (HW26-JHX09) and `194735337123` (HW26-JHW84) fail the GS1 check digit, so they are not in the map.
+
+`p/i/KS-078-446.webp` replaced with the white-background redo (30,086 bytes). Images index updated.

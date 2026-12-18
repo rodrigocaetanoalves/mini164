@@ -1,0 +1,20 @@
+{
+  "code": "JHN37",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Audi",
+  "title": "Matchbox 2024 Audi RS 3 Sportback",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2026,
+  "extra": {
+    "pnum": "104",
+    "col": "Green",
+    "cyr": 2024
+  }
+}

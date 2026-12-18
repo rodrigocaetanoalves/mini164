@@ -1,0 +1,21 @@
+{
+  "code": "JKK49",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Chevrolet",
+  "title": "Matchbox The Movie Chevy Stock-Car #35",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2026,
+  "family": "The Movie",
+  "extra": {
+    "fam": "The Movie",
+    "hwpos": "6/12",
+    "col": "Black"
+  }
+}
