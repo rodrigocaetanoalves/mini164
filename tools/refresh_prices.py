@@ -15,7 +15,8 @@ Rules, in order of importance:
     as ok:false and the page keeps what it had. It never replaces good rows with nothing.
   * Pre-orders are never written as in stock.
   * Shops behind a bot challenge (Gadsby's) or without a product list (Minicar Specials) are not
-    fetched. They are listed with ok:false and the reason.
+    fetched. They are listed with ok:false and the reason, unless the shop's own in-stock list has been
+    dropped in tools/manual_prices/ by hand (Gadsby's, from 18 Dec 2026; see tools/manual_prices.py).
   * Shops that price in another currency (1-64 Specialist in euros, Mobile Garage HK in US dollars)
     are read in the shop's own currency, which is asked for with Shopify's public currency
     parameter, and converted to pounds with the European Central Bank reference rate for the day
@@ -39,6 +40,7 @@ except ImportError:
 # <<< LD-109
 import shop_robots
 import listing_tags
+import manual_prices   # 18 Dec 2026: shop lists sent by hand (Gadsby's)
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
       "Accept": "application/json"}
@@ -991,6 +993,23 @@ def main():
     for shop, why in NOT_FETCHED.items():
         old = prev.get("shops", {}).get(shop, {})
         result["shops"][shop] = {"ok": False, "why": why, "asof": old.get("asof") or seed.get("_asof", {}).get(shop)}
+        # >>> manual price lists (18 Dec 2026, Claude, for Rodrigo): a shop the job cannot read can still be
+        # priced from the shop's own in-stock list, dropped in tools/manual_prices/ (see tools/manual_prices.py).
+        # The page shows the list's own date. Undo: delete this block and tools/manual_prices*.
+        if shop in manual_prices.MANUAL:
+            try:
+                e = manual_prices.entry(shop, os.path.join(os.path.dirname(os.path.abspath(__file__)), "manual_prices"),
+                                        catalogue, today, TITLES)
+            except Exception as ex:
+                e = None
+                print(shop, "manual list FAILED", ex, file=sys.stderr)
+            if e:
+                e.setdefault("asof", e.get("checked"))
+                result["shops"][shop] = e
+                print(shop, "manual list of %s: %d listed, %d priced, %d chase, %d skipped" % (
+                    e.get("checked") or e.get("asof"), e.get("products", 0), len(e.get("in", {})),
+                    len(e.get("sp", {})), len(e.get("skipped", []))), file=sys.stderr)
+        # <<< manual price lists
     for shop, spec in SHOPS.items():
         host, collections = spec if isinstance(spec, tuple) else (spec, None)
         if a.only and a.only != shop:
