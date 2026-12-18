@@ -90657,3 +90657,4 @@ PR640561|Pop Race|Pop Race|Toyota|1:64|Event exclusive|1|0|0||||0
 PR640564|Pop Race|Pop Race|Porsche|1:64|Gravity UK 2026 exclusive, limited to 999|1|0|0||||0
 PR640567|Pop Race|Pop Race|Other|1:64|Figure set|0|1|0||||0
 PRB003|Pop Race|Pop Race|Porsche|1:64|Event exclusive|1|0|0||||0
+KS-078-446|GCD|GCD|MINI|1:64||1|0|0||||0

@@ -10091,3 +10091,46 @@ Detail backfill, no rows added or removed (shelf stays 90,595). 165 existing Min
 Rodrigo-approved payload on ld128-poprace-batch4-staging. Shelf 90,595 to 90,614. Bundle p/app-dae78b0cfee5.js. Brand Pop Race, scale 1:64, source shop, folded with builder/apply_incoming.py. PR640567 has no marque, so the marque is Other, the same as the other figure rows, and released is 0 because every shop lists it as a pre-order (Q1 2027). Year and colour are shelf columns. Series is the shelf family and the publish-file family field. A known year is also the box year, as on the 17 Dec Pop Race rows. Four official poprace.net photos (HTTP 200 PNGs, resized to 300px with Lanczos, then cwebp -q 82 -m 6, RGB): PR640026, PR640032, PR640053, PR640060. Those four have ph=1, an images-index entry, and detail.i set to the maker image URL. The other 15 have no clean official maker photo, so ph=0. p/prices.json is unchanged.
 
 Codes: PR64-GRYA-ADV2 PR64-GRYA-FNSP PR64-NR34-STBL PR640026 PR640032 PR640053 PR640060 PR640133 PR640169 PR640170 PR640183 PR640286 PR640287 PR640288 PR640519 PR640561 PR640564 PR640567 PRB003
+
+## 2026-12-18 barcodes and KS-078-446
+
+25 barcodes added to `var BARCODES` in `builder/src/app_prefix.js`. None of the keys were already in the map, and none of the target codes already had a barcode. Every target code is already in the shelf and in `catalogue_publish.txt`.
+
+| Barcode | Code |
+|---|---|
+| 9588826266431 | IN64-LBWK308-WHI |
+| 9588826264482 | IN64-R34-SHELL |
+| 9588826262570 | IN64-EAT-MGP20LH |
+| 9588826265779 | IN64-EVOIII-TRACKERZ |
+| 9588826267261 | IN64-R50-RED |
+| 9588826265380 | IN64-KPGC10-MDX23WH |
+| 9588826266202 | IN64-R34TS-MDX24 |
+| 9588826266103 | IN64-HKT-MOTUL |
+| 4548565486526 | 07009B2 |
+| 6978974142993 | 18-56860R |
+| 6978974142986 | 18-56860Y |
+| 0929990552767 | PA-55276 |
+| 9580015715973 | T64-038-GBN |
+| 9681015722562 | T64R-TL060-RE |
+| 9581015727744 | T64-067-TC |
+| 0092999552608 | PA-55260 |
+| 4007864046751 | 452031200 |
+| 4893993601639 | 18-56804L |
+| 9588826268084 | IN64-E30P-CNY26 |
+| 9588826267322 | IN64-A80TS-RED |
+| 9588826266219 | IN64-R35TS-MDX24 |
+| 9588826265410 | IN64-R32-CA3 |
+| 4007864031481 | 452021700 |
+| 9588826266264 | IN64-R35NSE-STGR |
+| 5060082160837 | LMM086 |
+
+New catalogue row. Shelf fields match the other KS- GCD rows: brand GCD, brands shown GCD, marque MINI, scale code `sc` omitted, scale text `scr` 1:64, box 446, released, source rodrigo-list, photo flag 1. The publish line carries 1:64 in the scale column, the same as the other rodrigo-list KS- rows.
+
+| Code | Maker | Brand shown | Name | Scale | Released | Source |
+|---|---|---|---|---|---|---|
+| KS-078-446 | GCD | GCD | Morris Cooper S Rallye Monte Carlo 1965 #52 (AJB 44B) | 1:64 | yes | rodrigo-list |
+
+- Shelf 90,614 to 90,615. Bundle `p/app-6be02f4bd675.js`. Detail ver `e989a35336e7`.
+- Detail shard `d/362.json` 114 to 115. No detail image URL; the photograph is the file below.
+- Photo: `p/i/KS-078-446.webp` and `builder/src/catalogue/new_images/KS-078-446.webp` (WebP, 300 by 124, 6,438 bytes). Images index updated.
+- Live `p/prices.json` left as it is.
