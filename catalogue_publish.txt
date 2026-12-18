@@ -90638,3 +90638,22 @@ KHMG329|Kaidohouse|Mini GT|Nissan|1:64||0|0|0||||0
 KHMG335|Kaidohouse|Mini GT|Subaru|1:64||0|0|0||||0
 MGT01253|Mini GT|Mini GT|Honda|1:64||0|0|0||||0
 MGT01255|Mini GT|Mini GT|Dodge|1:64||0|0|0||||0
+PR64-GRYA-ADV2|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR64-GRYA-FNSP|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PR64-NR34-STBL|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640026|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640032|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640053|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640060|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
+PR640133|Pop Race|Pop Race|Nissan|1:64|Event exclusive|1|0|0||||0
+PR640169|Pop Race|Pop Race|Mazda|1:64|Event exclusive|1|0|0||||0
+PR640170|Pop Race|Pop Race|Honda|1:64|Event exclusive|1|0|0||||0
+PR640183|Pop Race|Pop Race|Nissan|1:64|Event exclusive|1|0|0||||0
+PR640286|Pop Race|Pop Race|Mazda|1:64|Event exclusive|1|0|0||||0
+PR640287|Pop Race|Pop Race|Mazda|1:64|Event exclusive|1|0|0||||0
+PR640288|Pop Race|Pop Race|Nissan|1:64|Event exclusive|1|0|0||||0
+PR640519|Pop Race|Pop Race|Mazda|1:64|Event exclusive|1|0|0||||0
+PR640561|Pop Race|Pop Race|Toyota|1:64|Event exclusive|1|0|0||||0
+PR640564|Pop Race|Pop Race|Porsche|1:64|Gravity UK 2026 exclusive, limited to 999|1|0|0||||0
+PR640567|Pop Race|Pop Race|Other|1:64|Figure set|0|0|0||||0
+PRB003|Pop Race|Pop Race|Porsche|1:64|Event exclusive|1|0|0||||0

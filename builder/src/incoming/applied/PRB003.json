@@ -1,0 +1,21 @@
+{
+  "code": "PRB003",
+  "brand": "Pop Race",
+  "brands_list": [
+    "Pop Race"
+  ],
+  "brands": "Pop Race",
+  "marque": "Porsche",
+  "title": "RWB 930 Purple Chrome (Vancouver 2026 exclusive)",
+  "scale": "1:64",
+  "released": 1,
+  "source": "shop",
+  "photo": false,
+  "year": 2026,
+  "box": 2026,
+  "family": "Event exclusive",
+  "extra": {
+    "col": "Purple Chrome",
+    "fam": "Event exclusive"
+  }
+}

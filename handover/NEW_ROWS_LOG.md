@@ -10085,3 +10085,9 @@ Detail backfill, no rows added or removed (shelf stays 90,595). 165 existing Min
 - Mini GT: 18 years, 151 colours, 5 marques
 - Kaido House: 2 colours (KHMG164 Flo Yellow, KHMG243 Pale Pink Metallic)
 - Marques set from Other: MGT00921 AMC, MGTS0017 Nissan, MGTS0018 Nissan, MGTS0023 BMW, MGTS0027 Nissan. Those five lines in catalogue_publish.txt are updated to the same marque. Year and colour are shelf columns only; catalogue_publish.txt and the detail shards do not store them.
+
+## 2026-12-18 LD-128 batch 4, Pop Race, 19 rows
+
+Rodrigo-approved payload on ld128-poprace-batch4-staging. Shelf 90,595 to 90,614. Bundle p/app-dae78b0cfee5.js. Brand Pop Race, scale 1:64, source shop, folded with builder/apply_incoming.py. PR640567 has no marque, so the marque is Other, the same as the other figure rows, and released is 0 because every shop lists it as a pre-order (Q1 2027). Year and colour are shelf columns. Series is the shelf family and the publish-file family field. A known year is also the box year, as on the 17 Dec Pop Race rows. Four official poprace.net photos (HTTP 200 PNGs, resized to 300px with Lanczos, then cwebp -q 82 -m 6, RGB): PR640026, PR640032, PR640053, PR640060. Those four have ph=1, an images-index entry, and detail.i set to the maker image URL. The other 15 have no clean official maker photo, so ph=0. p/prices.json is unchanged.
+
+Codes: PR64-GRYA-ADV2 PR64-GRYA-FNSP PR64-NR34-STBL PR640026 PR640032 PR640053 PR640060 PR640133 PR640169 PR640170 PR640183 PR640286 PR640287 PR640288 PR640519 PR640561 PR640564 PR640567 PRB003
