@@ -1,0 +1,290 @@
+<!-- FEATURE AI SCAN (18 Dec 2026, Claude; Rodrigo approved building it 18 Dec): "Identify a car from a photo". Take or choose a photo of a car (loose, in its box or on its card); it goes to the identify-car function (Grok, live 18 Dec: Collector plan only, 20 a day, photo not stored), which says what it sees; the page then matches that against the catalogue on this device and shows the closest cars. Nothing is added until the member taps a car and adds it as usual. Entry points: a button in the barcode scanner, a row in More (phones) and a button in the drawer's tools (computers). Free members see the Collector plan prompt. -->
+<style>
+#m164aimask{position:fixed;inset:0;z-index:1200;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center}
+#m164aimask.on{display:flex}
+#m164aisheet{background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%;max-width:560px;max-height:92vh;overflow:auto;padding:16px 16px calc(18px + env(safe-area-inset-bottom));box-sizing:border-box}
+@media (min-width:700px){#m164aimask{align-items:center}#m164aisheet{border-radius:18px;max-height:86vh}}
+#m164aisheet .m164ai-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+#m164aisheet .m164ai-head b{font:700 17px/1.2 var(--display,Inter),sans-serif}
+#m164aisheet .m164ai-pic{display:flex;gap:12px;align-items:flex-start}
+#m164aisheet .m164ai-pic img{width:96px;height:96px;object-fit:cover;border-radius:12px;border:1px solid var(--line);flex:none;background:var(--card)}
+#m164aisheet .m164ai-say{font-size:14px;line-height:1.5;color:var(--tx2);margin:0}
+#m164aisheet .m164ai-say b{color:var(--tx)}
+#m164aisheet .m164ai-guess{margin:12px 0 0;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:13.5px;line-height:1.5}
+#m164aisheet .m164ai-list{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+#m164aisheet .m164ai-hit{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;color:var(--tx);font:500 13.5px/1.35 Inter,sans-serif;cursor:pointer}
+#m164aisheet .m164ai-hit:hover,#m164aisheet .m164ai-hit:focus-visible{border-color:var(--acc)}
+#m164aisheet .m164ai-hit img{width:64px;height:48px;object-fit:contain;background:#fff;border-radius:8px;flex:none}
+#m164aisheet .m164ai-hit span{min-width:0;overflow-wrap:anywhere}
+#m164aisheet .m164ai-hit em{display:block;font:500 11.5px/1.3 'JetBrains Mono',ui-monospace,monospace;color:var(--tx3);font-style:normal;margin-top:2px}
+#m164aisheet .m164ai-tag{display:inline-block;font:600 10.5px/1 Inter,sans-serif;color:var(--onacc,#fff);background:var(--acc);border-radius:20px;padding:3px 7px;margin-left:6px;vertical-align:1px}
+#m164aisheet .m164ai-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#m164aisheet .m164ai-row .btn{flex:1 1 auto}
+#m164aisheet .m164ai-hint{width:100%;box-sizing:border-box;margin-top:10px;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--tx);padding:10px 11px;font:500 16px/1.2 Inter,sans-serif}
+#m164aisheet .m164ai-small{font-size:12px;line-height:1.45;color:var(--tx3);margin:12px 0 0}
+#m164aisheet .m164ai-spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line2);border-top-color:var(--acc);border-radius:50%;animation:m164aispin .8s linear infinite;vertical-align:-2px;margin-right:6px}
+@keyframes m164aispin{to{transform:rotate(360deg)}}
+#m164more button[data-m="m164ai"] svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<script>
+(function(){
+  var FN = "/../../functions/v1/identify-car";
+  var mask, sheet, fileIn, lastImg = "", lastPreview = "", busy = false, opener = null;
+  function el(id){ return document.getElementById(id); }
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]; }); }
+  function paid(){ return typeof window.m164Paid !== "function" || window.m164Paid(); }
+  function upgrade(){ if(typeof window.m164Upgrade === "function") window.m164Upgrade(); }
+
+  function build(){
+    if(mask) return;
+    mask = document.createElement("div");
+    mask.id = "m164aimask";
+    mask.innerHTML = '<div id="m164aisheet" role="dialog" aria-modal="true" aria-label="Identify a car from a photo" tabindex="-1">'
+      + '<div class="m164ai-head"><b>Identify a car</b><button type="button" class="btn" id="m164aix">Close</button></div>'
+      + '<div id="m164aibody"></div></div>';
+    document.body.appendChild(mask);
+    sheet = el("m164aisheet");
+    fileIn = document.createElement("input");
+    fileIn.type = "file"; fileIn.accept = "image/*"; fileIn.setAttribute("capture", "environment");
+    fileIn.style.display = "none"; fileIn.id = "m164aifile";
+    document.body.appendChild(fileIn);
+    fileIn.addEventListener("change", function(){ var f = fileIn.files && fileIn.files[0]; fileIn.value = ""; if(f) start(f); });
+    el("m164aix").onclick = close;
+    mask.addEventListener("click", function(e){ if(e.target === mask) close(); });
+    document.addEventListener("keydown", function(e){ if(e.key === "Escape" && mask.classList.contains("on")) close(); });
+  }
+  function show(html){
+    build(); el("m164aibody").innerHTML = html;
+    if(!mask.classList.contains("on")){
+      mask.classList.add("on");
+      try{ if(typeof dialogOpen === "function") dialogOpen(sheet, close, opener); else sheet.focus(); }catch(_){ sheet.focus(); }
+    }
+  }
+  function close(){
+    if(!mask) return;
+    mask.classList.remove("on");
+    try{ if(typeof dialogClose === "function") dialogClose(sheet); }catch(_){}
+  }
+
+  /* Entry point: checks the plan first, then asks for a photo. */
+  function begin(from){
+    opener = from || null;
+    if(!paid()){ upgrade(); return; }
+    build();
+    if(typeof SCAN === "object" && SCAN && typeof SCAN.close === "function"){ try{ if(el("scanmask") && el("scanmask").classList.contains("on")) SCAN.close(); }catch(_){} }
+    fileIn.click();
+  }
+
+  /* Shrinks the photo on the phone (longest side 1280 px, JPEG) so it stays under the 2 MB limit and uploads fast. */
+  function shrink(file){
+    return new Promise(function(res, rej){
+      var url = URL.createObjectURL(file), img = new Image();
+      img.onload = function(){
+        try{
+          var max = 1280, w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, max / Math.max(w, h));
+          var c = document.createElement("canvas"); c.width = Math.round(w * k); c.height = Math.round(h * k);
+          c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+          URL.revokeObjectURL(url);
+          var q = 0.85, data = c.toDataURL("image/jpeg", q);
+          while(data.length * 0.75 > 1800000 && q > 0.4){ q -= 0.15; data = c.toDataURL("image/jpeg", q); }
+          res(data);
+        }catch(e){ rej(e); }
+      };
+      img.onerror = function(){ URL.revokeObjectURL(url); rej(new Error("image")); };
+      img.src = url;
+    });
+  }
+
+  function start(file){
+    show('<div class="m164ai-pic"><p class="m164ai-say"><span class="m164ai-spin"></span>Getting the photo ready…</p></div>');
+    shrink(file).then(function(dataUrl){
+      lastPreview = dataUrl; lastImg = dataUrl.split(",")[1] || "";
+      send("");
+    }).catch(function(){
+      show('<p class="m164ai-say"><b>That photo could not be opened.</b><br>Try another photo, or take a new one.</p>'
+        + '<div class="m164ai-row"><button type="button" class="btn pri" data-ai="again">Take another photo</button></div>');
+      wire();
+    });
+  }
+
+  function send(hint){
+    if(busy || !lastImg) return;
+    busy = true;
+    show('<div class="m164ai-pic"><img alt="Your photo" src="' + lastPreview + '"><p class="m164ai-say" role="status"><span class="m164ai-spin"></span>Looking at your photo. This takes a few seconds.</p></div>');
+    var body = { image: lastImg }; if(hint) body.hint = String(hint).slice(0, 120);
+    var p;
+    try{ p = AUTH.rest(FN, { method: "POST", body: JSON.stringify(body) }); }
+    catch(e){ p = Promise.reject(e); }
+    p.then(function(r){
+      return r.text().then(function(t){ var j = null; try{ j = t ? JSON.parse(t) : null; }catch(_){} return { status: r.status, ok: r.ok, j: j || {} }; });
+    }).then(function(x){
+      busy = false;
+      if(x.ok) return result(x.j);
+      failed(x.status, x.j);
+    }).catch(function(){
+      busy = false;
+      failed(0, {});
+    });
+  }
+
+  function failed(status, j){
+    var code = (j && (j.error || j.code)) || "";
+    var msg;
+    if(status === 401) msg = "<b>Please sign in first.</b><br>Identifying a car from a photo needs your account.";
+    else if(status === 403 || code === "not_collector"){ close(); upgrade(); return; }
+    else if(status === 413) msg = "<b>That photo is too large.</b><br>Try again, or take the photo a little further away.";
+    else if(status === 422) msg = "<b>No car could be made out in that photo.</b><br>Fill the frame with the car, in good light. A photo of the box or card front, with its number, works best.";
+    else if(status === 429) msg = "<b>That is today's 20 photos used.</b><br>You can identify more tomorrow. Search and the barcode scanner still work.";
+    else if(status === 503) msg = "<b>The identifier is busy.</b><br>Please try again in a minute.";
+    else msg = "<b>Something went wrong.</b><br>Check your connection and try again.";
+    show('<div class="m164ai-pic">' + (lastPreview ? '<img alt="Your photo" src="' + lastPreview + '">' : '') + '<p class="m164ai-say" role="status">' + msg + '</p></div>'
+      + '<div class="m164ai-row">' + ((status === 422 || status === 503 || status === 0) && lastImg ? '<button type="button" class="btn" data-ai="retry">Try again</button>' : '')
+      + '<button type="button" class="btn pri" data-ai="again">Take another photo</button></div>');
+    wire();
+  }
+
+  /* Matching runs on this device against the catalogue the page already has. A number the identifier read wins outright; otherwise cars score on maker, make, model words, colour and livery. */
+  function words(s){ return String(s || "").toLowerCase().replace(/[^a-z0-9\u00c0-\u024f\u3040-\u30ff\u4e00-\u9fff]+/g, " ").split(" ").filter(function(w){ return w.length > 1; }); }
+  function match(j){
+    var out = [], seen = {};
+    var data = (typeof DATA !== "undefined" && DATA) ? DATA : [];
+    var map = (typeof byNum !== "undefined" && byNum) ? byNum : null;
+    if(j.number){
+      var n = null;
+      try{ if(typeof SCAN === "object" && SCAN && SCAN.lookup) n = SCAN.lookup(String(j.number)); }catch(_){}
+      if(!n && map){ var k = String(j.number).toUpperCase().replace(/\s+/g, ""); if(map.get(k)) n = k; }
+      if(n && map && map.get(n)){ out.push({ d: map.get(n), exact: true }); seen[n] = 1; }
+    }
+    var maker = words(j.maker), make = words(j.make), model = words(j.model), col = words(j.colour), liv = words(j.livery);
+    var scale = String(j.scale || "").replace(/\s+/g, "").replace("/", ":");
+    if(!model.length && !make.length) return out;
+    var scored = [];
+    for(var i = 0; i < data.length; i++){
+      var d = data[i];
+      if(!d || d.hid || d.xc || seen[d.n]) continue;
+      var t = " " + words(d.t).join(" ") + " ";
+      var s = 0, mh = 0;
+      for(var a = 0; a < model.length; a++){ if(t.indexOf(" " + model[a] + " ") > -1){ s += 3; mh++; } }
+      if(!mh) continue;
+      if(make.length){ var dm = words(d.m).join(" "); if(dm && dm === make.join(" ")) s += 3; else if(t.indexOf(" " + make[0] + " ") > -1) s += 2; }
+      if(maker.length){ var bs = words((d.bs || []).join(" ") + " " + (d.br || "")).join(" "); if((" " + bs + " ").indexOf(" " + maker[0] + " ") > -1) s += 3; }
+      for(var c = 0; c < col.length; c++) if(t.indexOf(" " + col[c] + " ") > -1) s += 1;
+      for(var l = 0; l < liv.length; l++) if(t.indexOf(" " + liv[l] + " ") > -1) s += 1;
+      if(scale && d.sc && String(d.sc).replace(/\s+/g, "") === scale) s += 1;
+      if(s >= 5) scored.push({ d: d, s: s });
+    }
+    scored.sort(function(x, y){ return y.s - x.s || String(x.d.n).localeCompare(String(y.d.n)); });
+    for(var z = 0; z < scored.length && out.length < 8; z++) out.push({ d: scored[z].d });
+    return out;
+  }
+
+  function result(j){
+    var bits = [];
+    if(j.maker) bits.push(esc(j.maker));
+    if(j.make || j.model) bits.push("<b>" + esc([j.make, j.model].filter(Boolean).join(" ")) + "</b>");
+    if(j.colour) bits.push(esc(j.colour));
+    if(j.livery) bits.push(esc(j.livery));
+    if(j.scale) bits.push(esc(j.scale));
+    if(j.year) bits.push(esc(j.year));
+    var conf = j.confidence;
+    var cw = typeof conf === "number" ? (conf >= 0.75 ? "fairly sure" : conf >= 0.45 ? "not certain" : "a rough guess") : (conf ? esc(conf) : "");
+    var hits = match(j);
+    var h = '<div class="m164ai-pic"><img alt="Your photo" src="' + lastPreview + '"><p class="m164ai-say" role="status">'
+      + (bits.length ? "It looks like " + bits.join(", ") + "." : "The photo was read, but the car is not clear.")
+      + (j.number ? "<br>Number seen: <b>" + esc(j.number) + "</b>" : "")
+      + (cw ? '<br><span style="color:var(--tx3)">(' + cw + ')</span>' : "") + '</p></div>';
+    if(hits.length){
+      h += '<p class="m164ai-small" style="margin-top:14px">Tap your car to open it, then add it as usual.</p><div class="m164ai-list">'
+        + hits.map(function(x){
+          var d = x.d, src = "";
+          try{ src = typeof imgSrc === "function" ? imgSrc(d) : ""; }catch(_){}
+          return '<button type="button" class="m164ai-hit" data-n="' + esc(d.n) + '">' + (src ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="" src="' + esc(src) + '">' : '')
+            + '<span>' + esc(d.t || d.n) + (x.exact ? '<i class="m164ai-tag">Number match</i>' : '') + '<em>' + esc(d.n) + ' · ' + esc(d.br || "") + '</em></span></button>';
+        }).join("") + '</div>';
+    } else {
+      h += '<p class="m164ai-guess">No car in the catalogue matches that closely. Try searching for it, or take a photo of the box or card front with its number.</p>';
+    }
+    h += '<input class="m164ai-hint" id="m164aihint" maxlength="120" placeholder="Not right? Add a hint, for example Mini GT or the number" aria-label="Hint for the identifier">'
+      + '<div class="m164ai-row"><button type="button" class="btn" data-ai="hint">Try again with the hint</button>'
+      + '<button type="button" class="btn" data-ai="search">Search the catalogue</button>'
+      + '<button type="button" class="btn pri" data-ai="again">Another photo</button></div>'
+      + (typeof j.remaining_today === "number" ? '<p class="m164ai-small">' + j.remaining_today + (j.remaining_today === 1 ? " photo" : " photos") + ' left today. Your photo is not kept.</p>' : '<p class="m164ai-small">Your photo is not kept.</p>');
+    show(h);
+    lastQuery = [j.make, j.model].filter(Boolean).join(" ") || j.number || "";
+    wire();
+  }
+  var lastQuery = "";
+
+  function openCar(n){
+    var d = (typeof byNum !== "undefined" && byNum) ? byNum.get(n) : null;
+    if(!d) return;
+    close();
+    try{
+      /* the barcode scanner's way to show one car: search by its number, then open it */
+      var q = document.getElementById("q");
+      if(q){ q.value = n; q.dispatchEvent(new Event("input", { bubbles: true })); }
+      setTimeout(function(){
+        if(typeof current !== "undefined" && typeof openCard === "function"){
+          var i = current.findIndex(function(x){ return x.n === n; });
+          if(i < 0){ current = [d]; i = 0; }
+          openCard(i);
+        }
+      }, 250);
+    }catch(_){}
+  }
+
+  function wire(){
+    var b = el("m164aibody"); if(!b) return;
+    b.querySelectorAll("[data-ai]").forEach(function(x){
+      x.onclick = function(){
+        var a = x.getAttribute("data-ai");
+        if(a === "again"){ fileIn.click(); }
+        else if(a === "retry"){ send(""); }
+        else if(a === "hint"){ var v = (el("m164aihint") || {}).value || ""; send(v.trim()); }
+        else if(a === "search"){
+          close();
+          var q = document.getElementById("q");
+          if(q){ q.value = lastQuery; q.dispatchEvent(new Event("input", { bubbles: true })); q.focus(); }
+        }
+      };
+    });
+    b.querySelectorAll(".m164ai-hit").forEach(function(x){ x.onclick = function(){ openCar(x.getAttribute("data-n")); }; });
+  }
+
+  /* Entry points. */
+  var ICON = '<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="12" r="3.4"/>';
+  function addEntries(){
+    var row = document.querySelector("#scansheet .scanrow");
+    if(row && !el("m164aiscanbtn")){
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn"; b.id = "m164aiscanbtn";
+      b.textContent = "Identify from a photo"; b.title = "Take a photo of the car and let the identifier find it";
+      b.onclick = function(){ begin(b); };
+      row.insertBefore(b, row.firstChild);
+    }
+    var tools = el("drtools");
+    if(tools && !el("m164aiscan")){
+      var t = document.createElement("button"); t.type = "button"; t.className = "iconbtn"; t.id = "m164aiscan";
+      t.textContent = "Identify a car"; t.title = "Take a photo of a car and find it in the catalogue";
+      t.addEventListener("click", function(){ begin(t); });
+      var after = el("drscan");
+      if(after && after.parentNode === tools) tools.insertBefore(t, after.nextSibling); else tools.appendChild(t);
+    }
+    var more = el("m164more");
+    if(more && !more.querySelector('button[data-m="m164ai"]')){
+      var scanRow = more.querySelector('button[data-m="scan"]');
+      if(scanRow){
+        var r = document.createElement("button"); r.type = "button"; r.setAttribute("data-m", "m164ai");
+        r.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICON + '</svg><span>Identify a car from a photo</span>';
+        r.addEventListener("click", function(e){ e.stopPropagation(); begin(r); });
+        scanRow.parentNode.insertBefore(r, scanRow.nextSibling);
+      }
+    }
+  }
+  window.m164IdentifyCar = begin;
+  var pending = false;
+  var mo = new MutationObserver(function(){ if(pending) return; pending = true; requestAnimationFrame(function(){ pending = false; addEntries(); }); });
+  function boot(){ addEntries(); mo.observe(document.body, { childList: true, subtree: true }); }
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
+})();
+</script>
+<!-- /FEATURE AI SCAN -->
