@@ -39,7 +39,7 @@ footer a{color:var(--tx2)}
 <div class="wrap">
 <a class="back" href="./">‹ Back to MYMINI164</a>
 <h1>Privacy notice</h1>
-<p class="sub">MYMINI164 · last updated 16 December 2026</p>
+<p class="sub">MYMINI164 · last updated 18 December 2026</p>
 
 <p>MYMINI164 is a tool for cataloguing diecast model cars at any scale. This
 notice describes what it stores, where, who can see it and what you can do about it. It
@@ -127,14 +127,32 @@ controller for everything described here. For anything in this notice, write to
     <td>So the application knows whether your collection has a limit, and so a payment
         can be matched to your account.</td>
     <td>Contract.</td></tr>
+<tr><td>If you subscribe in the iPhone or iPad app: Apple's transaction reference for the
+        purchase, the product you bought, the subscription's status and the date it runs to</td>
+    <td>So the application knows your Collector plan is paid through Apple. Apple takes the
+        payment, and MYMINI164 never sees or stores your card details.</td>
+    <td>Contract.</td></tr>
+<tr><td>If you allow notifications in the iPhone or iPad app: a push token for that device,
+        with the kind of device and its name if the app sends one</td>
+    <td>So alerts and messages can be delivered to that device. The token is deleted when you
+        sign out on that device, when Apple reports it is no longer valid, and when you
+        delete your account.</td>
+    <td>Consent: you allow notifications, and you can turn them off in your device settings.</td></tr>
+<tr><td>If you use the AI scanner in the iPhone or iPad app: a record of each scan, with when
+        it was made, whether it worked, and the model and usage used to run it. The photo
+        itself is not kept</td>
+    <td>So the limit of 20 scans a day can be enforced and the cost of the scanner kept in
+        check. The photo is sent to Anthropic only to identify the model car.</td>
+    <td>Contract, once you use the scanner.</td></tr>
 </table>
 <p>If you forward an order email or invoice to your MYMINI164 import address, we read it automatically to find the shop, date, cars and prices, keep only those details to show you for checking, never keep the email itself, and delete unconfirmed imports after 30 days.</p>
 
 <h3>What is not stored</h3>
 <ul>
-<li>No card or bank details. Payments are handled by Paddle.com, our online reseller and
-    the Merchant of Record for all our orders. You enter your payment details in Paddle's
-    checkout, and they never reach MYMINI164.</li>
+<li>No card or bank details. Payments on the website are handled by Paddle.com, our online reseller and
+    the Merchant of Record for those orders. Subscriptions bought in the iPhone or iPad app
+    are paid through Apple. Either way, you enter your payment details with Paddle or Apple,
+    and they never reach MYMINI164.</li>
 <li>No address, telephone number, date of birth or any other identity document. The only location kept is the country you choose.</li>
 <li>No analytics, no cookies for tracking, no advertising identifiers, no fingerprinting.</li>
 <li>No record of which pages you looked at or how long you spent there.</li>
@@ -166,6 +184,15 @@ controller for everything described here. For anything in this notice, write to
     <td>Receives the order emails you forward to your import address and passes them on to
         be read. The email itself is not kept.</td>
     <td>Resend is a United States company.</td></tr>
+<tr><td>Apple</td>
+    <td>Takes payment for subscriptions bought in the iPhone or iPad app, and delivers the
+        app's notifications to your device. Apple tells MYMINI164 the state of your
+        subscription.</td>
+    <td>Apple's systems, which may be outside the United Kingdom.</td></tr>
+<tr><td>Anthropic</td>
+    <td>Identifies the model car in a photo you scan with the AI scanner. It receives the
+        photo, and any short hint you type with it, and no other details about you.</td>
+    <td>Anthropic is a United States company.</td></tr>
 <tr><td>Google</td>
     <td>Serves the typeface, if your browser does not already have it cached.</td>
     <td>United States.</td></tr>
@@ -251,6 +278,7 @@ your collection.</p>
 <li><b>Supabase</b> for your own data.</li>
 <li><b>Paddle</b> (cdn.paddle.com and Paddle's checkout) only on the checkout page, /pay,
     when you choose to subscribe. What you enter there goes to Paddle.</li>
+<li><b>Apple</b>, only in the iPhone or iPad app, when you subscribe there or allow notifications.</li>
 </ul>
 
 <h2>What is kept in your browser</h2>
