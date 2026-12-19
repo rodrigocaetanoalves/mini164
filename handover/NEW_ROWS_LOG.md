@@ -10221,3 +10221,8 @@ Rodrigo asked for "every diecast" Jadlam lists that the site lacks; Herpa was th
 - Barcodes: the maker's GTIN-13 for all 287 added to var BARCODES (all pass the GS1 check, none already in the map). Count 1,011 to 1,298.
 - Name check against Jadlam: 7 low-overlap pairs read by eye, all the same model; 700948 is "Audi A4" at Jadlam but "Audi A6" on herpa.de, the maker's name is used.
 - Left out (65): 23 Herpa Wings aircraft and airport items, 28 accessories and Parts Service pieces, trailers on their own and a display case, and 421072-003 (no scale on the maker's page).
+
+## 19 Dec 2026, Claude: 81 more Herpa rows from Jadlam alone (Rodrigo: "If it's on Jadlam it exists")
+
+Rodrigo's rule of 19 Dec: a Jadlam listing is enough to add a model. These are the Herpa road vehicles Jadlam lists that are not on herpa.de (mostly Herpa's 9xxxxx exclusive editions and earlier colour versions). Source "shop" (Recovered from a retailer). Code: Jadlam's SKU without its HA prefix. Title: Jadlam's title with the code and gauge words removed (MB written Mercedes-Benz, "Citron" corrected to Citroën). Scale from Jadlam's description, or from "HO"/"TT Gauge" in the title; 8 rows with neither (963619, 963633, 963657, 964616, 962773, 958561, 964029, 963626) are written 1:87, Herpa's scale for all its road vehicles outside the N and TT lines. Released: 1 when Jadlam has it in stock, otherwise 0. Photo: Jadlam's first product photo, 600 px WebP (81 of 81). Five Jadlam codes are a base number whose -00x version came from herpa.de in the batch before (321433, 321204, 321570, 027632-007, 066570-004); Jadlam's colours differ from Herpa's, so both are kept.
+Left out: 21 aircraft, 2 accessory sets, a display case, a container set and a trailer on its own.
