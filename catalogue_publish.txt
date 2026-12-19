@@ -1231,7 +1231,7 @@ KHMG214|Kaido House|Kaido House;Mini GT|Toyota|1:64||0|0|0|||24.0|0
 KHMG211|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||21.99|0
 KHMG210|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0|||21.99|0
 KHMG208|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||21.99|0
-KHMG199|Accessories|Kaido House|Other|1:64||1|0|0|||11.99|0
+KHMG199|Kaido House Accessories|Kaido House|Other|1:64||1|0|0|||11.99|0
 KHMG197|Kaido House|Kaido House;Mini GT|Nissan|1:64||0|0|0|||21.99|0
 KHMG196|Kaido House|Kaido House;Mini GT|Toyota|1:64||1|0|0|||23.99|0
 KHMG195|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||21.99|0
@@ -1285,7 +1285,7 @@ KHMG110|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0|||21.99|0
 KHMG108|Kaido House|Kaido House;Mini GT|Honda|1:64||1|0|0|||29.99|0
 KHMG103|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||39.99|0
 KHMG102|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0|||21.99|0
-KHMG101|Accessories|Kaido House|Other|1:64||1|0|0|||9.99|0
+KHMG101|Kaido House Accessories|Kaido House|Other|1:64||1|0|0|||9.99|0
 KHMG100|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||21.99|0
 KHMG099|Kaido House|Kaido House;Mini GT|Chevrolet|1:64||1|0|0|||24.0|0
 KHMG098|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||24.0|0
@@ -2793,7 +2793,7 @@ KHMG057|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||12.99|0
 KHMG058|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|30|1|12.99|0
 KHMG059|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|30|1|12.99|0
 KHMG060|Kaido House|Kaido House;Mini GT|Other|1:64||1|0|0|30|1|12.99|0
-KHMG061|Accessories|Kaido House|Other|1:64||1|0|0|||12.99|0
+KHMG061|Kaido House Accessories|Kaido House|Other|1:64||1|0|0|||12.99|0
 KHMG062|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0|||12.99|0
 KHMG063|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0|||12.99|0
 KHMG067|Kaido House|Kaido House;Mini GT|Chevrolet|1:64||1|0|0|||12.99|0
@@ -4647,7 +4647,7 @@ MGT01446|Mini GT|Mini GT|Chevrolet|1:64||0|0|0||||0
 MGT01447|Mini GT|Mini GT|Land Rover|1:64||0|0|0||||0
 MGTS0025|Mini GT|Mini GT|Nissan|1:64||0|1|0||||0
 KHMG107|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0||||0
-KHMG307|Accessories|Kaido House|Other|1:64||0|0|0||||0
+KHMG307|Kaido House Accessories|Kaido House|Other|1:64||0|0|0||||0
 MGT00024|Mini GT|Mini GT|Honda|1:64||1|0|0||||0
 MGT00024-MJ|Mini GT|Mini GT|Honda|1:64||1|0|0||||0
 MGT00103-MJ|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
@@ -27830,10 +27830,10 @@ KS07047A5|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
 KS07110W|Kyosho Original|Kyosho|Toyota|1:64||1|0|0||||0
 KS03203BKG|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
 KS03203R|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
-KS03656GR2|Kyosho|Kyosho|Lexus|1:43||1|0|0||||0
+KS03656GR2|Kyosho 1/43|Kyosho|Lexus|1:43||1|0|0||||0
 KS03658RM|Kyosho|Kyosho|Lexus|1:64||1|0|0||||0
 KS03694BK|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
-KS08048DBL|Kyosho|Kyosho|Shelby|1:18||1|0|0||||0
+KS08048DBL|Kyosho 1/18|Kyosho|Shelby|1:18||1|0|0||||0
 KS08317RG|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
 KS08317Y|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
 KS08319BKG|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
@@ -27843,18 +27843,18 @@ KS08376G|Kyosho|Kyosho|Fiat|1:64||1|0|0||||0
 KS08376H|Kyosho|Kyosho|Fiat|1:64||1|0|0||||0
 KS08445P|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
 KS08446R|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
-KS08543GF|Kyosho|Kyosho|BMW|1:18||1|0|0||||0
-KS08543ML|Kyosho|Kyosho|BMW|1:18||1|0|0||||0
+KS08543GF|Kyosho 1/18|Kyosho|BMW|1:18||1|0|0||||0
+KS08543ML|Kyosho 1/18|Kyosho|BMW|1:18||1|0|0||||0
 KS08853BL|Kyosho|Kyosho|MINI|1:64||1|0|0||||0
-KS08951CBK|Kyosho|Kyosho|BMW|1:18||1|0|0||||0
+KS08951CBK|Kyosho 1/18|Kyosho|BMW|1:18||1|0|0||||0
 KS08957A|Kyosho Original|Kyosho|Alfa Romeo|1:18||1|0|0||||0
-KSR18023P|Kyosho|Kyosho|Honda|1:18||1|0|0||||0
+KSR18023P|Kyosho 1/18|Kyosho|Honda|1:18||1|0|0||||0
 KSR18032CG|Kyosho|Kyosho|Other|1:64||1|0|0||||0
 KSR18034BK|Kyosho|Kyosho|Other|1:64||1|0|0||||0
 KSR18035S|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
 KSR18038R|Kyosho|Kyosho|Honda|1:64||1|0|0||||0
 KSR18052BK|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
-KSR18053A|Kyosho|Kyosho|Other|1:18||1|0|0||||0
+KSR18053A|Kyosho 1/18|Kyosho|Other|1:18||1|0|0||||0
 213713002|Majorette Collection|Majorette|Other|1:45||1|0|0||||0
 213716000|Majorette Collection|Majorette|Volvo|1:43||1|0|0||||0
 213723001|Majorette Collection|Majorette|Volvo|1:43||1|0|0||||0
@@ -53949,7 +53949,7 @@ S4318302|Solido 1/43|Solido|Ford|1:43||1|0|0||||0
 S4318303|Solido 1/43|Solido|Ford|1:43||1|0|0||||0
 S4318601|Solido 1/43|Solido|BMW|1:43||1|0|0||||0
 S1200201|Solido|Solido|Renault|||1|0|0||||0
-S2400103|Solido|Solido|Volvo Trucks|1:24||1|0|0||||0
+S2400103|Solido 1/24|Solido|Volvo Trucks|1:24||1|0|0||||0
 S9900101|Solido|Solido|Other|||1|0|0||||0
 S9900102|Solido|Solido|Other|||1|0|0||||0
 S9900201|Solido|Solido|Other|||1|0|0||||0
@@ -59019,13 +59019,13 @@ OR76WW011|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 4654118|Oxford Diecast|Oxford Diecast|Scammell|||1|0|0||||0
 4654119|Oxford Diecast|Oxford Diecast|Other|||1|0|0||||0
 4654120|Oxford Diecast|Oxford Diecast|Scammell|||1|0|0||||0
-7519029|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-OR76J27001|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-OR76J27002|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-OR76J27003|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-OR76J27004|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-OR76JAN002|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-OR76SPE007|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
+7519029|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+OR76J27001|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+OR76J27002|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+OR76J27003|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+OR76J27004|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+OR76JAN002|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+OR76SPE007|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 PP64-001|Peako|Peako|Mitsubishi|1:64||1|0|0||||0
 PP64-001A|Peako|Peako|Mitsubishi|1:64||1|0|0||||0
 62801|Welly|Welly|Triumph|1:10||1|0|0||||0
@@ -74974,7 +74974,7 @@ S1813103|Solido 1/18|Solido|Ford|1:18||1|0|0||||0
 S1813104|Solido 1/18|Solido|Ford|1:18||1|0|0||||0
 S1813806|Solido 1/18|Solido|Shelby|1:18||1|0|0||||0
 S1815401|Solido 1/18|Solido|Abarth|1:18||1|0|0||||0
-S2400205|Solido|Solido|Mercedes-Benz|1:24||1|0|0||||0
+S2400205|Solido 1/24|Solido|Mercedes-Benz|1:24||1|0|0||||0
 S4316101|Solido 1/43|Solido|Porsche|1:43||1|0|0||||0
 S4316303|Solido 1/43|Solido|Other|1:43||1|0|0||||0
 S4318602|Solido 1/43|Solido|BMW|1:43||1|0|0||||0
@@ -79554,84 +79554,84 @@ IXW83431002|IXO Models|IXO Models|Kenworth|1:43||1|0|0||||0
 52500-A49-C|M2 Machines|M2 Machines|Dodge|||1|0|0||||0
 212053172|Majorette Collection|Majorette|Porsche|1:64||1|1|0||||0
 212053179|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
-76TCAB004CC|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
+76TCAB004CC|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 NTCAB007CC|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
 NSHL01TK|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
 NSHL01ST|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
-HA021|Oxford Diecast|Oxford Diecast|Bedford|1:43||1|0|0||||0
-76VOL09REC|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76WHSCACAB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
+HA021|Oxford Diecast 1/43|Oxford Diecast|Bedford|1:43||1|0|0||||0
+76VOL09REC|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76WHSCACAB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 NNR004CC|Oxford Diecast|Oxford Diecast|Other|||1|0|0||||0
 N105003|Oxford Diecast|Oxford Diecast|Ford|||1|0|0||||0
-76SET85|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-76SCA01LT|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76AK018CC|Oxford Diecast|Oxford Diecast|Austin|1:76||1|0|0||||0
+76SET85|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+76SCA01LT|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76AK018CC|Oxford Diecast 1/76|Oxford Diecast|Austin|1:76||1|0|0||||0
 763CX004|Oxford Diecast|Oxford Diecast|JCB|||1|0|0||||0
 763CX003|Oxford Diecast|Oxford Diecast|JCB|||1|0|0||||0
-76VOL01BL|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76TCAB012CC|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
+76VOL01BL|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76TCAB012CC|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 NUT003-1|Oxford Diecast|Oxford Diecast|Guy|||1|0|0||||0
-76SHL09WF|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-76SHL04WF|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76SHL07WF|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-76SHL04TK|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76VWB011HK|Oxford Diecast|Oxford Diecast|Volkswagen|1:76||1|0|0||||0
+76SHL09WF|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+76SHL04WF|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76SHL07WF|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+76SHL04TK|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76VWB011HK|Oxford Diecast 1/76|Oxford Diecast|Volkswagen|1:76||1|0|0||||0
 N105007|Oxford Diecast|Oxford Diecast|Ford|||1|0|0||||0
-76SHL05WF|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-76TX4008CC|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
+76SHL05WF|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+76TX4008CC|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 LD004|Oxford Diecast|Oxford Diecast|Other|||1|0|0||||0
 N105001|Oxford Diecast|Oxford Diecast|Ford|||1|0|0||||0
-76WHVOLCAB|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76WHDAFCAB|Oxford Diecast|Oxford Diecast|DAF|1:76||1|0|0||||0
-76WHSNGCAB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76SCA03HB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76RM114CC|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-JAGXK150002|Oxford Diecast|Oxford Diecast|Jaguar|1:43||1|0|0||||0
+76WHVOLCAB|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76WHDAFCAB|Oxford Diecast 1/76|Oxford Diecast|DAF|1:76||1|0|0||||0
+76WHSNGCAB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76SCA03HB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76RM114CC|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+JAGXK150002|Oxford Diecast 1/43|Oxford Diecast|Jaguar|1:43||1|0|0||||0
 NSHL03WF|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
-76FT019CC|Oxford Diecast|Oxford Diecast|Ford|1:76||1|0|0||||0
-76CFV005CC|Oxford Diecast|Oxford Diecast|Bedford|1:76||1|0|0||||0
-76FT014CC|Oxford Diecast|Oxford Diecast|Ford|1:76||1|0|0||||0
+76FT019CC|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
+76CFV005CC|Oxford Diecast 1/76|Oxford Diecast|Bedford|1:76||1|0|0||||0
+76FT014CC|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
 NVOL09REC|Oxford Diecast|Oxford Diecast|Volvo|||1|0|0||||0
 SP113|Oxford Diecast|Oxford Diecast|Volvo|||1|0|0||||0
 WE001CC|Oxford Diecast|Oxford Diecast|Volkswagen|||1|0|0||||0
 VOL07REC|Oxford Diecast|Oxford Diecast|Volvo|||1|0|0||||0
-76SET80|Oxford Diecast|Oxford Diecast|Ford|1:76||1|0|0||||0
-76SET81|Oxford Diecast|Oxford Diecast|Rover|1:76||1|0|0||||0
-SHL01WF|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-RM074|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-STOB024|Oxford Diecast|Oxford Diecast|Leyland|1:76||1|0|0||||0
-76SHL08WF|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
-76VW030CC|Oxford Diecast|Oxford Diecast|Volkswagen|1:76||1|0|0||||0
-76SHL02HB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76SHL02CS|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76SHL01HB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76VOL02CL|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76VOL01CL|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76VOL01LED|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76VOL03CL|Oxford Diecast|Oxford Diecast|Volvo|1:76||1|0|0||||0
-76VWS008CC|Oxford Diecast|Oxford Diecast|Volkswagen|1:76||1|0|0||||0
+76SET80|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
+76SET81|Oxford Diecast 1/76|Oxford Diecast|Rover|1:76||1|0|0||||0
+SHL01WF|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+RM074|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+STOB024|Oxford Diecast 1/76|Oxford Diecast|Leyland|1:76||1|0|0||||0
+76SHL08WF|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+76VW030CC|Oxford Diecast 1/76|Oxford Diecast|Volkswagen|1:76||1|0|0||||0
+76SHL02HB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76SHL02CS|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76SHL01HB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76VOL02CL|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76VOL01CL|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76VOL01LED|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76VOL03CL|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
+76VWS008CC|Oxford Diecast 1/76|Oxford Diecast|Volkswagen|1:76||1|0|0||||0
 LD001|Oxford Diecast|Oxford Diecast|Other|||1|0|0||||0
 NSHL16FR|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
 NSHL04TK|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
 NSHL02WF|Oxford Diecast|Oxford Diecast|Scania|||1|0|0||||0
 N105008|Oxford Diecast|Oxford Diecast|Ford|||1|0|0||||0
-76CM010CC|Oxford Diecast|Oxford Diecast|Commer|1:76||1|0|0||||0
+76CM010CC|Oxford Diecast 1/76|Oxford Diecast|Commer|1:76||1|0|0||||0
 AC120|Oxford Diecast|Oxford Diecast|Other|||1|0|0||||0
-87TR019|Oxford Diecast|Oxford Diecast|MINI|1:87||1|0|0||||0
+87TR019|Oxford Diecast 1/87|Oxford Diecast|MINI|1:87||1|0|0||||0
 AC122|Oxford Diecast|Oxford Diecast|Jeep|||1|0|0||||0
-87TR020|Oxford Diecast|Oxford Diecast|Other|1:87||1|0|0||||0
-76CT007CC|Oxford Diecast|Oxford Diecast|Citroën|1:76||1|0|0||||0
-76FT030CC|Oxford Diecast|Oxford Diecast|Ford|1:76||1|0|0||||0
-76LRDF009AU|Oxford Diecast|Oxford Diecast|Land Rover|1:76||1|0|0||||0
-76LRDF008AD|Oxford Diecast|Oxford Diecast|Land Rover|1:76||1|0|0||||0
-76SCA04HB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76SCA01HB|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76MSV007CC|Oxford Diecast|Oxford Diecast|Mercedes-Benz|1:76||1|0|0||||0
-76LRDF007HE|Oxford Diecast|Oxford Diecast|Land Rover|1:76||1|0|0||||0
-76S94004CC|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-76BMC005CC|Oxford Diecast|Oxford Diecast|Other|1:76||1|0|0||||0
+87TR020|Oxford Diecast 1/87|Oxford Diecast|Other|1:87||1|0|0||||0
+76CT007CC|Oxford Diecast 1/76|Oxford Diecast|Citroën|1:76||1|0|0||||0
+76FT030CC|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
+76LRDF009AU|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|0|0||||0
+76LRDF008AD|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|0|0||||0
+76SCA04HB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76SCA01HB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76MSV007CC|Oxford Diecast 1/76|Oxford Diecast|Mercedes-Benz|1:76||1|0|0||||0
+76LRDF007HE|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|0|0||||0
+76S94004CC|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+76BMC005CC|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 763CX002|Oxford Diecast|Oxford Diecast|JCB|||1|0|0||||0
-76ASV006CC|Oxford Diecast|Oxford Diecast|Austin|1:76||1|0|0||||0
+76ASV006CC|Oxford Diecast 1/76|Oxford Diecast|Austin|1:76||1|0|0||||0
 G-060-WB|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64S-022-MG|HOBBY64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
 T43-023-26BH77|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
@@ -91207,7 +91207,7 @@ XCT-S33-02|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0
 39300-23091|Maisto|Maisto|Other|1:18||1|0|0||||0
 39300-25927|Maisto|Maisto|Ducati|1:18||0|0|0||||0
 76DAF05REC|Oxford Diecast 1/76|Oxford Diecast|DAF|1:76||0|0|0||||0
-76SCA05LL|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
+76SCA05LL|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 84203|Greenlight|Greenlight|Chevrolet|1:24||0|0|0||||0
 86647|Greenlight|Greenlight|Ford|1:43||0|0|0||||0
 86654|Greenlight|Greenlight|Chevrolet|1:43||0|0|0||||0
@@ -91362,8 +91362,8 @@ HW-HCB57|Monster Trucks|Hot Wheels|Other|1:64||1|1|0||||0
 HW-HDB34|Mario Kart|Hot Wheels|Other|1:64||1|0|0||||0
 HW-JDW07|Monster Trucks|Hot Wheels|Other|1:64||0|0|0||||0
 HW-JFX08|Monster Trucks|Hot Wheels|Other|1:64||1|0|0||||0
-HW-JHW49|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0||||0
-HW-JHW57|Car Culture|Hot Wheels|Toyota|1:64||1|1|0||||0
+HW-JHW49|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0||||1
+HW-JHW57|Car Culture|Hot Wheels|Toyota|1:64||1|1|0||||1
 HW-JJB01|Monster Trucks|Hot Wheels|Other|1:24||0|0|0||||0
 HW-JJB11|Monster Trucks|Hot Wheels|Other|1:24||0|0|0||||0
 HW-JJT81|Other|Hot Wheels|Other|1:64||0|0|0||||0
@@ -91381,8 +91381,8 @@ HW-JKP87|Monster Trucks|Hot Wheels|Volkswagen|1:64||0|0|0||||0
 HW-JKX80|Themed Automotive|Hot Wheels|Ferrari|1:64||1|0|0||||0
 HW-JKY31|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
 HW-JKY32|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
-HW-JLJ46|Hot Wheels XL|Hot Wheels|Land Rover|1:43||1|0|0||||0
-HW-JLJ49|Hot Wheels XL|Hot Wheels|Chevrolet|1:43||1|0|0||||0
+HW-JLJ46|Hot Wheels XL|Hot Wheels|Land Rover|1:43||1|0|0||||1
+HW-JLJ49|Hot Wheels XL|Hot Wheels|Chevrolet|1:43||1|0|0||||1
 HW-JLN13|Let's Race|Hot Wheels|Other|1:64||1|1|0||||0
 HW-JMK93|Monster Trucks|Hot Wheels|Other|1:64||1|1|0||||0
 HW-JMK94|Monster Trucks|Hot Wheels|Other|1:64||1|1|0||||0
@@ -91844,7 +91844,7 @@ JRM97|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
 JTP80|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
 HW-2019-THROW-02-02|Other|Hot Wheels|Other|1:64||1|0|0||||0
 HW-2026-PANTONE-MIX3-01|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0||||0
-HW-CC-TWIN2026-MIX2-VW|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0||||0
+HW-CC-TWIN2026-MIX2-VW|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0||||1
 HW-CC2019-DESERT-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
 HW-CC2020-JH3-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
 HW-CC2021-HH1-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
@@ -92282,7 +92282,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 1976|Norev|Norev|Citroën|1:64||1|0|0||||0
 1977|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
 1978|Norev|Norev|Citroën|1:64||1|0|0||||0
-1979|Sun Star 1/18|Sun Star|Lincoln|1:64||1|0|0||||0
+1979|Sun Star 1/64|Sun Star|Lincoln|1:64||1|0|0||||0
 19868CW|Welly|Welly|Other|1:18||1|0|0||||0
 1988|Sun Star 1/18|Sun Star|Lancia|1:18||1|0|0||||0
 1994|Norev|Norev|Other|1:18||1|0|0||||0
@@ -92294,7 +92294,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 2011|Norev|Norev|Renault|1:64||1|0|0||||0
 20110|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 20117|Maisto|Maisto|BMW|1:18||1|0|0||||0
-2015|Tiny City 1/110|Tiny|Mitsubishi|1:64||1|0|0||||0
+2015|Tiny City 1/64|Tiny|Mitsubishi|1:64||1|0|0||||0
 2018|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
 2022|Norev|Norev|Renault|1:64||1|0|0||||0
 2023|Norev|Norev|Renault|1:64||1|0|0||||0
@@ -92554,13 +92554,13 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 430201-DELTA|Norev|Norev|Lancia|1:43||1|0|0||||0
 447180416|Minichamps 1/43|Minichamps|Sauber|1:43||1|0|0||||0
 447260163|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
-452188800|Schuco 1/43|Schuco|Volkswagen|1:87||1|0|0||||0
+452188800|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
 4672103|Atlas Editions|Atlas Editions|Chevrolet|1:43||1|0|0||||0
 473950|Norev|Norev|Peugeot|1:43||1|0|0||||0
 48131|Cararama|Cararama|Land Rover|1:43||1|0|0||||0
 50693|NewRay|NewRay|Lamborghini|1:32||1|0|0||||0
 52020W|Welly|Welly|Alfa Romeo|1:60||1|0|0||||0
-533258804|Minichamps 1/43|Minichamps|McLaren|1:64||1|0|0||||0
+533258804|Minichamps 1/64|Minichamps|McLaren|1:64||1|0|0||||0
 5HF267|Spark|Spark|Other|1:5||1|0|0||||0
 5HF268|Spark|Spark|Other|1:5||1|0|0||||0
 5HF269|Spark|Spark|Other|1:5||1|0|0||||0
@@ -92698,7 +92698,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 A46A|Tomica|Tomica|Daihatsu|1:58||1|0|0||||0
 A6401011|ACME|ACME|Other|1:64||1|0|0||||0
 AA29104|Corgi 1/43|Corgi|Other|1:72||1|0|0||||0
-AA29301|Corgi 1/43|Corgi|Other|1:48||1|0|0||||0
+AA29301|Corgi 1/48|Corgi|Other|1:48||1|0|0||||0
 AA38708|Corgi 1/43|Corgi|Rolls-Royce|1:72||1|0|0||||0
 AD-2412|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD-2413|American Diorama|American Diorama|Other|1:64||1|0|0||||0
@@ -93369,7 +93369,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 117240403|Minichamps 1/18|Minichamps|Other|1:18||1|0|0||||0
 11840|Cararama|Cararama|Volkswagen|1:43||1|0|0||||0
 12016|Maisto|Maisto|Lamborghini|1:18||1|0|0||||0
-123240524|Minichamps 1/43|Minichamps|Sauber|1:12||1|0|0||||0
+123240524|Minichamps 1/12|Minichamps|Sauber|1:12||1|0|0||||0
 12884|Greenlight|Greenlight|Other|1:18||1|0|0||||0
 1300|Welly|Welly|Cooper|1:24||1|0|0||||0
 13021B|Maisto|Maisto|Yamaha|1:12||1|0|0||||0
@@ -93497,7 +93497,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 2019|Sun Star 1/18|Sun Star|MG|1:18||1|0|0||||0
 2020|Welly|Welly|Jeep|1:27||1|0|0||||0
 2024|Norev|Norev|Renault|1:64||1|0|0||||0
-210240223|Minichamps 1/43|Minichamps|Other|1:12||1|0|0||||0
+210240223|Minichamps 1/12|Minichamps|Other|1:12||1|0|0||||0
 212054021|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
 21237|Maisto|Maisto|Volkswagen|1:40||1|0|0||||0
 21237O|Maisto|Maisto|Volkswagen|1:40||1|0|0||||0
@@ -93750,7 +93750,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 29393K|Welly|Welly|Chevrolet|1:24||1|0|0||||0
 29393R|Welly|Welly|Chevrolet|1:24||1|0|0||||0
 29396K|Welly|Welly|Ford|1:24||1|0|0||||0
-2942|Sun Star 1/18|Sun Star|Other|1:24||1|0|0||||0
+2942|Sun Star 1/24|Sun Star|Other|1:24||1|0|0||||0
 30250|Greenlight|Greenlight|AMC|1:64||1|0|0||||0
 30745|Jada|Jada|Plymouth|1:24||1|0|0||||0
 30755|Jada|Jada|McLaren|1:32||1|0|0||||0
@@ -94046,12 +94046,12 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 59131RD|Maisto|Maisto|Bugatti|1:64||1|0|0||||0
 5HF023|Spark|Spark|Alfa Romeo|1:5||1|0|0||||0
 5HSP106|Spark|Spark|McLaren|1:5||1|0|0||||0
-60063|Sun Star 1/18|Sun Star|Ford|1:64||1|0|0||||0
-60064|Sun Star 1/18|Sun Star|Ford|1:64||1|0|0||||0
-60066|Sun Star 1/18|Sun Star|Ford|1:64||1|0|0||||0
-60067|Sun Star 1/18|Sun Star|Ford|1:64||1|0|0||||0
-60068|Sun Star 1/18|Sun Star|Ford|1:64||1|0|0||||0
-60069|Sun Star 1/18|Sun Star|Ford|1:64||1|0|0||||0
+60063|Sun Star 1/64|Sun Star|Ford|1:64||1|0|0||||0
+60064|Sun Star 1/64|Sun Star|Ford|1:64||1|0|0||||0
+60066|Sun Star 1/64|Sun Star|Ford|1:64||1|0|0||||0
+60067|Sun Star 1/64|Sun Star|Ford|1:64||1|0|0||||0
+60068|Sun Star 1/64|Sun Star|Ford|1:64||1|0|0||||0
+60069|Sun Star 1/64|Sun Star|Ford|1:64||1|0|0||||0
 62201B|Welly|Welly|Yamaha|1:12||1|0|0||||0
 62201K|Welly|Welly|Yamaha|1:12||1|0|0||||0
 62205K|Welly|Welly|BMW|1:12||1|0|0||||0
@@ -94107,7 +94107,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 76523|American Diorama|American Diorama|Other|1:64||1|1|0||||0
 76FT1010|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
 76SCA03REC|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
-76WHMERCAB|Oxford Diecast|Oxford Diecast|Mercedes-Benz|1:76||1|0|0||||0
+76WHMERCAB|Oxford Diecast 1/76|Oxford Diecast|Mercedes-Benz|1:76||1|0|0||||0
 7896005|Atlas Editions|Atlas Editions|Other|1:72||1|0|0||||0
 79030|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
 79085|Motor Max|Motor Max|Aston Martin|1:24||1|0|0||||0
@@ -94231,13 +94231,13 @@ AD-2441|American Diorama|American Diorama|Other|1:64||1|1|0||||0
 AD-2443|American Diorama|American Diorama|Other|1:64||1|1|0||||0
 AD-2452|American Diorama|American Diorama|Other|1:64||1|1|0||||0
 AH07|Altaya|Altaya|Other|1:144||1|0|0||||0
-AMDB2002|Oxford Diecast 1/76|Oxford Diecast|Aston Martin|1:43||1|0|0||||0
+AMDB2002|Oxford Diecast 1/43|Oxford Diecast|Aston Martin|1:43||1|0|0||||0
 AMT-AMT1080|AMT|AMT|Other|1:537||1|0|0||||0
 AMT-AMT1126|AMT|AMT|Other|1:2500||1|0|0||||0
 AMT-AMT1270|AMT|AMT|Other|1:32||1|0|0||||0
 AMT-AMT1443|AMT|AMT|Other|1:2500||1|1|0||||0
-ATC65195|Tiny City 1/76|Tiny|Austin|1:50||1|0|0||||0
-ATC65286|Tiny City 1/76|Tiny|Morris|1:50||1|0|0||||0
+ATC65195|Tiny City 1/50|Tiny|Austin|1:50||1|0|0||||0
+ATC65286|Tiny City 1/50|Tiny|Morris|1:50||1|0|0||||0
 AWSP066B|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
 BBRC275A|BBR|BBR|Ferrari|1:43||1|0|0||||0
 BBRC275B|BBR|BBR|Ferrari|1:43||1|0|0||||0
@@ -95143,8 +95143,8 @@ S2400204|Solido 1/24|Solido|Mercedes-Benz|1:24||1|0|0||||0
 S2400505|Solido 1/24|Solido|Other|1:24||1|0|0||||0
 S4303904|Solido 1/43|Solido|Mercedes-Benz|1:43||1|0|0||||0
 S4310704|Solido 1/43|Solido|Audi|1:43||1|0|0||||0
-S4400800|Solido 1/18|Solido|Chevrolet|1:43||1|0|0||||0
-S4401200|Solido 1/18|Solido|Nissan|1:43||1|0|0||||0
+S4400800|Solido 1/43|Solido|Chevrolet|1:43||1|0|0||||0
+S4401200|Solido 1/43|Solido|Nissan|1:43||1|0|0||||0
 STW017|Street Warrior|Street Warrior|Other|1:64||1|0|0||||0
 STW123|Street Warrior|Street Warrior|Toyota|1:64||1|0|0||||0
 T43-014-MA|HOBBY43|Tarmac Works|Porsche|1:43||1|0|0||||0

@@ -10350,3 +10350,13 @@ Shelf 95,419 to 95,417. Bundle `p/app-8c021ecd6369.js`.
 - `PRX-rwb930greenhobbyexpochina2026by` merged into `PRX-porscherwb930greenhec`. Kept the live photo. Copied event metadata (`ex`, `rr` 30, `rc` 2) and the earlier first-seen `2026-06`. Title set to `Porsche RWB 930 Green (Hobby Expo China 2026)`. Rarity note moved onto the kept code.
 - `PRX-porscherwb930chromegreenhec-chase` left unchanged.
 - `p/prices.json` left as it is.
+
+## 19 Dec 2026, Claude: organising step 1, ranges and series names (Rodrigo: "work on the organisation of the database, as proposed")
+
+No car numbers change and nothing is added or removed.
+- 72 cars filed under the bare maker name as their range, although the maker has a range for exactly their scale, moved into it (Oxford Diecast 1/76 59, Kyosho 1/18 6, Solido 1/24 2, Oxford Diecast 1/43 2, Oxford Diecast 1/87 2, Kyosho 1/43 1).
+- 19 cars in a scale-named range that does not match their own scale moved to the maker's range for their scale where one exists (Sun Star 1:64 Focus models out of Sun Star 1/18, Corgi aircraft at 1:72 and 1:48 out of Corgi 1/43, two Solido 1:43 cars out of Solido 1/18 and similar). Three with no matching range are left for a look: AA29104 and AA38708 (Corgi Spitfires at 1:72) and ST97702 (Corgi 1:120 locomotive).
+- The 4 Kaido House accessories get their own range, Kaido House Accessories, instead of sharing Mini GT's Accessories range.
+- Series names: 9 series written two ways within Hot Wheels joined under the commoner spelling (27 cars), for example "Roll Patrol Series" into "Roll Patrol", "Then And Now" into "Then and Now", "HW J-imports" into "HW J-Imports".
+- Checked and left: the 6 ranges shared by two makers are collaborations (Ignition Model × Tomica, Bburago × Time Micro, Pop Race × XCarToys, Almost Real × BBR, NZG × Kilo Works) or the Mini GT and Kaido House split; the 85 scale-named ranges stay as each maker's line at that scale.
+Same commit, duplicate check: five Hot Wheels rows added by Claude today were the same car as a row already on the site under Mattel's bare or year-prefixed code (the Jadlam batch checked only the HW- form). They are hidden, not deleted, and nobody had them in a collection: HW-JHW49 and HW-CC-TWIN2026-MIX2-VW (same as JHW49), HW-JHW57 (JHW57), HW-JLJ46 (HW26-JLJ46), HW-JLJ49 (HW26-JLJ49). The 487 groups of cars that share one photo file were also checked: almost all are real variants using the shop's one picture (Time Micro doll and regular versions, Tomica Limited Vintage a and b colours, Spark specials, Para64 LHD and RHD), not duplicates.
