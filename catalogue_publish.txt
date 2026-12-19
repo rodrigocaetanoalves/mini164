@@ -95460,3 +95460,13 @@ HW10-MURCIELAGO-DG|Mainline|Hot Wheels|Lamborghini|1:64||1|0|0||||0
 PRX-porscherwb930chromegreenhec-chase|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
 SH-LBWK-ER34-BLK|Stance Hunters|Stance Hunters|Nissan|1:64||1|0|0||||0
 T64-TL057-BK-Bundle|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+18-56115|Bburago 1/64|Bburago|Ferrari|1:64||1|0|0||||0
+18-58003-JP1|Bburago 1/64 Race|Bburago|Red Bull|1:64||1|0|0||||0
+80425B5F648|AR Box|AR Box|BMW|1:64||1|0|0||||0
+80425B5F650|AR Box|AR Box|BMW|1:64||1|0|0||||0
+BB64-812COMP-RED|Bburago 1/64|Bburago|Ferrari|1:64||1|0|0||||0
+BB64-SF90-RED|Bburago 1/64|Bburago|Ferrari|1:64||1|0|0||||0
+GENERIC64-INTEGRA-DC2-WHT|Other|Other|Honda|1:64||1|0|0||||0
+MJ64-AMGGTR-GRN|MJ Model|MJ Model|Mercedes-AMG|1:64||1|0|0||||0
+STAR64-458-LBWK-WHT|Star Model|Star Model|Ferrari|1:64||1|0|0||||0
+TM640403b|Time Micro|Time Micro|Toyota|1:64||1|0|0||||0

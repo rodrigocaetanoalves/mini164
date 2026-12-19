@@ -1,0 +1,21 @@
+{
+  "code": "STAR64-458-LBWK-WHT",
+  "brand": "Star Model",
+  "brands_list": [
+    "Star Model"
+  ],
+  "brands": "Star Model",
+  "marque": "Ferrari",
+  "title": "Star Model LB-Silhouette Works Ferrari 458 GT Pearlescent White",
+  "scale": "1:64",
+  "released": 1,
+  "e": 1,
+  "k": 0,
+  "is_set": 0,
+  "source": "rodrigo-list",
+  "photo": true,
+  "photo_file": "/tmp/wave4_push/webp/STAR64-458-LBWK-WHT.webp",
+  "extra": {
+    "col": "Pearlescent White"
+  }
+}

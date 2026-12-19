@@ -10364,3 +10364,20 @@ Same commit, duplicate check: five Hot Wheels rows added by Claude today were th
 ## 19 Dec 2026: cleaner photos on four kept Hot Wheels rows
 
 Organising step 1 hid the duplicate rows and left the kept codes on the smaller watermarked thumbnails, or with no photo. Copied the cleaner files from the hidden duplicates onto the kept codes: `JHW49` from `HW-JHW49`, `JHW57` from `HW-JHW57`, `HW26-JLJ46` from `HW-JLJ46`, `HW26-JLJ49` from `HW-JLJ49`. Set the photo flag on the two XL rows so the site loads the new files. Bundle `p/app-fe22996bc1fa.js`. Shelf still 95,417. `p/prices.json` left as it is.
+
+## 19 Dec 2026, Wave 4: 10 missing cars, 1 photo fix, and 4 barcodes
+
+Shelf 95,417 to 95,427. Bundle `p/app-5cdae1ce508a.js`. None of `18-56115`, `TM640403b`, `80425B5F650`, `80425B5F648`, `BB64-SF90-RED`, `BB64-812COMP-RED`, `18-58003-JP1`, `MJ64-AMGGTR-GRN`, `GENERIC64-INTEGRA-DC2-WHT` or `STAR64-458-LBWK-WHT` were already on the shelf. Photographs are the prepared 600 px white-background WebPs. `HKM-KOENIGSEGG-JESKO-ABSOLUT-CHROME-SILVER-PREMIUM-EDITION` had no live photo (HTTP 404); the photo flag is now set. Four GS1 barcodes added to `var BARCODES`. Count 2,893 to 2,897. `MJ Model` and `Star Model` registered in `RANGE_OWNER`. Flagged Tomica duplicate pairs `TOM-premium-no-08-ferrari-f355` and `TOM-premium-no-06-ferrari-f50` left untouched. `p/prices.json` left as it is.
+
+| Code | Brand shown | Name | Colour |
+|---|---|---|---|
+| BB64-SF90-RED | Bburago 1/64 | Bburago Ferrari SF90 Stradale Red | Red |
+| BB64-812COMP-RED | Bburago 1/64 | Bburago Ferrari 812 Competizione Red | Red |
+| 18-56115 | Bburago 1/64 | Bburago Ferrari Daytona SP3 Red | Red |
+| 18-58003-JP1 | Bburago 1/64 Race | Oracle Red Bull Racing RB21 Japan GP 2025 #1 Max Verstappen (White Livery) | White |
+| MJ64-AMGGTR-GRN | MJ Model | MJ Model Mercedes-AMG GT R Green (Limited Edition 500 pcs) | Green |
+| GENERIC64-INTEGRA-DC2-WHT | Other | Honda Integra Type-R DC2 White (Mt Fuji Display Box) | White |
+| TM640403b | Time Micro | Toyota AE86 Initial D Black Cover — Simple Version | White/Black |
+| 80425B5F650 | AR Box | BMW M3 (E30) White (BMW Collection Series 007) | White |
+| STAR64-458-LBWK-WHT | Star Model | Star Model LB-Silhouette Works Ferrari 458 GT Pearlescent White | Pearlescent White |
+| 80425B5F648 | AR Box | BMW 3.0 CSL #25 (BMW Collection Series 005) | White/M-Stripes |

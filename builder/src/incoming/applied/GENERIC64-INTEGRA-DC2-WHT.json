@@ -1,0 +1,21 @@
+{
+  "code": "GENERIC64-INTEGRA-DC2-WHT",
+  "brand": "Other",
+  "brands_list": [
+    "Other"
+  ],
+  "brands": "Other",
+  "marque": "Honda",
+  "title": "Honda Integra Type-R DC2 White (Mt Fuji Display Box)",
+  "scale": "1:64",
+  "released": 1,
+  "e": 1,
+  "k": 0,
+  "is_set": 0,
+  "source": "rodrigo-list",
+  "photo": true,
+  "photo_file": "/tmp/wave4_push/webp/GENERIC64-INTEGRA-DC2-WHT.webp",
+  "extra": {
+    "col": "White"
+  }
+}

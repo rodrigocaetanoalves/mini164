@@ -1,0 +1,21 @@
+{
+  "code": "MJ64-AMGGTR-GRN",
+  "brand": "MJ Model",
+  "brands_list": [
+    "MJ Model"
+  ],
+  "brands": "MJ Model",
+  "marque": "Mercedes-AMG",
+  "title": "MJ Model Mercedes-AMG GT R Green (Limited Edition 500 pcs)",
+  "scale": "1:64",
+  "released": 1,
+  "e": 1,
+  "k": 0,
+  "is_set": 0,
+  "source": "rodrigo-list",
+  "photo": true,
+  "photo_file": "/tmp/wave4_push/webp/MJ64-AMGGTR-GRN.webp",
+  "extra": {
+    "col": "Green"
+  }
+}
