@@ -40733,10 +40733,10 @@ CP8002-24|Auto World|Auto World|Toyota|1:64||1|0|0||||0
 80-0353|First Gear|First Gear|Mack|1:87||1|0|0||||0
 80-0354D|First Gear|First Gear|Mack|1:87||1|0|0||||0
 80-0356D|First Gear|First Gear|Mack|1:87||1|0|0||||0
-70-0616D|First Gear|First Gear|Mack|||1|0|0||||0
-70-0624|First Gear|First Gear|Mack|||1|0|0||||0
-70-0625|First Gear|First Gear|Mack|||1|0|0||||0
-70-0626|First Gear|First Gear|Mack|||1|0|0||||0
+70-0616D|First Gear|First Gear|Mack|1:25||1|0|0||||0
+70-0624|First Gear|First Gear|Mack|1:25||1|0|0||||0
+70-0625|First Gear|First Gear|Mack|1:25||1|0|0||||0
+70-0626|First Gear|First Gear|Mack|1:25||1|0|0||||0
 90-0165|First Gear|First Gear|Other|||1|0|0||||0
 90-0379|First Gear|First Gear|Mack|||1|0|0||||0
 90-0381|First Gear|First Gear|Other|||1|0|0||||0
@@ -52092,7 +52092,7 @@ RK180173|Road Kings|KK Scale|Mack|1:18||1|0|0||||0
 310611|Norev|Norev|Citroën|1:64||1|0|0||||0
 310613|Norev|Norev|Peugeot|1:64||1|0|0||||0
 310702|Norev|Norev|Mercedes-Benz|1:64||1|0|0||||0
-310703|Norev|Norev|Alpine|||1|0|0||||0
+310703|Norev|Norev|Alpine|1:64||1|0|0||||0
 310807|Norev|Norev|Citroën|1:64||1|0|0||||0
 310808|Norev|Norev|Citroën|1:64||1|0|0||||0
 310810|Norev|Norev|Citroën|1:64||1|0|0||||0
@@ -52413,13 +52413,13 @@ RK180173|Road Kings|KK Scale|Mack|1:18||1|0|0||||0
 155592|Norev|Norev|Other|1:43||1|0|0||||0
 157082|Norev|Norev|Citroën|1:87||1|0|0||||0
 340019|Norev|Norev|Peugeot|||1|0|0||||0
-470100|Norev|Norev|Peugeot|||1|0|0||||0
-471012|Norev|Norev|Peugeot|||1|0|0||||0
+470100|Norev|Norev|Peugeot|1:43||1|0|0||||0
+471012|Norev|Norev|Peugeot|1:43||1|0|0||||0
 472414|Norev|Norev|Peugeot|1:87||1|0|0||||0
 472417|Norev|Norev|Peugeot|1:87||1|0|0||||0
 517795|Norev|Norev|Renault|1:43||1|0|0||||0
-517853|Norev|Norev|Alpine|||1|0|0||||0
-517862|Norev|Norev|Alpine|||1|0|0||||0
+517853|Norev|Norev|Alpine|1:43||1|0|0||||0
+517862|Norev|Norev|Alpine|1:43||1|0|0||||0
 872010|Norev|Norev|Polestar|1:43||1|0|0||||0
 1728|Siku Super|Siku|Other|1:1000||1|0|0||||0
 1720|Siku Super|Siku|Other|1:1400||1|0|0||||0
@@ -59601,7 +59601,7 @@ PP64-001A|Peako|Peako|Mitsubishi|1:64||1|0|0||||0
 42392IC|Welly|Welly|Land Rover|||1|0|0||||0
 42392VF|Welly|Welly|Land Rover|||1|0|0||||0
 42394|Welly|Welly|Peugeot|||1|0|0||||0
-42397|Welly|Welly|Porsche|||1|0|0||||0
+42397|Welly|Welly|Porsche|1:34||1|0|0||||0
 42398C|Welly|Welly|Citroën|||1|0|0||||0
 42398H|Welly|Welly|Citroën|||1|0|0||||0
 42399|Welly|Welly|Fiat|||1|0|0||||0
@@ -60160,7 +60160,7 @@ PP64-001A|Peako|Peako|Mitsubishi|1:64||1|0|0||||0
 52329|Welly|Welly|Toyota|||1|0|0||||0
 52330|Welly|Welly|BMW|||1|0|0||||0
 52331|Welly|Welly|Porsche|||1|0|0||||0
-52332|Welly|Welly|Mercedes-Benz|||1|0|0||||0
+52332|Welly|Welly|Mercedes-Benz|1:60||1|0|0||||0
 52333|Welly|Welly|Audi|||1|0|0||||0
 52334|Welly|Welly|Renault|||1|0|0||||0
 52336|Welly|Welly|Volkswagen|||1|0|0||||0
@@ -60268,7 +60268,7 @@ PP64-001A|Peako|Peako|Mitsubishi|1:64||1|0|0||||0
 52443|Welly|Welly|Citroën|||1|0|0||||0
 52444|Welly|Welly|Porsche|||1|0|0||||0
 68010L|Welly|Welly|MAN|||1|0|0||||0
-68010S|Welly|Welly|MAN|||1|0|0||||0
+68010S|Welly|Welly|MAN|1:64||1|0|0||||0
 68011SS|Welly|Welly|MAN|||1|0|0||||0
 68012S|Welly|Welly|MAN|||1|0|0||||0
 68013S|Welly|Welly|MAN|||1|0|0||||0
@@ -60278,7 +60278,7 @@ PP64-001A|Peako|Peako|Mitsubishi|1:64||1|0|0||||0
 68020L|Welly|Welly|Scania|||1|0|0||||0
 68020S|Welly|Welly|Scania|||1|0|0||||0
 68021SS|Welly|Welly|Scania|||1|0|0||||0
-68022S|Welly|Welly|Scania|||1|0|0||||0
+68022S|Welly|Welly|Scania|1:64||1|0|0||||0
 68023SS|Welly|Welly|Scania|||1|0|0||||0
 68024S|Welly|Welly|Scania|||1|0|0||||0
 68025S|Welly|Welly|Scania|||1|0|0||||0
@@ -75145,9 +75145,9 @@ LCD64046-OR|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64048-CH|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LCD64048-LB|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LCD64052-White|LCD Models|LCD Models|Koenigsegg|1:64||1|0|0||||0
-LCD-PAGANI-MATTEBLACKCARBON|LCD Models|LCD Models|Pagani|||1|0|0||||0
-LCD-PAGANI-MATTEBLACKCARBONITALIAN|LCD Models|LCD Models|Pagani|||1|0|0||||0
-PG-02001|PGM|PGM|Nissan|||1|0|0||||0
+LCD-PAGANI-MATTEBLACKCARBON|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
+LCD-PAGANI-MATTEBLACKCARBONITALIAN|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
+PG-02001|PGM|PGM|Nissan|1:64||1|0|0||||0
 pgm-640211-A|PGM|PGM|Porsche|1:64||1|0|0||||0
 pgm-640211-B|PGM|PGM|Porsche|1:64||1|0|0||||0
 PGM-640315-A|PGM|PGM|Porsche|1:64||1|0|0||||0
@@ -75705,8 +75705,8 @@ HJDMD010|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDMD011|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJDMD012|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDMD013|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
-HJ-IMPREZA-COOL-GRAY|Hobby Japan|Hobby Japan|Subaru|||1|0|0||||0
-HJ-IMPREZA-SONIC-BLUE|Hobby Japan|Hobby Japan|Subaru|||1|0|0||||0
+HJ-IMPREZA-COOL-GRAY|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
+HJ-IMPREZA-SONIC-BLUE|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJR641072B|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJR641072C|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJR642026A|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
@@ -75720,7 +75720,7 @@ HJR642041E|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJR642041F|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJR642072A|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJR642072B|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
-HOBBY-JAP-001-cruiserverde|Hobby Japan|Hobby Japan|Toyota|||1|0|0||||0
+HOBBY-JAP-001-cruiserverde|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 CM18-F3RR-01|CM Model|CM Model|Other|1:18||1|0|0||||0
 CM18-SV800-01|CM Model|CM Model|Other|1:18||1|0|0||||0
 CM18-SV800-02|CM Model|CM Model|Other|1:18||1|0|0||||0
@@ -75852,7 +75852,7 @@ CM64-WRX-05|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-WRX-06|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-ZONDAF-01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-ZONDA-RB01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
-FM-DIABLO-GREEN|FuelMe|FuelMe|Lamborghini|||1|0|0||||0
+FM-DIABLO-GREEN|FuelMe|FuelMe|Lamborghini|1:64||1|0|0||||0
 FM-NEO64055|FuelMe|FuelMe|Lamborghini|1:64||1|0|0||||0
 FM-NEO64056|FuelMe|FuelMe|Lamborghini|1:64||1|0|0||||0
 FM-NEO64057|FuelMe|FuelMe|Lamborghini|1:64||1|0|0||||0
@@ -75919,7 +75919,7 @@ FM-NEO64064|FuelMe|FuelMe|Lamborghini|1:64||1|0|0||||0
 64B0498|BM Creations|BM Creations|Nissan|1:64||1|0|0|30|1||0
 64B0499|BM Creations|BM Creations|Nissan|1:64||1|0|0|30|1||0
 64B0500|BM Creations|BM Creations|Nissan|1:64||1|0|0|30|1||0
-BM-S14-RED-RHD|BM Creations|BM Creations|Nissan|||1|0|0||||0
+BM-S14-RED-RHD|BM Creations|BM Creations|Nissan|1:64||1|0|0||||0
 H01B|PosterCars|PosterCars|Pagani|1:64||1|0|0||||0
 H02B|PosterCars|PosterCars|Pagani|1:64||1|0|0||||0
 H03B|PosterCars|PosterCars|McLaren|1:64||1|0|0||||0
@@ -75981,8 +75981,8 @@ ZTLGA3305|The Laboratory|The Laboratory|Nissan|1:64||1|0|0||||0
 ZTLGA3306|The Laboratory|The Laboratory|Nissan|1:64||1|0|0||||0
 ZTLGA3307|The Laboratory|The Laboratory|Nissan|1:64||1|0|0||||0
 ZTLGA3308|The Laboratory|The Laboratory|Nissan|1:64||1|0|0||||0
-4-BLACKCARBON|DMH|DMH|Lamborghini|||1|0|0||||0
-DMH-911GT2RS-URBANBAMBOO|DMH|DMH|Porsche|||1|0|0||||0
+4-BLACKCARBON|DMH|DMH|Lamborghini|1:64||1|0|0||||0
+DMH-911GT2RS-URBANBAMBOO|DMH|DMH|Porsche|1:64||1|0|0||||0
 OM-1001|One Model|One Model|Honda|1:64||1|0|0||||0
 OM-10012|One Model|One Model|Honda|1:18||1|0|0||||0
 OM-10013|One Model|One Model|Honda|1:64||1|0|0||||0
@@ -76071,18 +76071,18 @@ OM-S2K-SPNBSIL|One Model|One Model|Honda|1:18||1|0|0||||0
 OM-S2K-SPNSIL|One Model|One Model|Honda|1:18||1|0|0||||0
 OM-S2K-SPNYCB|One Model|One Model|Honda|1:18||1|0|0||||0
 OM-S2K-WHT|One Model|One Model|Honda|1:18||1|0|0||||0
-YM-BUG-CHGLD|YM Model|YM Model|Bugatti|||1|0|0||||0
-YM-D12-SPOON|YM Model|YM Model|Suzuki|||1|0|0||||0
-YM-EG4-CHAMELEON|YM Model|YM Model|Honda|||1|0|0||||0
-YM-EG4-GRN|YM Model|YM Model|Honda|||1|0|0||||0
-YM-EG4-WHITE|YM Model|YM Model|Honda|||1|0|0||||0
-YM-EG4-YELLOW|YM Model|YM Model|Honda|||1|0|0||||0
-YM-FUSCUP-BLK|YM Model|YM Model|Volkswagen|||1|0|0||||0
-YM-MC12-BLK|YM Model|YM Model|Maserati|||1|0|0||||0
-YM-MC12-BLUECARBON|YM Model|YM Model|Maserati|||1|0|0||||0
-YM-MC12-OB|YM Model|YM Model|Maserati|||1|0|0||||0
-YM-ROWEN-WHITE|YM Model|YM Model|Lamborghini|||1|0|0||||0
-YM-SUPRA-PWV2|YM Model|YM Model|Toyota|||1|0|0||||0
+YM-BUG-CHGLD|YM Model|YM Model|Bugatti|1:64||1|0|0||||0
+YM-D12-SPOON|YM Model|YM Model|Suzuki|1:64||1|0|0||||0
+YM-EG4-CHAMELEON|YM Model|YM Model|Honda|1:64||1|0|0||||0
+YM-EG4-GRN|YM Model|YM Model|Honda|1:64||1|0|0||||0
+YM-EG4-WHITE|YM Model|YM Model|Honda|1:64||1|0|0||||0
+YM-EG4-YELLOW|YM Model|YM Model|Honda|1:64||1|0|0||||0
+YM-FUSCUP-BLK|YM Model|YM Model|Volkswagen|1:64||1|0|0||||0
+YM-MC12-BLK|YM Model|YM Model|Maserati|1:64||1|0|0||||0
+YM-MC12-BLUECARBON|YM Model|YM Model|Maserati|1:64||1|0|0||||0
+YM-MC12-OB|YM Model|YM Model|Maserati|1:64||1|0|0||||0
+YM-ROWEN-WHITE|YM Model|YM Model|Lamborghini|1:64||1|0|0||||0
+YM-SUPRA-PWV2|YM Model|YM Model|Toyota|1:64||1|0|0||||0
 CARSLOUNGE-R34ZTUNE-BAYSIDEBLUE|Cars' Lounge|Cars' Lounge|Nissan|1:64||1|0|0||||0
 CARSLOUNGE-R34ZTUNE-MIDNIGHTPURPLE|Cars' Lounge|Cars' Lounge|Nissan|1:64||1|0|0||||0
 CARSLOUNGE-R34ZTUNE-MILLENIUMJADE|Cars' Lounge|Cars' Lounge|Nissan|1:64||1|0|0||||0
@@ -76749,13 +76749,13 @@ MAI373018|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 MAI373019|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 MAI39135|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
 MAI39140|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
-MAI39141|Maisto|Maisto|Ferrari|||1|0|0||||0
+MAI39141|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
 MAI39287|Maisto|Maisto|Lamborghini|1:24||1|0|0||||0
 MAI39538|Maisto|Maisto|Toyota|1:24||1|0|0||||0
 MAI39541|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
 MAI39543|Maisto|Maisto|Toyota|1:24||1|0|0||||0
 MAI39545|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
-MAI39956|Maisto|Maisto|Volkswagen|||1|0|0||||0
+MAI39956|Maisto|Maisto|Volkswagen|1:24||1|0|0||||0
 MAI82355|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
 MAI82359N|Maisto|Maisto|McLaren|1:24||1|0|0||||0
 MAI82359P|Maisto|Maisto|McLaren|1:24||1|0|0||||0
@@ -77543,16 +77543,16 @@ AD76484|American Diorama|American Diorama|Other|1:24||1|1|0||||0
 AD76489|American Diorama|American Diorama|Other|1:24||1|1|0||||0
 AD76534|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD77451|American Diorama|American Diorama|Other|1:18||1|0|0||||0
-AMDIOR-PROVV1|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV1-a|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV1-b|American Diorama|American Diorama|Other|||1|0|0||||0
+AMDIOR-PROVV1|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV1-a|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV1-b|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AMDIOR-PROVV1-bIcarrcerset|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV1-bInfluencerset|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV1-bmeet|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV1-Curbside|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV1-Hanging|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV2|American Diorama|American Diorama|Other|||1|0|0||||0
-AMDIOR-PROVV5|American Diorama|American Diorama|Other|||1|0|0||||0
+AMDIOR-PROVV1-bInfluencerset|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV1-bmeet|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV1-Curbside|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV1-Hanging|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV2|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AMDIOR-PROVV5|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 lift|American Diorama|American Diorama|Other|||1|0|0||||0
 DCT-PROVV1|DCT|DCT|Alfa Romeo|1:64||1|0|0||||0
 DCT-PROVV10|DCT|DCT|Lexus|1:64||1|0|0||||0
@@ -77580,33 +77580,33 @@ DCT-PROVV6|DCT|DCT|Alfa Romeo|1:64||1|0|0||||0
 DCT-PROVV7|DCT|DCT|Alfa Romeo|1:64||1|0|0||||0
 DCT-PROVV8|DCT|DCT|Alfa Romeo|1:64||1|0|0||||0
 DCT-PROVV9|DCT|DCT|Honda|1:64||1|0|0||||0
-TECNO-BOX-001-F40GIALLO|Tecnomodel|Tecnomodel|Ferrari|||1|0|0||||0
-TECNO-BOX-001-F40rosso|Tecnomodel|Tecnomodel|Ferrari|||1|0|0||||0
-TECNO-BOX-001-F40rredwhite|Tecnomodel|Tecnomodel|Ferrari|||1|0|0||||0
+TECNO-BOX-001-F40GIALLO|Tecnomodel|Tecnomodel|Ferrari|1:64||1|0|0||||0
+TECNO-BOX-001-F40rosso|Tecnomodel|Tecnomodel|Ferrari|1:64||1|0|0||||0
+TECNO-BOX-001-F40rredwhite|Tecnomodel|Tecnomodel|Ferrari|1:64||1|0|0||||0
 NEO44302|Neo Scale Models|Neo Scale Models|Ford|1:43||1|0|0||||0
 NEO44304|Neo Scale Models|Neo Scale Models|Ford|1:43||1|0|0||||0
 NEO45311|Neo Scale Models|Neo Scale Models|Hanomag|1:43||1|0|0||||0
 NEO46672|Neo Scale Models|Neo Scale Models|Other|1:43||1|0|0||||0
 NEO64087|Neo Scale Models|Neo Scale Models|GMC|1:64||1|0|0||||0
 NEO64116|Neo Scale Models|Neo Scale Models|GMC|1:64||1|0|0||||0
-JKM-PROVV1|JKM|JKM|Lexus|||1|0|0||||0
-JKM-PROVV10|JKM|JKM|Mitsubishi|||1|0|0||||0
-JKM-PROVV11|JKM|JKM|Mitsubishi|||1|0|0||||0
-JKM-PROVV12|JKM|JKM|Mitsubishi|||1|0|0||||0
-JKM-PROVV13|JKM|JKM|Subaru|||1|0|0||||0
-JKM-PROVV14|JKM|JKM|Toyota|||1|0|0||||0
-JKM-PROVV15|JKM|JKM|Toyota|||1|0|0||||0
-JKM-PROVV16|JKM|JKM|Toyota|||1|0|0||||0
-JKM-PROVV17|JKM|JKM|Toyota|||1|0|0||||0
-JKM-PROVV18|JKM|JKM|Toyota|||1|0|0||||0
-JKM-PROVV2|JKM|JKM|Audi|||1|0|0||||0
-JKM-PROVV3|JKM|JKM|Bugatti|||1|0|0||||0
-JKM-PROVV4|JKM|JKM|Hummer|||1|0|0||||0
-JKM-PROVV5|JKM|JKM|Jeep|||1|0|0||||0
-JKM-PROVV6|JKM|JKM|Jeep|||1|0|0||||0
-JKM-PROVV7|JKM|JKM|Jeep|||1|0|0||||0
-JKM-PROVV8|JKM|JKM|Jeep|||1|0|0||||0
-JKM-PROVV9|JKM|JKM|Jeep|||1|0|0||||0
+JKM-PROVV1|JKM|JKM|Lexus|1:64||1|0|0||||0
+JKM-PROVV10|JKM|JKM|Mitsubishi|1:64||1|0|0||||0
+JKM-PROVV11|JKM|JKM|Mitsubishi|1:64||1|0|0||||0
+JKM-PROVV12|JKM|JKM|Mitsubishi|1:64||1|0|0||||0
+JKM-PROVV13|JKM|JKM|Subaru|1:64||1|0|0||||0
+JKM-PROVV14|JKM|JKM|Toyota|1:64||1|0|0||||0
+JKM-PROVV15|JKM|JKM|Toyota|1:64||1|0|0||||0
+JKM-PROVV16|JKM|JKM|Toyota|1:64||1|0|0||||0
+JKM-PROVV17|JKM|JKM|Toyota|1:64||1|0|0||||0
+JKM-PROVV18|JKM|JKM|Toyota|1:64||1|0|0||||0
+JKM-PROVV2|JKM|JKM|Audi|1:64||1|0|0||||0
+JKM-PROVV3|JKM|JKM|Bugatti|1:64||1|0|0||||0
+JKM-PROVV4|JKM|JKM|Hummer|1:64||1|0|0||||0
+JKM-PROVV5|JKM|JKM|Jeep|1:64||1|0|0||||0
+JKM-PROVV6|JKM|JKM|Jeep|1:64||1|0|0||||0
+JKM-PROVV7|JKM|JKM|Jeep|1:64||1|0|0||||0
+JKM-PROVV8|JKM|JKM|Jeep|1:64||1|0|0||||0
+JKM-PROVV9|JKM|JKM|Jeep|1:64||1|0|0||||0
 404-LBWK-AVE20-FGRAY|Error 404|Error 404|Lamborghini|1:64||1|0|0||||0
 404-LBWK-AVE20-GULF|Error 404|Error 404|Lamborghini|1:64||1|0|0||||0
 404-LBWK-AVE20-MBLUE|Error 404|Error 404|Lamborghini|1:64||1|0|0||||0
@@ -78857,7 +78857,7 @@ C80900|Norev|Norev|Ford|1:43||1|0|0||||0
 5012120051|Norev|Norev|Audi|1:18||1|0|0||||0
 CART30|Norev|Norev|Other|||1|0|0||||0
 V4711|Norev|Norev|Panhard|1:43||1|0|0||||0
-UH2282|Norev|Norev|Renault|||1|0|0||||0
+UH2282|Norev|Norev|Renault|1:43||1|0|0||||0
 T43200|Norev|Norev|Other|||1|0|0||||0
 T43100|Norev|Norev|Other|||1|0|0||||0
 T24000|Norev|Norev|Other|||1|0|0||||0
@@ -78934,7 +78934,7 @@ CL2711|Norev|Norev|Ford|1:43||1|0|0||||0
 CL1522|Norev|Norev|Citroën|1:43||1|0|0||||0
 CL1521|Norev|Norev|Citroën|1:43||1|0|0||||0
 CL1512|Norev|Norev|Citroën|1:43||1|0|0||||0
-CL1511|Norev|Norev|Citroën|||1|0|0||||0
+CL1511|Norev|Norev|Citroën|1:43||1|0|0||||0
 C80910|Norev|Norev|Peugeot|||1|0|0||||0
 C80452|Norev|Norev|Other|1:50||1|0|0||||0
 C80001|Norev|Norev|Peugeot|1:43||1|0|0||||0
@@ -79237,7 +79237,7 @@ AMC008667|Norev|Norev|Citroën|1:43||1|0|0||||0
 19MICO903|Norev|Norev|Peugeot|1:43||1|0|0||||0
 A1800126|ACME|ACME|Oldsmobile|1:18||1|0|0||||0
 AWDC023|Auto World|Auto World|Other|||1|0|0||||0
-AWSS129|Auto World|Auto World|Chevrolet|||1|0|0||||0
+AWSS129|Auto World|Auto World|Chevrolet|1:18||1|0|0||||0
 41002|Diecast Masters|Diecast Masters|Other|1:50||1|0|0||||0
 71001|Diecast Masters|Diecast Masters|International|1:50||1|0|0||||0
 71002|Diecast Masters|Diecast Masters|International|1:50||1|0|0||||0
@@ -93490,7 +93490,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 2019|Sun Star 1/18|Sun Star|MG|1:18||1|0|0||||0
 2020|Welly|Welly|Jeep|1:27||1|0|0||||0
 2024|Norev|Norev|Renault|1:64||1|0|0||||0
-210240223|Minichamps 1/12|Minichamps|Other|1:12||1|0|0||||0
+210240223|Minichamps|Minichamps|Other|1:1||1|0|0||||0
 212054021|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
 21237|Maisto|Maisto|Volkswagen|1:40||1|0|0||||0
 21237O|Maisto|Maisto|Volkswagen|1:40||1|0|0||||0
@@ -94733,7 +94733,7 @@ IN64-LBWK-R32-02|Inno64|Inno64|Other|1:64||1|0|0||||0
 IN64-R34PB-BLUE|Inno64|Inno64|Other|1:64||1|0|0||||0
 IN64-R35DP-WBK|Inno64|Inno64|Other|1:64||1|0|0||||0
 IN64-R35LB-FF|Inno64|Inno64|Other|1:64||1|0|0||||0
-IXC911FKW|IXO Modern Rally Cars|IXO Models|Porsche|1:64||1|0|0||||0
+IXC911FKW|IXO Models|IXO Models|Porsche|1:8||1|0|0||||0
 JBG40|Matchbox|Matchbox|Fiat|1:64||1|0|0||||0
 JBP99|Matchbox|Matchbox|Ram|1:64||1|0|0||||0
 JBR05|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
