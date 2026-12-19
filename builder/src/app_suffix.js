@@ -358,7 +358,7 @@ function shopUndated(nm){ return SHOP_CK_LOADED ? (nm in SHOP_CK && !SHOP_CK[nm]
 
 
 
-const LINES=["Mini GT","Kaidohouse","QubeCarz","Accessories","OEM","BBR"];
+const LINES=["Mini GT","Kaido House","QubeCarz","Accessories","OEM","BBR"];
 
 
 
@@ -1032,7 +1032,7 @@ COMPILED["Majorette Collection"]=
 
 
 );
-["TSM-Model","TSM MasterCraft","TSM Velocity Series"].forEach(k=>COMPILED[k]=
+["TSM Model","TSM MasterCraft","TSM Velocity Series"].forEach(k=>COMPILED[k]=
    "releases on file, from TSM's own site. Models TSM no longer lists are not here."
 
 
@@ -1714,7 +1714,7 @@ document.getElementById("lines").onclick=e=>{
 
 
 
-const BRANDCOL={"Mini GT":"var(--b-minigt)","Kaidohouse":"var(--b-minigt)","QubeCarz":"var(--b-minigt)",
+const BRANDCOL={"Mini GT":"var(--b-minigt)","Kaido House":"var(--b-minigt)","QubeCarz":"var(--b-minigt)",
   "Accessories":"var(--b-minigt)","Tarmac Works":"var(--b-tarmac)","Pop Race":"var(--b-poprace)",
   "XCarToys":"var(--b-xcartoys)","Schuco":"var(--b-schuco)","PARA64":"var(--b-para64)","BBR":"var(--b-bbr)",
   "Hot Wheels":"var(--b-hotwheels)"};

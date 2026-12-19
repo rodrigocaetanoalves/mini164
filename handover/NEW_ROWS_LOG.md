@@ -10226,3 +10226,11 @@ Rodrigo asked for "every diecast" Jadlam lists that the site lacks; Herpa was th
 
 Rodrigo's rule of 19 Dec: a Jadlam listing is enough to add a model. These are the Herpa road vehicles Jadlam lists that are not on herpa.de (mostly Herpa's 9xxxxx exclusive editions and earlier colour versions). Source "shop" (Recovered from a retailer). Code: Jadlam's SKU without its HA prefix. Title: Jadlam's title with the code and gauge words removed (MB written Mercedes-Benz, "Citron" corrected to Citroën). Scale from Jadlam's description, or from "HO"/"TT Gauge" in the title; 8 rows with neither (963619, 963633, 963657, 964616, 962773, 958561, 964029, 963626) are written 1:87, Herpa's scale for all its road vehicles outside the N and TT lines. Released: 1 when Jadlam has it in stock, otherwise 0. Photo: Jadlam's first product photo, 600 px WebP (81 of 81). Five Jadlam codes are a base number whose -00x version came from herpa.de in the batch before (321433, 321204, 321570, 027632-007, 066570-004); Jadlam's colours differ from Herpa's, so both are kept.
 Left out: 21 aircraft, 2 accessory sets, a display case, a container set and a trailer on its own.
+
+## 19 Dec 2026, Claude: catalogue tidy-up step 1, maker names and Kaido House (Rodrigo approved 18 Dec)
+
+No car numbers change, so no member's collection, list or photo is touched. Shelf, catalogue_publish.txt and the range maps in app_prefix/app_suffix are edited together.
+- Car Demon King renamed Demon King (maker and range, 71 cars).
+- IXO Collections folded into the maker IXO Models; the 9 cars keep the range "IXO Collections".
+- TSM range "TSM-Model" written "TSM Model" (433 cars), the same spelling as the TSM Model group.
+- Kaido House is its own maker: the 289 KHMG cars in range "Kaidohouse" are now range "Kaido House" with makers Kaido House and Mini GT (one car, shown under both, owned once), and the collaboration tag "Kaido House × Mini GT" where they had none. The 4 Kaido House accessories (range Accessories) move to maker Kaido House. Kaido House joins the TSM Model group (BRAND_GROUP) and owns its range (RANGE_OWNER).
