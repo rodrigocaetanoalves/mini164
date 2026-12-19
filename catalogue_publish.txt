@@ -1923,7 +1923,6 @@ HW-F1-2024-04|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1
 HW-F1-2024-01|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1
 HW-CC2025-EUROSPEED-01|Car Culture|Hot Wheels|Bugatti|1:64||1|0|0|||7.99|1
 HW-BASICS-HYBRID-05|Themed Automotive|Hot Wheels|Acura|1:64||1|0|0|||4.99|1
-HW-BASICS-HYBRID-04|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
 HW-BASICS-HYBRID-03|Themed Automotive|Hot Wheels|McLaren|1:64||1|0|0|||4.99|1
 HW-BASICS-HYBRID-02|Themed Automotive|Hot Wheels|Lamborghini|1:64||1|0|0|||4.99|1
 HW-BASICS-HYBRID-01|Themed Automotive|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
@@ -3719,9 +3718,8 @@ PRX-pandems13black|XCarToys|Pop Race;XCarToys|Other|1:64||1|0|0||||0
 PRX-pandems13no66moontech|XCarToys|Pop Race;XCarToys|Other|1:64||1|0|0||||0
 PRX-passatgen5publicsecurity|XCarToys|XCarToys|Volkswagen|1:64||1|0|0||||0
 PRX-policetacticalvehicle6thgenerationbronco|XCarToys|XCarToys|Bronco|1:64||1|0|0||||0
-PRX-porscherwb930greenhec|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+PRX-porscherwb930greenhec|Pop Race|Pop Race|Porsche|1:64||1|0|0|30|2||0
 PRX-reamemiyabluepink|XCarToys|Pop Race;XCarToys|Other|1:64||1|0|0||||0
-PRX-rwb930greenhobbyexpochina2026by|Pop Race|Pop Race|Porsche|1:64||1|0|0|30|2||0
 PRX-rwb997|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0
 PRX-rx8reamemiyalightblue|XCarToys|Pop Race;XCarToys|Mazda|1:64||1|0|0||||0
 PRX-sc10anniversariohuracanstogreen|XCarToys|Pop Race;XCarToys|Lamborghini|1:64||1|0|0||||0
@@ -94694,7 +94692,7 @@ HW-JBY66|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0||||0
 HW-JBY84|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
 HW-JBY85|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
 HW-JCB77|Other|Hot Wheels|Lamborghini|1:64||1|0|0||||0
-HW-JCB79|Other|Hot Wheels|Porsche|1:64||1|0|0||||0
+HW-JCB79|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|0
 HW-JCN65|Other|Hot Wheels|Honda|1:43||1|0|0||||0
 HW-JCN68|Other|Hot Wheels|Lamborghini|1:43||1|0|0||||0
 HW-JCN72|Other|Hot Wheels|Porsche|1:43||1|0|0||||0

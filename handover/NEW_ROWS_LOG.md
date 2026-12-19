@@ -10341,3 +10341,12 @@ Shelf 95,412 to 95,419. None of `241084R`, `PRX-porscherwb930chromegreenhec-chas
 | HW10-MURCIELAGO-DG | Hot Wheels | Hot Wheels Lamborghini Murciélago (2010 Dream Garage 04/10, Arancio Borealis) | Orange |
 | HW-5PK-2025-MOTORSHOW | Hot Wheels | Hot Wheels 5-Pack - HW Motor Show (2025: Aston Martin Vulcan, Ferrari SF90 Stradale, '17 Ford GT, Lamborghini Huracán LP 610-4, Lotus Emira) | |
 | CFW57 | Matchbox | MBX Explorers 83/120 - Lamborghini LM002 Yellow (2014) | Yellow |
+
+## 19 Dec 2026: merge two duplicate catalogue rows
+
+Shelf 95,419 to 95,417. Bundle `p/app-8c021ecd6369.js`.
+
+- `HW-BASICS-HYBRID-04` merged into `HW-JCB79`. Kept the Mattel code, the 33 KB photo and barcode `194735267491`. Copied the fuller title, range Themed Automotive, and value 4.99. Removed the old thumbnail.
+- `PRX-rwb930greenhobbyexpochina2026by` merged into `PRX-porscherwb930greenhec`. Kept the live photo. Copied event metadata (`ex`, `rr` 30, `rc` 2) and the earlier first-seen `2026-06`. Title set to `Porsche RWB 930 Green (Hobby Expo China 2026)`. Rarity note moved onto the kept code.
+- `PRX-porscherwb930chromegreenhec-chase` left unchanged.
+- `p/prices.json` left as it is.
