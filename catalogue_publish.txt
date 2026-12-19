@@ -1777,19 +1777,19 @@ HW-CASE-5785-97KMQL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-POP2026-MIX5-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|1
 HW-CASE-5785-97KKPK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-FF2026-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||59.99|1
-HW-2026-PERFORMANCE-05|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.29|1
-HW-2026-PERFORMANCE-04|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.29|1
-HW-2026-PERFORMANCE-03|Mainline series|Hot Wheels|Jeep|1:64||1|0|0|||5.29|1
-HW-2026-PERFORMANCE-02|Mainline series|Hot Wheels|Other|1:64||1|0|0|||5.29|1
-HW-2026-PERFORMANCE-01|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||5.29|1
-HW-2026-PERFORMANCE-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2026-PERFORMANCE-05|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||5.29|1
+HW-2026-PERFORMANCE-04|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||5.29|1
+HW-2026-PERFORMANCE-03|Themed Automotive|Hot Wheels|Jeep|1:64||1|0|0|||5.29|1
+HW-2026-PERFORMANCE-02|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||5.29|1
+HW-2026-PERFORMANCE-01|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||5.29|1
+HW-2026-PERFORMANCE-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-CC2026-AS1-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|1
-HW-2026-AUDI-05|Mainline series|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
-HW-2026-AUDI-04|Mainline series|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
-HW-2026-AUDI-03|Mainline series|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
-HW-2026-AUDI-02|Mainline series|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
-HW-2026-AUDI-01|Mainline series|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
-HW-2026-AUDI-SET|Mainline series|Hot Wheels|Audi|1:64||1|1|0|||24.99|1
+HW-2026-AUDI-05|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
+HW-2026-AUDI-04|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
+HW-2026-AUDI-03|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
+HW-2026-AUDI-02|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
+HW-2026-AUDI-01|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
+HW-2026-AUDI-SET|Themed Automotive|Hot Wheels|Audi|1:64||1|1|0|||24.99|1
 HW-POP2026-MIX2-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|1
 HW-CASE-5785-97KLQN|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97KLNK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
@@ -1797,13 +1797,13 @@ HW-CASE-5785-97KKMS|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97KKSH|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-6PK-JAPAN2026-01|Multi-packs|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-FAST2026-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|1
-HW-2026-PANTONE-MIX2-06|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||6.99|1
-HW-2026-PANTONE-MIX2-05|Mainline series|Hot Wheels|Land Rover|1:64||1|0|0|||6.99|1
-HW-2026-PANTONE-MIX2-04|Mainline series|Hot Wheels|Other|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-MIX2-03|Mainline series|Hot Wheels|Other|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-MIX2-02|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-MIX2-01|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-MIX2-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||34.99|1
+HW-2026-PANTONE-MIX2-06|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||6.99|1
+HW-2026-PANTONE-MIX2-05|Themed Automotive|Hot Wheels|Land Rover|1:64||1|0|0|||6.99|1
+HW-2026-PANTONE-MIX2-04|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-MIX2-03|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-MIX2-02|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-MIX2-01|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-MIX2-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||34.99|1
 JHW57|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2026-MIX3-MUSCLE|Car Culture|Hot Wheels|Dodge|1:64||1|1|0|||19.99|1
 JHW55|Car Culture|Hot Wheels|Maserati|1:64||1|1|0|||19.99|0
@@ -1823,7 +1823,7 @@ HW-BOULEVARD-151-155|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|1
 HW-TEAMTRAN-94|Team Transport|Hot Wheels|Volkswagen|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-93|Team Transport|Hot Wheels|Honda|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-92|Team Transport|Hot Wheels|Chevrolet|1:64||1|0|0|||19.99|1
-HW-COLLECTOR-2023-MINI|Other|Hot Wheels|Mini|1:64||1|0|0|||24.99|1
+HW-COLLECTOR-2023-MINI|Other|Hot Wheels|MINI|1:64||1|0|0|||24.99|1
 HW-CC2026-VR1-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|1
 HW-BOULEVARD-146-150|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|1
 HW-5PK-2026-FERRARI|Multi-packs|Hot Wheels|Ferrari|1:64||1|1|0|||14.99|1
@@ -1835,20 +1835,20 @@ HW-FAST2026-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||21.99|1
 HW-CASE-5785-97KFKQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97KEJM|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CC2026-PT2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|1
-HW-2025-NATIONALICONS-05|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||5.99|1
-HW-2025-NATIONALICONS-04|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
-HW-2025-NATIONALICONS-03|Mainline series|Hot Wheels|Fiat|1:64||1|0|0|||5.99|1
-HW-2025-NATIONALICONS-02|Mainline series|Hot Wheels|Jaguar|1:64||1|0|0|||5.99|1
-HW-2025-NATIONALICONS-01|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
+HW-2025-NATIONALICONS-05|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||5.99|1
+HW-2025-NATIONALICONS-04|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
+HW-2025-NATIONALICONS-03|Themed Automotive|Hot Wheels|Fiat|1:64||1|0|0|||5.99|1
+HW-2025-NATIONALICONS-02|Themed Automotive|Hot Wheels|Jaguar|1:64||1|0|0|||5.99|1
+HW-2025-NATIONALICONS-01|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
 HW-TEAMTRAN-91|Team Transport|Hot Wheels|Chevrolet|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-90|Team Transport|Hot Wheels|Ford|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-89|Team Transport|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||19.99|1
-HW-2026-RALLY-05|Mainline series|Hot Wheels|Lancia|1:64||1|0|0|||5.99|1
-HW-2026-RALLY-04|Mainline series|Hot Wheels|Datsun|1:64||1|0|0|||5.99|1
-HW-2026-RALLY-03|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
-HW-2026-RALLY-02|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||5.99|1
-HW-2026-RALLY-01|Mainline series|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
-HW-2026-RALLY-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2026-RALLY-05|Themed Automotive|Hot Wheels|Lancia|1:64||1|0|0|||5.99|1
+HW-2026-RALLY-04|Themed Automotive|Hot Wheels|Datsun|1:64||1|0|0|||5.99|1
+HW-2026-RALLY-03|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
+HW-2026-RALLY-02|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0|||5.99|1
+HW-2026-RALLY-01|Themed Automotive|Hot Wheels|Audi|1:64||1|0|0|||5.99|1
+HW-2026-RALLY-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-ML-2024-SC-099|Mainline|Hot Wheels|Pagani|1:64||1|0|0|||3.99|1
 HW-CASE-5785-97KDGP|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97KDFL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
@@ -1864,13 +1864,13 @@ HW-CASE-5785-97KCFE|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CC2026-TC2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||42.99|1
 HW-TEAMTRAN-88|Team Transport|Hot Wheels|Ford|1:64||1|0|0|||22.99|1
 HW-TEAMTRAN-87|Team Transport|Hot Wheels|Chevrolet|1:64||1|0|0|||19.99|1
-HW-2026-PANTONE-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||34.99|1
-HW-2026-PANTONE-06|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||14.99|1
-HW-2026-PANTONE-05|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-04|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-03|Mainline series|Hot Wheels|Other|1:64||1|0|0|||3.99|1
-HW-2026-PANTONE-02|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
-HW-2026-PANTONE-01|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||34.99|1
+HW-2026-PANTONE-06|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||14.99|1
+HW-2026-PANTONE-05|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-04|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-03|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||3.99|1
+HW-2026-PANTONE-02|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
+HW-2026-PANTONE-01|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
 HW-FF2026-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||59.99|1
 HW-TEAMTRAN-86|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||16.99|1
 HW-POP2026-MIX2-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||34.99|1
@@ -1888,12 +1888,12 @@ HW-FAST2026-MIX01-03|Fast & Furious|Hot Wheels|Other|1:64||1|0|0|||5.99|1
 HW-FAST2026-MIX01-02|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
 HW-FAST2026-MIX01-01|Fast & Furious|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
 HW-FAST2026-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|1
-HW-2026-COMPACT-05|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
-HW-2026-COMPACT-04|Mainline series|Hot Wheels|Mazda|1:64||1|0|0|||5.99|1
-HW-2026-COMPACT-03|Mainline series|Hot Wheels|Subaru|1:64||1|0|0|||5.99|1
-HW-2026-COMPACT-02|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||5.99|1
-HW-2026-COMPACT-01|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
-HW-2026-COMPACT-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2026-COMPACT-05|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
+HW-2026-COMPACT-04|Themed Automotive|Hot Wheels|Mazda|1:64||1|0|0|||5.99|1
+HW-2026-COMPACT-03|Themed Automotive|Hot Wheels|Subaru|1:64||1|0|0|||5.99|1
+HW-2026-COMPACT-02|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0|||5.99|1
+HW-2026-COMPACT-01|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||5.99|1
+HW-2026-COMPACT-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-CASE-5785-97KBJR|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97KBJM|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97KBJJ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
@@ -1922,12 +1922,12 @@ HW-F1-2024-10|Formula 1|Hot Wheels|Alpine|1:64||1|0|0|||11.99|1
 HW-F1-2024-04|Formula 1|Hot Wheels|McLaren|1:64||1|0|0|||11.99|1
 HW-F1-2024-01|Formula 1|Hot Wheels|Red Bull|1:64||1|0|0|||11.99|1
 HW-CC2025-EUROSPEED-01|Car Culture|Hot Wheels|Bugatti|1:64||1|0|0|||7.99|1
-HW-BASICS-HYBRID-05|Mainline series|Hot Wheels|Acura|1:64||1|0|0|||4.99|1
-HW-BASICS-HYBRID-04|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
-HW-BASICS-HYBRID-03|Mainline series|Hot Wheels|McLaren|1:64||1|0|0|||4.99|1
-HW-BASICS-HYBRID-02|Mainline series|Hot Wheels|Lamborghini|1:64||1|0|0|||4.99|1
-HW-BASICS-HYBRID-01|Mainline series|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
-HW-BASICS-HYBRID-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||23.99|1
+HW-BASICS-HYBRID-05|Themed Automotive|Hot Wheels|Acura|1:64||1|0|0|||4.99|1
+HW-BASICS-HYBRID-04|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
+HW-BASICS-HYBRID-03|Themed Automotive|Hot Wheels|McLaren|1:64||1|0|0|||4.99|1
+HW-BASICS-HYBRID-02|Themed Automotive|Hot Wheels|Lamborghini|1:64||1|0|0|||4.99|1
+HW-BASICS-HYBRID-01|Themed Automotive|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
+HW-BASICS-HYBRID-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||23.99|1
 JBL03|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|0
 HW-CC-TWIN2025-SNAKE|Car Culture|Hot Wheels|Other|1:64||1|1|0|||19.99|1
 HW-CC-TWIN2025-OFFROAD|Car Culture|Hot Wheels|Toyota|1:64||1|1|0|||19.99|1
@@ -1935,12 +1935,12 @@ HW-BOULEVARD-131-135|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|1
 HW-CASE-5785-97JPTQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JPUL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-TEAMTRAN-LEGENDS-2025|Team Transport|Hot Wheels|BMW|1:64||1|0|0|||26.99|1
-HW-2025-TOYOTA-05|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-2025-TOYOTA-04|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-2025-TOYOTA-03|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-2025-TOYOTA-02|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-2025-TOYOTA-01|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-2025-TOYOTA-SET|Mainline series|Hot Wheels|Toyota|1:64||1|1|0|||23.99|1
+HW-2025-TOYOTA-05|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-2025-TOYOTA-04|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-2025-TOYOTA-03|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-2025-TOYOTA-02|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-2025-TOYOTA-01|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-2025-TOYOTA-SET|Themed Automotive|Hot Wheels|Toyota|1:64||1|1|0|||23.99|1
 HW-FF2025-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||44.99|1
 HW-BOULEVARD-126-130|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|1
 HW-GMH39-2025-TRACKDAY|Other|Hot Wheels|Other|1:64||1|0|0|||29.99|1
@@ -1955,7 +1955,7 @@ HW-POP2025-MIX3-04|Pop Culture|Hot Wheels|Ford|1:64||1|0|0|||9.99|1
 HW-POP2025-MIX3-02|Pop Culture|Hot Wheels|Dodge|1:64||1|0|0|||9.99|1
 HW-FAST2025-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-POP2025-MIX5-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
-HW-2021-CULTRACERS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||22.99|1
+HW-2021-CULTRACERS-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||22.99|1
 HW-CASE-5785-97JLQL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JKKD|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JKLT|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
@@ -1965,16 +1965,16 @@ HW-FF2025-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-TEAMTRAN-82|Team Transport|Hot Wheels|Plymouth|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-81|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-80|Team Transport|Hot Wheels|Honda|1:64||1|0|0|||17.99|1
-HW-2025-BMW-SET|Mainline series|Hot Wheels|BMW|1:64||1|1|0|||22.99|1
-HW-2025-NATIONALICONS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2025-BMW-SET|Themed Automotive|Hot Wheels|BMW|1:64||1|1|0|||22.99|1
+HW-2025-NATIONALICONS-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-CC2025-EUROSPEED-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-CC2025-CIRCUIT-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||49.99|1
-HW-2025-SURFSUP-05|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||4.99|1
-HW-2025-SURFSUP-04|Mainline series|Hot Wheels|Other|1:64||1|0|0|||4.99|1
-HW-2025-SURFSUP-03|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||4.99|1
-HW-2025-SURFSUP-02|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||4.99|1
-JCB67|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
-HW-2025-SURFSUP-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2025-SURFSUP-05|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0|||4.99|1
+HW-2025-SURFSUP-04|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||4.99|1
+HW-2025-SURFSUP-03|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0|||4.99|1
+HW-2025-SURFSUP-02|Themed Automotive|Hot Wheels|Dodge|1:64||1|0|0|||4.99|1
+JCB67|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|0
+HW-2025-SURFSUP-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-CC-TWIN2025-BMWRACE|Car Culture|Hot Wheels|BMW|1:64||1|1|0|||22.99|1
 HW-CC-TWIN2025-SPOON|Car Culture|Hot Wheels|Honda|1:64||1|1|0|||22.99|1
 HW-CC-TWIN2025-MARCELLO|Car Culture|Hot Wheels|Lamborghini|1:64||1|1|0|||22.99|1
@@ -1983,23 +1983,23 @@ HW-CASE-5785-97JHNJ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JHNQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JGRK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-FAST2025-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||24.99|1
-HW-2024-SPEEDGRAPHICS-05|Mainline series|Hot Wheels|Other|1:64||1|0|0|||4.99|1
-HW-2024-SPEEDGRAPHICS-04|Mainline series|Hot Wheels|Mazda|1:64||1|0|0|||4.99|1
-HW-2024-SPEEDGRAPHICS-03|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
-HW-2024-SPEEDGRAPHICS-02|Mainline series|Hot Wheels|Range Rover|1:64||1|0|0|||4.99|1
-HW-2024-SPEEDGRAPHICS-01|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||7.99|1
-HW-2024-SPEEDGRAPHICS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2024-SPEEDGRAPHICS-05|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||4.99|1
+HW-2024-SPEEDGRAPHICS-04|Themed Automotive|Hot Wheels|Mazda|1:64||1|0|0|||4.99|1
+HW-2024-SPEEDGRAPHICS-03|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
+HW-2024-SPEEDGRAPHICS-02|Themed Automotive|Hot Wheels|Range Rover|1:64||1|0|0|||4.99|1
+HW-2024-SPEEDGRAPHICS-01|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0|||7.99|1
+HW-2024-SPEEDGRAPHICS-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-POP2025-MIX3-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-POP2024-MIX4-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||9.99|1
 HW-POP2024-MIX5-05|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||8.99|1
 HW-BOULEVARD-111-115|Boulevard|Hot Wheels|Other|1:64||1|1|0|||42.99|1
 HW-CC2025-FASTWAGONS2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||36.99|1
 HW-CASE-5785-97DHMY|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
-HW-2021-PICKUPS-05|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|1
-HW-2021-PICKUPS-04|Mainline series|Hot Wheels|Land Rover|1:64||1|0|0|||4.99|1
-HW-2021-PICKUPS-03|Mainline series|Hot Wheels|Datsun|1:64||1|0|0|||4.99|1
-HW-2021-PICKUPS-02|Mainline series|Hot Wheels|Mazda|1:64||1|0|0|||4.99|1
-HW-2021-PICKUPS-01|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||4.99|1
+HW-2021-PICKUPS-05|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|1
+HW-2021-PICKUPS-04|Themed Automotive|Hot Wheels|Land Rover|1:64||1|0|0|||4.99|1
+HW-2021-PICKUPS-03|Themed Automotive|Hot Wheels|Datsun|1:64||1|0|0|||4.99|1
+HW-2021-PICKUPS-02|Themed Automotive|Hot Wheels|Mazda|1:64||1|0|0|||4.99|1
+HW-2021-PICKUPS-01|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||4.99|1
 HW-5PK-2025-F1|Multi-packs|Hot Wheels|Other|1:64||1|1|0|||14.99|1
 HW-FF2025-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-TEAMTRAN-67|Team Transport|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||19.99|1
@@ -2008,41 +2008,41 @@ HW-TEAMTRAN-77|Team Transport|Hot Wheels|Audi|1:64||1|0|0|||21.99|1
 HW-TEAMTRAN-79|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|1
 HW-CASE-5785-97JFJL|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JFJF|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
-JCB65|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||3.99|0
-HW-2025-TOONEDGULF-04|Mainline series|Hot Wheels|Other|1:64||1|0|0|||3.99|1
-HW-2025-TOONEDGULF-03|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|1
-JCB63|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||3.99|0
-JCB62|Mainline series|Hot Wheels|Volkswagen|1:64||1|0|0|||3.99|0
-HW-2025-TOONEDGULF-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||19.99|1
+JCB65|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||3.99|0
+HW-2025-TOONEDGULF-04|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||3.99|1
+HW-2025-TOONEDGULF-03|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|1
+JCB63|Themed Automotive|Hot Wheels|Dodge|1:64||1|0|0|||3.99|0
+JCB62|Themed Automotive|Hot Wheels|Volkswagen|1:64||1|0|0|||3.99|0
+HW-2025-TOONEDGULF-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||19.99|1
 HW-CC2025-OFFROAD-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-BOULEVARD-116-120|Boulevard|Hot Wheels|Other|1:64||1|1|0|||42.99|1
 HW-CC2025-SILHO-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||59.99|1
 HW-CASE-5785-97JEFW|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JEEG|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-6PK-JAPAN2025-01|Multi-packs|Hot Wheels|Other|1:64||1|1|0|||24.99|1
-HW-BASICS-2025-MUSTANG-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-BASICS-2025-MUSTANG-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-POP2025-MIX1-SET|Pop Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-BOULEVARD-101|Boulevard|Hot Wheels|Plymouth|1:64||1|0|0|||11.99|1
-HW-BASICS-2024-PORSCHE-04|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
-HW-BASICS-2024-PORSCHE-03|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
-HW-BASICS-2024-PORSCHE-02|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||9.99|1
-HW-BASICS-2024-PORSCHE-05|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||6.99|1
-HW-BASICS-2024-PORSCHE-01|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||6.99|1
-HW-BASICS-2024-PORSCHE-SET|Mainline series|Hot Wheels|Porsche|1:64||1|1|0|||28.99|1
-HW-BASICS-90SS-05|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||5.99|1
-HW-BASICS-90SS-04|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||5.99|1
-HW-BASICS-90SS-03|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
-HW-BASICS-90SS-02|Mainline series|Hot Wheels|Mitsubishi|1:64||1|0|0|||5.99|1
-HW-BASICS-90SS-01|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
-HW-BASICS-90SS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||29.99|1
+HW-BASICS-2024-PORSCHE-04|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
+HW-BASICS-2024-PORSCHE-03|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
+HW-BASICS-2024-PORSCHE-02|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||9.99|1
+HW-BASICS-2024-PORSCHE-05|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||6.99|1
+HW-BASICS-2024-PORSCHE-01|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||6.99|1
+HW-BASICS-2024-PORSCHE-SET|Themed Automotive|Hot Wheels|Porsche|1:64||1|1|0|||28.99|1
+HW-BASICS-90SS-05|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0|||5.99|1
+HW-BASICS-90SS-04|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||5.99|1
+HW-BASICS-90SS-03|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
+HW-BASICS-90SS-02|Themed Automotive|Hot Wheels|Mitsubishi|1:64||1|0|0|||5.99|1
+HW-BASICS-90SS-01|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0|||5.99|1
+HW-BASICS-90SS-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||29.99|1
 HW-FAST2025-MIX01-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||44.99|1
-JBK97|Car Culture|Hot Wheels|Mini|1:64||1|1|0|||22.99|0
+JBK97|Car Culture|Hot Wheels|MINI|1:64||1|1|0|||22.99|0
 HW-CC-TWIN2025-SILVIA|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||19.99|1
 JBL06|Car Culture|Hot Wheels|Other|1:64||1|1|0|||19.99|0
 HRR83|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0|||24.99|0
 HW-CC-TWIN2024-ITALIANRALLY|Car Culture|Hot Wheels|Lancia|1:64||1|1|0|||24.99|1
 HW-CC-TWIN2024-FORDTRUCKS|Car Culture|Hot Wheels|Ford|1:64||1|1|0|||24.99|1
-HW-BASICS-2025-SALTFLAT-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||22.99|1
+HW-BASICS-2025-SALTFLAT-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||22.99|1
 HW-CASE-5785-97JDHH|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JCDS|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97JCGG|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
@@ -2077,12 +2077,12 @@ HW-TEAMTRAN-73|Team Transport|Hot Wheels|Nissan|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-72|Team Transport|Hot Wheels|Toyota|1:64||1|0|0|||19.99|1
 HW-BOULEVARD-106-110|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|1
 HW-BOULEVARD-101-105|Boulevard|Hot Wheels|Other|1:64||1|1|0|||44.99|1
-HW-2024-MCCLUB-05|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||4.99|1
-HW-2024-MCCLUB-04|Mainline series|Hot Wheels|Ducati|1:64||1|0|0|||4.99|1
-HW-2024-MCCLUB-03|Mainline series|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
-HW-2024-MCCLUB-02|Mainline series|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
-HW-2024-MCCLUB-01|Mainline series|Hot Wheels|Other|1:64||1|0|0|||4.99|1
-HW-2024-MCCLUB-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||24.99|1
+HW-2024-MCCLUB-05|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0|||4.99|1
+HW-2024-MCCLUB-04|Themed Automotive|Hot Wheels|Ducati|1:64||1|0|0|||4.99|1
+HW-2024-MCCLUB-03|Themed Automotive|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
+HW-2024-MCCLUB-02|Themed Automotive|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
+HW-2024-MCCLUB-01|Themed Automotive|Hot Wheels|Other|1:64||1|0|0|||4.99|1
+HW-2024-MCCLUB-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||24.99|1
 HW-CASE-5785-97HKRQ|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-TEAMTRAN-69|Team Transport|Hot Wheels|Nissan|1:64||1|0|0|||28.99|1
 HW-TEAMTRAN-68|Team Transport|Hot Wheels|Chevrolet|1:64||1|0|0|||19.99|1
@@ -2096,13 +2096,13 @@ HW-TEAMTRAN-70|Team Transport|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||18.99|1
 HW-TEAMTRAN-65|Team Transport|Hot Wheels|Honda|1:64||1|0|0|||19.99|1
 HW-POP2024-MIX3-05|Pop Culture|Hot Wheels|Nissan|1:64||1|0|0|||11.99|1
 HW-CC2024-WT1-04|Car Culture|Hot Wheels|Volkswagen|1:64||1|0|0|||9.99|1
-HW-BASICS-2024-TUBULAR-05|Mainline series|Hot Wheels|Jeep|1:64||1|0|0|||3.99|1
-HW-BASICS-2024-TUBULAR-04|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-BASICS-2024-TUBULAR-03|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||3.99|1
-HW-BASICS-2024-TUBULAR-02|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|1
-HW-BASICS-2024-TUBULAR-01|Mainline series|Hot Wheels|Dodge|1:64||1|0|0|||3.99|1
-HW-BASICS-2024-TUBULAR-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||22.99|1
-HW-FAST2024-MIX03-SET|Fast & Furious|Hot Wheels|Mini|1:64||1|1|0|||24.99|1
+HW-BASICS-2024-TUBULAR-05|Themed Automotive|Hot Wheels|Jeep|1:64||1|0|0|||3.99|1
+HW-BASICS-2024-TUBULAR-04|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-BASICS-2024-TUBULAR-03|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||3.99|1
+HW-BASICS-2024-TUBULAR-02|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|1
+HW-BASICS-2024-TUBULAR-01|Themed Automotive|Hot Wheels|Dodge|1:64||1|0|0|||3.99|1
+HW-BASICS-2024-TUBULAR-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||22.99|1
+HW-FAST2024-MIX03-SET|Fast & Furious|Hot Wheels|MINI|1:64||1|1|0|||24.99|1
 HW-CASE-5785-97HJTR|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97HJTY|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97HJTB|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
@@ -2114,21 +2114,21 @@ HW-FF2024-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-FF2024-MIX03-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-CC2024-SS2-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-POP2024-MIX3|Pop Culture|Hot Wheels|Other|1:64||1|0|0|||39.99|1
-HW-2024-IMPORTS-05|Mainline series|Hot Wheels|Acura|1:64||1|0|0|||7.99|1
-HW-2024-IMPORTS-04|Mainline series|Hot Wheels|Honda|1:64||1|0|0|||7.99|1
-HW-2024-IMPORTS-03|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||7.99|1
-HW-2024-IMPORTS-02|Mainline series|Hot Wheels|Nissan|1:64||1|0|0|||7.99|1
-HW-2024-IMPORTS-01|Mainline series|Hot Wheels|Mazda|1:64||1|0|0|||7.99|1
-HW-2024-IMPORTS-SET|Mainline series|Hot Wheels|Other|1:64||1|1|0|||31.99|1
+HW-2024-IMPORTS-05|Themed Automotive|Hot Wheels|Acura|1:64||1|0|0|||7.99|1
+HW-2024-IMPORTS-04|Themed Automotive|Hot Wheels|Honda|1:64||1|0|0|||7.99|1
+HW-2024-IMPORTS-03|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||7.99|1
+HW-2024-IMPORTS-02|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0|||7.99|1
+HW-2024-IMPORTS-01|Themed Automotive|Hot Wheels|Mazda|1:64||1|0|0|||7.99|1
+HW-2024-IMPORTS-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0|||31.99|1
 HW-CASE-5785-97HHRE|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CASE-5785-97HGNK|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-CC2024-EE3-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0|||39.99|1
 HW-BOULEVARD-91-95|Boulevard|Hot Wheels|Other|1:64||1|1|0|||48.99|1
-HW-2024-VINATAGE-MIX2-01|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX2-02|Mainline series|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX2-03|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX2-04|Mainline series|Hot Wheels|Ford|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX2-05|Mainline series|Hot Wheels|Datsun|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX2-01|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX2-02|Themed Automotive|Hot Wheels|Toyota|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX2-03|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX2-04|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX2-05|Themed Automotive|Hot Wheels|Datsun|1:64||1|0|0|||4.99|1
 HW-TEAMTRAN-64|Team Transport|Hot Wheels|Chevrolet|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-63|Team Transport|Hot Wheels|Plymouth|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-62|Team Transport|Hot Wheels|Abarth|1:64||1|0|0|||19.99|1
@@ -2140,11 +2140,11 @@ HW-CASE-5785-97HEMD|Assortment cases|Hot Wheels|Other|1:64||1|1|0|||154.99|1
 HW-FAST2024-MIX02-03|Fast & Furious|Hot Wheels|Buick|1:64||1|0|0|||3.99|1
 HW-FAST2024-MIX02-01|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0|||3.99|1
 HW-FAST2024-MIX02-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0|||22.99|1
-HW-2024-VINATAGE-MIX1-05|Mainline series|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX1-04|Mainline series|Hot Wheels|Lamborghini|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX1-03|Mainline series|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX1-02|Mainline series|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|1
-HW-2024-VINATAGE-MIX1-01|Mainline series|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX1-05|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX1-04|Themed Automotive|Hot Wheels|Lamborghini|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX1-03|Themed Automotive|Hot Wheels|BMW|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX1-02|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0|||4.99|1
+HW-2024-VINATAGE-MIX1-01|Themed Automotive|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||4.99|1
 HW-TEAMTRAN-60|Team Transport|Hot Wheels|Other|1:64||1|0|0|||19.99|1
 HW-TEAMTRAN-59|Team Transport|Hot Wheels|Mercedes-Benz|1:64||1|0|0|||24.99|1
 HW-CC-TWIN2023-SENTRA-SILVIA|Car Culture|Hot Wheels|Nissan|1:64||1|1|0|||24.99|1
@@ -4536,20 +4536,20 @@ PA-56352|PARA64|PARA64|Honda|1:64||1|0|0|30|1||0
 PA-56361|PARA64|PARA64|Mercedes-Benz|1:64||1|0|0||||0
 PA-56362|PARA64|PARA64|Mercedes-Benz|1:64||1|0|0||||0
 PA-56810|PARA64|PARA64|Porsche|1:64||1|0|0||||0
-18OEM21|OEM|Mini GT|McLaren|1:64||1|0|0||||0
-19OEM04|OEM|Mini GT|Honda|1:64||1|0|0||||0
-22OEM49|OEM|Mini GT|Lamborghini|1:64||1|0|0||||0
-22OEM54|OEM|Mini GT|Porsche|1:64||1|0|0||||0
-22OEM55|OEM|Mini GT|Porsche|1:64||1|0|0||||0
-22OEM56|OEM|Mini GT|Porsche|1:64||1|0|0||||0
-22OEM62|OEM|Mini GT|BMW|1:64||1|0|0||||0
-23OEM24|OEM|Mini GT|Porsche|1:64||1|0|0||||0
-24OEM03|OEM|Mini GT|Acura|1:64||1|0|0||||0
-24OEM04|OEM|Mini GT|BMW|1:64||1|0|0||||0
-24OEM05|OEM|Mini GT|Cadillac|1:64||1|0|0||||0
-25OEM06|OEM|Mini GT|Hyundai|1:64||1|0|0||||0
+18OEM21|Mini GT Promotional|Mini GT|McLaren|1:64||1|0|0||||0
+19OEM04|Mini GT Promotional|Mini GT|Honda|1:64||1|0|0||||0
+22OEM49|Mini GT Promotional|Mini GT|Lamborghini|1:64||1|0|0||||0
+22OEM54|Mini GT Promotional|Mini GT|Porsche|1:64||1|0|0||||0
+22OEM55|Mini GT Promotional|Mini GT|Porsche|1:64||1|0|0||||0
+22OEM56|Mini GT Promotional|Mini GT|Porsche|1:64||1|0|0||||0
+22OEM62|Mini GT Promotional|Mini GT|BMW|1:64||1|0|0||||0
+23OEM24|Mini GT Promotional|Mini GT|Porsche|1:64||1|0|0||||0
+24OEM03|Mini GT Promotional|Mini GT|Acura|1:64||1|0|0||||0
+24OEM04|Mini GT Promotional|Mini GT|BMW|1:64||1|0|0||||0
+24OEM05|Mini GT Promotional|Mini GT|Cadillac|1:64||1|0|0||||0
+25OEM06|Mini GT Promotional|Mini GT|Hyundai|1:64||1|0|0||||0
 MGT00063-PTL|Mini GT|Mini GT|Porsche|1:64||1|0|0||||0
-21OEM01|OEM|Mini GT|Mercedes-Benz|1:64||1|0|0||||0
+21OEM01|Mini GT Promotional|Mini GT|Mercedes-Benz|1:64||1|0|0||||0
 MGT00791|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00840|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00862|Mini GT|Mini GT|Other|1:64||1|0|0||||0
@@ -4656,8 +4656,8 @@ MGT00103-MJ|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01252-BL|Mini GT|Mini GT|Nissan|1:64||1|0|0||||0
 MGT01256-BL|Mini GT|Mini GT|Dodge|1:64||1|0|0||||0
 MGT01302-BL|Mini GT|Mini GT|Chevrolet|1:64||1|0|0|30|1||0
-23OEM27|OEM|Mini GT|Nissan|1:64||1|0|0||||0
-26OEM06|OEM|Mini GT|Ford|1:64||1|0|0||||0
+23OEM27|Mini GT Promotional|Mini GT|Nissan|1:64||1|0|0||||0
+26OEM06|Mini GT Promotional|Mini GT|Ford|1:64||1|0|0||||0
 KHMG038|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0||||0
 KHMG086|Kaido House|Kaido House;Mini GT|Chevrolet|1:64||1|0|0||||0
 KHMG106|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0||||0
@@ -16025,49 +16025,49 @@ HW12-X0546|Red Line Club|Hot Wheels|AMC|1:64|RLC Exclusive|1|0|0|74|1||0
 HW08-L8703|Red Line Club|Hot Wheels|Other|1:64|RLC Exclusive|1|0|0|74|1||0
 HW14-BLR31|Red Line Club|Hot Wheels|AMC|1:64|RLC SELECTIONs Winner|1|0|0|74|1||0
 HW05-J4234|Red Line Club|Hot Wheels|GMC|1:64|RLC SELECTIONs|1|0|0|74|1||0
-HW19-FXB50|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Greats 2019|1|0|0||||0
-HW19-FXB04|ID|Hot Wheels|Chevrolet|1:64|Hot Wheels Id Speed Demons 2019|1|0|0||||0
-HW21-HBG00|ID|Hot Wheels|Bugatti|1:64|Hot Wheels Id: HW Turbo|1|0|0||||0
-HW19-FXB33|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Metro 2019|1|0|0||||0
-HW20-GML27|ID|Hot Wheels|Volkswagen|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
-HW19-FXB16|ID|Hot Wheels|Chevrolet|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
-HW22-HBG26|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Screen Time|1|0|0||||0
-HW22-HBG34|ID|Hot Wheels|Tesla|1:64|Hot Wheels Id: Moving Forward|1|0|0||||0
-HW21-HBG22|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Euro Sport|1|0|0||||0
-HW19-FXB39|ID|Hot Wheels|Audi|1:64|Hot Wheels Id Nightburnerz 2019|1|0|0||||0
-HW22-HBG11|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
-HW21-HBF96|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Daredevils|1|0|0||||0
-HW22-HBG28|ID|Hot Wheels|Porsche|1:64|Hot Wheels Id: Moving Forward|1|0|0||||0
-HW22-HBG27|ID|Hot Wheels|McLaren|1:64|Hot Wheels Id: HW Euro Sport|1|0|0||||0
-HW19-FXB24|ID|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
-HW20-GMK78|ID|Hot Wheels|Acura|1:64|Hot Wheels Id: HW Turbo|1|0|0||||0
-HW20-GMK89|ID|Hot Wheels|McLaren|1:64|Hot Wheels Id: Supercars|1|0|0||||0
-HW20-GML20|ID|Hot Wheels|Lamborghini|1:64|Hot Wheels Id: Factory Fresh|1|0|0||||0
-HW19-FXB40|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Screen Time 2019|1|0|0||||0
-HW22-HBG25|ID|Hot Wheels|Freightliner|1:64|Hot Wheels Id: HW Hot Trucks|1|0|0||||0
-HW19-FXB25|ID|Hot Wheels|Lincoln|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
-HW19-FXB06|ID|Hot Wheels|Lamborghini|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
-HW19-FXB34|ID|Hot Wheels|Other|1:64|Hot Wheels Id Nightburnerz 2019|1|0|0||||0
-HW20-GMK73|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
-HW20-GML22|ID|Hot Wheels|Chevrolet|1:64|Hot Wheels Id: Factory Fresh|1|0|0||||0
-HW19-FXB27|ID|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
-HW22-HBG24|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Baja Blazers|1|0|0||||0
-HW19-FXB18|ID|Hot Wheels|Jaguar|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
-HW22-HBG32|ID|Hot Wheels|Ford|1:64|Hot Wheels Id: HW Hot Trucks|1|0|0||||0
-HW20-HBF89|ID|Hot Wheels|Nissan|1:64|Hot Wheels Id Nightburnerz 2020-2022 Series 2|1|0|0||||0
-HW21-HBF98|ID|Hot Wheels|Audi|1:64|Hot Wheels Id: World Race|1|0|0||||0
-HW19-FXB26|ID|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
-HW21-HBG12|ID|Hot Wheels|Ford|1:64|Hot Wheels Id: Drift Domination|1|0|0||||0
-HW19-FXB45|ID|Hot Wheels|Other|1:64|Hot Wheels Id Moving Forward 2019|1|0|0||||0
-HW21-HBG15|ID|Hot Wheels|Pontiac|1:64|Hot Wheels Id: Rod Squad|1|0|0||||0
-HW21-HBG17|ID|Hot Wheels|Other|1:64|Hot Wheels Id: HW Metro|1|0|0||||0
-HW19-FXB11|ID|Hot Wheels|Other|1:64|Hot Wheels Id Street Beasts 2019|1|0|0||||0
-HW22-HBG30|ID|Hot Wheels|Other|1:64|Hot Wheels Id: Baja Blazers|1|0|0||||0
-HW19-FXB42|ID|Hot Wheels|Jeep|1:64|Hot Wheels Id HW Screen Time 2019|1|0|0||||0
-HW21-HBG03|ID|Hot Wheels|Other|1:64|Hot Wheels Id: World Race|1|0|0||||0
-HW19-FXB07|ID|Hot Wheels|Aston Martin|1:64|Hot Wheels Id Speed Demons 2019|1|0|0||||0
-HW20-HBF91|ID|Hot Wheels|Lamborghini|1:64|Hot Wheels Id Nightburnerz 2020-2022 Series 2|1|0|0||||0
-HW19-FXB20|ID|Hot Wheels|Other|1:64|Hot Wheels Id HW Race Team 2019|1|0|0||||0
+HW19-FXB50|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id HW Greats 2019|1|0|0||||0
+HW19-FXB04|Hot Wheels id|Hot Wheels|Chevrolet|1:64|Hot Wheels Id Speed Demons 2019|1|0|0||||0
+HW21-HBG00|Hot Wheels id|Hot Wheels|Bugatti|1:64|Hot Wheels Id: HW Turbo|1|0|0||||0
+HW19-FXB33|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id HW Metro 2019|1|0|0||||0
+HW20-GML27|Hot Wheels id|Hot Wheels|Volkswagen|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
+HW19-FXB16|Hot Wheels id|Hot Wheels|Chevrolet|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
+HW22-HBG26|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: HW Screen Time|1|0|0||||0
+HW22-HBG34|Hot Wheels id|Hot Wheels|Tesla|1:64|Hot Wheels Id: Moving Forward|1|0|0||||0
+HW21-HBG22|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: HW Euro Sport|1|0|0||||0
+HW19-FXB39|Hot Wheels id|Hot Wheels|Audi|1:64|Hot Wheels Id Nightburnerz 2019|1|0|0||||0
+HW22-HBG11|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
+HW21-HBF96|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: HW Daredevils|1|0|0||||0
+HW22-HBG28|Hot Wheels id|Hot Wheels|Porsche|1:64|Hot Wheels Id: Moving Forward|1|0|0||||0
+HW22-HBG27|Hot Wheels id|Hot Wheels|McLaren|1:64|Hot Wheels Id: HW Euro Sport|1|0|0||||0
+HW19-FXB24|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+HW20-GMK78|Hot Wheels id|Hot Wheels|Acura|1:64|Hot Wheels Id: HW Turbo|1|0|0||||0
+HW20-GMK89|Hot Wheels id|Hot Wheels|McLaren|1:64|Hot Wheels Id: Supercars|1|0|0||||0
+HW20-GML20|Hot Wheels id|Hot Wheels|Lamborghini|1:64|Hot Wheels Id: Factory Fresh|1|0|0||||0
+HW19-FXB40|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id HW Screen Time 2019|1|0|0||||0
+HW22-HBG25|Hot Wheels id|Hot Wheels|Freightliner|1:64|Hot Wheels Id: HW Hot Trucks|1|0|0||||0
+HW19-FXB25|Hot Wheels id|Hot Wheels|Lincoln|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+HW19-FXB06|Hot Wheels id|Hot Wheels|Lamborghini|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
+HW19-FXB34|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id Nightburnerz 2019|1|0|0||||0
+HW20-GMK73|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: Speed Rigs|1|0|0||||0
+HW20-GML22|Hot Wheels id|Hot Wheels|Chevrolet|1:64|Hot Wheels Id: Factory Fresh|1|0|0||||0
+HW19-FXB27|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+HW22-HBG24|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: Baja Blazers|1|0|0||||0
+HW19-FXB18|Hot Wheels id|Hot Wheels|Jaguar|1:64|Hot Wheels Id Factory Fresh 2019|1|0|0||||0
+HW22-HBG32|Hot Wheels id|Hot Wheels|Ford|1:64|Hot Wheels Id: HW Hot Trucks|1|0|0||||0
+HW20-HBF89|Hot Wheels id|Hot Wheels|Nissan|1:64|Hot Wheels Id Nightburnerz 2020-2022 Series 2|1|0|0||||0
+HW21-HBF98|Hot Wheels id|Hot Wheels|Audi|1:64|Hot Wheels Id: World Race|1|0|0||||0
+HW19-FXB26|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id Batman 2019 Series 1|1|0|0||||0
+HW21-HBG12|Hot Wheels id|Hot Wheels|Ford|1:64|Hot Wheels Id: Drift Domination|1|0|0||||0
+HW19-FXB45|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id Moving Forward 2019|1|0|0||||0
+HW21-HBG15|Hot Wheels id|Hot Wheels|Pontiac|1:64|Hot Wheels Id: Rod Squad|1|0|0||||0
+HW21-HBG17|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: HW Metro|1|0|0||||0
+HW19-FXB11|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id Street Beasts 2019|1|0|0||||0
+HW22-HBG30|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: Baja Blazers|1|0|0||||0
+HW19-FXB42|Hot Wheels id|Hot Wheels|Jeep|1:64|Hot Wheels Id HW Screen Time 2019|1|0|0||||0
+HW21-HBG03|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id: World Race|1|0|0||||0
+HW19-FXB07|Hot Wheels id|Hot Wheels|Aston Martin|1:64|Hot Wheels Id Speed Demons 2019|1|0|0||||0
+HW20-HBF91|Hot Wheels id|Hot Wheels|Lamborghini|1:64|Hot Wheels Id Nightburnerz 2020-2022 Series 2|1|0|0||||0
+HW19-FXB20|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels Id HW Race Team 2019|1|0|0||||0
 HW25-HWG05|Elite 64|Hot Wheels|McLaren|1:64|Elite 64 2025 Lineup|1|0|0||||0
 HW26-JNF05|Elite 64|Hot Wheels|Mercedes-Benz|1:64|Elite 64 2026 Lineup|1|0|0||||0
 HW25-JCP46|Elite 64|Hot Wheels|Porsche|1:64|Elite 64 2025 Lineup|1|0|0||||0
@@ -80301,43 +80301,43 @@ HW20-BFM71|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
 HW15-BFM75|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
 HW20-BFM75|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
 HW14-BGK21|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
-HW14-BHR17|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
-HW22-BHR17|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
-HW14-BHR20|Other|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
-HW15-BHR20|Other|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
-HW23-BHR20|Other|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
-HW14-BHR29|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW22-BHR29|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR17|Color Shifters|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW22-BHR17|Color Shifters|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW14-BHR20|Color Shifters|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
+HW15-BHR20|Color Shifters|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
+HW23-BHR20|Color Shifters|Hot Wheels|Dodge|1:64|Color Shifters|1|0|0||||0
+HW14-BHR29|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW22-BHR29|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
 HW11-BHR36|Other|Hot Wheels|Other|1:64|Color Shifters: X-Rays|1|0|0||||0
-HW14-BHR36|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW14-BHR37|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW14-BHR40|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW21-BHR40|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR36|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR37|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR40|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW21-BHR40|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
 HW11-BHR49|Other|Hot Wheels|Other|1:64|Color Shifters: Hypercolor|1|0|0||||0
-HW14-BHR49|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW14-BHR50|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
-HW20-BHR50|Other|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
-HW14-BHR53|Other|Hot Wheels|Pontiac|1:64|Color Shifters|1|0|0||||0
-HW20-BHR53|Other|Hot Wheels|Pontiac|1:64|Color Shifters|1|0|0||||0
-HW14-BHR54|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW22-BHR54|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW14-BHR56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW17-BHR56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW20-BHR56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR49|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR50|Color Shifters|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW20-BHR50|Color Shifters|Hot Wheels|Chevrolet|1:64|Color Shifters|1|0|0||||0
+HW14-BHR53|Color Shifters|Hot Wheels|Pontiac|1:64|Color Shifters|1|0|0||||0
+HW20-BHR53|Color Shifters|Hot Wheels|Pontiac|1:64|Color Shifters|1|0|0||||0
+HW14-BHR54|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW22-BHR54|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW14-BHR56|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW17-BHR56|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW20-BHR56|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
 HW04-C6044|Other|Hot Wheels|Other|1:64|HWC.com 3: Real Riders|1|0|0||||0
 HW06-C6044|Other|Hot Wheels|Other|1:64|HWC.com 5|1|0|0||||0
-HW15-CFM30|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW15-CFM38|Other|Hot Wheels|Lamborghini|1:64|Color Shifters|1|0|0||||0
-HW15-CFM40|Other|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
-HW19-CFM40|Other|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
-HW22-CFM40|Other|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
-HW15-CFM43|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW19-CFM43|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW15-CFM48|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW21-CFM48|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW24-CFM48|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW15-CFM51|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW23-CFM51|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM30|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM38|Color Shifters|Hot Wheels|Lamborghini|1:64|Color Shifters|1|0|0||||0
+HW15-CFM40|Color Shifters|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
+HW19-CFM40|Color Shifters|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
+HW22-CFM40|Color Shifters|Hot Wheels|Mitsubishi|1:64|Color Shifters|1|0|0||||0
+HW15-CFM43|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-CFM43|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM48|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW21-CFM48|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW24-CFM48|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW15-CFM51|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW23-CFM51|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
 HW15-CGC21|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
 HW17-CGC21|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
 HW15-CGJ37|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
@@ -80349,18 +80349,18 @@ HW16-CJL38|Other|Hot Wheels|Ford|1:64|Fast & Furious|1|0|0||||0
 HW20-DHR78|Other|Hot Wheels|Ford|1:64|Mystery Models (Series 1)|1|0|0||||0
 HW16-DKF83|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
 HW24-DKF83|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
-HW16-FPC56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW24-FPC56|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW16-FPC56|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW24-FPC56|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
 HW19-FYV19|Other|Hot Wheels|Other|1:64|Marvel Character Cars|1|0|0||||0
 HW20-FYV19|Other|Hot Wheels|Other|1:64|Marvel Character Cars|1|0|0||||0
 HW05-G8126|Other|Hot Wheels|Other|1:64|AcceleRacers: Silencerz|1|0|0||||0
-HW19-GBF22|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW24-GBF22|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW19-GBF24|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW23-GBF24|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW16-GBF30|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW19-GFT25|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
-HW22-GFT25|Other|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-GBF22|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW24-GBF22|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-GBF24|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW23-GBF24|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW16-GBF30|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW19-GFT25|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
+HW22-GFT25|Color Shifters|Hot Wheels|Other|1:64|Color Shifters|1|0|0||||0
 HW20-GJR53|Other|Hot Wheels|Other|1:64|Replica Entertainment: Wonder Woman 1984|1|0|0||||0
 HW22-GJR53|Other|Hot Wheels|Other|1:64|Replica Entertainment: Wonder Woman 1984|1|0|0||||0
 HW21-GRL67|Other|Hot Wheels|Other|1:64|Replica Entertainment: Knight Rider|1|0|0||||0
@@ -80368,8 +80368,8 @@ HW21-GRT99|Other|Hot Wheels|Other|1:64|Super Rigs|1|0|0||||0
 HW21-GRV13|Other|Hot Wheels|Other|1:64|Track Stars Haulers|1|0|0||||0
 HW24-GRV13|Other|Hot Wheels|Other|1:64|Track Fleet|1|0|0||||0
 HW21-GRX17|Other|Hot Wheels|Other|1:64|HW Screen Time|1|0|0||||0
-HW20-GVL70|Other|Hot Wheels|MINI|1:64|Color Shifters|1|0|0||||0
-HW23-GVL70|Other|Hot Wheels|MINI|1:64|Color Shifters|1|0|0||||0
+HW20-GVL70|Color Shifters|Hot Wheels|MINI|1:64|Color Shifters|1|0|0||||0
+HW23-GVL70|Color Shifters|Hot Wheels|MINI|1:64|Color Shifters|1|0|0||||0
 HW21-GXT46|Other|Hot Wheels|Other|1:64|Wal-Mart Exclusive|1|0|0||||0
 HW25-GXT46|Other|Hot Wheels|Other|1:64|Wal-Mart Exclusive|1|0|0||||0
 HW14-H6291|Other|Hot Wheels|Other|1:64|Crash Curve|1|0|0||||0
@@ -89040,8 +89040,8 @@ CC55703|Corgi 1/50|Corgi|Other|1:50||1|0|0||||0
 CC55704|Corgi 1/50|Corgi|Other|1:50||1|0|0||||0
 CC58001|Corgi 1/43|Corgi|Other|1:43||1|0|0||||0
 CC80506|Corgi 1/43|Corgi|Other|1:43||1|0|0||||0
-CC82114|Corgi 1/36|Corgi|Mini|1:36||1|0|0||||0
-CC82115|Corgi 1/36|Corgi|Mini|1:36||1|0|0||||0
+CC82114|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
+CC82115|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
 CC82330|Corgi 1/43|Corgi|Other|1:43||1|0|0||||0
 CC82331|Corgi 1/64|Corgi|Other|1:64||1|0|0||||0
 CC82333|Corgi 1/64|Corgi|Other|1:64||1|0|0||||0
@@ -89077,9 +89077,9 @@ DG200017|Corgi 1/76|Corgi|Ford|1:76||1|0|0||||0
 DG201017|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
 DG223004|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
 DG226003|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
-GS82109|Corgi 1/36|Corgi|Mini|1:36||1|0|0||||0
-GS82112|Corgi 1/36|Corgi|Mini|1:36||1|0|0||||0
-GS82113|Corgi 1/36|Corgi|Mini|1:36||1|0|0||||0
+GS82109|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
+GS82112|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
+GS82113|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
 GS82328|Corgi 1/64|Corgi|Other|1:64||1|0|0||||0
 GS82331|Corgi 1/64|Corgi|Other|1:64||1|0|0||||0
 GS82332|Corgi 1/64|Corgi|Other|1:64||1|0|0||||0
@@ -89126,13 +89126,13 @@ RT41701S|Corgi 1/43|Corgi|Land Rover|1:43||1|0|0||||0
 RT70007|Corgi 1/43|Corgi|Aston Martin|1:43||1|0|0||||0
 VA00131|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
 VA01207|Corgi 1/43|Corgi|Volkswagen|1:43||1|0|0||||0
-VA01316|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA01318|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA01319|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA01427|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA02537|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA02540|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA02541|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
+VA01316|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA01318|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA01319|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA01427|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA02537|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA02540|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA02541|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
 VA02624|Corgi 1/43|Corgi|Other|1:43||1|0|0||||0
 VA03306|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
 VA03407|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
@@ -89213,9 +89213,9 @@ VA13319|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
 VA13320|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
 VA13321|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
 VA13406|Corgi 1/43|Corgi|BMW|1:43||1|0|0||||0
-VA13506|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA13507|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
-VA13508|Corgi 1/43|Corgi|Mini|1:43||1|0|0||||0
+VA13506|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA13507|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
+VA13508|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
 VA13606|Corgi 1/43|Corgi|Volkswagen|1:43||1|0|0||||0
 VA13802|Corgi 1/43|Corgi|BMW|1:43||1|0|0||||0
 VA13900|Corgi 1/43|Corgi|Other|1:43||1|0|0||||0
@@ -89744,7 +89744,7 @@ RAM980LQ.22|IXO Models|IXO Models|Alpine|||1|0|0||||0
 76LRDF011HH1|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|0|0||||0
 76P008|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 76P008LB|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
-76P009|Oxford Diecast 1/76|Oxford Diecast|Mini|1:76||1|0|0||||0
+76P009|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
 76SCA02HB|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 76SCA02LT|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 76SET01|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|1|0||||0
@@ -89772,8 +89772,8 @@ RAM980LQ.22|IXO Models|IXO Models|Alpine|||1|0|0||||0
 76SET17C|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|1|0||||0
 76SET18|Oxford Diecast 1/76|Oxford Diecast|Jaguar|1:76||1|1|0||||0
 76SET19|Oxford Diecast 1/76|Oxford Diecast|Jaguar|1:76||1|1|0||||0
-76SET20|Oxford Diecast 1/76|Oxford Diecast|Mini|1:76||1|1|0||||0
-76SET21|Oxford Diecast 1/76|Oxford Diecast|Mini|1:76||1|1|0||||0
+76SET20|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|1|0||||0
+76SET21|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|1|0||||0
 76SET23|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|1|0||||0
 76SET24|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|1|0||||0
 76SET25|Oxford Diecast 1/76|Oxford Diecast|Military|1:76||1|1|0||||0
@@ -89978,7 +89978,7 @@ CH007|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 CH008|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 CH009|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
 CH010|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
-CH011|Oxford Diecast 1/76|Oxford Diecast|Mini|1:76||1|0|0||||0
+CH011|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
 CH012|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 CH013|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 CH014|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
@@ -90117,28 +90117,28 @@ MGZ001|Oxford Diecast 1/43|Oxford Diecast|MG|1:43||1|0|0||||0
 MGZ003|Oxford Diecast 1/43|Oxford Diecast|MG|1:43||1|0|0||||0
 MGZ005|Oxford Diecast 1/43|Oxford Diecast|MG|1:43||1|0|0||||0
 MGZ007|Oxford Diecast 1/43|Oxford Diecast|MG|1:43||1|0|0||||0
-MIN001|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN002|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN003|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN004|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN005|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN006|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN007|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN008|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN009|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN010|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN011|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN012|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN013|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN014|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN014N|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN015|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN016|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN017|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN018|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN020|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN021|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MIN022|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
+MIN001|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN002|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN003|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN004|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN005|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN006|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN007|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN008|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN009|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN010|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN011|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN012|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN013|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN014|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN014N|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN015|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN016|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN017|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN018|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN020|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN021|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MIN022|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
 MM001|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
 MM001V|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
 MM002|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
@@ -90180,38 +90180,38 @@ MM047|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
 MM048|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
 MM051|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
 MM055|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
-MP001|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP003|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP004|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP005|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP006|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP007|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP008|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MP009|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV001|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV004|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV005|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV006|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV008|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV010|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV010A|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV012|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV014|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV015|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV016|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV017|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV018|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV020|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV021|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV022|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV023|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV025|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV026|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV027|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV029|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV030|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV031|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
-MV033|Oxford Diecast 1/43|Oxford Diecast|Mini|1:43||1|0|0||||0
+MP001|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP003|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP004|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP005|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP006|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP007|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP008|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MP009|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV001|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV004|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV005|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV006|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV008|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV010|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV010A|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV012|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV014|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV015|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV016|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV017|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV018|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV020|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV021|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV022|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV023|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV025|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV026|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV027|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV029|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV030|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV031|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
+MV033|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
 N105002|Oxford Diecast 1/148|Oxford Diecast|Ford|1:148||1|0|0||||0
 N105004|Oxford Diecast 1/148|Oxford Diecast|Ford|1:148||1|0|0||||0
 N105005|Oxford Diecast 1/148|Oxford Diecast|Ford|1:148||1|0|0||||0
@@ -90547,7 +90547,7 @@ HW24-HRV64|Pop Culture|Hot Wheels|Nissan|1:64||1|0|0||||0
 HW24-HRV65|Pop Culture|Hot Wheels|Porsche|1:64||1|0|0||||0
 HW24-HRV66|Pop Culture|Hot Wheels|Ford|1:64||1|0|0||||0
 HW24-HRV67|Pop Culture|Hot Wheels|Toyota|1:64||1|0|0||||0
-HW25-JCM38|Other|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW25-JCM38|Color Shifters|Hot Wheels|Nissan|1:64||1|0|0||||0
 PR64-AMBA-21BL|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
 PR64-AMBA-21GN|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
 PR64-AMBA-21PK|Pop Race|Pop Race|Aston Martin|1:64||1|0|0||||0
@@ -91097,7 +91097,7 @@ XCT-S33-02|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0
 18-21101B|Bburago 1/24|Bburago|Land Rover|1:24||1|0|0||||0
 18-21104|Bburago 1/24|Bburago|Porsche|1:24||1|0|0||||0
 18-21113|Bburago 1/24|Bburago|Renault|1:24||1|0|0||||0
-18-22011|Bburago 1/24|Bburago|Mini|1:24||1|0|0||||0
+18-22011|Bburago 1/24|Bburago|MINI|1:24||1|0|0||||0
 18-22063|Bburago 1/24|Bburago|Land Rover|1:24||1|0|0||||0
 18-23012|Bburago 1/24|Bburago|Fiat|1:24||1|0|0||||0
 18-23014|Bburago 1/24|Bburago|BMW|1:24||1|0|0||||0
@@ -91269,7 +91269,7 @@ CC08501|Corgi|Corgi|Triumph|1:12||1|0|0||||0
 CC91992|Corgi 1/43|Corgi|Jaguar|1:43||1|0|0||||0
 CD54321012|Corgi 1/43|Corgi|Jaguar|1:43||1|0|0||||0
 CD54321043|Corgi 1/43|Corgi|Other|1:43||1|0|0||||0
-CD54321063|Corgi|Corgi|Mini|1:41||1|0|0||||0
+CD54321063|Corgi|Corgi|MINI|1:41||1|0|0||||0
 CD54321065|Corgi 1/48|Corgi|Other|1:48||1|0|0||||0
 CD54321069|Corgi 1/46|Corgi|Land Rover|1:46||1|0|0||||0
 CD54321074|Corgi 1/50|Corgi|Other|1:50||1|0|0||||0

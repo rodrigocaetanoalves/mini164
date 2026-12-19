@@ -358,7 +358,7 @@ function shopUndated(nm){ return SHOP_CK_LOADED ? (nm in SHOP_CK && !SHOP_CK[nm]
 
 
 
-const LINES=["Mini GT","Kaido House","QubeCarz","Accessories","OEM","BBR"];
+const LINES=["Mini GT","Kaido House","QubeCarz","Accessories","Mini GT Promotional","BBR"];
 
 
 
@@ -468,7 +468,7 @@ const TOMICA_LINES=["Tomica","Tomica Long Type","Tomica Premium","Tomica Premium
 const HW_LINES=["Mainline","Mainline series","Car Culture","Fast & Furious","Pop Culture",
   "Boulevard","Team Transport","Retro Entertainment","Formula 1","Forza","Red Line Club",
   "Elite 64","Conventions","Flying Customs","Vintage Racing Club",
-  "ID","Celebrations","Batman","Themed Automotive","Seasonal","HWC","Monster Trucks","Character Cars","Multi-packs",
+  "Hot Wheels id","Celebrations","Batman","Themed Automotive","Seasonal","HWC","Monster Trucks","Character Cars","Multi-packs",
   "Assortment cases","Other"];
 
 

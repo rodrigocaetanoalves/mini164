@@ -10245,3 +10245,14 @@ Source: Jadlam's public products.json (whole store, 28,631 products, read 18 Dec
 - Released: 0 when Jadlam marks it pre-order, or it is not in stock and was listed from 1 Nov 2026; otherwise 1.
 - Sets: 2-packs, gift sets and multi-car packs are marked as sets (k 1, is_set 1). The 21 Herpa sets added earlier today were given k 1 too, to match their is_set.
 - Not added: 114 already on the site under the same code, 49 named like a car of the same maker and scale already on the site (kept for a look, not merged), 70 aircraft and spacecraft, 92 accessories, assortments, figures, playsets, display cases and bundles, 74 lines that are not model cars (slot cars, RC, decals, trading cards), 11 with no code in the maker's form (Inno64 squashes its hyphens).
+
+## 19 Dec 2026, Claude: catalogue tidy-up step 2 (ranges) and the MINI marque (Rodrigo approved 18 Dec)
+
+No car numbers change. Shelf, catalogue_publish.txt and the range maps edited together.
+- Mini GT range "OEM" renamed "Mini GT Promotional" (15 cars made by Mini GT for brands).
+- Hot Wheels range "ID" renamed "Hot Wheels id" (43), Mattel's own name.
+- Hot Wheels "Mainline series" (123 cars: Pantone, National Icons, Compact Kings, Porsche, Audi, J-Imports, Rally Racers, Surf's Up and the other store series) moved to "Themed Automotive", the range those series already use. The empty name stays in the range maps.
+- Hot Wheels "Other": the 45 cars whose family is Color Shifters now have the range "Color Shifters". The rest of "Other" is left for a later pass.
+- The 38 Ignition Model × Tomica cars (both makers already on file) get the tag "Tomica × Ignition Model". Their missing names are still to be found.
+- Marque "Mini" (78 cars) merged into "MINI".
+- Already right, no change: Time Micro × Bburago (2), BBR × Almost Real (1), Pop Race × XCarToys (37) all have both makers and a tag.
