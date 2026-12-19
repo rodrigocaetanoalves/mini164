@@ -10389,3 +10389,7 @@ Shelf still 95,427. Bundle `p/app-4972dfc2dbba.js`. Added 8,637 unique GS1-valid
 ## 19 Dec 2026, Wave 5 Sparky F1 barcodes
 
 Shelf still 95,427. Bundle `p/app-6b805c1c49ee.js`. Seven unique GS1-valid barcodes added to `var BARCODES`: `9580006130518` → `Y051`, `9580006130501` → `Y050`, `9580006130532` → `Y053`, `9580006132611` → `Y261`, `9580006132505` → `Y250`, `9580006132819` → `Y281`, `9580006132635` → `Y263`. None of the keys were already in the map, none of the target codes already had a barcode, and every target code is in the shelf. Count 11,533 to 11,540. `p/prices.json` left as it is.
+
+## 19 Dec 2026, Wave C: empty titles, ultra-short titles, and blank scales
+
+Shelf still 95,427. Bundle `p/app-e8b9dad3d19f.js`. Filled 801 empty titles and cleared `noname` on those rows, leaving `jp` as it was. Replaced 10 ultra-short titles with the verified names. Filled 1,646 blank scales, each matching `1:` plus digits; no row that already had a scale was overwritten, and no row was hidden. Three empty titles remain unresolved (`AV98844`, `AV98847`, `212058132`). `catalogue_publish.txt` scale field updated for the filled rows. `p/prices.json` left as it is.
