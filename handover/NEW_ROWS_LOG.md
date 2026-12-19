@@ -10264,3 +10264,10 @@ Source: the Lead Developer's in-stock, unmatched shop listings of 15 Dec (handov
 - Greenlight 7: Greenlight's item number with its assortment letter, from the shop SKU, and a scale in the title.
 - Released 1 (all were in stock on 15 Dec). Two-packs marked as sets. Shop photo at 800 px, 600 px WebP (396).
 - Not added: 1,357 with no Mattel code (mostly Modelmatic and 1-64 Specialist codes of their own; a later pass by name), 302 packs, cases, mystery or blind items, accessories and damaged-box listings, 226 Greenlight listings with no item number, 55 Green Machine chases, 38 Greenlight listings with no scale, 4 named like a car already on the site.
+
+## 19 Dec 2026, Claude: 243 Matchbox and Hot Wheels rows from Modelmatic's own codes (shop leads of 15 Dec)
+
+The in-stock Modelmatic listings of 15 Dec with no Mattel code in them (580). Rodrigo's rule of 19 Dec applies (one shop listing is enough). Code: Modelmatic's stock code as Modelmatic writes it, the form the site already uses for Hot Wheels premium sets (HW-CC2023-...-SET, HW-2026-PERFORMANCE-05); "/" in a code is written "-". Title: Modelmatic's, without the maker's name. Year from the code or title.
+- Duplicate check by name: the car's name (makes, colours, series words and years removed) against every Matchbox or Hot Wheels car on the site; a name overlap of 0.5 or more within a year either side, or 0.75 when the site row has no year, holds the listing back. 316 held this way (most are the same car already on the site under Mattel's code; a few are different releases and can be added by hand later).
+- Added (242; HW-CC-TWIN2022-PROTO-FAIRLADY was already on the site): Matchbox 203 (range Matchbox), Hot Wheels 40 (Pop Culture 17, Car Culture 9, Retro Entertainment 4, Themed Automotive 5, Fast & Furious 2, Team Transport 1, Other 2). Whole-set listings (-SET) and twin packs marked as sets (13). Scale 1:64. Released 1. Modelmatic's photo (243).
+- Not added: packs, cases and accessories, and 16 listings whose title names no car.

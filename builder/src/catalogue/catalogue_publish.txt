@@ -91844,3 +91844,245 @@ JRK09|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 JRM96|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 JRM97|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
 JTP80|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+HW-2019-THROW-02-02|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW-2026-PANTONE-MIX3-01|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+HW-CC-TWIN2026-MIX2-VW|Car Culture|Hot Wheels|Volkswagen|1:64||1|1|0||||0
+HW-CC2019-DESERT-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW-CC2020-JH3-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW-CC2021-HH1-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW-CC2025-OFFROAD-03|Car Culture|Hot Wheels|Subaru|1:64||1|0|0||||0
+HW-CC2026-DD3-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW-CC2026-RT1-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW-CC2027-MD02-SET|Car Culture|Hot Wheels|Other|1:64||1|1|0||||0
+HW-FAST2025-MIX03-04|Fast & Furious|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW-FAST2026-MIX04-SET|Fast & Furious|Hot Wheels|Other|1:64||1|1|0||||0
+HW-FLYING2021-01-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0||||0
+HW-FLYING2021-02-08|Themed Automotive|Hot Wheels|Plymouth|1:64||1|0|0||||0
+HW-FLYING2021-02-SET|Themed Automotive|Hot Wheels|Other|1:64||1|1|0||||0
+HW-POP2020-DISNEY-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2021-MARVEL-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2022-TMNT-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2023-SPEEDSHOP-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2023-SPEEDSHOP-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2023-VINTAGE-05|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2024-MIX1-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2024-MIX3-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2025-MIX1-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2025-MIX1-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2025-MIX1-04|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2026-MIX2-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2026-MIX2-02|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2026-MIX3-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2026-MIX4-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2026-MIX4-03|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-POP2026-MIX5-01|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-RE-2021-04-SET|Retro Entertainment|Hot Wheels|Other|1:64||1|1|0||||0
+HW-RE-2022-01-A|Retro Entertainment|Hot Wheels|Other|1:64||1|0|0||||0
+HW-RE-2022-02-C|Retro Entertainment|Hot Wheels|Other|1:64||1|0|0||||0
+HW-RE-2022-02-D|Retro Entertainment|Hot Wheels|Other|1:64||1|0|0||||0
+HW-SATINCHROME-03|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+HW-SATINCHROME-05|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+HW-TEAMTRAN-95|Team Transport|Hot Wheels|Other|1:64||1|0|0||||0
+MB-2019-SRIDES-02|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-2019-SRIDES-05|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-2024-CONVERTIBLES-04|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-BASICS-2026-TRUCKS-SET|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+MB-BESTOF-DE-2023-01|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-BESTOF-FR-07|Matchbox|Matchbox|Renault|1:64||1|0|0||||0
+MB-BESTOF-FR-09|Matchbox|Matchbox|Lamborghini|1:64||1|0|0||||0
+MB-BESTOF-FR-11|Matchbox|Matchbox|Fiat|1:64||1|0|0||||0
+MB-BESTOF-FR-2022-05|Matchbox|Matchbox|Lamborghini|1:64||1|0|0||||0
+MB-BESTOF-FR-2022-06|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-BESTOF-UK-2022-04|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-CADILLAC-2021-08|Matchbox|Matchbox|Cadillac|1:64||1|0|0||||0
+MB-CADILLAC-2021-12|Matchbox|Matchbox|Cadillac|1:64||1|0|0||||0
+MB-CS2021-07|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-CS2021-11|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-CS2021-13|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-CS2021-14|Matchbox|Matchbox|Honda|1:64||1|0|0||||0
+MB-CS2021-15|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
+MB-CS2022-01|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-CS2022-04|Matchbox|Matchbox|Jaguar|1:64||1|0|0||||0
+MB-CS2022-05|Matchbox|Matchbox|Honda|1:64||1|0|0||||0
+MB-CS2022-07|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-CS2022-17|Matchbox|Matchbox|Plymouth|1:64||1|0|0||||0
+MB-CS2022-18|Matchbox|Matchbox|Mazda|1:64||1|0|0||||0
+MB-CS2022-19|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-CS2023-03|Matchbox|Matchbox|Datsun|1:64||1|0|0||||0
+MB-CS2023-10|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-CS2023-13|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-CS2023-14|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-CS2023-15|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-CS2023-22|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-CS2024-03|Matchbox|Matchbox|Mitsubishi|1:64||1|0|0||||0
+MB-CS2024-04|Matchbox|Matchbox|Lexus|1:64||1|0|0||||0
+MB-CS2024-06|Matchbox|Matchbox|Oldsmobile|1:64||1|0|0||||0
+MB-CS2024-10|Matchbox|Matchbox|Subaru|1:64||1|0|0||||0
+MB-CS2024-14|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
+MB-CS2024-18|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-CS2024-19|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-CS2025-01|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
+MB-CS2025-03|Matchbox|Matchbox|Honda|1:64||1|0|0||||0
+MB-CS2025-08|Matchbox|Matchbox|Mazda|1:64||1|0|0||||0
+MB-CS2025-15|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-CS2026-03|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-CS2026-04|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-CS2026-05|Matchbox|Matchbox|Lamborghini|1:64||1|0|0||||0
+MB-CS2026-08|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-CS2026-13|Matchbox|Matchbox|Audi|1:64||1|0|0||||0
+MB-CS2026-MOVIE-03|Matchbox|Matchbox|Land Rover|1:64||1|0|0||||0
+MB-EUSTREETS-2024-11|Matchbox|Matchbox|Renault|1:64||1|0|0||||0
+MB-JAPAN-22-24-09|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-JAPAN-22-24-13|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-JAPAN-22-24-20|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-JAPAN-22-24-21|Matchbox|Matchbox|Datsun|1:64||1|0|0||||0
+MB-JAPAN-22-24-22|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-JAPAN-22-24-23|Matchbox|Matchbox|Mitsubishi|1:64||1|0|0||||0
+MB-JAPAN-22-24-SET-A|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-JAPAN-22-24-SET-B|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2014-SC-069|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2018-LC-036|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2018-LC-098|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2018-SC-043|Matchbox|Matchbox|Hummer|1:64||1|0|0||||0
+MB-ML-2020-LC-001|Matchbox|Matchbox|Jeep|1:100||1|0|0||||0
+MB-ML-2020-LC-002|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+MB-ML-2020-LC-006|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2020-LC-058|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-ML-2020-LC-069|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-ML-2020-LC-098|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2020-LC-100|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
+MB-ML-2021-LC-041|Matchbox|Matchbox|Other|1:100||1|0|0||||0
+MB-ML-2021-LC-050|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2021-LC-059|Matchbox|Matchbox|International|1:64||1|0|0||||0
+MB-ML-2021-LC-062|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2021-LC-072|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-ML-2021-LC-089|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2021-LC-090|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2021-LC-092|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-001|Matchbox|Matchbox|Nissan|1:102||1|0|0||||0
+MB-ML-2022-LC-006|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-ML-2022-LC-007|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-ML-2022-LC-014|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+MB-ML-2022-LC-017|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-ML-2022-LC-020|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-021|Matchbox|Matchbox|Honda|1:100||1|0|0||||0
+MB-ML-2022-LC-023|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-024|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-027|Matchbox|Matchbox|Porsche|1:64||1|0|0||||0
+MB-ML-2022-LC-029|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-035|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-037|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-039|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-042|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-ML-2022-LC-043|Matchbox|Matchbox|Subaru|1:64||1|0|0||||0
+MB-ML-2022-LC-046|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-047|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-071|Matchbox|Matchbox|Chevrolet|1:100||1|0|0||||0
+MB-ML-2022-LC-076|Matchbox|Matchbox|International|1:64||1|0|0||||0
+MB-ML-2022-LC-098|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2022-LC-100|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-ML-2023-LC-030|Matchbox|Matchbox|Cadillac|1:64||1|0|0||||0
+MB-ML-2023-LC-042|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-ML-2023-LC-043|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2023-LC-053|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2023-LC-058|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2023-LC-060|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2023-LC-063|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-ML-2023-LC-071|Matchbox|Matchbox|Nissan|1:100||1|0|0||||0
+MB-ML-2024-LC-002|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-ML-2024-LC-028|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-ML-2025-LC-051|Matchbox|Matchbox|Datsun|1:125||1|0|0||||0
+MB-ML-2025-LC-065|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-ML-2025-LC-096|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2019-03|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2019-06|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2019-10|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2019-11|Matchbox|Matchbox|Pontiac|1:64||1|0|0||||0
+MB-MP-2019-12|Matchbox|Matchbox|Buick|1:64||1|0|0||||0
+MB-MP-2019-13|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2019-15|Matchbox|Matchbox|Renault|1:64||1|0|0||||0
+MB-MP-2020-02|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2020-03|Matchbox|Matchbox|Renault|1:64||1|0|0||||0
+MB-MP-2020-06|Matchbox|Matchbox|Buick|1:64||1|0|0||||0
+MB-MP-2020-07|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2020-10|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2020-11|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2020-12|Matchbox|Matchbox|Datsun|1:64||1|0|0||||0
+MB-MP-2020-18|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2020-19|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-MP-2021-03|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2021-04|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2021-05|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2021-08|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2021-09|Matchbox|Matchbox|Honda|1:64||1|0|0||||0
+MB-MP-2021-13|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2022-04|Matchbox|Matchbox|Mazda|1:64||1|0|0||||0
+MB-MP-2022-16|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2022-26|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2022-30|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2022-35|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2022-41|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2022-46|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2022-48|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2022-50|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-MP-2023-30|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-MP-2023-43|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2023-45|Matchbox|Matchbox|Buick|1:64||1|0|0||||0
+MB-MP-2024-04|Matchbox|Matchbox|Hummer|1:64||1|0|0||||0
+MB-MP-2024-07|Matchbox|Matchbox|Lexus|1:64||1|0|0||||0
+MB-MP-2024-12|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2024-14|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2024-24|Matchbox|Matchbox|Mazda|1:64||1|0|0||||0
+MB-MP-2024-28|Matchbox|Matchbox|Range Rover|1:64||1|0|0||||0
+MB-MP-2024-33|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2024-35|Matchbox|Matchbox|Honda|1:64||1|0|0||||0
+MB-MP-2024-39|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2024-49|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2025-01|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-MP-2025-03|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2025-14|Matchbox|Matchbox|Bizzarrini|1:64||1|0|0||||0
+MB-MP-2025-15|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-MP-2025-22|Matchbox|Matchbox|Range Rover|1:64||1|0|0||||0
+MB-MP-2025-23|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2025-42|Matchbox|Matchbox|Alfa Romeo|1:64||1|0|0||||0
+MB-MP-2025-43|Matchbox|Matchbox|Mitsubishi|1:64||1|0|0||||0
+MB-MP-2026-08|Matchbox|Matchbox|McLaren|1:64||1|0|0||||0
+MB-MP-2026-09|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2026-11|Matchbox|Matchbox|Lexus|1:64||1|0|0||||0
+MB-MP-2026-14|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2026-15|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-MP-2026-16|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-MP-2026-18|Matchbox|Matchbox|Lotus|1:64||1|0|0||||0
+MB-MP-2026-19|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2026-21|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-MP-2026-23|Matchbox|Matchbox|Toyota|1:64||1|0|0||||0
+MB-MP-2026-30|Matchbox|Matchbox|Bentley|1:64||1|0|0||||0
+MB-MP-2026-31|Matchbox|Matchbox|Acura|1:64||1|0|0||||0
+MB-MP-2026-40|Matchbox|Matchbox|Hummer|1:64||1|0|0||||0
+MB-MP-2026-41|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2026-42|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MP-2026-43|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-MP-2026-44|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-MP-2026-47|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
+MB-MP-2026-MOVIE-01|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+MB-MP-2026-MOVIE-02|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-MP-2026-MOVIE-03|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-MP-2026-MOVIE-04|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MUSTANG-2020-01|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-MUSTANG-2020-07|Matchbox|Matchbox|Shelby|1:64||1|0|0||||0
+MB-SF2020-01|Matchbox|Matchbox|Datsun|1:64||1|0|0||||0
+MB-SF2020-03|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
+MB-SF2020-05|Matchbox|Matchbox|Volvo|1:64||1|0|0||||0
+MB-SF2020-07|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-SF2020-08|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-SF2020-09|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+MB-SF2020-10|Matchbox|Matchbox|Range Rover|1:64||1|0|0||||0
+MB-SF2020-11|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
+MB-SF2020-12|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-SF2020-13|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+MB-SF2020-14|Matchbox|Matchbox|Pontiac|1:64||1|0|0||||0
+MB-SF50TH-05|Matchbox|Matchbox|Honda|1:64||1|0|0||||0
+MB-SF50TH-08|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+MB-SF50TH-11|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+MB-SF50TH-12|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
