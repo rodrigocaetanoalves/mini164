@@ -95455,3 +95455,10 @@ YO64015|Sparky|Spark|Porsche|1:64||1|0|0||||0
 DCT-LL-016-73|DCT|DCT|Spyker|1:64||1|0|0||||0
 DCT-LL-020-75|DCT|DCT|Lexus|1:64||1|0|0||||0
 FLAME-ONE1-RAW|Flame|Flame|Koenigsegg|1:64||1|0|0||||0
+241084R|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+CFW57|Matchbox|Matchbox|Lamborghini|1:64||1|0|0||||0
+HW-5PK-2025-MOTORSHOW|Multi-packs|Hot Wheels|Various|1:64||1|0|0||||0
+HW10-MURCIELAGO-DG|Mainline|Hot Wheels|Lamborghini|1:64||1|0|0||||0
+PRX-porscherwb930chromegreenhec-chase|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+SH-LBWK-ER34-BLK|Stance Hunters|Stance Hunters|Nissan|1:64||1|0|0||||0
+T64-TL057-BK-Bundle|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0

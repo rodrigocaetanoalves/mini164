@@ -10327,3 +10327,17 @@ Shelf 95,409 to 95,412. Bundle `p/app-3b5a3078522a.js`. `DCT-LL-020-75`, `DCT-LL
 | DCT-LL-020-75 | DCT | DCT Lexus LFA 2010 White | White |
 | DCT-LL-016-73 | DCT | DCT Spyker C12 LaTurbie Silver | Silver |
 | FLAME-ONE1-RAW | Flame | Flame Koenigsegg One:1 RAW | Raw |
+
+## 19 Dec 2026, ApexDiecast Vinted: 7 missing cars, 2 photo updates, and 16 barcodes
+
+Shelf 95,412 to 95,419. None of `241084R`, `PRX-porscherwb930chromegreenhec-chase`, `T64-TL057-BK-Bundle`, `SH-LBWK-ER34-BLK`, `HW10-MURCIELAGO-DG`, `HW-5PK-2025-MOTORSHOW` or `CFW57` were already on the shelf. Photographs are the prepared 600 px white-background WebPs. `PR640577` had no live photo (HTTP 404); `HW06-J3388` now has the dark brown 2006 Mopar Madness card. Sixteen GS1 barcodes added to `var BARCODES`. Count 2,877 to 2,893. Flagged duplicate rows `PRX-rwb930greenhobbyexpochina2026by` and `HW-BASICS-HYBRID-04` left untouched. `p/prices.json` left as it is.
+
+| Code | Brand shown | Name | Colour |
+|---|---|---|---|
+| 241084R | Trends Hobby | Porsche 911 GT3 R Full Carbon Fibre Edition (Apa Xpo, Foshan 2026 Event Exclusive #152) | Full Carbon |
+| PRX-porscherwb930chromegreenhec-chase | Pop Race | Porsche RWB 930 Chrome Green (Hobby Expo China 2026 Chase) | Chrome Green |
+| T64-TL057-BK-Bundle | Tarmac Works | RWB 997 Black - OSK Tools x RWB x Tarmac Works Bundle Set (w/ 10mm Flex Ratcheting Wrench & Keychain, Ltd 500) | Black |
+| SH-LBWK-ER34-BLK | Stance Hunters | LBWK Nissan Skyline GT-R ER34 #5 Black (High Rev Series Resin, Ltd 199) | Black |
+| HW10-MURCIELAGO-DG | Hot Wheels | Hot Wheels Lamborghini Murciélago (2010 Dream Garage 04/10, Arancio Borealis) | Orange |
+| HW-5PK-2025-MOTORSHOW | Hot Wheels | Hot Wheels 5-Pack - HW Motor Show (2025: Aston Martin Vulcan, Ferrari SF90 Stradale, '17 Ford GT, Lamborghini Huracán LP 610-4, Lotus Emira) | |
+| CFW57 | Matchbox | MBX Explorers 83/120 - Lamborghini LM002 Yellow (2014) | Yellow |
