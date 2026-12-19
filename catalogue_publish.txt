@@ -2369,7 +2369,6 @@ IN64-TRACKERZ-BOXSET|Inno64|Inno64|Toyota|1:64||1|0|0|||38.99|0
 IN64-LBWKF40-TAS23|Inno64|Inno64|Ferrari|1:64||1|0|0|30|1|23.99|0
 IN64-R32-89TC|Inno64|Inno64|Nissan|1:64||1|0|0|||21.99|0
 IN64-KPGC10-MPII|Inno64|Inno64|Nissan|1:64||1|0|0|||21.99|0
-IN64-EVOVIII-TRACKERZ|Inno64|Inno64|Mitsubishi|1:64||1|0|0|||22.99|0
 IN64-EF9-SPTR|Inno64|Inno64|Honda|1:64||1|0|0|||21.99|0
 IN64-EF9-JDM15|Inno64|Inno64|Honda|1:64||1|0|0|||21.99|0
 IN64-AE86-TRACKERZ|Inno64|Inno64|Toyota|1:64||1|0|0|||22.99|0
@@ -2573,7 +2572,6 @@ XCT-4562129854637|XCarToys|XCarToys|Honda|1:64||1|0|0|||12.0|0
 XCT-4562129854682|XCarToys|XCarToys|Hongqi|1:64||1|0|0|||12.0|0
 XCT-4562129858239|XCarToys|XCarToys|JMC|1:64||1|0|0|||12.0|0
 XCT-4562129858055|XCarToys|XCarToys|Hongqi|1:64||1|0|0|||12.0|0
-XCT-6973027522470|XCarToys|XCarToys|Hongqi|1:64||1|0|0|||12.0|0
 XCT-6973027522616|XCarToys|XCarToys|Other|1:64||1|0|0|||12.0|0
 29725|Time Micro|Time Micro|Nissan|1:64||1|0|0|||15.0|0
 Y050|Sparky|Spark|Honda|1:64||1|0|0|||13.0|0
@@ -3385,7 +3383,6 @@ T64-058-89MGP08|HOBBY64|Tarmac Works|Ford|1:64||1|0|0||||0
 T64R-058-WHT|ROAD64|Tarmac Works|Ford|1:64||1|0|0||||0
 T64-059-19SPA20|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64G-060-STEAM|GLOBAL64|Tarmac Works|Toyota|1:64||1|0|0||||0
-T64R-TL060-RED|ROAD64|Tarmac Works|Renault|1:64||1|0|0||||0
 T64G-061-ADV|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-061-MJ|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0|30|2||0
 T64G-061-SEAN|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
@@ -3412,7 +3409,6 @@ T64-071-19LM83|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-072-17BH88|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-072-18BGT39|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-072-18GTN12|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
-T64-072-2DTM23|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-073-11GTT39|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-074-15PWC30|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64G-074-MP|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
@@ -24137,7 +24133,6 @@ U24RDC005|IXO America|IXO Models|Ford|1:24||1|0|0||||0
 IA64001|IXO Models|IXO Models|Kenworth|1:64||1|0|0||||0
 IA64002|IXO Models|IXO Models|Kenworth|1:64||1|0|0||||0
 IA64003|IXO Models|IXO Models|Peterbilt|1:64||1|0|0||||0
-IA64004|IXO Models|IXO Models|GMC|1:64||1|0|0||||0
 IA64006|IXO Models|IXO Models|Other|1:64||1|0|0||||0
 IA64007|IXO Models|IXO Models|Other|1:64||1|0|0||||0
 IA64009|IXO Models|IXO Models|Other|1:64||1|0|0||||0
@@ -79634,8 +79629,8 @@ AC122|Oxford Diecast|Oxford Diecast|Jeep|1:72||1|0|0||||0
 76ASV006CC|Oxford Diecast 1/76|Oxford Diecast|Austin|1:76||1|0|0||||0
 G-060-WB|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64S-022-MG|HOBBY64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
-T43-023-26BH77|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
-T18-009-26BH77|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
+T43-023-26BH77|HOBBY43|Tarmac Works|Mercedes-Benz|1:43||1|0|0||||0
+T18-009-26BH77|Tarmac Works 1/18|Tarmac Works|Mercedes-Benz|1:18||1|0|0||||0
 T43-027-25MGP36|HOBBY64|Tarmac Works|Audi|1:64||1|0|0||||0
 1647|Siku|Siku|Other|||1|0|0||||0
 1549|Siku|Siku|Land Rover|||1|0|0||||0

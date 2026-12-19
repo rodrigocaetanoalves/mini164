@@ -10393,3 +10393,16 @@ Shelf still 95,427. Bundle `p/app-6b805c1c49ee.js`. Seven unique GS1-valid barco
 ## 19 Dec 2026, Wave C: empty titles, ultra-short titles, and blank scales
 
 Shelf still 95,427. Bundle `p/app-e8b9dad3d19f.js`. Filled 801 empty titles and cleared `noname` on those rows, leaving `jp` as it was. Replaced 10 ultra-short titles with the verified names. Filled 1,646 blank scales, each matching `1:` plus digits; no row that already had a scale was overwritten, and no row was hidden. Three empty titles remain unresolved (`AV98844`, `AV98847`, `212058132`). `catalogue_publish.txt` scale field updated for the filled rows. `p/prices.json` left as it is.
+
+## 19 Dec 2026, Wave B: five duplicate merges and two Tarmac scale fixes
+
+Shelf 95,427 to 95,422. Bundle `p/app-271c4795bdc2.js`.
+
+- `T64-072-2DTM23` merged into `T64-072-21DTM23`. Kept the winner photo. Added `CAT_ALIAS`.
+- `XCT-6973027522470` merged into `XCT-T6-12`. Copied `p/i/XCT-6973027522470.webp` onto `p/i/XCT-T6-12.webp`. Added `CAT_ALIAS`. Pointed barcode `6973027522470` at `XCT-T6-12`.
+- `IA64004` merged into `U64TR004`. Kept the winner photo. Added `CAT_ALIAS`.
+- `IN64-EVOVIII-TRACKERZ` merged into `IN64-EVOIII-TRACKERZ`. Copied `p/i/IN64-EVOVIII-TRACKERZ.webp` onto `p/i/IN64-EVOIII-TRACKERZ.webp`. Added `CAT_ALIAS`.
+- `T64R-TL060-RED` merged into `T64R-TL060-RE`. Kept the winner photo. Added `CAT_ALIAS`.
+- Retired the five loser rows and their leftover photographs. No `CAT_ALIAS` entries for Mini GT version keys.
+- `T43-023-26BH77` is 1:43 in `HOBBY43`. `T18-009-26BH77` is 1:18 in `Tarmac Works 1/18`. Neither row was hidden.
+- `p/prices.json` left as it is.
