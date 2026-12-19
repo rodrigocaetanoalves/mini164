@@ -90711,3 +90711,290 @@ XCT-W1-HEC2026|XCarToys|XCarToys|Mitsubishi|1:64||1|0|0||||0
 XCT-T1-19|XCarToys|XCarToys|Lynk & Co|1:64||1|0|0||||0
 XCT-Y20-04|XCarToys|XCarToys|Audi|1:64||1|0|0||||0
 XCT-S33-02|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0
+012249-008|Herpa MiniKit|Herpa|Volkswagen|1:87||0|1|0||||0
+012287-007|Herpa MiniKit|Herpa|Audi|1:87||0|1|0||||0
+012324-004|Herpa MiniKit|Herpa|Opel|1:87||0|1|0||||0
+012386-005|Herpa MiniKit|Herpa|Volkswagen|1:87||0|1|0||||0
+012751-004|Herpa MiniKit|Herpa|Mercedes-Benz|1:87||0|1|0||||0
+012805-003|Herpa MiniKit|Herpa|Volkswagen|1:87||0|1|0||||0
+013901-003|Herpa MiniKit|Herpa|Trabant|1:87||1|1|0||||0
+013918-003|Herpa MiniKit|Herpa|Wartburg|1:87||0|1|0||||0
+013956-002|Herpa MiniKit|Herpa|Volkswagen|1:87||0|1|0||||0
+013970-003|Herpa MiniKit|Herpa|Seat|1:87||0|1|0||||0
+014243-002|Herpa MiniKit|Herpa|Mercedes-Benz|1:87||1|1|0||||0
+020190-011|Herpa|Herpa|Renault|1:87||0|0|0||||0
+020763-008|Herpa|Herpa|Trabant|1:87||0|0|0||||0
+020817-008|Herpa|Herpa|Citroën|1:87||0|0|0||||0
+021883-002|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+022705-004|Herpa|Herpa|Wartburg|1:87||0|0|0||||0
+023085-002|Herpa|Herpa|Opel|1:87||0|0|0||||0
+023580-002|Herpa|Herpa|Porsche|1:87||1|0|0||||0
+023672-007|Herpa|Herpa|Moskvitch|1:87||0|0|0||||0
+024266-004|Herpa|Herpa|Wartburg|1:87||0|0|0||||0
+024334-007|Herpa|Herpa|GAZ|1:87||0|0|0||||0
+024457-003|Herpa|Herpa|Renault|1:87||0|0|0||||0
+025454-002|Herpa|Herpa|Ferrari|1:87||0|0|0||||0
+025485-003|Herpa|Herpa|Ferrari|1:87||1|0|0||||0
+025492-003|Herpa|Herpa|Ferrari|1:87||1|0|0||||0
+027328-005|Herpa|Herpa|Citroën|1:87||0|0|0||||0
+027342-006|Herpa|Herpa|Trabant|1:87||0|0|0||||0
+027359-006|Herpa|Herpa|Trabant|1:87||0|0|0||||0
+027632-008|Herpa|Herpa|Citroën|1:87||0|0|0||||0
+028356-003|Herpa|Herpa|Audi|1:87||0|0|0||||0
+028400-002|Herpa|Herpa|Audi|1:87||1|0|0||||0
+028417-002|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+028585-003|Herpa|Herpa|Wartburg|1:87||0|0|0||||0
+030199-003|Herpa|Herpa|Renault|1:87||0|0|0||||0
+031547-002|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+033084|Herpa|Herpa|Opel|1:87||0|0|0||||0
+033589-002|Herpa|Herpa|Porsche|1:87||1|0|0||||0
+034470-002|Herpa|Herpa|Audi|1:87||1|0|0||||0
+034821-005|Herpa|Herpa|Audi|1:87||1|0|0||||0
+038928-003|Herpa|Herpa|Porsche|1:87||1|0|0||||0
+066570-005|Herpa|Herpa|Škoda|1:120||0|0|0||||0
+066877-003|Herpa|Herpa|Moskvitch|1:120||0|0|0||||0
+066884-003|Herpa|Herpa|GAZ|1:120||0|0|0||||0
+066921|Herpa|Herpa|NSU|1:160||0|1|0||||0
+066938|Herpa|Herpa|Opel|1:160||0|1|0||||0
+066945|Herpa|Herpa|Porsche|1:160||0|1|0||||0
+066952|Herpa|Herpa|Volkswagen|1:160||0|1|0||||0
+066969|Herpa|Herpa|Volkswagen|1:160||0|1|0||||0
+094665|Herpa|Herpa|Audi|1:87||0|0|0||||0
+094924|Herpa|Herpa|MAN|1:87||0|0|0||||0
+096799-003|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+097734|Herpa|Herpa|MAN|1:87||0|0|0||||0
+098007|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099165|Herpa|Herpa|MAN|1:87||1|0|0||||0
+099189|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+099202|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+099219|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+099264|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099271|Herpa|Herpa|Audi|1:87||1|0|0||||0
+099295|Herpa|Herpa|Audi|1:87||1|0|0||||0
+099301|Herpa|Herpa|MAN|1:87||1|0|0||||0
+099318|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099325|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099356|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099363|Herpa|Herpa|Scania|1:87||0|0|0||||0
+099370|Herpa|Herpa|Audi|1:87||0|0|0||||0
+099387|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099394|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099400|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099417|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099431|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099486|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099509|Herpa Basic|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099523|Herpa Basic|Herpa|Ford|1:87||0|0|0||||0
+099547|Herpa|Herpa|Audi|1:87||0|0|0||||0
+099554|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099585|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099592|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099622|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099639|Herpa|Herpa|Wartburg|1:87||0|0|0||||0
+099646|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099677|Herpa|Herpa|Audi|1:87||0|0|0||||0
+099684|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099691|Herpa|Herpa|GAZ|1:87||0|0|0||||0
+099707|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099714|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099745|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099769|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099806|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099813|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099837|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099844|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099851|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099875|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099929|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+099936|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099967|Herpa|Herpa|MAN|1:87||0|0|0||||0
+099974|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+099998|Herpa|Herpa|Audi|1:87||0|0|0||||0
+111157|Herpa|Herpa|Scania|1:87||0|0|0||||0
+122375|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+122405|Herpa|Herpa|Scania|1:87||0|0|0||||0
+307543-006|Herpa|Herpa|Scania|1:87||0|0|0||||0
+310192-004|Herpa|Herpa|Scania|1:87||0|0|0||||0
+310338|Herpa|Herpa|Liebherr|1:87||1|0|0||||0
+310550-005|Herpa|Herpa|Roman|1:87||0|0|0||||0
+310567-005|Herpa|Herpa|Roman|1:87||0|0|0||||0
+311533-006|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+313711-005|Herpa|Herpa|MAN|1:87||0|0|0||||0
+314053-007|Herpa|Herpa|Scania|1:87||0|0|0||||0
+314572-002|Herpa|Herpa|MAN|1:87||0|0|0||||0
+315104-005|Herpa|Herpa|Renault|1:87||0|0|0||||0
+317221-002|Herpa Basic|Herpa|Scania|1:87||0|0|0||||0
+318082|Herpa|Herpa|Volvo|1:87||1|0|0||||0
+318372-002|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+318532|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+318709|Herpa|Herpa|MAN|1:87||1|0|0||||0
+318969-003|Herpa|Herpa|Scania|1:87||0|0|0||||0
+319416-002|Herpa|Herpa|Scania|1:87||1|0|0||||0
+319423-003|Herpa|Herpa|Scania|1:87||0|0|0||||0
+319461-002|Herpa|Herpa|Iveco|1:87||1|0|0||||0
+320207-002|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+320276-002|Herpa Basic|Herpa|Iveco|1:87||0|0|0||||0
+320313-002|Herpa|Herpa|Iveco|1:87||0|0|0||||0
+320504|Herpa|Herpa|Volvo|1:87||1|0|0||||0
+320542-002|Herpa|Herpa|MAN|1:87||0|0|0||||0
+320733|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+320757|Herpa|Herpa|Iveco|1:87||1|0|0||||0
+320771|Herpa|Herpa|Scania|1:87||0|0|0||||0
+320986|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321051|Herpa|Herpa|Ford|1:87||0|0|0||||0
+321082|Herpa|Herpa|Volvo|1:87||1|0|0||||0
+321099|Herpa|Herpa|Volvo|1:87||1|0|0||||0
+321136|Herpa|Herpa|Scania|1:87||1|0|0||||0
+321150|Herpa|Herpa|MAN|1:87||1|0|0||||0
+321181|Herpa|Herpa|Hamm|1:87||0|0|0||||0
+321204-002|Herpa|Herpa|DAF|1:87||0|0|0||||0
+321211|Herpa|Herpa|DAF|1:87||1|0|0||||0
+321235|Herpa|Herpa|MAN|1:87||1|0|0||||0
+321242|Herpa|Herpa|Renault|1:87||1|0|0||||0
+321259|Herpa|Herpa|MAN|1:87||1|0|0||||0
+321358|Herpa|Herpa|MAN|1:87||1|0|0||||0
+321365|Herpa|Herpa|MAN|1:87||1|0|0||||0
+321396|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+321402|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321419|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321426|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321433-002|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321440|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+321457|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321464|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+321488|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321495|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+321501|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321518|Herpa|Herpa|DAF|1:87||0|0|0||||0
+321525|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321532|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321556|Herpa|Herpa|Vögele|1:87||0|0|0||||0
+321563|Herpa|Herpa|DAF|1:87||0|0|0||||0
+321570-002|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321587-002|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321594-002|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321600|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321617|Herpa|Herpa|MAN|1:87||1|0|0||||0
+321624|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321631|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321648|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321662|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321679|Herpa|Herpa|Scania|1:87||1|0|0||||0
+321686|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321693|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321709|Herpa|Herpa|Setra|1:87||0|0|0||||0
+321716|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321723|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321730|Herpa Basic|Herpa|Scania|1:87||0|0|0||||0
+321754|Herpa Basic|Herpa|MAN|1:87||0|0|0||||0
+321761|Herpa|Herpa|Iveco|1:87||0|0|0||||0
+321778|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+321785|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321792|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321808|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+321815|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321846|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321860|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321884|Herpa|Herpa|Scania|1:87||0|0|0||||0
+321907|Herpa|Herpa|DAF|1:87||0|0|0||||0
+321921|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+321938|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321969|Herpa|Herpa|MAN|1:87||0|0|0||||0
+321990|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322010|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322027|Herpa|Herpa|DAF|1:87||0|0|0||||0
+322034|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322041|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322058|Herpa|Herpa|DAF|1:87||0|0|0||||0
+322065|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322072|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322096|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322102|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322126|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322133|Herpa|Herpa|Liebherr|1:87||0|0|0||||0
+322140|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322157|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322164|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322188|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322195|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322232|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322249|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+322256|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322270|Herpa|Herpa|Liebherr|1:87||0|0|0||||0
+322300|Herpa|Herpa|HBM-Nobas|1:87||0|0|0||||0
+322317|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322324|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322331|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322348|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322355|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322362|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322379|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322386|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322393|Herpa|Herpa|Renault|1:87||0|0|0||||0
+322416|Herpa|Herpa|DAF|1:87||0|0|0||||0
+322423|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+322430|Herpa|Herpa|Renault|1:87||0|0|0||||0
+322447|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322454|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322461|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322478|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+322485|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322492|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322508|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322515|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322522|Herpa|Herpa|Steyr|1:87||0|0|0||||0
+322539|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322546|Herpa|Herpa|Iveco|1:87||0|0|0||||0
+322553|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322577|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322584|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322591|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322607|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322614|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322621|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322638|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322645|Herpa|Herpa|Volvo|1:87||0|0|0||||0
+322669|Herpa|Herpa|DAF|1:87||0|0|0||||0
+322676|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322683|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322706|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322713|Herpa|Herpa|Scania|1:87||0|0|0||||0
+322720|Herpa|Herpa|Iveco|1:87||0|0|0||||0
+322737|Herpa|Herpa|MAN|1:87||0|0|0||||0
+322751|Herpa|Herpa|MAN|1:87||0|0|0||||0
+420303-003|Herpa|Herpa|Audi|1:87||1|0|0||||0
+420358-002|Herpa|Herpa|Porsche|1:87||1|0|0||||0
+420358-003|Herpa|Herpa|Porsche|1:87||0|0|0||||0
+420365-002|Herpa|Herpa|Porsche|1:87||0|0|0||||0
+420372-004|Herpa|Herpa|BMW|1:87||0|0|0||||0
+420389-003|Herpa|Herpa|BMW|1:87||0|0|0||||0
+420402-004|Herpa|Herpa|Wartburg|1:87||0|0|0||||0
+420914-003|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+420976-004|Herpa|Herpa|BMW|1:87||0|0|0||||0
+421126-003|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+421218|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+430388-004|Herpa|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+430418-003|Herpa|Herpa|Porsche|1:87||0|0|0||||0
+430647-006|Herpa|Herpa|Audi|1:87||0|0|0||||0
+430708-005|Herpa|Herpa|BMW|1:87||0|0|0||||0
+430715-005|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+430807-003|Herpa|Herpa|Ford|1:87||0|0|0||||0
+430838-006|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+430876-003|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+431132-002|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+440028|Herpa|Herpa|MAN|1:87||0|0|0||||0
+440035|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+440110|Herpa|Herpa|Volkswagen|1:87||0|0|0||||0
+700924|Herpa Military|Herpa|Volkswagen|1:87||0|0|0||||0
+700931|Herpa Military|Herpa|Audi|1:87||0|0|0||||0
+700948|Herpa Military|Herpa|Audi|1:87||0|0|0||||0
+700955|Herpa Military|Herpa|Volkswagen|1:87||0|0|0||||0
+700986|Herpa Military|Herpa|Volkswagen|1:87||0|0|0||||0
+700993|Herpa Military|Herpa|Mercedes-Benz|1:87||0|0|0||||0
+747349|Herpa Military|Herpa|MAN|1:87||0|0|0||||0
+747356|Herpa Military|Herpa|Iveco|1:87||0|0|0||||0
+747363|Herpa Military|Herpa|Scania|1:87||0|0|0||||0
+747370|Herpa Military|Herpa|Scania|1:87||0|0|0||||0
+747394|Herpa Military|Herpa|MAN|1:87||0|0|0||||0
+747400|Herpa Military|Herpa|HBM-Nobas|1:87||0|0|0||||0
+747417|Herpa Military|Herpa|Liebherr|1:87||0|0|0||||0

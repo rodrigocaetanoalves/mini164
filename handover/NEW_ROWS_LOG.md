@@ -10208,3 +10208,16 @@ Shelf 90,660 to 90,668. Bundle `p/app-10d114d5d7d2.js`. Detail ver `6d4186c927bb
 34 barcodes added to `var BARCODES`. None of the keys were already in the map, every target code is in the shelf, and every key passes the GS1 check digit. Count 977 to 1,011. The eight new cars are included. The other 26 point at cars already on the shelf.
 
 Not added: Hot Wheels mainline assortment barcode `074299057854` (shared, not unique to one car).
+
+## 19 Dec 2026, Claude: Herpa 1:87 and other Herpa road vehicles, 287 rows (Jadlam check, maker confirmed)
+
+Rodrigo asked for "every diecast" Jadlam lists that the site lacks; Herpa was the largest gap (458 Jadlam listings, no Herpa on the site at all).
+- Sources: Jadlam's public products.json (diecast collection, read 18 Dec, robots allows, 2 s apart) and Herpa's own site, herpa.de (Shopware; robots allows product pages and /media/*?ts=; read 18 to 19 Dec, 2 s apart). A row is added only when Jadlam's SKU without its HA prefix is exactly the number at the end of a herpa.de product URL (352 of 458) and the maker's page puts it under Cars & Trucks. 106 Jadlam SKUs are not on herpa.de (mostly 9xxxxx exclusive or dealer editions and older colour variants) and are held as single-shop leads.
+- Code: Herpa's own article number as Herpa prints it, with the colour variant suffix where it has one (420372-004). No clash with any code already on the site.
+- Title: "Herpa " plus herpa.de's English product name (one maker typo fixed: "Scanis" to Scania). Scale from the maker's page (281 at 1:87, 5 N scale sets at 1:160, 3 TT at 1:120). Marque from the name; new marques DAF, Liebherr, GAZ (Wolga), Moskvitch, Roman, HBM-Nobas, Hamm and Vögele.
+- Range: Herpa (257), Herpa Military (13), Herpa MiniKit (11, two-car kits, marked as sets), Herpa Basic (6). N scale "Set of 2" also marked as sets.
+- Released: 1 when Jadlam has it in stock now or Herpa's release batch is News II 2026 or earlier; otherwise 0 (pre-order), because Herpa announces in bi-monthly "News" batches months before delivery. 247 are pre-order, 40 released.
+- Photos: the maker's product photo, shrunk to 600 px WebP (287 of 287). Source "mfr".
+- Barcodes: the maker's GTIN-13 for all 287 added to var BARCODES (all pass the GS1 check, none already in the map). Count 1,011 to 1,298.
+- Name check against Jadlam: 7 low-overlap pairs read by eye, all the same model; 700948 is "Audi A4" at Jadlam but "Audi A6" on herpa.de, the maker's name is used.
+- Left out (65): 23 Herpa Wings aircraft and airport items, 28 accessories and Parts Service pieces, trailers on their own and a display case, and 421072-003 (no scale on the maker's page).
