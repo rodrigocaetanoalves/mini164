@@ -42177,7 +42177,7 @@ CCRA001|Tiny City 1/72|Tiny|Other|1:72||1|0|0||||0
 DORA012|Tiny City 1/72|Tiny|Other|1:72||1|0|0||||0
 ATBS016|Tiny City 1/76|Tiny|Other|1:76||1|0|0||||0
 ATBS021|Tiny City 1/76|Tiny|Other|1:76||1|0|0||||0
-ATC43194|Tiny City 1/76|Tiny|Isuzu|1:76||1|0|0||||0
+ATC43194|Tiny City 1/43|Tiny|Isuzu|1:43||1|0|0||||0
 ATC64165|Tiny City 1/76|Tiny|Mercedes-Benz|1:76||1|0|0||||0
 ATC64254|Tiny City 1/76|Tiny|Hino|1:76||1|0|0||||0
 ATC64259|Tiny City 1/76|Tiny|Toyota|1:76||1|0|0||||0
@@ -85371,12 +85371,12 @@ JLSS005|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
 AWSS102|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
 AWSS119|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
 AWSS118|Auto World|Auto World|Other|1:18||1|0|0||||0
-JLSP064|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
-JLSP063|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
-JLSP062|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP064|Johnny Lightning|Johnny Lightning|GMC|1:87||1|0|0||||0
+JLSP063|Johnny Lightning|Johnny Lightning|GMC|1:87||1|0|0||||0
+JLSP062|Johnny Lightning|Johnny Lightning|GMC|1:87||1|0|0||||0
 86423|Greenlight|Greenlight|Dodge|1:43||1|0|0||||0
-JLSP057|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
-JLSP058|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
+JLSP057|Johnny Lightning|Johnny Lightning|GMC|1:87||1|0|0||||0
+JLSP058|Johnny Lightning|Johnny Lightning|GMC|1:87||1|0|0||||0
 JLSP044|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
 JLSP034|Johnny Lightning|Johnny Lightning|Oldsmobile|1:64||1|0|0||||0
 JLSP012|Johnny Lightning|Johnny Lightning|Buick|1:64||1|0|0||||0
@@ -91114,8 +91114,8 @@ XCT-S33-02|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0
 18-31463|Bburago 1/43|Bburago|Volvo|1:43||1|0|0||||0
 18-31468|Bburago 1/43|Bburago|Scania|1:43||1|0|0||||0
 18-31475|Bburago 1/43|Bburago|Iveco|1:43||1|0|0||||0
-18-32086|Bburago 1/43 Race|Bburago|Volvo|1:50||1|0|0||||0
-18-32089|Bburago 1/43 Race|Bburago|Volvo|1:60||1|0|0||||0
+18-32086|Bburago 1/50|Bburago|Volvo|1:50||1|0|0||||0
+18-32089|Bburago 1/60|Bburago|Volvo|1:60||1|0|0||||0
 18-32201|Bburago 1/43|Bburago|Mercedes-Benz|1:43||1|0|0||||0
 18-32202|Bburago 1/43|Bburago|Mercedes-Benz|1:43||1|0|0||||0
 18-32206|Bburago 1/43|Bburago|Scania|1:43||1|0|0||||0
@@ -91166,9 +91166,9 @@ XCT-S33-02|XCarToys|Pop Race;XCarToys|Porsche|1:64||1|0|0||||0
 18-38459V|Bburago 1/43 Race|Bburago|Red Bull|1:43||1|0|0||||0
 18-38460A|Bburago 1/43 Race|Bburago|Aston Martin|1:43||1|0|0||||0
 18-38460S|Bburago 1/43 Race|Bburago|Aston Martin|1:43||1|0|0||||0
-18-43055|Bburago 1/43 Race|Bburago|Ford|1:32||1|0|0||||0
-18-44066|Bburago 1/43 Race|Bburago|New Holland|1:32||1|0|0||||0
-18-44067|Bburago 1/43 Race|Bburago|New Holland|1:32||1|0|0||||0
+18-43055|Bburago 1/32|Bburago|Ford|1:32||1|0|0||||0
+18-44066|Bburago 1/32|Bburago|New Holland|1:32||1|0|0||||0
+18-44067|Bburago 1/32|Bburago|New Holland|1:32||1|0|0||||0
 21836|Maisto|Maisto|Kawasaki|1:18||1|0|0||||0
 241079GD|Trends Hobby|Trends Hobby|Toyota|1:64||1|0|0||||0
 31101-25909|Maisto|Maisto|Ducati|1:12||1|0|0||||0
@@ -92128,10 +92128,10 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 108871|Norev|Norev|Volvo|1:18||1|0|0||||0
 108910|Norev|Norev|Mercedes-Benz|1:18||1|0|0||||0
 113032024|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
-113100041|Kilo Works|NZG|Mercedes-Benz|1:64||1|0|0||||0
-113100050|Kilo Works|NZG|Mercedes-Benz|1:64||1|0|0||||0
-113100052|Kilo Works|NZG|Mercedes-Benz|1:64||1|0|0||||0
-113100055|Kilo Works|NZG|Mercedes-Benz|1:64||1|0|0||||0
+113100041|NZG|NZG|Mercedes-Benz|1:64||1|0|0||||0
+113100050|NZG|NZG|Mercedes-Benz|1:64||1|0|0||||0
+113100052|NZG|NZG|Mercedes-Benz|1:64||1|0|0||||0
+113100055|NZG|NZG|Mercedes-Benz|1:64||1|0|0||||0
 12020B|Maisto|Maisto|Kawasaki|1:18||1|0|0||||0
 12519CK|Welly|Welly|Ford|1:18||1|0|0||||0
 12519HK|Welly|Welly|Ford|1:18||1|0|0||||0
@@ -92182,7 +92182,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 18-38082V|Bburago 1/43 Race|Bburago|Red Bull|1:43||1|0|0||||0
 18-38087|Bburago 1/43 Race|Bburago|McLaren|1:43||1|0|0||||0
 18-38090-14|Bburago 1/43 Race|Bburago|Aston Martin|1:43||1|0|0||||0
-18-43033|Bburago 1/43 Race|Bburago|Other|1:32||1|0|0||||0
+18-43033|Bburago 1/32|Bburago|Other|1:32||1|0|0||||0
 18-58001N|Bburago 1/64|Bburago|McLaren|1:64||1|0|0||||0
 18-58001P|Bburago 1/64|Bburago|McLaren|1:64||1|0|0||||0
 18-58003V|Bburago 1/64|Bburago|Red Bull|1:64||1|0|0||||0
@@ -92697,9 +92697,9 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 99802|Jada|Jada|Other|1:32||1|0|0||||0
 A46A|Tomica|Tomica|Daihatsu|1:58||1|0|0||||0
 A6401011|ACME|ACME|Other|1:64||1|0|0||||0
-AA29104|Corgi 1/43|Corgi|Other|1:72||1|0|0||||0
+AA29104|Corgi 1/72|Corgi|Other|1:72||1|0|0||||0
 AA29301|Corgi 1/48|Corgi|Other|1:48||1|0|0||||0
-AA38708|Corgi 1/43|Corgi|Rolls-Royce|1:72||1|0|0||||0
+AA38708|Corgi 1/72|Corgi|Rolls-Royce|1:72||1|0|0||||0
 AD-2412|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD-2413|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD-2458|American Diorama|American Diorama|Other|1:64||1|0|0||||0
@@ -93171,7 +93171,7 @@ SJ-SJO64M3|Sjo Cal|Sjo Cal|Other|1:64||1|0|0||||0
 SJ-SJO64M4|Sjo Cal|Sjo Cal|Other|1:64||1|0|0||||0
 SJ-TOKYO-01|Sjo Cal|Sjo Cal|Other|1:64||1|0|0||||0
 SP184A|Oxford Diecast 1/76|Oxford Diecast|DAF|1:76||1|0|0||||0
-ST97702|Corgi 1/43|Corgi|Other|1:120||1|0|0||||0
+ST97702|Corgi 1/120|Corgi|Other|1:120||1|0|0||||0
 STW019|Street Warrior|Street Warrior|Other|1:64||1|0|0||||0
 STW216|Street Warrior|Street Warrior|Ford|1:64||1|0|0||||0
 T64-021-SS22|HOBBY64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
@@ -93451,8 +93451,8 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 18-30455Z|Bburago 1/43 Race|Bburago|Volkswagen|1:43||1|0|0||||0
 18-30501Y|Bburago 1/43 Race|Bburago|Lamborghini|1:43||1|0|0||||0
 18-31096|Bburago 1/43 Race|Bburago|Ferrari|1:43||1|0|0||||0
-18-31460MI|Bburago 1/43 Race|Bburago|Mercedes-Benz|1:50||1|0|0||||0
-18-32025|Bburago 1/43 Race|Bburago|Other|1:50||1|0|0||||0
+18-31460MI|Bburago 1/50|Bburago|Mercedes-Benz|1:50||1|0|0||||0
+18-32025|Bburago 1/50|Bburago|Other|1:50||1|0|0||||0
 18-36829-55|Bburago 1/43 Race|Bburago|Ferrari|1:43||1|0|0||||0
 18-38036H|Bburago 1/43 Race|Bburago|Mercedes-Benz|1:43||1|0|0||||0
 18-38092|Bburago 1/43 Race|Bburago|Red Bull|1:43||1|1|0||||0
@@ -94221,7 +94221,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 99523|Jada|Jada|Buick|1:32||1|0|0||||0
 99592|Jada|Jada|Volkswagen|1:32||1|0|0||||0
 99788|Jada|Jada|Mitsubishi|1:24||1|0|0||||0
-AA37711|Corgi 1/43|Corgi|Other|1:72||1|0|0||||0
+AA37711|Corgi 1/48|Corgi|Other|1:48||1|0|0||||0
 ABSUP030|Altaya|Altaya|McLaren|1:43||1|0|0||||0
 AD-2414|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD-2415|American Diorama|American Diorama|Other|1:64||1|1|0||||0
