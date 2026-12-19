@@ -10419,3 +10419,7 @@ Shelf 95,422 to 95,425. Bundle `p/app-5f54a4b05440.js`.
 - Barcodes `840456313725` → `MGT01397-BL`, `840456313732` → `MGT01398-BL`, `840456313749` → `MGT01399-BL`. Count 11,540 to 11,543.
 - `CAT_ALIAS` `MGT00731` → `MGT00760` and `MGT00223` → `MGT00260`. Retired cancelled `MGT00223` (Mini GT alias keys are not shelf rows). Kept the historical `MGT00731` publish line.
 - Hidden rows still 415. Blank scales still 6,088. `p/prices.json` left as it is.
+
+## 19 Dec 2026, Wave D: makes, multi-scale blanks, and two stale aliases
+
+Shelf still 95,425. Bundle `p/app-abf3fc0ab6e0.js`. Classified 558 active rows whose make was `Other` onto existing canonical makes. Filled 771 blank scales in `1:N` form, including the first `1:4` rows; no row that already had a scale was overwritten, and no row was hidden or unhidden. Hidden rows still 415. Blank scales 6,088 to 5,317. `catalogue_publish.txt` make and scale fields updated for those rows. `CAT_ALIAS` `HW-CC-TWIN2024-TOYOTA/SPRINTER` now points at live shelf row `HW24-HRR76` (the 2024 Car Culture twin pack Toyota Land Cruiser Prado / Mercedes-Benz Sprinter; the old dest `HW-CC-TWIN2024-TOYOTA-SPRINTER` is not on the shelf). `CAT_ALIAS` `MGT00920-07I` now points at live shelf row `MGT00920` (Mini GT Lotus Esprit S1 submarine; dest `MGT00920-007I` is a packaging SKU, not a shelf row). Barcodes still 11,543. `p/prices.json` left as it is.
