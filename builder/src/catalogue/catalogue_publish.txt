@@ -2730,7 +2730,6 @@ MGT00181|Mini GT|Mini GT|Lamborghini|1:64||0|0|1|||12.99|0
 MGT00203|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00204|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00217|Mini GT|Mini GT|Toyota|1:64||1|0|0|||12.99|0
-MGT00223|Mini GT|Mini GT|Bentley|1:64||0|0|1|||12.99|0
 MGT00267|Mini GT|Mini GT|Other|1:64||0|0|1|||12.99|0
 MGT00301|Mini GT|Mini GT|Nissan|1:64||0|0|1|||12.99|0
 MGT00410|Mini GT|Mini GT|Lamborghini|1:64||1|0|0|||12.99|0
@@ -2747,7 +2746,7 @@ MGT00711|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 MGT00712|Mini GT|Mini GT|Other|1:64||1|0|0|||12.99|0
 MGT00731|Mini GT|Mini GT|Nissan|1:64||1|0|0|||12.99|0
 MGT00739|Mini GT|Mini GT|Porsche|1:64||1|0|0|||12.99|0
-MGTS0015|Mini GT|Mini GT|Other|1:64||0|1|1|||12.99|0
+MGTS0015|Mini GT|Mini GT|Red Bull|1:64||0|1|1|||12.99|0
 MGTAC09|Accessories|Mini GT|Other|1:64||1|0|0|||12.99|0
 KHMG050|Kaido House|Kaido House;Mini GT|Nissan|1:64||1|0|0|||12.99|0
 KHMG052|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0|||12.99|0
@@ -4554,10 +4553,10 @@ MGT00927|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00928|Mini GT|Mini GT|Ford|1:64||0|0|0||||0
 MGT00929|Mini GT|Mini GT|Other|1:64||0|0|0||||0
 MGT00930|Mini GT|Mini GT|Other|1:64||1|0|0||||0
-MGT00931|Mini GT|Mini GT|Other|1:64||1|0|0||||0
+MGT00931|Mini GT|Mini GT|Aston Martin|1:64||1|0|0||||0
 MGT00932|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00933|Mini GT|Mini GT|Other|1:64||1|0|0||||0
-MGT00934|Mini GT|Mini GT|Other|1:64||1|0|0||||0
+MGT00934|Mini GT|Mini GT|Land Rover|1:64||1|0|0||||0
 MGT00935|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00936|Mini GT|Mini GT|Other|1:64||1|0|0||||0
 MGT00937|Mini GT|Mini GT|Other|1:64||1|0|0||||0
@@ -95465,3 +95464,7 @@ GENERIC64-INTEGRA-DC2-WHT|Other|Other|Honda|1:64||1|0|0||||0
 MJ64-AMGGTR-GRN|MJ Model|MJ Model|Mercedes-AMG|1:64||1|0|0||||0
 STAR64-458-LBWK-WHT|Star Model|Star Model|Ferrari|1:64||1|0|0||||0
 TM640403b|Time Micro|Time Micro|Toyota|1:64||1|0|0||||0
+MGT01351|Mini GT|Mini GT|Abarth|1:64||1|0|0||||0
+MGT01397-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
+MGT01398-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
+MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0

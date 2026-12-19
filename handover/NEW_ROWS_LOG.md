@@ -10406,3 +10406,16 @@ Shelf 95,427 to 95,422. Bundle `p/app-271c4795bdc2.js`.
 - Retired the five loser rows and their leftover photographs. No `CAT_ALIAS` entries for Mini GT version keys.
 - `T43-023-26BH77` is 1:43 in `HOBBY43`. `T18-009-26BH77` is 1:18 in `Tarmac Works 1/18`. Neither row was hidden.
 - `p/prices.json` left as it is.
+
+## 19 Dec 2026, Wave C Mini GT completeness
+
+Shelf 95,422 to 95,425. Bundle `p/app-5f54a4b05440.js`.
+- `MGT00931` title `Aston Martin DB5 "No Time to Die"`, make `Aston Martin`. Year left blank.
+- `MGT00934` title `Land Rover Defender 110 Crew Cab Custom "Spectre"`, make `Land Rover`. Year left blank.
+- `MGTS0015` make `Red Bull`.
+- `MGT01162` year `2026`.
+- `MGT01190` kept its title, make `BMW`, year `2026`, `ph` 1, and `p/i/MGT01190.webp` added.
+- Added `MGT01351`, `MGT01397-BL`, `MGT01398-BL`, `MGT01399-BL`. The three BINGO rows stay pre-order (`s` 0). `hid` left unset, matching other Mini GT rows.
+- Barcodes `840456313725` → `MGT01397-BL`, `840456313732` → `MGT01398-BL`, `840456313749` → `MGT01399-BL`. Count 11,540 to 11,543.
+- `CAT_ALIAS` `MGT00731` → `MGT00760` and `MGT00223` → `MGT00260`. Retired cancelled `MGT00223` (Mini GT alias keys are not shelf rows). Kept the historical `MGT00731` publish line.
+- Hidden rows still 415. Blank scales still 6,088. `p/prices.json` left as it is.
