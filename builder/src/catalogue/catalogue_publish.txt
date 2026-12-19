@@ -95452,3 +95452,6 @@ WK095538|Wiking|Wiking|Joskin|1:87||1|0|0||||0
 WK095940|Wiking|Wiking|Claas|1:87||1|0|0||||0
 YO64002|Sparky|Spark|Porsche|1:64||1|0|0||||0
 YO64015|Sparky|Spark|Porsche|1:64||1|0|0||||0
+DCT-LL-016-73|DCT|DCT|Spyker|1:64||1|0|0||||0
+DCT-LL-020-75|DCT|DCT|Lexus|1:64||1|0|0||||0
+FLAME-ONE1-RAW|Flame|Flame|Koenigsegg|1:64||1|0|0||||0

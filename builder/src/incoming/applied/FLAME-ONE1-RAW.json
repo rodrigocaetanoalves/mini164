@@ -1,0 +1,17 @@
+{
+  "code": "FLAME-ONE1-RAW",
+  "brand": "Flame",
+  "brands_list": ["Flame"],
+  "brands": "Flame",
+  "marque": "Koenigsegg",
+  "title": "Flame Koenigsegg One:1 RAW",
+  "scale": "1:64",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "photo_file": "/tmp/wave3_push/webp/FLAME-ONE1-RAW.webp",
+  "extra": {
+    "col": "Raw"
+  }
+}

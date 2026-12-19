@@ -1,0 +1,17 @@
+{
+  "code": "DCT-LL-020-75",
+  "brand": "DCT",
+  "brands_list": ["DCT"],
+  "brands": "DCT",
+  "marque": "Lexus",
+  "title": "DCT Lexus LFA 2010 White",
+  "scale": "1:64",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "photo_file": "/tmp/wave3_push/webp/DCT-LL-020-75.webp",
+  "extra": {
+    "col": "White"
+  }
+}

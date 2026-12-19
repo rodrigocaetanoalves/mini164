@@ -10317,3 +10317,13 @@ Every product list of the 15 shops the price job reads was read again on 19 Dec 
 - Released 0 where the shop title says pre-order or coming soon (34). Sets and packs marked (104). Shop photo 600 px WebP where the shop has one; 75 dropped where one picture served several models; about 240 have no photo yet.
 - Largest: Maisto 378, Matchbox 295, Tomica 210, Welly 207, Hot Wheels 206, Hobby Japan 67, Jada 61, Tarmac Works 53. Shops: AGR 661, Diecast Model Centre 417, Scale Arts 389, 1-64 Specialist 120, The Model Car Shop 116, KRW 94.
 Same commit: three maker names that were the same maker written two ways are merged (Xcartoys into XCarToys 2, Acme into ACME 1, Atlas into Atlas Editions 8), maker and range.
+
+## 19 Dec 2026, Wave 3: 3 missing cars, 3 photo updates, and 3 barcodes
+
+Shelf 95,409 to 95,412. Bundle `p/app-3b5a3078522a.js`. `DCT-LL-020-75`, `DCT-LL-016-73` and `FLAME-ONE1-RAW` were not already on the shelf, and `c4566fe` did not add those three cars under another code. Nearby DCT rows `DCT-PROVV10` (Lexus LFA 2010 Blue Metallic) and `DCT-PROVV24` (Spyker C12 La Turbie Metallic Blue) are different colours, so they were left as they are. Photographs are the prepared 600 px white-background WebPs. `HW27-JRP71` and `HW27-JRP82` had no live photo; `HW26-JBL27` now has the Boulevard #164 green BMW M3 GT2. Three GS1 barcodes added to `var BARCODES`. Count 2,874 to 2,877. `p/prices.json` left as it is.
+
+| Code | Brand shown | Name | Colour |
+|---|---|---|---|
+| DCT-LL-020-75 | DCT | DCT Lexus LFA 2010 White | White |
+| DCT-LL-016-73 | DCT | DCT Spyker C12 LaTurbie Silver | Silver |
+| FLAME-ONE1-RAW | Flame | Flame Koenigsegg One:1 RAW | Raw |
