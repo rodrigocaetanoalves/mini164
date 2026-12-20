@@ -10435,3 +10435,7 @@ Shelf stays 95,424; nothing hidden, unhidden, added or removed. Scales filled on
 ## 20 Dec 2026, shop photos for 686 cars that had none (Claude)
 
 Shelf stays 95,424. Photos taken from the product listings of the shops we already read (Shopify product data, maker named in the listing, SKU equal to our code), shrunk to 600 px WebP. Left out: 248 images that more than one car shared (same picture used for different scales or versions) and anything that was not a picture of the car. Biggest gains: Minichamps, M2 Machines, Tarmac Works, Matchbox, Looksmart, Pop Race, Corgi, Inno64. Every image was looked at on contact sheets before adding.
+
+## 20 Dec 2026, release year for 151 Hot Wheels rows from their code (Claude)
+
+Shelf stays 95,424. Hot Wheels codes carry the release year (HWyy-CODE, the form set on 12 Dec); 11,609 rows already had a year that agrees with their code. The 151 visible rows with a HWyy code and no year now take the year from the code. Rows without a year in the code (HW-CODE) are unchanged.
