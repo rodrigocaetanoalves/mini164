@@ -10439,3 +10439,7 @@ Shelf stays 95,424. Photos taken from the product listings of the shops we alrea
 ## 20 Dec 2026, release year for 151 Hot Wheels rows from their code (Claude)
 
 Shelf stays 95,424. Hot Wheels codes carry the release year (HWyy-CODE, the form set on 12 Dec); 11,609 rows already had a year that agrees with their code. The 151 visible rows with a HWyy code and no year now take the year from the code. Rows without a year in the code (HW-CODE) are unchanged.
+
+## 20 Dec 2026, three Hot Wheels ranges and 66 title fixes (Claude, Rodrigo's yes)
+
+Shelf stays 95,424; nothing hidden or added. New Hot Wheels ranges, all moved out of "Other": Premium 1:43 (26 cars, fixed scale 1:43), Racing Culture (4), Mattel Creations (32, each confirmed on creations.mattel.com: Daniel Arsham, Kenny Scharf, NIGO, Futura, MoMA, Sean Wotherspoon, Run The Jewels x Volcom, Cey Adams, Evan Mock, MSCHF, Lewandowski, Maluma, Supercar Blondie, NARUTO, Knight Rider K.I.T.T., Batman 1st Appearance, Optimus Prime, DeLorean Alpha5 set, Ultimate Challenge R33, Premium Collector Display Set JHW43). Fourteen more possible Mattel Creations cars stay in Other until confirmed. Titles: removed shop condition notes such as "(Tatty Box)", "(Box Dented)", "(Blister Cracked)", "(Paint Mark)" from 65 titles (31160-B keeps "(Damaged)" because the damaged Eleanor is part of that set); fixed "Ddoge" on 18-43033. Note for review: Mattel's own page writes the Batman 1st Appearance code as HBD11, ours is HW21-HDB11.
