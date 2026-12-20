@@ -92,3 +92,16 @@ KJB Models (sells second-hand stock alongside new); shops that block automated r
 
 To keep the twice-daily job short, every Shopify shop's list is now fetched side by side first (16 at a time, each shop
 still two seconds between its own requests) into a cache for that run, then the shops are judged one by one as before.
+
+Correction (20 Dec, late): commit e1286c3 went out without the shop lists themselves. The 69 shops of the second list
+and the side-by-side fetch were only in the trial copy, so the 19:13 run read the earlier 50-odd shops (it finished
+fine at 23:07: 50 shops fresh, 21,963 priced rows, Daily Diecast back to 1,532 products). They are added now.
+
+Rotation (Rodrigo, 20 Dec: "100 shops on Monday, 100 Tuesday and on"): every shop belongs to one of
+PRICE_ROTATE_DAYS groups (default 2), dealt out in turn within each kind of reader so each day gets a fair share of
+the slow ones (KidBX, the sitemap and WooCommerce shops). A run reads only today's group; the other shops keep their
+last entry and their own "checked" date, and their listing titles stay in shop_titles.json. PRICE_ROTATE_DAYS=1
+reads every shop. Safety net: the slow readers run inside PRICE_BUDGET_MIN (default 255) minutes; a reader still
+going then is cut short, the shops it finished keep today's prices and the run still saves, instead of being
+stopped at 300 minutes with nothing saved. Trial on 20 Dec: 60 of 120 shops read, the budget cut a reader short,
+the file was written and no shop or title list was lost.

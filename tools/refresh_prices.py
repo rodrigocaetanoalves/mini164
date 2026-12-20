@@ -29,7 +29,18 @@ which the nightly price capture stores in market_observations.title. Products wi
 code in their SKU, barcode field or title are skipped and counted, never guessed.
 Standard library only, so the GitHub Action needs no install step.
 """
-import argparse, datetime, json, os, re, sys, tempfile, time, urllib.error, urllib.request
+import argparse, datetime, json, os, re, signal, sys, tempfile, time, urllib.error, urllib.request
+_T0 = time.time()
+OUT_OF_TIME = [False]
+SKIP_TODAY = set()   # shops left for another day by the rotation (see rotate_shops)
+
+
+class _OutOfTime(BaseException):   # not caught by the readers' own "except Exception"
+    pass
+
+
+def _out_of_time(signum, frame):
+    raise _OutOfTime()
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # >>> LD-109 brand matcher hook (15 Dec 2026): all the logic is in tools/brand_matcher.py
@@ -48,7 +59,9 @@ NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Sh
                 "Auto World Store", "J-Car Diecast", "Awesome Diecast", "Mattel Creations",
                 "Model Universe", "Darlington Diecast", "Modelcars24", "Premium Modelcars",
                 "Corgi", "Modelstore", "FMB", "3000toys"}
-OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations", "Corgi"}
+OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations", "Corgi", "Kaido House", "NZG"}
+SECOND_LIST = ["Anthony's Diecasts", "Apex Diecast", "Auta164", "Automania India", "Automodels Indonesia", "Baebe-Shop", "Bburago Portugal", "Big Boy Studio UK", "Black Ice Diecast", "Blue and Yellow Diecast", "Borgese Idea", "Bran's Diecast", "Canadian Die Cast", "CarChamp", "Cars N Cards", "Constellation Hobbies", "Crazy 4 Diecasts", "Dazsmodels", "DieCastUSA", "Diecast Culture", "Diecast Kings SA", "Diecast Silk Road", "Diecast Toyz Australia", "Diecast64", "Downskale", "Earthlets", "Exclusive Hobbyshop", "Fire Fly Hobbies", "Flipn Diecast", "Frankton Model Shop", "GT Hobby Store", "Grand Prix Models", "Hobby Cars", "Horizon Diecast", "Hot Match Collectables", "Hot Wheels Spain", "House of Cars Virginia", "House of Diecast Cars", "JDM Diecast Models", "Jans Modellbiler", "Kaido House", "Kollectibles", "Lot57 Diecast Shop", "Maya Toys", "Miniaturas.pt", "Miniature Collectables", "Miskha Garage", "Model Car Planet", "Model Cars For Africa", "Model Tech Hobbies", "ModelKit", "Modelltoys-Austria", "Motoredge", "NZG", "Nice Car Collection", "NyeModelbiler", "SD Modelcar", "Schaal Model Shop", "Speed64", "Star Garage", "Tokyo Station", "Torque Tribe", "Toy Collectors India", "Toy Space", "ToyTown Longford", "Toycra", "Toys in Fabula", "Turbo Diecast", "iModels"]
+NAME_CHECKED |= set(SECOND_LIST)
 # <<< shops from Rodrigo's list
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
@@ -82,6 +95,14 @@ SHOPS = {
     "Rails of Sheffield": "railsofsheffield.com",
     "Car Model Store": "carmodelstore.co.uk",
     # <<< shops from Rodrigo's list
+    # >>> second list from Rodrigo (20 Dec 2026, evening): Shopify, pounds, trial read and name check passed (20+ cars in stock)
+    "Grand Prix Models": "grandprixmodels.com",
+    "Big Boy Studio UK": "bigboystudiouk.co.uk",
+    "Bran's Diecast": "bransdiecast.com",
+    "JDM Diecast Models": "jdmdiecastmodels.co.uk",
+    "Earthlets": "earthlets.com",
+    "Hobby Cars": "hobbycars.co.uk",
+    # <<< second list
 }
 # shop name -> ISO 3166 alpha-2 country of the shop, checked against each shop's own site
 # (contact page or /meta.json). The app groups Where to buy by this. Never used to hide a shop.
@@ -105,6 +126,21 @@ SHOP_COUNTRY = {
     "J-Car Diecast": "US", "Awesome Diecast": "US", "Mattel Creations": "US",
     "Model Universe": "GB", "Darlington Diecast": "GB", "Modelcars24": "DE", "Premium Modelcars": "DE",
     "Corgi": "GB", "Modelstore": "GB", "FMB": "DE", "3000toys": "US",
+    # second list from Rodrigo (20 Dec 2026, evening), from each shop's own /meta.json or its web address
+    "SD Modelcar": "RO", "Model Car Planet": "LT", "Canadian Die Cast": "CA", "Grand Prix Models": "GB", "NyeModelbiler": "DK",
+    "Anthony's Diecasts": "AU", "Nice Car Collection": "CA", "Diecast64": "GR", "Modelltoys-Austria": "AT", "Constellation Hobbies": "NZ",
+    "Crazy 4 Diecasts": "IN", "Dazsmodels": "GB", "Model Tech Hobbies": "ZA", "Flipn Diecast": "CA", "Black Ice Diecast": "NZ",
+    "GT Hobby Store": "US", "Schaal Model Shop": "NL", "Toys in Fabula": "IT", "Borgese Idea": "IT", "Big Boy Studio UK": "GB",
+    "Diecast Toyz Australia": "AU", "ModelKit": "PT", "Tokyo Station": "CA", "DieCastUSA": "US", "Exclusive Hobbyshop": "BE",
+    "Frankton Model Shop": "NZ", "Bran's Diecast": "GB", "Downskale": "US", "Automania India": "IN", "House of Cars Virginia": "US",
+    "Star Garage": "ES", "Blue and Yellow Diecast": "PH", "Auta164": "PL", "Horizon Diecast": "CA", "Cars N Cards": "CA",
+    "Diecast Silk Road": "IN", "JDM Diecast Models": "GB", "Toy Space": "SG", "Motoredge": "MX", "Lot57 Diecast Shop": "US",
+    "Automodels Indonesia": "ID", "Speed64": "US", "Hot Wheels Spain": "ES", "Diecast Kings SA": "ZA", "Earthlets": "GB",
+    "Turbo Diecast": "CA", "Model Cars For Africa": "ZA", "Baebe-Shop": "IN", "Fire Fly Hobbies": "ZA", "iModels": "PL",
+    "Kollectibles": "IN", "Kaido House": "US", "Hot Match Collectables": "AU", "CarChamp": "NL", "Miniature Collectables": "AU",
+    "ToyTown Longford": "IE", "Bburago Portugal": "PT", "Torque Tribe": "IN", "Toy Collectors India": "IN", "Miskha Garage": "ES",
+    "Jans Modellbiler": "NO", "Diecast Culture": "AU", "NZG": "DE", "Toycra": "IN", "House of Diecast Cars": "US",
+    "Maya Toys": "IN", "Hobby Cars": "GB", "Miniaturas.pt": "PT", "Apex Diecast": "CA",
     # <<< shops from Rodrigo's list
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
@@ -143,6 +179,52 @@ FX_SHOPS = {
     "Awesome Diecast": ("awesomediecast.com", "USD"),
     "Mattel Creations": ("creations.mattel.com", "USD"),
     # <<< shops from Rodrigo's list
+    # >>> second list from Rodrigo (20 Dec 2026, evening): Shopify in the shop's own currency (ECB rate), 20+ cars in stock on trial
+    "SD Modelcar": ("sd-modelcar.ro", "RON"),
+    "Model Car Planet": ("modelcarplanet.com", "EUR"),
+    "Canadian Die Cast": ("canadiandiecast.com", "CAD"),
+    "NyeModelbiler": ("nyemodelbiler.dk", "DKK"),
+    "Anthony's Diecasts": ("anthonysdiecasts.com.au", "AUD"),
+    "Nice Car Collection": ("nicecardiecast.com", "CAD"),
+    "Constellation Hobbies": ("www.constellationhobbies.co.nz", "NZD"),
+    "Flipn Diecast": ("flipndiecast.com", "CAD"),
+    "Black Ice Diecast": ("blackicediecast.com", "NZD"),
+    "GT Hobby Store": ("gthobbystore.us", "USD"),
+    "Borgese Idea": ("borgeseidea.com", "EUR"),
+    "Diecast Toyz Australia": ("diecasttoyz.com.au", "AUD"),
+    "ModelKit": ("modelkit.pt", "EUR"),
+    "Tokyo Station": ("tokyo-station.ca", "CAD"),
+    "DieCastUSA": ("diecastusa.com", "USD"),
+    "Exclusive Hobbyshop": ("exclusive-hobbyshop.be", "EUR"),
+    "Frankton Model Shop": ("franktonmodels.co.nz", "NZD"),
+    "Downskale": ("downskale.com", "USD"),
+    "House of Cars Virginia": ("houseofcarsvirginia.com", "USD"),
+    "Star Garage": ("stargarageweb.es", "EUR"),
+    "Blue and Yellow Diecast": ("www.blueandyellowtoys.com", "PHP"),
+    "Horizon Diecast": ("horizondiecast.com", "CAD"),
+    "Cars N Cards": ("carsncards.com", "CAD"),
+    "Diecast Silk Road": ("diecastsilkroad.com", "INR"),
+    "Toy Space": ("toyspace.com.sg", "SGD"),
+    "Lot57 Diecast Shop": ("lot57suppliesdiecastshop.com", "USD"),
+    "Automodels Indonesia": ("automodels-id.com", "IDR"),
+    "Speed64": ("speed64.com", "USD"),
+    "Diecast Kings SA": ("diecastkings.co.za", "ZAR"),
+    "Turbo Diecast": ("turbodiecast.ca", "CAD"),
+    "Kollectibles": ("kollectibles.in", "INR"),
+    "Kaido House": ("kaidohouse.com", "USD"),
+    "Hot Match Collectables": ("hotmatchcollectables.com", "AUD"),
+    "Miniature Collectables": ("miniaturecollectables.au", "AUD"),
+    "ToyTown Longford": ("toytown.ie", "EUR"),
+    "Torque Tribe": ("torquetribe.in", "INR"),
+    "Toy Collectors India": ("toycollectorsindia.com", "INR"),
+    "Miskha Garage": ("miskhagarage.es", "EUR"),
+    "Diecast Culture": ("diecastculture.store", "AUD"),
+    "NZG": ("nzg.de", "EUR"),
+    "Toycra": ("toycra.com", "INR"),
+    "House of Diecast Cars": ("houseofcars.toys", "USD"),
+    "Miniaturas.pt": ("miniaturas.pt", "EUR"),
+    "Apex Diecast": ("apexdiecast.ca", "CAD"),
+    # <<< second list
 }
 RATES_URL = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=%s"
 
@@ -819,7 +901,7 @@ def machrun_families(catalogue):
 def machrun_refresh(a, catalogue, marques, prev, today, result):
     import html as _html
     shop = "Mach Run"
-    if a.only and a.only != shop:
+    if shop in SKIP_TODAY or (a.only and a.only != shop):
         if shop in prev.get("shops", {}):
             result["shops"][shop] = prev["shops"][shop]
         return
@@ -1172,6 +1254,57 @@ def sitemap_refresh(a, catalogue, seed, prev, today, result):
 # <<< sitemap shops from Rodrigo's list
 
 
+# >>> 20 Dec 2026 (Claude): fetch every Shopify shop's list side by side before the shops are judged one by one.
+def prefetch(a, workers=16):
+    import concurrent.futures
+    jobs = []
+    for shop, spec in SHOPS.items():
+        if not a.only or a.only == shop:
+            host, colls = spec if isinstance(spec, tuple) else (spec, None)
+            jobs.append((host, colls, None))
+    for shop, spec in FX_SHOPS.items():
+        if not a.only or a.only == shop:
+            jobs.append((spec[0], spec[2] if len(spec) > 2 else None, spec[1]))
+
+    def one(job):
+        try:
+            crawl(job[0], a.cache, job[1], job[2])
+        except Exception as e:
+            print("prefetch", job[0], "failed (%s), read again in turn" % e, file=sys.stderr)
+    with concurrent.futures.ThreadPoolExecutor(workers) as ex:
+        list(ex.map(one, jobs))
+# <<< 20 Dec 2026
+
+
+# >>> rotation (20 Dec 2026, Rodrigo: "100 shops on Monday, 100 Tuesday and on")
+# Every shop belongs to one of PRICE_ROTATE_DAYS groups (default 2), dealt out in turn inside each kind of
+# reader so each day gets a fair share of the slow ones. A run reads only today's group; every other shop
+# keeps its last entry from --prev, with its own "checked" date. PRICE_ROTATE_DAYS=1 reads every shop.
+def rotate_shops(a):
+    n = int(os.environ.get("PRICE_ROTATE_DAYS", "2") or "1")
+    if n <= 1 or a.only:
+        return
+    import product_page_reader as _ppr, page_only_reader as _por, woo_reader, sitemap_reader
+    lists = [sorted(SHOPS), sorted(FX_SHOPS), sorted(_ppr.LIVE), sorted(_por.LIVE), ["Mach Run"],
+             sorted(woo_reader.SHOPS), sorted(sitemap_reader.SHOPS)]
+    group, k = {}, 0
+    for names in lists:
+        for s in names:
+            group.setdefault(s, k % n)
+            k += 1
+    today_group = datetime.date.today().toordinal() % n
+    SKIP_TODAY.update(s for s, g in group.items() if g != today_group)
+    for d in (SHOPS, FX_SHOPS, woo_reader.SHOPS, sitemap_reader.SHOPS):
+        for s in list(d):
+            if s in SKIP_TODAY:
+                del d[s]
+    _ppr.LIVE = tuple(s for s in _ppr.LIVE if s not in SKIP_TODAY)
+    _por.LIVE = tuple(s for s in _por.LIVE if s not in SKIP_TODAY)
+    print("rotation: group %d of %d today, %d shops to read, %d kept from the last run"
+          % (today_group + 1, n, sum(1 for g in group.values() if g == today_group), len(SKIP_TODAY)))
+# <<< rotation
+
+
 def main():
 
     ap = argparse.ArgumentParser()
@@ -1183,8 +1316,16 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--titles-out", help="write each written row's shop title and SKU here (p/shop_titles.json)")
     a = ap.parse_args()
+    rotate_shops(a)
     if a.cache:
         os.makedirs(a.cache, exist_ok=True)
+    # >>> 20 Dec 2026 (Claude): with 70 more shops the lists are fetched side by side first, one thread per shop (each
+    # still two seconds between its own requests), into a cache for this run only; the shops are then judged one at a
+    # time from that cache exactly as before. A shop whose fetch failed here is simply fetched again in its turn.
+    else:
+        a.cache = tempfile.mkdtemp(prefix="m164prices_")
+        prefetch(a)
+    # <<< 20 Dec 2026
     catalogue = {ln.split("|", 1)[0] for ln in open(a.catalogue, encoding="utf-8") if ln.strip()}
     marques = {ln.split("|", 1)[0]: (ln.rstrip("\n").split("|") + [""] * 4)[3] for ln in open(a.catalogue, encoding="utf-8") if ln.strip()}
     seed = json.load(open(a.seed))                       # shop -> {code: url}
@@ -1286,16 +1427,48 @@ def main():
               % (shop, len(products), stats["in"], stats["sold_out"], stats["not_listed"], stats["new"]))
     fx_refresh(a, catalogue, seed, prev, today, result)
 
-    machrun_refresh(a, catalogue, marques, prev, today, result)
-    page_refresh(a, catalogue, seed, prev, today, result)
-    page_only_refresh(a, catalogue, seed, prev, today, result)   # LD-111 page-only shops (16 Dec 2026)
-    woo_refresh(a, catalogue, seed, prev, today, result)          # WooCommerce shops from Rodrigo's list (20 Dec 2026)
-    sitemap_refresh(a, catalogue, seed, prev, today, result)      # sitemap shops from Rodrigo's list (20 Dec 2026)
+    # Time budget (20 Dec 2026): the job is stopped at 300 minutes and a stopped job saves nothing.
+    # The slow readers run inside PRICE_BUDGET_MIN (default 255) minutes from the start. A reader still
+    # running then is cut short; shops already read keep today's prices, the rest keep their last entry.
+    _budget_end = _T0 + float(os.environ.get("PRICE_BUDGET_MIN", "255")) * 60
+    _left = int(_budget_end - time.time())
+    if _left > 0:
+        signal.signal(signal.SIGALRM, _out_of_time)
+        signal.alarm(_left)
+    for _fn, _args in ((machrun_refresh, (a, catalogue, marques, prev, today, result)),
+                       (page_refresh, (a, catalogue, seed, prev, today, result)),
+                       (page_only_refresh, (a, catalogue, seed, prev, today, result)),   # LD-111 page-only shops (16 Dec 2026)
+                       (woo_refresh, (a, catalogue, seed, prev, today, result)),          # WooCommerce shops from Rodrigo's list (20 Dec 2026)
+                       (sitemap_refresh, (a, catalogue, seed, prev, today, result))):     # sitemap shops from Rodrigo's list (20 Dec 2026)
+        if OUT_OF_TIME[0] or time.time() >= _budget_end:
+            OUT_OF_TIME[0] = True
+            print("out of time: %s not run, its shops keep their last entry" % _fn.__name__)
+            continue
+        try:
+            _fn(*_args)
+        except _OutOfTime:
+            OUT_OF_TIME[0] = True
+            print("out of time during %s: shops it finished keep today's prices, the rest keep their last entry" % _fn.__name__)
+    signal.alarm(0)
+    # shops not read in this run (rotation or time) keep their last entry
+    for _s, _v in prev.get("shops", {}).items():
+        if _s not in result["shops"]:
+            result["shops"][_s] = _v
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}
-        tt = {"v": 1, "updated": result["updated"], "shops": fresh,
-              "stats": {s: STATS[s] for s in fresh if s in STATS}}
+        _stats = {s: STATS[s] for s in fresh if s in STATS}
+        # shops not read today keep their titles from the last run (rotation, 20 Dec 2026)
+        try:
+            _old = json.load(open(a.titles_out, encoding="utf-8")) if os.path.exists(a.titles_out) else {}
+        except Exception:
+            _old = {}
+        for s, v in result["shops"].items():
+            if s not in fresh and v.get("ok") and s in (_old.get("shops") or {}):
+                fresh[s] = _old["shops"][s]
+                if s in (_old.get("stats") or {}):
+                    _stats[s] = _old["stats"][s]
+        tt = {"v": 1, "updated": result["updated"], "shops": fresh, "stats": _stats}
         with open(a.titles_out + ".tmp", "w") as f:
             json.dump(tt, f, separators=(",", ":"), ensure_ascii=False)
         os.replace(a.titles_out + ".tmp", a.titles_out)
@@ -1313,6 +1486,10 @@ def main():
     if not any(v.get("ok") for v in result["shops"].values()):
         print("no shop could be read", file=sys.stderr)
         sys.exit(2)
+    if OUT_OF_TIME[0]:
+        # reader threads cut short may still be waiting on a shop; leave without waiting for them
+        sys.stdout.flush(); sys.stderr.flush()
+        os._exit(0)
 
 
 if __name__ == "__main__":

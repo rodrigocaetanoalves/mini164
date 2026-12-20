@@ -28,6 +28,26 @@ SHOPS = {
     "Darlington Diecast": ("darlingtondiecast.co.uk", "GBP", "GB"),
     "Modelcars24": ("modelcars24.de", "EUR", "DE"),
     "Premium Modelcars": ("premium-modelcars.de", "EUR", "DE"),
+    # second list from Rodrigo (20 Dec 2026, evening)
+    "Diecast64": ("diecast64.gr", "EUR", "GR"),
+    "Modelltoys-Austria": ("modelltoys-austria.at", "EUR", "AT"),
+    "Crazy 4 Diecasts": ("crazy4diecasts.in", "INR", "IN"),
+    "Dazsmodels": ("dazsmodels.co.uk", "GBP", "GB"),
+    "Model Tech Hobbies": ("modeltech.co.za", "ZAR", "ZA"),
+    "Schaal Model Shop": ("schaalmodelshop.nl", "EUR", "NL"),
+    "Toys in Fabula": ("toysinfabula.it", "EUR", "IT"),
+    "Automania India": ("automania.co.in", "INR", "IN"),
+    "Auta164": ("auta164.pl", "PLN", "PL"),
+    "Motoredge": ("motoredge.mx", "MXN", "MX"),
+    "Hot Wheels Spain": ("hotwheelsspain.com", "EUR", "ES"),
+    "Model Cars For Africa": ("modelcarsforafrica.co.za", "ZAR", "ZA"),
+    "Baebe-Shop": ("baebe-shop.com", "INR", "IN"),
+    "Fire Fly Hobbies": ("fireflyhobbies.co.za", "ZAR", "ZA"),
+    "iModels": ("imodels.com.pl", "PLN", "PL"),
+    "CarChamp": ("carchamp.nl", "EUR", "NL"),
+    "Bburago Portugal": ("buragoportugal.pt", "EUR", "PT"),
+    "Jans Modellbiler": ("modellbiler.no", "NOK", "NO"),
+    "Maya Toys": ("mayatoys.in", "INR", "IN"),
 }
 
 
