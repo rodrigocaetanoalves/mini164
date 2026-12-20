@@ -46,8 +46,9 @@ import new_shop_check
 NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Shop", "Phillips Hobbies", "TTC Diecast",
                 "Rails of Sheffield", "Car Model Store", "1zu64", "Bburago", "Treasured Models", "Tarmac Works",
                 "Auto World Store", "J-Car Diecast", "Awesome Diecast", "Mattel Creations",
-                "Model Universe", "Darlington Diecast", "Modelcars24", "Premium Modelcars"}
-OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations"}
+                "Model Universe", "Darlington Diecast", "Modelcars24", "Premium Modelcars",
+                "Corgi", "Modelstore", "FMB", "3000toys"}
+OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations", "Corgi"}
 # <<< shops from Rodrigo's list
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
@@ -103,6 +104,7 @@ SHOP_COUNTRY = {
     "1zu64": "DE", "Bburago": "IT", "Treasured Models": "HK", "Tarmac Works": "HK", "Auto World Store": "US",
     "J-Car Diecast": "US", "Awesome Diecast": "US", "Mattel Creations": "US",
     "Model Universe": "GB", "Darlington Diecast": "GB", "Modelcars24": "DE", "Premium Modelcars": "DE",
+    "Corgi": "GB", "Modelstore": "GB", "FMB": "DE", "3000toys": "US",
     # <<< shops from Rodrigo's list
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
@@ -1089,6 +1091,87 @@ def woo_refresh(a, catalogue, seed, prev, today, result):
 # <<< WooCommerce shops from Rodrigo's list
 
 
+# >>> sitemap shops from Rodrigo's list (20 Dec 2026, Claude): shops with no product feed are read through their own
+# sitemap, only the pages whose address carries one of our codes (tools/sitemap_reader.py). The shops are fetched side by
+# side (one thread each, each keeping its own two seconds between requests), then judged one at a time by read_shop and
+# the name check like every other shop. A shop whose read failed keeps its last good rows, marked stale.
+def sitemap_refresh(a, catalogue, seed, prev, today, result):
+    try:
+        import sitemap_reader
+    except Exception as e:
+        print("sitemap shops OFF (%s)" % e, file=sys.stderr)
+        return
+    import threading
+    for s in sitemap_reader.SHOPS:
+        if a.only and a.only != s and s in prev.get("shops", {}):
+            result["shops"][s] = prev["shops"][s]
+    todo = [s for s in sitemap_reader.SHOPS if not a.only or a.only == s]
+    if not todo:
+        return
+    need = {sitemap_reader.SHOPS[s]["currency"] for s in todo} - {"GBP"}
+    rate_date, rates = fx_rates(need) if need else (None, {})
+    fetched = {}
+
+    def fetch(shop):
+        try:
+            fetched[shop] = sitemap_reader.crawl_shop(shop, catalogue, log=lambda *x: print(*x, file=sys.stderr))
+        except Exception as e:
+            fetched[shop] = ([], {"complete": False, "errors": [type(e).__name__]})
+    threads = [threading.Thread(target=fetch, args=(s,)) for s in todo]
+    [t.start() for t in threads]
+    [t.join() for t in threads]
+    saved_crawl, saved_url = crawl, Collector.url_of
+    for shop in todo:
+        cfg = sitemap_reader.SHOPS[shop]
+        host, cur = cfg["host"], cfg["currency"]
+        old = prev.get("shops", {}).get(shop, {})
+        rate = 1.0 if cur == "GBP" else rates.get(cur)
+        products, sinfo = fetched.get(shop, ([], {"complete": False}))
+        entry, info = None, "the exchange rate could not be read"
+        if not sinfo.get("complete") or not products:
+            info = "the shop's pages did not come back (%s)" % ("; ".join(sinfo.get("errors") or ["nothing read"])[:160])
+        elif rate:
+            url_map = {}
+            for p in products:
+                url_map[(host, p["handle"])] = p["url"]
+                TITLE_OF[(host, p["handle"])] = p["title"]
+            globals()["crawl"] = lambda h, cache=None, collections=None, currency=None, _p=products: _p
+            Collector.url_of = lambda self, h, _m=url_map: _m.get((self.host, h), "https://%s/" % self.host)
+            orig = (lambda price, url: [round(price, 2), url]) if cur == "GBP" else (lambda price, url, _r=rate: [to_gbp(price, _r), url, round(price, 2)])
+            try:
+                entry, info = read_shop(shop, host, cur, catalogue, seed, prev, today, None, orig, None)
+            finally:
+                globals()["crawl"] = saved_crawl
+                Collector.url_of = saved_url
+        if entry is not None:
+            if cur != "GBP":
+                entry.update({"fx": True, "currency": cur, "rate": rate, "rate_date": rate_date,
+                              "rate_source": "ECB reference rate via frankfurter.dev"})
+            result["shops"][shop] = entry
+            print("%-22s %5d pages | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock | %s"
+                  % (shop, entry["products"], info["in"], info["sold_out"], info["not_listed"], info["new"], cur))
+            continue
+        print(shop, "NOT READ:", info, file=sys.stderr)
+        kept = {"ok": False, "why": info}
+        if cur != "GBP":
+            kept.update({"fx": True, "currency": cur})
+        if old.get("ok") or (old.get("in") and old.get("checked")):
+            kept["checked"] = old.get("checked")
+            kept["out"] = old.get("out", {})
+            kept["stale"] = True
+            for k in ("in", "sp"):
+                if k in old:
+                    kept[k] = old[k]
+            if cur != "GBP":
+                kept.update({"rate": old.get("rate"), "rate_date": old.get("rate_date")})
+        else:
+            if cur != "GBP":
+                kept["fx"] = False
+            kept["asof"] = old.get("asof")
+        result["shops"][shop] = kept
+# <<< sitemap shops from Rodrigo's list
+
+
 def main():
 
     ap = argparse.ArgumentParser()
@@ -1207,6 +1290,7 @@ def main():
     page_refresh(a, catalogue, seed, prev, today, result)
     page_only_refresh(a, catalogue, seed, prev, today, result)   # LD-111 page-only shops (16 Dec 2026)
     woo_refresh(a, catalogue, seed, prev, today, result)          # WooCommerce shops from Rodrigo's list (20 Dec 2026)
+    sitemap_refresh(a, catalogue, seed, prev, today, result)      # sitemap shops from Rodrigo's list (20 Dec 2026)
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}

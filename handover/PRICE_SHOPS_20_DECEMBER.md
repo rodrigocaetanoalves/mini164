@@ -75,3 +75,20 @@ numbers clash with other makers' codes, nothing passed the name check); Solido a
 Anticsonline, Raceland, Modellauto18, Tacot and CK Modelcars (their addresses carry their own product numbers, or no
 price in the page data; each would need its own reader). Minichamps' own shop lists about 25,000 of our codes, too many
 pages to read each day this way; it needs a list-page reader.
+
+## Second list from Rodrigo (20 Dec 2026, evening): 69 more shops
+
+Rodrigo sent about 400 more shop addresses. 246 not already tried were checked (robots.txt, then a public Shopify or
+WooCommerce product list). 102 had one; each was given a trial read and the name check. Added: every shop with 20 or
+more of our cars in stock after the name check, priced in a currency the ECB publishes. That is 50 Shopify shops
+(6 in pounds, 44 converted) and 19 WooCommerce shops, about 36,000 in-stock listings on the trial read. Biggest:
+SD Modelcar (RO), Model Car Planet (LT), Canadian Die Cast, Grand Prix Models, NyeModelbiler (DK), Anthony's
+Diecasts (AU), Nice Car Collection (CA), Diecast64 (GR), Modelltoys-Austria, Constellation Hobbies (NZ),
+Crazy 4 Diecasts (IN), Dazsmodels, Model Tech Hobbies (ZA).
+
+Not added: shops priced in dirhams, Colombian or Chilean pesos, soles or Taiwan dollars (no ECB rate); shops with
+fewer than 20 of our cars in stock; whole 25,000-product lists for a handful of cars (Jix Hobbies, Japan Figure, TMC);
+KJB Models (sells second-hand stock alongside new); shops that block automated requests or have no product list.
+
+To keep the twice-daily job short, every Shopify shop's list is now fetched side by side first (16 at a time, each shop
+still two seconds between its own requests) into a cache for that run, then the shops are judged one by one as before.
