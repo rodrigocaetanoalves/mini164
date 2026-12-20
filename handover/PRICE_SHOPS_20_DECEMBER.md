@@ -56,3 +56,22 @@ when the shop's listing names the same car and the maker. RM Toys and Rails of S
 | Modelcars24 | DE | EUR | 329 | 8 |
 | Premium Modelcars | DE | EUR | 446 | 388 (its own plain-number stock codes) |
 | Darlington Diecast | GB | GBP | 9 | 0 |
+
+## Added later on 20 Dec: shops read through their own sitemap (tools/sitemap_reader.py)
+
+These have no product feed. Their sitemap (named in robots.txt) lists every product page; only the pages whose web
+address carries one of our codes are read, for the shop's own published price and stock. Read side by side, one thread
+per shop, two seconds between requests to each shop, a daily cap per shop. Trial read of about 80 pages each:
+
+| Shop | Country | Currency | Our codes in its addresses | In stock on the trial | Passed the name check |
+|---|---|---|---|---|---|
+| Corgi (maker's own shop) | GB | GBP | 342 | 24 of 82 | 24 |
+| Modelstore | GB | GBP | 217 | 43 of 87 | 35 |
+| FMB | DE | EUR | 502 | 50 of 85 | 27 |
+| 3000toys | US | USD | 1,446 | 54 of 88 | 43 |
+
+Expected in daily use: roughly 1,000 priced cars across the four. Tried and left out: Norev (its own five-digit
+numbers clash with other makers' codes, nothing passed the name check); Solido and GTS (no price on their pages);
+Anticsonline, Raceland, Modellauto18, Tacot and CK Modelcars (their addresses carry their own product numbers, or no
+price in the page data; each would need its own reader). Minichamps' own shop lists about 25,000 of our codes, too many
+pages to read each day this way; it needs a list-page reader.
