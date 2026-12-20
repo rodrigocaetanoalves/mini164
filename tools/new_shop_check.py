@@ -89,8 +89,12 @@ def same_car(code, shop_title, vendor, own_shop=False):
 def filter_entry(shop, host, entry, products, title_of, titles, own_shop=False):
     """Drop rows whose listing does not name the same car. -> number dropped."""
     vendor = {p.get("handle") or "": p.get("vendor") or "" for p in products}
+    by_url = {p["url"]: p for p in products if p.get("url")}   # shops whose pages are not /products/<handle>
 
     def ok(code, url):
+        p = by_url.get(url or "")
+        if p is not None:
+            return same_car(code, p.get("title") or "", p.get("vendor") or "", own_shop)
         m = re.search(r"/products/([^/?#]+)", url or "")
         h = m.group(1) if m else ""
         return same_car(code, title_of.get((host, h), ""), vendor.get(h, ""), own_shop)

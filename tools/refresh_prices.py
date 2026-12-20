@@ -45,7 +45,8 @@ import manual_prices   # 18 Dec 2026: shop lists sent by hand (Gadsby's)
 import new_shop_check
 NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Shop", "Phillips Hobbies", "TTC Diecast",
                 "Rails of Sheffield", "Car Model Store", "1zu64", "Bburago", "Treasured Models", "Tarmac Works",
-                "Auto World Store", "J-Car Diecast", "Awesome Diecast", "Mattel Creations"}
+                "Auto World Store", "J-Car Diecast", "Awesome Diecast", "Mattel Creations",
+                "Model Universe", "Darlington Diecast", "Modelcars24", "Premium Modelcars"}
 OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations"}
 # <<< shops from Rodrigo's list
 
@@ -101,6 +102,7 @@ SHOP_COUNTRY = {
     "TTC Diecast": "GB", "Rails of Sheffield": "GB", "Car Model Store": "GB",
     "1zu64": "DE", "Bburago": "IT", "Treasured Models": "HK", "Tarmac Works": "HK", "Auto World Store": "US",
     "J-Car Diecast": "US", "Awesome Diecast": "US", "Mattel Creations": "US",
+    "Model Universe": "GB", "Darlington Diecast": "GB", "Modelcars24": "DE", "Premium Modelcars": "DE",
     # <<< shops from Rodrigo's list
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
@@ -1009,6 +1011,84 @@ def drop_keys_not_live(result, titles_path, catalogue):
 # <<< LD-119
 
 
+# >>> WooCommerce shops from Rodrigo's list (20 Dec 2026, Claude): tools/woo_reader.py reads the public Store API
+# (robots.txt first, two seconds between requests) and returns Shopify-shaped products, judged by read_shop and the
+# name check like every other shop. A shop whose list did not all come back keeps its last good rows, marked stale.
+def woo_refresh(a, catalogue, seed, prev, today, result):
+    try:
+        import woo_reader
+    except Exception as e:
+        print("WooCommerce shops OFF (%s)" % e, file=sys.stderr)
+        return
+    for s in woo_reader.SHOPS:
+        if a.only and a.only != s and s in prev.get("shops", {}):
+            result["shops"][s] = prev["shops"][s]
+    todo = [s for s in woo_reader.SHOPS if not a.only or a.only == s]
+    if not todo:
+        return
+    need = {woo_reader.SHOPS[s][1] for s in todo} - {"GBP"}
+    rate_date, rates = fx_rates(need) if need else (None, {})
+    saved_crawl, saved_url = crawl, Collector.url_of
+    for shop in todo:
+        host, cur, _cc = woo_reader.SHOPS[shop]
+        old = prev.get("shops", {}).get(shop, {})
+        rate = 1.0 if cur == "GBP" else rates.get(cur)
+        entry, info, products = None, "the exchange rate could not be read", []
+        if rate:
+            try:
+                products, winfo = woo_reader.crawl_shop(shop, a.cache)
+            except Exception as e:
+                products, winfo = [], {"complete": False, "errors": [type(e).__name__]}
+            if not winfo.get("complete"):
+                info = "the product list did not all come back (%s)" % ("; ".join(winfo.get("errors") or ["incomplete"])[:160])
+            else:
+                url_map = {}
+                for p in products:
+                    url_map[(host, p["handle"])] = p["url"]
+                    TITLE_OF[(host, p["handle"])] = p["title"]
+                    fl = listing_tags.desc_flags(p.get("body_html"))
+                    if fl:
+                        DESC_FLAGS[(host, p["handle"])] = fl
+                globals()["crawl"] = lambda h, cache=None, collections=None, currency=None, _p=products: _p
+                Collector.url_of = lambda self, h, _m=url_map: _m.get((self.host, h), "https://%s/product/%s/" % (self.host, h))
+                if cur == "GBP":
+                    orig = lambda price, url: [round(price, 2), url]
+                else:
+                    orig = lambda price, url, _r=rate: [to_gbp(price, _r), url, round(price, 2)]
+                try:
+                    entry, info = read_shop(shop, host, cur, catalogue, seed, prev, today, None, orig, None)
+                finally:
+                    globals()["crawl"] = saved_crawl
+                    Collector.url_of = saved_url
+        if entry is not None:
+            if cur != "GBP":
+                entry.update({"fx": True, "currency": cur, "rate": rate, "rate_date": rate_date,
+                              "rate_source": "ECB reference rate via frankfurter.dev"})
+            result["shops"][shop] = entry
+            print("%-22s %5d products | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock | %s"
+                  % (shop, entry["products"], info["in"], info["sold_out"], info["not_listed"], info["new"], cur))
+            continue
+        print(shop, "NOT READ:", info, file=sys.stderr)
+        kept = {"ok": False, "why": info}
+        if cur != "GBP":
+            kept.update({"fx": True, "currency": cur})
+        if old.get("ok") or (old.get("in") and old.get("checked")):
+            kept["checked"] = old.get("checked")
+            kept["out"] = old.get("out", {})
+            kept["stale"] = True
+            for k in ("in", "sp"):
+                if k in old:
+                    kept[k] = old[k]
+            if cur != "GBP":
+                kept.update({"rate": old.get("rate"), "rate_date": old.get("rate_date")})
+        else:
+            if cur != "GBP":
+                kept["fx"] = False
+            kept["asof"] = old.get("asof")
+        result["shops"][shop] = kept
+# <<< WooCommerce shops from Rodrigo's list
+
+
 def main():
 
     ap = argparse.ArgumentParser()
@@ -1126,6 +1206,7 @@ def main():
     machrun_refresh(a, catalogue, marques, prev, today, result)
     page_refresh(a, catalogue, seed, prev, today, result)
     page_only_refresh(a, catalogue, seed, prev, today, result)   # LD-111 page-only shops (16 Dec 2026)
+    woo_refresh(a, catalogue, seed, prev, today, result)          # WooCommerce shops from Rodrigo's list (20 Dec 2026)
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}

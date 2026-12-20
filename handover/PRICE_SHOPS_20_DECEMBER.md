@@ -37,8 +37,8 @@ when the shop's listing names the same car and the maker. RM Toys and Rails of S
 
 - Shopify, but 0 or 1 of our cars: Maqio, HW Models, X Scale Model Store, Bumble and Twig, Pezzas Trains.
   Diecast Model Store returned an empty product list.
-- WooCommerce shops (need a small reader each, like Mach Run's; next step): Model Universe, Darlington Diecast,
-  Little Bolide, Looksmart, Modelcars24, Premium Modelcars.
+- WooCommerce: Little Bolide (its list times out page after page, so it would slow the whole job) and Looksmart
+  (none of our cars in stock). The other four were added, see below.
 - Blocked automated requests (403 or a bot wall): AmiAmi, 1999.co.jp, Hamleys, Smyths, The Toy Shop, Toyville,
   RC Mart, Hobbydigi, Loisir et Miniature, Miniatures Minichamps, Scalefarm. Gadsby's stays on its manual list.
 - No public product list (ordinary web shops; would need the page reader, shop by shop): CK Modelcars, Raceland,
@@ -47,3 +47,12 @@ when the shop's listing names the same car and the maker. RM Toys and Rails of S
 - Marketplaces and second-hand sites are not read by rule: Amazon, Rakuten, Mandarake, Suruga-ya.
 - Did not answer at all from here: Buckie Model Centre, Kleiss, Modelsshop.eu, Ignition Model, Mini-car.jp,
   Laudo Racing, Carmodelz, Automodelli, Diecastalk.
+
+## Added later on 20 Dec: WooCommerce shops (tools/woo_reader.py, public Store API, same rules)
+
+| Shop | Country | Currency | In stock, ours | Not written by the name check |
+|---|---|---|---|---|
+| Model Universe | GB | GBP | 947 | 7 |
+| Modelcars24 | DE | EUR | 329 | 8 |
+| Premium Modelcars | DE | EUR | 446 | 388 (its own plain-number stock codes) |
+| Darlington Diecast | GB | GBP | 9 | 0 |
