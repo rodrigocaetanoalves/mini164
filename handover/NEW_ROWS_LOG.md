@@ -10447,3 +10447,7 @@ Shelf stays 95,424; nothing hidden or added. New Hot Wheels ranges, all moved ou
 ## 20 Dec 2026, photos for 690 more cars from the new price shops (Claude)
 
 Shelf stays 95,424. Photos from the product data of the shops added on 20 Dec (only listings that passed the name check), 600 px WebP. Biggest gains: Minichamps (about 400), Greenlight, Corgi, BBR. Left out after looking at every image: 13 pictures of the real car or artist renders instead of the model (BBR, Looksmart), and 6 where one picture served two different cars (VA14307A/B, Looksmart 1:18 and 1:43 Ferrari F1).
+
+## 20 Dec 2026, photos for 1,120 more cars from the second list of shops (Claude)
+
+Shelf stays 95,424. Photos from the product data of the 69 shops added from Rodrigo's second list (only listings that passed the name check), 600 px WebP. Biggest gains: Minichamps 360, Greenlight 259, Hot Wheels 56, BM Creations 56, Corgi 43, IXO 40, Maisto 33. Left out after looking at every image: 107 too small, 334 where one picture served more than one car, and 39 that showed the real car, the driver, artist renders or a release poster with several cars instead of the model (BBR P18 Ferraris and Paganis, Minichamps F1 drivers, Demon King and Pop Race posters, BM Creations release sheets).
