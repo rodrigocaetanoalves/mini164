@@ -1,0 +1,17 @@
+{
+  "code": "A1800806",
+  "brand": "ACME Muscle Cars",
+  "brands_list": [
+    "ACME"
+  ],
+  "brands": "ACME",
+  "marque": "Fiat",
+  "title": "Fiat Altered Dragster \"Super Rat\"",
+  "scale": "1:18",
+  "released": 1,
+  "e": 1,
+  "k": 0,
+  "is_set": 0,
+  "source": "shop",
+  "photo": true
+}
