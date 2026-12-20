@@ -41,6 +41,13 @@ except ImportError:
 import shop_robots
 import listing_tags
 import manual_prices   # 18 Dec 2026: shop lists sent by hand (Gadsby's)
+# >>> shops from Rodrigo's list (20 Dec 2026): every row from these shops must name the same car
+import new_shop_check
+NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Shop", "Phillips Hobbies", "TTC Diecast",
+                "Rails of Sheffield", "Car Model Store", "1zu64", "Bburago", "Treasured Models", "Tarmac Works",
+                "Auto World Store", "J-Car Diecast", "Awesome Diecast", "Mattel Creations"}
+OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations"}
+# <<< shops from Rodrigo's list
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
       "Accept": "application/json"}
@@ -61,6 +68,18 @@ SHOPS = {
     "Mini Toy Sensei": "minitoysensei.co.uk",
     "PK Diecast": "pkdiecast.com",
     "Spider-Lily Toys": "spiderlilytoys.co.uk",
+    # >>> shops from Rodrigo's list (20 Dec 2026, Claude, Rodrigo asked for them on 20 Dec). Shopify public
+    # products.json, robots.txt allows it, prices in pounds. Every row is name-checked (tools/new_shop_check.py).
+    # Not added (no Shopify or WooCommerce list, a bot wall, or 0 to 1 cars of ours): see handover/PRICE_SHOPS_20_DECEMBER.md.
+    "RM Toys": "rmtoys.co.uk",
+    "Oxford Diecast": "oxforddiecast.co.uk",
+    "Superfast Diecast": "superfastdiecast.co.uk",
+    "Mini Model Shop": "minimodelshop.com",
+    "Phillips Hobbies": "phillipshobbies.co.uk",
+    "TTC Diecast": "ttcdiecast.com",
+    "Rails of Sheffield": "railsofsheffield.com",
+    "Car Model Store": "carmodelstore.co.uk",
+    # <<< shops from Rodrigo's list
 }
 # shop name -> ISO 3166 alpha-2 country of the shop, checked against each shop's own site
 # (contact page or /meta.json). The app groups Where to buy by this. Never used to hide a shop.
@@ -77,6 +96,12 @@ SHOP_COUNTRY = {
     # >>> LD-113 (15 Dec 2026, Rodrigo approved 19:55 UK): KidBX, Berlin. Not the Japanese KidBox.
     "KidBX": "DE",
     # <<< LD-113
+    # >>> shops from Rodrigo's list (20 Dec 2026), from each shop's own /meta.json
+    "RM Toys": "GB", "Oxford Diecast": "GB", "Superfast Diecast": "GB", "Mini Model Shop": "GB", "Phillips Hobbies": "GB",
+    "TTC Diecast": "GB", "Rails of Sheffield": "GB", "Car Model Store": "GB",
+    "1zu64": "DE", "Bburago": "IT", "Treasured Models": "HK", "Tarmac Works": "HK", "Auto World Store": "US",
+    "J-Car Diecast": "US", "Awesome Diecast": "US", "Mattel Creations": "US",
+    # <<< shops from Rodrigo's list
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
     "O Mundo das Minis": "BR", "Artminis": "BR", "Star Hobby": "JP",
@@ -104,6 +129,16 @@ FX_SHOPS = {
     "Scale Arts": ("scalearts.in", "INR"),
     "Hobby Shoppy": ("www.hobbyshoppy.in", "INR"),
     # <<< asia shops
+    # >>> shops from Rodrigo's list (20 Dec 2026): Shopify public products.json in the shop's own currency
+    "1zu64": ("einszu64.de", "EUR"),
+    "Bburago": ("bburago.com", "EUR"),
+    "Treasured Models": ("treasuredmodels.com", "HKD"),
+    "Tarmac Works": ("www.tarmacworks.com", "USD"),
+    "Auto World Store": ("autoworldstore.com", "USD"),
+    "J-Car Diecast": ("jcardiecast.com", "USD"),
+    "Awesome Diecast": ("awesomediecast.com", "USD"),
+    "Mattel Creations": ("creations.mattel.com", "USD"),
+    # <<< shops from Rodrigo's list
 }
 RATES_URL = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=%s"
 
@@ -502,7 +537,11 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
             col.add(code, recs, False)
     col.run()
     count_matched(shop, products, list(by_sku.values()) + list(by_token.values()))
-    return col.entry(today, len(products)), col.stats
+    _e = col.entry(today, len(products))
+    if shop in NAME_CHECKED:   # shops from Rodrigo's list (20 Dec 2026)
+        _d = new_shop_check.filter_entry(shop, host, _e, products, TITLE_OF, TITLES, shop in OWN_MAKER_SHOP)
+        print("  name check %-22s %4d rows not written (the listing names another car)" % (shop, _d))
+    return _e, col.stats
 
 
 def fx_refresh(a, catalogue, seed, prev, today, result):
@@ -1077,6 +1116,9 @@ def main():
         stats = col.stats
         count_matched(shop, products, [[r] for r in by_sku.values()] + list(by_token.values()))
         result["shops"][shop] = col.entry(today, len(products))
+        if shop in NAME_CHECKED:   # shops from Rodrigo's list (20 Dec 2026)
+            _d = new_shop_check.filter_entry(shop, host, result["shops"][shop], products, TITLE_OF, TITLES, shop in OWN_MAKER_SHOP)
+            print("  name check %-22s %4d rows not written (the listing names another car)" % (shop, _d))
         print("%-22s %5d products | listed before: %4d priced now, %4d sold out, %4d not listed | %4d newly found in stock"
               % (shop, len(products), stats["in"], stats["sold_out"], stats["not_listed"], stats["new"]))
     fx_refresh(a, catalogue, seed, prev, today, result)
