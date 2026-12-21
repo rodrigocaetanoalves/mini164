@@ -2567,10 +2567,9 @@ PR640231|Pop Race|Pop Race|Mitsubishi|1:64||1|0|0|||18.0|0
 PR640175|Pop Race|Pop Race|Lamborghini|1:64||1|0|0|||18.0|0
 PR640135|Pop Race|Pop Race|Nissan|1:64||1|0|0|||18.0|0
 PR640105|Pop Race|Pop Race|Volkswagen|1:64||1|0|0|||18.0|0
-XCT-4562129858734|XCarToys|XCarToys|XPENG|1:64||1|0|0|||12.0|0
+XCT-T11-21|XCarToys|XCarToys|XPENG|1:64||1|0|0|||12.0|0
 XCT-4562129854637|XCarToys|XCarToys|Honda|1:64||1|0|0|||12.0|0
-XCT-4562129854682|XCarToys|XCarToys|Hongqi|1:64||1|0|0|||12.0|0
-XCT-4562129858239|XCarToys|XCarToys|JMC|1:64||1|0|0|||12.0|0
+XCT-T26-04|XCarToys|XCarToys|Hongqi|1:64||1|0|0|||12.0|0
 XCT-4562129858055|XCarToys|XCarToys|Hongqi|1:64||1|0|0|||12.0|0
 XCT-6973027522616|XCarToys|XCarToys|Other|1:64||1|0|0|||12.0|0
 29725|Time Micro|Time Micro|Nissan|1:64||1|0|0|||15.0|0
