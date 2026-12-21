@@ -10507,3 +10507,7 @@ Shelf 100,341 to 100,520. Added 179 catalogue rows from the verified Claude-shop
 ## 21 Dec 2026, Claude shops Wave 4 missing catalogue photos
 
 Shelf stays 100,520. Photos added for 393 Auto World catalogue IDs that had none, from the prepared 600 px white-background WebP set (390 at 1:64, 3 at 1:18). None were skipped. Bundle `p/app-79c790797adc.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 5 missing catalogue photos
+
+Shelf stays 100,520. Photos added for 383 M2 Machines catalogue IDs that had none, from the prepared 600 px white-background WebP set (375 at 1:64, 8 at 1:24). None were skipped. Bundle `p/app-00e9f32a4b31.js`. `p/prices.json` left as it is.
