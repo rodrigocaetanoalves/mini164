@@ -1,0 +1,19 @@
+{
+  "code": "03065",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Mazda",
+  "title": "MAZDA RX-7 \"FAST AND FURIOUS\" 1993 WHITE",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/03065.webp",
+  "scale": "1:24"
+}

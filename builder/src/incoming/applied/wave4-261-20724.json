@@ -1,0 +1,19 @@
+{
+  "code": "20724",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Opel",
+  "title": "Opel Admiral B, White",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/20724.webp",
+  "scale": "1:87"
+}

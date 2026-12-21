@@ -1,0 +1,19 @@
+{
+  "code": "28600",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Saab",
+  "title": "Saab 92, Burgundy",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/28600.webp",
+  "scale": "1:87"
+}

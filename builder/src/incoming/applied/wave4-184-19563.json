@@ -1,0 +1,19 @@
+{
+  "code": "19563",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Ford",
+  "title": "Ford Capri III 1978, Dark grey metallic",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/19563.webp",
+  "scale": "1:87"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "30943",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Batmobile",
+  "title": "Batmobile, Batman The Animated Series",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/30943.webp",
+  "scale": "1:24"
+}

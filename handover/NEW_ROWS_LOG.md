@@ -10511,3 +10511,7 @@ Shelf stays 100,520. Photos added for 393 Auto World catalogue IDs that had none
 ## 21 Dec 2026, Claude shops Wave 5 missing catalogue photos
 
 Shelf stays 100,520. Photos added for 383 M2 Machines catalogue IDs that had none, from the prepared 600 px white-background WebP set (375 at 1:64, 8 at 1:24). None were skipped. Bundle `p/app-00e9f32a4b31.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 4: 627 rows and photos
+
+Shelf 100,520 to 101,147. Added 627 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. Skipped `13301` (Brekina Mercedes-Benz L206D “Brandweer Schiphol”, Yellow): that ID is already live as Premium Classixxs `13301`, live Brekina IDs are unprefixed SKUs, and `13301.webp` already belongs to the Premium Classixxs row. Scales kept as staged: 1:87 (563), 1:24 (24), 1:18 (18), 1:32 (12), 1:50 (7), 1:34 (2), 1:43 (1). No new maker range needed registering in `RANGE_OWNER`. Bundle `p/app-90c5c62012e3.js`. `p/prices.json` left as it is.

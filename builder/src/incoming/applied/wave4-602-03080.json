@@ -1,0 +1,19 @@
+{
+  "code": "03080",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Porsche",
+  "title": "BRIAN'S PORSCHE 996 GT3 RS \"FAST & FURIOUS\" BLUE",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/03080.webp",
+  "scale": "1:24"
+}

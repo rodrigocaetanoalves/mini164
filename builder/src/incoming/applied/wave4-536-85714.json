@@ -1,0 +1,19 @@
+{
+  "code": "85714",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Peterbilt",
+  "title": "Peterbilt 359, White/blue",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/85714.webp",
+  "scale": "1:87"
+}

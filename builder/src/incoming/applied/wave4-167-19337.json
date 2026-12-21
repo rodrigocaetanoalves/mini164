@@ -1,0 +1,19 @@
+{
+  "code": "19337",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Ford",
+  "title": "FORD Anglia 1959, Dark blue with white roof",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/19337.webp",
+  "scale": "1:87"
+}

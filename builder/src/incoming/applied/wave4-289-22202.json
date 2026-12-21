@@ -1,0 +1,19 @@
+{
+  "code": "22202",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Fiat",
+  "title": "NSU-Fiat 1100 Spezial, Dark green",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/22202.webp",
+  "scale": "1:87"
+}

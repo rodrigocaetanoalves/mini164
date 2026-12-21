@@ -1,0 +1,19 @@
+{
+  "code": "31601",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Pontiac",
+  "title": "Pontiac Firebird 1977",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/31601.webp",
+  "scale": "1:24"
+}

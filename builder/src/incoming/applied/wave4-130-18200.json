@@ -1,0 +1,19 @@
+{
+  "code": "18200",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Ford",
+  "title": "Ford Thunderbird Cabrio, White/blue",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/18200.webp",
+  "scale": "1:87"
+}

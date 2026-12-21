@@ -1,0 +1,19 @@
+{
+  "code": "85736",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Kenworth",
+  "title": "Kenworth K 100 Aerodyne, Blue/red STP racing team",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/85736.webp",
+  "scale": "1:87"
+}

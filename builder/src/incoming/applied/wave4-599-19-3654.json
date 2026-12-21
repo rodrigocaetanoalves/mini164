@@ -1,0 +1,19 @@
+{
+  "code": "19-3654",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Mack",
+  "title": "1929 MACK AK DUMP TRUCK",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/19-3654.webp",
+  "scale": "1:34"
+}

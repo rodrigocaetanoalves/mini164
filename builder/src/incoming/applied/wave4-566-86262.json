@@ -1,0 +1,19 @@
+{
+  "code": "86262",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Kenworth",
+  "title": "Kenworth W900 car transporter, Ochre yellow",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/86262.webp",
+  "scale": "1:87"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "18025",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Chevrolet",
+  "title": "Chevrolet Corvette C2, Black",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/18025.webp",
+  "scale": "1:87"
+}

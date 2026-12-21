@@ -1,0 +1,19 @@
+{
+  "code": "86330",
+  "brand": "Brekina",
+  "brands_list": [
+    "Brekina"
+  ],
+  "brands": "Brekina",
+  "marque": "Ford",
+  "title": "FORD C-series trekker, Tractor; red",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/86330.webp",
+  "scale": "1:87"
+}

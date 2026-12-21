@@ -1,0 +1,19 @@
+{
+  "code": "18-3764",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Mack",
+  "title": "Mack L Rear Load \"Allied Waste\" Garbage Truck",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave4/webp/18-3764.webp",
+  "scale": "1:34"
+}
