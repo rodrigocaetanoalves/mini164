@@ -1,0 +1,19 @@
+{
+  "code": "TSM114320",
+  "brand": "TSM Model",
+  "brands_list": [
+    "TSM Model"
+  ],
+  "brands": "TSM Model",
+  "marque": "Rolls-Royce",
+  "title": "1949 Rolls Royce Silver Dawn - Silver",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/TSM114320.webp",
+  "scale": "1:43"
+}

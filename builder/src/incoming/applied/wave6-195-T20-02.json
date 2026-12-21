@@ -1,0 +1,19 @@
+{
+  "code": "T20-02",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "iCAR",
+  "title": "iCAR V23 - Metallic Silver",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/T20-02.webp",
+  "scale": "1:64"
+}

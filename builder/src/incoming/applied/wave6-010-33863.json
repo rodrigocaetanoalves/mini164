@@ -1,0 +1,19 @@
+{
+  "code": "33863",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "1969 Chevrolet Corvette Stingray ZL-1 Gold Metallic",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/33863.webp",
+  "scale": "1:24"
+}

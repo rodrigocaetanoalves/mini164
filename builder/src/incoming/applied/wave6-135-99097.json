@@ -1,0 +1,19 @@
+{
+  "code": "99097",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Nissan",
+  "title": "Datsun 510 1973",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/99097.webp",
+  "scale": "1:24"
+}

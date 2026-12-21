@@ -1,0 +1,19 @@
+{
+  "code": "34303",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "1969 Chevrolet C10 Stepside Lowriders",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/34303.webp",
+  "scale": "1:24"
+}

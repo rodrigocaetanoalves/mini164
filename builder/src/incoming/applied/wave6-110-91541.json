@@ -1,0 +1,19 @@
+{
+  "code": "91541",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Cadillac",
+  "title": "1963 Cadillac Series 62, Scarface",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/91541.webp",
+  "scale": "1:64"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "99382",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "Chevrolet Camaro Concept 2006 \"Bumblebee - Transformers\"",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/99382.webp",
+  "scale": "1:24"
+}

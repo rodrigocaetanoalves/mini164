@@ -1,0 +1,19 @@
+{
+  "code": "99389",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Ford",
+  "title": "Ford GT 2017",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/99389.webp",
+  "scale": "1:24"
+}

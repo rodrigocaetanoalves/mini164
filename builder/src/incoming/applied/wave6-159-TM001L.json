@@ -1,0 +1,19 @@
+{
+  "code": "TM001L",
+  "brand": "Make Up",
+  "brands_list": [
+    "Make Up"
+  ],
+  "brands": "Make Up",
+  "marque": "Porsche",
+  "title": "Porsche Singer 911 (964) Coupe",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/TM001L.webp",
+  "scale": "1:64"
+}

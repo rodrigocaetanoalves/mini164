@@ -1,0 +1,19 @@
+{
+  "code": "113100001",
+  "brand": "Kilo Works",
+  "brands_list": [
+    "Kilo Works"
+  ],
+  "brands": "Kilo Works",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes-AMG GT63 SE Performance (Silver Chrome)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/113100001.webp",
+  "scale": "1:64"
+}

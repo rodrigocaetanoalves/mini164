@@ -1,0 +1,19 @@
+{
+  "code": "98713",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Other",
+  "title": "Batmobile Batman Forever",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/98713.webp",
+  "scale": "1:24"
+}

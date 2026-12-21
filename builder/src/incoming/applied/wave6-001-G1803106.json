@@ -1,0 +1,19 @@
+{
+  "code": "G1803106",
+  "brand": "ACME",
+  "brands_list": [
+    "ACME"
+  ],
+  "brands": "ACME",
+  "marque": "Plymouth",
+  "title": "Plymouth Road Runner 1970 \"Pork Chops\"",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/G1803106.webp",
+  "scale": "1:18"
+}

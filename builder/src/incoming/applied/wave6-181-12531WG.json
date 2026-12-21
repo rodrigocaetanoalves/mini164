@@ -1,0 +1,19 @@
+{
+  "code": "12531WG",
+  "brand": "Welly",
+  "brands_list": [
+    "Welly"
+  ],
+  "brands": "Welly",
+  "marque": "Volkswagen",
+  "title": "1962 Volkswagen Classical Bus",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/12531WG.webp",
+  "scale": "1:18"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "34203",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "1979 Chevrolet Camaro Z28 Police Black and White",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/34203.webp",
+  "scale": "1:24"
+}

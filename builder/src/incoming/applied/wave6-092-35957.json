@@ -1,0 +1,19 @@
+{
+  "code": "35957",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Mazda",
+  "title": "1993 Mazda RX-7 HKS Power Yellow",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/35957.webp",
+  "scale": "1:24"
+}

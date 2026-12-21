@@ -1,0 +1,19 @@
+{
+  "code": "34208",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "1966 Chevrolet Corvette Silver Metallic",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/34208.webp",
+  "scale": "1:24"
+}

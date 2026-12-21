@@ -1,0 +1,19 @@
+{
+  "code": "MH033RA",
+  "brand": "MotorHelix",
+  "brands_list": [
+    "MotorHelix"
+  ],
+  "brands": "MotorHelix",
+  "marque": "Alfa Romeo",
+  "title": "Alfa Romeo 8C Competizione Alfa Red",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/MH033RA.webp",
+  "scale": "1:18"
+}

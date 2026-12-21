@@ -1,0 +1,19 @@
+{
+  "code": "Y11-05",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Audi",
+  "title": "Audi A6(C5) - Dark Blue",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/Y11-05.webp",
+  "scale": "1:64"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "97171",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "Chevrolet Camaro 1967 Big Time Muscle",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/97171.webp",
+  "scale": "1:24"
+}

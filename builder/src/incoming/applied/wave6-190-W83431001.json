@@ -1,0 +1,19 @@
+{
+  "code": "W83431001",
+  "brand": "Werk83",
+  "brands_list": [
+    "Werk83"
+  ],
+  "brands": "Werk83",
+  "marque": "Kenworth",
+  "title": "Kenworth W925 Semi-trailer truck \"Smokey and the Bandit\" (1977)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/W83431001.webp",
+  "scale": "1:43"
+}

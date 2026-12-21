@@ -1,0 +1,19 @@
+{
+  "code": "31226N",
+  "brand": "Welly",
+  "brands_list": [
+    "Welly"
+  ],
+  "brands": "Welly",
+  "marque": "Chevrolet",
+  "title": "1970 Chevrolet chevelle SS - Blue/White",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/31226N.webp",
+  "scale": "1:18"
+}

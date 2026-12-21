@@ -1,0 +1,19 @@
+{
+  "code": "35025",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Chevrolet",
+  "title": "1967 Chevrolet Impala SS Green Metallic White",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/35025.webp",
+  "scale": "1:24"
+}

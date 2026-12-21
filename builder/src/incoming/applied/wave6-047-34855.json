@@ -1,0 +1,19 @@
+{
+  "code": "34855",
+  "brand": "Jada",
+  "brands_list": [
+    "Jada"
+  ],
+  "brands": "Jada",
+  "marque": "Dodge",
+  "title": "2012 Dodge Challenger SRT8 Gold Metallic",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/34855.webp",
+  "scale": "1:32"
+}

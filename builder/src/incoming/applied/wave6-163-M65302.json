@@ -1,0 +1,19 @@
+{
+  "code": "M65302",
+  "brand": "MotorHelix",
+  "brands_list": [
+    "MotorHelix"
+  ],
+  "brands": "MotorHelix",
+  "marque": "Honda",
+  "title": "Honda Civic Type R(FL5)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/M65302.webp",
+  "scale": "1:64"
+}

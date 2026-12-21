@@ -1,0 +1,19 @@
+{
+  "code": "SP140",
+  "brand": "Oxford Diecast 1/87",
+  "brands_list": [
+    "Oxford Diecast"
+  ],
+  "brands": "Oxford Diecast",
+  "marque": "Other",
+  "title": "Showmans Living Caravan GDSF2018",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave6/webp/SP140.webp",
+  "scale": "1:87"
+}
