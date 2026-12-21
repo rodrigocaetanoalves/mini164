@@ -10463,3 +10463,7 @@ Shelf 99,521 to 99,522. Bundle `p/app-67263b6f854f.js`. Added `KYOSHO64-MP417D-N
 ## 21 Dec 2026, KRW Models photos for BBRFER64050 and BBRFER64052
 
 Shelf stays 99,522. Photos added for `BBRFER64050` and `BBRFER64052`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, 108 prepped KRW Models catalogue photos
+
+Shelf stays 99,522. Photos added for 108 catalogue IDs that had none, from the prepared 600 px white-background WebP set. `p/prices.json` left as it is.
