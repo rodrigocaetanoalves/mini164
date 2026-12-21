@@ -10567,3 +10567,7 @@ Shelf 102,213 to 102,725. Added 512 catalogue rows from the verified UK-shops Wa
 ## 21 Dec 2026, UK shops Wave 2 magazine models: 410 rows and photos
 
 Shelf 102,725 to 103,135. Added 410 catalogue rows from the verified UK-shops Wave 2 magazine set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. `MAG64FER010` is Altaya at 1:64. The other 409 rows are the new maker range `Magazine Model` (292 at 1:43, 90 at 1:24, 27 at 1:18). `Magazine Model` registered in `RANGE_OWNER`. No aliases in this batch. No row was hidden, and every staged scale stayed visible. Bundle `p/app-f5fb3dbe3c30.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, UK shops Wave 2 Batch 3: 479 1:43 models
+
+Shelf 103,135 to 103,614. Added 479 catalogue rows from the verified UK-shops Wave 2 Batch 3 named-brand set, each with `ph` 1, scale 1:43, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Brands kept as staged: IXO Models (140), Kess (138), Abrex (112), Cararama (89). `Kess` registered in `RANGE_OWNER`. IXO Models, Abrex and Cararama were already registered. No aliases in this batch. No row was hidden, and every staged scale stayed visible. Bundle `p/app-f1cc0ddfcb02.js`. `p/prices.json` left as it is.
