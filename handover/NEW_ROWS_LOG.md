@@ -10487,3 +10487,7 @@ Shelf stays 100,025. Photos added for `MGT01412-CHVM`, `KGMG301`, `KHMG133`, `KH
 ## 21 Dec 2026, Claude shops Wave 1 missing catalogue photos
 
 Shelf stays 100,025. Photos added for 480 catalogue IDs that had none, from the prepared 600 px white-background WebP set. Skipped `MGT01412-CHVM` and `KGMG301` because those rows already had `ph` 1 and `p/i` photographs. Bundle `p/app-b369adcc100b.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 2 missing catalogue photos
+
+Shelf stays 100,025. Photos added for 427 catalogue IDs that had none, from the prepared 600 px white-background WebP set. None were skipped. Bundle `p/app-7a33cc742234.js`. `p/prices.json` left as it is.
