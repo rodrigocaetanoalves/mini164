@@ -1,0 +1,19 @@
+{
+  "code": "114600007",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes-AMG GT3 \"Special Edition\"",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/114600007.webp",
+  "scale": "1:64"
+}

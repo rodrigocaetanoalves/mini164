@@ -1,0 +1,19 @@
+{
+  "code": "10-3164",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "International",
+  "title": "AEP Digger Derrick Utility Truck International 4400 Series",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/10-3164.webp",
+  "scale": "1:34"
+}

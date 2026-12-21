@@ -1,0 +1,19 @@
+{
+  "code": "PD085",
+  "brand": "IXO Buses",
+  "brands_list": [
+    "IXO Models"
+  ],
+  "brands": "IXO Models",
+  "marque": "Berliet",
+  "title": "Berliet Cruisair 3 Air France France 1969",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/PD085.webp",
+  "scale": "1:43"
+}

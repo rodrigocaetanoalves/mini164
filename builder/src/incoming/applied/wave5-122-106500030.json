@@ -1,0 +1,19 @@
+{
+  "code": "106500030",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Scania",
+  "title": "Scania 730S V8 with trailer",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/106500030.webp",
+  "scale": "1:64"
+}

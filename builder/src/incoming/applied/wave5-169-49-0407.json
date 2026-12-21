@@ -1,0 +1,19 @@
+{
+  "code": "49-0407",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "International",
+  "title": "International Scout Terra 1979 Pickup",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/49-0407.webp",
+  "scale": "1:25"
+}

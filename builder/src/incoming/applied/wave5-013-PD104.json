@@ -1,0 +1,19 @@
+{
+  "code": "PD104",
+  "brand": "IXO Buses",
+  "brands_list": [
+    "IXO Models"
+  ],
+  "brands": "IXO Models",
+  "marque": "Berliet",
+  "title": "Berliet PHL100 RATVM Marseille (1962)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/PD104.webp",
+  "scale": "1:43"
+}

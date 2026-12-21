@@ -1,0 +1,19 @@
+{
+  "code": "60-2102",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Ford",
+  "title": "Black Ford LTL 9000 Fontaine Magnitude Tri-axle Lowboy Trailer",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/60-2102.webp",
+  "scale": "1:64"
+}

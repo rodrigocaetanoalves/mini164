@@ -1,0 +1,19 @@
+{
+  "code": "10-3962",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Mack",
+  "title": "1960 Mack B-61 Dual Axle Dump Truck",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/10-3962.webp",
+  "scale": "1:34"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "40-0382",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Ford",
+  "title": "34 Ford Coupe Street Rod",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/40-0382.webp",
+  "scale": "1:25"
+}

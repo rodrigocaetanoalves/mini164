@@ -1,0 +1,19 @@
+{
+  "code": "105600000",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Schwing",
+  "title": "Schwing SLM 4600",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/105600000.webp",
+  "scale": "1:50"
+}

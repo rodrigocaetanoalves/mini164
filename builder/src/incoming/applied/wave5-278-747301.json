@@ -1,0 +1,19 @@
+{
+  "code": "747301",
+  "brand": "Herpa",
+  "brands_list": [
+    "Herpa"
+  ],
+  "brands": "Herpa",
+  "marque": "DAF",
+  "title": "DAF XF 6×2 with flatbed trailer",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/747301.webp",
+  "scale": "1:87"
+}

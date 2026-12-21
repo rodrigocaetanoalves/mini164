@@ -1,0 +1,19 @@
+{
+  "code": "320887",
+  "brand": "Herpa",
+  "brands_list": [
+    "Herpa"
+  ],
+  "brands": "Herpa",
+  "marque": "DAF",
+  "title": "DAF XG, 2-axle tractor unit",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/320887.webp",
+  "scale": "1:87"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "60-0439",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Peterbilt",
+  "title": "Peterbilt Model 351 Sleeper Cab w/40' refrigerated trailer \"Western Distributing\"",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/60-0439.webp",
+  "scale": "1:64"
+}

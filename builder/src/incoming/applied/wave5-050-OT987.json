@@ -1,0 +1,19 @@
+{
+  "code": "OT987",
+  "brand": "GT Spirit",
+  "brands_list": [
+    "GT Spirit"
+  ],
+  "brands": "GT Spirit",
+  "marque": "Honda",
+  "title": "Honda Civic FK8 Type R 2017",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/OT987.webp",
+  "scale": "1:18"
+}

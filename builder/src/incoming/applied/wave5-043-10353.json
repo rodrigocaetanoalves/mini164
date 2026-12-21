@@ -1,0 +1,19 @@
+{
+  "code": "10353",
+  "brand": "Sun Star 1/12",
+  "brands_list": [
+    "Sun Star"
+  ],
+  "brands": "Sun Star",
+  "marque": "Mini",
+  "title": "Mini Cooper",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/10353.webp",
+  "scale": "1:12"
+}

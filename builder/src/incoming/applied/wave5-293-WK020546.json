@@ -1,0 +1,19 @@
+{
+  "code": "WK020546",
+  "brand": "Wiking",
+  "brands_list": [
+    "Wiking"
+  ],
+  "brands": "Wiking",
+  "marque": "Ford",
+  "title": "Ford Mustang Cabrio Gentian Blue 1964-66",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/WK020546.webp",
+  "scale": "1:87"
+}

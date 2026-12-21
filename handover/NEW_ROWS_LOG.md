@@ -10515,3 +10515,7 @@ Shelf stays 100,520. Photos added for 383 M2 Machines catalogue IDs that had non
 ## 21 Dec 2026, Claude shops Wave 4: 627 rows and photos
 
 Shelf 100,520 to 101,147. Added 627 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. Skipped `13301` (Brekina Mercedes-Benz L206D “Brandweer Schiphol”, Yellow): that ID is already live as Premium Classixxs `13301`, live Brekina IDs are unprefixed SKUs, and `13301.webp` already belongs to the Premium Classixxs row. Scales kept as staged: 1:87 (563), 1:24 (24), 1:18 (18), 1:32 (12), 1:50 (7), 1:34 (2), 1:43 (1). No new maker range needed registering in `RANGE_OWNER`. Bundle `p/app-90c5c62012e3.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 5: 302 rows and photos
+
+Shelf 101,147 to 101,449. Added 302 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Leading-zero near matches `02110`/`2110`, `02113`/`2113` and `092715`/`92715` are different makers and different cars, so the new IDs were kept. Scales kept as staged: 1:87 (83), 1:50 (67), 1:43 (48), 1:18 (41), 1:64 (39), 1:25 (9), 1:12 (6), 1:34 (6), 1:10 (1), 1:44 (1), 1:160 (1). No new maker range needed registering in `RANGE_OWNER`. Bundle `p/app-be6f2e4d257c.js`. `p/prices.json` left as it is.

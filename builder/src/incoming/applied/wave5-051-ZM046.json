@@ -1,0 +1,19 @@
+{
+  "code": "ZM046",
+  "brand": "GT Spirit",
+  "brands_list": [
+    "GT Spirit"
+  ],
+  "brands": "GT Spirit",
+  "marque": "Bentley",
+  "title": "Bentley Continental GT V8S Convertible 2014",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/ZM046.webp",
+  "scale": "1:12"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "60-2035",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Kenworth",
+  "title": "Black/Red Kenworth W900L with Landoll 440B-50CA Traveling Axle",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/60-2035.webp",
+  "scale": "1:64"
+}

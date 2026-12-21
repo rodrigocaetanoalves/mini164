@@ -1,0 +1,19 @@
+{
+  "code": "421003-002",
+  "brand": "Herpa",
+  "brands_list": [
+    "Herpa"
+  ],
+  "brands": "Herpa",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes Benz C-Class",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/421003-002.webp",
+  "scale": "1:87"
+}

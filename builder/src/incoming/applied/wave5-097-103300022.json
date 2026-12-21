@@ -1,0 +1,19 @@
+{
+  "code": "103300022",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes-AMG GT 63",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/103300022.webp",
+  "scale": "1:12"
+}

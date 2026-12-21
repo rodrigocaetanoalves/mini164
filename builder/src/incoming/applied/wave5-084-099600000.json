@@ -1,0 +1,19 @@
+{
+  "code": "099600000",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Tana",
+  "title": "Tana E520 landfill compactor",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/099600000.webp",
+  "scale": "1:50"
+}

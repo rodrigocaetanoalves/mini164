@@ -1,0 +1,19 @@
+{
+  "code": "WK011302",
+  "brand": "Wiking",
+  "brands_list": [
+    "Wiking"
+  ],
+  "brands": "Wiking",
+  "marque": "Toyota",
+  "title": "Toyota Land Cruiser Beige 1960-77",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/WK011302.webp",
+  "scale": "1:87"
+}

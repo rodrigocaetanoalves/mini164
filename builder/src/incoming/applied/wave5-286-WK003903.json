@@ -1,0 +1,19 @@
+{
+  "code": "WK003903",
+  "brand": "Wiking",
+  "brands_list": [
+    "Wiking"
+  ],
+  "brands": "Wiking",
+  "marque": "Volkswagen",
+  "title": "VW 181 Blue 1969-80",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/WK003903.webp",
+  "scale": "1:87"
+}

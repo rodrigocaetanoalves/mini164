@@ -1,0 +1,19 @@
+{
+  "code": "PD111",
+  "brand": "IXO Buses",
+  "brands_list": [
+    "IXO Models"
+  ],
+  "brands": "IXO Models",
+  "marque": "Berliet",
+  "title": "Berliet PLB 6 'Air France' (1953)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/PD111.webp",
+  "scale": "1:43"
+}

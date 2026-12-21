@@ -1,0 +1,19 @@
+{
+  "code": "OT671",
+  "brand": "GT Spirit",
+  "brands_list": [
+    "GT Spirit"
+  ],
+  "brands": "GT Spirit",
+  "marque": "Honda",
+  "title": "Honda CRX 1988",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/OT671.webp",
+  "scale": "1:18"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "60-2128",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Peterbilt",
+  "title": "Peterbilt 379 with 48in Flattop Sleeper & Walinga Feed Trailer",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/60-2128.webp",
+  "scale": "1:64"
+}

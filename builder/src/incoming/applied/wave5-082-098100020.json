@@ -1,0 +1,19 @@
+{
+  "code": "098100020",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Cobus",
+  "title": "Cobus 3002 air field bus",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/098100020.webp",
+  "scale": "1:87"
+}

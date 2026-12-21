@@ -1,0 +1,19 @@
+{
+  "code": "50-3330",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Kenworth",
+  "title": "Kenworth T880 W/Miller Rotator Wrecker (Superior Towing)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/50-3330.webp",
+  "scale": "1:50"
+}

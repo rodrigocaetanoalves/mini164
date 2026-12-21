@@ -1,0 +1,19 @@
+{
+  "code": "19-3182",
+  "brand": "First Gear",
+  "brands_list": [
+    "First Gear"
+  ],
+  "brands": "First Gear",
+  "marque": "Mack",
+  "title": "Standard Forwarding - 1960 Mack with Van Trailer",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/19-3182.webp",
+  "scale": "1:34"
+}

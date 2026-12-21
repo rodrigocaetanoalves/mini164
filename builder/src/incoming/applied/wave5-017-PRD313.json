@@ -1,0 +1,19 @@
+{
+  "code": "PRD313",
+  "brand": "IXO Classic Rally Cars",
+  "brands_list": [
+    "IXO Models"
+  ],
+  "brands": "IXO Models",
+  "marque": "Ford",
+  "title": "Mustang #180 Rally MC 1965",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/PRD313.webp",
+  "scale": "1:43"
+}

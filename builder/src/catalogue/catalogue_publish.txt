@@ -101190,3 +101190,305 @@ YMC05|Matchbox|Matchbox|Ford|1:43||1|0|0||||0
 085700000|NZG|NZG|Komatsu|1:50||1|0|0||||0
 088510000|NZG|NZG|CIFA|1:50||1|0|0||||0
 094320000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+CLC646N|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||0
+CMR43035|IXO Models|IXO Models|BMW|1:43||1|0|0||||0
+KB1054|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
+KB1057|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
+LM24088|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||0
+MNP225|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
+MNP510|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+MNP514B|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+MNP516DS|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+MNP516PL|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+PD084|IXO Buses|IXO Models|Renault|1:43||1|0|0||||0
+PD085|IXO Buses|IXO Models|Berliet|1:43||1|0|0||||0
+PD104|IXO Buses|IXO Models|Berliet|1:43||1|0|0||||0
+PD108|IXO Buses|IXO Models|Chausson|1:43||1|0|0||||0
+PD111|IXO Buses|IXO Models|Berliet|1:43||1|0|0||||0
+PR0141|IXO Models|IXO Models|Lancia|1:43||1|0|0||||0
+PRD313|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
+PRD315|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
+RAC460|IXO Classic Rally Cars|IXO Models|Audi|1:43||1|0|0||||0
+RAC461|IXO Classic Rally Cars|IXO Models|Audi|1:43||1|0|0||||0
+RAC462|IXO Classic Rally Cars|IXO Models|Opel|1:43||1|0|0||||0
+RAC463|IXO Classic Rally Cars|IXO Models|Opel|1:43||1|0|0||||0
+TR263|IXO Truck Cabs 1/43|IXO Models|Iveco|1:43||1|0|0||||0
+WB511|IXO Models|IXO Models|Lamborghini|1:43||1|0|0||||0
+450007900|Schuco 1/18|Schuco|Hymer|1:18||1|0|0||||0
+450032500|Schuco 1/18|Schuco|Cooper|1:18||1|0|0||||0
+450038500|Schuco 1/18|Schuco|Volkswagen|1:18||1|0|0||||0
+450256700|Schuco 1/43|Schuco|Opel|1:43||1|0|0||||0
+450448200|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450449100|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450663600|Schuco 1/10|Schuco|Simson|1:10||1|0|0||||0
+450736600|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450850100|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450851200|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450909700|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450911700|Schuco 1/43|Schuco|Porsche|1:43||1|0|0||||0
+451870027|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+02110|Sun Star 1/18|Sun Star|Chevrolet|1:18||1|0|0||||0
+02113|Sun Star 1/18|Sun Star|Chevrolet|1:18||1|0|0||||0
+03882|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
+05557|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
+05824|Sun Star 1/18|Sun Star|Mitsubishi|1:18||1|0|0||||0
+10353|Sun Star 1/12|Sun Star|Mini|1:12||1|0|0||||0
+G088|GT Spirit|GT Spirit|Lancia|1:12||1|0|0||||0
+KJ014|GT Spirit|GT Spirit|Brabus|1:18||1|0|0||||0
+OT403|GT Spirit|GT Spirit|Ford|1:18||1|0|0||||0
+OT671|GT Spirit|GT Spirit|Honda|1:18||1|0|0||||0
+OT855|GT Spirit|GT Spirit|Honda|1:18||1|0|0||||0
+OT951|GT Spirit|GT Spirit|BMW|1:18||1|0|0||||0
+OT987|GT Spirit|GT Spirit|Honda|1:18||1|0|0||||0
+ZM046|GT Spirit|GT Spirit|Bentley|1:12||1|0|0||||0
+100938218|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+100946016|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+113222010|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+403053106|Minichamps 1/43|Minichamps|Volkswagen|1:43||1|0|0||||0
+403081213|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+403081263|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+403082205|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+403089103|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+433086303|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+433087013|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+943017213|Minichamps 1/43|Minichamps|Audi|1:43||1|0|0||||0
+943020103|Minichamps 1/43|Minichamps|BMW|1:43||1|0|0||||0
+943035605|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+943052303|Minichamps 1/43|Minichamps|Volkswagen|1:43||1|0|0||||0
+943062523|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943068123|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+053800000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+064400000|NZG|NZG|O&K|1:50||1|0|0||||0
+064500000|NZG|NZG|O&K|1:50||1|0|0||||0
+073200000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+076210000|NZG|NZG|Komatsu|1:50||1|0|0||||0
+080400000|NZG|NZG|Komatsu|1:50||1|0|0||||0
+084300010|NZG|NZG|Liebherr|1:50||1|0|0||||0
+088410000|NZG|NZG|Weycor|1:50||1|0|0||||0
+088900000|NZG|NZG|Komatsu|1:50||1|0|0||||0
+094830000|NZG|NZG|Hamm|1:50||1|0|0||||0
+095110000|NZG|NZG|Schwing|1:50||1|0|0||||0
+095900000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+096520000|NZG|NZG|MAN|1:50||1|0|0||||0
+097410000|NZG|NZG|Yanmar|1:50||1|0|0||||0
+098100020|NZG|NZG|Cobus|1:87||1|0|0||||0
+099300019|NZG|NZG|Mercedes-Benz|1:50||1|0|0||||0
+099600000|NZG|NZG|Tana|1:50||1|0|0||||0
+100000000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+100120000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+100200040|NZG|NZG|Mercedes-Benz|1:50||1|0|0||||0
+100500000|NZG|NZG|Komatsu|1:50||1|0|0||||0
+100610000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+101010000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+101300000|NZG|NZG|Link-Belt|1:50||1|0|0||||0
+102400001|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+102400021|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+103000061|NZG|NZG|Mercedes-Benz|1:12||1|0|0||||0
+103010031|NZG|NZG|Mercedes-Benz|1:12||1|0|0||||0
+103200021|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+103300022|NZG|NZG|Mercedes-Benz|1:12||1|0|0||||0
+103400021|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+103500000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+103600000|NZG|NZG|Wirtgen|1:50||1|0|0||||0
+103700000|NZG|NZG|Wirtgen|1:50||1|0|0||||0
+103800000|NZG|NZG|Wirtgen|1:50||1|0|0||||0
+103900000|NZG|NZG|Vögele|1:50||1|0|0||||0
+104000000|NZG|NZG|Vögele|1:50||1|0|0||||0
+104100000|NZG|NZG|Hamm|1:50||1|0|0||||0
+104110000|NZG|NZG|Hamm|1:50||1|0|0||||0
+104200000|NZG|NZG|Hamm|1:50||1|0|0||||0
+104210000|NZG|NZG|Hamm|1:50||1|0|0||||0
+104300000|NZG|NZG|Kleemann|1:50||1|0|0||||0
+104500000|NZG|NZG|Other|1:50||1|0|0||||0
+104600000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+104700000|NZG|NZG|Rokbak|1:50||1|0|0||||0
+104800051|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+105000000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+105200059|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+105400000|NZG|NZG|Wirtgen|1:50||1|0|0||||0
+105600000|NZG|NZG|Schwing|1:50||1|0|0||||0
+106000023|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+106000065|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+106200000|NZG|NZG|Mercedes-Benz|1:50||1|0|0||||0
+106300000|NZG|NZG|Mercedes-Benz|1:50||1|0|0||||0
+106500030|NZG|NZG|Scania|1:64||1|0|0||||0
+106700011|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+107000000|NZG|NZG|Liebherr|1:50||1|0|0||||0
+107200055|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+107500021|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+107510020|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+107510050|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+107800000|NZG|NZG|Mercedes-Benz|1:50||1|0|0||||0
+108600000|NZG|NZG|Hamm|1:50||1|0|0||||0
+108610000|NZG|NZG|Hamm|1:50||1|0|0||||0
+108700000|NZG|NZG|Hamm|1:50||1|0|0||||0
+108710000|NZG|NZG|Hamm|1:50||1|0|0||||0
+108800000|NZG|NZG|Link-Belt|1:50||1|0|0||||0
+108900000|NZG|NZG|Link-Belt|1:50||1|0|0||||0
+109200000|NZG|NZG|Yanmar|1:50||1|0|0||||0
+109300000|NZG|NZG|Yanmar|1:50||1|0|0||||0
+109500000|NZG|NZG|Atlas|1:50||1|0|0||||0
+110000051|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+110500000|NZG|NZG|Vögele|1:50||1|0|0||||0
+110600000|NZG|NZG|Vögele|1:50||1|0|0||||0
+110800021|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+110800050|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111000021|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111000040|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111200040|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111200055|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111500022|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111500032|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111700057|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+111800000|NZG|NZG|Wirtgen|1:50||1|0|0||||0
+112100001|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+112100003|NZG|NZG|Mercedes-Benz|1:18||1|0|0||||0
+114600007|NZG|NZG|Mercedes-Benz|1:64||1|0|0||||0
+10-3164|First Gear|First Gear|International|1:34||1|0|0||||0
+10-3962|First Gear|First Gear|Mack|1:34||1|0|0||||0
+19-2617|First Gear|First Gear|Mack|1:34||1|0|0||||0
+19-3152|First Gear|First Gear|International|1:34||1|0|0||||0
+19-3182|First Gear|First Gear|Mack|1:34||1|0|0||||0
+19-3441T|First Gear|First Gear|Mack|1:34||1|0|0||||0
+40-0190|First Gear|First Gear|International|1:25||1|0|0||||0
+40-0199B|First Gear|First Gear|International|1:25||1|0|0||||0
+40-0382|First Gear|First Gear|Ford|1:25||1|0|0||||0
+40-0391|First Gear|First Gear|International|1:25||1|0|0||||0
+40-0427|First Gear|First Gear|International|1:25||1|0|0||||0
+40-0430|First Gear|First Gear|Chevrolet|1:25||1|0|0||||0
+40-0431|First Gear|First Gear|Chevrolet|1:25||1|0|0||||0
+49-0400|First Gear|First Gear|Ford|1:25||1|0|0||||0
+49-0407|First Gear|First Gear|International|1:25||1|0|0||||0
+50-3117|First Gear|First Gear|Mack|1:50||1|0|0||||0
+50-3311|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+50-3330|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+50-3354|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+50-3438|First Gear|First Gear|Peterbilt|1:50||1|0|0||||0
+50-3439|First Gear|First Gear|Peterbilt|1:50||1|0|0||||0
+50-3452|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+50-3453|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+50-3454|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+50-3459|First Gear|First Gear|Volvo|1:50||1|0|0||||0
+59-3310|First Gear|First Gear|Kenworth|1:50||1|0|0||||0
+60-0330|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-0402|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-0433|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-0435|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-0439|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-0460|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-0516|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-0596|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-0986|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-1206|First Gear|First Gear|Kenworth|1:64||1|0|0||||0
+60-1230|First Gear|First Gear|Kenworth|1:64||1|0|0||||0
+60-1299|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1471|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1816|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1883|First Gear|First Gear|Western Star|1:64||1|0|0||||0
+60-1884|First Gear|First Gear|Western Star|1:64||1|0|0||||0
+60-1885|First Gear|First Gear|Western Star|1:64||1|0|0||||0
+60-1893|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1908|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1934|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1935|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1936|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-1944|First Gear|First Gear|Western Star|1:64||1|0|0||||0
+60-1970|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-2021|First Gear|First Gear|Mack|1:64||1|0|0||||0
+60-2033|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-2034|First Gear|First Gear|Kenworth|1:64||1|0|0||||0
+60-2035|First Gear|First Gear|Kenworth|1:64||1|0|0||||0
+60-2102|First Gear|First Gear|Ford|1:64||1|0|0||||0
+60-2104|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-2128|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-2147|First Gear|First Gear|Kenworth|1:64||1|0|0||||0
+60-2156|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+69-0290|First Gear|First Gear|International|1:64||1|0|0||||0
+69-0842|First Gear|First Gear|Mack|1:64||1|0|0||||0
+69-1064|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+69-2028|First Gear|First Gear|International|1:64||1|0|0||||0
+79-0583|First Gear|First Gear|International|1:44||1|0|0||||0
+023245-002|Herpa|Herpa|BMW|1:87||1|0|0||||0
+024396-005|Herpa|Herpa|NSU|1:87||1|0|0||||0
+026062|Herpa|Herpa|Scania|1:87||1|0|0||||0
+027649-005|Herpa|Herpa|AWZ|1:87||1|0|0||||0
+028516-005|Herpa|Herpa|Audi|1:87||1|0|0||||0
+029025|Herpa|Herpa|Ford|1:87||1|0|0||||0
+038607-008|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+066891|Herpa|Herpa|Mercedes-Benz|1:160||1|0|0||||0
+070348|Herpa|Herpa|Mercedes-Benz|1:43||1|0|0||||0
+070362|Herpa|Herpa|Volkswagen|1:43||1|0|0||||0
+092715|Herpa|Herpa|AWZ|1:87||1|0|0||||0
+093712-002|Herpa|Herpa|MAN|1:87||1|0|0||||0
+094252-002|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+096294-003|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+096294-004|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+096485|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+096782-003|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+097321|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+097666|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+097710|Herpa|Herpa|Wartburg|1:87||1|0|0||||0
+098410|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+099035|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+099110|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+202451|Herpa|Herpa|Toyota|1:87||1|0|0||||0
+306768-005|Herpa|Herpa|Scania|1:87||1|0|0||||0
+313605|Herpa|Herpa|Volvo|1:87||1|0|0||||0
+314565|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+314589|Herpa|Herpa|MAN|1:87||1|0|0||||0
+314596|Herpa|Herpa|MAN|1:87||1|0|0||||0
+315760|Herpa|Herpa|DAF|1:87||1|0|0||||0
+315760-002|Herpa|Herpa|DAF|1:87||1|0|0||||0
+315760-003|Herpa|Herpa|DAF|1:87||1|0|0||||0
+315814|Herpa|Herpa|MAN|1:87||1|0|0||||0
+315975|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+316033|Herpa|Herpa|DAF|1:87||1|0|0||||0
+316415|Herpa|Herpa|Iveco|1:87||1|0|0||||0
+318389|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+318433|Herpa|Herpa|MAN|1:87||1|0|0||||0
+318983|Herpa|Herpa|DAF|1:87||1|0|0||||0
+319393|Herpa|Herpa|MAN|1:87||1|0|0||||0
+319508|Herpa|Herpa|MAN|1:87||1|0|0||||0
+319676|Herpa|Herpa|MAN|1:87||1|0|0||||0
+319965-003|Herpa|Herpa|MAN|1:87||1|0|0||||0
+320887|Herpa|Herpa|DAF|1:87||1|0|0||||0
+320900|Herpa|Herpa|DAF|1:87||1|0|0||||0
+420396-002|Herpa|Herpa|Wartburg|1:87||1|0|0||||0
+420549-002|Herpa|Herpa|Wartburg|1:87||1|0|0||||0
+421003-002|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+421027|Herpa|Herpa|Opel|1:87||1|0|0||||0
+421089|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+421096-003|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+430630-002|Herpa|Herpa|Audi|1:87||1|0|0||||0
+430692-002|Herpa|Herpa|BMW|1:87||1|0|0||||0
+430692-005|Herpa|Herpa|BMW|1:87||1|0|0||||0
+430999|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+431101-002|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+700849|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+746342|Herpa Military|Herpa|ZIS|1:87||1|0|0||||0
+747196|Herpa|Herpa|Scania|1:87||1|0|0||||0
+747301|Herpa|Herpa|DAF|1:87||1|0|0||||0
+930956|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+945448|Herpa|Herpa|Mercedes-Benz|1:87||1|0|0||||0
+955034|Herpa|Herpa|Porsche|1:87||1|0|0||||0
+956536|Herpa|Herpa|Porsche|1:87||1|0|0||||0
+956543|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
+956550|Herpa|Herpa|Ford|1:87||1|0|0||||0
+956574|Herpa|Herpa|Ford|1:87||1|0|0||||0
+WK003903|Wiking|Wiking|Volkswagen|1:87||1|0|0||||0
+WK009205|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK011301|Wiking|Wiking|Toyota|1:87||1|0|0||||0
+WK011302|Wiking|Wiking|Toyota|1:87||1|0|0||||0
+WK011303|Wiking|Wiking|Toyota|1:87||1|0|0||||0
+WK012204|Wiking|Wiking|DKW|1:87||1|0|0||||0
+WK015305|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK020546|Wiking|Wiking|Ford|1:87||1|0|0||||0
+WK021003|Wiking|Wiking|Ford|1:87||1|0|0||||0
+WK021502|Wiking|Wiking|Saab|1:87||1|0|0||||0
+WK025901|Wiking|Wiking|Citroën|1:87||1|0|0||||0
+WK025902|Wiking|Wiking|Citroën|1:87||1|0|0||||0
+WK028010|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK051504|Wiking|Wiking|Henschel|1:87||1|0|0||||0
+WK070903|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK076803|Wiking|Wiking|Volkswagen|1:87||1|0|0||||0
+WK089707|Wiking|Wiking|Menck|1:87||1|0|0||||0

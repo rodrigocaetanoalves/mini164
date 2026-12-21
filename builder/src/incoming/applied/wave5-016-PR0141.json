@@ -1,0 +1,19 @@
+{
+  "code": "PR0141",
+  "brand": "IXO Models",
+  "brands_list": [
+    "IXO Models"
+  ],
+  "brands": "IXO Models",
+  "marque": "Lancia",
+  "title": "2010 Lancia Stratos",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/PR0141.webp",
+  "scale": "1:43"
+}

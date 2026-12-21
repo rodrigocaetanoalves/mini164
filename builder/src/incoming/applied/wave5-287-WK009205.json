@@ -1,0 +1,19 @@
+{
+  "code": "WK009205",
+  "brand": "Wiking",
+  "brands_list": [
+    "Wiking"
+  ],
+  "brands": "Wiking",
+  "marque": "Other",
+  "title": "Caravan 1964-73",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/wave5/webp/WK009205.webp",
+  "scale": "1:87"
+}
