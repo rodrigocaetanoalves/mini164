@@ -1,0 +1,19 @@
+{
+  "code": "MAGNX13",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Citro\u00ebn",
+  "title": "Citroen Dyane 6 1970",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNX13.webp"
+}

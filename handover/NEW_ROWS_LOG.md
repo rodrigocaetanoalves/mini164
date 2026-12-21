@@ -10563,3 +10563,7 @@ Shelf 101,748 to 102,213. Added 465 catalogue rows from the verified UK-shops Wa
 ## 21 Dec 2026, UK shops Wave 2 Batch 2: 512 1:18 and 1:43 models
 
 Shelf 102,213 to 102,725. Added 512 catalogue rows from the verified UK-shops Wave 2 Batch 2 named-brand set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:18 (231), 1:43 (281). Four new maker ranges registered in `RANGE_OWNER`: Abrex, CMC, GP Replicas, Touring Modelcars. No aliases in this batch. Bundle `p/app-d1a1e91acbae.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, UK shops Wave 2 magazine models: 410 rows and photos
+
+Shelf 102,725 to 103,135. Added 410 catalogue rows from the verified UK-shops Wave 2 magazine set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. `MAG64FER010` is Altaya at 1:64. The other 409 rows are the new maker range `Magazine Model` (292 at 1:43, 90 at 1:24, 27 at 1:18). `Magazine Model` registered in `RANGE_OWNER`. No aliases in this batch. No row was hidden, and every staged scale stayed visible. Bundle `p/app-f5fb3dbe3c30.js`. `p/prices.json` left as it is.

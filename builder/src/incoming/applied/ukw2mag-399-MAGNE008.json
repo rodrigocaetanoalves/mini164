@@ -1,0 +1,19 @@
+{
+  "code": "MAGNE008",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Volkswagen",
+  "title": "Volkswagen T1 Bus 1960 Red/White",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNE008.webp"
+}

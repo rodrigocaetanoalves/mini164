@@ -1,0 +1,19 @@
+{
+  "code": "MAGNL103",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Vespa",
+  "title": "Vespa Primavera 2014 blue",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNL103.webp"
+}

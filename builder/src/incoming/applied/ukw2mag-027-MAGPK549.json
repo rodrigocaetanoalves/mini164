@@ -1,0 +1,19 @@
+{
+  "code": "MAGPK549",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Benetton",
+  "title": "Benetton B190 Nelson Piquet F1 1990",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGPK549.webp"
+}

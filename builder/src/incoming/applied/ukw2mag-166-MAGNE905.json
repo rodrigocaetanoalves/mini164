@@ -1,0 +1,19 @@
+{
+  "code": "MAGNE905",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "GAZ",
+  "title": "Gaz 21 'Volga' 1959 Blue",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNE905.webp"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "MAGNX43",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Opel",
+  "title": "Opel GT 1900 1968",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNX43.webp"
+}

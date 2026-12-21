@@ -1,0 +1,19 @@
+{
+  "code": "MAGPE060",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Ferrari",
+  "title": "Ferrari 430 Scuderia GT3 International GT",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGPE060.webp"
+}

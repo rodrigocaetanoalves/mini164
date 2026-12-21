@@ -1,0 +1,19 @@
+{
+  "code": "MAGNS161",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Ferrari",
+  "title": "Ferrari 312 B2 #5 F1 1972 Jacky Ickx",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNS161.webp"
+}

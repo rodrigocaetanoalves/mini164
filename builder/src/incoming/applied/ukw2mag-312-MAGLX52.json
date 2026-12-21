@@ -1,0 +1,19 @@
+{
+  "code": "MAGLX52",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Renault",
+  "title": "Renault 9RL Grey 1994 (Argentina Spec.)",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGLX52.webp"
+}

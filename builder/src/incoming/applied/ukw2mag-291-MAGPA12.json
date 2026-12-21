@@ -1,0 +1,19 @@
+{
+  "code": "MAGPA12",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Peugeot",
+  "title": "Peugeot 908HDI FAP #9 Brabham Gene/Wurz 24H Le Mans 2009",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGPA12.webp"
+}

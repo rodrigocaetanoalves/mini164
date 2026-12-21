@@ -1,0 +1,19 @@
+{
+  "code": "MAGNC01",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Hyundai",
+  "title": "Hyundai i20 WRC #16 Sordo/Del Barrio Rally de Portugal 2018",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNC01.webp"
+}

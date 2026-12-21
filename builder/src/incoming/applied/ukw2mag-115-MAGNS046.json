@@ -1,0 +1,19 @@
+{
+  "code": "MAGNS046",
+  "brand": "Magazine Model",
+  "brands_list": [
+    "Magazine Model"
+  ],
+  "brands": "Magazine Model",
+  "marque": "Ferrari",
+  "title": "Ferrari 512 F1 #8 F1 Mexican GP 1964 Lorenzo Bandini",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2mag-photos/MAGNS046.webp"
+}
