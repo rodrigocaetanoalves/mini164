@@ -98138,7 +98138,7 @@ LCD64034-BL|LCD Models|LCD Models|Honda|1:64||1|0|0||||0
 LCD64034-BU|LCD Models|LCD Models|Honda|1:64||1|0|0||||0
 LCD64034-RE|LCD Models|LCD Models|Honda|1:64||1|0|0||||0
 LCD64034-WH|LCD Models|LCD Models|Honda|1:64||1|0|0||||0
-LCD64035-GR|LCD Models|LCD Models|Other|1:64||1|0|0||||0
+LCD64035-GR|LCD Models|LCD Models|Lexus|1:64||1|0|0||||0
 LCD64035-NG|LCD Models|LCD Models|Lexus|1:64||1|0|0||||0
 LCD64035-SI|LCD Models|LCD Models|Lexus|1:64||1|0|0||||0
 LCD64035-SL|LCD Models|LCD Models|Other|1:64||1|0|0||||0
