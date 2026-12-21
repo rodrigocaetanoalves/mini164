@@ -104047,3 +104047,29 @@ HA321068|Herpa|Herpa|Volvo|1:87||1|0|0||||0
 HA320504|Herpa|Herpa|Volvo|1:87||1|0|0||||0
 S161326|Siku|Siku|Other|1:87||1|0|0||||0
 S161545|Siku|Siku|Chevrolet|1:87||1|0|0||||0
+S4310406|Solido 1/43|Solido 1/43|BMW|1:43||1|0|0||||0
+S4319503|Solido 1/43|Solido 1/43|BMW|1:43||1|0|0||||0
+4401000|Solido 1/43|Solido 1/43|BMW|1:43||1|0|0||||0
+S4314403|Solido 1/43|Solido 1/43|Hyundai|1:43||1|0|0||||0
+S4312605|Solido 1/43|Solido 1/43|Koenigsegg|1:43||1|0|0||||0
+S4312606|Solido 1/43|Solido 1/43|Koenigsegg|1:43||1|0|0||||0
+S4311906|Solido 1/43|Solido 1/43|McLaren|1:43||1|0|0||||0
+S4317303|Solido 1/43|Solido 1/43|Mercedes-Benz|1:43||1|0|0||||0
+S4312105|Solido 1/43|Solido 1/43|Peugeot|1:43||1|0|0||||0
+S4318803|Solido 1/43|Solido 1/43|Porsche|1:43||1|0|0||||0
+4314806B|Solido 1/43|Solido 1/43|Porsche|1:43||1|0|0||||0
+S4312533|Solido 1/43|Solido 1/43|Porsche|1:43||1|0|0||||0
+S4305453|Solido 1/43|Solido 1/43|Porsche|1:43||1|0|0||||0
+S4305452|Solido 1/43|Solido 1/43|Porsche|1:43||1|0|0||||0
+S4305504|Solido 1/43|Solido 1/43|Porsche|1:43||1|0|0||||0
+64TL015SC|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
+150531|Solido 1/43|Solido 1/43|Renault|1:43||1|0|0||||0
+S4310207|Solido 1/43|Solido 1/43|Renault|1:43||1|0|0||||0
+S4310208|Solido 1/43|Solido 1/43|Renault|1:43||1|0|0||||0
+S4319102|Solido 1/43|Solido 1/43|Scania|1:43||1|0|0||||0
+S4319101|Solido 1/43|Solido 1/43|Scania|1:43||1|0|0||||0
+S4312305|Solido 1/43|Solido 1/43|Volkswagen|1:43||1|0|0||||0
+X785439|Tomica|Tomica|Other|1:64||1|0|0||||0
+X228387|Tomica|Tomica|Nissan|1:64||1|0|0||||0
+X944188|Tomica|Tomica|Mazda|1:64||1|0|0||||0
+RE-2013-MIX04-05-LOOSE|Mainline|Mainline|Other|1:64||1|0|0||||0
