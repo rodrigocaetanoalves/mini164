@@ -1,0 +1,22 @@
+{
+  "code": "77961",
+  "brand": "AUTOart 1/18",
+  "brands_list": [
+    "AUTOart"
+  ],
+  "brands": "AUTOart",
+  "marque": "Porsche",
+  "title": "Porsche 911 997.2 GT2 RS Coupe silver metallic",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/77961.webp",
+  "extra": {
+    "col": "Silver"
+  }
+}

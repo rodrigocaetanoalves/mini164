@@ -1,0 +1,22 @@
+{
+  "code": "S0168",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Chevrolet",
+  "title": "Corvette C6-R - #72 Le mans 2007 - Blue/Yellow",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S0168.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

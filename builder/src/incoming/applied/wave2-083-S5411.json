@@ -1,0 +1,22 @@
+{
+  "code": "S5411",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Matra",
+  "title": "Matra MS5 Graham Hill (F2 Grand Prix de Reims 1966) in White",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S5411.webp",
+  "extra": {
+    "col": "White"
+  }
+}

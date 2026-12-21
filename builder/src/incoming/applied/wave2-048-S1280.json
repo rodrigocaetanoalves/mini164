@@ -1,0 +1,19 @@
+{
+  "code": "S1280",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Peugeot",
+  "title": "Peugeot 908 HDI FAP Team Peugeot #8 5th LM 2008",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S1280.webp"
+}

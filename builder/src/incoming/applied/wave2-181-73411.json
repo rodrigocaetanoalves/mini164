@@ -1,0 +1,22 @@
+{
+  "code": "73411",
+  "brand": "AUTOart 1/18",
+  "brands_list": [
+    "AUTOart"
+  ],
+  "brands": "AUTOart",
+  "marque": "Holden",
+  "title": "Holden Monaro HT GTS Monaco Maroon",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/73411.webp",
+  "extra": {
+    "col": "Maroon"
+  }
+}

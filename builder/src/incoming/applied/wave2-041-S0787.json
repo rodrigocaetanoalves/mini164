@@ -1,0 +1,22 @@
+{
+  "code": "S0787",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Marcos",
+  "title": "Marcos LM600 Convertible (1996) in Yellow",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S0787.webp",
+  "extra": {
+    "col": "Yellow"
+  }
+}

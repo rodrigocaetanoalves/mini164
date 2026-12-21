@@ -1,0 +1,22 @@
+{
+  "code": "S0802",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Austin",
+  "title": "1955 Austin Healey 100 BN2 White",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S0802.webp",
+  "extra": {
+    "col": "White"
+  }
+}

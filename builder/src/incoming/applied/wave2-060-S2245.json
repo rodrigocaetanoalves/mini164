@@ -1,0 +1,22 @@
+{
+  "code": "S2245",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Venturi",
+  "title": "Venturi Transcup (1990) in Silver",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S2245.webp",
+  "extra": {
+    "col": "Silver"
+  }
+}

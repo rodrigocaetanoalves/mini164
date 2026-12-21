@@ -1,0 +1,19 @@
+{
+  "code": "AWN020",
+  "brand": "Auto World",
+  "brands_list": [
+    "Auto World"
+  ],
+  "brands": "Auto World",
+  "marque": "Chevrolet",
+  "title": "Chevrolet Camaro SS 2023 NHRA Funny Car J.Force",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/AWN020.webp"
+}

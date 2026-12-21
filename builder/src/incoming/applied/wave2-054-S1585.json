@@ -1,0 +1,22 @@
+{
+  "code": "S1585",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "BMW",
+  "title": "BMW M1 #61 8th Le Mans 1982 - White",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S1585.webp",
+  "extra": {
+    "col": "White"
+  }
+}

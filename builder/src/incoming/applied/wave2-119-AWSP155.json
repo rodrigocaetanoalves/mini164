@@ -1,0 +1,22 @@
+{
+  "code": "AWSP155",
+  "brand": "Auto World",
+  "brands_list": [
+    "Auto World"
+  ],
+  "brands": "Auto World",
+  "marque": "Chevrolet",
+  "title": "1979 Chevrolet Camaro Z/28 Dark Blue Metallic",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/AWSP155.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

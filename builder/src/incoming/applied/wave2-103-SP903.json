@@ -1,0 +1,19 @@
+{
+  "code": "SP903",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Porsche",
+  "title": "Porsche 911 GT3 R - Suzuka 1000 km 2026 - AO Racing - Presentation Edition",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/SP903.webp"
+}

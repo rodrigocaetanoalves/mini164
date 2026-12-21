@@ -1,0 +1,22 @@
+{
+  "code": "SA266",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Lamborghini",
+  "title": "Lamborghini HURACAN GT3 EVO #4 LING KANG 4th MACAU GT CUP 2022 sort/guld/hvid",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/SA266.webp",
+  "extra": {
+    "col": "Black"
+  }
+}

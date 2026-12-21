@@ -1,0 +1,22 @@
+{
+  "code": "S6741",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Chevrolet",
+  "title": "Corvette C1 V8 1956 - Street Blue",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S6741.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

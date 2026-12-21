@@ -1,0 +1,19 @@
+{
+  "code": "AWN025",
+  "brand": "Auto World",
+  "brands_list": [
+    "Auto World"
+  ],
+  "brands": "Auto World",
+  "marque": "Toyota",
+  "title": "2023 JR Todd DHL Funny Car Toyota Supra",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/AWN025.webp"
+}

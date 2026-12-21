@@ -1,0 +1,22 @@
+{
+  "code": "79122",
+  "brand": "AUTOart 1/18",
+  "brands_list": [
+    "AUTOart"
+  ],
+  "brands": "AUTOart",
+  "marque": "Lamborghini",
+  "title": "Liberty Walk Lamborghini Huracan, blue metallic",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/79122.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

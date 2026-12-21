@@ -1,0 +1,22 @@
+{
+  "code": "80473",
+  "brand": "AUTOart 1/18",
+  "brands_list": [
+    "AUTOart"
+  ],
+  "brands": "AUTOart",
+  "marque": "Red Bull",
+  "title": "Porsche 911 996 GT3 RSR 2004 Red Bull #52",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/80473.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

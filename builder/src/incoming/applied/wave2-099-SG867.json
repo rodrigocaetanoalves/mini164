@@ -1,0 +1,22 @@
+{
+  "code": "SG867",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Volkswagen",
+  "title": "VW GOLF GTI TCR - SR #115 GOROYAN/SPEICH/MEURER/HALLMANNS 24H NURBURGRING 2022 grå/orange/blå",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/SG867.webp",
+  "extra": {
+    "col": "Orange"
+  }
+}

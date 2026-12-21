@@ -1,0 +1,19 @@
+{
+  "code": "AWN039",
+  "brand": "Auto World",
+  "brands_list": [
+    "Auto World"
+  ],
+  "brands": "Auto World",
+  "marque": "Ford",
+  "title": "2024 Ford Mustang NHRA Funny Car - Wilkerson",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/AWN039.webp"
+}

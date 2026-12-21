@@ -1,0 +1,22 @@
+{
+  "code": "81307",
+  "brand": "AUTOart 1/18",
+  "brands_list": [
+    "AUTOart"
+  ],
+  "brands": "AUTOart",
+  "marque": "Aston Martin",
+  "title": "Aston Martin V12 GT3 (2013) in White",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/81307.webp",
+  "extra": {
+    "col": "White"
+  }
+}

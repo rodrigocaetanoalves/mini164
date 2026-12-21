@@ -1,0 +1,19 @@
+{
+  "code": "S4667",
+  "brand": "Spark",
+  "brands_list": [
+    "Spark"
+  ],
+  "brands": "Spark",
+  "marque": "Aston Martin",
+  "title": "Aston Martin V8 Vantage AM Racing #99",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave2_extract/webp/S4667.webp"
+}
