@@ -99565,3 +99565,62 @@ ZM084|GT Spirit|GT Spirit|Porsche|1:12||1|0|0||||0
 ZM093|GT Spirit|GT Spirit|Ferrari|1:12||1|0|0||||0
 ZM118|GT Spirit|GT Spirit|Ferrari|1:12||1|0|0||||0
 KYOSHO64-MP417D-NO6|Kyosho|Kyosho|McLaren|1:64||1|0|0||||0
+HW-GRN19|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-HNM76|Monster Trucks|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW-HWH45|Pull-Back Speeders|Hot Wheels|GMC|1:64||1|0|0||||0
+HW-JBY50|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
+HW-JBY62|Themed Automotive|Hot Wheels|Mazda|1:64||1|0|0||||0
+HW-JCB83|Pop Culture|Hot Wheels|Other|1:64||1|0|0||||0
+HW-JLJ45|Hot Wheels XL|Hot Wheels|Other|1:43||1|0|0||||0
+GWJ36|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+GWJ44|Matchbox|Matchbox|Lamborghini|1:64||1|0|0||||0
+GWJ45|Matchbox|Matchbox|Pontiac|1:64||1|0|0||||0
+GWJ47|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+GWJ50|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+GWJ54|Matchbox|Matchbox|Oldsmobile|1:64||1|0|0||||0
+HFH69|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+JCG63|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JHR32|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+GKK23|Matchbox|Matchbox|Polaris|1:64||1|0|0||||0
+30371|Greenlight|Greenlight|Mercury|1:64||1|0|0||||0
+30372|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+29992|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+30261|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+30269|Greenlight|Greenlight|Jeep|1:64||1|0|0||||0
+30364|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+30146|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+30317|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+30339|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+13730|Greenlight|Greenlight|Dodge|1:18||1|0|0||||0
+29788|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+29811|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+30297|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+29812|Greenlight|Greenlight|Volkswagen|1:64||1|0|0||||0
+29782|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+29789|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+29801|Greenlight|Greenlight|Jeep|1:64||1|0|0||||0
+29802|Greenlight|Greenlight|Jeep|1:64||1|0|0||||0
+29794|Greenlight|Greenlight|Kenworth|1:64||1|0|0||||0
+29844|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+29795|Greenlight|Greenlight|International|1:64||1|0|0||||0
+29854|Greenlight|Greenlight|Shasta|1:64||1|0|0||||0
+12104|Greenlight|Greenlight|Ford|1:12||1|0|0||||0
+11504|IndyCar|Greenlight|Other|1:64||1|0|0||||0
+11529|IndyCar|Greenlight|Other|1:64||1|0|0||||0
+11530|IndyCar|Greenlight|Other|1:64||1|0|0||||0
+11565|IndyCar|Greenlight|Other|1:64||1|0|0||||0
+11553|IndyCar|Greenlight|Other|1:64||1|0|0||||0
+11568|IndyCar|Greenlight|Other|1:64||1|0|0||||0
+34020-A|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34020-B|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34020-C|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34020-D|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34020-E|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34030-A|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34030-B|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34030-C|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34030-D|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34040-D|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34140-B|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34120-E|Greenlight|Greenlight|Other|1:64||1|0|0||||0
+34140-F|Greenlight|Greenlight|Other|1:64||1|0|0||||0

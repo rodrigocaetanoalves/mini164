@@ -10467,3 +10467,7 @@ Shelf stays 99,522. Photos added for `BBRFER64050` and `BBRFER64052`. `p/prices.
 ## 21 Dec 2026, 108 prepped KRW Models catalogue photos
 
 Shelf stays 99,522. Photos added for 108 catalogue IDs that had none, from the prepared 600 px white-background WebP set. `p/prices.json` left as it is.
+
+## 21 Dec 2026, held-back mining batch: 59 rows, photos, and aliases
+
+Shelf 99,522 to 99,581. Added 59 catalogue rows (7 Hot Wheels, 10 Matchbox, 42 Greenlight), each with `ph` 1 and a prepared 600 px white-background WebP. Added 834 `CAT_ALIAS` entries; none of the keys were already in the map or already a model ID, and every target is a live shelf row. `p/prices.json` left as it is.

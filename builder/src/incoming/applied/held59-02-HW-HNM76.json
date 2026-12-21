@@ -1,0 +1,19 @@
+{
+  "code": "HW-HNM76",
+  "brand": "Monster Trucks",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Nissan",
+  "title": "Monster Trucks - Fast & Furious Nissan Skyline",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/held_back_59/webp/HW-HNM76.webp"
+}
