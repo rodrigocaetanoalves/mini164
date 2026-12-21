@@ -1,0 +1,22 @@
+{
+  "code": "LSRC089",
+  "brand": "Looksmart",
+  "brands_list": [
+    "Looksmart"
+  ],
+  "brands": "Looksmart",
+  "marque": "Ferrari",
+  "title": "Ferrari 330P #26 GROSSMAN/HUDSON 12H SEBRING 1965 red/yellow",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/LSRC089.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

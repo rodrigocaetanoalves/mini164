@@ -1,0 +1,22 @@
+{
+  "code": "183602",
+  "brand": "Norev",
+  "brands_list": [
+    "Norev"
+  ],
+  "brands": "Norev",
+  "marque": "Opel",
+  "title": "Opel Kadett Aero Semiconvertible Ember red 1978",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/183602.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

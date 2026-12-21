@@ -1,0 +1,22 @@
+{
+  "code": "183283",
+  "brand": "Norev",
+  "brands_list": [
+    "Norev"
+  ],
+  "brands": "Norev",
+  "marque": "BMW",
+  "title": "BMW X5 (2019) in Metallic Navy Blue",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/183283.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "182975",
+  "brand": "Norev",
+  "brands_list": [
+    "Norev"
+  ],
+  "brands": "Norev",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes-Maybach SL 680 2026 - Classic Green",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/182975.webp",
+  "extra": {
+    "col": "Green"
+  }
+}

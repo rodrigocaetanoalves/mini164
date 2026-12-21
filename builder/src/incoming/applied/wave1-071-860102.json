@@ -1,0 +1,22 @@
+{
+  "code": "860102",
+  "brand": "Almost Real",
+  "brands_list": [
+    "Almost Real"
+  ],
+  "brands": "Almost Real",
+  "marque": "Mercedes-Benz",
+  "title": "Brabus 900 Mercedes-Maybach S-Class Diamond Black",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/860102.webp",
+  "extra": {
+    "col": "Black"
+  }
+}

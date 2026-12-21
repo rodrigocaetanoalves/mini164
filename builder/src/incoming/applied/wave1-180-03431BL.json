@@ -1,0 +1,22 @@
+{
+  "code": "03431BL",
+  "brand": "Kyosho Original",
+  "brands_list": [
+    "Kyosho"
+  ],
+  "brands": "Kyosho",
+  "marque": "BMW",
+  "title": "BMW Alpina B3 S Coupe - Met. Blue",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/03431BL.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

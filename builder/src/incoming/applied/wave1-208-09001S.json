@@ -1,0 +1,19 @@
+{
+  "code": "09001S",
+  "brand": "Kyosho Original",
+  "brands_list": [
+    "Kyosho"
+  ],
+  "brands": "Kyosho",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes-Benz CLK-Klass Coup\u00e9",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/09001S.webp"
+}

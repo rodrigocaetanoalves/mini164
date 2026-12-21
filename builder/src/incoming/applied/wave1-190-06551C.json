@@ -1,0 +1,22 @@
+{
+  "code": "06551C",
+  "brand": "Kyosho",
+  "brands_list": [
+    "Kyosho"
+  ],
+  "brands": "Kyosho",
+  "marque": "Honda",
+  "title": "Honda RA107 Test Car Jenson Button (2007) in Black",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/06551C.webp",
+  "extra": {
+    "col": "Black"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "code": "KS-045-274",
+  "brand": "GCD",
+  "brands_list": [
+    "GCD"
+  ],
+  "brands": "GCD",
+  "marque": "Toyota",
+  "title": "Toyota Tacoma Pickup Gulf",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/KS-045-274.webp"
+}

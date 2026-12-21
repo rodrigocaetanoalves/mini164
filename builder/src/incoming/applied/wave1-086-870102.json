@@ -1,0 +1,22 @@
+{
+  "code": "870102",
+  "brand": "Almost Real",
+  "brands_list": [
+    "Almost Real"
+  ],
+  "brands": "Almost Real",
+  "marque": "Toyota",
+  "title": "Toyota Land Cruiser 76 2017 Beige",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/870102.webp",
+  "extra": {
+    "col": "Beige"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "188681",
+  "brand": "Norev",
+  "brands_list": [
+    "Norev"
+  ],
+  "brands": "Norev",
+  "marque": "Volkswagen",
+  "title": "Volkswagen Coccinelle 1200 1963 - Pastel Blue",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/188681.webp",
+  "extra": {
+    "col": "Blue"
+  }
+}

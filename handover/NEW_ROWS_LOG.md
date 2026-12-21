@@ -10475,3 +10475,7 @@ Shelf 99,522 to 99,581. Added 59 catalogue rows (7 Hot Wheels, 10 Matchbox, 42 G
 ## 21 Dec 2026, KRW Models clear-SKU batch: 184 rows and photos
 
 Shelf 99,581 to 99,765. Added 184 catalogue rows from the verified KRW Models clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:18 (87), 1:64 (77), 1:43 (16), 1:12 (4). Twelve new maker ranges registered in `RANGE_OWNER`: Art of Craftmanship, Cult Models, FG Models, GTM Models, HG Models, Hung Hing, Matrix Scale Models, Mitica, Otto Mobile, Polistil, Premium Classixxs, Top Marques. Bundle `p/app-571d8ecadbb3.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 1: 260 rows and photos
+
+Shelf 99,765 to 100,025. Added 260 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:18 (164), 1:43 (61), 1:64 (35). One new maker range registered in `RANGE_OWNER`: Almost Real. Bundle `p/app-e8e253e5fc61.js`. `p/prices.json` left as it is.

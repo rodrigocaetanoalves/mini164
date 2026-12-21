@@ -1,0 +1,22 @@
+{
+  "code": "LSRC088",
+  "brand": "Looksmart",
+  "brands_list": [
+    "Looksmart"
+  ],
+  "brands": "Looksmart",
+  "marque": "Ferrari",
+  "title": "Ferrari 488 GT3 EVO #52 HOMMERSON/MACHIELS/BERTOLINI/SERRA 24H SPA 2020 red/blue",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/LSRC088.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

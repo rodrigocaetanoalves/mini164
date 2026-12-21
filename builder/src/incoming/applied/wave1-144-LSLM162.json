@@ -1,0 +1,22 @@
+{
+  "code": "LSLM162",
+  "brand": "Looksmart",
+  "brands_list": [
+    "Looksmart"
+  ],
+  "brands": "Looksmart",
+  "marque": "Ferrari",
+  "title": "Ferrari 499P #51 PIER GUIDI/CALADO/GIOVINAZZI WINNER 24H LE MANS 2023 red/yellow/black",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/LSLM162.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

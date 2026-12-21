@@ -1,0 +1,22 @@
+{
+  "code": "860529",
+  "brand": "Almost Real",
+  "brands_list": [
+    "Almost Real"
+  ],
+  "brands": "Almost Real",
+  "marque": "Mercedes-Benz",
+  "title": "Brabus G 800 Adventure XLP 2020 Nato Oliv Matte",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/860529.webp",
+  "extra": {
+    "col": "Nato Oliv"
+  }
+}

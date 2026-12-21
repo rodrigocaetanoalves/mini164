@@ -1,0 +1,22 @@
+{
+  "code": "08033A",
+  "brand": "Kyosho Original",
+  "brands_list": [
+    "Kyosho"
+  ],
+  "brands": "Kyosho",
+  "marque": "Triumph",
+  "title": "Triumph TR3S #25 Le Mans 1959 - Green",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/08033A.webp",
+  "extra": {
+    "col": "Green"
+  }
+}

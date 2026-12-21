@@ -1,0 +1,22 @@
+{
+  "code": "03801TBR",
+  "brand": "Kyosho Original",
+  "brands_list": [
+    "Kyosho"
+  ],
+  "brands": "Kyosho",
+  "marque": "Audi",
+  "title": "Audi A1 Teak Brown Metallic",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/03801TBR.webp",
+  "extra": {
+    "col": "Teak Brown"
+  }
+}

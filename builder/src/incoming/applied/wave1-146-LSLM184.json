@@ -1,0 +1,22 @@
+{
+  "code": "LSLM184",
+  "brand": "Looksmart",
+  "brands_list": [
+    "Looksmart"
+  ],
+  "brands": "Looksmart",
+  "marque": "Ferrari",
+  "title": "Ferrari 499P #83 KUBICA/YIFEI/SCARCMAN 24H LE MANS 2024 yellow/red/black",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/LSLM184.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

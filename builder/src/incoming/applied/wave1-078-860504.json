@@ -1,0 +1,22 @@
+{
+  "code": "860504",
+  "brand": "Almost Real",
+  "brands_list": [
+    "Almost Real"
+  ],
+  "brands": "Almost Real",
+  "marque": "Mercedes-Benz",
+  "title": "Brabus G-Class Mercedes-AMG G 63 2020 Polar White",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/860504.webp",
+  "extra": {
+    "col": "Polar White"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "03131SR",
+  "brand": "Kyosho Original",
+  "brands_list": [
+    "Kyosho"
+  ],
+  "brands": "Kyosho",
+  "marque": "Shelby",
+  "title": "Shelby Series 1 - Silver/Red",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/03131SR.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

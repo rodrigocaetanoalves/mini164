@@ -1,0 +1,22 @@
+{
+  "code": "P18139D",
+  "brand": "BBR",
+  "brands_list": [
+    "BBR"
+  ],
+  "brands": "BBR",
+  "marque": "Ferrari",
+  "title": "Ferrari F40 LM JGTC 1995 #34 Advan - Red/Black",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave1_extract/webp/P18139D.webp",
+  "extra": {
+    "col": "Black"
+  }
+}
