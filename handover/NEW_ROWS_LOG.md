@@ -10539,3 +10539,7 @@ Shelf stays 101,649. Photos added for 351 Johnny Lightning catalogue IDs that ha
 ## 21 Dec 2026, Claude shops Wave 9 missing catalogue photos
 
 Shelf stays 101,649. Photos added for 353 M2 Machines catalogue IDs that had none, from the prepared 600 px white-background WebP set (353 at 1:64). None were skipped. Bundle `p/app-37f1cb9ac35c.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 10 missing catalogue photos
+
+Shelf stays 101,649. Photos added for 436 Johnny Lightning catalogue IDs that had none, from the prepared 600 px white-background WebP set (431 at 1:64, 5 at 1:87). None were skipped. Bundle `p/app-533194553f8c.js`. `p/prices.json` left as it is.
