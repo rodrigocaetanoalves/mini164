@@ -10555,3 +10555,7 @@ Shelf stays 101,649. Photos added for 191 M2 Machines catalogue IDs that had non
 ## 21 Dec 2026, UK shops Wave 1: 1,060 aliases and 99 1:64 models
 
 Shelf 101,649 to 101,748. Added 99 catalogue rows from the verified UK-shops Wave 1 named-brand set, each with `ph` 1, scale 1:64, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. `IXO` was stored as the existing range `IXO Models`. Four new maker ranges registered in `RANGE_OWNER`: BSC Models, ERTL, RMZ City, Tarmac Works. Added 1,060 `CAT_ALIAS` entries; none of the keys were already in the map or already a model ID, and every target is a live shelf row. Bundle `p/app-e24eb01b5873.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, UK shops Wave 2 Batch 1: 385 aliases and 465 1:18 models
+
+Shelf 101,748 to 102,213. Added 465 catalogue rows from the verified UK-shops Wave 2 Batch 1 named-brand set, each with `ph` 1, scale 1:18, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. All six ranges were already in `RANGE_OWNER`. Added 385 `CAT_ALIAS` entries; none of the keys were already in the map or already a model ID, and every target is a live shelf row. Bundle `p/app-87eeccde891e.js`. `p/prices.json` left as it is.
