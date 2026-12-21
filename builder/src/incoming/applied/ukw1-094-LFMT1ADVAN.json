@@ -1,0 +1,19 @@
+{
+  "code": "LFMT1ADVAN",
+  "brand": "Tarmac Works",
+  "brands_list": [
+    "Tarmac Works"
+  ],
+  "brands": "Tarmac Works",
+  "marque": "Volkswagen",
+  "title": "VW T1 Pick Up RWB Advan",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/cursor/stores/bot/uk_wave1/photos/LFMT1ADVAN.webp"
+}

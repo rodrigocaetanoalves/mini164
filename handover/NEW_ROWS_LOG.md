@@ -10551,3 +10551,7 @@ Shelf stays 101,649. Photos added for 269 M2 Machines catalogue IDs that had non
 ## 21 Dec 2026, Claude shops Wave 12 missing catalogue photos
 
 Shelf stays 101,649. Photos added for 191 M2 Machines catalogue IDs that had none, from the prepared 600 px white-background WebP set (191 at 1:64). None were skipped. Bundle `p/app-4f056c95cfa8.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, UK shops Wave 1: 1,060 aliases and 99 1:64 models
+
+Shelf 101,649 to 101,748. Added 99 catalogue rows from the verified UK-shops Wave 1 named-brand set, each with `ph` 1, scale 1:64, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. `IXO` was stored as the existing range `IXO Models`. Four new maker ranges registered in `RANGE_OWNER`: BSC Models, ERTL, RMZ City, Tarmac Works. Added 1,060 `CAT_ALIAS` entries; none of the keys were already in the map or already a model ID, and every target is a live shelf row. Bundle `p/app-e24eb01b5873.js`. `p/prices.json` left as it is.

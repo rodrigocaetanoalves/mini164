@@ -1,0 +1,19 @@
+{
+  "code": "LL-004-012",
+  "brand": "DCT",
+  "brands_list": [
+    "DCT"
+  ],
+  "brands": "DCT",
+  "marque": "Mazda",
+  "title": "Mazda RX-8 RHD White",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/cursor/stores/bot/uk_wave1/photos/LL-004-012.webp"
+}

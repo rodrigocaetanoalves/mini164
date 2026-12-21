@@ -101692,3 +101692,102 @@ Y11-05|XCarToys|XCarToys|Audi|1:64||1|0|0||||0
 Y43-04|XCarToys|XCarToys|Audi|1:64||1|0|0||||0
 Y47-02|XCarToys|XCarToys|Honda|1:64||1|0|0||||0
 Y55-01|XCarToys|XCarToys|FAW|1:64||1|0|0||||0
+18-56807|Bburago 1/64 Race|Bburago|Ferrari|1:64||1|0|0||||0
+18-56807L|Bburago 1/64 Race|Bburago|Ferrari|1:64||1|0|0||||0
+18-56812H|Bburago 1/64 Race|Bburago|Ferrari|1:64||1|0|0||||0
+18-56812L|Bburago 1/64 Race|Bburago|Ferrari|1:64||1|0|0||||0
+18-58018|Bburago 1/64 Race|Bburago|Red Bull|1:64||1|0|0||||0
+18-58019|Bburago 1/64 Race|Bburago|McLaren|1:64||1|0|0||||0
+18-58019P|Bburago 1/64 Race|Bburago|McLaren|1:64||1|0|0||||0
+18-58020|Bburago 1/64 Race|Bburago|Mercedes-Benz|1:64||1|0|0||||0
+18-58020R|Bburago 1/64 Race|Bburago|Mercedes-Benz|1:64||1|0|0||||0
+18-58027N|Bburago 1/64 Race|Bburago|McLaren|1:64||1|0|0||||0
+18-58027P|Bburago 1/64 Race|Bburago|McLaren|1:64||1|0|0||||0
+18-58028A|Bburago 1/64 Race|Bburago|Mercedes-Benz|1:64||1|0|0||||0
+18-58028R|Bburago 1/64 Race|Bburago|Mercedes-Benz|1:64||1|0|0||||0
+18-58029H|Bburago 1/64 Race|Bburago|Red Bull|1:64||1|0|0||||0
+18-58029V|Bburago 1/64 Race|Bburago|Red Bull|1:64||1|0|0||||0
+18-58030C|Bburago 1/64 Race|Bburago|Alpine|1:64||1|0|0||||0
+18-58030G|Bburago 1/64 Race|Bburago|Alpine|1:64||1|0|0||||0
+18-58031A|Bburago 1/64 Race|Bburago|Aston Martin|1:64||1|0|0||||0
+18-58031S|Bburago 1/64 Race|Bburago|Aston Martin|1:64||1|0|0||||0
+18-58032B|Bburago 1/64 Race|Bburago|Audi|1:64||1|0|0||||0
+18-58032H|Bburago 1/64 Race|Bburago|Audi|1:64||1|0|0||||0
+18-58033B|Bburago 1/64 Race|Bburago|Cadillac|1:64||1|0|0||||0
+18-58033P|Bburago 1/64 Race|Bburago|Cadillac|1:64||1|0|0||||0
+18-58034A|Bburago 1/64 Race|Bburago|Racing Bulls|1:64||1|0|0||||0
+18-58034L|Bburago 1/64 Race|Bburago|Racing Bulls|1:64||1|0|0||||0
+18-58035A|Bburago 1/64 Race|Bburago|Williams|1:64||1|0|0||||0
+18-58035S|Bburago 1/64 Race|Bburago|Williams|1:64||1|0|0||||0
+BM010|BM Creations|BM Creations|Mazda|1:64||1|0|0||||0
+BSC-HEC2025|BSC Models|BSC Models|Mercedes-Benz|1:64||1|0|0||||0
+CM64-CODALUNGA-HEC2025|CM Model|CM Model|Pagani|1:64||1|0|0||||0
+LL-004-012|DCT|DCT|Mazda|1:64||1|0|0||||0
+LL-004-014|DCT|DCT|Mazda|1:64||1|0|0||||0
+LL-004-016|DCT|DCT|Mazda|1:64||1|0|0||||0
+LL-046-200|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-046-202|DCT|DCT|Toyota|1:64||1|0|0||||0
+ERTL61030|ERTL|ERTL|New Holland|1:64||1|0|0||||0
+GL-125100SF|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+IN64-30P-SILBLU|Inno64|Inno64|BMW|1:64||1|0|0||||0
+IN64-DPLS-R34-10ANY-CHR|Inno64|Inno64|Nissan|1:64||1|0|0||||0
+LEGT6426DTM29|IXO Models|IXO Models|Porsche|1:64||1|0|0||||0
+12765S|Jada|Jada|Nissan|1:64||1|0|0||||0
+JLCP7403|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
+JLCP7410|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
+JLCP7411|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
+JLSP262|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
+LCD64016-GY|LCD Models|LCD Models|Land Rover|1:64||1|0|0||||0
+LCD64056ACBG|LCD Models|LCD Models|Koenigsegg|1:64||1|0|0||||0
+LCD64041-MBC|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
+15044-12057|Maisto|Maisto|Ford|1:64||1|0|0||||0
+15044-19123|Maisto|Maisto|Volkswagen|1:64||1|0|0||||0
+15044-24897|Maisto|Maisto|Porsche|1:64||1|0|0||||0
+15044-AUDI01|Maisto|Maisto|Audi|1:64||1|0|0||||0
+15044-VW01|Maisto|Maisto|Volkswagen|1:64||1|0|0||||0
+15494-06132|Maisto|Maisto|Volkswagen|1:64||1|0|0||||0
+212051029CEN|Majorette Collection|Majorette|Toyota|1:64||1|0|0||||0
+212051029EK9|Majorette Collection|Majorette|Honda|1:64||1|0|0||||0
+212051029EV9|Majorette Collection|Majorette|Mitsubishi|1:64||1|0|0||||0
+212051029JZA|Majorette Collection|Majorette|Toyota|1:64||1|0|0||||0
+212053050SMO-P4007|Majorette Collection|Majorette|Peugeot|1:64||1|0|0||||0
+8502101003M3S|Majorette Collection|Majorette|BMW|1:64||1|0|0||||0
+8504101005CB|Majorette Collection|Majorette|Mini|1:64||1|0|0||||0
+8504101005GPC|Majorette Collection|Majorette|Mini|1:64||1|0|0||||0
+8504101005GPG|Majorette Collection|Majorette|Mini|1:64||1|0|0||||0
+MAJ8505001000-HOC|Majorette Collection|Majorette|Ford|1:64||1|0|0||||0
+JJR72|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+GL-1251006E|MotorHelix|MotorHelix|Ford|1:64||1|0|0||||0
+M63519DZ-PZ|MotorHelix|MotorHelix|Nissan|1:64||1|0|0||||0
+MOTORMAX-73601|Motor Max|Motor Max|Chrysler|1:64||1|0|0||||0
+73601-SRT10|Motor Max|Motor Max|Dodge|1:64||1|0|0||||0
+PA-55113|PARA64|PARA64|Mitsubishi|1:64||1|0|0||||0
+PA-56263|PARA64|PARA64|Audi|1:64||1|0|0||||0
+PA-56365|PARA64|PARA64|Mercedes-Benz|1:64||1|0|0||||0
+PA-57052|PARA64|PARA64|Porsche|1:64||1|0|0||||0
+PA-65569|PARA64|PARA64|Toyota|1:64||1|0|0||||0
+PA-65701|PARA64|PARA64|Toyota|1:64||1|0|0||||0
+PA-65702|PARA64|PARA64|Toyota|1:64||1|0|0||||0
+PA-65703|PARA64|PARA64|Toyota|1:64||1|0|0||||0
+PA-65750|PARA64|PARA64|Toyota|1:64||1|0|0||||0
+PA-66881|PARA64|PARA64|Porsche|1:64||1|0|0||||0
+PR64RT003|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+RCSP018|Racing Champions|Racing Champions|Ford|1:64||1|0|0||||0
+342027SS|RMZ City|RMZ City|Porsche|1:64||1|0|0||||0
+YCOMBO64002|Sparky|Spark|Porsche|1:64||1|0|0||||0
+YCOMBO64006|Sparky|Spark|Porsche|1:64||1|0|0||||0
+64S102|Spark|Spark|Lamborghini|1:64||1|0|0||||0
+STL097|Street Weapon|Street Weapon|Mercedes-Benz|1:64||1|0|0||||0
+STW044|Street Weapon|Street Weapon|Honda|1:64||1|0|0||||0
+STW064|Street Weapon|Street Weapon|BMW|1:64||1|0|0||||0
+SW-TDCB2026-993|Street Weapon|Street Weapon|Porsche|1:64||1|0|0||||0
+SW-TDCB2026-E30|Street Weapon|Street Weapon|BMW|1:64||1|0|0||||0
+SW-TI2026-993|Street Weapon|Street Weapon|Porsche|1:64||1|0|0||||0
+SW-TI2026-E30|Street Weapon|Street Weapon|BMW|1:64||1|0|0||||0
+CWB64-002-LMRF22|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+LFMT1ADVAN|Tarmac Works|Tarmac Works|Volkswagen|1:64||1|0|0||||0
+LFMT1SPOON|Tarmac Works|Tarmac Works|Volkswagen|1:64||1|0|0||||0
+241079B|Trends Hobby|Trends Hobby|Toyota|1:64||1|0|0||||0
+241084G|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+WA64-02-01|Whelart 1/64|Whelart|Land Rover|1:64||1|0|0||||0
+XCT-X32-02|XCarToys|XCarToys|Ford|1:64||1|0|0||||0

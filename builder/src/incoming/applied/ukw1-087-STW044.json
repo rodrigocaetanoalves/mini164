@@ -1,0 +1,19 @@
+{
+  "code": "STW044",
+  "brand": "Street Weapon",
+  "brands_list": [
+    "Street Weapon"
+  ],
+  "brands": "Street Weapon",
+  "marque": "Honda",
+  "title": "Honda Civic EG6 Chrome",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/cursor/stores/bot/uk_wave1/photos/STW044.webp"
+}

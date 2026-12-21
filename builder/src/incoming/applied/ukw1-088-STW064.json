@@ -1,0 +1,19 @@
+{
+  "code": "STW064",
+  "brand": "Street Weapon",
+  "brands_list": [
+    "Street Weapon"
+  ],
+  "brands": "Street Weapon",
+  "marque": "BMW",
+  "title": "BMW 635 CSi E24 Black",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/cursor/stores/bot/uk_wave1/photos/STW064.webp"
+}

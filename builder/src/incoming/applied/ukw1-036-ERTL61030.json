@@ -1,0 +1,19 @@
+{
+  "code": "ERTL61030",
+  "brand": "ERTL",
+  "brands_list": [
+    "ERTL"
+  ],
+  "brands": "ERTL",
+  "marque": "New Holland",
+  "title": "New Holland T6.160 Tractor",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/cursor/stores/bot/uk_wave1/photos/ERTL61030.webp"
+}
