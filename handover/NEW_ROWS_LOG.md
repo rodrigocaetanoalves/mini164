@@ -10519,3 +10519,7 @@ Shelf 100,520 to 101,147. Added 627 catalogue rows from the verified Claude-shop
 ## 21 Dec 2026, Claude shops Wave 5: 302 rows and photos
 
 Shelf 101,147 to 101,449. Added 302 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Leading-zero near matches `02110`/`2110`, `02113`/`2113` and `092715`/`92715` are different makers and different cars, so the new IDs were kept. Scales kept as staged: 1:87 (83), 1:50 (67), 1:43 (48), 1:18 (41), 1:64 (39), 1:25 (9), 1:12 (6), 1:34 (6), 1:10 (1), 1:44 (1), 1:160 (1). No new maker range needed registering in `RANGE_OWNER`. Bundle `p/app-be6f2e4d257c.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 6 missing catalogue photos
+
+Shelf stays 101,449. Photos added for 360 M2 Machines catalogue IDs that had none, from the prepared 600 px white-background WebP set (360 at 1:64). None were skipped. Bundle `p/app-fec1a7401659.js`. `p/prices.json` left as it is.
