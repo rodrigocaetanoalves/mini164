@@ -1,0 +1,19 @@
+{
+  "code": "ERT-45904",
+  "brand": "ERTL",
+  "brands_list": [
+    "ERTL"
+  ],
+  "brands": "ERTL",
+  "marque": "John Deere",
+  "title": "Deere 904 P-Tier Wheel Loader",
+  "scale": "1:50",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2b4-photos-flat/ERT-45904.webp"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "GL84222",
+  "brand": "Greenlight",
+  "brands_list": [
+    "Greenlight"
+  ],
+  "brands": "Greenlight",
+  "marque": "Plymouth",
+  "title": "1958 Plymouth Fury",
+  "scale": "1:24",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2b4-photos-flat/GL84222.webp"
+}

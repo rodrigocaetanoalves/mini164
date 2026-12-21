@@ -10571,3 +10571,7 @@ Shelf 102,725 to 103,135. Added 410 catalogue rows from the verified UK-shops Wa
 ## 21 Dec 2026, UK shops Wave 2 Batch 3: 479 1:43 models
 
 Shelf 103,135 to 103,614. Added 479 catalogue rows from the verified UK-shops Wave 2 Batch 3 named-brand set, each with `ph` 1, scale 1:43, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Brands kept as staged: IXO Models (140), Kess (138), Abrex (112), Cararama (89). `Kess` registered in `RANGE_OWNER`. IXO Models, Abrex and Cararama were already registered. No aliases in this batch. No row was hidden, and every staged scale stayed visible. Bundle `p/app-f1cc0ddfcb02.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, UK shops Wave 2 Batch 4: 390 mixed-scale models
+
+Shelf 103,614 to 104,004. Added 390 catalogue rows from the verified UK-shops Wave 2 Batch 4 named-brand set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:24 (112), 1:43 (107), 1:32 (70), 1:87 (63), 1:76 (7), 1:55 (6), 1:36 (4), 1:50 (4), 1:60 (4), 1:16 (2), 1:46 (2), 1:62 (2), 1:65 (2), 1:12 (1), 1:26 (1), 1:34 (1), 1:59 (1), 1:61 (1). Two new maker ranges registered in `RANGE_OWNER`: WhiteBox, iScale. No aliases in this batch. No row was hidden, and every staged scale stayed visible. Bundle `p/app-65f77c347ea5.js`. `p/prices.json` left as it is.

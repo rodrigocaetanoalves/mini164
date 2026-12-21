@@ -1,0 +1,19 @@
+{
+  "code": "ERT-45901",
+  "brand": "ERTL",
+  "brands_list": [
+    "ERTL"
+  ],
+  "brands": "ERTL",
+  "marque": "John Deere",
+  "title": "John Deere 561R Round Baler",
+  "scale": "1:32",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/ukw2b4-photos-flat/ERT-45901.webp"
+}
