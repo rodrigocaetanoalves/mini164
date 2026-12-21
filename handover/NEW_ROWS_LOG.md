@@ -10459,3 +10459,7 @@ Shelf 95,424 → 99,521. Every product list read for prices on 20 Dec (both of R
 ## 21 Dec 2026, Wave 6: Kyosho McLaren MP4-17D No.6 and 13 barcodes
 
 Shelf 99,521 to 99,522. Bundle `p/app-67263b6f854f.js`. Added `KYOSHO64-MP417D-NO6` (Kyosho McLaren MP4-17D No.6 Kimi Raikkonen 2003, McLaren Mini Car Collection, Circle K Sunkus limited), colour Black / Silver, with the prepared 600 px white-background WebP. Thirteen GS1 barcodes added to `var BARCODES`. None of the keys were already in the map. `9681015724085` maps to `T64G-TL031-MRY` beside the existing `9581015726983`. Count 11,543 to 11,556. `p/prices.json` left as it is.
+
+## 21 Dec 2026, KRW Models photos for BBRFER64050 and BBRFER64052
+
+Shelf stays 99,522. Photos added for `BBRFER64050` and `BBRFER64052`. `p/prices.json` left as it is.
