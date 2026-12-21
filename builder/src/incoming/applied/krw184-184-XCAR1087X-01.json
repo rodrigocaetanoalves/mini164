@@ -1,0 +1,22 @@
+{
+  "code": "XCAR1087X-01",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Nissan",
+  "title": "Pandem R32 *Echo Gao*, pink/black",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/XCAR1087X-01.webp",
+  "extra": {
+    "col": "Pink/Black"
+  }
+}

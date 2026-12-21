@@ -1,0 +1,22 @@
+{
+  "code": "MCG18582",
+  "brand": "Model Car Group",
+  "brands_list": [
+    "Model Car Group"
+  ],
+  "brands": "Model Car Group",
+  "marque": "Vauxhall",
+  "title": "Vauxhall Cavalier SRi 1981 - White RHD UK Exclusive",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/MCG18582.webp",
+  "extra": {
+    "col": "White"
+  }
+}

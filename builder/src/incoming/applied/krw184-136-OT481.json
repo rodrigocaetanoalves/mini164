@@ -1,0 +1,22 @@
+{
+  "code": "OT481",
+  "brand": "Otto Mobile",
+  "brands_list": [
+    "Otto Mobile"
+  ],
+  "brands": "Otto Mobile",
+  "marque": "Toyota",
+  "title": "Toyota Hilux Pick-up SR5 1985 - Black",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/OT481.webp",
+  "extra": {
+    "col": "Black"
+  }
+}

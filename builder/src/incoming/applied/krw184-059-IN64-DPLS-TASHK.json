@@ -1,0 +1,22 @@
+{
+  "code": "IN64-DPLS-TASHK",
+  "brand": "Inno64",
+  "brands_list": [
+    "Inno64"
+  ],
+  "brands": "Inno64",
+  "marque": "Honda",
+  "title": "Honda S2000 *DPLS x Inno64*, white TMCS 2025 Event Edition",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/IN64-DPLS-TASHK.webp",
+  "extra": {
+    "col": "White"
+  }
+}

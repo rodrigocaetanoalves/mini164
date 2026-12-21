@@ -1,0 +1,23 @@
+{
+  "code": "T64S-025-82RAC01",
+  "brand": "COLLAB64",
+  "brands_list": [
+    "Tarmac Works",
+    "Schuco"
+  ],
+  "brands": "Tarmac Works;Schuco",
+  "marque": "Audi",
+  "title": "Audi Quattro A1 Lombard RAC Rally 1982 #1 Winner",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/T64S-025-82RAC01.webp",
+  "extra": {
+    "cb": "Tarmac Works × Schuco"
+  }
+}

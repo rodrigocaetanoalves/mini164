@@ -1,0 +1,22 @@
+{
+  "code": "1069-51",
+  "brand": "NZG",
+  "brands_list": [
+    "NZG"
+  ],
+  "brands": "NZG",
+  "marque": "Mercedes-Benz",
+  "title": "Mercedes-AMG A 45 S 4MATIC+ Cosmos Black",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/1069-51.webp",
+  "extra": {
+    "col": "Cosmos Black"
+  }
+}

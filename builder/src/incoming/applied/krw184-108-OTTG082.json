@@ -1,0 +1,22 @@
+{
+  "code": "OTTG082",
+  "brand": "Otto Mobile",
+  "brands_list": [
+    "Otto Mobile"
+  ],
+  "brands": "Otto Mobile",
+  "marque": "Nissan",
+  "title": "2005 Nismo GT-R R34 Z-Tune Bayside blue",
+  "scale": "1:12",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/OTTG082.webp",
+  "extra": {
+    "col": "Bayside Blue"
+  }
+}

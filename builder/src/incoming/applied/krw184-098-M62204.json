@@ -1,0 +1,22 @@
+{
+  "code": "M62204",
+  "brand": "MotorHelix",
+  "brands_list": [
+    "MotorHelix"
+  ],
+  "brands": "MotorHelix",
+  "marque": "Porsche",
+  "title": "RWB 993 Pink Pig",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/M62204.webp",
+  "extra": {
+    "col": "Pink"
+  }
+}

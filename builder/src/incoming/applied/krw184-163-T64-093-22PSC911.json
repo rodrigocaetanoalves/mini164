@@ -1,0 +1,22 @@
+{
+  "code": "T64-093-22PSC911",
+  "brand": "HOBBY64",
+  "brands_list": [
+    "Tarmac Works"
+  ],
+  "brands": "Tarmac Works",
+  "marque": "Porsche",
+  "title": "2022 Porsche 911 (992) GT3 Jorge Lorenzo Porsche Supercup, silver/black",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/T64-093-22PSC911.webp",
+  "extra": {
+    "col": "Silver/Black"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": "XCARX25-02",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Mazda",
+  "title": "Mazda RX-7 (FC3S), red",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/XCARX25-02.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

@@ -10471,3 +10471,7 @@ Shelf stays 99,522. Photos added for 108 catalogue IDs that had none, from the p
 ## 21 Dec 2026, held-back mining batch: 59 rows, photos, and aliases
 
 Shelf 99,522 to 99,581. Added 59 catalogue rows (7 Hot Wheels, 10 Matchbox, 42 Greenlight), each with `ph` 1 and a prepared 600 px white-background WebP. Added 834 `CAT_ALIAS` entries; none of the keys were already in the map or already a model ID, and every target is a live shelf row. `p/prices.json` left as it is.
+
+## 21 Dec 2026, KRW Models clear-SKU batch: 184 rows and photos
+
+Shelf 99,581 to 99,765. Added 184 catalogue rows from the verified KRW Models clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:18 (87), 1:64 (77), 1:43 (16), 1:12 (4). Twelve new maker ranges registered in `RANGE_OWNER`: Art of Craftmanship, Cult Models, FG Models, GTM Models, HG Models, Hung Hing, Matrix Scale Models, Mitica, Otto Mobile, Polistil, Premium Classixxs, Top Marques. Bundle `p/app-571d8ecadbb3.js`. `p/prices.json` left as it is.

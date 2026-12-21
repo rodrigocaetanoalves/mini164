@@ -1,0 +1,22 @@
+{
+  "code": "TOP129C",
+  "brand": "Top Marques",
+  "brands_list": [
+    "Top Marques"
+  ],
+  "brands": "Top Marques",
+  "marque": "Kimera",
+  "title": "Kimera EVO37 2022 - Red Elkan Satin",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/TOP129C.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

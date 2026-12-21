@@ -1,0 +1,22 @@
+{
+  "code": "AOC-F40-005",
+  "brand": "Art of Craftmanship",
+  "brands_list": [
+    "Art of Craftmanship"
+  ],
+  "brands": "Art of Craftmanship",
+  "marque": "Ferrari",
+  "title": "Ferrari LBWK F40 Red",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/AOC-F40-005.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

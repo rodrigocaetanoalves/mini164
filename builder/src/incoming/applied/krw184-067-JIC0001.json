@@ -1,0 +1,19 @@
+{
+  "code": "JIC0001",
+  "brand": "Jicar",
+  "brands_list": [
+    "Jicar"
+  ],
+  "brands": "Jicar",
+  "marque": "Ferrari",
+  "title": "Ferrari 296 GT3 #31 Red Bull",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/JIC0001.webp"
+}

@@ -1,0 +1,22 @@
+{
+  "code": "GT509",
+  "brand": "GT Spirit",
+  "brands_list": [
+    "GT Spirit"
+  ],
+  "brands": "GT Spirit",
+  "marque": "BMW",
+  "title": "BMW M5 Touring Isle of Man Green 2024",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/GT509.webp",
+  "extra": {
+    "col": "Green"
+  }
+}

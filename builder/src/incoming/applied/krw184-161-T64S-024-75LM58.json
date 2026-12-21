@@ -1,0 +1,23 @@
+{
+  "code": "T64S-024-75LM58",
+  "brand": "COLLAB64",
+  "brands_list": [
+    "Tarmac Works",
+    "Schuco"
+  ],
+  "brands": "Tarmac Works;Schuco",
+  "marque": "Porsche",
+  "title": "Porsche 911 Carrera RSR 3.0 24h Le Mans 1975 #58",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/T64S-024-75LM58.webp",
+  "extra": {
+    "cb": "Tarmac Works × Schuco"
+  }
+}

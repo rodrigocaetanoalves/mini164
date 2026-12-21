@@ -1,0 +1,22 @@
+{
+  "code": "120500",
+  "brand": "Norev",
+  "brands_list": [
+    "Norev"
+  ],
+  "brands": "Norev",
+  "marque": "Aston Martin",
+  "title": "1963 Aston Martin DB5 - Silver Birch",
+  "scale": "1:12",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/120500.webp",
+  "extra": {
+    "col": "Silver Birch"
+  }
+}

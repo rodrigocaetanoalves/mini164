@@ -1,0 +1,22 @@
+{
+  "code": "IN64-RWB930-GREY",
+  "brand": "Inno64",
+  "brands_list": [
+    "Inno64"
+  ],
+  "brands": "Inno64",
+  "marque": "Porsche",
+  "title": "RWB 930 - Cement Grey",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/IN64-RWB930-GREY.webp",
+  "extra": {
+    "col": "Cement Grey"
+  }
+}

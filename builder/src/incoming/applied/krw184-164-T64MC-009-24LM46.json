@@ -1,0 +1,22 @@
+{
+  "code": "T64MC-009-24LM46",
+  "brand": "COLLAB64",
+  "brands_list": [
+    "Tarmac Works"
+  ],
+  "brands": "Tarmac Works",
+  "marque": "BMW",
+  "title": "2024 BMW M4 GT3 Valentino Rossi 24h of Le Mans",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/T64MC-009-24LM46.webp",
+  "extra": {
+    "cb": "Tarmac Works × Minichamps"
+  }
+}

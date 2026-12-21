@@ -1,0 +1,19 @@
+{
+  "code": "HS006-08",
+  "brand": "Hung Hing",
+  "brands_list": [
+    "Hung Hing"
+  ],
+  "brands": "Hung Hing",
+  "marque": "Lamborghini",
+  "title": "Lamborghini Revuelto LB744 V12 HPEV",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/HS006-08.webp"
+}

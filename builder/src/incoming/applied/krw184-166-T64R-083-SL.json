@@ -1,0 +1,22 @@
+{
+  "code": "T64R-083-SL",
+  "brand": "ROAD64",
+  "brands_list": [
+    "Tarmac Works"
+  ],
+  "brands": "Tarmac Works",
+  "marque": "Ferrari",
+  "title": "Ferrari F355 Challenge Silver",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/T64R-083-SL.webp",
+  "extra": {
+    "col": "Silver"
+  }
+}

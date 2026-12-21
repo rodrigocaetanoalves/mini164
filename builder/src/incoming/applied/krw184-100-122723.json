@@ -1,0 +1,22 @@
+{
+  "code": "122723",
+  "brand": "Norev",
+  "brands_list": [
+    "Norev"
+  ],
+  "brands": "Norev",
+  "marque": "Jaguar",
+  "title": "1962 Jaguar E-Type Cabriolet - English White",
+  "scale": "1:12",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/122723.webp",
+  "extra": {
+    "col": "English White"
+  }
+}

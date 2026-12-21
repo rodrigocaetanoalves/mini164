@@ -1,0 +1,22 @@
+{
+  "code": "OTT982",
+  "brand": "Otto Mobile",
+  "brands_list": [
+    "Otto Mobile"
+  ],
+  "brands": "Otto Mobile",
+  "marque": "MINI",
+  "title": "2021 Mini Cooper S - Island Blue + White Stripes",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/OTT982.webp",
+  "extra": {
+    "col": "Island Blue"
+  }
+}

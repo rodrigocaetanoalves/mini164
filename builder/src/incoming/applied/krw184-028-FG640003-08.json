@@ -1,0 +1,22 @@
+{
+  "code": "FG640003-08",
+  "brand": "FG Models",
+  "brands_list": [
+    "FG Models"
+  ],
+  "brands": "FG Models",
+  "marque": "Porsche",
+  "title": "RWB 930, Black Devil Baphomet",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/FG640003-08.webp",
+  "extra": {
+    "col": "Black"
+  }
+}

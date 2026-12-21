@@ -1,0 +1,22 @@
+{
+  "code": "CML063-4",
+  "brand": "Cult Models",
+  "brands_list": [
+    "Cult Models"
+  ],
+  "brands": "Cult Models",
+  "marque": "Ford",
+  "title": "Ford Escort Mexico white 1973",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/CML063-4.webp",
+  "extra": {
+    "col": "White"
+  }
+}

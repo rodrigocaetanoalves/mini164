@@ -1,0 +1,22 @@
+{
+  "code": "T64G-087-RE",
+  "brand": "GLOBAL64",
+  "brands_list": [
+    "Tarmac Works"
+  ],
+  "brands": "Tarmac Works",
+  "marque": "Nissan",
+  "title": "Nissan Skyline 2000GT-R (KPGC110) Red",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/T64G-087-RE.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

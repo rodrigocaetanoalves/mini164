@@ -1,0 +1,22 @@
+{
+  "code": "13301",
+  "brand": "Premium Classixxs",
+  "brands_list": [
+    "Premium Classixxs"
+  ],
+  "brands": "Premium Classixxs",
+  "marque": "Volkswagen",
+  "title": "VOLKSWAGEN VW LT 28 red",
+  "scale": "1:43",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/13301.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

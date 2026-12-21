@@ -1,0 +1,22 @@
+{
+  "code": "MCG181098",
+  "brand": "Model Car Group",
+  "brands_list": [
+    "Model Car Group"
+  ],
+  "brands": "Model Car Group",
+  "marque": "Ford",
+  "title": "Ford Fiesta ST500 Black 2007 RHD UK Special",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/MCG181098.webp",
+  "extra": {
+    "col": "Black"
+  }
+}

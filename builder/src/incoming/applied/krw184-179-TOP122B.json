@@ -1,0 +1,22 @@
+{
+  "code": "TOP122B",
+  "brand": "Top Marques",
+  "brands_list": [
+    "Top Marques"
+  ],
+  "brands": "Top Marques",
+  "marque": "Ford",
+  "title": "FORD RS200 1984 - RED",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/TOP122B.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

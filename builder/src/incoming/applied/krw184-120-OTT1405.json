@@ -1,0 +1,22 @@
+{
+  "code": "OTT1405",
+  "brand": "Otto Mobile",
+  "brands_list": [
+    "Otto Mobile"
+  ],
+  "brands": "Otto Mobile",
+  "marque": "Ford",
+  "title": "Ford Fiesta MK.1 XR2 Diamond White 1981",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/OTT1405.webp",
+  "extra": {
+    "col": "Diamond White"
+  }
+}

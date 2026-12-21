@@ -1,0 +1,22 @@
+{
+  "code": "CM64-LFA-04",
+  "brand": "CM Model",
+  "brands_list": [
+    "CM Model"
+  ],
+  "brands": "CM Model",
+  "marque": "Lexus",
+  "title": "Lexus LFA Red Official Licensed (China Suzhou GT Show 2025 Limited Edition)",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/CM64-LFA-04.webp",
+  "extra": {
+    "col": "Red"
+  }
+}

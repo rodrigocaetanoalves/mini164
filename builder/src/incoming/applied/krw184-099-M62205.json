@@ -1,0 +1,22 @@
+{
+  "code": "M62205",
+  "brand": "MotorHelix",
+  "brands_list": [
+    "MotorHelix"
+  ],
+  "brands": "MotorHelix",
+  "marque": "Porsche",
+  "title": "RWB993 wide-body modified version Purple Army Girl",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/M62205.webp",
+  "extra": {
+    "col": "Purple"
+  }
+}

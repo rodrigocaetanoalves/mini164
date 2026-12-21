@@ -1,0 +1,22 @@
+{
+  "code": "TL647246",
+  "brand": "Top Lux",
+  "brands_list": [
+    "Top Lux"
+  ],
+  "brands": "Top Lux",
+  "marque": "Other",
+  "title": "H300 flatbed trailer Super Silhouette Red-Black Livery",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/TL647246.webp",
+  "extra": {
+    "col": "Red/Black"
+  }
+}

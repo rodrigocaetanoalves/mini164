@@ -1,0 +1,22 @@
+{
+  "code": "HS006-05",
+  "brand": "Hung Hing",
+  "brands_list": [
+    "Hung Hing"
+  ],
+  "brands": "Hung Hing",
+  "marque": "Lamborghini",
+  "title": "Lamborghini Revuelto White",
+  "scale": "1:64",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/HS006-05.webp",
+  "extra": {
+    "col": "White"
+  }
+}

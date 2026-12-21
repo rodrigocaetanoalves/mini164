@@ -1,0 +1,22 @@
+{
+  "code": "OT1387",
+  "brand": "Otto Mobile",
+  "brands_list": [
+    "Otto Mobile"
+  ],
+  "brands": "Otto Mobile",
+  "marque": "Ford",
+  "title": "1974 Ford Capri MK2 3.0L V6 Ghia orange/black",
+  "scale": "1:18",
+  "released": 1,
+  "k": 0,
+  "e": 0,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/krw_184_models_20261221/webp/OT1387.webp",
+  "extra": {
+    "col": "Orange/Black"
+  }
+}
