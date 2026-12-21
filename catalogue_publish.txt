@@ -99564,3 +99564,4 @@ YCOMBO64024|Tiny City 1/64|Tiny|Porsche|1:64||1|0|0||||0
 ZM084|GT Spirit|GT Spirit|Porsche|1:12||1|0|0||||0
 ZM093|GT Spirit|GT Spirit|Ferrari|1:12||1|0|0||||0
 ZM118|GT Spirit|GT Spirit|Ferrari|1:12||1|0|0||||0
+KYOSHO64-MP417D-NO6|Kyosho|Kyosho|McLaren|1:64||1|0|0||||0
