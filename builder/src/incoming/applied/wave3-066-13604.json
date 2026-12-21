@@ -1,0 +1,19 @@
+{
+  "code": "13604",
+  "brand": "Greenlight",
+  "brands_list": [
+    "Greenlight"
+  ],
+  "brands": "Greenlight",
+  "marque": "Chevrolet",
+  "title": "Chevrolet Camaro Z/28 1978",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/13604.webp",
+  "scale": "1:18"
+}

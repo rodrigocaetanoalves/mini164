@@ -1,0 +1,19 @@
+{
+  "code": "YMC05",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Ford",
+  "title": "1970 Ford Boss Mustang - Coca Cola",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/YMC05.webp",
+  "scale": "1:43"
+}

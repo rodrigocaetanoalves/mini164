@@ -1,0 +1,19 @@
+{
+  "code": "51263",
+  "brand": "Maisto",
+  "brands_list": [
+    "Maisto"
+  ],
+  "brands": "Maisto",
+  "marque": "Dodge",
+  "title": "1970 Dodge Challenger R/T Coupe, Red",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/51263.webp",
+  "scale": "1:24"
+}

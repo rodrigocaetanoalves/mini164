@@ -1,0 +1,19 @@
+{
+  "code": "51678-A",
+  "brand": "Greenlight",
+  "brands_list": [
+    "Greenlight"
+  ],
+  "brands": "Greenlight",
+  "marque": "GMC",
+  "title": "GMC Sierra 3500HD Denali 2022 (Black)",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/51678-A.webp",
+  "scale": "1:64"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "34342",
+  "brand": "Maisto",
+  "brands_list": [
+    "Maisto"
+  ],
+  "brands": "Maisto",
+  "marque": "Dodge",
+  "title": "Dodge Challenger 2008 Police Patrol",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/34342.webp",
+  "scale": "1:24"
+}

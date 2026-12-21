@@ -1,0 +1,19 @@
+{
+  "code": "30304",
+  "brand": "Greenlight",
+  "brands_list": [
+    "Greenlight"
+  ],
+  "brands": "Greenlight",
+  "marque": "Ford",
+  "title": "1982 Ford LTD-S County Sheriff",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/30304.webp",
+  "scale": "1:64"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "VA07611",
+  "brand": "Corgi 1/43",
+  "brands_list": [
+    "Corgi"
+  ],
+  "brands": "Corgi",
+  "marque": "Land Rover",
+  "title": "Land Rover Series II - Robsons",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/VA07611.webp",
+  "scale": "1:43"
+}

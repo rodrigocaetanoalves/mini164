@@ -1,0 +1,19 @@
+{
+  "code": "MSM01",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Dodge",
+  "title": "Dodge Van - Black 1 Of 300",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/MSM01.webp",
+  "scale": "1:43"
+}

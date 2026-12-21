@@ -1,0 +1,19 @@
+{
+  "code": "YHN01",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Holden",
+  "title": "1955 FJ Holden Van Auto One - White",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/YHN01.webp",
+  "scale": "1:43"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "21740-X",
+  "brand": "Greenlight",
+  "brands_list": [
+    "Greenlight"
+  ],
+  "brands": "Greenlight",
+  "marque": "Chevrolet",
+  "title": "1967 Chevrolet Corvette - Red",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/21740-X.webp",
+  "scale": "1:64"
+}

@@ -1,0 +1,19 @@
+{
+  "code": "51811",
+  "brand": "Maisto",
+  "brands_list": [
+    "Maisto"
+  ],
+  "brands": "Maisto",
+  "marque": "Mercedes-Benz",
+  "title": "1967 Mercedes-Benz 280SE",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/51811.webp",
+  "scale": "1:18"
+}

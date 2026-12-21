@@ -10499,3 +10499,7 @@ Shelf 100,025 to 100,341. Added 316 catalogue rows from the verified Claude-shop
 ## 21 Dec 2026, Claude shops Wave 3 missing catalogue photos
 
 Shelf stays 100,341. Photos added for 311 catalogue IDs that had none, from the prepared 600 px white-background WebP set. None were skipped. Bundle `p/app-8eec22ef95d8.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 3: 179 rows and photos
+
+Shelf 100,341 to 100,520. Added 179 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:18 (65), 1:43 (63), 1:64 (22), 1:24 (18), 1:76 (5), 1:36 (3), 1:40 (1), 1:12 (1), and one Matchbox row (`YCH04`) with no staged scale, left blank. No new maker range needed registering in `RANGE_OWNER`. Bundle `p/app-ca07493f59c5.js`. `p/prices.json` left as it is.

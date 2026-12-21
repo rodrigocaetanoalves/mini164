@@ -1,0 +1,19 @@
+{
+  "code": "MDL08",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Ford",
+  "title": "1950 Ford E 83 Van Polizei Leipzig",
+  "released": 1,
+  "k": 0,
+  "e": 1,
+  "value": 0.0,
+  "shops": [],
+  "source": "shop",
+  "photo": true,
+  "photo_file": "/tmp/claude_wave3/webp/MDL08.webp",
+  "scale": "1:43"
+}
