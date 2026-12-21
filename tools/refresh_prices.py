@@ -58,7 +58,7 @@ NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Sh
                 "Rails of Sheffield", "Car Model Store", "1zu64", "Bburago", "Treasured Models", "Tarmac Works",
                 "Auto World Store", "J-Car Diecast", "Awesome Diecast", "Mattel Creations",
                 "Model Universe", "Darlington Diecast", "Modelcars24", "Premium Modelcars",
-                "Corgi", "Modelstore", "FMB", "3000toys"}
+                "Corgi", "Modelstore", "FMB", "3000toys", "Rainbow Railways"}
 OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations", "Corgi", "Kaido House", "NZG"}
 SECOND_LIST = ["Anthony's Diecasts", "Apex Diecast", "Auta164", "Automania India", "Automodels Indonesia", "Baebe-Shop", "Bburago Portugal", "Big Boy Studio UK", "Black Ice Diecast", "Blue and Yellow Diecast", "Borgese Idea", "Bran's Diecast", "Canadian Die Cast", "CarChamp", "Cars N Cards", "Constellation Hobbies", "Crazy 4 Diecasts", "Dazsmodels", "DieCastUSA", "Diecast Culture", "Diecast Kings SA", "Diecast Silk Road", "Diecast Toyz Australia", "Diecast64", "Downskale", "Earthlets", "Exclusive Hobbyshop", "Fire Fly Hobbies", "Flipn Diecast", "Frankton Model Shop", "GT Hobby Store", "Grand Prix Models", "Hobby Cars", "Horizon Diecast", "Hot Match Collectables", "Hot Wheels Spain", "House of Cars Virginia", "House of Diecast Cars", "JDM Diecast Models", "Jans Modellbiler", "Kaido House", "Kollectibles", "Lot57 Diecast Shop", "Maya Toys", "Miniaturas.pt", "Miniature Collectables", "Miskha Garage", "Model Car Planet", "Model Cars For Africa", "Model Tech Hobbies", "ModelKit", "Modelltoys-Austria", "Motoredge", "NZG", "Nice Car Collection", "NyeModelbiler", "SD Modelcar", "Schaal Model Shop", "Speed64", "Star Garage", "Tokyo Station", "Torque Tribe", "Toy Collectors India", "Toy Space", "ToyTown Longford", "Toycra", "Toys in Fabula", "Turbo Diecast", "iModels"]
 NAME_CHECKED |= set(SECOND_LIST)
@@ -141,6 +141,7 @@ SHOP_COUNTRY = {
     "ToyTown Longford": "IE", "Bburago Portugal": "PT", "Torque Tribe": "IN", "Toy Collectors India": "IN", "Miskha Garage": "ES",
     "Jans Modellbiler": "NO", "Diecast Culture": "AU", "NZG": "DE", "Toycra": "IN", "House of Diecast Cars": "US",
     "Maya Toys": "IN", "Hobby Cars": "GB", "Miniaturas.pt": "PT", "Apex Diecast": "CA",
+    "Rainbow Railways": "GB",
     # <<< shops from Rodrigo's list
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
