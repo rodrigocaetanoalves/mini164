@@ -10527,3 +10527,7 @@ Shelf stays 101,449. Photos added for 360 M2 Machines catalogue IDs that had non
 ## 21 Dec 2026, Claude shops Wave 6: 200 rows and photos
 
 Shelf 101,449 to 101,649. Added 200 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:24 (119), 1:32 (25), 1:64 (22), 1:18 (19), 1:43 (11), 1:10 (2), 1:76 (1), 1:87 (1). No new maker range needed registering in `RANGE_OWNER`. Bundle `p/app-9e3eb8c353d5.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 7 missing catalogue photos
+
+Shelf stays 101,649. Photos added for 317 M2 Machines catalogue IDs that had none, from the prepared 600 px white-background WebP set (317 at 1:64). None were skipped. Bundle `p/app-db5b86323225.js`. `p/prices.json` left as it is.
