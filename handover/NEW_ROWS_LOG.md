@@ -10583,3 +10583,12 @@ Shelf 104,004 to 104,030. Added 26 catalogue rows from the verified UK-shops Wav
 ## 21 Dec 2026, official Mini GT pre-orders: MGT01459 to MGT01464
 
 Shelf 104,030 to 104,036. Added 6 official Mini GT pre-order rows from minigt.tsm-models.com, each with `ph` 1, scale 1:64, `released` 0, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Mini GT was already in `RANGE_OWNER`. No aliases in this batch. No row was hidden. Bundle `p/app-01fe1c4f7f36.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, XCarToys: retire one duplicate and rename two codes
+
+Shelf 104,036 to 104,035. Bundle `p/app-ec2feaddb2f3.js`. Hidden rows still 414. No other row was removed, and no kept scale was changed.
+
+- `XCT-4562129858239` retired into `XCT-Y24-08`. Both are the JMC KaiRui wrecker, and the photograph is labelled Y24-08. Kept `XCT-Y24-08` (title, scale 1:64, value, source). Added `CAT_ALIAS`. Copied the larger photograph onto `p/i/XCT-Y24-08.webp` and removed `p/i/XCT-4562129858239.webp`.
+- `XCT-4562129854682` renamed `XCT-T26-04` (Hongqi Guoya; the card is printed T26-04). Photograph, images index and barcode `6978132320423` follow the new code. Added `CAT_ALIAS`. Scale stays 1:64.
+- `XCT-4562129858734` renamed `XCT-T11-21` (XPENG P7+; the card is printed T11-21). Photograph, images index and barcode `6978132321826` follow the new code. Added `CAT_ALIAS`. Scale stays 1:64.
+- `p/prices.json` and `p/shop_titles.json` left as they are. Neither file named these codes.
