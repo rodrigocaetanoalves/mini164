@@ -10479,3 +10479,7 @@ Shelf 99,581 to 99,765. Added 184 catalogue rows from the verified KRW Models cl
 ## 21 Dec 2026, Claude shops Wave 1: 260 rows and photos
 
 Shelf 99,765 to 100,025. Added 260 catalogue rows from the verified Claude-shops clear-SKU set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Scales kept as staged: 1:18 (164), 1:43 (61), 1:64 (35). One new maker range registered in `RANGE_OWNER`: Almost Real. Bundle `p/app-e8e253e5fc61.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, 7 prepped Mini GT and Kaido House catalogue photos
+
+Shelf stays 100,025. Photos added for `MGT01412-CHVM`, `KGMG301`, `KHMG133`, `KHMG308`, `KHMG039`, `KHMG045` and `KHMG056`, from the prepared 600 px white-background WebP set. `KHMG037` was left without a photo. Bundle `p/app-f550f2874fbe.js`. `p/prices.json` left as it is.
