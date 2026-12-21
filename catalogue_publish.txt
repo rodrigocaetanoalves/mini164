@@ -104073,3 +104073,9 @@ X785439|Tomica|Tomica|Other|1:64||1|0|0||||0
 X228387|Tomica|Tomica|Nissan|1:64||1|0|0||||0
 X944188|Tomica|Tomica|Mazda|1:64||1|0|0||||0
 RE-2013-MIX04-05-LOOSE|Mainline|Mainline|Other|1:64||1|0|0||||0
+MGT01459|Mini GT|Mini GT|Toyota|1:64||0|0|0||||0
+MGT01460|Mini GT|Mini GT|Lamborghini|1:64||0|0|0||||0
+MGT01461|Mini GT|Mini GT|BMW|1:64||0|0|0||||0
+MGT01462|Mini GT|Mini GT|Lamborghini|1:64||0|0|0||||0
+MGT01463|Mini GT|Mini GT|Honda|1:64||0|0|0||||0
+MGT01464|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0

@@ -10579,3 +10579,7 @@ Shelf 103,614 to 104,004. Added 390 catalogue rows from the verified UK-shops Wa
 ## 21 Dec 2026, UK shops Wave 2 Batch 5: 26 models and 140 aliases
 
 Shelf 104,004 to 104,030. Added 26 catalogue rows from the verified UK-shops Wave 2 Batch 5 named-brand set, each with `ph` 1 and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Brands kept as staged: Solido 1/43 (21), Tomica (3), Pop Race (1), Mainline (1). Scales kept as staged: 1:43 (21), 1:64 (5). All four ranges were already in `RANGE_OWNER`. Added 140 `CAT_ALIAS` entries; none of the keys were already in the map or already a model ID, and every target is a live shelf row. No row was hidden, and every staged scale stayed visible. Bundle `p/app-7bfbfd79bfeb.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, official Mini GT pre-orders: MGT01459 to MGT01464
+
+Shelf 104,030 to 104,036. Added 6 official Mini GT pre-order rows from minigt.tsm-models.com, each with `ph` 1, scale 1:64, `released` 0, and a prepared 600 px white-background WebP. None of the codes were already on the shelf, so none were skipped. Mini GT was already in `RANGE_OWNER`. No aliases in this batch. No row was hidden. Bundle `p/app-01fe1c4f7f36.js`. `p/prices.json` left as it is.
