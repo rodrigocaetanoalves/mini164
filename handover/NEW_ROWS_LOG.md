@@ -10483,3 +10483,7 @@ Shelf 99,765 to 100,025. Added 260 catalogue rows from the verified Claude-shops
 ## 21 Dec 2026, 7 prepped Mini GT and Kaido House catalogue photos
 
 Shelf stays 100,025. Photos added for `MGT01412-CHVM`, `KGMG301`, `KHMG133`, `KHMG308`, `KHMG039`, `KHMG045` and `KHMG056`, from the prepared 600 px white-background WebP set. `KHMG037` was left without a photo. Bundle `p/app-f550f2874fbe.js`. `p/prices.json` left as it is.
+
+## 21 Dec 2026, Claude shops Wave 1 missing catalogue photos
+
+Shelf stays 100,025. Photos added for 480 catalogue IDs that had none, from the prepared 600 px white-background WebP set. Skipped `MGT01412-CHVM` and `KGMG301` because those rows already had `ph` 1 and `p/i` photographs. Bundle `p/app-b369adcc100b.js`. `p/prices.json` left as it is.
