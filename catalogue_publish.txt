@@ -104078,3 +104078,6 @@ MGT01461|Mini GT|Mini GT|BMW|1:64||0|0|0||||0
 MGT01462|Mini GT|Mini GT|Lamborghini|1:64||0|0|0||||0
 MGT01463|Mini GT|Mini GT|Honda|1:64||0|0|0||||0
 MGT01464|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0
+LEX1103|Masdi|Masdi|Lexus|1:64||1|0|0||||0
+MYS00016|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
+XCT-T15-02|XCarToys|XCarToys|Yangwang|1:64||1|0|0||||0
