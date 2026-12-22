@@ -1,0 +1,18 @@
+{
+  "code": "LEX1103",
+  "brand": "Masdi",
+  "brands_list": [
+    "Masdi"
+  ],
+  "brands": "Masdi",
+  "marque": "Lexus",
+  "title": "2020 Lexus LS 500h Grey with Red Interior",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "Grey with red interior"
+  }
+}

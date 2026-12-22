@@ -10592,3 +10592,11 @@ Shelf 104,036 to 104,035. Bundle `p/app-ec2feaddb2f3.js`. Hidden rows still 414.
 - `XCT-4562129854682` renamed `XCT-T26-04` (Hongqi Guoya; the card is printed T26-04). Photograph, images index and barcode `6978132320423` follow the new code. Added `CAT_ALIAS`. Scale stays 1:64.
 - `XCT-4562129858734` renamed `XCT-T11-21` (XPENG P7+; the card is printed T11-21). Photograph, images index and barcode `6978132321826` follow the new code. Added `CAT_ALIAS`. Scale stays 1:64.
 - `p/prices.json` and `p/shop_titles.json` left as they are. Neither file named these codes.
+
+## 22 December 2026: three cars from Rodrigo's Vinted ocean-sea bundle (tx 25490047476)
+
+- `XCT-T15-02` added: XCarToys Custom Yangwang U9, red with black roof and black rear wing, 1:64. Sibling `XCT-T15-04`.
+- `LEX1103` added: Masdi 1:64 2020 Lexus LS 500h, grey with red interior. First Masdi row in the catalogue; the code is the one printed on the box.
+- `MYS00016` added: Mysterious 1:64 BMW M4 GT3 #98 ROWE Racing, yellow, black and white livery. Next number after the highest existing Mysterious number, `MYS00015`.
+- Photographs are Rodrigo's own, phone chrome removed, pure white background, 600 x 600 WebP.
+- Shelf rows 104038. `p/prices.json` unchanged.

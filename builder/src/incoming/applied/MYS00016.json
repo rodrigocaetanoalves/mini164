@@ -1,0 +1,18 @@
+{
+  "code": "MYS00016",
+  "brand": "Mysterious",
+  "brands_list": [
+    "Mysterious"
+  ],
+  "brands": "Mysterious",
+  "marque": "BMW",
+  "title": "BMW M4 GT3 #98 ROWE Racing",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "Yellow, black and white ROWE Motor Oil livery"
+  }
+}
