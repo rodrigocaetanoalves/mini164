@@ -151,11 +151,6 @@ SHOP_COUNTRY = {
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
     "Minicar Specials": "the shop has no product list to read, so it is not checked",
-    # 22 Dec 2026 (Claude, Rodrigo: "do what you need to do"): both shops priced cars at a deposit, so they are off
-    # until the reader skips deposit and booking options (ModelKit: 20 EUR pre-order "sinal" on "Coming Soon"
-    # listings; Diecast Silk Road: a 99 INR option beside the full price).
-    "ModelKit": "pre-orders are listed at a 20 EUR deposit, not the price, so the shop is not checked for now",
-    "Diecast Silk Road": "a 99 INR booking option is listed beside the full price, so the shop is not checked for now",
 }
 # shop -> (host, the shop's own currency). Mobile Garage HK prices in US dollars (its meta.json
 # says USD), not Hong Kong dollars.
@@ -198,7 +193,7 @@ FX_SHOPS = {
     "GT Hobby Store": ("gthobbystore.us", "USD"),
     "Borgese Idea": ("borgeseidea.com", "EUR"),
     "Diecast Toyz Australia": ("diecasttoyz.com.au", "AUD"),
-    # "ModelKit": ("modelkit.pt", "EUR"),   # off 22 Dec 2026: pre-orders priced at the 20 EUR deposit
+    "ModelKit": ("modelkit.pt", "EUR"),
     "Tokyo Station": ("tokyo-station.ca", "CAD"),
     "DieCastUSA": ("diecastusa.com", "USD"),
     "Exclusive Hobbyshop": ("exclusive-hobbyshop.be", "EUR"),
@@ -209,7 +204,7 @@ FX_SHOPS = {
     "Blue and Yellow Diecast": ("www.blueandyellowtoys.com", "PHP"),
     "Horizon Diecast": ("horizondiecast.com", "CAD"),
     "Cars N Cards": ("carsncards.com", "CAD"),
-    # "Diecast Silk Road": ("diecastsilkroad.com", "INR"),   # off 22 Dec 2026: the 99 INR booking option read as the price
+    "Diecast Silk Road": ("diecastsilkroad.com", "INR"),
     "Toy Space": ("toyspace.com.sg", "SGD"),
     "Lot57 Diecast Shop": ("lot57suppliesdiecastshop.com", "USD"),
     "Automodels Indonesia": ("automodels-id.com", "IDR"),
@@ -297,6 +292,50 @@ def check_robots(host, path):
     return max(DELAY, shop_robots.crawl_delay(text))
 
 
+# >>> deposits (22 Dec 2026, Claude, for Rodrigo): a pre-order listed at a deposit or booking amount is not the price.
+# ModelKit lists pre-orders at a 20 EUR "sinal" (the page gives the real price in the text); Diecast Silk Road offers a
+# 99 INR booking option beside the full price. A listing whose description asks for a deposit is skipped; an option
+# named as a deposit or booking, or under a third of the dearest option of the same listing, is dropped and the
+# listing keeps its full-price options.
+_DEPOSIT_TEXT = re.compile(r"\bsinal\b|pr[eé]-?reserva|\bdeposit\b|booking amount|reservation fee|\banzahlung\b|\bacompte\b", re.I)
+_DEPOSIT_OPTION = re.compile(r"deposit|booking|reserv|\bsinal\b|anzahlung|acompte", re.I)
+
+
+_BALANCE = re.compile(r"balance[- ]payment|remaining balance|pre-?order deposit", re.I)
+# a shop's own booking amount, listed on some pre-orders as the only option (Diecast Silk Road: 99 INR)
+_BOOKING_PRICE = {"diecastsilkroad.com": {99.0}}
+
+
+def strip_deposits(p, host=""):
+    body = re.sub(r"<[^>]+>", " ", p.get("body_html") or "")
+    if _DEPOSIT_TEXT.search(body) or _BALANCE.search((p.get("title") or "") + " " + (p.get("handle") or "")):
+        return None
+    if host in _BOOKING_PRICE:
+        vs0 = [v for v in (p.get("variants") or []) if float(v.get("price") or 0) not in _BOOKING_PRICE[host]]
+        if not vs0:
+            return None
+        if len(vs0) != len(p.get("variants") or []):
+            p = dict(p); p["variants"] = vs0
+    vs = p.get("variants") or []
+    if len(vs) < 2:
+        return p
+    def price(v):
+        try:
+            return float(v.get("price") or 0)
+        except (TypeError, ValueError):
+            return 0.0
+    top = max(price(v) for v in vs)
+    keep = [v for v in vs if not _DEPOSIT_OPTION.search(v.get("title") or "") and price(v) >= top / 3]
+    if len(keep) == len(vs):
+        return p
+    if not keep:
+        return None
+    q = dict(p)
+    q["variants"] = keep
+    return q
+# <<< deposits
+
+
 def crawl(host, cache=None, collections=None, currency=None):
     """Every published product, 250 a page. A shop too big to walk whole (Jadlam, over
     the 100 page limit) is read through the named collections instead."""
@@ -324,6 +363,9 @@ def crawl(host, cache=None, collections=None, currency=None):
             if not ps:
                 break
             for p in ps:
+                p = strip_deposits(p, host)
+                if p is None:
+                    continue
                 if p.get("id") not in seen:
                     seen.add(p.get("id"))
                     out.append(p)
