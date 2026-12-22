@@ -51,6 +51,7 @@ except ImportError:
 # <<< LD-109
 import shop_robots
 import listing_tags
+import deposit_guard   # 22 Dec 2026: deposits, bookings and pre-order reservations are never a price
 import manual_prices   # 18 Dec 2026: shop lists sent by hand (Gadsby's)
 # >>> shops from Rodrigo's list (20 Dec 2026): every row from these shops must name the same car
 import new_shop_check
@@ -71,6 +72,7 @@ MAX_PAGES = 100      # pages of 250 products read from one list, at most
 TITLE_OF = {}        # (host, handle) -> product title, filled while crawling
 TITLES = {}          # shop -> {code: [title, sku]} for the rows written
 DESC_FLAGS = {}      # (host, handle) -> what the shop's description says: opened, damaged, bundle
+DEPOSIT_SKIPPED = {} # handle -> listing or variants, what the deposit guard skipped in the shop being read
 STATS = {}           # shop -> {"products": n, "matched": n, "unmatched": n}
 ROBOTS = {}          # host -> robots.txt text
 # shop name on the site -> host
@@ -292,49 +294,6 @@ def check_robots(host, path):
     return max(DELAY, shop_robots.crawl_delay(text))
 
 
-# >>> deposits (22 Dec 2026, Claude, for Rodrigo): a pre-order listed at a deposit or booking amount is not the price.
-# ModelKit lists pre-orders at a 20 EUR "sinal" (the page gives the real price in the text); Diecast Silk Road offers a
-# 99 INR booking option beside the full price. A listing whose description asks for a deposit is skipped; an option
-# named as a deposit or booking, or under a third of the dearest option of the same listing, is dropped and the
-# listing keeps its full-price options.
-_DEPOSIT_TEXT = re.compile(r"\bsinal\b|pr[eé]-?reserva|\bdeposit\b|booking amount|reservation fee|\banzahlung\b|\bacompte\b", re.I)
-_DEPOSIT_OPTION = re.compile(r"deposit|booking|reserv|\bsinal\b|anzahlung|acompte", re.I)
-
-
-_BALANCE = re.compile(r"balance[- ]payment|remaining balance|pre-?order deposit", re.I)
-# a shop's own booking amount, listed on some pre-orders as the only option (Diecast Silk Road: 99 INR)
-_BOOKING_PRICE = {"diecastsilkroad.com": {99.0}}
-
-
-def strip_deposits(p, host=""):
-    body = re.sub(r"<[^>]+>", " ", p.get("body_html") or "")
-    if _DEPOSIT_TEXT.search(body) or _BALANCE.search((p.get("title") or "") + " " + (p.get("handle") or "")):
-        return None
-    if host in _BOOKING_PRICE:
-        vs0 = [v for v in (p.get("variants") or []) if float(v.get("price") or 0) not in _BOOKING_PRICE[host]]
-        if not vs0:
-            return None
-        if len(vs0) != len(p.get("variants") or []):
-            p = dict(p); p["variants"] = vs0
-    vs = p.get("variants") or []
-    if len(vs) < 2:
-        return p
-    def price(v):
-        try:
-            return float(v.get("price") or 0)
-        except (TypeError, ValueError):
-            return 0.0
-    top = max(price(v) for v in vs)
-    keep = [v for v in vs if not _DEPOSIT_OPTION.search(v.get("title") or "") and price(v) >= top / 3]
-    if len(keep) == len(vs):
-        return p
-    if not keep:
-        return None
-    q = dict(p)
-    q["variants"] = keep
-    return q
-# <<< deposits
-
 
 def crawl(host, cache=None, collections=None, currency=None):
     """Every published product, 250 a page. A shop too big to walk whole (Jadlam, over
@@ -363,9 +322,6 @@ def crawl(host, cache=None, collections=None, currency=None):
             if not ps:
                 break
             for p in ps:
-                p = strip_deposits(p, host)
-                if p is None:
-                    continue
                 if p.get("id") not in seen:
                     seen.add(p.get("id"))
                     out.append(p)
@@ -374,7 +330,57 @@ def crawl(host, cache=None, collections=None, currency=None):
                     if fl:
                         DESC_FLAGS[(host, p.get("handle") or "")] = fl
             page += 1
+    deposit_page_check(host, out, cache)
     return out
+
+
+def _get_html(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"]}), timeout=45) as r:
+        return r.read(3_000_000).decode("utf-8", "replace")
+
+
+def deposit_page_check(host, products, cache=None):
+    """Deposit guard rule 6 (22 Dec 2026). Only for a shop that sells deposits: an available single-variant
+    listing that the feed does not settle, priced under the shop's median, has its product page read. When the
+    page shows the deposit split and the listed price is the deposit (Diecast Silk Road 99 INR, ModelKit
+    "Sinal: 15,00 EUR" with nothing in the feed), the listing is marked so read_product does not price it.
+    At most deposit_guard.PAGE_CAP pages a shop, robots.txt first, two seconds or the Crawl-delay apart."""
+    try:
+        if not deposit_guard.shop_sells_deposits(products):
+            return 0
+        cands = deposit_guard.page_candidates(products)[:deposit_guard.PAGE_CAP]
+    except Exception:
+        return 0
+    if not cands:
+        return 0
+    try:
+        delay = check_robots(host, "/products/")
+    except RuntimeError:
+        return 0
+    n = 0
+    for p in cands:
+        h = p.get("handle") or ""
+        cf = cache and os.path.join(cache, "deppage_%s_%s.html" % (host, re.sub(r"[^A-Za-z0-9_.-]", "_", h)[:120]))
+        page = None
+        try:
+            if cf and os.path.exists(cf):
+                page = open(cf, encoding="utf-8").read()
+            else:
+                page = _get_html("https://%s/products/%s" % (host, h))
+                if cf:
+                    open(cf, "w", encoding="utf-8").write(page)
+                time.sleep(delay)
+        except Exception:
+            page = None
+        try:
+            price = float((p.get("variants") or [{}])[0].get("price"))
+        except (TypeError, ValueError):
+            price = None
+        if page and deposit_guard.page_says_deposit(page, price):
+            p["_deposit_page"] = True
+            n += 1
+    print("  deposit guard: %s, %d product pages checked, %d listed at a deposit" % (host, len(cands), n), file=sys.stderr)
+    return n
 
 
 def norm(code):
@@ -408,6 +414,25 @@ def read_product(p):
             price = None
         vs.append(((v.get("sku") or "").strip().upper(), price, bool(v.get("available")),
                    (v.get("title") or "").strip(), v.get("id")))
+    # >>> deposit guard (22 Dec 2026): a deposit, booking or pre-order reservation is never written as the price.
+    # Deposit variants are marked unavailable; a listing that is only a deposit or a balance payment is treated
+    # like a pre-order, so it is not priced. See tools/deposit_guard.py.
+    if not pre and p.get("_deposit_page"):
+        pre = True
+        DEPOSIT_SKIPPED[p.get("handle") or ""] = "page"
+    elif not pre:
+        try:
+            _whole, _bad = deposit_guard.guard(p)
+        except Exception:
+            _whole, _bad = False, set()      # the guard never stops a shop being read
+        if _whole:
+            pre = True
+            DEPOSIT_SKIPPED[p.get("handle") or ""] = "listing"
+        elif _bad:
+            vs = [(a, b, False if raw.get("id") in _bad else c, d, e)
+                  for (a, b, c, d, e), raw in zip(vs, p.get("variants") or [])]
+            DEPOSIT_SKIPPED[p.get("handle") or ""] = "variants"
+    # <<< deposit guard
     return p.get("handle") or "", pre, vs
 
 
