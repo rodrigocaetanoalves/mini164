@@ -151,6 +151,11 @@ SHOP_COUNTRY = {
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
     "Minicar Specials": "the shop has no product list to read, so it is not checked",
+    # 22 Dec 2026 (Claude, Rodrigo: "do what you need to do"): both shops priced cars at a deposit, so they are off
+    # until the reader skips deposit and booking options (ModelKit: 20 EUR pre-order "sinal" on "Coming Soon"
+    # listings; Diecast Silk Road: a 99 INR option beside the full price).
+    "ModelKit": "pre-orders are listed at a 20 EUR deposit, not the price, so the shop is not checked for now",
+    "Diecast Silk Road": "a 99 INR booking option is listed beside the full price, so the shop is not checked for now",
 }
 # shop -> (host, the shop's own currency). Mobile Garage HK prices in US dollars (its meta.json
 # says USD), not Hong Kong dollars.
@@ -193,7 +198,7 @@ FX_SHOPS = {
     "GT Hobby Store": ("gthobbystore.us", "USD"),
     "Borgese Idea": ("borgeseidea.com", "EUR"),
     "Diecast Toyz Australia": ("diecasttoyz.com.au", "AUD"),
-    "ModelKit": ("modelkit.pt", "EUR"),
+    # "ModelKit": ("modelkit.pt", "EUR"),   # off 22 Dec 2026: pre-orders priced at the 20 EUR deposit
     "Tokyo Station": ("tokyo-station.ca", "CAD"),
     "DieCastUSA": ("diecastusa.com", "USD"),
     "Exclusive Hobbyshop": ("exclusive-hobbyshop.be", "EUR"),
@@ -204,7 +209,7 @@ FX_SHOPS = {
     "Blue and Yellow Diecast": ("www.blueandyellowtoys.com", "PHP"),
     "Horizon Diecast": ("horizondiecast.com", "CAD"),
     "Cars N Cards": ("carsncards.com", "CAD"),
-    "Diecast Silk Road": ("diecastsilkroad.com", "INR"),
+    # "Diecast Silk Road": ("diecastsilkroad.com", "INR"),   # off 22 Dec 2026: the 99 INR booking option read as the price
     "Toy Space": ("toyspace.com.sg", "SGD"),
     "Lot57 Diecast Shop": ("lot57suppliesdiecastshop.com", "USD"),
     "Automodels Indonesia": ("automodels-id.com", "IDR"),
