@@ -1,0 +1,18 @@
+{
+  "code": "XCT-T15-02",
+  "brand": "XCarToys",
+  "brands_list": [
+    "XCarToys"
+  ],
+  "brands": "XCarToys",
+  "marque": "Yangwang",
+  "title": "XCarToys Custom Yangwang U9 Red with Black Roof and Black Rear Wing",
+  "released": 1,
+  "e": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "scale": "1:64",
+  "extra": {
+    "col": "Red with black roof and black rear wing"
+  }
+}
