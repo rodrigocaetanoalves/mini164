@@ -6490,28 +6490,54 @@ function openForm(d){
                const cps=(d?copiesOf(d):[]).map(c=>carryPriceFields({c:c.c||"", x:c.x||"", pdt:c.pdt, s:c.s, loc:c.loc, ln:c.ln}, c));
                while(cps.length>want) cps.pop();
                while(cps.length<want) cps.push({c:(cps[0]&&cps[0].c)||g("f_c").value||"",x:""});
-               if(pdEdited){
-                 if(g("f_pd").value==="") cps.forEach(c=>clearPaidTyped(c));
-                 else cps.forEach(c=>setPaidTyped(c, g("f_pd").value));
+               if(d && pdEdited){
+                 const src=paidSource(d);
+                 const at=src && src!==d ? copiesOf(d).indexOf(src) : -1;
+                 if(at>-1 && at<cps.length){
+                   if(g("f_pd").value==="") clearPaidTyped(cps[at]);
+                   else setPaidTyped(cps[at], g("f_pd").value);
+                 }
                }
-               if(vEdited){
-                 if(g("f_v").value==="") cps.forEach(c=>clearWorthTyped(c));
-                 else cps.forEach(c=>setWorthTyped(c, g("f_v").value));
+               if(d && vEdited){
+                 const src=worthSource(d);
+                 const at=src && src!==d ? copiesOf(d).indexOf(src) : -1;
+                 if(at>-1 && at<cps.length){
+                   if(g("f_v").value==="") clearWorthTyped(cps[at]);
+                   else setWorthTyped(cps[at], g("f_v").value);
+                 }
                }
                return cps; })(),
     c: g("f_c").value,
-    pd: g("f_pd").value===""?null
-        : (!pdEdited && d && d.pd!=null ? d.pd : moneyFromBox(g("f_pd").value)),
-    pa: g("f_pd").value===""?undefined
-        : (!pdEdited && d ? d.pa : +g("f_pd").value),
-    pc: g("f_pd").value===""?undefined
-        : (!pdEdited && d ? d.pc : CUR),
-    v: g("f_v").value===""?(d && !d.user ? d.v : 0)
-        : (!vEdited && d ? d.v : moneyFromBox(g("f_v").value)),
-    va: g("f_v").value===""?undefined
-        : (!vEdited && d ? d.va : +g("f_v").value),
-    vc: g("f_v").value===""?undefined
-        : (!vEdited && d ? d.vc : CUR),
+    pd: !d
+        ? (g("f_pd").value===""?null:moneyFromBox(g("f_pd").value))
+        : (!pdEdited || (paidSource(d) && paidSource(d)!==d)
+            ? d.pd
+            : (g("f_pd").value===""?null:moneyFromBox(g("f_pd").value))),
+    pa: !d
+        ? (g("f_pd").value===""?undefined:+g("f_pd").value)
+        : (!pdEdited || (paidSource(d) && paidSource(d)!==d)
+            ? d.pa
+            : (g("f_pd").value===""?undefined:+g("f_pd").value)),
+    pc: !d
+        ? (g("f_pd").value===""?undefined:CUR)
+        : (!pdEdited || (paidSource(d) && paidSource(d)!==d)
+            ? d.pc
+            : (g("f_pd").value===""?undefined:CUR)),
+    v: !d
+        ? (g("f_v").value===""?0:moneyFromBox(g("f_v").value))
+        : (!vEdited || (worthSource(d) && worthSource(d)!==d)
+            ? d.v
+            : (g("f_v").value===""?(d.user?0:d.v):moneyFromBox(g("f_v").value))),
+    va: !d
+        ? (g("f_v").value===""?undefined:+g("f_v").value)
+        : (!vEdited || (worthSource(d) && worthSource(d)!==d)
+            ? d.va
+            : (g("f_v").value===""?undefined:+g("f_v").value)),
+    vc: !d
+        ? (g("f_v").value===""?undefined:CUR)
+        : (!vEdited || (worthSource(d) && worthSource(d)!==d)
+            ? d.vc
+            : (g("f_v").value===""?undefined:CUR)),
     x: g("f_x").value.trim()||undefined,
     bs: (()=>{
       const picked=[...g("f_bs").querySelectorAll("input[type=checkbox]:checked")].map(c=>c.value);
