@@ -84,6 +84,11 @@ function carryPriceFields(dst, src){
   if(src.vc) dst.vc = src.vc;
   return dst;
 }
+/* Start from the stored copy so a save writes back every key the panel does
+   not edit: shop, where it is kept, who it is loaned to, and any key added later. */
+function keepCopy(c){
+  return Object.assign({}, c && typeof c === "object" ? c : {c:"", x:""});
+}
 function moneyInCurrency(amount, cur){
   const c = cur || CUR || "GBP";
   const [loc] = CUR_INFO[c] || ["en-GB"];
@@ -5359,7 +5364,7 @@ function setNote(d){
 function wirePanel(d){
   const g=id=>document.getElementById(id);
   let o=d.o||0;
-  let cps=copiesOf(d).map(c=>carryPriceFields({c:c.c||"", x:c.x||"", pdt:c.pdt}, c));
+  let cps=copiesOf(d).map(c=>keepCopy(c));
   if((o===1||o===2) && !cps.length) cps=[{c:"",x:"",pd:undefined,v:undefined}];
 
   let w=d.w||0;
@@ -5424,8 +5429,10 @@ function wirePanel(d){
 
   g("p_save").onclick=()=>{
     const clean=cps.map(c=>{
-      const r=carryPriceFields({c:c.c||"", x:c.x||""}, c);
-      if(c.pdt) r.pdt=c.pdt;
+      const r=keepCopy(c);
+      r.c=c.c||"";
+      r.x=c.x||"";
+      if(c.pdt) r.pdt=c.pdt; else delete r.pdt;
       return r;
     });
     const first=clean[0]||{};
@@ -6487,7 +6494,7 @@ function openForm(d){
     
 
     cp: (()=>{ const want=Math.max(0,parseInt(g("f_q").value||"1",10));
-               const cps=(d?copiesOf(d):[]).map(c=>carryPriceFields({c:c.c||"", x:c.x||"", pdt:c.pdt, s:c.s, loc:c.loc, ln:c.ln}, c));
+               const cps=(d?copiesOf(d):[]).map(c=>keepCopy(c));
                while(cps.length>want) cps.pop();
                while(cps.length<want) cps.push({c:(cps[0]&&cps[0].c)||g("f_c").value||"",x:""});
                if(d && pdEdited){
