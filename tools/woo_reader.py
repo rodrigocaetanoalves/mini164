@@ -62,6 +62,9 @@ SHOPS = {
     "Maya Toys": ("mayatoys.in", "INR", "IN"),
     # 21 Dec 2026: UK WooCommerce shop, pounds, public Store API. Cloudflare blocks the bare urllib UA.
     "Rainbow Railways": ("rainbowrailways.co.uk", "GBP", "GB"),
+    # 23 Dec 2026: Indian WooCommerce shops, public Store API, INR
+    "Shopveroo": ("shopveroo.in", "INR", "IN"),
+    "Tooney Wheels": ("tooneywheels.in", "INR", "IN"),
 }
 
 

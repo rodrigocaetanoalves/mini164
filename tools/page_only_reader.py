@@ -3,7 +3,9 @@
 Rodrigo approved the six shops at 13:34 UK).
 
 Live shops: Daily Diecast (SG), DreamDiecast (IN), 1isto64 (IN), O Mundo das Minis (BR), Artminis (BR),
-Star Hobby (JP). Minifygram, Karz and Dolls and The Diecast Store were trialled but not approved, so they are not read.
+Star Hobby (JP), and from 23 December 2026 OGMini and Karz and Dolls (IN).
+Minifygram and The Diecast Store were trialled again on 23 December 2026: Minifygram had no catalogue
+cars in stock, and The Diecast Store listings carry no catalogue codes, so neither is read.
 
 Reads shops that have no Shopify or WooCommerce feed from their public pages, preferring pages that carry many
 products at once (embedded page data, list pages, sitemaps) over one fetch per product. Hands back Shopify-shaped
@@ -175,6 +177,9 @@ SHOPS = {
     "Artminis": dict(host="www.artminis.com.br", country="BR", currency="BRL", kind="nuvem", cap=260),
     "The Diecast Store": dict(host="www.thediecaststore.in", country="IN", currency="INR", kind="tds",
                               pages=["https://www.thediecaststore.in/catalog"], cap=10),
+    # 23 Dec 2026: OGMini publishes its catalogue at /api/products (the same list the shop pages use).
+    # robots.txt allows it. Pre-orders are not in stock. A flash-sale price is used only while the sale is open.
+    "OGMini": dict(host="ogmini.com", country="IN", currency="INR", kind="ogmini", cap=50),
 }
 
 
@@ -503,6 +508,55 @@ def read_karz(f, cfg, info):
     return out
 
 
+# ------------------------------------------------------------------ OGMini (public /api/products list, 50 a page)
+def read_ogmini(f, cfg, info):
+    out, page, pages, pre_n = [], 1, 1, 0
+    now = datetime.datetime.now(datetime.timezone.utc)
+    while page <= pages and page <= 80:
+        t = f.get("https://%s/api/products?page=%d&limit=50" % (cfg["host"], page))
+        if not t:
+            break
+        try:
+            d = json.loads(t)
+        except Exception:
+            break
+        pages = int(d.get("pages") or 1)
+        for p in d.get("products") or []:
+            slug = p.get("seo_slug") or p.get("id") or ""
+            if not slug:
+                continue
+            pre = bool(p.get("is_preorder"))
+            pre_n += pre
+            price = money(p.get("price"))
+            flash = money(p.get("flash_sale_price"))
+            until = p.get("flash_sale_until") or ""
+            if flash and until:
+                try:
+                    end = datetime.datetime.fromisoformat(str(until).replace("Z", "+00:00"))
+                    if end.tzinfo is None:
+                        end = end.replace(tzinfo=datetime.timezone.utc)
+                    if end > now:
+                        price = flash
+                except ValueError:
+                    pass
+            try:
+                stock = int(p.get("inventory_count") or 0)
+            except (TypeError, ValueError):
+                stock = 0
+            avail = (not pre) and stock > 0 and bool(price) and p.get("is_active", True)
+            title = (p.get("name") or "").strip()
+            scale = (p.get("scale") or "").strip()
+            if scale and scale not in title:
+                title = (title + " " + scale).strip()
+            out.append(mk("https://%s/product/%s" % (cfg["host"], slug), title, p.get("sku") or "",
+                          price, avail, vendor=p.get("brand") or "", pre=pre,
+                          body=p.get("description") or ""))
+        page += 1
+    info["pages"] = page - 1
+    info["preorder"] = pre_n
+    return out
+
+
 # ------------------------------------------------------------------ The Diecast Store (catalogue data in /catalog)
 def read_tds(f, cfg, info):
     t = f.get(cfg["pages"][0])
@@ -598,11 +652,13 @@ def crawl_shop(name, outdir, fresh=False):
     return crawl(name, outdir, fresh=fresh)
 
 
-LIVE = ("Daily Diecast", "DreamDiecast", "1isto64", "O Mundo das Minis", "Artminis", "Star Hobby")
+LIVE = ("Daily Diecast", "DreamDiecast", "1isto64", "O Mundo das Minis", "Artminis", "Star Hobby",
+        "OGMini", "Karz and Dolls")
 
 
 READERS = {"dreamdiecast": read_dreamdiecast, "minifygram": read_minifygram, "isto64": read_isto64,
-           "ecwid_list": read_ecwid_list, "colorme": read_colorme, "karz": read_karz, "tds": read_tds, "nuvem": read_nuvem}
+           "ecwid_list": read_ecwid_list, "colorme": read_colorme, "karz": read_karz, "tds": read_tds,
+           "nuvem": read_nuvem, "ogmini": read_ogmini}
 
 
 def crawl(name, outdir, fresh=False):
