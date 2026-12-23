@@ -85,6 +85,7 @@ A push to main, a merge, or a change to stored member data waits for Claude Code
 
 ## Done
 
+- 23 Dec 2026, 20:17 UK: Lead Developer. News approval page live (pull request 46, Rodrigo's yes via Claude Code). Merge f5994f9c055ac85ed81399528fd3aecf33262f52 of reviewed commit 6d1b149; block 53-feature-news-drafts.html in index.html, bundle unchanged p/app-f4e8599c9416.js. handover/migrations/news_approval_20261223.sql applied to Supabase: four new functions (public/private admin_list_news, admin_review_news), no row changed. Checked: grants as the other admin functions, anon cannot execute, non-admin refused 42501 admin_only, admin admin_list_news('draft', 50, 0) returned draft_count 23, total 23, 23 rows. news_items unchanged, 23 draft, 258 published; no item published or rejected. Pages deploy succeeded; mymini164.com serves FEATURE NEWS DRAFTS. Rollback: handover/migrations/news_approval_20261223_rollback.sql and remove the block.
 - 2026-12-16 22:03 UK: FEATURE COUNTRY FLAGS block, flag drawn as a span (in front of names, not above). Bundle unchanged, app-8ad992fbc1e8.js.
 - 2026-12-16 21:06 UK: new blocks 48-feature-admin-mode.html and 49-feature-country-flags.html (before </body>, after FEATURE MESSAGES); app_suffix.js country button in the rankings (ranking_countries, p_country); privacy.html four edits. Bundle app-8ad992fbc1e8.js.
 - 2026-12-16 19:36 UK: FEATURE MESSAGES block, four edits (Messages icon beside the bell, window.m164OpenChat); app_suffix.js, message_request icon, bell line and tap action. Bundle app-c70207612e68.js.
