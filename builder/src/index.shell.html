@@ -2774,12 +2774,15 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      catalogue car keeps only what is genuinely the person's.
      A car somebody added themselves is the exception: there is no catalogue entry
      behind it, so their row has to carry the car as well as their ownership of it. */
-  const MINE = ["o","q","c","pd","x","xn","cp","bcs","w","mx","src","note","ord","user"];
+  const MINE = ["o","q","c","pd","pa","pc","va","vc","x","xn","cp","bcs","w","mx","src","note","ord","user"];
   const CUSTOM = MINE.concat(["t","br","m","b","bs","cb","v","s","sh","e","i","k","xc"]);
   function bodyForUser(body){
     const keep = body && body.user ? CUSTOM : MINE;
     const out = {};
     for(const k of keep) if(body[k] !== undefined) out[k] = body[k];
+    /* Catalogue v is the catalogue market value. Write a pound worth onto a
+       catalogue car only when the member typed their own worth. */
+    if(body && !body.user && body.va != null && body.vc && body.v !== undefined) out.v = body.v;
     return out;
   }
   /* THE OTHER HALF OF CAT_ALIAS, WHICH WAS MISSING.
