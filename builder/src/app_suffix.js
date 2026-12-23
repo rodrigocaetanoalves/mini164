@@ -27,6 +27,63 @@ function moneyFromBox(v){
   if(!Number.isFinite(n)) return undefined;
   return +(n / rateFor(CUR)).toFixed(2);
 }
+/* A typed price is kept as typed in pa/pc (paid) and va/vc (worth). pd and v
+   stay the pound figures, converted once at save. While the member's currency
+   is the typed currency, the box shows the typed amount exactly. */
+function typedAmount(v){
+  if(v==null || v==="") return "";
+  const n = +v;
+  if(!Number.isFinite(n)) return "";
+  return String(n);
+}
+function moneyPaidBox(rec){
+  if(!rec) return "";
+  if(rec.pa!=null && rec.pc && rec.pc===CUR) return typedAmount(rec.pa);
+  if(rec.pd!=null && rec.pd!=="") return moneyBox(rec.pd);
+  return "";
+}
+function moneyWorthBox(rec){
+  if(!rec) return "";
+  if(rec.va!=null && rec.vc && rec.vc===CUR) return typedAmount(rec.va);
+  if(rec.v!=null && rec.v!=="") return moneyBox(rec.v);
+  return "";
+}
+function clearPaidTyped(rec){
+  if(!rec) return;
+  delete rec.pd; delete rec.pa; delete rec.pc;
+}
+function clearWorthTyped(rec){
+  if(!rec) return;
+  delete rec.v; delete rec.va; delete rec.vc;
+}
+function setPaidTyped(rec, typed){
+  if(!rec) return;
+  if(typed==null || String(typed).trim()===""){ clearPaidTyped(rec); return; }
+  const n = +typed;
+  if(!Number.isFinite(n) || n<0){ clearPaidTyped(rec); return; }
+  rec.pa = n;
+  rec.pc = CUR;
+  rec.pd = moneyFromBox(n);
+}
+function setWorthTyped(rec, typed){
+  if(!rec) return;
+  if(typed==null || String(typed).trim()===""){ clearWorthTyped(rec); return; }
+  const n = +typed;
+  if(!Number.isFinite(n) || n<0){ clearWorthTyped(rec); return; }
+  rec.va = n;
+  rec.vc = CUR;
+  rec.v = moneyFromBox(n);
+}
+function carryPriceFields(dst, src){
+  if(!dst || !src) return dst;
+  if(src.pd!=null) dst.pd = src.pd;
+  if(src.pa!=null) dst.pa = src.pa;
+  if(src.pc) dst.pc = src.pc;
+  if(src.v!=null) dst.v = src.v;
+  if(src.va!=null) dst.va = src.va;
+  if(src.vc) dst.vc = src.vc;
+  return dst;
+}
 
 
 function money(v, from){
@@ -5140,8 +5197,8 @@ function copyRow(cp, i){
       <select class="c_cond">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>opt(c,c||"condition?",cp.c===c)).join("")}
       </select>
-      <input class="c_paid" type="number" min="0" step="0.01" placeholder="paid in ${CUR}" title="in ${CUR}" value="${cp.pd!=null?moneyBox(cp.pd):""}">
-      <input class="c_val" type="number" min="0" step="0.01" placeholder="worth in ${CUR}" title="in ${CUR}" value="${cp.v!=null?moneyBox(cp.v):""}">
+      <input class="c_paid" type="number" min="0" step="0.01" placeholder="paid in ${CUR}" title="in ${CUR}" value="${moneyPaidBox(cp)}">
+      <input class="c_val" type="number" min="0" step="0.01" placeholder="worth in ${CUR}" title="in ${CUR}" value="${moneyWorthBox(cp)}">
       <button class="rm" title="Remove this copy">×</button>
     </div>
     <div class="datepaid"><label>Date paid <input class="c_date" type="date" min="2015-01-01" max="${new Date().toISOString().slice(0,10)}" value="${esc(cp.pdt||"")}"></label><span>optional, and it helps collector values</span></div>
@@ -5216,7 +5273,7 @@ function setNote(d){
 function wirePanel(d){
   const g=id=>document.getElementById(id);
   let o=d.o||0;
-  let cps=copiesOf(d).map(c=>({c:c.c||"", x:c.x||"", pd:c.pd, v:c.v, pdt:c.pdt}));
+  let cps=copiesOf(d).map(c=>carryPriceFields({c:c.c||"", x:c.x||"", pdt:c.pdt}, c));
   if((o===1||o===2) && !cps.length) cps=[{c:"",x:"",pd:undefined,v:undefined}];
 
   let w=d.w||0;
@@ -5274,17 +5331,15 @@ function wirePanel(d){
     const row=e.target.closest(".copy"); if(!row) return;
     const i=+row.dataset.i;
     if(e.target.classList.contains("c_cond")) cps[i].c=e.target.value;
-    if(e.target.classList.contains("c_paid")) cps[i].pd=e.target.value===""?undefined:moneyFromBox(e.target.value);
-    if(e.target.classList.contains("c_val"))  cps[i].v =e.target.value===""?undefined:moneyFromBox(e.target.value);
+    if(e.target.classList.contains("c_paid")) setPaidTyped(cps[i], e.target.value);
+    if(e.target.classList.contains("c_val"))  setWorthTyped(cps[i], e.target.value);
     if(e.target.classList.contains("c_date")) cps[i].pdt=e.target.value||undefined;   
   });
 
   g("p_save").onclick=()=>{
     const clean=cps.map(c=>{
-      const r={c:c.c||"", x:c.x||""};
-      if(c.pd!=null) r.pd=c.pd;
-      if(c.v!=null)  r.v=c.v;
-      if(c.pdt)      r.pdt=c.pdt;
+      const r=carryPriceFields({c:c.c||"", x:c.x||""}, c);
+      if(c.pdt) r.pdt=c.pdt;
       return r;
     });
     const first=clean[0]||{};
@@ -6316,8 +6371,8 @@ function formHTML(d){
       <label>Condition</label><select id="f_c">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>`<option ${d&&d.c===c?"selected":""} value="${c}">${c||"not recorded"}</option>`).join("")}
       </select>
-      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="number" min="0" step="0.01" value="${d&&d.pd!=null?moneyBox(d.pd):""}" placeholder="0.00">
-      <label>Market value, each (in ${CUR})</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&d.v?moneyBox(d.v):""}" placeholder="0.00">
+      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="number" min="0" step="0.01" value="${d?moneyPaidBox(d):""}" placeholder="0.00">
+      <label>Market value, each (in ${CUR})</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&(d.va!=null||d.v)?moneyWorthBox(d):""}" placeholder="0.00">
       <label>Variant</label><input id="f_x" value="${v("x")}" placeholder="chase, blister, error…">
     </div>
     <div class="formrow">
@@ -6353,8 +6408,16 @@ function openForm(d){
     c: g("f_c").value,
     pd: g("f_pd").value===""?null
         : (!pdEdited && d && d.pd!=null ? d.pd : moneyFromBox(g("f_pd").value)),
+    pa: g("f_pd").value===""?undefined
+        : (!pdEdited && d ? d.pa : +g("f_pd").value),
+    pc: g("f_pd").value===""?undefined
+        : (!pdEdited && d ? d.pc : CUR),
     v: g("f_v").value===""?0
         : (!vEdited && d && d.v ? d.v : moneyFromBox(g("f_v").value)),
+    va: g("f_v").value===""?undefined
+        : (!vEdited && d ? d.va : +g("f_v").value),
+    vc: g("f_v").value===""?undefined
+        : (!vEdited && d ? d.vc : CUR),
     x: g("f_x").value.trim()||undefined,
     bs: (()=>{
       const picked=[...g("f_bs").querySelectorAll("input[type=checkbox]:checked")].map(c=>c.value);
@@ -6390,7 +6453,7 @@ function openForm(d){
     closeModal(); recount(); render();
   };
   if(g("f_notown")) g("f_notown").onclick = () => {
-    patch(d.n, {o:0, q:0, c:"", pd:null});
+    patch(d.n, {o:0, q:0, c:"", pd:null, pa:undefined, pc:undefined});
     closeModal(); recount(); render();
   };
   if(g("f_del")) g("f_del").onclick = () => {
@@ -12724,8 +12787,8 @@ function _bvPaidBoxes(r, key){
   let usedRow = false;
   return cps.map((c, i) => {
     let val = "";
-    if(c && c.pd != null && num(c.pd) != null) val = moneyBox(c.pd);
-    else if(!usedRow && rowPd){ val = moneyBox(rowPd); usedRow = true; }
+    if(c && c.pd != null && num(c.pd) != null) val = moneyPaidBox(c);
+    else if(!usedRow && rowPd){ val = moneyPaidBox(r); usedRow = true; }
     const lab = cps.length > 1 ? "Copy " + (i + 1) : "Paid";
     return '<label style="display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--tx3)">' + lab +
       ' <input class="vpd" type="number" min="0" step="0.01" inputmode="decimal" placeholder="paid in ' + esc(CUR) + '" value="' + esc(val) + '" data-vk="' + esc(key) + '" data-i="' + i +
@@ -12776,11 +12839,11 @@ function variantPrice(key, i, val){
   const ch = {}, rowPd = num(d.pd);
   if(rowPd){
     const j = cps.findIndex(c => !(c.pd != null && num(c.pd) != null));
-    if(j > -1) cps[j].pd = rowPd;
-    ch.pd = undefined;
+    if(j > -1) carryPriceFields(cps[j], { pd: d.pd, pa: d.pa, pc: d.pc });
+    ch.pd = undefined; ch.pa = undefined; ch.pc = undefined;
   }
   const s = String(val == null ? "" : val).trim();
-  if(s === "" || !isFinite(+s) || +s < 0) delete cps[i].pd; else cps[i].pd = moneyFromBox(s);
+  if(s === "" || !isFinite(+s) || +s < 0) clearPaidTyped(cps[i]); else setPaidTyped(cps[i], s);
   ch.cp = cps; ch.q = cps.length;
   patch(d.n, ch);
   recount(); render();
@@ -13148,7 +13211,7 @@ function variantFocus(d, quiet){
         continue;
       }
       const pd = toGBP(l.unit_price, im.currency);
-      const add = Array.from({ length: Math.max(1, l.qty || 1) }, () => { const c = { c:"", x:"" }; if(pd != null) c.pd = pd; if(im.order_date) c.pdt = im.order_date; return c; });
+      const add = Array.from({ length: Math.max(1, l.qty || 1) }, () => { const c = { c:"", x:"" }; if(pd != null){ c.pd = pd; if(l.unit_price != null){ c.pa = +l.unit_price; c.pc = im.currency || "GBP"; } } if(im.order_date) c.pdt = im.order_date; return c; });
       const was = d.o === 1 ? 1 : (d.o === 2 ? 2 : 0);
       const cps = (was ? copiesOf(d) : []).concat(add);
       const due = ((im.parse_notes && im.parse_notes.notes) || []).find(x => /^balance due /.test(x));

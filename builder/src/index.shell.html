@@ -2774,7 +2774,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      catalogue car keeps only what is genuinely the person's.
      A car somebody added themselves is the exception: there is no catalogue entry
      behind it, so their row has to carry the car as well as their ownership of it. */
-  const MINE = ["o","q","c","pd","x","xn","cp","bcs","w","mx","src","note","ord","user"];
+  const MINE = ["o","q","c","pd","pa","pc","v","va","vc","x","xn","cp","bcs","w","mx","src","note","ord","user"];
   const CUSTOM = MINE.concat(["t","br","m","b","bs","cb","v","s","sh","e","i","k","xc"]);
   function bodyForUser(body){
     const keep = body && body.user ? CUSTOM : MINE;
