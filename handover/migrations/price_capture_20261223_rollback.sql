@@ -1,7 +1,8 @@
 -- Price capture rollback, 23 December 2026.
 -- PREPARED ONLY. Do not run this file unless Rodrigo asks.
--- Restores the previous private.edition_targets and public.capture_shop_prices definitions,
--- and drops the public service-role wrapper. Redeploy the previous edge function first:
+-- Restores the previous private.edition_targets, private.apply_edition_exclusions
+-- and public.capture_shop_prices definitions, and drops the public service-role wrapper.
+-- Redeploy the previous edge function first:
 -- handover/migrations/price_capture_20261223_edge_function_before.ts
 -- Then run this SQL. If the batched edge function is left in place, skip_edition and the
 -- wrapper would no longer match.
@@ -38,6 +39,30 @@ AS $function$
      and (o.reason <> 'limited edition'
           or exists (select 1 from clean k where k.car_number = o.car_number and k.source_key <> o.source_key));
 $function$;
+
+CREATE OR REPLACE FUNCTION private.apply_edition_exclusions()
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+declare v_ex int; v_un int;
+begin
+  update public.market_observations m
+     set excluded = true, exclude_why = 'special edition: ' || t.reason
+    from private.edition_targets() t
+   where m.id = t.id and (not m.excluded);
+  get diagnostics v_ex = row_count;
+
+  update public.market_observations m
+     set excluded = false, exclude_why = null
+   where m.kind = 'retail' and m.excluded and m.exclude_why like 'special edition:%'
+     and not exists (select 1 from private.edition_targets() t where t.id = m.id);
+  get diagnostics v_un = row_count;
+  return jsonb_build_object('excluded', v_ex, 'restored', v_un);
+end;
+$function$
+;
 
 CREATE OR REPLACE FUNCTION public.capture_shop_prices(payload jsonb)
  RETURNS jsonb

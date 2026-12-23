@@ -7,7 +7,7 @@
 -- London run starts, so the next day's 08:07 run finds 0 sources due. This file makes a
 -- source due about 60 minutes sooner.
 --
--- It also switches off mattel_corporate, minigt_tsm and topspeed_tsm until they have a
+-- It also switches off mattel_corporate, minigt_tsm and topspeed_tsm when they have no
 -- feed address. They are enabled and have no feed address.
 --
 -- Rollback: handover/migrations/news_20261223_rollback.sql
@@ -34,4 +34,5 @@ end $function$
 
 update public.news_sources
    set enabled = false
- where key in ('mattel_corporate', 'minigt_tsm', 'topspeed_tsm');
+ where key in ('mattel_corporate', 'minigt_tsm', 'topspeed_tsm')
+   and (feed_url is null or btrim(feed_url) = '');

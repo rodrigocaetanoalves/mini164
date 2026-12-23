@@ -12,19 +12,16 @@
 --
 -- Edition lookup timings:
 -- Before: private.edition_targets() 41.2 seconds (read-only EXPLAIN ANALYZE, 23 December 2026).
--- After: the rewritten lookup 1.5 seconds, same 1,112 rows.
+-- After: this rewritten lookup 1.4 seconds.
 -- Full capture_shop_prices calls: 115.8 s, 117.0 s and 112.0 s.
 --
 -- The rewrite prefilters source_url with strpos for chase, event, limited and ltd, and uses
 -- translate(lower(coalesce(source_url,'')), '-_', '  ') instead of regexp_replace.
--- translate alone is not strictly equivalent: regexp_replace turns a run of hyphens or
--- underscores into one space, while translate turns each one into its own space, and the
--- patterns look for a single space (limited edition, ltd edition, ltd edn, event version).
--- This file therefore keeps original spaces, uses translate for hyphens and underscores,
--- then collapses only the spaces that came from those separators. The patterns stay as they
--- are, so the result stays the same as the current function. Rows whose URL cannot match
--- still stay in the scan, with no reason, so the "clean" shop check for limited editions
--- still sees ordinary listings.
+-- The + in the patterns allows a run of separators, which is what the original regexp_replace
+-- did. No recent retail URL has two literal spaces in a row. The rewritten lookup classified
+-- the same reasons as the current function on all 147,598 recent retail rows.
+-- private.apply_edition_exclusions now computes private.edition_targets() once into a temp
+-- table and uses that for both updates.
 --
 -- public.capture_shop_prices(payload jsonb) stays compatible with the current edge function.
 -- If this SQL is applied before the edge function is redeployed, a single call still behaves
@@ -46,47 +43,74 @@ CREATE OR REPLACE FUNCTION private.edition_targets()
  STABLE SECURITY DEFINER
  SET search_path TO ''
 AS $function$
-  with obs as (
+  with obs as materialized (
+    select m.id, m.car_number, m.source_key, translate(lower(coalesce(m.source_url, '')), '-_', '  ') as n
+      from public.market_observations m
+     where m.kind = 'retail' and m.observed_on >= current_date - 90
+       and (strpos(lower(coalesce(m.source_url,'')), 'chase') > 0
+         or strpos(lower(coalesce(m.source_url,'')), 'event') > 0
+         or strpos(lower(coalesce(m.source_url,'')), 'limited') > 0
+         or strpos(lower(coalesce(m.source_url,'')), 'ltd') > 0)
+  ), tagged as materialized (
     select o.id, o.car_number, o.source_key,
            case
-             when n ~ '\mchase\M' and o.car_number !~* '(#|-)ch(ase)?$' then 'chase'
-             when n ~ '\mevent ver(sion)?\M' then 'event version'
-             when n ~ '\mlimited edition\M' then 'limited edition'
-             when n ~ '\mltd edn\M' then 'ltd edn'
-             when n ~ '\mltd edition\M' then 'ltd edition'
+             when o.n ~ '\mchase\M' and o.car_number !~* '(#|-)ch(ase)?$' then 'chase'
+             when o.n ~ '\mevent +ver(sion)?\M' then 'event version'
+             when o.n ~ '\mlimited +edition\M' then 'limited edition'
+             when o.n ~ '\mltd +edn\M' then 'ltd edn'
+             when o.n ~ '\mltd +edition\M' then 'ltd edition'
            end as reason
-      from (select m.*,
-                   case
-                     when strpos(lower(coalesce(m.source_url, '')), 'chase') > 0
-                       or strpos(lower(coalesce(m.source_url, '')), 'event') > 0
-                       or strpos(lower(coalesce(m.source_url, '')), 'limited') > 0
-                       or strpos(lower(coalesce(m.source_url, '')), 'ltd') > 0
-                     then replace(
-                            regexp_replace(
-                              translate(
-                                replace(lower(coalesce(m.source_url, '')), ' ', chr(1)),
-                                '-_',
-                                '  '),
-                              ' {2,}', ' ', 'g'),
-                            chr(1), ' ')
-                     else ''
-                   end as n
-              from public.market_observations m
-             where m.kind = 'retail' and m.observed_on >= current_date - 90) o
-  ), cons as (
+      from obs o
+  ), cons as materialized (
     select car_number, reason, count(distinct source_key) as shops
-      from obs where reason is not null group by car_number, reason
-  ), clean as (
-    select distinct car_number, source_key from obs where reason is null
+      from tagged where reason is not null group by car_number, reason
+  ), clean as materialized (
+    select distinct m.car_number, m.source_key
+      from public.market_observations m
+     where m.kind = 'retail' and m.observed_on >= current_date - 90
+       and m.car_number in (select car_number from cons where reason = 'limited edition' and shops < 2)
+       and not (translate(lower(coalesce(m.source_url, '')), '-_', '  ') ~ '\mchase\M' and m.car_number !~* '(#|-)ch(ase)?$')
+       and translate(lower(coalesce(m.source_url, '')), '-_', '  ') !~ '\mevent +ver(sion)?\M'
+       and translate(lower(coalesce(m.source_url, '')), '-_', '  ') !~ '\mlimited +edition\M'
+       and translate(lower(coalesce(m.source_url, '')), '-_', '  ') !~ '\mltd +edn\M'
+       and translate(lower(coalesce(m.source_url, '')), '-_', '  ') !~ '\mltd +edition\M'
   )
   select o.id, o.reason
-    from obs o
+    from tagged o
     join cons c on c.car_number = o.car_number and c.reason = o.reason
    where o.reason is not null
      and c.shops < 2
      and (o.reason <> 'limited edition'
           or exists (select 1 from clean k where k.car_number = o.car_number and k.source_key <> o.source_key));
 $function$;
+
+CREATE OR REPLACE FUNCTION private.apply_edition_exclusions()
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO ''
+AS $function$
+declare v_ex int; v_un int;
+begin
+  drop table if exists pg_temp._edn;
+  create temp table _edn on commit drop as
+    select t.id, t.reason from private.edition_targets() t;
+
+  update public.market_observations m
+     set excluded = true, exclude_why = 'special edition: ' || t.reason
+    from _edn t
+   where m.id = t.id and (not m.excluded);
+  get diagnostics v_ex = row_count;
+
+  update public.market_observations m
+     set excluded = false, exclude_why = null
+   where m.kind = 'retail' and m.excluded and m.exclude_why like 'special edition:%'
+     and not exists (select 1 from _edn t where t.id = m.id);
+  get diagnostics v_un = row_count;
+  return jsonb_build_object('excluded', v_ex, 'restored', v_un);
+end;
+$function$
+;
 
 CREATE OR REPLACE FUNCTION public.capture_shop_prices(payload jsonb)
  RETURNS jsonb
@@ -197,6 +221,7 @@ CREATE OR REPLACE FUNCTION public.apply_edition_exclusions()
  LANGUAGE plpgsql
  SECURITY DEFINER
  SET search_path TO ''
+ SET statement_timeout TO '120s'
 AS $function$
 begin
   if coalesce(nullif(current_setting('request.jwt.claims', true), ''), '{}')::jsonb->>'role' is distinct from 'service_role' then

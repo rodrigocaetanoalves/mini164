@@ -3,6 +3,7 @@
 -- Restores the previous definitions of private.rank_denoms, private.rank_brands,
 -- private.rank_people, public.refresh_scarcity, private.rankings_live_refresh
 -- and private.rankings_retry_dirty.
+-- The previous retry function is restored. The old error text is not put back.
 
 CREATE OR REPLACE FUNCTION private.rank_denoms()
  RETURNS void

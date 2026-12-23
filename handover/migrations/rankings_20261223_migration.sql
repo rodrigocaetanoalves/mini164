@@ -12,9 +12,12 @@
 -- private.rank_people: delete from public.ranking_aggregates;
 -- public.refresh_scarcity: delete from public.release_ownership; and delete from public.brand_collectors;
 -- private.rankings_live_refresh and private.rankings_retry_dirty: clear last_error and set failures to 0
--- after a good refresh.
+-- after a good refresh. private.rankings_retry_dirty also clears last_error and sets failures to 0
+-- when dirty is false and last_error is not null, because it otherwise returns at once and the
+-- saved error would stay. A one-off UPDATE in this file does the same clear.
 --
 -- Rollback: handover/migrations/rankings_20261223_rollback.sql
+-- Rollback restores the previous retry function. It does not restore the old error text.
 
 CREATE OR REPLACE FUNCTION private.rank_denoms()
  RETURNS void
@@ -220,6 +223,9 @@ CREATE OR REPLACE FUNCTION private.rankings_retry_dirty()
 AS $function$
 begin
   if not exists (select 1 from private.rankings_dirty where id and dirty) then
+    update private.rankings_dirty
+       set last_error = null, failures = 0
+     where id and not dirty and last_error is not null;
     return;
   end if;
   if not pg_try_advisory_xact_lock(hashtext('mymini164_rankings_recompute')) then
@@ -236,3 +242,9 @@ begin
 end
 $function$
 ;
+
+-- Clear a saved error that is still present while rankings are already clean.
+update private.rankings_dirty
+   set last_error = null, failures = 0
+ where dirty is false
+   and last_error is not null;
