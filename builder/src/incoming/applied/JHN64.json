@@ -1,0 +1,20 @@
+{
+  "code": "JHN64",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Volvo",
+  "title": "Matchbox Volvo V90 T6 R-Design",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Grey",
+    "pnum": "115"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHN64.webp"
+}

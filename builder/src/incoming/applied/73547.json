@@ -1,0 +1,19 @@
+{
+  "code": "73547",
+  "brand": "Welly",
+  "brands_list": [
+    "Welly"
+  ],
+  "brands": "Welly",
+  "marque": "Scania",
+  "title": "Scania Super Hauler",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "extra": {
+    "col": "Light Blue",
+    "jan": "10735473"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/73547.webp"
+}
