@@ -1,12 +1,25 @@
 # Workboard
 
-Claude owns catalogue rows. The Lead Developer owns app features.
+From 23 December 2026, Rodrigo has made Claude Code (the native app session) the main developer of the app and the website. It is staged, and only stage 1 is in force now.
+
+Stage 1, in force: Claude Code is the lead and the gate. Every change to the website, the database, the server functions or the apps comes to Claude Code for review before it goes live, whoever wrote it: a pull request, or the SQL with its rollback. Claude Code reads it, then asks Rodrigo for the go-ahead, then checks the live result. This replaces any line in the handover that says the Lead Developer may put a change live and tell Rodrigo afterwards. From now on nothing goes live, and no stored member data is changed, without that review and Rodrigo's go-ahead, except a rollback of something that has just gone wrong, which the Lead Developer does first and reports at once.
+
+The Lead Developer carries on doing the hands-on website and database work and keeps its routines (shop stock and price check, new missing-car and correction reports). Claude in Cowork keeps catalogue rows and takes website tasks only when handed one.
+
+Stage 2, not started: Claude Code writes the website's code through pull requests and the Lead Developer reviews.
+
+Stage 3, not started: database changes by Claude Code, each with a rollback and Rodrigo's OK; the Lead Developer reviews and keeps its routines.
+
+Rules at every stage: one writer per thing; nobody approves their own work; real members worldwide, so copy rows before changing stored data, touch only the named rows, keep unknown fields on save, and check the live result.
+
+Claude in Cowork keeps catalogue rows. The Lead Developer carries on doing the hands-on website and database work.
 
 Before a job, add a Claims line: who, what, files, UK time.
 Before every push, pull main and re-apply on the newest bundle if the hash changed.
 Set a Push lock line while pushing and clear it afterwards.
 Log each push under Done: commit, bundle name, what changed.
 No force push. No full rebuild from hosted.py.
+A push to main, a merge, or a change to stored member data waits for Claude Code's review and Rodrigo's go-ahead, except a rollback of something that has just gone wrong, which the Lead Developer does first and reports at once.
 
 ## Claims
 
