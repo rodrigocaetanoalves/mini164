@@ -49,3 +49,4 @@
 49-feature-country-flags.html
 50-fix-ios-zoom.html
 51-feature-ai-scan.html
+52-feature-market-history.html

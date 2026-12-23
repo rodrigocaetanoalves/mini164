@@ -1,0 +1,48 @@
+# Market value history and sold Mercari prices (23 December 2026)
+
+Status: on branch `cursor/market-history-mercari-sold-b42f`. Not merged. Not deployed.
+The migration is written and has not been applied to production.
+
+## What the car page shows
+
+Every car page, every scale, gets a Market value over time card with Daily, Monthly and Yearly views.
+The figure is one combined median of ordinary shop asking prices and ordinary sold Mercari Japan prices.
+Mercari is not drawn as its own graph. Members' paid prices stay on the Prices from collectors card.
+A value a member typed in is never replaced. A car with no prices shows an empty state. Gaps stay blank.
+
+Until the migration is applied, the page reads `market_observations` and `market_daily_metrics` for shops,
+and `p/mercari_sold.json` for sold Mercari rows.
+
+## How a sold Mercari listing is identified
+
+1. Open the public search page with `status=sold_out|trading`. The listing grid is drawn in the browser.
+2. Keep cards that carry the SOLD sticker.
+3. Open the public item page and keep it only when the page itself says 売り切れました.
+4. Read the yen price, condition, title and description from that rendered item page.
+5. Match a maker code to the catalogue. Mini GT suffixes such as MGT00140-R match MGT00140.
+6. Record `observed_sold_on` as the day we saw it sold. Leave `sold_on` empty and `sale_date_known` false
+   unless an exact sale date is actually shown. Relative ages such as 1か月前 are stored as text only.
+
+Plain fetches of the search page do not include the listing grid. Rendered public pages do.
+Undocumented internal APIs are not used. A login wall or CAPTCHA stops the reader.
+
+## Migration to apply after backup
+
+`supabase/migrations/20261223160000_market_history_mercari_sold.sql`
+
+Adds `mercari_sold_listings`, `market_value_history_daily`, `market_value_history_monthly` and
+`market_value_history_yearly`, plus `private.refresh_market_value_history`.
+Does not change `public.market_value_shop_basis`.
+
+## Test collection on 23 December 2026
+
+Public rendered pages, no login, no CAPTCHA, no internal API.
+Two runs together confirmed 72 sold listings. 11 catalogue cars matched by maker code,
+including MGT00140 from the known sold item m85077771489 at ¥8,700.
+Every row has source `mercari_jp`, `sold_on` empty and `sale_date_known` false.
+
+## Daily snapshot going forward
+
+`tools/snapshot_market_history.py` writes `p/market_history.json`.
+`.github/workflows/market-history.yml` is ready for after merge. It is not live until then.
+After the migration is applied, schedule `private.refresh_market_value_history(current_date)`.
