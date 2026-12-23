@@ -41,17 +41,77 @@ jobs:
         id: fresh
         env:
           EVENT_NAME: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           echo "skip=no" >> "$GITHUB_OUTPUT"
-          if [ "$EVENT_NAME" != "schedule" ] || [ ! -f p/prices.json ]; then
+          if [ "$EVENT_NAME" != "schedule" ]; then
             exit 0
           fi
-          age=$(python3 -c "import json,datetime; u=json.load(open('p/prices.json')).get('updated'); t=datetime.datetime.fromisoformat(u.replace('Z','+00:00')); print(int((datetime.datetime.now(datetime.timezone.utc)-t).total_seconds()//60))" || echo "")
-          echo "p/prices.json age in minutes: ${age:-unknown}"
-          if [ -n "$age" ] && [ "$age" -lt 720 ]; then
-            echo "Already refreshed in the last 12 hours, skipping this scheduled run."
-            echo "skip=yes" >> "$GITHUB_OUTPUT"
-          fi
+          # Decide from this job's own commits, not from p/prices.json's updated
+          # field: a hand edit of that file must not cancel the day's refresh.
+          # Any error here leaves skip=no so the refresh still runs.
+          python3 - <<'PY' || { echo "Warning: freshness check failed; running the refresh."; echo "skip=no" >> "$GITHUB_OUTPUT"; exit 0; }
+          import datetime, json, os, subprocess, sys
+
+          REFRESH_AUTHOR = "myMINI164 price refresh"
+          WINDOW = datetime.timedelta(hours=12)
+
+          def parse_iso(value):
+              return datetime.datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+          try:
+              now = datetime.datetime.now(datetime.timezone.utc)
+              since = (now - WINDOW).strftime("%Y-%m-%dT%H:%M:%SZ")
+              repo = os.environ["GITHUB_REPOSITORY"]
+              raw = subprocess.check_output(
+                  [
+                      "gh", "api", "-X", "GET",
+                      f"repos/{repo}/commits",
+                      "-f", "path=p/prices.json",
+                      "-f", "sha=main",
+                      "-f", f"since={since}",
+                      "-F", "per_page=30",
+                  ],
+                  text=True,
+                  stderr=subprocess.PIPE,
+              )
+              commits = json.loads(raw)
+              if not isinstance(commits, list):
+                  raise RuntimeError("commits API did not return a list")
+
+              match = None
+              for commit in commits:
+                  meta = commit.get("commit") or {}
+                  author = meta.get("author") or {}
+                  if author.get("name") != REFRESH_AUTHOR:
+                      continue
+                  stamp_s = (meta.get("committer") or {}).get("date") or author.get("date")
+                  if not stamp_s:
+                      continue
+                  stamp = parse_iso(stamp_s)
+                  age = now - stamp
+                  if datetime.timedelta(0) <= age < WINDOW:
+                      match = (commit.get("sha") or "", stamp, int(age.total_seconds() // 60))
+                      break
+
+              if match:
+                  sha, stamp, age_min = match
+                  stamp_s = stamp.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                  print(
+                      f"Skipping this scheduled run: {REFRESH_AUTHOR} commit {sha} "
+                      f"at {stamp_s} ({age_min} minutes ago) already refreshed p/prices.json."
+                  )
+                  with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+                      out.write("skip=yes\n")
+              else:
+                  print(
+                      f"No {REFRESH_AUTHOR} commit to p/prices.json in the last 12 hours; "
+                      "running the refresh."
+                  )
+          except Exception as exc:
+              print(f"Warning: freshness check failed ({exc}); running the refresh.", file=sys.stderr)
+              sys.exit(0)
+          PY
 
       - name: Read the shops
         if: steps.fresh.outputs.skip != 'yes'
