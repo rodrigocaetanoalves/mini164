@@ -64,6 +64,12 @@ OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store
 SECOND_LIST = ["Anthony's Diecasts", "Apex Diecast", "Auta164", "Automania India", "Automodels Indonesia", "Baebe-Shop", "Bburago Portugal", "Big Boy Studio UK", "Black Ice Diecast", "Blue and Yellow Diecast", "Borgese Idea", "Bran's Diecast", "Canadian Die Cast", "CarChamp", "Cars N Cards", "Constellation Hobbies", "Crazy 4 Diecasts", "Dazsmodels", "DieCastUSA", "Diecast Culture", "Diecast Kings SA", "Diecast Silk Road", "Diecast Toyz Australia", "Diecast64", "Downskale", "Earthlets", "Exclusive Hobbyshop", "Fire Fly Hobbies", "Flipn Diecast", "Frankton Model Shop", "GT Hobby Store", "Grand Prix Models", "Hobby Cars", "Horizon Diecast", "Hot Match Collectables", "Hot Wheels Spain", "House of Cars Virginia", "House of Diecast Cars", "JDM Diecast Models", "Jans Modellbiler", "Kaido House", "Kollectibles", "Lot57 Diecast Shop", "Maya Toys", "Miniaturas.pt", "Miniature Collectables", "Miskha Garage", "Model Car Planet", "Model Cars For Africa", "Model Tech Hobbies", "ModelKit", "Modelltoys-Austria", "Motoredge", "NZG", "Nice Car Collection", "NyeModelbiler", "SD Modelcar", "Schaal Model Shop", "Speed64", "Star Garage", "Tokyo Station", "Torque Tribe", "Toy Collectors India", "Toy Space", "ToyTown Longford", "Toycra", "Toys in Fabula", "Turbo Diecast", "iModels"]
 NAME_CHECKED |= set(SECOND_LIST)
 # <<< shops from Rodrigo's list
+# >>> Indian shops (23 Dec 2026): Where to buy for collectors in India
+INDIA_SHOPS = ["Hobby Toys", "Notatoy", "DiecastYard", "Jaiman Toys", "Kidsinfy", "Kinder Logs",
+               "Fatcat Collectibles", "PlayFolio", "303 Exclusive Diecasts", "Shopveroo", "Tooney Wheels",
+               "OGMini", "Karz and Dolls"]
+NAME_CHECKED |= set(INDIA_SHOPS)
+# <<< Indian shops
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
       "Accept": "application/json"}
@@ -149,6 +155,11 @@ SHOP_COUNTRY = {
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
     "O Mundo das Minis": "BR", "Artminis": "BR", "Star Hobby": "JP",
     # <<< LD-111 page-only shops
+    # >>> Indian shops (23 Dec 2026)
+    "Hobby Toys": "IN", "Notatoy": "IN", "DiecastYard": "IN", "Jaiman Toys": "IN", "Kidsinfy": "IN",
+    "Kinder Logs": "IN", "Fatcat Collectibles": "IN", "PlayFolio": "IN", "303 Exclusive Diecasts": "IN",
+    "Shopveroo": "IN", "Tooney Wheels": "IN", "OGMini": "IN", "Karz and Dolls": "IN",
+    # <<< Indian shops
 }
 NOT_FETCHED = {
     "Gadsby's": "the shop answers automated requests with a bot challenge, so it is not checked",
@@ -228,6 +239,17 @@ FX_SHOPS = {
     "Miniaturas.pt": ("miniaturas.pt", "EUR"),
     "Apex Diecast": ("apexdiecast.ca", "CAD"),
     # <<< second list
+    # >>> Indian shops (23 Dec 2026): Shopify public products.json, INR, robots.txt allows the list
+    "Hobby Toys": ("www.hobbytoys.co", "INR"),
+    "Notatoy": ("www.notatoy.in", "INR"),
+    "DiecastYard": ("diecastyard.in", "INR"),
+    "Jaiman Toys": ("jaimantoys.com", "INR"),
+    "Kidsinfy": ("kidsinfy.in", "INR"),
+    "Kinder Logs": ("kinderlogs.in", "INR"),
+    "Fatcat Collectibles": ("fatcatcollectibles.in", "INR"),
+    "PlayFolio": ("playfolio.in", "INR"),
+    "303 Exclusive Diecasts": ("www.303diecastshop.in", "INR"),
+    # <<< Indian shops
 }
 RATES_URL = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=%s"
 
@@ -867,7 +889,8 @@ def page_refresh(a, catalogue, seed, prev, today, result):
 
 # >>> LD-111 page-only shops (16 December 2026, Rodrigo approved 13:34 UK)
 # Daily Diecast (SG), DreamDiecast and 1isto64 (IN), O Mundo das Minis and Artminis (BR) and Star Hobby (JP) have no
-# product feed either. tools/page_only_reader.py reads their public pages with the same rules (robots.txt first,
+# product feed either. From 23 December 2026 OGMini and Karz and Dolls (IN) are read the same way.
+# tools/page_only_reader.py reads their public pages with the same rules (robots.txt first,
 # 2 seconds between requests, stop on a block), returns the same Shopify-shaped products, and marks the trial holds
 # (giftpacks, playsets, accessories, bundles with a shirt, pin or trophy, placeholder prices). They are judged by the
 # same read_shop and name and scale check as the LD-111 page shops above.
