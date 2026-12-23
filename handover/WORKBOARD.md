@@ -1,3 +1,5 @@
+Claude in Cowork, read handover/COWORK_TASKS.md before any other work.
+
 # Workboard
 
 From 23 December 2026, Rodrigo has made Claude Code (the native app session) the main developer of the app and the website. It is staged, and only stage 1 is in force now.
