@@ -12,6 +12,21 @@ const CUR_INFO={GBP:["en-GB","£"],USD:["en-US","$"],EUR:["de-DE","€"],INR:["e
 let CUR="GBP";
 try{ const c=localStorage.getItem("mgt-cur"); if(c && RATES.rates[c]) CUR=c; }catch(_){}
 function rateFor(c){ return (RATES.rates && RATES.rates[c]) || 1; }
+/* Money boxes show the stored pound figure in the member's currency, the same
+   way "Most you would pay" already does. A typed figure is divided by that
+   rate and stored in pounds to 2 places. Storage stays GBP. */
+function moneyBox(v){
+  if(v==null || v==="") return "";
+  const n = +v;
+  if(!Number.isFinite(n)) return "";
+  return (n * rateFor(CUR)).toFixed(2);
+}
+function moneyFromBox(v){
+  if(v==null || String(v).trim()==="") return undefined;
+  const n = +v;
+  if(!Number.isFinite(n)) return undefined;
+  return +(n / rateFor(CUR)).toFixed(2);
+}
 
 
 function money(v, from){
@@ -5125,8 +5140,8 @@ function copyRow(cp, i){
       <select class="c_cond">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>opt(c,c||"condition?",cp.c===c)).join("")}
       </select>
-      <input class="c_paid" type="number" min="0" step="0.01" placeholder="paid" value="${cp.pd!=null?cp.pd:""}">
-      <input class="c_val" type="number" min="0" step="0.01" placeholder="worth" value="${cp.v!=null?cp.v:""}">
+      <input class="c_paid" type="number" min="0" step="0.01" placeholder="paid in ${CUR}" title="in ${CUR}" value="${cp.pd!=null?moneyBox(cp.pd):""}">
+      <input class="c_val" type="number" min="0" step="0.01" placeholder="worth in ${CUR}" title="in ${CUR}" value="${cp.v!=null?moneyBox(cp.v):""}">
       <button class="rm" title="Remove this copy">×</button>
     </div>
     <div class="datepaid"><label>Date paid <input class="c_date" type="date" min="2015-01-01" max="${new Date().toISOString().slice(0,10)}" value="${esc(cp.pdt||"")}"></label><span>optional, and it helps collector values</span></div>
@@ -5205,6 +5220,8 @@ function wirePanel(d){
   if((o===1||o===2) && !cps.length) cps=[{c:"",x:"",pd:undefined,v:undefined}];
 
   let w=d.w||0;
+  let mxEdited=false;
+  if(g("p_max")) g("p_max").addEventListener("input", ()=>{ mxEdited=true; });
   const paint=()=>{
     [...g("segstatus").children].forEach(b=>{
       const on = +b.dataset.o===o;
@@ -5257,8 +5274,8 @@ function wirePanel(d){
     const row=e.target.closest(".copy"); if(!row) return;
     const i=+row.dataset.i;
     if(e.target.classList.contains("c_cond")) cps[i].c=e.target.value;
-    if(e.target.classList.contains("c_paid")) cps[i].pd=e.target.value===""?undefined:+e.target.value;
-    if(e.target.classList.contains("c_val"))  cps[i].v =e.target.value===""?undefined:+e.target.value;
+    if(e.target.classList.contains("c_paid")) cps[i].pd=e.target.value===""?undefined:moneyFromBox(e.target.value);
+    if(e.target.classList.contains("c_val"))  cps[i].v =e.target.value===""?undefined:moneyFromBox(e.target.value);
     if(e.target.classList.contains("c_date")) cps[i].pdt=e.target.value||undefined;   
   });
 
@@ -5282,7 +5299,7 @@ function wirePanel(d){
       note: g("p_note").value.trim()||undefined,
       w: o?0:w,                                   
       mx: (o||!g("p_max")||g("p_max").value==="")?undefined
-           : +( +g("p_max").value / rateFor(CUR) ).toFixed(2)   
+           : (!mxEdited && d.mx!=null ? d.mx : moneyFromBox(g("p_max").value))   
     });
     if(d.k && (d.parts||[]).length){
       for(const pn of d.parts){
@@ -5511,6 +5528,31 @@ if(_cp) _cp.onchange=e=>{
   if(view==="value"&&typeof drawValue==="function") drawValue();
 };
 paintCur();
+/* Keep the baked-in rates current from the same source they were taken from.
+   A failed read leaves the figures already in the page. */
+(function refreshRates(){
+  if(typeof fetch !== "function") return;
+  fetch("https://open.er-api.com/v6/latest/GBP").then(function(r){ return r.json(); }).then(function(j){
+    if(!j || j.result !== "success" || !j.rates || typeof j.rates !== "object") return;
+    const keep = Object.keys(RATES.rates || {GBP:1});
+    const next = {GBP:1};
+    for(const c of keep){
+      if(c === "GBP") continue;
+      next[c] = (typeof j.rates[c] === "number" && j.rates[c] > 0) ? j.rates[c] : RATES.rates[c];
+    }
+    RATES.rates = next;
+    if(j.time_last_update_unix) RATES.fetched = new Date(j.time_last_update_unix * 1000).toISOString().slice(0,10);
+    paintCur();
+    const ae = document.activeElement;
+    const busy = (ae && /^(INPUT|SELECT|TEXTAREA)$/.test(ae.tagName))
+      || (document.getElementById("mask") && document.getElementById("mask").classList.contains("on"));
+    if(busy) return;
+    if(typeof recount === "function") recount();
+    if(typeof render === "function") render();
+    if(view==="stats" && typeof drawStats==="function") drawStats();
+    if(view==="value" && typeof drawValue==="function") drawValue();
+  }).catch(function(){});
+})();
 
 
 
@@ -6274,8 +6316,8 @@ function formHTML(d){
       <label>Condition</label><select id="f_c">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>`<option ${d&&d.c===c?"selected":""} value="${c}">${c||"not recorded"}</option>`).join("")}
       </select>
-      <label>Price paid, this purchase</label><input id="f_pd" type="number" min="0" step="0.01" value="${d&&d.pd!=null?d.pd:""}" placeholder="0.00">
-      <label>Market value, each</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&d.v?d.v:""}" placeholder="0.00">
+      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="number" min="0" step="0.01" value="${d&&d.pd!=null?moneyBox(d.pd):""}" placeholder="0.00">
+      <label>Market value, each (in ${CUR})</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&d.v?moneyBox(d.v):""}" placeholder="0.00">
       <label>Variant</label><input id="f_x" value="${v("x")}" placeholder="chase, blister, error…">
     </div>
     <div class="formrow">
@@ -6290,6 +6332,9 @@ function openForm(d){
   $("#modal").innerHTML = formHTML(d);
   openModal();
   const g = id => document.getElementById(id);
+  let pdEdited=false, vEdited=false;
+  if(g("f_pd")) g("f_pd").addEventListener("input", ()=>{ pdEdited=true; });
+  if(g("f_v")) g("f_v").addEventListener("input", ()=>{ vEdited=true; });
   const readForm = () => ({
     t: g("f_t").value.trim(),
     
@@ -6306,8 +6351,10 @@ function openForm(d){
                while(cps.length<want) cps.push({c:(cps[0]&&cps[0].c)||g("f_c").value||"",x:""});
                return cps; })(),
     c: g("f_c").value,
-    pd: g("f_pd").value===""?null:+g("f_pd").value,
-    v: g("f_v").value===""?0:+g("f_v").value,
+    pd: g("f_pd").value===""?null
+        : (!pdEdited && d && d.pd!=null ? d.pd : moneyFromBox(g("f_pd").value)),
+    v: g("f_v").value===""?0
+        : (!vEdited && d && d.v ? d.v : moneyFromBox(g("f_v").value)),
     x: g("f_x").value.trim()||undefined,
     bs: (()=>{
       const picked=[...g("f_bs").querySelectorAll("input[type=checkbox]:checked")].map(c=>c.value);
@@ -12677,12 +12724,12 @@ function _bvPaidBoxes(r, key){
   let usedRow = false;
   return cps.map((c, i) => {
     let val = "";
-    if(c && c.pd != null && num(c.pd) != null) val = c.pd;
-    else if(!usedRow && rowPd){ val = rowPd; usedRow = true; }
+    if(c && c.pd != null && num(c.pd) != null) val = moneyBox(c.pd);
+    else if(!usedRow && rowPd){ val = moneyBox(rowPd); usedRow = true; }
     const lab = cps.length > 1 ? "Copy " + (i + 1) : "Paid";
     return '<label style="display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--tx3)">' + lab +
-      ' <input class="vpd" type="number" min="0" step="0.01" inputmode="decimal" placeholder="paid" value="' + esc(val) + '" data-vk="' + esc(key) + '" data-i="' + i +
-      '" aria-label="Price paid' + (cps.length > 1 ? ", copy " + (i + 1) : "") + '" style="width:84px"></label>';
+      ' <input class="vpd" type="number" min="0" step="0.01" inputmode="decimal" placeholder="paid in ' + esc(CUR) + '" value="' + esc(val) + '" data-vk="' + esc(key) + '" data-i="' + i +
+      '" aria-label="Price paid in ' + esc(CUR) + (cps.length > 1 ? ", copy " + (i + 1) : "") + '" title="in ' + esc(CUR) + '" style="width:84px"></label>';
   }).join("");
 }
 function _bvLine(d, v, std){
@@ -12733,7 +12780,7 @@ function variantPrice(key, i, val){
     ch.pd = undefined;
   }
   const s = String(val == null ? "" : val).trim();
-  if(s === "" || !isFinite(+s) || +s < 0) delete cps[i].pd; else cps[i].pd = Math.round(+s * 100) / 100;
+  if(s === "" || !isFinite(+s) || +s < 0) delete cps[i].pd; else cps[i].pd = moneyFromBox(s);
   ch.cp = cps; ch.q = cps.length;
   patch(d.n, ch);
   recount(); render();
