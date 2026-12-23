@@ -279,6 +279,37 @@ def next_rotation_batch(codes, state, limit):
     return batch, nxt
 
 
+DIECAST_HINT = re.compile(
+    r"mini\s*gt|minigt|ミニ\s*gt|kaido|街道ハウス|ホットウィール|hot\s*wheels|tomica|トミカ|"
+    r"matchbox|majorette|マジョレット|tarmac|ターマック|inno\s*64|pop\s*race|spark|スパーク|"
+    r"minichamps|ミニチャンプ|京商|kyosho|tlv|トミカリミテッド|die[\s-]?cast|ダイキャスト|"
+    r"ミニカー|1\s*[/：:]\s*(12|18|24|32|43|64|72|87)",
+    re.I,
+)
+NOT_DIECAST = re.compile(
+    r"タッチパネル|GOT\s*2000|三菱電機|mitsubishi\s+electric|g[\s-]?shock|腕時計|titleist|"
+    r"ミニドライバー|ゴルフ|コレクタブルキー|キーホルダー|無線LAN",
+    re.I,
+)
+
+
+def is_diecast_listing(title, description=""):
+    """True when an unmatched listing is clearly a die-cast car."""
+    blob = " ".join([title or "", description or ""])
+    if DIECAST_HINT.search(blob):
+        return True
+    if NOT_DIECAST.search(blob):
+        return False
+    return False
+
+
+def keep_sold_row(row):
+    """Keep matched catalogue cars, and unmatched rows only when clearly die-cast."""
+    if row.get("car_number"):
+        return True
+    return is_diecast_listing(row.get("title"), row.get("description_excerpt") or row.get("description"))
+
+
 def match_code(text, catalogue):
     """Match a maker code to one catalogue car. Mini GT suffixes such as -R map to the base code."""
     blob = text or ""
@@ -596,6 +627,7 @@ def collect(keywords, catalogue, limit_items=40, pause=DELAY):
         "matched": 0,
         "blocked": None,
         "skipped_not_sold": 0,
+        "skipped_not_diecast": 0,
     }
     try:
         for keyword in keywords:
@@ -620,6 +652,9 @@ def collect(keywords, catalogue, limit_items=40, pause=DELAY):
                     report["skipped_not_sold"] += 1
                     continue
                 rec = record_from_item(item, catalogue, observed, fx_cache)
+                if not keep_sold_row(rec):
+                    report["skipped_not_diecast"] = report.get("skipped_not_diecast", 0) + 1
+                    continue
                 found.append(rec)
                 report["sold_confirmed"] += 1
                 if rec["car_number"]:
@@ -638,9 +673,10 @@ def merge_into(path, rows):
     if path and os.path.exists(path):
         with open(path, encoding="utf-8") as fh:
             existing = json.load(fh)
-    by_id = {r["listing_id"]: r for r in existing.get("listings") or []}
+    by_id = {r["listing_id"]: r for r in existing.get("listings") or [] if keep_sold_row(r)}
     for row in rows:
-        by_id[row["listing_id"]] = row
+        if keep_sold_row(row):
+            by_id[row["listing_id"]] = row
     listings = sorted(by_id.values(), key=lambda r: (r.get("car_number") or "", r["listing_id"]))
     by_car = {}
     for row in listings:

@@ -97,6 +97,15 @@ class Reader(unittest.TestCase):
         self.assertIsNone(code)
         self.assertIsNone(row)
 
+    def test_unmatched_diecast_is_kept_and_touch_panels_are_dropped(self):
+        self.assertTrue(R.is_diecast_listing("MINI GT 1/64 トヨタ ヴェルファイア"))
+        self.assertTrue(R.is_diecast_listing("【新品未開封】マジョレット ショールーム NISSAN GT-R"))
+        self.assertFalse(R.is_diecast_listing("三菱電機 タッチパネル GT2103-PMBD GOT2000シリーズ GT21"))
+        self.assertFalse(R.is_diecast_listing("Titleist GT280 ミニドライバー 未使用"))
+        self.assertFalse(R.is_diecast_listing("CASIO G-SHOCK MT-G-B3000BD-1AJF 専用箱付き"))
+        self.assertTrue(R.keep_sold_row({"car_number": "MGT00140", "title": "anything"}))
+        self.assertFalse(R.keep_sold_row({"car_number": None, "title": "三菱電機 タッチパネル GT2103-PMBD"}))
+
     def test_rotation_covers_every_brand_over_successive_days(self):
         catalogue = {
             "MGT00140": {"car_number": "MGT00140", "brand": "Mini GT", "scale": "1:64", "is_set": False},

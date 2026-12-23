@@ -38,6 +38,16 @@ Adds `mercari_sold_listings`, `market_value_history_daily`, `market_value_histor
 `market_value_history_yearly`, plus `private.refresh_market_value_history`.
 Does not change `public.market_value_shop_basis`.
 
+## Backfill on 23 December 2026
+
+`p/market_history.json` was rebuilt from `public.market_observations` for 13 to 22 December.
+Early days were stored and later marked stale; those stored normal asking prices are included
+so the daily view has every day already held. Special-edition and deposit prices stay out.
+23 December shop prices come from `p/prices.json`. Sold Mercari prices stay in the same average.
+
+Unmatched Mercari rows that are not clearly die-cast cars, such as Mitsubishi GOT touch panels,
+Casio G-Shock watches and Titleist clubs, were removed from `p/mercari_sold.json`.
+
 ## Test collection on 23 December 2026
 
 Public rendered pages, no login, no CAPTCHA, no internal API.
