@@ -230,7 +230,7 @@ auth, storage, realtime, cron, net, vault, extensions and supabase_migrations ar
 
 ## 2. RPCs and database functions
 
-271 functions. "Website" means the name appears as an rpc call in the live index.html or the live bundle p/app-abd13453b660.js. The iPhone and Android app source is not in this repository or in Rodrigo's other GitHub repositories, so which functions the native apps call was not checked; functions built for the apps are named as such from their own comments. "Job" means a pg_cron job or a trigger. SD means security definer (runs with the owner's rights and bypasses RLS, so it must check the caller itself).
+271 functions. "Website" means the name appears as an rpc call in the live index.html or the live bundle p/app-abd13453b660.js. The calls the native apps make today are listed in section 2.4. They were supplied from the iPhone app source on 23 December 2026; Android mirrors the iPhone app. Functions built for the apps are named as such from their own comments. "Job" means a pg_cron job or a trigger. SD means security definer (runs with the owner's rights and bypasses RLS, so it must check the caller itself).
 
 Grants, in short: almost every public RPC is executable by authenticated and service_role and not by anon. anon can execute only public.log_client_error, which is meant to accept signed-out errors. The Supabase security advisor still reports 102 security definer functions executable by signed-in users and 1 by the public; that is expected for an RPC design, but each one relies on its own checks.
 
@@ -306,18 +306,34 @@ Trigger functions in private (30): see section 4. Those whose names differ from 
 
 Surprise: rankings read catalogue market_value and counts, not the price a member typed. A search of all function bodies found pd or paid only in private.admin_add_car, private.admin_member_cars, private.admin_member_overview, private.handle_new_user, private.members_price_raw and public.log_activity, and log_activity strips pd, paid, price, cost, v and value from the activity body. No ranking function reads pd. No function mentions pa, pc, va or vc yet.
 
+### 2.4 Calls the native apps make today
+
+These are the server calls the iPhone app makes today, as supplied from the iPhone app source on 23 December 2026. Android mirrors the iPhone app.
+
+RPCs the iPhone app calls today: activity_comment_add, activity_comment_delete, activity_comments, activity_feed, activity_like, activity_social, view_activity, log_activity, block_user, unblock_user, my_blocks, can_message, send_message, conversation_messages, mark_conversation_read, my_conversations, messages_unread_total, report_message, my_message_privacy, set_message_privacy, follow_user, unfollow_user, remove_follower, followers_of, following_of, send_friend_request, accept_friend_request, decline_friend_request, cancel_friend_request, remove_friend, my_friends, my_friend_requests, friends_with_car, find_collectors, collector_card, collector_countries, compare_summary, view_badges, view_showcase, claim_username, leaderboard, my_rank, my_ranking_summary, ranking_brands, ranking_countries, events_feed, news_feed, notif_badge, notif_list, notif_mark_read, notif_unread, release_alerts_enabled, set_release_alerts, community_photo_posts, car_photo_names, delete_my_photo, report_photo, set_photo_privacy, members_price_metrics, report_seen_price, record_sale, my_invoice_address, rotate_my_invoice_address, my_paywall_status, my_country, set_my_country, my_show_flag, set_show_flag, my_share_prices, set_share_prices, set_privacy, delete_my_account.
+
+Tables and views read or written directly: user_cars, user_prefs, user_privacy, profiles, member_settings, user_lists, user_badges, featured_badges, showcase_releases, user_photos, car_reviews, review_reports, event_saves, invoice_imports, invoice_import_lines, catalogue_submissions, catalogue_reports, market_metrics, market_observations, market_retail_metrics, market_value_shop_basis, crowd_value_config, crowd_value_latest, crowd_value_points, portfolio_value_snapshots, scarcity_config, brand_collectors_public, release_ownership_public.
+
+crowd_value_config, crowd_value_latest, crowd_value_points and portfolio_value_snapshots were listed from the iPhone app source, but on 23 December 2026 no relation with those names exists in the public or private schema of the Mini164 database.
+
+Storage bucket: user-photos.
+
+Edge functions: check-user-photo, identify-car.
+
+Not wired yet, waiting on Apple enrolment: apple-verify, register_push_token, unregister_push_token.
+
 ## 3. Edge functions
 
 14 edge functions, all ACTIVE. Their source is not in the repository (there is no supabase/functions folder), so it was read from the deployed functions. SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided by the Supabase platform to every function. "JWT check" is the verify_jwt setting.
 
-- apple-verify: checks a StoreKit 2 signed transaction from the iPhone app and records it in apple_subscriptions and entitlements. JWT check off; it checks the caller's token itself. Secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY.
+- apple-verify: checks a StoreKit 2 signed transaction from the iPhone app and records it in apple_subscriptions and entitlements. Not wired in the iPhone app yet, waiting on Apple enrolment. JWT check off; it checks the caller's token itself. Secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY.
 - apple-notifications: App Store Server Notifications endpoint. JWT check off; it verifies Apple's signed payload against the pinned Apple Root CA G3. Writes apple_subscriptions, entitlements and billing_events, never overwriting founding or Paddle rows. Secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY.
 - billing-webhook: Paddle webhook. JWT check off; checks the Paddle-Signature header. Writes entitlements through billing_apply_event. It also calls referral_record_payment and referral_record_refund, which do not exist; the code treats that as referrals off. Secrets: PADDLE_WEBHOOK_SECRET, PADDLE_API_KEY, and optional PADDLE_ENVIRONMENT, BILLING_ALLOW_LIVE, PADDLE_WEBHOOK_TOLERANCE_SECONDS, PADDLE_PRICE_ID_MONTHLY, PADDLE_PRICE_ID_YEARLY, plus the platform secrets.
 - create-checkout-session: starts a Paddle checkout for the signed-in member and returns the /pay URL. JWT check on. Also calls referral_claim_code_for and referral_checkout_offer_for, which do not exist. Secrets: PADDLE_API_KEY, PADDLE_ENVIRONMENT, BILLING_ALLOW_LIVE, PADDLE_CHECKOUT_PAGE_URL, APP_ORIGIN, and the price id names above, plus the platform secrets.
 - create-portal-session: opens the Paddle customer portal for the member. JWT check on. Secrets: PADDLE_API_KEY, PADDLE_ENVIRONMENT, BILLING_ALLOW_LIVE, APP_ORIGIN, plus the platform secrets.
-- check-user-photo: called by the website after a photo upload. Refuses anything that is not a clean JPEG, PNG or WebP without EXIF, XMP or IPTC, then marks the photo checked; a refused photo is deleted. JWT check on. Secrets: platform secrets.
+- check-user-photo: called by the website and by the native apps after a photo upload. Refuses anything that is not a clean JPEG, PNG or WebP without EXIF, XMP or IPTC, then marks the photo checked; a refused photo is deleted. JWT check on. Secrets: platform secrets.
 - check-message-photo: the same check for message images. JWT check on. Secrets: platform secrets.
-- identify-car: AI car scan for Collector members, 20 a day, with a monthly spend cap; sends the photo to Anthropic and does not store it. JWT check off; checks the token itself. Secrets: ANTHROPIC_API_KEY, SUPABASE_ANON_KEY, and settings AI_SCAN_DISABLED, IDENTIFY_CAR_DISABLED, AI_SCAN_DAILY_LIMIT, IDENTIFY_CAR_DAILY_LIMIT, AI_SCAN_MONTHLY_BUDGET_USD, IDENTIFY_CAR_MONTHLY_BUDGET_USD, AI_SCAN_MODEL, IDENTIFY_CAR_MODEL, plus the platform secrets.
+- identify-car: AI car scan for Collector members, 20 a day, with a monthly spend cap; sends the photo to Anthropic and does not store it. The native apps call it. JWT check off; checks the token itself. Secrets: ANTHROPIC_API_KEY, SUPABASE_ANON_KEY, and settings AI_SCAN_DISABLED, IDENTIFY_CAR_DISABLED, AI_SCAN_DAILY_LIMIT, IDENTIFY_CAR_DAILY_LIMIT, AI_SCAN_MONTHLY_BUDGET_USD, IDENTIFY_CAR_MONTHLY_BUDGET_USD, AI_SCAN_MODEL, IDENTIFY_CAR_MODEL, plus the platform secrets.
 - invoice-inbound: Resend inbound webhook for order emails forwarded to add-<token>@in.mymini164.com. Checks the Resend signature, reads the email in memory, and writes invoice_imports and invoice_import_lines for the member to confirm. JWT check off. Secrets: RESEND_WEBHOOK_SECRET and RESEND_API_KEY, kept in Supabase Vault and read through invoice_inbound_secrets, plus the platform secrets.
 - daily-news: reads registered news sources once a day, respecting robots.txt, and writes news_items, news_mentions and events. Called hourly by cron, but it runs only when due. JWT check off; checks the x-job-secret header (job secret name news). Secrets: platform secrets.
 - fx-refresh: reads ECB rates from frankfurter.dev and stores them through store_fx_rates. JWT check off; checks the job secret (name prices). Secrets: platform secrets.
@@ -501,7 +517,6 @@ Other bots' routines for myMINI164, listed separately:
 
 ## Gaps not verified
 
-- Which RPCs and edge functions the iPhone and Android apps call. Their source is not in the mini164 repository.
 - Whether each edge function secret is set.
 - The full list of people with access to the Supabase project and to the outside accounts.
 - Why price-capture times out, why rankings_dirty records an error, and why news runs checked 0 sources.
