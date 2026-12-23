@@ -84,6 +84,91 @@ function carryPriceFields(dst, src){
   if(src.vc) dst.vc = src.vc;
   return dst;
 }
+function moneyInCurrency(amount, cur){
+  const c = cur || CUR || "GBP";
+  const [loc] = CUR_INFO[c] || ["en-GB"];
+  const zero = c==="JPY";
+  try{
+    return (+amount).toLocaleString(loc,{style:"currency",currency:c,
+      minimumFractionDigits:zero?0:2,maximumFractionDigits:zero?0:2});
+  }catch(e){
+    return (CUR_INFO[c]?CUR_INFO[c][1]:c+" ")+(+amount).toFixed(zero?0:2);
+  }
+}
+function privTyped(amount, cur){
+  return moneyHidden ? MONEY_MASK : moneyInCurrency(amount, cur);
+}
+function paidBits(d){
+  if(!d || !d.o) return [];
+  const row = {pd:d.pd, pa:d.pa, pc:d.pc};
+  if(!cpList(d)) return (num(d.pd) || d.pa!=null) ? [row] : [];
+  const out=[]; let usedRow=false;
+  for(const c of cpList(d)){
+    if(c && ((c.pd!=null && num(c.pd)!=null) || c.pa!=null)) out.push(c);
+    else if(!usedRow && (num(d.pd) || d.pa!=null)){ out.push(row); usedRow=true; }
+  }
+  return out;
+}
+function typedPaidSum(d){
+  const bits = paidBits(d);
+  if(!bits.length) return null;
+  if(!bits.every(b => b && b.pa!=null && b.pc===CUR)) return null;
+  return bits.reduce((s,b)=>s+(+b.pa),0);
+}
+function ownPaidText(d){
+  const typed = typedPaidSum(d);
+  if(typed!=null) return privTyped(typed, CUR);
+  const gbpPaid = paidOf(d);
+  return gbpPaid ? priv(gbpPaid) : "";
+}
+function worthBits(d){
+  if(!d || !d.o) return [];
+  if(!cpList(d)) return (d.va!=null || (d.user && d.v)) ? [{v:d.v, va:d.va, vc:d.vc}] : [];
+  const out=[];
+  for(const c of cpList(d)){
+    if(c && (c.va!=null || (c.v!=null && num(c.v)!=null))) out.push(c);
+    else return [];
+  }
+  return out;
+}
+function typedWorthSum(d){
+  const bits = worthBits(d);
+  if(!bits.length) return null;
+  if(!bits.every(b => b && b.va!=null && b.vc===CUR)) return null;
+  return bits.reduce((s,b)=>s+(+b.va),0);
+}
+function ownWorthText(d){
+  const typed = typedWorthSum(d);
+  if(typed!=null) return privTyped(typed, CUR);
+  const gbpWorth = valOf(d);
+  return gbpWorth ? priv(gbpWorth) : "";
+}
+function copyPaidText(cp){
+  if(!cp) return "";
+  if(cp.pa!=null && cp.pc===CUR) return moneyInCurrency(cp.pa, CUR);
+  if(cp.pd!=null && num(cp.pd)!=null) return money(num(cp.pd));
+  return "";
+}
+function paidSource(d){
+  if(!d) return null;
+  const cps = cpList(d);
+  if(cps){
+    const hit = cps.find(c => c && ((c.pd!=null && num(c.pd)!=null) || c.pa!=null));
+    if(hit) return hit;
+  }
+  return d;
+}
+function worthSource(d){
+  if(!d) return null;
+  const cps = cpList(d);
+  if(cps){
+    const hit = cps.find(c => c && (c.va!=null || (c.v!=null && num(c.v)!=null)));
+    if(hit) return hit;
+  }
+  if(d.va!=null || d.vc) return d;
+  if(d.user && d.v) return d;
+  return d;
+}
 
 
 function money(v, from){
@@ -3697,7 +3782,7 @@ function card(d,idx){
   const money = d.o
     
 
-    ? `<div class="money"><span class="v">${valOf(d) ? priv(valOf(d)) : "<span class='est'>not valued</span>"}${d.e&&valOf(d)&&!moneyIsPrivate()?"<span class='est'> est</span>":""}${qtyOf(d)>1&&valOf(d)&&!moneyIsPrivate()?`<span class='est'> (${priv(valOf(d)/qtyOf(d))} each)</span>`:""}</span>${paidOf(d)?`<span class="p">paid ${priv(paidOf(d))}${paidGaps(d)&&!moneyIsPrivate()?`<span class='est'> +${paidGaps(d)} unpriced</span>`:""}</span>`:`<span class="p">paid: not set</span>`}</div>`
+    ? `<div class="money"><span class="v">${valOf(d) ? (ownWorthText(d) || priv(valOf(d))) : "<span class='est'>not valued</span>"}${d.e&&valOf(d)&&!moneyIsPrivate()?"<span class='est'> est</span>":""}${qtyOf(d)>1&&valOf(d)&&!moneyIsPrivate()?`<span class='est'> (${priv(valOf(d)/qtyOf(d))} each)</span>`:""}</span>${paidOf(d)?`<span class="p">paid ${ownPaidText(d)}${paidGaps(d)&&!moneyIsPrivate()?`<span class='est'> +${paidGaps(d)} unpriced</span>`:""}</span>`:`<span class="p">paid: not set</span>`}</div>`
     : "";
    
   { const _cv = cvCardPill(d); if(_cv) pills.push(_cv); }
@@ -4301,13 +4386,13 @@ function drawValue(){
   const top=[...shelf].sort((a,b)=>(b.v||0)-(a.v||0)).slice(0,12).map(d=>`<tr>
     <td class="r" style="color:var(--tx3)">${esc(d.n)}</td><td>${esc(d.t)}</td>
     <td class="r">${priv(d.v)}${d.e?" <span class='est'>est</span>":""}</td>
-    <td class="r">${paidReceipt(d)?priv(paidReceipt(d)):(paidRetail(d)?priv(paidRetail(d))+" <span class='est'>retail</span>":"none")}</td></tr>`).join("");
+    <td class="r">${paidReceipt(d)?ownPaidText(d):(paidRetail(d)?priv(paidRetail(d))+" <span class='est'>retail</span>":"none")}</td></tr>`).join("");
 
   
 
   const movers=withReceipt.map(d=>({...d,g:valOf(d)-paidReceipt(d),_paid:paidReceipt(d)})).sort((a,b)=>b.g-a.g);
   const mk=list=>list.map(d=>`<tr><td class="r" style="color:var(--tx3)">${esc(d.n)}</td><td>${esc(d.t)}</td>
-    <td class="r">${priv(d._paid)}</td><td class="r">${priv(valOf(d))}</td>
+    <td class="r">${ownPaidText(d)}</td><td class="r">${ownWorthText(d) || priv(valOf(d))}</td>
     <td class="r"${moneyIsPrivate()?"":` style="color:${d.g>=0?'var(--own)':'#f87171'}"`}>${moneyIsPrivate()?MONEY_MASK:((d.g>=0?"+":"−")+money(Math.abs(d.g)))}</td></tr>`).join("");
 
   
@@ -4327,7 +4412,7 @@ function drawValue(){
      <td class="r">${c.own?Math.round(c.priced/c.own*100):0}%</td></tr>`).join("");
   const dearest=[...withReceipt].sort((a,b)=>paidReceipt(b)-paidReceipt(a)).slice(0,10).map(d=>`<tr>
     <td class="r" style="color:var(--tx3)">${esc(d.n)}</td><td>${esc(d.t)}</td>
-    <td class="r">${priv(paidReceipt(d))}</td><td class="r">${d.src&&d.src!=="RRP"?esc(d.src):""}</td></tr>`).join("");
+    <td class="r">${ownPaidText(d)}</td><td class="r">${d.src&&d.src!=="RRP"?esc(d.src):""}</td></tr>`).join("");
   const unpriced=noPrice;
   const unpricedRows=unpriced.slice(0,60).map(d=>`<tr class="upr" data-n="${esc(d.n)}">
     <td class="r" style="color:var(--tx3)">${esc(d.n)}</td><td>${esc(d.t)}</td>
@@ -4866,11 +4951,12 @@ function openCard(i){
 
   if(d.o){
     const _p=paidOf(d), _v=valOf(d)||d.v||0, _gaps=paidGaps(d);
+    const _paidShow = _p ? ownPaidText(d) : "";
     
 
     const _kind = priceSource(d);
     rows.push([_kind === "retail" ? "Retail price" : "Price paid", _p
-      ? priv(_p)+privIf(_v && _kind !== "retail" ?`  <span class='est'>${_v-_p>=0?"+":"−"}${money(Math.abs(_v-_p))}</span>`:"")
+      ? _paidShow+privIf(_v && _kind !== "retail" ?`  <span class='est'>${_v-_p>=0?"+":"−"}${money(Math.abs(_v-_p))}</span>`:"")
         +privIf(_gaps?`  <span class='est'>${_gaps} ${_gaps===1?"copy has":"copies have"} no price</span>`:"")
       : "not recorded in your app"]);
     if(_kind === "retail")
@@ -5084,7 +5170,7 @@ function openCard(i){
       `<b>${esc(o.shop)}${o.noref?" purchase":" order #"+esc(o.id)}</b> <span class='est'>placed ${fmtDate(o.date)}</span>`
       + (all?`<br><span class='est'>${all.lines.length} item${all.lines.length===1?"":"s"} in that order${privIf(", "+money(all.total)+" in all")}</span>`:"")
       + (o.st==="received"?"":`<br><span class='est'>counted as on the way, not as part of the collection, until you mark it arrived</span>`)]);
-    if(o.pd!=null) rows.push(["Price on the order", priv(o.pd)+(o.q>1?` <span class='est'>each, ${o.q} ordered</span>`:"")]);
+    if(o.pd!=null) rows.push(["Price on the order", (o.pa!=null && o.pc===CUR ? privTyped(o.pa, CUR) : priv(o.pd))+(o.q>1?` <span class='est'>each, ${o.q} ordered</span>`:"")]);
   }
   
 
@@ -5715,7 +5801,7 @@ document.addEventListener("error", e=>{
 const STORE_KEY = "minigt-garage-v1";
 
 
-const EDIT_FIELDS = ["o","q","c","pd","v","x","xn","cp","bcs","w","mx","src","note","t","br","m","b","user","bs","cb"];
+const EDIT_FIELDS = ["o","q","c","pd","pa","pc","v","va","vc","x","xn","cp","bcs","w","mx","src","note","t","br","m","b","user","bs","cb"];
 
 let EDITS = {patches:{}, added:[], removed:[]};
 let dirty = false, editMode = false;
@@ -6371,8 +6457,8 @@ function formHTML(d){
       <label>Condition</label><select id="f_c">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>`<option ${d&&d.c===c?"selected":""} value="${c}">${c||"not recorded"}</option>`).join("")}
       </select>
-      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="number" min="0" step="0.01" value="${d?moneyPaidBox(d):""}" placeholder="0.00">
-      <label>Market value, each (in ${CUR})</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&(d.va!=null||d.v)?moneyWorthBox(d):""}" placeholder="0.00">
+      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="number" min="0" step="0.01" value="${d?moneyPaidBox(paidSource(d)):""}" placeholder="0.00">
+      <label>Market value, each (in ${CUR})</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&(worthSource(d).va!=null||(d.user&&d.v)|| (cpList(d)&&worthSource(d)!==d))?moneyWorthBox(worthSource(d)):""}" placeholder="0.00">
       <label>Variant</label><input id="f_x" value="${v("x")}" placeholder="chase, blister, error…">
     </div>
     <div class="formrow">
@@ -6401,9 +6487,17 @@ function openForm(d){
     
 
     cp: (()=>{ const want=Math.max(0,parseInt(g("f_q").value||"1",10));
-               const cps=(d?copiesOf(d):[]).slice();
+               const cps=(d?copiesOf(d):[]).map(c=>carryPriceFields({c:c.c||"", x:c.x||"", pdt:c.pdt, s:c.s, loc:c.loc, ln:c.ln}, c));
                while(cps.length>want) cps.pop();
                while(cps.length<want) cps.push({c:(cps[0]&&cps[0].c)||g("f_c").value||"",x:""});
+               if(pdEdited){
+                 if(g("f_pd").value==="") cps.forEach(c=>clearPaidTyped(c));
+                 else cps.forEach(c=>setPaidTyped(c, g("f_pd").value));
+               }
+               if(vEdited){
+                 if(g("f_v").value==="") cps.forEach(c=>clearWorthTyped(c));
+                 else cps.forEach(c=>setWorthTyped(c, g("f_v").value));
+               }
                return cps; })(),
     c: g("f_c").value,
     pd: g("f_pd").value===""?null
@@ -6412,8 +6506,8 @@ function openForm(d){
         : (!pdEdited && d ? d.pa : +g("f_pd").value),
     pc: g("f_pd").value===""?undefined
         : (!pdEdited && d ? d.pc : CUR),
-    v: g("f_v").value===""?0
-        : (!vEdited && d && d.v ? d.v : moneyFromBox(g("f_v").value)),
+    v: g("f_v").value===""?(d && !d.user ? d.v : 0)
+        : (!vEdited && d ? d.v : moneyFromBox(g("f_v").value)),
     va: g("f_v").value===""?undefined
         : (!vEdited && d ? d.va : +g("f_v").value),
     vc: g("f_v").value===""?undefined
@@ -6453,7 +6547,7 @@ function openForm(d){
     closeModal(); recount(); render();
   };
   if(g("f_notown")) g("f_notown").onclick = () => {
-    patch(d.n, {o:0, q:0, c:"", pd:null, pa:undefined, pc:undefined});
+    patch(d.n, {o:0, q:0, c:"", pd:null, pa:undefined, pc:undefined, va:undefined, vc:undefined});
     closeModal(); recount(); render();
   };
   if(g("f_del")) g("f_del").onclick = () => {
