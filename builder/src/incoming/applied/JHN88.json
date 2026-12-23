@@ -1,0 +1,20 @@
+{
+  "code": "JHN88",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "BMW",
+  "title": "Matchbox 2023 BMW M2",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Purple",
+    "pnum": "70"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHN88.webp"
+}

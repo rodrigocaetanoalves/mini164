@@ -10606,3 +10606,24 @@ Shelf 104,036 to 104,035. Bundle `p/app-ec2feaddb2f3.js`. Hidden rows still 414.
 - `HW27-JRP86` added: Hot Wheels Car Culture 2027 Exotic Envy '97 Porsche 911 GT1, Fern White, 4/5, 1:64. Sibling rows `HW27-JRP80` to `HW27-JRP84`. Not yet released, so the shelf row is unreleased like the other 2027 Car Culture rows; the publish line says released 1 like theirs.
 - Photograph is the official promo card image from HW Price Guide, trimmed and placed on white, 494 x 600 WebP.
 - Shelf rows 104039. `p/prices.json` unchanged.
+
+## 23 December 2026: nine cars from Rodrigo's photographed collection
+
+Shelf 104039 to 104048. Bundle `p/app-b1f828534e7b.js`. Hidden rows still 414. No row was hidden, and every new row is 1:64.
+
+Added, each with Rodrigo's prepared white-background photograph:
+- `JHN96` Matchbox Karma Revero, orange, 122/125
+- `JHN64` Matchbox Volvo V90 T6 R-Design, grey, 115/125
+- `JHN53` Matchbox Glickenhaus SCG Boot, red and black, 113/125
+- `JHN48` Matchbox 2024 Glickenhaus SCG 004, gold, 117/125
+- `JHP03` Matchbox Maserati MC12, blue, 86/125
+- `JHN88` Matchbox 2023 BMW M2, purple, 70/125
+- `JHN98` Matchbox 2024 BMW 7-Series, blue, 96/125
+- `JHP28` Matchbox 2023 Nissan Ariya Pole to Pole EV, tan, 65/125
+- `73547` Welly 1:64 Scania Super Hauler, light blue cab, red trailer
+
+Matchbox codes follow the existing SKU convention (`JHN40`, `JKK45`). Welly uses the item code printed on the box, as other Welly rows do (`52335`, `68022S`).
+
+SKUs: Matchbox and Welly codes are the SKUs. Hot Wheels short SKUs already aliased except `JKD87` and `JKD92`, which now point at `HW26-JKD87` and `HW26-JKD92`. No existing alias was overwritten.
+
+Barcodes stored as unique identifiers (`jan` and `BARCODES`): `0194735348275` (`HW26-JKF31`), `0194735358434` (`HW26-JKX23`), `0194735358236` (`HW26-JKX22`), `0194735347728` (`HW26-JKD87`), `0194735348251` (`HW26-JKD92`), `10735473` (`73547`). Shared assortment barcodes `0027084086263` (Matchbox C0859) and `0074299057854` (Hot Wheels mainline) were not mapped to any one car. `catalogue_releases` has no barcode column, so no schema migration was written. `public.user_cars` was not touched. `p/prices.json` unchanged.

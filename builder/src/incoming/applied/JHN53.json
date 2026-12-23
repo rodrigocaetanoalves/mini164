@@ -1,0 +1,20 @@
+{
+  "code": "JHN53",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Other",
+  "title": "Matchbox Glickenhaus SCG Boot",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Red",
+    "pnum": "113"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHN53.webp"
+}

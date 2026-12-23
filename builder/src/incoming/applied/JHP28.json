@@ -1,0 +1,20 @@
+{
+  "code": "JHP28",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Nissan",
+  "title": "Matchbox 2023 Nissan Ariya Pole to Pole EV",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Tan",
+    "pnum": "65"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHP28.webp"
+}

@@ -1,0 +1,20 @@
+{
+  "code": "JHN48",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Other",
+  "title": "Matchbox 2024 Glickenhaus SCG 004",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Gold",
+    "pnum": "117"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHN48.webp"
+}

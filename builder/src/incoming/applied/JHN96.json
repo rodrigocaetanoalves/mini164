@@ -1,0 +1,20 @@
+{
+  "code": "JHN96",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Other",
+  "title": "Matchbox Karma Revero",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Orange",
+    "pnum": "122"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHN96.webp"
+}

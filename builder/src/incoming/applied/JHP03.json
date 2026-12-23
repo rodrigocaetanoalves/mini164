@@ -1,0 +1,20 @@
+{
+  "code": "JHP03",
+  "brand": "Matchbox",
+  "brands_list": [
+    "Matchbox"
+  ],
+  "brands": "Matchbox",
+  "marque": "Maserati",
+  "title": "Matchbox Maserati MC12",
+  "scale": "1:64",
+  "released": 1,
+  "source": "rodrigo-list",
+  "photo": true,
+  "year": 2026,
+  "extra": {
+    "col": "Blue",
+    "pnum": "86"
+  },
+  "photo_file": "/agent/repos/mini164/builder/src/incoming/JHP03.webp"
+}
