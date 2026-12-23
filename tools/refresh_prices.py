@@ -63,6 +63,9 @@ NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Sh
 OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations", "Corgi", "Kaido House", "NZG"}
 SECOND_LIST = ["Anthony's Diecasts", "Apex Diecast", "Auta164", "Automania India", "Automodels Indonesia", "Baebe-Shop", "Bburago Portugal", "Big Boy Studio UK", "Black Ice Diecast", "Blue and Yellow Diecast", "Borgese Idea", "Bran's Diecast", "Canadian Die Cast", "CarChamp", "Cars N Cards", "Constellation Hobbies", "Crazy 4 Diecasts", "Dazsmodels", "DieCastUSA", "Diecast Culture", "Diecast Kings SA", "Diecast Silk Road", "Diecast Toyz Australia", "Diecast64", "Downskale", "Earthlets", "Exclusive Hobbyshop", "Fire Fly Hobbies", "Flipn Diecast", "Frankton Model Shop", "GT Hobby Store", "Grand Prix Models", "Hobby Cars", "Horizon Diecast", "Hot Match Collectables", "Hot Wheels Spain", "House of Cars Virginia", "House of Diecast Cars", "JDM Diecast Models", "Jans Modellbiler", "Kaido House", "Kollectibles", "Lot57 Diecast Shop", "Maya Toys", "Miniaturas.pt", "Miniature Collectables", "Miskha Garage", "Model Car Planet", "Model Cars For Africa", "Model Tech Hobbies", "ModelKit", "Modelltoys-Austria", "Motoredge", "NZG", "Nice Car Collection", "NyeModelbiler", "SD Modelcar", "Schaal Model Shop", "Speed64", "Star Garage", "Tokyo Station", "Torque Tribe", "Toy Collectors India", "Toy Space", "ToyTown Longford", "Toycra", "Toys in Fabula", "Turbo Diecast", "iModels"]
 NAME_CHECKED |= set(SECOND_LIST)
+BRAZIL_SHOPS = ["MG Minis", "Universo Hot Wheels", "KaidoHouse Brasil", "MF Minis", "Max's Garagem",
+                "Paulo da Venda", "City Diecast", "Colibri Toys"]
+NAME_CHECKED |= set(BRAZIL_SHOPS)
 # <<< shops from Rodrigo's list
 # >>> Indian shops (23 Dec 2026): Where to buy for collectors in India
 INDIA_SHOPS = ["Hobby Toys", "Notatoy", "DiecastYard", "Jaiman Toys", "Kidsinfy", "Kinder Logs",
@@ -154,6 +157,10 @@ SHOP_COUNTRY = {
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
     "O Mundo das Minis": "BR", "Artminis": "BR", "Star Hobby": "JP",
+    # >>> Brazilian shops (23 Dec 2026)
+    "MG Minis": "BR", "Universo Hot Wheels": "BR", "KaidoHouse Brasil": "BR", "MF Minis": "BR",
+    "Max's Garagem": "BR", "Paulo da Venda": "BR", "City Diecast": "BR", "Colibri Toys": "BR",
+    # <<< Brazilian shops
     # <<< LD-111 page-only shops
     # >>> Indian shops (23 Dec 2026)
     "Hobby Toys": "IN", "Notatoy": "IN", "DiecastYard": "IN", "Jaiman Toys": "IN", "Kidsinfy": "IN",
@@ -178,7 +185,7 @@ FX_SHOPS = {
     # <<< world shops
     # >>> asia shops (15 Dec 2026, Rodrigo approved 17:40): The Model Car Shop (MY, MYR), Scale Arts (IN, INR)
     # and Hobby Shoppy (IN, INR). Shopify public products.json, whole list. Network Shuttle, GTZ Diecast,
-    # Diecast Grail and MG Minis were not approved and are not added.
+    # Diecast Grail and MG Minis were not approved on 15 Dec. MG Minis is read from 23 Dec by the WooCommerce reader.
     "The Model Car Shop": ("themodelcarshop.co", "MYR"),
     "Scale Arts": ("scalearts.in", "INR"),
     "Hobby Shoppy": ("www.hobbyshoppy.in", "INR"),
@@ -644,6 +651,47 @@ def drop_brand_conflicts(shop, products, catalogue, by_sku, by_token):
     return len(dropped)
 # <<< world shops
 
+QUBE_LISTING = re.compile(r"\bqube(?:\s*carz)?\b", re.I)
+MINI_GT_CODE = re.compile(r"^(?:MGTS|MGTAC|MGT|KHMG)\d+")
+
+
+def qube_handles(products):
+    """Handles of Qube and QubeCarz listings. Those cars have their own catalogue codes."""
+    out = set()
+    for p in products:
+        blob = " ".join([p.get("title") or "", p.get("handle") or ""]
+                        + [(v.get("sku") or "") for v in p.get("variants") or []])
+        if QUBE_LISTING.search(blob):
+            out.add(p.get("handle") or "")
+    return out
+
+
+def drop_qube_mini_gt(products, by_sku, by_token):
+    """A Qube listing is not a Mini GT car, even when the title carries a Mini GT number.
+    A genuine QubeCarz match, on its own catalogue code, is left alone."""
+    bad = qube_handles(products)
+    if not bad:
+        return 0
+    dropped = 0
+    for table in (by_sku, by_token):
+        for code in list(table):
+            if not MINI_GT_CODE.match(str(code)):
+                continue
+            recs = table[code]
+            rows = [recs] if isinstance(recs, tuple) else list(recs)
+            keep = [r for r in rows if r[0] not in bad]
+            dropped += len(rows) - len(keep)
+            if not keep:
+                del table[code]
+            elif isinstance(recs, tuple):
+                table[code] = keep[0]
+            else:
+                table[code] = keep
+    if dropped:
+        print("  qube listings not written as Mini GT: %d" % dropped)
+    return dropped
+
+
 def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of, collections=None):
     """Crawl one foreign-currency shop and sort its rows into in stock and not in stock.
     orig_of(price, url) makes the stored row. Returns (entry, stats) or (None, why)."""
@@ -692,10 +740,14 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     if shop in WORLD_BRAND_CHECK:
         drop_brand_conflicts(shop, products, catalogue, by_sku, by_token)
     # <<< world shops
+    drop_qube_mini_gt(products, by_sku, by_token)
+    qube = qube_handles(products)
     col = Collector(shop, host, catalogue, orig_of)
     for code, url in known.items():
         m = re.search(r"/products/([^/?#]+)", url or "")
         recs = [by_handle[m.group(1)]] if m and m.group(1) in by_handle else None
+        if recs and MINI_GT_CODE.match(code) and recs[0][0] in qube:
+            recs = None
         if recs is None:
             recs = by_sku.get(code)
         if recs is None and len(by_token.get(code, [])) == 1:
@@ -889,9 +941,10 @@ def page_refresh(a, catalogue, seed, prev, today, result):
 
 # >>> LD-111 page-only shops (16 December 2026, Rodrigo approved 13:34 UK)
 # Daily Diecast (SG), DreamDiecast and 1isto64 (IN), O Mundo das Minis and Artminis (BR) and Star Hobby (JP) have no
-# product feed either. From 23 December 2026 OGMini and Karz and Dolls (IN) are read the same way.
+# product feed either. From 23 December 2026 OGMini and Karz and Dolls (IN), and KaidoHouse Brasil, MF Minis,
+# Max's Garagem, Paulo da Venda, City Diecast and Colibri Toys (BR), are read the same way.
 # tools/page_only_reader.py reads their public pages with the same rules (robots.txt first,
-# 2 seconds between requests, stop on a block), returns the same Shopify-shaped products, and marks the trial holds
+# 2 seconds between requests, or the shop's Crawl-delay if that is longer, stop on a block), returns the same Shopify-shaped products, and marks the trial holds
 # (giftpacks, playsets, accessories, bundles with a shirt, pin or trophy, placeholder prices). They are judged by the
 # same read_shop and name and scale check as the LD-111 page shops above.
 def page_only_refresh(a, catalogue, seed, prev, today, result):
@@ -1488,10 +1541,14 @@ def main():
         if brand_matcher:
             brand_matcher.apply(shop, products, catalogue, by_handle, by_sku, by_token, single=True)
         # <<< LD-109
+        drop_qube_mini_gt(products, by_sku, by_token)
+        qube = qube_handles(products)
         col = Collector(shop, host, catalogue, lambda price, url: [round(price, 2), url])
         for code, url in known.items():
             m = re.search(r"/products/([^/?#]+)", url or "")
             rec = by_handle.get(m.group(1)) if m else None
+            if rec and MINI_GT_CODE.match(code) and rec[0] in qube:
+                rec = None
             if rec is None:
                 rec = by_sku.get(code)
             if rec is None and len(by_token.get(code, [])) == 1:

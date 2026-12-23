@@ -165,6 +165,14 @@ class DepositGuard(unittest.TestCase):
         p = prod("Spark Porsche 911 GT3 R", [("Default Title", "1899.00", True)], body)
         self.assertEqual(priced(p), [1899.00])
 
+    def test_in_stock_sale_with_preorder_policy_and_compare_at_kept(self):
+        # An in-stock car on sale. The description only mentions pre-orders as shop policy,
+        # and the compare-at price is higher. The sale price is the real price.
+        body = "<p>We also take pre-orders for future releases.</p><p>This car is in stock and on sale.</p>"
+        p = prod("Spark Porsche 911 GT3 R", [("Default Title", "10.00", True, "IXO", "39.95")], body)
+        self.assertEqual(priced(p), [10.00])
+        self.assertIsNone(g.listing_reason(p))
+
     def test_page_mark_read_by_read_product(self):
         p = prod("Porsche 911 GT3 R - DTM 2026", [("Default Title", "99.00", True)])
         p["_deposit_page"] = True

@@ -159,10 +159,12 @@ def listing_reason(p):
     words = _DEP_WORD.search(_NO_DEP.sub(" ", body))
     if words and top and min(prices) < FULL_SHARE * top:
         return "part payment: the description asks for a deposit and the price is well under the full price"
-    # 303 Exclusive Diecasts (and the same pattern elsewhere): the Shopify price is a small booking,
-    # the description names the full "Price" and an ETA. Never write the booking as the price.
-    future = bool(re.search(r"\bETA\b|pre[- ]?order", title + " " + body, re.I))
-    if future and top and min(prices) < 0.5 * top:
+    # 303 Exclusive Diecasts: the Shopify price is a small booking, and the description names the
+    # full "Price" and an ETA for that future arrival. A compare-at price is not that named price,
+    # and a shop policy that only mentions pre-orders is not an ETA. An in-stock sale stays priced.
+    named = _amounts(_FULL_AMT, body)
+    named_top = max(named) if named else None
+    if re.search(r"\bETA\b", title + " " + body, re.I) and named_top and min(prices) < 0.5 * named_top:
         return "listed under the full price named in the description of a future arrival"
     return None
 

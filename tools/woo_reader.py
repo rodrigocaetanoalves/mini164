@@ -65,6 +65,9 @@ SHOPS = {
     # 23 Dec 2026: Indian WooCommerce shops, public Store API, INR
     "Shopveroo": ("shopveroo.in", "INR", "IN"),
     "Tooney Wheels": ("tooneywheels.in", "INR", "IN"),
+    # 23 Dec 2026: Brazilian WooCommerce shops, reais, public Store API.
+    "MG Minis": ("mgminis.com", "BRL", "BR"),
+    "Universo Hot Wheels": ("universohotwheels.com.br", "BRL", "BR"),
 }
 
 

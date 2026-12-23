@@ -3,7 +3,8 @@
 Rodrigo approved the six shops at 13:34 UK).
 
 Live shops: Daily Diecast (SG), DreamDiecast (IN), 1isto64 (IN), O Mundo das Minis (BR), Artminis (BR),
-Star Hobby (JP), and from 23 December 2026 OGMini and Karz and Dolls (IN).
+Star Hobby (JP), and from 23 December 2026 OGMini and Karz and Dolls (IN), KaidoHouse Brasil, MF Minis,
+Max's Garagem, Paulo da Venda, City Diecast and Colibri Toys (BR).
 Minifygram and The Diecast Store were trialled again on 23 December 2026: Minifygram had no catalogue
 cars in stock, and The Diecast Store listings carry no catalogue codes, so neither is read.
 
@@ -133,10 +134,11 @@ EXTRA_COND = [
     (r"\bkit\b|\bcombo\b|conjunto|\bset\b|\blote\b|\bbundle\b|\bpack\b|caixa com \d|\d+\s*(?:pcs|cars)\b|assortment", "set"),
     (r"mystery|surpresa", "set"),
     # LD-111 holds used in the trial (16 Dec 2026): giftpacks, playsets, bundles with a shirt, pin or trophy,
-    # accessories (tents, dioramas), and Qube Carz listings that carry a Mini GT number but are not the Mini GT car.
+    # and accessories (tents, dioramas). A QubeCarz listing is not held here: it is dropped only when it
+    # would otherwise be written as a Mini GT car (tools/refresh_prices.py).
     (r"gift ?pack|gift ?set|playset", "set"),
     (r"(?:\bw/|\bwith|\+)\s*(?:[\w'&.-]+\s+){0,3}?(?:t-?shirts?|shirts?|pins?|troph(?:y|ies)|camiseta)\b", "set"),
-    (r"\btents?\b|\bdioramas?\b|qube ?carz", "set"),
+    (r"\btents?\b|\bdioramas?\b", "set"),
 ]
 
 
@@ -175,6 +177,18 @@ SHOPS = {
                                   "/pre-orders/pre-order-mini-gt", "/pre-orders/pre-orders-pop-race"]),
     "O Mundo das Minis": dict(host="www.omundodasminis.com.br", country="BR", currency="BRL", kind="nuvem", cap=150),
     "Artminis": dict(host="www.artminis.com.br", country="BR", currency="BRL", kind="nuvem", cap=260),
+    # 23 Dec 2026: Brazilian Nuvemshop shops, public /produtos list pages, reais.
+    "KaidoHouse Brasil": dict(host="www.kaidohouse.com.br", country="BR", currency="BRL", kind="nuvem", cap=40),
+    "MF Minis": dict(host="mfminis.com.br", country="BR", currency="BRL", kind="nuvem", cap=40),
+    "Max's Garagem": dict(host="maxgaragem.com", country="BR", currency="BRL", kind="nuvem", cap=60),
+    # 23 Dec 2026: Brazilian Loja Integrada shops. List pages carry the SKU, the selling price and stock.
+    # robots.txt asks for 10 seconds between requests. The Pix line is a payment discount, not the shelf price.
+    "Paulo da Venda": dict(host="www.paulodavenda.com.br", country="BR", currency="BRL", kind="loja_integrada",
+                           lists=["/miniaturas-e-colecionaveis"], cap=50),
+    "City Diecast": dict(host="www.citydiecast.com.br", country="BR", currency="BRL", kind="loja_integrada",
+                         lists=["/marcas"], cap=20),
+    "Colibri Toys": dict(host="www.colibritoys.com", country="BR", currency="BRL", kind="loja_integrada",
+                         lists=["/"], cap=20),
     "The Diecast Store": dict(host="www.thediecaststore.in", country="IN", currency="INR", kind="tds",
                               pages=["https://www.thediecaststore.in/catalog"], cap=10),
     # 23 Dec 2026: OGMini publishes its catalogue at /api/products (the same list the shop pages use).
@@ -624,11 +638,72 @@ def read_nuvem(f, cfg, info):
     return out
 
 
+# ------------------------------------------------------------------ Loja Integrada list pages (Paulo da Venda, City Diecast, Colibri Toys)
+LI_TILE = re.compile(r'(?is)<div class="listagem-item([^"]*)"[^>]*>(.*?)(?=<div class="listagem-item|\Z)')
+LI_PRE = re.compile(r"pr[ée][- ]?venda|\bchegando\b", re.I)
+
+
+def li_price(tile):
+    """The shop's selling price. A Pix figure is a payment discount and is not used."""
+    m = re.search(r'data-sell-price="([\d.]+)"', tile)
+    if m:
+        return money(m.group(1))
+    m = re.search(r'(?is)class="preco-promocional[^"]*"[^>]*>\s*R\$\s*([\d.]+,\d{2})', tile)
+    if m:
+        return money(m.group(1))
+    m = re.search(r'(?is)class="preco-venda[^"]*"[^>]*>\s*R\$\s*([\d.]+,\d{2})', tile)
+    return money(m.group(1)) if m else None
+
+
+def read_loja_integrada(f, cfg, info):
+    by = {}
+    pages = 0
+    for path in cfg["lists"]:
+        n = 1
+        while n <= cfg.get("max_pages", 80):
+            url = "https://%s%s" % (cfg["host"], path)
+            if n > 1:
+                url += ("&" if "?" in path else "?") + "pagina=%d" % n
+            t = f.get(url)
+            if not t:
+                if n == 1 or f.errors:
+                    info["complete"] = False
+                break
+            pages += 1
+            new = 0
+            for m in LI_TILE.finditer(t):
+                cls, tile = m.group(1), m.group(2)
+                href = re.search(r'href="(https://[^"]+)"[^>]*class="nome-produto', tile) or re.search(
+                    r'class="nome-produto[^"]*"[^>]*href="(https://[^"]+)"', tile)
+                if not href:
+                    href = re.search(r'href="(https://%s/[^"]+)"' % re.escape(cfg["host"]), tile)
+                name = re.search(r'(?is)class="nome-produto[^"]*"[^>]*>(.*?)</a>', tile)
+                sku = re.search(r'(?is)class="produto-sku[^"]*"[^>]*>(.*?)</div>', tile)
+                if not href or not name:
+                    continue
+                u = _html.unescape(href.group(1))
+                if u in by:
+                    continue
+                title = _html.unescape(re.sub(r"<[^>]+>", "", name.group(1))).strip()
+                code = _html.unescape(re.sub(r"<[^>]+>", "", sku.group(1))).strip() if sku else ""
+                price = li_price(tile)
+                pre = bool(LI_PRE.search(title + " " + u))
+                avail = "indisponivel" not in cls and not pre and bool(price)
+                by[u] = mk(u, title, code, price, avail, pre=pre)
+                new += 1
+            if not new:
+                break
+            n += 1
+    info["list_pages"] = pages
+    info["preorder"] = sum(1 for p in by.values() if "pre-order" in (p.get("tags") or []))
+    return list(by.values())
+
+
 # LD-111 trial holds (16 Dec 2026): a listing that is part of a bundle, an accessory, or priced as a placeholder
 # is marked as a set, so read_shop keeps it apart from the normal prices.
 # Catalogue entries that are themselves packs or accessories (Majorette giftpacks and playsets, MGTAC dioramas)
 # count their own listing as ordinary, so a "(set)" word does not hold them. Those listings are made unavailable instead.
-PACK_WORDS = re.compile(r"gift ?pack|gift ?set|playset|\btents?\b|\bdioramas?\b|qube ?carz", re.I)
+PACK_WORDS = re.compile(r"gift ?pack|gift ?set|playset|\btents?\b|\bdioramas?\b", re.I)
 PLACEHOLDER_MAX = 1.0     # Daily Diecast KHMG096 was listed at 1.0, not a real price
 
 
@@ -653,12 +728,13 @@ def crawl_shop(name, outdir, fresh=False):
 
 
 LIVE = ("Daily Diecast", "DreamDiecast", "1isto64", "O Mundo das Minis", "Artminis", "Star Hobby",
-        "OGMini", "Karz and Dolls")
+        "OGMini", "Karz and Dolls",
+        "KaidoHouse Brasil", "MF Minis", "Max's Garagem", "Paulo da Venda", "City Diecast", "Colibri Toys")
 
 
 READERS = {"dreamdiecast": read_dreamdiecast, "minifygram": read_minifygram, "isto64": read_isto64,
            "ecwid_list": read_ecwid_list, "colorme": read_colorme, "karz": read_karz, "tds": read_tds,
-           "nuvem": read_nuvem, "ogmini": read_ogmini}
+           "nuvem": read_nuvem, "ogmini": read_ogmini, "loja_integrada": read_loja_integrada}
 
 
 def crawl(name, outdir, fresh=False):
