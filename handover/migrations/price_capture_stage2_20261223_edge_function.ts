@@ -1,7 +1,9 @@
 // MYMINI164 - daily shop price capture and fx rates. (15 Dec 2026, LD-108: also hands over each shop's special listings, s.sp: chase, signed, set, opened, damaged, kept apart from the value.) (15 Dec 2026: also hands over each row's shop title and SKU from p/shop_titles.json.)
-// Proposed replacement, 23 December 2026. PREPARED ONLY. Do not deploy unless Rodrigo asks.
-// Apply handover/migrations/price_capture_20261223_migration.sql first, then redeploy this function.
-// The SQL stays compatible with the current edge function. Batching needs this redeploy.
+// Proposed replacement for stage 2, 23 December 2026. PREPARED ONLY. Do not deploy unless Rodrigo asks.
+// Use this only if a real run after stage 1 still takes more than 60 seconds.
+// Apply handover/migrations/price_capture_stage1_20261223_migration.sql first, then
+// handover/migrations/price_capture_stage2_20261223_migration.sql, then redeploy this function.
+// Stage 2 SQL stays compatible with the current edge function. Batching needs this redeploy.
 // Smaller groups of shops are sent with skip_edition true, then edition exclusions run once.
 // Reads the site's own p/prices.json (written daily by the "Refresh shop prices" GitHub Action) and the
 // ECB reference rates from frankfurter.dev, and hands both to database functions that store them.

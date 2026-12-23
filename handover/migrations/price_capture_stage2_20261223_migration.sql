@@ -1,68 +1,20 @@
--- Price capture rollback, 23 December 2026.
--- PREPARED ONLY. Do not run this file unless Rodrigo asks.
--- Restores the previous private.edition_targets, private.apply_edition_exclusions
--- and public.capture_shop_prices definitions, and drops the public service-role wrapper.
--- Redeploy the previous edge function first:
--- handover/migrations/price_capture_20261223_edge_function_before.ts
--- Then run this SQL. If the batched edge function is left in place, skip_edition and the
--- wrapper would no longer match.
-
-CREATE OR REPLACE FUNCTION private.edition_targets()
- RETURNS TABLE(id uuid, reason text)
- LANGUAGE sql
- STABLE SECURITY DEFINER
- SET search_path TO ''
-AS $function$
-  with obs as (
-    select o.id, o.car_number, o.source_key,
-           case
-             when n ~ '\mchase\M' and o.car_number !~* '(#|-)ch(ase)?$' then 'chase'
-             when n ~ '\mevent ver(sion)?\M' then 'event version'
-             when n ~ '\mlimited edition\M' then 'limited edition'
-             when n ~ '\mltd edn\M' then 'ltd edn'
-             when n ~ '\mltd edition\M' then 'ltd edition'
-           end as reason
-      from (select m.*, lower(regexp_replace(coalesce(m.source_url, ''), '[-_]+', ' ', 'g')) as n
-              from public.market_observations m
-             where m.kind = 'retail' and m.observed_on >= current_date - 90) o
-  ), cons as (
-    select car_number, reason, count(distinct source_key) as shops
-      from obs where reason is not null group by car_number, reason
-  ), clean as (
-    select distinct car_number, source_key from obs where reason is null
-  )
-  select o.id, o.reason
-    from obs o
-    join cons c on c.car_number = o.car_number and c.reason = o.reason
-   where o.reason is not null
-     and c.shops < 2
-     and (o.reason <> 'limited edition'
-          or exists (select 1 from clean k where k.car_number = o.car_number and k.source_key <> o.source_key));
-$function$;
-
-CREATE OR REPLACE FUNCTION private.apply_edition_exclusions()
- RETURNS jsonb
- LANGUAGE plpgsql
- SECURITY DEFINER
- SET search_path TO ''
-AS $function$
-declare v_ex int; v_un int;
-begin
-  update public.market_observations m
-     set excluded = true, exclude_why = 'special edition: ' || t.reason
-    from private.edition_targets() t
-   where m.id = t.id and (not m.excluded);
-  get diagnostics v_ex = row_count;
-
-  update public.market_observations m
-     set excluded = false, exclude_why = null
-   where m.kind = 'retail' and m.excluded and m.exclude_why like 'special edition:%'
-     and not exists (select 1 from private.edition_targets() t where t.id = m.id);
-  get diagnostics v_un = row_count;
-  return jsonb_build_object('excluded', v_ex, 'restored', v_un);
-end;
-$function$
-;
+-- If this fix went wrong, a member could see shop prices stuck on an earlier day, or special-edition listings mixed into ordinary values.
+-- PREPARED ONLY. Do not run this file unless Rodrigo asks. Nothing in this pull request applies it.
+-- Price capture stage 2, 23 December 2026.
+-- Use this only if a real run after stage 1 still takes more than 60 seconds.
+-- Apply stage 1 first: handover/migrations/price_capture_stage1_20261223_migration.sql
+--
+-- Stage 2 adds optional payload.skip_edition on public.capture_shop_prices and a
+-- service-role-only public.apply_edition_exclusions wrapper. The current edge function
+-- stays compatible: a single call without skip_edition still runs edition exclusions
+-- at the end. Batching needs the proposed edge function redeployed after this SQL.
+-- Proposed source: handover/migrations/price_capture_stage2_20261223_edge_function.ts
+-- The proposed function sends smaller groups of shops with skip_edition true, then
+-- calls public.apply_edition_exclusions once.
+--
+-- The edge function must be redeployed for batching.
+-- Rollback: handover/migrations/price_capture_stage2_20261223_rollback.sql
+-- Previous edge function source: handover/migrations/price_capture_stage2_20261223_edge_function_before.ts
 
 CREATE OR REPLACE FUNCTION public.capture_shop_prices(payload jsonb)
  RETURNS jsonb
@@ -154,11 +106,35 @@ begin
        join public.catalogue_releases r on r.car_number = c.car
       where c.price > 0 and c.price < 5000);
 
-  v_edn := private.apply_edition_exclusions();
+  -- Optional skip_edition: the batched edge function asks each shop group to skip this,
+  -- then calls public.apply_edition_exclusions once after the last group.
+  if coalesce((payload->>'skip_edition')::boolean, false) then
+    v_edn := null;
+  else
+    v_edn := private.apply_edition_exclusions();
+  end if;
 
   return jsonb_build_object('shops', v_shops, 'inserted', v_ins, 'updated', v_upd, 'edition', v_edn);
 end;
 $function$
 ;
 
-DROP FUNCTION IF EXISTS public.apply_edition_exclusions();
+-- Service-role-only wrapper so the edge function can run edition exclusions once per capture.
+CREATE OR REPLACE FUNCTION public.apply_edition_exclusions()
+ RETURNS jsonb
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO ''
+ SET statement_timeout TO '120s'
+AS $function$
+begin
+  if coalesce(nullif(current_setting('request.jwt.claims', true), ''), '{}')::jsonb->>'role' is distinct from 'service_role' then
+    raise exception 'not allowed';
+  end if;
+  return private.apply_edition_exclusions();
+end;
+$function$;
+
+REVOKE ALL ON FUNCTION public.apply_edition_exclusions() FROM PUBLIC;
+REVOKE ALL ON FUNCTION public.apply_edition_exclusions() FROM anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.apply_edition_exclusions() TO service_role;
