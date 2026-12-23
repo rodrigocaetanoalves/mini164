@@ -1,8 +1,7 @@
 # Daily Mercari sold read and combined market-value snapshot.
-# Needs no secret. Writes p/mercari_sold.json and p/market_history.json.
-# Does not apply database migrations. Does not deploy by itself: a push with
-# the workflow token does not start Pages, so this job asks Pages to publish
-# after a successful commit, the same way the shop price job does.
+# Needs no secret. Writes p/mercari_sold.json, p/market_history.json and
+# p/mercari_rotation.json. Rotates through every catalogue code, every brand
+# and every scale, Mini GT first. Does not apply database migrations.
 name: Market value history
 
 on:
@@ -25,13 +24,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Read sold Mercari Japan listings
+      - name: Read the next slice of sold Mercari Japan listings
         run: |
           python3 tools/mercari_sold_reader.py \
             --catalogue catalogue_publish.txt \
-            --keyword "MINI GT" \
-            --mini-gt --limit-codes 40 \
-            --limit-items 80 \
+            --rotate --limit-codes 80 \
+            --limit-items 160 \
+            --rotation-state p/mercari_rotation.json \
             --out p/mercari_sold.json \
             --report /tmp/mercari_sold_report.json
 
@@ -46,7 +45,7 @@ jobs:
         run: |
           git config user.name "mymini164-history"
           git config user.email "support@mymini164.com"
-          git add p/mercari_sold.json p/market_history.json
+          git add p/mercari_sold.json p/market_history.json p/mercari_rotation.json
           if git diff --cached --quiet; then
             echo "no history change"
             exit 0

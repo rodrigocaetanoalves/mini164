@@ -10,8 +10,12 @@ The figure is one combined median of ordinary shop asking prices and ordinary so
 Mercari is not drawn as its own graph. Members' paid prices stay on the Prices from collectors card.
 A value a member typed in is never replaced. A car with no prices shows an empty state. Gaps stay blank.
 
-Until the migration is applied, the page reads `market_observations` and `market_daily_metrics` for shops,
-and `p/mercari_sold.json` for sold Mercari rows.
+The card reads the public `p/market_history.json` file, so it does not depend on the database migration.
+It is drawn on every car page that is open, and it does not wait for a signed-in session. Public shop
+prices already come from `p/prices.json` without the database. The live app still puts a sign-in gate
+in front of the catalogue, so a signed-out visitor does not reach a car page until that gate is passed.
+Free Collector-plan members see the same money hiding as the other price cards. The chart does not
+draw a line across a missing day, month or year.
 
 ## How a sold Mercari listing is identified
 
@@ -45,4 +49,6 @@ Every row has source `mercari_jp`, `sold_on` empty and `sale_date_known` false.
 
 `tools/snapshot_market_history.py` writes `p/market_history.json`.
 `.github/workflows/market-history.yml` is ready for after merge. It is not live until then.
+Each daily run searches the next 80 catalogue codes, every brand and scale, Mini GT first,
+and stores the cursor in `p/mercari_rotation.json`. Only listings confirmed sold are kept.
 After the migration is applied, schedule `private.refresh_market_value_history(current_date)`.

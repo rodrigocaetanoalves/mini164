@@ -97,6 +97,24 @@ class Reader(unittest.TestCase):
         self.assertIsNone(code)
         self.assertIsNone(row)
 
+    def test_rotation_covers_every_brand_over_successive_days(self):
+        catalogue = {
+            "MGT00140": {"car_number": "MGT00140", "brand": "Mini GT", "scale": "1:64", "is_set": False},
+            "HW1": {"car_number": "HW1", "brand": "Hot Wheels", "scale": "1:64", "is_set": False},
+            "SP1": {"car_number": "SP1", "brand": "Spark", "scale": "1:43", "is_set": False},
+        }
+        codes = R.rotation_codes(catalogue)
+        self.assertEqual(codes[0], "MGT00140")
+        self.assertEqual(set(codes), {"MGT00140", "HW1", "SP1"})
+        state = {"cursor": 0}
+        seen = []
+        for _ in range(3):
+            batch, state = R.next_rotation_batch(codes, state, 1)
+            seen.extend(batch)
+        self.assertEqual(seen, codes)
+        batch, state = R.next_rotation_batch(codes, state, 1)
+        self.assertEqual(batch, ["MGT00140"])
+
 
 if __name__ == "__main__":
     unittest.main()

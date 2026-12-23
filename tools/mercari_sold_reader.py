@@ -20,7 +20,7 @@ to false. Relative ages such as 1か月前 are kept as text, never turned into
 a made-up date.
 
   python3 tools/mercari_sold_reader.py --keyword MGT00140 --out /tmp/mercari.json
-  python3 tools/mercari_sold_reader.py --mini-gt --limit-codes 20 --out p/mercari_sold.json
+  python3 tools/mercari_sold_reader.py --rotate --limit-codes 80 --out p/mercari_sold.json
 
 Standard library only, plus a local Chrome or Chromium for rendering.
 """
@@ -236,6 +236,47 @@ def load_catalogue(path):
 
 def mini_gt_codes(catalogue):
     return [row["car_number"] for row in catalogue.values() if row["brand"] == "Mini GT"]
+
+
+def rotation_codes(catalogue):
+    """Every catalogue code, every brand and scale. Mini GT first, then the rest."""
+    mini, rest, seen = [], [], set()
+    for row in catalogue.values():
+        code = row["car_number"]
+        if code in seen:
+            continue
+        seen.add(code)
+        (mini if row["brand"] == "Mini GT" else rest).append(code)
+    return mini + rest
+
+
+def load_rotation(path):
+    if path and os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+        if isinstance(data, dict):
+            return data
+    return {"cursor": 0}
+
+
+def next_rotation_batch(codes, state, limit):
+    """Take the next slice of catalogue codes and wrap at the end."""
+    if not codes or limit <= 0:
+        return [], dict(state or {})
+    start = int((state or {}).get("cursor") or 0) % len(codes)
+    batch = []
+    i = start
+    while len(batch) < min(limit, len(codes)):
+        batch.append(codes[i])
+        i = (i + 1) % len(codes)
+        if i == start:
+            break
+    nxt = dict(state or {})
+    nxt["cursor"] = i
+    nxt["catalogue_size"] = len(codes)
+    nxt["updated"] = today()
+    nxt["last_batch"] = batch
+    return batch, nxt
 
 
 def match_code(text, catalogue):
@@ -568,8 +609,6 @@ def collect(keywords, catalogue, limit_items=40, pause=DELAY):
             for card in parsed["cards"]:
                 if card["listing_id"] in seen:
                     continue
-                if not card["sold_sticker"]:
-                    continue
                 if len(found) >= limit_items:
                     break
                 seen.add(card["listing_id"])
@@ -622,21 +661,44 @@ def main():
     parser.add_argument("--catalogue", default="catalogue_publish.txt")
     parser.add_argument("--keyword", action="append", default=[])
     parser.add_argument("--mini-gt", action="store_true", help="search Mini GT catalogue codes")
+    parser.add_argument("--rotate", action="store_true", help="search the next slice of the whole catalogue")
+    parser.add_argument("--rotation-state", default="p/mercari_rotation.json")
     parser.add_argument("--limit-codes", type=int, default=0)
     parser.add_argument("--limit-items", type=int, default=40)
+    parser.add_argument("--dry-run", action="store_true", help="print the codes that would be searched")
     parser.add_argument("--out", default="p/mercari_sold.json")
     parser.add_argument("--report", default="")
     args = parser.parse_args()
 
     catalogue = load_catalogue(args.catalogue)
     keywords = list(args.keyword)
-    if args.mini_gt:
+    rotation_state = None
+    if args.rotate:
+        codes = rotation_codes(catalogue)
+        limit = args.limit_codes or 80
+        rotation_state = load_rotation(args.rotation_state)
+        batch, rotation_state = next_rotation_batch(codes, rotation_state, limit)
+        keywords.extend(batch)
+    elif args.mini_gt:
         codes = mini_gt_codes(catalogue)
         if args.limit_codes:
             codes = codes[: args.limit_codes]
         keywords.extend(codes)
     if not keywords:
         keywords = ["MGT00140"]
+
+    if args.dry_run:
+        brands = {}
+        for code in keywords:
+            row = catalogue.get(code.upper()) or {}
+            brands[row.get("brand") or "?"] = brands.get(row.get("brand") or "?", 0) + 1
+        print(json.dumps({
+            "keywords": keywords,
+            "brands": brands,
+            "cursor": (rotation_state or {}).get("cursor"),
+            "catalogue_size": (rotation_state or {}).get("catalogue_size") or len(catalogue),
+        }, ensure_ascii=False, indent=2))
+        return 0
 
     try:
         rows, report = collect(keywords, catalogue, limit_items=args.limit_items)
@@ -651,6 +713,12 @@ def main():
         fh.write("\n")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     print("wrote", args.out, "listings", len(payload["listings"]))
+    if args.rotate and rotation_state is not None and not report.get("blocked"):
+        os.makedirs(os.path.dirname(os.path.abspath(args.rotation_state)) or ".", exist_ok=True)
+        with open(args.rotation_state, "w", encoding="utf-8") as fh:
+            json.dump(rotation_state, fh, ensure_ascii=False, indent=2)
+            fh.write("\n")
+        print("rotation cursor", rotation_state.get("cursor"), "of", rotation_state.get("catalogue_size"))
     if args.report:
         with open(args.report, "w", encoding="utf-8") as fh:
             json.dump(report, fh, ensure_ascii=False, indent=2)
