@@ -22,6 +22,10 @@ Rules, calibrated on the live lists of 22 December 2026:
   3. Listing: the description asks for a deposit or part payment ("sinal", "deposit", "booking",
      "sinal", "reserva") and a listed price is under 80% of the full price. A description that only
      says "no deposit" or a general deposit policy on an in-stock car at full price changes nothing.
+  3b. Listing: the description names a full "Price" well above the listed amount and the listing is a
+     future arrival (an ETA, or the title or body says pre-order). 303 Exclusive Diecasts lists some
+     Spark pre-orders at 200 INR while the description says "Price - 2099 shipped" and an ETA. The
+     listed amount is a booking, not the price, so the listing is skipped.
   4. Variant: the variant name says deposit, booking, reservation, sinal or a part share ("50%",
      "30%", "50% PO") and does not say it is the full payment ("100%", "full pay").
   5. Variant: on a product whose options are payment choices (an option or a variant named deposit,
@@ -155,6 +159,13 @@ def listing_reason(p):
     words = _DEP_WORD.search(_NO_DEP.sub(" ", body))
     if words and top and min(prices) < FULL_SHARE * top:
         return "part payment: the description asks for a deposit and the price is well under the full price"
+    # 303 Exclusive Diecasts: the Shopify price is a small booking, and the description names the
+    # full "Price" and an ETA for that future arrival. A compare-at price is not that named price,
+    # and a shop policy that only mentions pre-orders is not an ETA. An in-stock sale stays priced.
+    named = _amounts(_FULL_AMT, body)
+    named_top = max(named) if named else None
+    if re.search(r"\bETA\b", title + " " + body, re.I) and named_top and min(prices) < 0.5 * named_top:
+        return "listed under the full price named in the description of a future arrival"
     return None
 
 
