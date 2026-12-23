@@ -63,6 +63,9 @@ NAME_CHECKED = {"RM Toys", "Oxford Diecast", "Superfast Diecast", "Mini Model Sh
 OWN_MAKER_SHOP = {"Oxford Diecast", "Bburago", "Tarmac Works", "Auto World Store", "Mattel Creations", "Corgi", "Kaido House", "NZG"}
 SECOND_LIST = ["Anthony's Diecasts", "Apex Diecast", "Auta164", "Automania India", "Automodels Indonesia", "Baebe-Shop", "Bburago Portugal", "Big Boy Studio UK", "Black Ice Diecast", "Blue and Yellow Diecast", "Borgese Idea", "Bran's Diecast", "Canadian Die Cast", "CarChamp", "Cars N Cards", "Constellation Hobbies", "Crazy 4 Diecasts", "Dazsmodels", "DieCastUSA", "Diecast Culture", "Diecast Kings SA", "Diecast Silk Road", "Diecast Toyz Australia", "Diecast64", "Downskale", "Earthlets", "Exclusive Hobbyshop", "Fire Fly Hobbies", "Flipn Diecast", "Frankton Model Shop", "GT Hobby Store", "Grand Prix Models", "Hobby Cars", "Horizon Diecast", "Hot Match Collectables", "Hot Wheels Spain", "House of Cars Virginia", "House of Diecast Cars", "JDM Diecast Models", "Jans Modellbiler", "Kaido House", "Kollectibles", "Lot57 Diecast Shop", "Maya Toys", "Miniaturas.pt", "Miniature Collectables", "Miskha Garage", "Model Car Planet", "Model Cars For Africa", "Model Tech Hobbies", "ModelKit", "Modelltoys-Austria", "Motoredge", "NZG", "Nice Car Collection", "NyeModelbiler", "SD Modelcar", "Schaal Model Shop", "Speed64", "Star Garage", "Tokyo Station", "Torque Tribe", "Toy Collectors India", "Toy Space", "ToyTown Longford", "Toycra", "Toys in Fabula", "Turbo Diecast", "iModels"]
 NAME_CHECKED |= set(SECOND_LIST)
+BRAZIL_SHOPS = ["MG Minis", "Universo Hot Wheels", "KaidoHouse Brasil", "MF Minis", "Max's Garagem",
+                "Paulo da Venda", "City Diecast", "Colibri Toys"]
+NAME_CHECKED |= set(BRAZIL_SHOPS)
 # <<< shops from Rodrigo's list
 
 UA = {"User-Agent": "myMINI164-price-check (+https://mymini164.com; support@mymini164.com)",
@@ -148,6 +151,10 @@ SHOP_COUNTRY = {
     # >>> LD-111 page-only shops (16 Dec 2026, Rodrigo approved 13:34 UK)
     "Daily Diecast": "SG", "DreamDiecast": "IN", "1isto64": "IN",
     "O Mundo das Minis": "BR", "Artminis": "BR", "Star Hobby": "JP",
+    # >>> Brazilian shops (23 Dec 2026)
+    "MG Minis": "BR", "Universo Hot Wheels": "BR", "KaidoHouse Brasil": "BR", "MF Minis": "BR",
+    "Max's Garagem": "BR", "Paulo da Venda": "BR", "City Diecast": "BR", "Colibri Toys": "BR",
+    # <<< Brazilian shops
     # <<< LD-111 page-only shops
 }
 NOT_FETCHED = {
@@ -167,7 +174,7 @@ FX_SHOPS = {
     # <<< world shops
     # >>> asia shops (15 Dec 2026, Rodrigo approved 17:40): The Model Car Shop (MY, MYR), Scale Arts (IN, INR)
     # and Hobby Shoppy (IN, INR). Shopify public products.json, whole list. Network Shuttle, GTZ Diecast,
-    # Diecast Grail and MG Minis were not approved and are not added.
+    # Diecast Grail and MG Minis were not approved on 15 Dec. MG Minis is read from 23 Dec by the WooCommerce reader.
     "The Model Car Shop": ("themodelcarshop.co", "MYR"),
     "Scale Arts": ("scalearts.in", "INR"),
     "Hobby Shoppy": ("www.hobbyshoppy.in", "INR"),
@@ -867,8 +874,9 @@ def page_refresh(a, catalogue, seed, prev, today, result):
 
 # >>> LD-111 page-only shops (16 December 2026, Rodrigo approved 13:34 UK)
 # Daily Diecast (SG), DreamDiecast and 1isto64 (IN), O Mundo das Minis and Artminis (BR) and Star Hobby (JP) have no
-# product feed either. tools/page_only_reader.py reads their public pages with the same rules (robots.txt first,
-# 2 seconds between requests, stop on a block), returns the same Shopify-shaped products, and marks the trial holds
+# product feed either. KaidoHouse Brasil, MF Minis, Max's Garagem, Paulo da Venda, City Diecast and Colibri Toys (BR)
+# are read the same way. tools/page_only_reader.py reads their public pages with the same rules (robots.txt first,
+# 2 seconds between requests, or the shop's Crawl-delay if that is longer, stop on a block), returns the same Shopify-shaped products, and marks the trial holds
 # (giftpacks, playsets, accessories, bundles with a shirt, pin or trophy, placeholder prices). They are judged by the
 # same read_shop and name and scale check as the LD-111 page shops above.
 def page_only_refresh(a, catalogue, seed, prev, today, result):
