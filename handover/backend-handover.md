@@ -12,7 +12,7 @@ Counts at the time of writing:
 
 - public schema: 71 tables and 6 views
 - private schema: 19 tables
-- backup schema: 59 tables (copies taken before changes)
+- backup schema: 60 tables (copies taken before changes)
 - database functions: 271 (166 in public, 105 in private), of which 34 return trigger
 - edge functions: 14
 - pg_cron jobs: 17, all active
@@ -157,7 +157,7 @@ The private schema is not exposed through the data API in normal use. authentica
 
 ### 1.4 backup schema
 
-59 tables, each a copy of a table or definition taken before a change between 9 and 23 December 2026. The name says what was copied, the date, and the change it was taken for. The schema is not usable by anon or authenticated (no USAGE), so these tables are not reachable from the site. Some copies hold member data (for example user_cars and notifications copies). None of them is used by the site.
+60 tables, each a copy of a table or definition taken before a change between 9 and 23 December 2026. The name says what was copied, the date, and the change it was taken for. The schema is not usable by anon or authenticated (no USAGE), so these tables are not reachable from the site. Some copies hold member data (for example user_cars and notifications copies). None of them is used by the site.
 
 - auth_users_triggers_20261215_photopurge: saved copy. RLS: on, no policy.
 - collector_activity_20261215_photoposts: saved copy. RLS: on, no policy.
@@ -216,6 +216,7 @@ The private schema is not exposed through the data API in normal use. authentica
 - user_cars_20261214_admin: saved copy. RLS: on, no policy.
 - user_cars_65eee3e3_20261215_inozetek2: saved copy. RLS: on, no policy.
 - user_cars_65eee3e3_20261215_ontheway: saved copy. RLS: on, no policy.
+- user_cars_laal_20261223_typed: saved copy of one member's cars taken before their typed prices were set. RLS: on, no policy.
 - user_photos_20261215_photoposts: saved copy. RLS: on, no policy.
 - user_privacy_20261216_ld121: saved copy. RLS: off.
 
