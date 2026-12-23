@@ -10600,3 +10600,9 @@ Shelf 104,036 to 104,035. Bundle `p/app-ec2feaddb2f3.js`. Hidden rows still 414.
 - `MYS00016` added: Mysterious 1:64 BMW M4 GT3 #98 ROWE Racing, yellow, black and white livery. Next number after the highest existing Mysterious number, `MYS00015`.
 - Photographs are Rodrigo's own, phone chrome removed, pure white background, 600 x 600 WebP.
 - Shelf rows 104038. `p/prices.json` unchanged.
+
+## 23 December 2026: one car from Rodrigo's Vinted bundle from rincem (tx 25513953729)
+
+- `HW27-JRP86` added: Hot Wheels Car Culture 2027 Exotic Envy '97 Porsche 911 GT1, Fern White, 4/5, 1:64. Sibling rows `HW27-JRP80` to `HW27-JRP84`. Not yet released, so the shelf row is unreleased like the other 2027 Car Culture rows; the publish line says released 1 like theirs.
+- Photograph is the official promo card image from HW Price Guide, trimmed and placed on white, 494 x 600 WebP.
+- Shelf rows 104039. `p/prices.json` unchanged.

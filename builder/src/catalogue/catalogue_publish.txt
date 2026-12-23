@@ -104081,3 +104081,4 @@ MGT01464|Mini GT|Mini GT|Nissan|1:64||0|0|0||||0
 LEX1103|Masdi|Masdi|Lexus|1:64||1|0|0||||0
 MYS00016|Mysterious|Mysterious|BMW|1:64||1|0|0||||0
 XCT-T15-02|XCarToys|XCarToys|Yangwang|1:64||1|0|0||||0
+HW27-JRP86|Car Culture|Hot Wheels|Porsche|1:64||1|0|0||||0

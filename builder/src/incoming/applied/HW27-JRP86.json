@@ -1,0 +1,20 @@
+{
+  "code": "HW27-JRP86",
+  "brand": "Car Culture",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "brands": "Hot Wheels",
+  "marque": "Porsche",
+  "title": "Hot Wheels '97 Porsche 911 GT1 Fern White",
+  "released": 0,
+  "source": "hwprem",
+  "photo": true,
+  "scale": "1:64",
+  "year": 2027,
+  "box": 2027,
+  "extra": {
+    "hwpos": "4/5",
+    "hwprem": 1
+  }
+}
