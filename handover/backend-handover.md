@@ -314,7 +314,7 @@ RPCs the iPhone app calls today: activity_comment_add, activity_comment_delete, 
 
 Tables and views read or written directly: user_cars, user_prefs, user_privacy, profiles, member_settings, user_lists, user_badges, featured_badges, showcase_releases, user_photos, car_reviews, review_reports, event_saves, invoice_imports, invoice_import_lines, catalogue_submissions, catalogue_reports, market_metrics, market_observations, market_retail_metrics, market_value_shop_basis, crowd_value_config, crowd_value_latest, crowd_value_points, portfolio_value_snapshots, scarcity_config, brand_collectors_public, release_ownership_public.
 
-crowd_value_config, crowd_value_latest, crowd_value_points and portfolio_value_snapshots were listed from the iPhone app source, but on 23 December 2026 no relation with those names exists in the public or private schema of the Mini164 database.
+crowd_value_config, crowd_value_latest, crowd_value_points and portfolio_value_snapshots were listed from the iPhone app source. The live website bundle refers to the same four. None of them exists in the Mini164 database. The app treats a missing table as nothing to show, so nothing breaks. They look like a collector value feature whose server part was never built. This is unfinished; no action is needed now.
 
 Storage bucket: user-photos.
 
@@ -491,6 +491,7 @@ Names only. No values were read or written.
 - backup schema: 15 backup tables have RLS off, but the schema is not usable by anon or authenticated.
 - Supabase security advisor, 23 December 2026: 2 security definer views (the two documented as on purpose), leaked password protection disabled, 1 security definer function executable by the public (log_client_error, by design), 102 executable by signed-in users, and 69 tables with RLS on and no policy (including the backup tables).
 - Referral code left over: billing-webhook and create-checkout-session call referral functions that do not exist, and the bundle calls my_referral_summary, which does not exist. Harmless while referrals are off.
+- Collector value tables unfinished: crowd_value_config, crowd_value_latest, crowd_value_points and portfolio_value_snapshots are named by the iPhone app and the live website bundle, but none exists in the Mini164 database. The app treats a missing table as nothing to show, so nothing breaks. They look like a collector value feature whose server part was never built. No action is needed now.
 - Push: push_tokens is empty. Whether the APNs secrets are set was not checked.
 - Two Pages deployers run on each push, and pages.yml has failed twice recently while GitHub's own build succeeded.
 - News: the latest news_runs show sources_checked 0, and run 114 on 22 December 2026 was not ok. Not diagnosed.
