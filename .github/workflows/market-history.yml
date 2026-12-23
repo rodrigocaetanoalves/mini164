@@ -5,8 +5,6 @@
 name: Market value history
 
 on:
-  schedule:
-    - cron: '40 12 * * *'
   workflow_dispatch:
 
 permissions:
