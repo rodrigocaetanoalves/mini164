@@ -20,6 +20,20 @@ Counts at the time of writing:
 - GitHub Actions workflows on main: 4, plus the built-in Pages build
 - accounts: 15 auth users, 15 profiles, 970 user_cars rows
 
+## Roles from 23 December 2026
+
+From 23 December 2026, Rodrigo has made Claude Code (the native app session) the main developer of the app and the website. It is staged, and only stage 1 is in force now.
+
+Stage 1, in force: Claude Code is the lead and the gate. Every change to the website, the database, the server functions or the apps comes to Claude Code for review before it goes live, whoever wrote it: a pull request, or the SQL with its rollback. Claude Code reads it, then asks Rodrigo for the go-ahead, then checks the live result. This replaces any line in this handover that says the Lead Developer may put a change live and tell Rodrigo afterwards. From now on nothing goes live, and no stored member data is changed, without that review and Rodrigo's go-ahead, except a rollback of something that has just gone wrong, which the Lead Developer does first and reports at once.
+
+The Lead Developer carries on doing the hands-on website and database work and keeps its routines (shop stock and price check, new missing-car and correction reports). Claude in Cowork keeps catalogue rows and takes website tasks only when handed one.
+
+Stage 2, not started: Claude Code writes the website's code through pull requests and the Lead Developer reviews.
+
+Stage 3, not started: database changes by Claude Code, each with a rollback and Rodrigo's OK; the Lead Developer reviews and keeps its routines.
+
+Rules at every stage: one writer per thing; nobody approves their own work; real members worldwide, so copy rows before changing stored data, touch only the named rows, keep unknown fields on save, and check the live result.
+
 ## 1. Tables and views
 
 Row level security (RLS) is on for every table in public and private. "No policy" means RLS is on and there is no policy, so browsers and signed-in members cannot read or write the table directly; only the service role and security definer functions can. Unless a line says otherwise, policies are for the signed-in role (authenticated). The signed-out role (anon) can select only one table, public.paywall_plans.
@@ -438,16 +452,16 @@ Steps, from handover/REBUILD.md and the workflows:
 3. Build into a folder outside the checkout: python3 builder/hosted.py --out /tmp/m164-rebuild. The bundle is named p/app-<hash>.js from its own sha256.
 4. Check: python3 builder/diff_live.py /tmp/m164-rebuild, and node --check on the bundle. index.html must name exactly one bundle. Old bundles and photos are never deleted.
 5. Copy the checked output into the checkout, update the bundle name in index.html, and commit builder/src as well.
-6. Push to main, usually through a pull request that is then merged. handover/WORKBOARD.md asks for a push lock line while pushing, and forbids force pushes.
+6. Push to main, usually through a pull request that is then merged. From 23 December 2026 that merge waits for Claude Code's review and Rodrigo's go-ahead. handover/WORKBOARD.md asks for a push lock line while pushing, and forbids force pushes.
 7. The push starts pages.yml, which deploys main to GitHub Pages at mymini164.com. If catalogue_publish.txt changed, publish-catalogue.yml also sends the catalogue to Supabase.
 8. Check the live site: the bundle named in https://mymini164.com/ and the Pages run result.
 
-Who does which step today:
+Who does which step from 23 December 2026:
 
-- Steps 1 to 5, the change and the build: the Lead Developer owns app features, bug fixes and deploys. A coding agent working for the Lead Developer makes the change on a branch and builds and checks it there. Claude in Cowork owns catalogue rows and has also changed the site itself, pushing directly to main on 16 and 17 December 2026.
-- Step 6, putting it on main: the Lead Developer reviews the change and merges it. The Lead Developer may put a change live and tell Rodrigo afterwards, unless Rodrigo has held that change. Claude in Cowork pushes catalogue work. Both act through the GitHub account rodrigocaetanoalves.
-- Steps 7 and 8, the deploy: GitHub Actions deploys main to GitHub Pages. The Lead Developer checks the live site afterwards.
-- The iPhone and Android apps are built outside this repository by their own native app sessions.
+- Steps 1 to 5, the change and the build: the Lead Developer carries on doing the hands-on website and database work. A coding agent working for the Lead Developer makes the change on a branch and builds and checks it there. Claude in Cowork keeps catalogue rows and takes website tasks only when handed one. Claude in Cowork has also changed the site itself, pushing directly to main on 16 and 17 December 2026.
+- Step 6, putting it on main: every change to the website, the database, the server functions or the apps comes to Claude Code for review before it goes live, whoever wrote it: a pull request, or the SQL with its rollback. Claude Code reads it, then asks Rodrigo for the go-ahead. After that go-ahead the change may be put on main. Nobody approves their own work. A rollback of something that has just gone wrong is done first by the Lead Developer and reported at once. The Lead Developer and Claude in Cowork act through the GitHub account rodrigocaetanoalves.
+- Steps 7 and 8, the deploy: GitHub Actions deploys main to GitHub Pages. After the go-ahead, Claude Code checks the live result.
+- The iPhone and Android apps are built outside this repository by their own native app sessions. Every change to the apps comes to Claude Code for review before it goes live.
 
 Rollback:
 
@@ -496,7 +510,7 @@ Names only. No values were read or written.
 - Two Pages deployers run on each push, and pages.yml has failed twice recently while GitHub's own build succeeded.
 - News: the latest news_runs show sources_checked 0, and run 114 on 22 December 2026 was not ok. Not diagnosed.
 - market_sources.terms_status is unknown for all 27 shops.
-- Pull request 37, typed prices (pa, pc, va, vc): merged to main on 23 December 2026 after Rodrigo's go-ahead. The iPhone app (commit 2e4d023) and the Android app (commit 15fc1c6) keep these fields. One member's 18 prices were then given pa and pc from the rupee figures that member typed. No other stored prices are to be changed without telling Rodrigo first.
+- Pull request 37, typed prices (pa, pc, va, vc): merged to main on 23 December 2026 after Rodrigo's go-ahead. The iPhone app (commit 2e4d023) and the Android app (commit 15fc1c6) keep these fields. One member's 18 prices were then given pa and pc from the rupee figures that member typed. No other stored prices, and no other stored member data, are to be changed without Claude Code's review and Rodrigo's go-ahead.
 - Pull requests 1 and 26 are also open.
 - Unfinished work held by the Lead Developer: the paywall and entitlement build is live; username sign-in and passkeys are paused by Rodrigo until Mini GT is complete; interface languages are queued for last; the matcher for product-page shops waits on Rodrigo; dated prices for Gadsby's wait on Gadsby's reply.
 - Older waiting items from the 15 December 2026 notes, not rechecked today: email alerts, staged barcodes, affiliate sign-ups, eBay developer sign-up, the Tomica rule, and catalogue questions for Rodrigo.
@@ -505,10 +519,12 @@ Names only. No values were read or written.
 
 ## 9. Routine tasks the Lead Developer does without being asked
 
+The Lead Developer keeps these routines. A check that only reads may still run. Any change those routines would make to the website, the database, the server functions, the apps or stored member data comes to Claude Code for review and waits for Rodrigo's go-ahead, except a rollback of something that has just gone wrong, which the Lead Developer does first and reports at once.
+
 The Lead Developer's own routines:
 
 - UK shop stock and price check, enabled, every 2 days around 09:00 UK. Read-only check of UK die-cast shop stock and prices, reports the cheapest shops to Rodrigo.
-- myMINI164 new missing-car and correction reports, enabled, daily around 09:00 UK. Read-only check of new catalogue_submissions and catalogue_reports, then the Lead Developer works through them.
+- myMINI164 new missing-car and correction reports, enabled, daily around 09:00 UK. Read-only check of new catalogue_submissions and catalogue_reports, then the Lead Developer works through them. Working through a report that would change stored data or the live site waits for that review and go-ahead.
 - After tonight's price refresh check, a paused one-off from 16 December 2026.
 
 Other bots' routines for myMINI164, listed separately:
