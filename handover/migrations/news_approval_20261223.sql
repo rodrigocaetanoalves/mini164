@@ -150,10 +150,12 @@ begin
   end if;
   v_target_status := case when p_action = 'publish' then 'published' else 'rejected' end;
 
-  v_cat := nullif(btrim(coalesce(p_category, '')), '');
-  if v_cat is not null
-     and v_cat not in ('new_release', 'upcoming_release', 'event', 'brand', 'collaboration', 'exclusive') then
-    raise exception 'bad_category' using errcode = '22023';
+  if p_action = 'publish' then
+    v_cat := nullif(btrim(coalesce(p_category, '')), '');
+    if v_cat is not null
+       and v_cat not in ('new_release', 'upcoming_release', 'event', 'brand', 'collaboration', 'exclusive') then
+      raise exception 'bad_category' using errcode = '22023';
+    end if;
   end if;
 
   select *
@@ -165,9 +167,16 @@ begin
     raise exception 'news_not_found' using errcode = 'P0002';
   end if;
 
-  v_next_cat := coalesce(v_cat, v_row.category);
+  if p_action = 'reject' then
+    v_next_cat := v_row.category;
+  else
+    v_next_cat := coalesce(v_cat, v_row.category);
+    if v_next_cat is null then
+      raise exception 'category_required' using errcode = '22023';
+    end if;
+  end if;
 
-  if v_row.status = v_target_status and v_row.category = v_next_cat then
+  if v_row.status = v_target_status and v_row.category is not distinct from v_next_cat then
     select count(*)::integer
       into v_draft
       from public.news_items

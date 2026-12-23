@@ -7588,6 +7588,7 @@ html.m164-plana-free #m164mvh .mvhbig,html.m164-plana-free #m164mvh table,html.m
     bad_status:"That news status is not valid.",
     bad_action:"That action is not valid.",
     bad_category:"That category is not valid.",
+    category_required:"Choose a category before publishing.",
     news_not_found:"That news item could not be found."
   };
   var S = {
@@ -7613,7 +7614,7 @@ html.m164-plana-free #m164mvh .mvhbig,html.m164-plana-free #m164mvh table,html.m
     var word = (tail.split(/[\s,;:]+/)[0] || "").replace(/[^a-z0-9_]/gi, "");
     if(PLAIN[word]) return PLAIN[word];
     if(PLAIN[tail]) return PLAIN[tail];
-    var found = s.match(/\b(admin_only|bad_status|bad_action|bad_category|news_not_found)\b/);
+    var found = s.match(/\b(admin_only|bad_status|bad_action|bad_category|category_required|news_not_found)\b/);
     if(found && PLAIN[found[1]]) return PLAIN[found[1]];
     return "That did not save. Check the connection and try again.";
   }
@@ -7819,11 +7820,19 @@ html.m164-plana-free #m164mvh .mvhbig,html.m164-plana-free #m164mvh table,html.m
     var sel = document.createElement("select");
     sel.id = "m164newscat-"+row.id;
     sel.setAttribute("data-cat", String(row.id||""));
+    var validCat = validCategory(row.category);
+    if(!validCat){
+      var blank = document.createElement("option");
+      blank.value = "";
+      blank.textContent = "Choose a category";
+      blank.selected = true;
+      sel.appendChild(blank);
+    }
     CATS.forEach(function(pair){
       var opt = document.createElement("option");
       opt.value = pair[0];
       opt.textContent = pair[1];
-      if(row.category===pair[0]) opt.selected = true;
+      if(validCat && row.category===pair[0]) opt.selected = true;
       sel.appendChild(opt);
     });
     wrap.appendChild(sel);
@@ -7886,15 +7895,35 @@ html.m164-plana-free #m164mvh .mvhbig,html.m164-plana-free #m164mvh table,html.m
       if(S.open) paint();
     });
   }
+  function validCategory(v){
+    v = String(v==null?"":v);
+    for(var i=0;i<CATS.length;i++){ if(CATS[i][0]===v) return true; }
+    return false;
+  }
   function chosenCategory(id){
     var sel = el("m164newscat-"+id);
-    return sel ? sel.value : null;
+    return sel ? sel.value : "";
+  }
+  function rowById(id){
+    var rows = S.rows || [];
+    for(var i=0;i<rows.length;i++){ if(String(rows[i].id)===String(id)) return rows[i]; }
+    return null;
+  }
+  function confirmHeadline(row){
+    var h = String((row && row.headline) || "this news item");
+    if(h.length>120) h = h.slice(0,117)+"\u2026";
+    return h;
   }
   function review(id, action){
     var cat = chosenCategory(id);
+    var row = rowById(id);
     var verb = action==="publish" ? "Publish" : "Reject";
-    ask(verb+" this news item?", function(){
-      return rpc("admin_review_news", { p_id:id, p_action:action, p_category:cat }).then(function(r){
+    if(action==="publish" && !validCategory(cat)){
+      say("Choose a category before publishing.", "bad");
+      return;
+    }
+    ask(verb+' "'+confirmHeadline(row)+'"?', function(){
+      return rpc("admin_review_news", { p_id:id, p_action:action, p_category: action==="reject" ? null : cat }).then(function(r){
         r = r || {};
         setCount(r.draft_count);
         if(r.changed===false){
