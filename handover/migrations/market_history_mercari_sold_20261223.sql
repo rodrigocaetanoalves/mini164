@@ -1,0 +1,3 @@
+-- Pointer only. The migration to review and apply is:
+--   supabase/migrations/20261223160000_market_history_mercari_sold.sql
+-- NOT APPLIED to production. Back up first.

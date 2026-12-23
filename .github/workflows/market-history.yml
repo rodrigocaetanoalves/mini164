@@ -1,0 +1,58 @@
+# Daily Mercari sold read and combined market-value snapshot.
+# Needs no secret. Writes p/mercari_sold.json, p/market_history.json and
+# p/mercari_rotation.json. Rotates through every catalogue code, every brand
+# and every scale, Mini GT first. Does not apply database migrations.
+name: Market value history
+
+on:
+  schedule:
+    - cron: '40 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: market-history
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read the next slice of sold Mercari Japan listings
+        run: |
+          python3 tools/mercari_sold_reader.py \
+            --catalogue catalogue_publish.txt \
+            --rotate --limit-codes 80 \
+            --limit-items 160 \
+            --rotation-state p/mercari_rotation.json \
+            --out p/mercari_sold.json \
+            --report /tmp/mercari_sold_report.json
+
+      - name: Snapshot combined daily, monthly and yearly history
+        run: |
+          python3 tools/snapshot_market_history.py \
+            --prices p/prices.json \
+            --mercari p/mercari_sold.json \
+            --out p/market_history.json
+
+      - name: Commit the snapshot when it changed
+        run: |
+          git config user.name "mymini164-history"
+          git config user.email "support@mymini164.com"
+          git add p/mercari_sold.json p/market_history.json p/mercari_rotation.json
+          if git diff --cached --quiet; then
+            echo "no history change"
+            exit 0
+          fi
+          git commit -m "Refresh combined market value history"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

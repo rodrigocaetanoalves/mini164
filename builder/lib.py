@@ -24,6 +24,8 @@ CATALOGUE_FILES = (
     'extra.json',
     'rarity.json',
     'prices.json',
+    'mercari_sold.json',
+    'market_history.json',
     'version_images.json',
     'i.manifest.json',
     'mini164-favicon-32.png',
