@@ -10638,6 +10638,6 @@ Shelf 104048 to 104659 (611 added). Bundle `p/app-fb1896adbd6e.js`. Maker `Lione
 
 ## 24 December 2026: clean combined batches 2-4
 
-Shelf 104659 to 105131 (472 added). Bundle `p/app-0116f5b5b00c.js`. Source rows are the 477 verified `group_id` values from the 24 December 2026 shop sweep. Five of those rows were held because they clash with a live catalogue number or with another row in the same set: `17777`, `17486`, `17346`, `2943`, `2567`. Review CSVs: `handover/clean_combined_batches_2_4/combined_clean.csv`, `held_rows.csv`, `photo_less_rows.csv`.
+Shelf 104659 to 104996 (337 added). Bundle `p/app-727c0e5f5f05.js`. Source rows are the 477 verified `group_id` values from the 24 December 2026 shop sweep. Five of those rows were held because they clash with a live catalogue number or with another row in the same set: `17777`, `17486`, `17346`, `2943`, `2567`. A later review removed 135 rows whose maker code was not confirmed by two independent shops. The four Vanguards rows `VA04100`, `VA06613`, `VA19000` and `VA54000` use `br` `Corgi 1/43` and `bs` `["Corgi"]`. Review CSVs: `handover/clean_combined_batches_2_4/combined_clean.csv`, `removed_review_rows.csv`, `held_rows.csv`, `photo_less_rows.csv`.
 
-234 clean photographs, max side 600 px WebP, `ph` 1. The other 238 rows are in the catalogue with `ph` unset. Large WebPs are in `tools/photo-batch-combined/` and `p/large.json` was not touched. `p/prices.json` and `p/shop_titles.json` unchanged. Nothing written to Supabase.
+187 clean photographs, max side 600 px WebP, `ph` 1. The other 150 rows are in the catalogue with `ph` unset. Large WebPs are in `tools/photo-batch-combined/` and `p/large.json` was not touched. `p/prices.json` and `p/shop_titles.json` unchanged. Nothing written to Supabase.
