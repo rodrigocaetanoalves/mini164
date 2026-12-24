@@ -10627,3 +10627,11 @@ Matchbox codes follow the existing SKU convention (`JHN40`, `JKK45`). Welly uses
 SKUs: Matchbox and Welly codes are the SKUs. Hot Wheels short SKUs already aliased except `JKD87` and `JKD92`, which now point at `HW26-JKD87` and `HW26-JKD92`. No existing alias was overwritten.
 
 Barcodes stored as unique identifiers (`jan` and `BARCODES`): `0194735348275` (`HW26-JKF31`), `0194735358434` (`HW26-JKX23`), `0194735358236` (`HW26-JKX22`), `0194735347728` (`HW26-JKD87`), `0194735348251` (`HW26-JKD92`), `10735473` (`73547`). Shared assortment barcodes `0027084086263` (Matchbox C0859) and `0074299057854` (Hot Wheels mainline) were not mapped to any one car. `catalogue_releases` has no barcode column, so no schema migration was written. `public.user_cars` was not touched. `p/prices.json` unchanged.
+
+## 24 December 2026: Lionel Racing NASCAR 1:64, stage 1
+
+Shelf 104048 to 104659 (611 added). Bundle `p/app-fb1896adbd6e.js`. Maker `Lionel Racing`, series `NASCAR` in the shelf `fam` column and publish field 6, scale `1:64`. Source `shop`, matching the 15 existing Lionel Racing rows. No barcodes. `CAT_ALIAS`, `BARCODES` and `jan` unchanged. `p/prices.json` unchanged. Nothing written to Supabase.
+
+394 official lionelracing.com photographs, max side 600 px WebP. Shelf `ph` is 1 on those 394 rows and unset on the other 217. Review CSVs: `handover/lionel_nascar_164/lionel_nascar_164_clean.csv`, `dropped_rows.csv`, `photo_excluded.csv`.
+
+`C212661EERJP` is the 2026 Josh Berry #21 eero Ford Mustang, not the 2025 car. Title `Josh Berry 2026 #21 Eero NASCAR Cup Series`, marque `Ford`. Year field unset. Photograph kept: lionelracing.com has no `C212661EERJP-01.jpg` (HTTP 404); the WebP is the official 1:24 sibling image `C212623EERJP-01.jpg`, which matches the 2026 scheme. `ph` remains 1.
