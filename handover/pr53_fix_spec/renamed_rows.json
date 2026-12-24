@@ -1,0 +1,130 @@
+{
+ "ertl": {
+  "decision": "No re-key. Existing ERTL rows in builder/src/shelf.json are keyed ERT-##### (9 of 10: ERT-45470, ERT-44427, ERT-44435, ERT-46690, ERT-45901, ERT-45774, ERT-45918, ERT-61028, ERT-45904; one ERTL61030), br ERTL, bs [\"ERTL\"]. The PR keys ERT-44236, ERT-45510, ERT-85023 already follow that. All three are removed anyway because only rainbowrailways shows the ERTL number.",
+  "rows": [
+   {
+    "group_id": "RR20",
+    "old_n": "ERT-44236",
+    "new_n": "ERT-44236",
+    "old_br": "ERTL",
+    "new_br": "ERTL",
+    "old_bs": [
+     "ERTL"
+    ],
+    "new_bs": [
+     "ERTL"
+    ],
+    "photo_rename_needed": "no",
+    "survives": false
+   },
+   {
+    "group_id": "RR30",
+    "old_n": "ERT-45510",
+    "new_n": "ERT-45510",
+    "old_br": "ERTL",
+    "new_br": "ERTL",
+    "old_bs": [
+     "ERTL"
+    ],
+    "new_bs": [
+     "ERTL"
+    ],
+    "photo_rename_needed": "no",
+    "survives": false
+   },
+   {
+    "group_id": "RR40",
+    "old_n": "ERT-85023",
+    "new_n": "ERT-85023",
+    "old_br": "ERTL",
+    "new_br": "ERTL",
+    "old_bs": [
+     "ERTL"
+    ],
+    "new_bs": [
+     "ERTL"
+    ],
+    "photo_rename_needed": "no",
+    "survives": false
+   }
+  ],
+  "clash_with_existing_n_or_CAT_ALIAS": "none (44236, 45510, 85023, ERT-44236 not present)"
+ },
+ "vanguards": {
+  "decision": "Keep all 4. n already uses the VA codes that existing Vanguards rows use, so n is unchanged and no photo rename. Change br from \"Vanguards\" to \"Corgi 1/43\" and bs from [\"Vanguards\"] to [\"Corgi\"], matching the 294 existing Corgi VA 1:43 rows (2 VA rows at 1:64 use \"Corgi 1/64\").",
+  "rows": [
+   {
+    "group_id": "2501",
+    "old_n": "VA04100",
+    "new_n": "VA04100",
+    "old_br": "Vanguards",
+    "new_br": "Corgi 1/43",
+    "old_bs": [
+     "Vanguards"
+    ],
+    "new_bs": [
+     "Corgi"
+    ],
+    "photo_rename_needed": "no",
+    "survives": true,
+    "confirming_shops": "dazsmodels; schaalmodelshop"
+   },
+   {
+    "group_id": "2803",
+    "old_n": "VA06613",
+    "new_n": "VA06613",
+    "old_br": "Vanguards",
+    "new_br": "Corgi 1/43",
+    "old_bs": [
+     "Vanguards"
+    ],
+    "new_bs": [
+     "Corgi"
+    ],
+    "photo_rename_needed": "no",
+    "survives": true,
+    "confirming_shops": "dazsmodels; schaalmodelshop"
+   },
+   {
+    "group_id": "2499",
+    "old_n": "VA19000",
+    "new_n": "VA19000",
+    "old_br": "Vanguards",
+    "new_br": "Corgi 1/43",
+    "old_bs": [
+     "Vanguards"
+    ],
+    "new_bs": [
+     "Corgi"
+    ],
+    "photo_rename_needed": "no",
+    "survives": true,
+    "confirming_shops": "dazsmodels; schaalmodelshop"
+   },
+   {
+    "group_id": "2547",
+    "old_n": "VA54000",
+    "new_n": "VA54000",
+    "old_br": "Vanguards",
+    "new_br": "Corgi 1/43",
+    "old_bs": [
+     "Vanguards"
+    ],
+    "new_bs": [
+     "Corgi"
+    ],
+    "photo_rename_needed": "no",
+    "survives": true,
+    "confirming_shops": "dazsmodels; schaalmodelshop"
+   }
+  ],
+  "clash_with_existing_n_or_CAT_ALIAS": "none (VA04100, VA06613, VA19000, VA54000 not present in shelf.json or CAT_ALIAS)"
+ },
+ "recommended_extra_not_requested": {
+  "group_id": "308",
+  "n": "GT573",
+  "issue": "Labelled M2 Machines, but carchamp listing says Fabrikant: GT-Spirit, GT573, BMW M2 AC Schnitzer ACS2 Sport Polizei 1:18. Code GT573 is confirmed by automania and carchamp, so the row passes gate (a), but the maker label is wrong.",
+  "proposal": "Change br and bs from M2 Machines to \"GT Spirit\" (existing GT Spirit rows all use br/bs \"GT Spirit\"; GT573 itself is not in the catalogue, GT570-GT579 neighbours exist). n GT573 unchanged, no photo rename.",
+  "needs": "Claude Code decision"
+ }
+}
