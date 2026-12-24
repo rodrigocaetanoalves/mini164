@@ -10635,3 +10635,9 @@ Shelf 104048 to 104659 (611 added). Bundle `p/app-fb1896adbd6e.js`. Maker `Lione
 394 official lionelracing.com photographs, max side 600 px WebP. Shelf `ph` is 1 on those 394 rows and unset on the other 217. Review CSVs: `handover/lionel_nascar_164/lionel_nascar_164_clean.csv`, `dropped_rows.csv`, `photo_excluded.csv`.
 
 `C212661EERJP` is the 2026 Josh Berry #21 eero Ford Mustang, not the 2025 car. Title `Josh Berry 2026 #21 Eero NASCAR Cup Series`, marque `Ford`. Year field unset. Photograph kept: lionelracing.com has no `C212661EERJP-01.jpg` (HTTP 404); the WebP is the official 1:24 sibling image `C212623EERJP-01.jpg`, which matches the 2026 scheme. `ph` remains 1.
+
+## 24 December 2026: clean combined batches 2-4
+
+Shelf 104659 to 104990 (331 added). Bundle `p/app-94555e5c7f8f.js`. Source rows are the 477 verified `group_id` values from the 24 December 2026 shop sweep. Five of those rows were held because they clash with a live catalogue number or with another row in the same set: `17777`, `17486`, `17346`, `2943`, `2567`. A later review removed 135 rows whose maker code was not confirmed by two independent shops, then removed `OT1271` and `OT890` as duplicates of live `OTT1271` and `OTT890`, and held `M295`, `4642102`, `MOT79155` and `MJS46`. `GT573` is filed as `GT Spirit`. `G093` is scale `1:12`. The Muscle Machines rows `15573RD`, `15585BO` and `15588BO` use `br` `Maisto` and `bs` `["Maisto"]`. The four Vanguards rows use `br` `Corgi 1/43` and `bs` `["Corgi"]`. Review CSVs: `handover/clean_combined_batches_2_4/combined_clean.csv`, `removed_review_rows.csv`, `needs_a_look.csv`, `held_rows.csv`, `photo_less_rows.csv`.
+
+183 clean photographs, max side 600 px WebP, `ph` 1. The other 148 rows are in the catalogue with `ph` unset. Large WebPs are in `tools/photo-batch-combined/` and `p/large.json` was not touched. `p/prices.json` and `p/shop_titles.json` unchanged. Nothing written to Supabase.
