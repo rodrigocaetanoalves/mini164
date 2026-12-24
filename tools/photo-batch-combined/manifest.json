@@ -1,15 +1,14 @@
 {
   "summary": {
-    "total_rows": 337,
-    "photos_fetched": 254,
-    "clean_photos": 187,
-    "photo_less": 150,
-    "small_source_only": 27,
-    "large_count": 187,
-    "large_total_bytes": 10194114,
+    "total_rows": 331,
+    "clean_photos": 183,
+    "photo_less": 148,
+    "small_source_only": 24,
+    "large_count": 183,
+    "large_total_bytes": 10114110,
     "host_refusals": [],
-    "removed_rows": 135,
-    "removed_photos": 47
+    "removed_rows": 137,
+    "held_rows": 4
   },
   "items": [
     {
@@ -821,21 +820,6 @@
       "source_height": 800,
       "small": false,
       "note": ""
-    },
-    {
-      "car_number": "MJS46",
-      "brand": "M2 Machines",
-      "scale": "1:64",
-      "title": "1973 Chevrolet K5 Blazer Open Top 4x4 Holley, grey",
-      "source_url": "https://diecast64.gr/wp-content/uploads/2024/08/MJS46-1-e1722590144887.jpg",
-      "width": 570,
-      "height": 385,
-      "bytes": 23386,
-      "sha256": "4ab0366c804c760ab46f90b72c5d019ff03919a42229bb16814a3382eb699e7f",
-      "source_width": 570,
-      "source_height": 385,
-      "small": true,
-      "note": "source longest side 570 px, below 900 px; not upscaled"
     },
     {
       "car_number": "JLCG026-B5",
@@ -2098,21 +2082,6 @@
       "note": "source longest side 800 px, below 900 px; not upscaled"
     },
     {
-      "car_number": "4642102",
-      "brand": "Magazine Model",
-      "scale": "1:72",
-      "title": "Bedford VAL Wallace Arnold, light yellow",
-      "source_url": "https://diecast64.gr/wp-content/uploads/2025/12/4642102.jpg",
-      "width": 640,
-      "height": 470,
-      "bytes": 21754,
-      "sha256": "6633680d3ddbd80283b3caf198b523cf80cbf0f8bfad3823999fed4559ade071",
-      "source_width": 640,
-      "source_height": 470,
-      "small": true,
-      "note": "source longest side 640 px, below 900 px; not upscaled"
-    },
-    {
       "car_number": "MOT73111TC",
       "brand": "Motor Max",
       "scale": "1:18",
@@ -2126,21 +2095,6 @@
       "source_height": 567,
       "small": true,
       "note": "source longest side 800 px, below 900 px; not upscaled"
-    },
-    {
-      "car_number": "MOT79155",
-      "brand": "Motor Max",
-      "scale": "1:18",
-      "title": "Motormax - Lamborghini Reventon - Met. Grey",
-      "source_url": "https://fireflyhobbies.co.za/wp-content/uploads/2025/05/79155.jpg",
-      "width": 1000,
-      "height": 616,
-      "bytes": 22666,
-      "sha256": "157f5d2e49cc666533d32e39cc3d4b2002dd2e45675bc32fad93a497b53c39df",
-      "source_width": 1000,
-      "source_height": 616,
-      "small": false,
-      "note": ""
     },
     {
       "car_number": "G077",
@@ -2175,7 +2129,7 @@
     {
       "car_number": "G093",
       "brand": "Otto Mobile",
-      "scale": "1:18",
+      "scale": "1:12",
       "title": "Fiat 131 Abarth M Alen Rallye Portugal 1978 OttoMobile",
       "source_url": "https://carchamp.nl/wp-content/uploads/2025/09/Fiat-131-Abarth-M-Alen-Rallye-Portugal-1978-118-OttoMobile-G093.jpg",
       "width": 1200,
@@ -2623,21 +2577,6 @@
       "note": ""
     },
     {
-      "car_number": "OT890",
-      "brand": "Otto Mobile",
-      "scale": "1:18",
-      "title": "Honda Civic Type R (Rally Red) OttoMobile",
-      "source_url": "https://carchamp.nl/wp-content/uploads/2024/03/honda-civic-type-r-gt-fk8-euro-spec.webp",
-      "width": 570,
-      "height": 374,
-      "bytes": 12198,
-      "sha256": "8ff0da6058d1c1c5e54b755c3886d160388514ad770594f9a4df59ae527a31e8",
-      "source_width": 570,
-      "source_height": 374,
-      "small": true,
-      "note": "source longest side 570 px, below 900 px; not upscaled"
-    },
-    {
       "car_number": "TM1885G",
       "brand": "Tecnomodel",
       "scale": "1:18",
@@ -2774,7 +2713,7 @@
     },
     {
       "car_number": "GT573",
-      "brand": "M2 Machines",
+      "brand": "GT Spirit",
       "scale": "1:18",
       "title": "AC SCHNITZER ACS2 SPORT POLIZEI 2024",
       "source_url": "https://carchamp.nl/wp-content/uploads/2025/11/BMW-M2-AC-Schnitzer-ACS2-Sport-Polizei-118-GT-Spirit-GT573.jpg",

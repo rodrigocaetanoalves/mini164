@@ -104704,9 +104704,9 @@ WX92565RBLSVCS|Lionel Racing|Lionel Racing|Other|1:64|NASCAR|1|0|0||||0
 WX92661NAPCLBD|Lionel Racing|Lionel Racing|Chevrolet|1:64|NASCAR|1|0|0||||0
 15559|Maisto|Maisto|Ford|1:64||1|0|0||||0
 15567RD|Maisto|Maisto|Chevrolet|1:64||1|0|0||||0
-15573RD|Muscle Machines|Muscle Machines|Toyota|1:64||1|0|0||||0
-15585BO|Muscle Machines|Muscle Machines|Toyota|1:64||1|0|0||||0
-15588BO|Muscle Machines|Muscle Machines|Nissan|1:64||1|0|0||||0
+15573RD|Maisto|Maisto|Toyota|1:64||1|0|0||||0
+15585BO|Maisto|Maisto|Toyota|1:64||1|0|0||||0
+15588BO|Maisto|Maisto|Nissan|1:64||1|0|0||||0
 18-11052MBL|Bburago 1/18|Bburago|Lamborghini|1:18||1|0|0||||0
 18-16020W|Bburago 1/18|Bburago|Ferrari|1:18||1|0|0||||0
 18-16303D|Bburago 1/18|Bburago|Ferrari|1:18||1|0|0||||0
@@ -104743,7 +104743,6 @@ WX92661NAPCLBD|Lionel Racing|Lionel Racing|Chevrolet|1:64|NASCAR|1|0|0||||0
 430062021|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
 430102115|Minichamps 1/43|Minichamps|Bugatti|1:43||1|0|0||||0
 44865-A|Greenlight|Greenlight|Plymouth|1:64||1|0|0||||0
-4642102|Magazine Model|Magazine Model|Bedford|1:72||1|0|0||||0
 51457A|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 51457B|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 79344|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
@@ -104787,12 +104786,12 @@ CP7943|Auto World|Auto World|Dodge|1:64||1|0|0||||0
 F134-86|Frontiart|Frontiart|Koenigsegg|1:8||1|0|0||||0
 G077|Otto Mobile|Otto Mobile|BMW|1:12||1|0|0||||0
 G092|Otto Mobile|Otto Mobile|Subaru|1:12||1|0|0||||0
-G093|Otto Mobile|Otto Mobile|Fiat|1:18||1|0|0||||0
+G093|Otto Mobile|Otto Mobile|Fiat|1:12||1|0|0||||0
 G099|Otto Mobile|Otto Mobile|Volkswagen|1:12||1|0|0||||0
 GKK97|Matchbox|Matchbox|MINI|1:64||1|0|0||||0
 GL-124-85073|Greenlight|Greenlight|Ford|1:24||1|0|0||||0
 GT1005|GT Spirit|GT Spirit|Porsche|1:18||1|0|0||||0
-GT573|M2 Machines|M2 Machines|BMW|1:18||1|0|0||||0
+GT573|GT Spirit|GT Spirit|BMW|1:18||1|0|0||||0
 GTS800803|GT Spirit|GT Spirit|Shelby|1:8||1|0|0||||0
 GTS801302|GT Spirit|GT Spirit|Koenigsegg|1:8||1|0|0||||0
 GTS802401|GT Spirit|GT Spirit|Mercedes-Benz|1:8||1|0|0||||0
@@ -104934,7 +104933,6 @@ M266|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M267|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M268|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M281|CMC|CMC|Maserati|1:18||1|0|0||||0
-M295|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
 M297|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M301|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M302|CMC|CMC|Ferrari|1:18||1|0|0||||0
@@ -104950,9 +104948,7 @@ M6020-SC1|Amalgam|Amalgam|McLaren|1:18||1|0|0||||0
 MCG181011|Model Car Group|Model Car Group|Opel|1:18||1|0|0||||0
 MCG18420|Model Car Group|Model Car Group|Ford|1:18||1|0|0||||0
 MCG18650R|Model Car Group|Model Car Group|Opel|1:18||1|0|0||||0
-MJS46|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 MOT73111TC|Motor Max|Motor Max|Chevrolet|1:18||1|0|0||||0
-MOT79155|Motor Max|Motor Max|Lamborghini|1:18||1|0|0||||0
 OT1010|Otto Mobile|Otto Mobile|Ford|1:18||1|0|0||||0
 OT1011|Otto Mobile|Otto Mobile|Ford|1:18||1|0|0||||0
 OT1060|Otto Mobile|Otto Mobile|Hyundai|1:18||1|0|0||||0
@@ -104990,14 +104986,12 @@ OT1252|Otto Mobile|Otto Mobile|Porsche|1:18||1|0|0||||0
 OT1261|Otto Mobile|Otto Mobile|Honda|1:18||1|0|0||||0
 OT1262|Otto Mobile|Otto Mobile|Volkswagen|1:18||1|0|0||||0
 OT1268|Otto Mobile|Otto Mobile|Renault|1:18||1|0|0||||0
-OT1271|Otto Mobile|Otto Mobile|Ford|1:18||1|0|0||||0
 OT1314|Otto Mobile|Otto Mobile|Audi|1:18||1|0|0||||0
 OT440|Otto Mobile|Otto Mobile|Honda|1:18||1|0|0||||0
 OT469|Otto Mobile|Otto Mobile|Porsche|1:18||1|0|0||||0
 OT475|Otto Mobile|Otto Mobile|Mitsubishi|1:18||1|0|0||||0
 OT488|Otto Mobile|Otto Mobile|Volkswagen|1:18||1|0|0||||0
 OT495|Otto Mobile|Otto Mobile|Suzuki|1:18||1|0|0||||0
-OT890|Otto Mobile|Otto Mobile|Honda|1:18||1|0|0||||0
 OT992|Otto Mobile|Otto Mobile|Audi|1:18||1|0|0||||0
 OT993|Otto Mobile|Otto Mobile|Nissan|1:18||1|0|0||||0
 P18168NM|BBR|BBR|Ferrari|1:18||1|0|0||||0

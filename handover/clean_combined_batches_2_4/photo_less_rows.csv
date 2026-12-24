@@ -43,9 +43,9 @@ group_id,code,brand,title,scale,shops,source_url,reason
 7171,JBW84,Matchbox,Matchbox - 2023 Audi RS6 Avant - 2025 Moving Parts,1:64,einszu64; hotwheelsspain,,only watermarked-host photo URLs
 7061,CP7923,Auto World,Auto World - 1966 Ford GT40 #25 (Oro) - Exclusivo OK Toys y NITRO XGT,1:64,auta164; hotwheelsspain,,only watermarked-host photo URLs
 11491,CA646314,Cool ART,Cool ART Nissan Skyline R34 Blue #92,1:64,einszu64; lot57supplies,,only watermarked-host photo URLs
-7209,15588BO,Muscle Machines,Muscle Machines - Liberty Walk 1999 Nissan Skyline GT-R R34 - Blackout Edition - Series 8 #48,1:64,hotwheelsspain; houseofcarsvirginia,,only watermarked-host photo URLs
-7215,15573RD,Muscle Machines,Muscle Machines - 1995 Toyota Supra (MK4) Limited Edition - Red,1:64,hotwheelsspain; houseofcarsvirginia,,only watermarked-host photo URLs
-7210,15585BO,Muscle Machines,Muscle Machines - 1995-97 Toyota Supra MK4 - Blackout Edition - Series 8 #45,1:64,hotwheelsspain; houseofcarsvirginia,,only watermarked-host photo URLs
+7209,15588BO,Maisto,Muscle Machines - Liberty Walk 1999 Nissan Skyline GT-R R34 - Blackout Edition - Series 8 #48,1:64,hotwheelsspain; houseofcarsvirginia,,only watermarked-host photo URLs
+7215,15573RD,Maisto,Muscle Machines - 1995 Toyota Supra (MK4) Limited Edition - Red,1:64,hotwheelsspain; houseofcarsvirginia,,only watermarked-host photo URLs
+7210,15585BO,Maisto,Muscle Machines - 1995-97 Toyota Supra MK4 - Blackout Edition - Series 8 #45,1:64,hotwheelsspain; houseofcarsvirginia,,only watermarked-host photo URLs
 16949,GL-124-85073,Greenlight,1969 Ford F-100 with Bed Cover / Goodyear Tires,1:24,fireflyhobbies; modelmatic,,only watermarked-host photo URLs
 18017,18-11052MBL,Bburago 1/18,Bburago Lamborghini Temerario Matt Blue 2024 Diecast Model,1:18,darlingtondiecast; modeluniverse,,only watermarked-host photo URLs
 8962,18-16020W,Bburago 1/18,Ferrari SF90 XX STRADALE 2024 - BIANCO ARTICO - WHITE MET ORANGE BLACK,1:18,imodels; modeluniverse,,only watermarked-host photo URLs
@@ -68,7 +68,6 @@ group_id,code,brand,title,scale,shops,source_url,reason
 287,M205,CMC,Mercedes-Benz 600 Pullman (W100) Landaulet,1:18,automania; modelcars24; modellbiler,,only watermarked-host photo URLs
 288,M217,CMC,Mercedes-Benz 600 Pullman Limousine Landaulet Beige/Brown Two-tone Livery,1:18,automania; modellbiler; modeluniverse,,only watermarked-host photo URLs
 260,M262,CMC,"Ferrari 250 LM, Reims 12h 1964, #8, Chassis 5909, Surtees/Bandini, RHD",1:18,automania; imodels,,only watermarked-host photo URLs
-268,M295,CMC,"MERCEDES BENZ 300 SL, W198, ROADSTER, OPEN RACING VERSION",1:18,automania; modelcars24,https://www.modelcars24.de/wp-content/uploads/2026/02/Prototype_M295.jpg,prototype photograph
 248,M297,CMC,"Ferrari 250 LM, Clear finish",1:18,automania; imodels,,only watermarked-host photo URLs
 269,M311,CMC,"MERCEDES BENZ 500K SPEZIAL ROADSTER, RED",1:18,automania; modelcars24,https://www.modelcars24.de/wp-content/uploads/2026/02/M311_web.jpg,"similar-illustration photo, not confirmed as this release"
 271,M312,CMC,"MERCEDES BENZ 500K SPEZIAL ROADSTER, WHITE",1:18,automania; modelcars24,https://www.modelcars24.de/wp-content/uploads/2026/02/M312_web.jpg,"similar-illustration photo, not confirmed as this release"
@@ -148,4 +147,3 @@ group_id,code,brand,title,scale,shops,source_url,reason
 2285,MCG181011,Model Car Group,Model Car Group Opel Kadett C2 4 door Blue Ref,1:18,dazsmodels; imodels,,only watermarked-host photo URLs
 2715,OT1010,Otto Mobile,OTTO Ford Focus RS MK2 Le Mans Blue 2010,1:18,dazsmodels; modeluniverse,,only watermarked-host photo URLs
 2714,OT1011,Otto Mobile,OTTO Ford Focus RS MK2 Le Mans Orange/Blue 2010,1:18,dazsmodels; modeluniverse,,only watermarked-host photo URLs
-2286,OT1271,Otto Mobile,OTTO Ford Fiesta Mk1 1600 Gr2 #15 R.Clark Rallye Monte Carlo 1979,1:18,dazsmodels; imodels; modeluniverse,,only watermarked-host photo URLs
