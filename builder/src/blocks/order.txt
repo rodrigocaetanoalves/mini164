@@ -51,3 +51,4 @@
 51-feature-ai-scan.html
 52-feature-market-history.html
 53-feature-news-drafts.html
+54-feature-car-page-large-photo.html
