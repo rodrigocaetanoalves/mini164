@@ -8049,5 +8049,147 @@ html.m164-plana-free #m164mvh .mvhbig,html.m164-plana-free #m164mvh table,html.m
 })();
 </script>
 <!-- /FEATURE NEWS DRAFTS -->
+<!-- FEATURE CAR PAGE LARGE PHOTO (24 Dec 2026, Lead Developer, for Claude Code review): reads p/large.json once ({"v":1,"base":"...","n":[car numbers]}). If that file is missing, not ok, not JSON or the wrong shape, nothing happens. On the car page only, when the open car is listed in n and its main picture (#bigimg) is showing its own small photo p/i/<car number>.webp, the large photo base + encodeURIComponent(car number) + ".webp" is loaded in the background and swapped into the main picture only once it has loaded. The small photo stays while it loads and if it fails. Before swapping it checks again that the car page is still open on the same car, that it is the same picture element, and that the picture still shows that car's small photo, so a late load never lands on another car or on another gallery photo. If the app puts the small photo back (repaintPhotos) or the gallery returns to the first photo, the large one is put back from the browser cache. Grids, lists, search results, thumbnails and the full screen view are not touched. Does nothing until p/large.json is published. Undo: delete everything between the two FEATURE CAR PAGE LARGE PHOTO markers. -->
+<script>
+(function(){
+  var URL_INDEX = "p/large.json";
+  var index = null;      /* {base: string, set: object} once a valid index is read */
+  var ready = false;     /* the index fetch has finished, one way or another */
+  var loaded = {};       /* large photo addresses that loaded */
+  var failed = {};       /* large photo addresses that failed, not tried again */
+  var loading = {};      /* large photo addresses being loaded now */
+  var pending = false;
+
+  function readIndex(j){
+    if(!j || typeof j !== "object" || Array.isArray(j)) return null;
+    if(j.v !== 1) return null;
+    if(typeof j.base !== "string" || !/^https:\/\/[^\s]+\/$/.test(j.base)) return null;
+    if(!Array.isArray(j.n)) return null;
+    var set = Object.create(null), count = 0;
+    for(var i = 0; i < j.n.length; i++){
+      var x = j.n[i];
+      if(typeof x !== "string" || !x) return null;
+      set[x] = 1; count++;
+    }
+    return {base: j.base, set: set, count: count};
+  }
+
+  function loadIndex(){
+    if(typeof fetch !== "function"){ ready = true; return; }
+    var p;
+    try{ p = fetch(URL_INDEX, {cache: "no-cache"}); }catch(e){ ready = true; return; }
+    p.then(function(r){
+      if(!r || !r.ok) return null;
+      return r.text();
+    }).then(function(t){
+      if(typeof t !== "string") return;
+      var j = null;
+      try{ j = JSON.parse(t); }catch(e){ return; }
+      index = readIndex(j);
+    }).catch(function(){
+    }).then(function(){
+      ready = true;
+      schedule();
+    });
+  }
+
+  function openCar(){
+    try{
+      var mask = document.getElementById("mask");
+      if(!mask || !mask.classList.contains("on")) return null;
+      if(typeof OPEN_AT === "undefined" || !(OPEN_AT > -1)) return null;
+      if(typeof current === "undefined" || !current || !current[OPEN_AT]) return null;
+      var d = current[OPEN_AT];
+      return (d && typeof d.n === "string" && d.n) ? d : null;
+    }catch(e){ return null; }
+  }
+
+  function mainPicture(){
+    var modal = document.getElementById("modal");
+    if(!modal) return null;
+    var big = modal.querySelector(":scope > .big > img#bigimg");
+    return big || null;
+  }
+
+  function smallSrc(n){ return "p/i/" + n + ".webp"; }
+
+  function showsSmall(img, n){
+    var src = img.getAttribute("src") || "";
+    if(src === smallSrc(n)) return true;
+    try{
+      var u = new URL(src, location.href);
+      return u.origin === location.origin && decodeURIComponent(u.pathname).slice(-(smallSrc(n).length + 1)) === "/" + smallSrc(n);
+    }catch(e){ return false; }
+  }
+
+  function largeSrc(n){ return index.base + encodeURIComponent(n) + ".webp"; }
+
+  /* Swap only if everything is still as it was when the load started. */
+  function swapIfStill(img, n, url){
+    try{
+      if(!loaded[url]) return;
+      var d = openCar();
+      if(!d || d.n !== n) return;
+      if(mainPicture() !== img || !img.isConnected) return;
+      if(img.getAttribute("data-failed")) return;
+      if(!showsSmall(img, n)) return;
+      img.removeAttribute("data-remote");
+      img.setAttribute("data-large", n);
+      img.src = url;
+    }catch(e){}
+  }
+
+  function check(){
+    pending = false;
+    if(!ready || !index) return;
+    var d = openCar();
+    if(!d || !index.set[d.n]) return;
+    var img = mainPicture();
+    if(!img || img.getAttribute("data-failed")) return;
+    var n = d.n;
+    if(!showsSmall(img, n)) return;
+    var url = largeSrc(n);
+    if(failed[url]) return;
+    if(loaded[url]){ swapIfStill(img, n, url); return; }
+    if(loading[url]) return;
+    loading[url] = 1;
+    var pre = new Image();
+    pre.onload = function(){
+      delete loading[url];
+      if(!(pre.naturalWidth > 0)){ failed[url] = 1; return; }
+      loaded[url] = 1;
+      swapIfStill(img, n, url);
+      schedule();
+    };
+    pre.onerror = function(){
+      delete loading[url];
+      failed[url] = 1;
+    };
+    pre.decoding = "async";
+    pre.src = url;
+  }
+
+  function schedule(){
+    if(pending) return;
+    pending = true;
+    if(typeof requestAnimationFrame === "function") requestAnimationFrame(check);
+    else setTimeout(check, 16);
+  }
+
+  function start(){
+    if(typeof MutationObserver === "function"){
+      new MutationObserver(schedule).observe(document.documentElement, {
+        subtree: true, childList: true, attributes: true,
+        attributeFilter: ["src", "class", "hidden"]
+      });
+    }
+    loadIndex();
+  }
+
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
+</script>
+<!-- /FEATURE CAR PAGE LARGE PHOTO -->
 </body>
 </html>
