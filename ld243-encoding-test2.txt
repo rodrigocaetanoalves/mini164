@@ -1,2 +1,0 @@
-a &quot; b &amp; c &lt; d &gt; e &apos; f &#39; g &middot;
-h <i>tag</i> &AMP;
