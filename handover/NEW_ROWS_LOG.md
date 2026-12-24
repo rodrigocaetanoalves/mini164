@@ -10635,3 +10635,9 @@ Shelf 104048 to 104659 (611 added). Bundle `p/app-fb1896adbd6e.js`. Maker `Lione
 394 official lionelracing.com photographs, max side 600 px WebP. Shelf `ph` is 1 on those 394 rows and unset on the other 217. Review CSVs: `handover/lionel_nascar_164/lionel_nascar_164_clean.csv`, `dropped_rows.csv`, `photo_excluded.csv`.
 
 `C212661EERJP` is the 2026 Josh Berry #21 eero Ford Mustang, not the 2025 car. Title `Josh Berry 2026 #21 Eero NASCAR Cup Series`, marque `Ford`. Year field unset. Photograph kept: lionelracing.com has no `C212661EERJP-01.jpg` (HTTP 404); the WebP is the official 1:24 sibling image `C212623EERJP-01.jpg`, which matches the 2026 scheme. `ph` remains 1.
+
+## 24 December 2026: clean missing models Batch 1, Edicola
+
+Shelf 104659 to 105270 (611 added). Bundle `p/app-b659912c2775.js`. Maker `Edicola`, `bs` `["Edicola"]`, matching the unsuffixed partwork convention used by Altaya, DeAgostini, Hachette and Atlas Editions. Edicola had no existing live rows, so no second maker spelling was created. Scales: 1:43 371, 1:24 190, 1:18 23, 1:48 14, 1:64 9, 1:72 2, 1:10 1, 1:50 1. Source `shop`. `CAT_ALIAS`, `BARCODES` and `jan` unchanged. `p/prices.json`, `p/shop_titles.json` and `p/large.json` unchanged.
+
+One verified model photograph: `PX150` Vespa PX150 1998 Green, from Darlington Diecast, `ph` 1. The other 610 source photos are imodels.com.pl images carrying a `modelcarswholesale.com` watermark, so those rows are in the catalogue with `ph` unset. Large photo stored under `tools/photo-batch-1-edicola/`. Review CSVs: `handover/clean_batch_1_edicola/`.

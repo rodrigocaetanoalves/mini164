@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "total_rows": 611,
+    "photos_fetched": 611,
+    "clean_photos": 1,
+    "watermarked_omitted": 610,
+    "failed": 0,
+    "real_car_skipped": 0,
+    "small_source_only": 1,
+    "large_count": 1,
+    "large_total_bytes": 10796
+  },
+  "items": [
+    {
+      "car_number": "PX150",
+      "brand": "Edicola",
+      "scale": "1:18",
+      "title": "Vespa PX150 1998 Green",
+      "source_url": "https://www.darlingtondiecast.co.uk/wp-content/uploads/2024/12/IMG_6742-scaled.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 10796,
+      "sha256": "300491c5166fc75f7b286c53fe5f7621af6681f86575fe561285aa91b7aa801e",
+      "source_width": 600,
+      "source_height": 400,
+      "small": true,
+      "note": "source longest side 600 px, below 900 px; not upscaled"
+    }
+  ]
+}
