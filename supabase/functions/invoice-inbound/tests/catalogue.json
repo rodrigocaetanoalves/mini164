@@ -1,0 +1,32 @@
+{
+  "releases": [
+    {"car_number":"28090-D","brand":"Black Bandit","brands":["Greenlight"]},
+    {"car_number":"29997","brand":"Greenlight","brands":["Greenlight"]},
+    {"car_number":"37240-D","brand":"Greenlight","brands":["Greenlight"]},
+    {"car_number":"BBRFER64050","brand":"BBR","brands":["BBR"]},
+    {"car_number":"BBRFER64052","brand":"BBR","brands":["BBR"]},
+    {"car_number":"IN64-LBWKF40-COLLET","brand":"Inno64","brands":["Inno64"]},
+    {"car_number":"IN64-R50-XMAS24","brand":"Inno64","brands":["Inno64"]},
+    {"car_number":"LCD64035-GR","brand":"LCD Models","brands":["LCD Models"]},
+    {"car_number":"LCD64035GR","brand":"LCD Models","brands":["LCD Models"]},
+    {"car_number":"MAG-NZ03","brand":"Altaya","brands":["Altaya"]},
+    {"car_number":"MAGNZ03","brand":"Magazine Model","brands":["Magazine Model"]},
+    {"car_number":"MGT00026-L","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"MGT00057","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"MGT00107","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"MGT00737","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"MGT00849","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"MGT01087","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"MGT01131","brand":"Mini GT","brands":["Mini GT"]},
+    {"car_number":"PR64-CRUZE-12MWTCC20","brand":"Pop Race","brands":["Pop Race"]},
+    {"car_number":"PR640148","brand":"Pop Race","brands":["Pop Race"]},
+    {"car_number":"PR640436","brand":"Pop Race","brands":["Pop Race"]},
+    {"car_number":"PR640562","brand":"Pop Race","brands":["Pop Race"]},
+    {"car_number":"PR640563","brand":"Pop Race","brands":["Pop Race"]},
+    {"car_number":"PRDC011","brand":"Pop Race Dark Chrome","brands":["Pop Race"]},
+    {"car_number":"T64-008-4A4R","brand":"HOBBY64","brands":["Tarmac Works"]},
+    {"car_number":"XCT-T1-19","brand":"XCarToys","brands":["XCarToys"]},
+    {"car_number":"XCT-T11-9","brand":"XCarToys","brands":["XCarToys"]}
+  ],
+  "aliases": []
+}
