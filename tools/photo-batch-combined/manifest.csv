@@ -1,0 +1,235 @@
+car_number,source_url,width,height,bytes,sha256,small,note
+HW18-FKF87,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/6E02D021-44C4-423E-AA17-B82651E9AC4F.jpg?v=1788384802,900,1200,168582,ba3f4788fee38c7635c46bd5626deecf32c3df5fe9413150da053d4c52dfe846,False,
+HW19-GBB76,https://crazy4diecasts.in/wp-content/uploads/2025/04/HW-McLaren-P1-GBB76-1.jpeg,854,1200,92940,cbb91564f049debff18edbba3f0da2eaaae40b912d84325d9bbd1c8e474414a6,False,
+HW20-GJR36,https://crazy4diecasts.in/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-26-at-17.24.38.jpeg,975,1200,71774,bfb779c8bbb0e12c49d1f18d58e9a37bb8d06ba8d5a106499e38f21967c8d492,False,
+HW21-GRL79,https://diecast64.gr/wp-content/uploads/2024/07/GRL79-1.jpg,889,667,39980,dac74f1a119c8ef7b7f1d98eb3a4ee127495f14b40238b28a35a460ed87746a5,True,"source longest side 889 px, below 900 px; not upscaled"
+HW25-JCB58,https://carchamp.nl/wp-content/uploads/2025/02/Mitsubishi-Lancer-Evolution-VI-90s-Street-Scene-164-HotWheels-JCB58.jpg,1200,675,56748,655fc99fd3c6ac6651e34eec19baeec982155672aeed2503ebc95bf99a01c21c,False,
+HW25-JCB60,https://carchamp.nl/wp-content/uploads/2025/02/Toyota-Celica-GT-Four-90s-Street-Scene-164-HotWheels-JCB60.jpg,1200,675,52920,18b785d6b828d71430091872375fd5a4c1cd0b9148e7ee17cd9d768ecd610e7c,False,
+HW25-JCB73,https://crazy4diecasts.in/wp-content/uploads/2026/08/Toyota-Land-Cruiser-JCB73.jpg,630,963,128422,c7b507edc0c97ea20ffb81da856e5a3275d4b1c760b0615a83a5c782f37444c8,False,
+HW26-JHY75,https://diecast64.gr/wp-content/uploads/2025/12/JHY75-1.jpg,210,250,19984,c244238ec67bd1234fe2e3d2a1b7d11a1408da031d6a9ee2bb774bfd8504e103,True,"source longest side 250 px, below 900 px; not upscaled"
+HW26-JKX53,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_9190.jpg?v=1796833319,900,1200,88848,c95eaff3d68aec754782e2f0a7c6fe89a7b37e5731a2880f17de0b5a9f867a88,False,
+HW26-JKX94,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/C3B07009-252A-499A-A2C4-366688AC7C2F.jpg?v=1789057402,900,1200,141006,9d019d91bdb3ac5ad0422d217b844e183d0415906fd22d620bfc06c9627d2ff4,False,
+HW26-JKX99,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/FF7FFA69-EA88-40CB-B738-7D7E2151D5DB.jpg?v=1789057402,900,1200,134762,2c67fb660ca48c2fe7eed0218cf4baa1e74e19c74b8dd1bdb972452443b1125a,False,
+HW26-JKY55,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5922_4476b307-35b4-4231-acd9-35c936b99022.jpg?v=1794853487,898,1200,54302,ef2a7a785734eedacd9cddb07cf6ee89b2e2da0da470052e08165ef6ff8bdc1a,False,
+HW26-JKY58,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5924_7a768081-c574-4aef-84fd-d1e4a6e22901.jpg?v=1794853488,898,1200,64590,4ea2239520880f59954e92870829cc8e932339aeeb2e9acbefbee83a66496e23,False,
+HW26-JKY61,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5923_ceac06c6-af9e-494c-b16d-4ae788018a91.jpg?v=1794853487,899,1200,59920,1bf2e92f7290f8b61752099afb76580062b83bf540dbbcf310cac7aa62601200,False,
+HW26-JKY63,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_5925_5b19d15f-ef9e-4efc-bf28-4071a9c77186.jpg?v=1794853488,898,1200,59664,61a75da1e5bedc321b30aa9884ab76e3b4acad7946adc19234af53cac3409bcd,False,
+HW27-JPP18,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_7290_e08a1068-e73b-44b2-8735-cc527122812c.jpg?v=1797884585,898,1200,142578,602cf7a8bc3eb8eaead8980c28a721d8b5843addb9439cffc93512a7dc7b46bd,False,
+HW27-JPP62,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWHotOnes2027Mix1-1.jpg?v=1797769832,1200,1200,93524,3ee691b81ed03aa2fae38bc0f2adbbae1d5f1cf7aeadbb7a6cda91093974c0cc,False,
+HW27-JPP63,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWHotOnes2027Mix1-2.jpg?v=1797769917,1200,1200,92620,115c0abb999fd5808531e9c12d00e1712d4678f07c078093205a8dbc546eabf7,False,
+HW27-JPP65,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWHotOnes2027Mix1-4.jpg?v=1797770095,1200,1200,89638,8d2540803b8f7d78c5b4b197aabdd9ff37c21d84f95b9ead5f0eab85f442264f,False,
+HW27-JPP66,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWHotOnes2027Mix1-5.jpg?v=1797770140,1200,1200,93620,fba0f0d618c45373bbfb5e57b6a6a94287fb77a158028ae048854a2710c25606,False,
+HW27-JPP68,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWHotOnes2027Mix1-7.jpg?v=1797770251,1200,1200,97800,449ea427f8728ea7a43d6ce4a354bc65894091316e48f398d9a16722e680eb4c,False,
+HW27-JPP69,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWHotOnes2027Mix1-8.jpg?v=1797770293,1200,1200,98386,6de52186831aba105df464e43057e8d998395edc060a792f706f84af91311876,False,
+HW27-JRP75,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWModern2027-7.jpg?v=1797947847,1200,1200,146188,808f945fe41ec905181643d4916b1c3440546704f804e9aeca0c9c254b983c6a,False,
+HW27-JRP94,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWModern2027-3.jpg?v=1797947661,1200,1200,140294,f01f3696fc892c9d532f254f1178425637fc8fdc0e9a3d6da7afac1644005d7b,False,
+HW27-JRP96,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/HWModern2027-5.jpg?v=1797947785,1200,1200,103698,1094b598108e2ddb786ccf7a7be24b64d2d32556eeef04b884fb418ed6657063,False,
+11700,https://crazy4diecasts.in/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-29-at-6.37.24-PM.jpeg,711,1200,80260,f5b4516411f1352123abc36257e1652a6e6c560a33c3773b8c1ff2db9142ffcd,False,
+GKK97,https://crazy4diecasts.in/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-22-at-8.54.39-PM.jpeg,837,1200,78150,884680fdb560e29fdf8cfc6c631d557ad866da2cb600d82190e5623062f0bc42,False,
+HFP10,https://crazy4diecasts.in/wp-content/uploads/2023/09/Mach.jpg,453,711,77398,e2172b902d7105307357aadcb9c44b9e7f707720bc7759858bbdf06026824edb,True,"source longest side 711 px, below 900 px; not upscaled"
+HFP20,https://crazy4diecasts.in/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-01-at-19.23.18.jpeg,811,1200,82332,93938dc7a878ff9e924c9414991b1fe4c45d6e578bc6c00e8fec5ded91da1e58,False,
+HKW31,https://crazy4diecasts.in/wp-content/uploads/2023/09/Karma.jpg,473,710,68474,b51eba911f3b0384536c5e64961c6fb87994329bcdb197a739442a7c18bec970,True,"source longest side 710 px, below 900 px; not upscaled"
+HVW09,https://crazy4diecasts.in/wp-content/uploads/2024/11/Unimog.jpg,679,677,53538,15ca9801812bf60fd04aeedc0d1554bdbe336998ed48c5be505e0ed3d4fef665,True,"source longest side 679 px, below 900 px; not upscaled"
+HVW20,https://diecast64.gr/wp-content/uploads/2024/03/HVW20.webp,947,1200,119776,7c3af440d91a511089c4d03d56f19713ac9ed81e714dc0aa8a78350ebaa81d93,False,
+HVW24,https://crazy4diecasts.in/wp-content/uploads/2025/05/Jeep.jpg,1198,1200,93290,22a0d9826301d34f30b371d2bbc55b8473606669d91352def00e068265c0e90f,False,
+JHV21,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_0904.jpg?v=1780082681,900,1200,162826,b0497673988f14521b2049578bf1c8152b1a0bc31772bface95f89153b4058e5,False,
+JHV41,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/IMG_0906.jpg?v=1780082681,900,1200,143040,768a7ce7221b69a267ad34de27f081b516018a168faee41a2724b6878ea6aab3,False,
+JHV50,https://crazy4diecasts.in/wp-content/uploads/2025/12/BM.jpg,346,500,26936,4113780fac4e35b23c19edb50b9901aace37aa535ef328db9c768aa6cef52d9d,True,"source longest side 500 px, below 900 px; not upscaled"
+JJV98,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/7BFB53FB-A751-4338-AF87-2C405CFFF5F5.jpg?v=1786570990,900,1200,116564,d0fd53acd41d5d821a03d7a895411926a871ee8d6ef2a00f4435e33be5526c46,False,
+JJV99,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/D5668F32-42B6-4A79-961D-2FF60AF71F77.jpg?v=1786570990,900,1200,104446,c93516fe4d9409a76129b4734ea4976d8885ea2fa271c0070389baf9a9921115,False,
+30031,https://diecast64.gr/wp-content/uploads/2022/08/30031.jpeg,650,650,30946,820dda6a6c42ab85c9aec95b06e30bdffb0876e267a13e726e66e5055510cde2,True,"source longest side 650 px, below 900 px; not upscaled"
+30220,https://diecast64.gr/wp-content/uploads/2022/08/30220.jpg,225,225,7854,136326e7124cd9c2dbd03d7d7efe8b4a120e7294f54a5313ca020b9b5a6e8a41,True,"source longest side 225 px, below 900 px; not upscaled"
+30313,https://diecast64.gr/wp-content/uploads/2022/07/30313.jpg,259,194,7978,35354588fe6f98d75bbf3b2bd412015978db0633618ac0a1a659353dae72e6f2,True,"source longest side 259 px, below 900 px; not upscaled"
+38070-E,https://diecast64.gr/wp-content/uploads/2025/08/38070-E.jpg,640,470,32746,36351909ed41cf289f8ab9f04335f8e3aa13b75dfc6cf2880f3090656daf0089,True,"source longest side 640 px, below 900 px; not upscaled"
+44865-A,https://diecast64.gr/wp-content/uploads/2022/08/44865-A..jpg,191,264,7834,57ef624090760f1e2e2e4322e91136e7cc396901a2e7cb6e9fe7ce86af449982,True,"source longest side 264 px, below 900 px; not upscaled"
+20-54,https://diecast64.gr/wp-content/uploads/2022/05/R55MOON.jpg,284,177,6846,842180b6a6c3d35b2285121b1fee16ad603a5fcb2ac45b57bc7dbcc460fffb0d,True,"source longest side 284 px, below 900 px; not upscaled"
+20-56,https://diecast64.gr/wp-content/uploads/2022/05/R55-20-56.jpg,284,177,7468,3982cf9c569eaad1303dc76a850f09eb8cb8b17fc94c0f8dff1cbfd9b80f365c,True,"source longest side 284 px, below 900 px; not upscaled"
+20-86,https://diecast64.gr/wp-content/uploads/2022/05/R62-20-86.jpg,275,183,6140,97f91e0bc108ee0f341a86f5140c22524b32290d445b55577f1294d6e3ffc035,True,"source longest side 275 px, below 900 px; not upscaled"
+21-32,https://diecast64.gr/wp-content/uploads/2022/05/R58-21-32..jpg,284,177,8796,d853fd932c498f20549616f6d41df06f586c0e79d16deda8e6e638f07cfbb7a7,True,"source longest side 284 px, below 900 px; not upscaled"
+24-36,https://diecast64.gr/wp-content/uploads/2026/05/R78-24-36-scaled.jpg,1200,750,48122,13ef39297a7880d84ddc11557e0d47a0c7fbd09f63ac1d35ec983c3c59fd2764,False,
+31500-HS82,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-HS82.jpg?v=1795385821,1000,800,96168,198e665b54e2e231d4713f795f70a59e913e922c241150cba20794f5be07a525,False,
+31500-HS83,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/rn-image_picker_lib_temp_f3fec7d6-d51e-42e3-911d-f2d65151e4e4.jpg?v=1776803208,290,232,10462,d776b00e2bbb458966406ab322f4a466f66fd5e3da214556194d5ab0b22ed57f,True,"source longest side 290 px, below 900 px; not upscaled"
+31500-HS87,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-HS87.jpg?v=1796838690,1000,800,71068,1765611d0e93af916d5f1adcac6395a7878b7c1e326f517c65f4b00eebc2e1d2,False,
+31500-HS88,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-HS88_1.jpg?v=1796838963,1000,800,54742,16a8f8d4610945f9e1c26ecf21a242f83a08f7f0d186e69be77992b7334ebf1f,False,
+31500-HS89,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-HS89.jpg?v=1796839285,1000,800,81816,a7f980f4c4fc02a1b86a018025115c9f1950bfca900b2b33c9ae2254212f8086,False,
+31500-MJS100,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS100.jpg?v=1773104768,1000,800,92970,ab983ace35cf200e207b4e901a3854cac1c3b7f2ad3a81c7eb19a7f133b58d54,False,
+31500-MJS101,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/offroadtoy.jpg?v=1776195610,1000,800,83992,d3df821075a388a0b269c2312250eac1d48dace60f607d1c8b21cc3aac8a7e2f,False,
+31500-MJS102,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS102-1.jpg?v=1788999135,1000,800,78460,ddc0bbb57bfd5329619f07fefc3f64b250ff098df48f1d75384a66d85daebba9,False,
+31500-MJS103,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS103-1.jpg?v=1788999000,1000,800,77396,b16b6cd8e90d4ca68c38fde1f09c3141f81bfd35c15853696b51f2a7dd7e39dc,False,
+31500-MJS104,https://cdn.shopify.com/s/files/1/0300/8338/3435/files/FA840CDB-5419-482C-ADE3-4533C785EA5B.jpg?v=1790698306,898,1200,61338,9cf67e915ad201c778642dcce1dcb5df08fbb965f270d92d47a7bb86013d4c08,False,
+31500-MJS105,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS105-2.webp?v=1792605694,1000,800,73578,daad5469ffd29a97f9a862b6bad4e443eab032c13e818f8621351bbc6a831bf6,False,
+31500-MJS106,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS106-1-1_1.webp?v=1794419993,1000,800,77122,f8dff0bb891e1dba77c9df6f50d7da096b29b3d59a25a3f70073b42a663b8396,False,
+31500-MJS78,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS78.webp?v=1727304113,1000,800,83074,4abd3d07ff4c6183fcfd6fae1719f33c033014458b34c23d8a5b5168d8658493,False,
+31500-MJS97,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS97.jpg?v=1769199490,1000,800,72636,4f04184e5f47041e93260363a4bcf468a3ce6e4d64b681ad09caefc22900649a,False,
+31500-MJS98,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS98_484d9df1-b2db-408a-a2de-b0f2b0c804df.jpg?v=1769199259,1000,800,70366,1ea81f2e33254918d018a377bc6ab9a3059e34fa1070cfb8636a98f44c2c04a9,False,
+31500-MJS99,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS99.jpg?v=1769199394,1000,800,72504,1f5f2b88309b69e1cc39fd6847c8228ad8b53b0d42edd49470d863208b76010e,False,
+MJS46,https://diecast64.gr/wp-content/uploads/2024/08/MJS46-1-e1722590144887.jpg,570,385,23386,4ab0366c804c760ab46f90b72c5d019ff03919a42229bb16814a3382eb699e7f,True,"source longest side 570 px, below 900 px; not upscaled"
+WC05,https://diecast64.gr/wp-content/uploads/2022/05/WC05.jpg,225,225,5206,744d1ce1123795eed6df485201a1c3849d9dd80504fef32ce823f4dbc1039803,True,"source longest side 225 px, below 900 px; not upscaled"
+JLCG026-B5,https://modeltech.co.za/wp-content/uploads/2026/03/JLCG026-B5-1.webp,1200,920,32214,c2e7d145a5ef23714149ecec9387815f320db13b7c9c4961be161f45e799b9bc,False,
+JLSP131,https://diecast64.gr/wp-content/uploads/2022/08/JLSP131.jpg,327,154,8356,f7a40ed9e3ce1a7a0ec2b36eddb00296a08c668391abb9e6a55882b1681521e2,True,"source longest side 327 px, below 900 px; not upscaled"
+JLSP235,https://diecast64.gr/wp-content/uploads/2024/08/JLSP235.webp,1000,800,70480,e1066bc0276103c5330127cf4f161bd669f0e1cb0b4c4fe64a5a9549573d4f26,False,
+CP7943,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/VSBK1669-Photoroom.jpg?v=1736257370,1200,1200,86034,980e5ee368a795b870f17c933f29828990e22dd4811dc991df9afd58420e8595,False,
+T64-065-83RA02,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/T64-065-83RA02.jpg?v=1793353245,1200,1200,85800,61ddebecefa6bfa365a1c54efd8115165d0465ff82a9bb166ae0ecbce3e42420,False,
+T64-084-25NUR44,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/T64-084-25NUR44.jpg?v=1793353395,1200,1200,91666,a59b8de055eba754da9d6c1a6c864c54c99be9bc9f17b1ea656aba9683efbbad,False,
+T64-087-15NUR08,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/T64-087-15NUR08.jpg?v=1793353319,1200,1200,101392,661b86b4748594be58138f65234e405673da36bb746a004efd2ec3e05cd9ba8f,False,
+T64G-048-93HKBR03,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/T64G-048-93HKBR03.jpg?v=1796312726,1200,1200,151956,31325bdd334c27ef60f09d8d02c330222fdccf5eba0a2d7b19152eca196bd87d,False,
+T64G-088-06R,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/T64G-088-06R.jpg?v=1796312663,1200,1200,135050,eb6bdc19c973f1d85cb522a9b4e8b2522b44d3641ea48e1384652ad26581bc1f,False,
+T64R-073-RE2,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/T64R-073-RE2.jpg?v=1793353571,1200,1200,77502,7025247f93aefdcbab04cde2d5341fd952ed4c7bc7b0e78276b9d6f53a9806fb,False,
+15559,https://diecast64.gr/wp-content/uploads/2023/07/15559-1.jpg,488,488,28298,9ebd62605999dafd6151c7d8baae6e112ab35619bafe9571b1a4c5ba58c92323,True,"source longest side 488 px, below 900 px; not upscaled"
+15561,https://diecast64.gr/wp-content/uploads/2023/10/15561.jpg,400,400,16686,bafeab4b54d4f129bcfadb0f2281e7bcc2f20a9f513bbdda0bdee09a29bbabd9,True,"source longest side 400 px, below 900 px; not upscaled"
+15565,https://diecast64.gr/wp-content/uploads/2023/10/15565.webp,1200,900,87292,3de09611c5e949199ada05ddfa9d80c5295337ee9f1db0b8b49115cba6c53f06,False,
+15567RD,https://diecast64.gr/wp-content/uploads/2025/10/15567RD-2.jpg,1000,800,75688,eaa86c94dbd9b0d6f96aaccb9366d21ce2d5472bcb7545542d26a825f3883e9b,False,
+18-59121,https://rainbowrailways.co.uk/wp-content/uploads/2026/04/bur2059121.jpg,988,653,55188,0bf7c1d1bc40c7739fe74744f9d0dad97fe3dac8c1817e3fdfe0ed3a41552fa5,False,
+CM64-F150-01,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/CM64-F150-01_1.jpg?v=1791706399,1200,1200,53204,fc6bb751da4e836e7985841fa011e780fa424aee09da68958b0586335d58c065,False,
+CM64-TRXLC-01,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/CM64-TRXLC-01_1.jpg?v=1791706519,1200,1200,51228,ce8f5704f1ced6a8c13b1cae7710659580584962807391728a0c394019339a4b,False,
+CM64-TRXLC-02,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/CM64-TRXLC-02_1.jpg?v=1797434034,1080,1080,50374,c540e8cce13ad909866d42d69b3eb46e341d04384157339c3008cfa43300036b,False,
+CM64-TundraOL-02,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/CM64-TUNDRA-OL02_1.jpg?v=1794397245,1200,1200,55282,8a02523ce8e5990b48d4292857dfc276d5efeba0458070fc18e214509c0f8ab7,False,
+CM64-ViperZBI-02A,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/CM64-VIPERZBI-02A_1.jpg?v=1794397183,1200,1200,33602,6ec520944847ae5532c48f7b50a208c4911d03af1d09bd0af1d1f616554d0cbe,False,
+M263,https://www.modelcars24.de/wp-content/uploads/2025/08/M-263-Ferrari250LM-21-4649.jpg,1200,608,51918,5099df908f1e43d29be92d614bbcbf2f62119b8998fa4095f94b6a92e33263fb,False,
+ERT-44236,https://rainbowrailways.co.uk/wp-content/uploads/2025/07/ert2044236.jpg,785,504,31208,b1b5c0f637f8a00a2a36ce403bb4b9b87389cf42af347ef55e1f968b64692a58,True,"source longest side 785 px, below 900 px; not upscaled"
+ERT-45510,https://rainbowrailways.co.uk/wp-content/uploads/2025/07/ert2045510.jpg,835,422,24976,35dfc6900fb0465814fd236df03131e199666f93fd9d1727182914426d9495ca,True,"source longest side 835 px, below 900 px; not upscaled"
+ERT-85023,https://rainbowrailways.co.uk/wp-content/uploads/2025/07/ert2085023.jpg,430,317,16330,db2d2694b351c24f389041737a10f1410050dc1eb097fb4d98c6dab78d83269c,True,"source longest side 430 px, below 900 px; not upscaled"
+RCSP015,https://fireflyhobbies.co.za/wp-content/uploads/2025/02/RCSP015.jpg,800,530,24842,fbf9e05bb84082b1743dcdcdb1dddbc82ed817f2c6e3fe206d46c73058d2c9cd,True,"source longest side 800 px, below 900 px; not upscaled"
+20314,https://diecast64.gr/wp-content/uploads/2023/06/20314.jpg,300,250,13370,82e568f355a46a433a2ea7316340a59d262569494c8fdc8b0132d475a2024ac5,True,"source longest side 300 px, below 900 px; not upscaled"
+STW131,https://diecast64.gr/wp-content/uploads/2025/11/STW131.jpg,640,470,18318,1686c00204e54775a133eaaa610ed4e724c30b20ceb2bb832994a3384c90f946,True,"source longest side 640 px, below 900 px; not upscaled"
+STW209,https://diecast64.gr/wp-content/uploads/2026/09/STW209.webp,800,800,104504,f32247f72c057e1d8b6e0e0ae7e35ef734dd3098a1225c9c82a59d1f4762d7be,True,"source longest side 800 px, below 900 px; not upscaled"
+TM648514,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/TM648514_2.jpg?v=1797432222,1200,1200,71130,6db1f3ea26483c305ef7d1d1ee536fede669fae08d978a6448bb1d5ebce9fa39,False,
+64325,https://diecast64.gr/wp-content/uploads/2024/08/64325.jpg,400,267,9954,8cfc32abd97944c7e394610682d06a10b7b0276e2ce7dcb74ba5c0a938537790,True,"source longest side 400 px, below 900 px; not upscaled"
+TL64054,https://cdn.shopify.com/s/files/1/0597/9442/3965/files/TL64054_1.png?v=1796203434,1200,1200,52206,8489474e12d8bb72c48fd56e0c587428b68ac8b85d08509f963dc32343f33ee9,False,
+86346,https://diecast64.gr/wp-content/uploads/2023/07/86346.webp,1200,900,88404,31993964e9ae8722bb2808deae8c40abf56abf0da206d88231a9fb1b5dd6066f,False,
+40300-147A,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/40300-147A.jpg?v=1796838401,1000,800,61974,352f4b2a1011bd8a3b03c914414d6ae9bb93eb5807f8c326498f3e4e029d1367,False,
+40300-147B,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/40300-147B.jpg?v=1796838267,1000,800,63884,53e98b718701745fee983957469ece822c37655a865aea9fa39d0b4366d92a3e,False,
+R146,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/40300-146A.jpg?v=1794433905,1000,800,49602,88871f96d40542f014e88927c64b74a0156638ceceda33c8308be84e69350dbb,False,
+M6020-SC1,https://www.modelcars24.de/wp-content/uploads/2025/03/DSCF3193_4000x2677_crop_center-scaled-1.jpg,1200,798,39960,099eef46f7afd1bcba4a9df6b76e6650c2ea2a9db090bda5ec2130890c9799b8,False,
+BBR1231CHA,https://www.modelcars24.de/wp-content/uploads/2026/10/5BSlideShowBig5DP18223CHA_1.JPG.jpg,1200,834,42908,b9cc2bd72812cf9c7126b1f218619e1576789d778be1150a20d02ef9cbd05bf1,False,
+BBR1846D,https://www.modelcars24.de/wp-content/uploads/2026/07/5BSlideShowBig5DBBR1846D_9.JPG.jpg,1200,834,39592,231a7f2e23cf817f5ab275b0222d087b9757d2c89b262398b547146592170e1b,False,
+BBR221816,https://www.modelcars24.de/wp-content/uploads/2025/03/SlideShowBigBBR221816-1.jpeg,1200,834,44420,326b00d290725fc171cbadd3e9b240bc69b6a5fa4fa3328225d6f3216639de67,False,
+CARS1818,https://www.modelcars24.de/wp-content/uploads/2026/07/5BSlideShowBig5DCARS1818_10.JPG.jpg,1200,834,39214,f68d18184d01944d5c5c7601c159e76546408427424db720c5cac00c3c56276e,False,
+P18189E,https://www.modelcars24.de/wp-content/uploads/2025/03/SlideShowBigP18189E2012-1.jpeg,1200,834,44800,ae8df703cc3a8e12495a1610762b926313344a8deefe4b1a09cabebc7a332b8f,False,
+P18235,https://carchamp.nl/wp-content/uploads/2024/10/Ferrari-499P-Car-N.-51-Winner-Le-Mans-2023-118-BBR-P18235.jpeg,1200,834,94520,e6f882fd95b7edc858ed4dc2f665d32c5d97a159e91d996cd42ab53545c744b1,False,
+P18297A,https://www.modelcars24.de/wp-content/uploads/2026/12/5BSlideShowBig5D2-1.jpg-1.jpg,1200,834,66518,c8e0b4947951565dadec56a039ef64d80b5612eb1e91e3fa55be53bb2d0292e5,False,
+P18297B,https://www.modelcars24.de/wp-content/uploads/2026/12/5BSlideShowBig5D3.jpg.jpg,1200,834,59854,5a5d5dde085c50c2d102f1a05d6b0eda293876b31e1f2800202683cef01f606f,False,
+P18297C,https://www.modelcars24.de/wp-content/uploads/2026/12/5BSlideShowBig5D4-2.jpg-2.jpg,1200,834,46058,bfb1f8b39785e5419855148a67b16ece9f555aaf467ad147d24ac8611b78b87e,False,
+R266,https://modellbiler.no/wp-content/uploads/2019/11/fiat-500c-furgoncino.jpg,640,423,15016,adfccf4eb103fd888237e03cec4d1d7be82989cfdb34e351d428b6e992603632,True,"source longest side 640 px, below 900 px; not upscaled"
+C009,https://www.modelcars24.de/wp-content/uploads/2025/03/C-009-1.jpg,1200,608,39592,66966e89f8af25eb00a203183ca45131d6c1470e13fb09954c2fbc0d5e913b50,False,
+C010,https://www.modelcars24.de/wp-content/uploads/2025/03/C-010-14.jpg,1200,608,52832,6e86d9df9e057eb8d369bae12fb635dc6326f82acb50c63774ff07995294ef88,False,
+M100,https://www.modelcars24.de/wp-content/uploads/2025/03/B-015-Hero_web.jpg,1024,585,40932,a79c6600a87b229bd616a0a343195cb7a5c5ea2a47b7968a997034e3c8642d9f,False,
+M180,https://www.modelcars24.de/wp-content/uploads/2025/03/M-180-FerrarD50-Hero-web.jpg,1200,608,45762,1bb3c2c38c475ed89f724f8bdae6fd20dc7f3371e1e936a725e66af4ba7a3cad,False,
+M221,https://www.modelcars24.de/wp-content/uploads/2025/03/M-221.jpg,1200,608,45224,9fd4caf24527083ed92714796288ef5212fa96f506edfca5bdf110bca4ef93ac,False,
+M175,https://www.modelcars24.de/wp-content/uploads/2024/01/M-175-Lancia-D50-01.jpg,1024,585,37604,bb1b62775aca4d63f18b473b4053642df607d4d616ac508157a8d0694662b3c7,False,
+M185,https://www.modelcars24.de/wp-content/uploads/2025/03/M-185_Motte-1.jpg,1200,608,40124,dda0e1f66171852e15140a2081946548a336d161a8baf4af2462003cba8c9373,False,
+M191,https://www.modelcars24.de/wp-content/uploads/2025/03/Jaguar-Type-C.jpg,1200,608,47418,70c93195fcfa2b61a384759f59087d8594aa188888649a9316c0fc64e1c3ae72,False,
+M193,https://www.modelcars24.de/wp-content/uploads/2024/01/M-193-scaled.jpg,1200,686,43812,581b675e7fc00eb8d25f762bc58266a96cb8edc3f5c88b0dc749423d5ea0597c,False,
+M194,https://www.modelcars24.de/wp-content/uploads/2024/09/M-194-JaguarC-Type-Hero-LR.jpg,1200,608,48714,01ae36c2839b8c485bb8631f61c059dfc706ba5b3f4a6c141e992cec224a93a0,False,
+M211,https://www.modelcars24.de/wp-content/uploads/2024/01/CMC-M211-A-Web.jpg,1200,608,51038,57172b46b9bb3c77b1391f6402c3802e091f0145cfaa47e8a13365c2aaed64ca,False,
+M220,https://www.modelcars24.de/wp-content/uploads/2025/03/M-220.jpg,1200,608,46950,9e1f6211baca1361c6670057854b0537778dab52e385b8664152627e10863e4a,False,
+M224,https://modellbiler.no/wp-content/uploads/2023/08/M-224_Hero.jpg,1200,608,55462,cd283652edb33080b2cb62a5ea0a4d6c67f57c4c015ed756abda89540b544d0f,False,
+M227,https://www.modelcars24.de/wp-content/uploads/2025/03/M-227.jpg,1200,608,45406,50d7c8cd129b7855ffe19f7bcb35a7443d91bca87616526b1064396ae13ac3e9,False,
+M228,https://www.modelcars24.de/wp-content/uploads/2025/03/M-228-1.jpg,1200,608,42572,9f1247ce6405fba3db339fe0259b59bb776f82a3389c1ee9d44581e87fded13e,False,
+M233,https://www.modelcars24.de/wp-content/uploads/2025/02/M-233-Porsche904-43-Hero-HR.jpg,1200,608,35844,ef77d91aca21a3f6276695cca472fdcd686db57220ad7c628c46ae61854c77c7,False,
+M236,https://www.modelcars24.de/wp-content/uploads/2025/02/Front_R.jpg,1200,608,32992,f73026fdfa06fb8693da35ee889251ec040baac0716b0af18e7025cf3a96ac84,False,
+M245,https://www.modelcars24.de/wp-content/uploads/2024/01/M-245-Uhlenhaut-T1-Hero2-LR.jpg,1200,608,37036,b3a388042aa8995911026aa341977b5e5b64dfb06e76e0637cf4cdbbd56e61db,False,
+M261,https://www.modelcars24.de/wp-content/uploads/2025/08/M-261-Ferrari250LM-7-4630.jpg,1200,608,53928,c933fffbda3f2246174f576920e50fd20a6abf35aec9ca2e18b5c12ce5bcc7f7,False,
+M264,https://www.modelcars24.de/wp-content/uploads/2025/08/M-264-Ferrari250LM-gelb-4647.jpg,1200,608,45238,390809c49bebfd509d3258725947090f29f83ac5ccb2615b9ce6be4226da2c1a,False,
+M267,https://www.modelcars24.de/wp-content/uploads/2025/08/M-267-Ferrari250LM-90-4640.jpg,1200,608,44790,ba1e22a24f41f1296b0c4f5e11834d48de708280f0a7dffd0d6a15bc1db56cec,False,
+M268,https://www.modelcars24.de/wp-content/uploads/2025/08/M-268-Ferrari250LM-31-4638-1.jpg,1200,608,52322,c31ccf2120fabc6b5f9eebdc7d64c5f79299d70199c2dab65acff1de7c5b246e,False,
+M204,https://www.modelcars24.de/wp-content/uploads/0206/06/M-204.jpg,1200,608,40672,01f168d9bf6534967d279431c16ef06b726c7503ac6cf4d2a27e9408fc00171b,False,
+M237,https://www.modelcars24.de/wp-content/uploads/2024/12/M-237_1.jpg,1200,608,27166,e4301a5d9639db80d46514ee80f521666a526d94da0105ca4d6c01d69d2d675c,False,
+M266,https://www.modelcars24.de/wp-content/uploads/2025/08/M-266-Ferrari250LM-Ron-4642.jpg,1200,608,45354,0db6ebdbc79989c283cf662be259928f8af847169004c661852ef29ff995ec16,False,
+M301,https://www.modelcars24.de/wp-content/uploads/2026/10/M-301-Ferrari-Hero.jpg,1200,608,45934,44065336e733bd6ff18b386f9884eaba28f5ee16be099b67f4ba812aaccc2142,False,
+M302,https://www.modelcars24.de/wp-content/uploads/2026/10/M-302-Ferrari-Hero.jpg,1200,608,59798,9f65a6a4c04b02e7a3cafc750d1725d6ec4af391c7534b8487f470ad3fb31cc6,False,
+M303,https://www.modelcars24.de/wp-content/uploads/2026/02/M-303-Ferrari-Hero-scaled-1.jpg,1200,622,41230,aa69876fcbe1ee0862db63c0df33ec6535a549667bc1a801130a5fe2dfde29eb,False,
+M304,https://www.modelcars24.de/wp-content/uploads/2026/09/M-304-Ferrari-Hero.jpg,1200,608,37774,90d9d815a506c58e3a40225cb2b95792afab3ee15df43413f62d409fcaea1843,False,
+M305,https://www.modelcars24.de/wp-content/uploads/2026/10/M-305-Ferrari-Hero.jpg,1200,608,41510,2e7e7557fdd22d5f9c8ce9cd4e71752d838e41c67c5b95ea166dad49a3ac375e,False,
+M306,https://www.modelcars24.de/wp-content/uploads/2026/09/M-306-Ferrari-Hero.jpg,1200,608,46688,864a44a54c670801d0ca82edbedcd17b85e2ad7874570f6f5e5c4eb2d03e66e1,False,
+AA29003,https://www.darlingtondiecast.co.uk/wp-content/uploads/2026/07/s-l1600-9.webp,1200,751,26906,903091fc4dfc5192ed3d671eb670556ffc7114c891221d26798b0c849d448776,False,
+XK120,https://www.darlingtondiecast.co.uk/wp-content/uploads/2026/06/Corgi-Classic-Sports-Cars-Jaguar-XK120.png,927,1200,16030,fc4982abac1c6f353f33556df920306565876d07c093a65ba8444b26f4c3cc63,False,
+CML020-2,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_5505_Site_19_Date_13_40_27_5523_6_4_2023_1000.jpg,1200,638,19952,2355c9dc7c8974fffd8403bb47ab5026386eb70ae7578ddd11b8d772de0b3527,False,
+CML079-2,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_4336_Site_19_Date_12_50_58_903_10_1_2023_1000.jpg,1200,540,19056,b7aef290690ad33e2d925270cca93d6a4f53a9f284e92b8b601f83160dede26d,False,
+CML108-1,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_4776_Site_19_Date_12_52_48_303_10_1_2023_1000.jpg,1200,638,20462,984545f2bd4184367eb272d110df8546e47db401eaa167f726cfa882e9da5a3d,False,
+CML108-2,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_4860_Site_19_Date_12_53_36_566_10_1_2023_1000.jpg,1200,620,19186,7e7072eab77354306bbb8e248734af788a234915cd1b4b78a514982483ee9b24,False,
+CML110-1,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_4774_Site_19_Date_12_52_40_470_10_1_2023_1000.jpg,1200,663,23424,a47a597efc19d636f9a9b1da225acc5668089ad9a61ee647a9349930f312184f,False,
+CML115-1,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_4953_Site_19_Date_12_53_25_10_10_1_2023_1000.jpg,1200,595,18194,cbc9bf8837afd0b93a3f47606bdef0d00e39f69a3fb5319e0fba11d08069d172,False,
+CML148-2,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_4863_Site_19_Date_16_54_51_219_4_8_2023_1000.jpg,1200,539,23858,f79760e0396a35faad06cb981636e6673750308d67b4191519b6367b5700de5e,False,
+CML151-3,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_5012_Site_19_Date_12_53_33_983_10_1_2023_1000.jpg,1200,553,19132,d8223502f2afd4127baa1e5d5a220cac708d398816df568467dbdc98d64a8070,False,
+CML162-2,https://www.modelcars24.de/wp-content/uploads/2026/09/Item_6463_Site_19_Date_11_26_11_431_6_5_2025_1000.jpg,1200,634,37884,183928de14713cade60819d7eff05d92ea9afd6c7e96fe7f093d4bdf59e2cf28,False,
+CML162-3,https://www.modelcars24.de/wp-content/uploads/2026/09/Item_6464_Site_19_Date_11_28_39_720_6_5_2025_1000.jpg,1200,634,34710,a908123fce7bbc37fa1ad28fce09c547a1f50b825c24193067774a42d3fb4d94,False,
+CML192-3,https://www.modelcars24.de/wp-content/uploads/2025/03/Item_5909_Site_19_Date_16_8_36_583_5_7_2023_1000.jpg,1200,540,22394,3cf06d1999aa1aca928554ae2adf4ad7de884d22f355f094987585b4668ed478,False,
+44156,https://diecast64.gr/wp-content/uploads/2026/07/44156.jpg,1200,730,58412,abb32e8c268ff6cd615d27a6512038cee25bdd12b557b065e62390aef5b14c4d,False,
+44186,https://diecast64.gr/wp-content/uploads/2026/08/44186-1.jpg,400,267,8156,e7765f32050b9ce220d0e1ed13e9f33395ef56e740bd972f0035a0e7c3c11e3c,True,"source longest side 400 px, below 900 px; not upscaled"
+44191,https://diecast64.gr/wp-content/uploads/2026/07/44191-1-scaled.jpg,1200,800,75020,2955b1ffa968287347008aa6b044960b60615e10740715a478369d4088678275,False,
+44210,https://diecast64.gr/wp-content/uploads/2026/07/44210-3.jpg,1200,800,80260,6869e6d25c908b696e400f2663c2adeeb722661690df1ff276acaf1452afac75,False,
+F134-86,https://www.modelcars24.de/wp-content/uploads/2025/05/145eb1af-c472-4510-9a9a-7496aea293f7.png,700,525,43024,ab3f41941e4e2639ac710b6809e691bad74f1cdf37a7c5dbc8c7aea6893e5cb2,True,"source longest side 700 px, below 900 px; not upscaled"
+GTS800803,https://www.modelcars24.de/wp-content/uploads/2026/11/magnific__enhance__45285.jpg,1200,805,37156,d53510a2eabe1807da55b466789c17bb919bedc79880f356cf6161308fe6989e,False,
+GTS801302,https://www.modelcars24.de/wp-content/uploads/2026/07/Koenigeseeg-gruen-scaled.jpeg,1200,670,31012,b36d3007b8dd7f37c819c54a057539ced62230cebc9982b78d7538a6b0dbe565,False,
+GTS802701,https://www.modelcars24.de/wp-content/uploads/2026/11/magnific__enhance__67630.jpg,1200,805,33934,1ee3be210a1bde3280e195a446952cb99b2e84612c5615f3874617e2b590b8fc,False,
+0457,https://modellbiler.no/wp-content/uploads/2026/09/slkfi5qvc4f_700x471.webp,700,471,35750,13b6f1a5d82f02588dad9e00d831fa5132ec942e8fe9d6020c4daee583f887f9,True,"source longest side 700 px, below 900 px; not upscaled"
+LCD18011-BL,https://www.modelcars24.de/wp-content/uploads/2025/03/LCD18011-BL-scaled-2.jpg,1200,762,41526,1224755b3d3c82b8e58d5721517d26c7483ff4325a13d756a4509eb2887113b5,False,
+LCD18011-BU,https://www.modelcars24.de/wp-content/uploads/2025/03/LCD18011-BU-scaled-2.jpg,1200,762,47898,3bfed5ff37259bfdd98f88f70a87a17817fa775fcb7b925afa3bf0c88a7dd958,False,
+LCD18026-OR,https://www.modelcars24.de/wp-content/uploads/2025/11/LCD180265.jpg,800,528,41532,5d2b5a7b10e31e6f31992d567d3b793de914b53fe4f101431c00d33bb3712730,True,"source longest side 800 px, below 900 px; not upscaled"
+LCD18026-WH,https://www.modelcars24.de/wp-content/uploads/2025/11/LCD180266.jpg,800,522,37904,12421036783005fa71a4c2546457a252ef3de7325fa3288d76c4d706cf8ce068,True,"source longest side 800 px, below 900 px; not upscaled"
+4642102,https://diecast64.gr/wp-content/uploads/2025/12/4642102.jpg,640,470,21754,6633680d3ddbd80283b3caf198b523cf80cbf0f8bfad3823999fed4559ade071,True,"source longest side 640 px, below 900 px; not upscaled"
+600D,https://diecast64.gr/wp-content/uploads/2022/07/600D...jpg,259,194,7506,b563a67b14fb8f756f4f922498a467757521fc21f9c148a27c594a50c0849e95,True,"source longest side 259 px, below 900 px; not upscaled"
+8-1-1-1,https://www.modelcars24.de/wp-content/uploads/2025/04/Modelcars24-scaled.jpg,1200,795,46800,1aa1f1ad75a762ee70c2a06e2aa2f292abf6c6d3925c6486ea6797b674c4197d,False,
+MOT73111TC,https://fireflyhobbies.co.za/wp-content/uploads/2025/05/73111TC.jpg,800,567,22186,71c3d6125930cb5c276b3f794e239eb26824a4c7d64c79f33a7792feb043d7fa,True,"source longest side 800 px, below 900 px; not upscaled"
+MOT79155,https://fireflyhobbies.co.za/wp-content/uploads/2025/05/79155.jpg,1000,616,22666,157f5d2e49cc666533d32e39cc3d4b2002dd2e45675bc32fad93a497b53c39df,False,
+0681,https://modellbiler.no/wp-content/uploads/2024/07/s-l1200-59.jpg,1200,800,39996,b35f0d58673ca036a300fd2bc2b14954c61cc616fcfad3e6d34f2d7242468e54,False,
+G077,https://carchamp.nl/wp-content/uploads/2024/08/OttoMobile-BMW-2002-Turbo-1974-Chamonix-White.jpg,1200,800,31294,b61c6e05e55ab95a07d4a82dbaedd1ed4bf77acd114a347e0878b41adb32472d,False,
+G092,https://carchamp.nl/wp-content/uploads/2026/02/Subaru-Impreza-S9-WRC-Wales-2003-112-OttoMobile-G092.jpg,1200,800,35984,3f861158eddb62cca85790b32d68abec7608e737ab0e174e5371c9458d66293b,False,
+G093,https://carchamp.nl/wp-content/uploads/2025/09/Fiat-131-Abarth-M-Alen-Rallye-Portugal-1978-118-OttoMobile-G093.jpg,1200,800,31546,2fb90f533f8227235a70670d07525b41ac840605dbbfd01e4dd8a7a6464d5ed9,False,
+OT1068,https://carchamp.nl/wp-content/uploads/2024/07/OttoMobile-Audi-80-Coupe-Prior-Design-Red.jpg,1200,800,28456,1372bca4d52631661dd3c053bc293967bbdb52f7d5ee701e2ff20f0257b4c6af,False,
+OT1069,https://carchamp.nl/wp-content/uploads/2024/07/Honda-NSX-by-W-Autosport-Blue.jpg,1200,800,23688,c05663055f52f60051fa5871cddc3b490c3d254855b7b3ac92a0465d6351c435,False,
+OT1084,https://carchamp.nl/wp-content/uploads/2025/01/Mitsubishi-Lancer-Evo-X-FQ-400-Orient-Red-118-OttoMobile-OT1084.jpg,1200,800,29132,721e03dfdddecde9241ba86ba0d66014cedfd0ee7e4eda350ab9d28b6b9f9108,False,
+OT1098,https://carchamp.nl/wp-content/uploads/2024/09/Mini-Cooper-F56-JCW-British-Racing-Green-118-OttoMobile-OT1098.jpg,1200,800,30146,5e275330f5d5d914eb073d9f88cbf0accb03e5c863fd5ca3228ddbba45908c40,False,
+OT1145,https://carchamp.nl/wp-content/uploads/2025/09/BMW-3.0-CSL-Chamonix-White-118-OttoMobile-OT1145.jpg,1200,800,26434,28b15db75ee4bcda5aaef6927147768e7fb2348b7f8f1dc52402b76060877b8f,False,
+OT488,https://www.darlingtondiecast.co.uk/wp-content/uploads/2026/04/OTTO-mobile-OT488-VW-T6-1-California-Ocean-Candy-white-3.png,927,1200,21990,b353d94a6181e85bbd5ff8a8ef65162f3740d18aa7273aa2c65e422f8f2a3847,False,
+OT1060,https://carchamp.nl/wp-content/uploads/2025/03/Hyundai-i30N-Project-C-Matt-Grey-118-OttoMobile-OT1060.jpg,1200,800,26860,f18cd933f1bacebb46d7e8a2e87ac9629f6bb24720da7690ffc33167f2f026b6,False,
+OT1087,https://carchamp.nl/wp-content/uploads/2025/05/Ford-Fiesta-MK7-ST-Race-Red-118-OttoMobile-OT1087.jpg,1200,800,31508,edd687c20b7a256ac6457298a282259854b11422cb8db6126d785fdb6bbb3667,False,
+OT1089,https://carchamp.nl/wp-content/uploads/2025/01/Toyota-Celica-RA24-Restmod-Midnight-Purple-118-OttoMobile-OT1089.jpg,1200,800,25234,2699875f2589016cd33882f8d254ff04cd0d8efa71359fc019c484d33fb11cc3,False,
+OT1093,https://carchamp.nl/wp-content/uploads/2025/03/Honda-Civic-Type-R-Racing-Boost-Blue-Pearl-118-OttoMobile-OT1093.jpg,1200,800,24394,64f4256583be7dc6b47d77ebf296e365d7904e836927a1767ab68cdc51bc0ccc,False,
+OT1111,https://carchamp.nl/wp-content/uploads/2025/09/Honda-Civic-Type-R-FK8-Euro-Spec-Sunlight-Yellow-118-OttoMobile-OT1111.jpg,1200,800,29680,e2103df5c822ed4776f40ba43551243204436770940a0df6e9e97ae8caaad9b1,False,
+OT1123,https://carchamp.nl/wp-content/uploads/2025/09/Toyota-Supra-GT4-100-Edition-Plasma-Orange-118-OttoMobile-OT1123.jpg,1200,800,26160,292558f9dafc3cf59d65f99fc4387bf86d17b85aaf1ac1920f81af599c5c834e,False,
+OT1128,https://carchamp.nl/wp-content/uploads/2025/09/BMW-E46-M3-GTR-Street-Titan-Silver-118-OttoMobile-OT1128.jpg,1200,800,28080,0edcce5f5d8f8994b138368b955b16fa4db826afc2ac3d5cd868db205dc418a3,False,
+OT1135,https://carchamp.nl/wp-content/uploads/2025/11/Nissan-Skyline-GT-R-BNR34-by-KRC-White-118-OttoMobile-OT1135.jpg,1200,800,21582,96ea49c25d14c63cc55764ded90a4c9a30371d1c96a7d1e81006f87a76467c74,False,
+OT1152,https://carchamp.nl/wp-content/uploads/2025/09/Renault-Clio-S1600-S.-Jean-Joseph-Barum-Rally-Zlin-2004-Blue-118-OttoMobile-OT1152.jpg,1200,800,45728,15e95ad00d7ad4c95be0000a70f6353a11b21676b6ee1f1b0c960829d5b1dff1,False,
+OT1155,https://carchamp.nl/wp-content/uploads/2026/02/Mazda-RX7-Rocket-Bunny-Aero-V1-Red-118-OttoMobile-OT1155.jpg,1200,800,28236,a721bd11080a4605f7a5cddfb45f0061a30a91af59af6a2ca36acc57213fbae4,False,
+OT1168,https://carchamp.nl/wp-content/uploads/2025/08/Mini-Clubman-F54-JCW-British-Green-118-OttoMobile-OT1168.webp,800,800,14452,6c59003f92eabfa2bfb0bc32731b7efa36cbc80f88cea77f69c0708d55a88f14,True,"source longest side 800 px, below 900 px; not upscaled"
+OT1173,https://carchamp.nl/wp-content/uploads/2026/08/OT1173-FL.jpg,1200,800,23430,cf2720c5387efc6ad6ed47c164fc15d584ba582d624d5e6b8bf694b9c4bbe4c4,False,
+OT1191,https://carchamp.nl/wp-content/uploads/2026/02/Mercedes-Benz-C209-CLK-DTM-AMG-Coupe-Obsidian-Black-118-OttoMobile-OT1191.jpg,1200,800,28392,19688abbb2d15dac9ed9466843dce4882f43e39ce5b20cf5b13fe3f3e428d836,False,
+OT1215,https://carchamp.nl/wp-content/uploads/2026/05/Audi-RS4-B7-Sedan-Sprint-Blue-118-OttoMobile-OT1215.jpg,1200,800,31654,e3b2beca265b8e6408da683b5f20e1ed04b92d6a8cf1649eb1933b249de83dd1,False,
+OT1227,https://carchamp.nl/wp-content/uploads/2026/08/OT1227-FL.jpg,1200,800,26136,bec4f8985f058f1d95441892f54ebc739dfe9a03a1de6eaa279bc8fd84c27dd3,False,
+OT1232,https://carchamp.nl/wp-content/uploads/2026/08/nismo-gt-r-lm-1996.webp,768,504,23520,42038c042ce460432fd2349405a92d25913f5e6761ba4c1c4da52c438f080c8a,True,"source longest side 768 px, below 900 px; not upscaled"
+OT1252,https://carchamp.nl/wp-content/uploads/2026/12/OT1252-FL.jpg,1200,800,21984,38e00bb9db39ac7960a683e2908c04d60b8627a91c8974da6ad2547c2eae4d59,False,
+OT1261,https://carchamp.nl/wp-content/uploads/2026/11/OT1261-FL.jpg,1200,800,23532,e99de71dc775a334ecc003e780be29ff2f4f749257f511932af30113c4b70c90,False,
+OT1262,https://carchamp.nl/wp-content/uploads/2026/12/OT1262-FL.jpg,1200,800,23830,5579e4004c44dcd400d9e533ebb95cacb1617130fac85df411f153566aa8310f,False,
+OT1268,https://carchamp.nl/wp-content/uploads/2026/10/OT1268-FL.jpg,1200,800,34248,2df0db5d78692c04469bf68957d763a43ceab0db97d64be30dc36520e5392f27,False,
+OT1314,https://carchamp.nl/wp-content/uploads/2026/12/OT1314-FL.jpg,1200,800,19096,ff68173182386916a478ef98793190adb14a9668e80353e7187682d031356fd8,False,
+OT469,https://carchamp.nl/wp-content/uploads/2026/05/Porsche-718-Cayman-GT4-RS-Clubsport-118-OttoMobile-OT469.jpg,1200,800,33608,3304ff44a9443f6825ecca055dc3ef5aebb1a763a5d42447a11300d4163574a7,False,
+OT475,https://carchamp.nl/wp-content/uploads/2024/10/Mitsubishi-Lancer-Evo-GR-A-Rally-Australia-T.-Makinen-118-OttoMobile-OT475.jpg,1200,800,34190,ac9ff6ec1ffb88104d3c8a2e8b67a2442111c5fd52a4e241a5a5d84808896704,False,
+OT890,https://carchamp.nl/wp-content/uploads/2024/03/honda-civic-type-r-gt-fk8-euro-spec.webp,570,374,12198,8ff0da6058d1c1c5e54b755c3886d160388514ad770594f9a4df59ae527a31e8,True,"source longest side 570 px, below 900 px; not upscaled"
+13051,https://modellbiler.no/wp-content/uploads/2019/11/2012-04-16_dsc_8107_748x475.jpg,748,475,31686,da7ac1cb312cf2506d410c526b4f9793fa7748efe3d356faa1e8fddf4dde50ab,True,"source longest side 748 px, below 900 px; not upscaled"
+TM1885G,https://www.modelcars24.de/wp-content/uploads/2023/08/DSC_9684-scaled.jpg,1200,795,40698,8db131bba30050dbd23abc6a48cfcf3419f43ff68a8cc2be0690adbd0588ce59,False,
+2657,https://modellbiler.no/wp-content/uploads/2019/11/presse-massey-fergusson-baler-v169-.jpg,1200,900,82830,15a5e163ac60544dc94553d4fa1f38428b76536f79d59efcea96bfeff21f0750,False,
+JBX01,https://crazy4diecasts.in/wp-content/uploads/2025/10/Lancer.jpg,329,497,25022,1693b6c2a304161318c1568f0c7891c5d7af5c2af7a099bd27492ed3af8080a8,True,"source longest side 497 px, below 900 px; not upscaled"
+51457A,https://diecast64.gr/wp-content/uploads/2026/06/51457A-1.jpg,720,295,28442,189825b6ec625403b02dcd23db48dbe8d0df89b655a053adc444d7386576c239,True,"source longest side 720 px, below 900 px; not upscaled"
+51457B,https://diecast64.gr/wp-content/uploads/2026/06/51457B.jpg,640,470,32560,f544af6c1363c589045aea29cdf764fb22cac278384bec4a3011936534fa5ca0,True,"source longest side 640 px, below 900 px; not upscaled"
+20-29,https://diecast64.gr/wp-content/uploads/2022/07/r36-20-29.jpg,225,225,4146,bc4afdd01542da11bd572c2b9d95ec9fa9bd333c15902f38f1755ed39b2572fe,True,"source longest side 225 px, below 900 px; not upscaled"
+20-52,https://diecast64.gr/wp-content/uploads/2022/05/R55-20-52.jpg,400,263,28462,17462631bbcc5d5cee28f71794023f2457016f9e4d817f91b753778415ef4163,True,"source longest side 400 px, below 900 px; not upscaled"
+21-18,https://diecast64.gr/wp-content/uploads/2022/07/r41-21-18..jpg,321,157,8144,78f9b52b8bb7127ac8140fc572c34c1bcfe8c11eaed74a73b4728af7b8015901,True,"source longest side 321 px, below 900 px; not upscaled"
+21-25,https://diecast64.gr/wp-content/uploads/2022/07/r77-21-25.jpg,225,225,2944,c7e598e9a4b600d733510092f9c45af55057a2ba2e35c78c2af35bc5f8b7754c,True,"source longest side 225 px, below 900 px; not upscaled"
+21-39,https://diecast64.gr/wp-content/uploads/2022/07/R59-21-39..jpg,225,225,4344,07f8ca86d6671380f8a79c3b495c27d0e3da10ec99d0b2fe4878f5b22eb4402f,True,"source longest side 225 px, below 900 px; not upscaled"
+21-43,https://diecast64.gr/wp-content/uploads/2022/07/R60-21-43.jpg,259,194,8846,7f3ca5547578c903231d938d00aca268113704ed5f15b46f72a3e16d10ed09af,True,"source longest side 259 px, below 900 px; not upscaled"
+21-48,https://diecast64.gr/wp-content/uploads/2026/05/R67-21-48.jpg,284,177,8014,0e31d8c0136a3773347ba80a44a26c0a342008d74ae82211a3d508b29d85eda0,True,"source longest side 284 px, below 900 px; not upscaled"
+22-08,https://diecast64.gr/wp-content/uploads/2023/04/r63-22-08-1.jpg,1200,900,210888,b76c8e918b60a1782b79d46e271533aec47a32a22227f08d01fc30e521f81bee,False,
+22-22,https://diecast64.gr/wp-content/uploads/2025/09/R87-22-22-scaled.webp,1200,750,56278,41e15dbb8101e5f162c4d4d554e2eb4ef6c2fe3bfb9430ffd8707db4dd3842f5,False,
+25-26,https://diecast64.gr/wp-content/uploads/2026/01/r99-25-26-1.jpg,1000,1000,67098,6d78b384d96c0f7eab227bee5e27e2459ce3fcdb361a392c35487d13e1c2265e,False,
+25-27,https://diecast64.gr/wp-content/uploads/2026/01/R99-25-27.jpg,639,401,16264,fe847d1bf2c0b314ac1d528796b9c61658e072250824251d57406d09c2143933,True,"source longest side 639 px, below 900 px; not upscaled"
+25-30,https://diecast64.gr/wp-content/uploads/2026/05/R90-25-30.jpg,400,316,13972,4a920cc0e06a4e0be0dab1cc03c99b727a81d34f866943de675dc09e8b676197,True,"source longest side 400 px, below 900 px; not upscaled"
+31500-HS75,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-HS75.jpg?v=1764882275,1000,800,80992,4867bb4f6ae142d06bac4a097226bbed07a6ba1a27e09c05595351b73d59319a,False,
+31500-MJS107,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/31500-MJS107-1.webp?v=1794420562,1000,800,75730,12ca427d481efdfdac6a2021918b9f6cd4ab521258358165f8dcfbddac55ace8,False,
+JLSP339A,https://diecast64.gr/wp-content/uploads/2024/08/JLSP339A-e1723045807225.jpg,501,592,54502,861806023da475f63a259dccea88582822cf19752bc4730b6174539400dc889e,True,"source longest side 592 px, below 900 px; not upscaled"
+241086B,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/241086-B.webp?v=1791399733,1000,800,66894,3f391dd898eab960029f77a9c2c79b8c5561a882807196aa38884a4e39286dd9,False,
+241094B,https://cdn.shopify.com/s/files/1/0676/0654/4681/files/241094-B.jpg?v=1795386182,1000,800,72410,f7cf11b639ad17b92ce1a17913b493ce4cfbf8d2caf043b24e301077eeaf6bbf,False,
+GT573,https://carchamp.nl/wp-content/uploads/2025/11/BMW-M2-AC-Schnitzer-ACS2-Sport-Polizei-118-GT-Spirit-GT573.jpg,1200,800,30702,6a8302e4012cacd6c3e1db1869c9db74399e4d00f84fec515dd53af518005fd7,False,
+CC18206,https://www.darlingtondiecast.co.uk/wp-content/uploads/2026/08/5.png,1200,675,12308,f15455ecae7e4ca666419a943712b0743d31a7dc12a794856a43ecc5b2f33fbb,False,
+CC18001,https://www.darlingtondiecast.co.uk/wp-content/uploads/2026/08/7.png,1200,675,15264,e2e5d78b67a59fa88902b67a51fc0ce94e9b3b6a7c3e1706e34ab18c020f0d78,False,
