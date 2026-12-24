@@ -1,22 +1,16 @@
 0	&amp;quot;
-1	&amp;quot;
-2	&amp;amp;quot;
-3	&&amp;quot;
-4	'
-5	&amp;apos;
-6	&amp;apos;
-7	&#39;
-8	&AMP;
-9	&amp
-10	&middot;
-11	&amp;middot;
-12	&amp;amp;
-13	&&amp;
-14	a & b
-15	<&>
-16	&amp;lt;
-17	&lt;
-18	&gt;
-19	&#34;
-20	&quot
-21	"
+1	&amp;amp;quot;
+2	&#38;quot;
+3	&#38;quot;
+4	&#x26;quot;
+5	&#x26;quot;
+6	&AMP;quot;
+7	&AMP;quot;
+8	&Amp;quot;
+9	&QUOT;
+10	\u0026quot;
+11	&amp quot;
+12	&;quot;
+13	&#0038;quot;
+14	&amp;apos;
+15	'
