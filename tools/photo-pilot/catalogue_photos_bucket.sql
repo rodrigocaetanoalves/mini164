@@ -1,7 +1,8 @@
 -- Draft only: NOT applied. Review by Claude Code and approval by Rodrigo required before running.
 -- Creates the public-read storage bucket "catalogue-photos" for large catalogue WebP images.
 -- Access model:
---   - Public read (bucket.public = true + SELECT policy on storage.objects for anon, authenticated).
+--   - Public read (bucket.public = true): files are served by their public address.
+--     No SELECT policy on storage.objects, so anon and authenticated cannot list the files.
 --   - NO INSERT, UPDATE, or DELETE policies for anon or authenticated.
 --   - Uploads, replacements, and deletions are performed by service_role only (bypasses RLS).
 --   - Allowed MIME type: image/webp only; max file size: 1 MB (1,048,576 bytes).
@@ -25,13 +26,5 @@ SET
   public = EXCLUDED.public,
   file_size_limit = EXCLUDED.file_size_limit,
   allowed_mime_types = EXCLUDED.allowed_mime_types;
-
-DROP POLICY IF EXISTS "catalogue_photos_obj_select" ON storage.objects;
-
-CREATE POLICY "catalogue_photos_obj_select"
-  ON storage.objects
-  FOR SELECT
-  TO anon, authenticated
-  USING (bucket_id = 'catalogue-photos');
 
 COMMIT;

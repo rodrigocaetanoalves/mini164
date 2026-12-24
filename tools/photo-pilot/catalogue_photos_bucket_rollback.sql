@@ -6,8 +6,6 @@
 
 BEGIN;
 
-DROP POLICY IF EXISTS "catalogue_photos_obj_select" ON storage.objects;
-
 DELETE FROM storage.buckets
 WHERE id = 'catalogue-photos';
 

@@ -84,13 +84,7 @@ class Pacer:
 def fetch_once(url, pacer, timeout=60):
     """Single HTTP GET. Returns (http_status_or_None, bytes, error_str_or_None)."""
     pacer.wait()
-    headers = {"User-Agent": UA, "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8"}
-    # The Mini GT wiki image host (Fandom CDN) answers 403 to requests without a
-    # wiki Referer, and 200 to the same request with one, as a browser sends
-    # when the image is shown on the wiki page.
-    if urllib.parse.urlsplit(url).netloc == "static.wikia.nocookie.net":
-        headers["Referer"] = "https://minigt.fandom.com/"
-    req = urllib.request.Request(url, headers=headers)
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "image/avif,image/webp,image/apng,image/*,*/*;q=0.8"})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status, r.read(), None
