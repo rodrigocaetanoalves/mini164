@@ -6644,10 +6644,11 @@ html.m164-plana-free #m164mvtot,html.m164-plana-free #m164msp{display:none!impor
       valOf = function(d){
         if(d && d.vsv > 0 && d.o && !userSet(d)){
           var rv = d.vsv;
-          if(!Array.isArray(d.cp)) return rv * qtyOf(d);
+          var L = cpList(d);
+          if(!L) return rv * qtyOf(d);
           var t = 0;
-          for(var i = 0; i < d.cp.length; i++){
-            var c = d.cp[i]; if(!c || typeof c !== "object") continue;
+          for(var i = 0; i < L.length; i++){
+            var c = L[i]; if(!c || typeof c !== "object") continue;
             var cv = (c.v != null) ? num(c.v) : null; t += (cv != null ? cv : rv);
           }
           return t;
