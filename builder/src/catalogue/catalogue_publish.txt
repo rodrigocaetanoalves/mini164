@@ -104178,7 +104178,7 @@ C202661MB1CD|Lionel Racing|Lionel Racing|Toyota|1:64|NASCAR|1|0|0||||0
 C212561PPGJP|Lionel Racing|Lionel Racing|Other|1:64|NASCAR|1|0|0||||0
 C212565DXSJP|Lionel Racing|Lionel Racing|Other|1:64|NASCAR|1|0|0||||0
 C212565EERJP|Lionel Racing|Lionel Racing|Ford|1:64|NASCAR|1|0|0||||0
-C212661EERJP|Lionel Racing|Lionel Racing|Other|1:64|NASCAR|1|0|0||||0
+C212661EERJP|Lionel Racing|Lionel Racing|Ford|1:64|NASCAR|1|0|0||||0
 C222265SHPJLCHA|Lionel Racing|Lionel Racing|Ford|1:64|NASCAR|1|0|0||||0
 C222265VERJL|Lionel Racing|Lionel Racing|Ford|1:64|NASCAR|1|0|0||||0
 C222365AUTJL|Lionel Racing|Lionel Racing|Ford|1:64|NASCAR|1|0|0||||0
