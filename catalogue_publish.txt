@@ -107917,3 +107917,7 @@ LSRS1|Looksmart|Looksmart|Audi|1:43||1|0|0||||0
 LSRSQ3|Looksmart|Looksmart|Audi|1:43||1|0|0||||0
 LSVI01|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 LSVI02|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+18-56807H|Bburago 1/64 Race|Bburago|Ferrari|1:64|RACE|1|0|0||||0
+18-58018V|Bburago 1/64 Race|Bburago|Red Bull|1:64|RACE|1|0|0||||0
+18-58019N|Bburago 1/64 Race|Bburago|McLaren|1:64|RACE|1|0|0||||0
+18-58020A|Bburago 1/64 Race|Bburago|Mercedes-Benz|1:64|RACE|1|0|0||||0

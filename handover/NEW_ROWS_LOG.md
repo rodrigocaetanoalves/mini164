@@ -10685,3 +10685,12 @@ By Claude Code, on Rodrigo's standing instruction to publish checked rows.
 - Held, not published: Looksmart rows with no photograph left on the maker's site (157), cropped square copies (25), five rows that show one shared picture, and the rows in looksmart_held.csv (underscore codes, no marque, twins); Herpa military, trailers, special vehicles, aircraft and rows without a known marque; one Greenlight row whose sponsor is still TBD; Greenlight sets and driver figures.
 - Checks: no code matches an existing number; ten Looksmart and eight Herpa rows read again on the maker's pages (code, scale, model); contact sheets of 16, 12 and 12 photographs matched the titles; rebuild against live differs only in the expected files; catalogue_publish.txt gains exactly 1,727 lines and loses none; index.html differs only in the bundle line; the bundle differs from the live one only in the catalogue line; prices.json untouched; node --check passed. Shelf 106,147 to 107,874. Bundle p/app-825af247491c.js.
 - Rollback: revert the merge commit.
+
+## 25 December 2026: batch 5, four Bburago 1:64 Formula 1 cars, from the maker's own shop
+
+By Claude Code. Small on purpose: the batch 4 merge changed 6,938 files and GitHub did not start the database publish for it (its path filter reads only part of a very large diff), so this small push carries the whole catalogue_publish.txt across, batch 4 included.
+
+- 18-56807H, 18-58018V, 18-58019N, 18-58020A (bburago.com, Special Edition Double Livery with display case, online exclusives), in range Bburago 1/64 Race, family RACE, as the existing rows of that range. Maker photographs.
+- Checks: rebuild against live differs only in the expected files; catalogue_publish.txt gains exactly 4 lines and loses none; node --check passed. Shelf 107,874 to 107,878.
+- Note for later: the 13 Herpa Basic rows of batch 4 sit in range Herpa with family Herpa Basic, while the 7 older ones have Herpa Basic as their range. Harmless, to be made the same in a later batch.
+- Rollback: revert the merge commit.
