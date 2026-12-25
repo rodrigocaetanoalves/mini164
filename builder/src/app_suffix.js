@@ -3148,6 +3148,10 @@ function queryPlan(){
     const t = CODE_SEEN[plan.qa];
     if(t){ plan.seenAs = String(t).toLowerCase().replace(/[^a-z0-9]/g, ""); plan.seenFor = t; }
   }
+  // A search that is exactly a maker's name ("BBR", "Kess") matches it as a whole word, so cars of
+  // other makers with those letters inside a word ("Ebbro", "Kessel") stay out (25 Dec 2026).
+  if(ql.length >= 2 && Array.isArray(BRANDS) && BRANDS.some(b => String(b).toLowerCase() === ql))
+    plan.makerWord = new RegExp("(^|[^0-9a-z])" + ql.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![0-9a-z])", "i");
   _qPlan = plan;
   return plan;
 }
@@ -3195,7 +3199,9 @@ function matchesQ(d){
   if(P.seenAs && _numFor(d) === P.seenAs) return true;
   
 
-  if(_hayFor(d).includes(ql)) return true;
+  if(P.makerWord){
+    if(P.makerWord.test(_hayFor(d)) || (d.bs || []).some(b => String(b).toLowerCase() === ql)) return true;
+  } else if(_hayFor(d).includes(ql)) return true;
   
 
   if(P.barcode !== null){
