@@ -1,0 +1,442 @@
+[
+ {
+  "country": "US",
+  "existing": 13,
+  "round1": 14,
+  "round2": 7,
+  "total": 34,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "GB",
+  "existing": 31,
+  "round1": 1,
+  "round2": 0,
+  "total": 32,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "IN",
+  "existing": 28,
+  "round1": 1,
+  "round2": 1,
+  "total": 30,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "BR",
+  "existing": 10,
+  "round1": 2,
+  "round2": 5,
+  "total": 17,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "CA",
+  "existing": 8,
+  "round1": 6,
+  "round2": 2,
+  "total": 16,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "AU",
+  "existing": 6,
+  "round1": 3,
+  "round2": 5,
+  "total": 14,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "DE",
+  "existing": 7,
+  "round1": 4,
+  "round2": 3,
+  "total": 14,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "FR",
+  "existing": 0,
+  "round1": 2,
+  "round2": 8,
+  "total": 10,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "CZ",
+  "existing": 0,
+  "round1": 4,
+  "round2": 5,
+  "total": 9,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "ES",
+  "existing": 3,
+  "round1": 3,
+  "round2": 3,
+  "total": 9,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "HK",
+  "existing": 4,
+  "round1": 3,
+  "round2": 2,
+  "total": 9,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "NZ",
+  "existing": 3,
+  "round1": 3,
+  "round2": 3,
+  "total": 9,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "PL",
+  "existing": 2,
+  "round1": 2,
+  "round2": 5,
+  "total": 9,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "IT",
+  "existing": 4,
+  "round1": 2,
+  "round2": 2,
+  "total": 8,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "HU",
+  "existing": 0,
+  "round1": 0,
+  "round2": 7,
+  "total": 7,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "JP",
+  "existing": 4,
+  "round1": 0,
+  "round2": 3,
+  "total": 7,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "PT",
+  "existing": 3,
+  "round1": 3,
+  "round2": 1,
+  "total": 7,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "CL",
+  "existing": 0,
+  "round1": 1,
+  "round2": 5,
+  "total": 6,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "MX",
+  "existing": 1,
+  "round1": 0,
+  "round2": 5,
+  "total": 6,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "VN",
+  "existing": 0,
+  "round1": 0,
+  "round2": 6,
+  "total": 6,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "ZA",
+  "existing": 4,
+  "round1": 1,
+  "round2": 1,
+  "total": 6,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "BE",
+  "existing": 1,
+  "round1": 0,
+  "round2": 4,
+  "total": 5,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "NL",
+  "existing": 2,
+  "round1": 2,
+  "round2": 1,
+  "total": 5,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "RO",
+  "existing": 1,
+  "round1": 0,
+  "round2": 4,
+  "total": 5,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "DK",
+  "existing": 1,
+  "round1": 0,
+  "round2": 3,
+  "total": 4,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "GR",
+  "existing": 1,
+  "round1": 1,
+  "round2": 2,
+  "total": 4,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "SG",
+  "existing": 2,
+  "round1": 2,
+  "round2": 0,
+  "total": 4,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "AT",
+  "existing": 1,
+  "round1": 1,
+  "round2": 1,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "CH",
+  "existing": 0,
+  "round1": 0,
+  "round2": 3,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "FI",
+  "existing": 0,
+  "round1": 0,
+  "round2": 3,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "ID",
+  "existing": 1,
+  "round1": 0,
+  "round2": 2,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "IE",
+  "existing": 1,
+  "round1": 1,
+  "round2": 1,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "LT",
+  "existing": 1,
+  "round1": 0,
+  "round2": 2,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "MY",
+  "existing": 1,
+  "round1": 0,
+  "round2": 2,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "SE",
+  "existing": 0,
+  "round1": 0,
+  "round2": 3,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "TR",
+  "existing": 0,
+  "round1": 0,
+  "round2": 3,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "TW",
+  "existing": 0,
+  "round1": 2,
+  "round2": 1,
+  "total": 3,
+  "meets_3_to_4": true
+ },
+ {
+  "country": "AE",
+  "existing": 0,
+  "round1": 1,
+  "round2": 1,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "BG",
+  "existing": 0,
+  "round1": 0,
+  "round2": 2,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "EE",
+  "existing": 0,
+  "round1": 0,
+  "round2": 2,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "LV",
+  "existing": 0,
+  "round1": 0,
+  "round2": 2,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "PE",
+  "existing": 0,
+  "round1": 0,
+  "round2": 2,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "PH",
+  "existing": 1,
+  "round1": 1,
+  "round2": 0,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "SK",
+  "existing": 0,
+  "round1": 0,
+  "round2": 2,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "TH",
+  "existing": 0,
+  "round1": 1,
+  "round2": 1,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "UA",
+  "existing": 0,
+  "round1": 0,
+  "round2": 2,
+  "total": 2,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "AR",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "CN",
+  "existing": 0,
+  "round1": 1,
+  "round2": 0,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "CO",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "LU",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "NO",
+  "existing": 1,
+  "round1": 0,
+  "round2": 0,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "RS",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "SA",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "SI",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ },
+ {
+  "country": "UY",
+  "existing": 0,
+  "round1": 0,
+  "round2": 1,
+  "total": 1,
+  "meets_3_to_4": false
+ }
+]

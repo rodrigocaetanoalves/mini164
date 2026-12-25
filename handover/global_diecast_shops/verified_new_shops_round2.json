@@ -1,0 +1,2472 @@
+{
+ "generated": "2026-12-25 Europe/London",
+ "scope": "All diecast scales (1:12 to 1:87), no cap per country",
+ "dedupe_against": "existing_shops.json + verified_new_shops.json (round 1)",
+ "duplicates_found": [],
+ "count": 135,
+ "feed_ready": 61,
+ "directory_only": 74,
+ "shops": [
+  {
+   "name": "Collectors Corner",
+   "url": "https://collectorscorner.ro/",
+   "domain": "collectorscorner.ro",
+   "country": "RO",
+   "currency": "RON",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Inno64",
+    "Pop Race",
+    "Otto"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "All scales 1:18/1:24/1:43/1:64. Store API 100 products read.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Racing Models",
+   "url": "https://racingmodels.jp/",
+   "domain": "racingmodels.jp",
+   "country": "JP",
+   "currency": "JPY",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Spark",
+    "Mini GT",
+    "Kaido House",
+    "Tomica Limited Vintage",
+    "BBR",
+    "Looksmart"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43, 1:64",
+   "notes": "Yokohama. Many Spark pre-orders dated 2027 in the feed.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Mini GT Indonesia (Diecast Indonesia)",
+   "url": "https://diecastindonesia.com/",
+   "domain": "diecastindonesia.com",
+   "country": "ID",
+   "currency": "IDR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Inno64",
+    "Pop Race",
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:64",
+   "notes": "1:64 specialist.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "MINIGT.VN",
+   "url": "https://minigt.vn/",
+   "domain": "minigt.vn",
+   "country": "VN",
+   "currency": "VND",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Pop Race"
+   ],
+   "scales_seen": "1:64",
+   "notes": "1:64 specialist. VND has no ECB rate (same issue as AED/TWD).",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Toyzone",
+   "url": "https://toyzone.vn/",
+   "domain": "toyzone.vn",
+   "country": "VN",
+   "currency": "VND",
+   "platform": "haravan (Shopify-like)",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "Haravan: /products.json is 404, but /collections/all/products.json returns Shopify-shaped JSON, 50 per page. Needs a small reader tweak. Mixed toy shop with many 1:64 cars. VND has no ECB rate.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Autono1",
+   "url": "https://autono1.vn/",
+   "domain": "autono1.vn",
+   "country": "VN",
+   "currency": "VND",
+   "platform": "haravan (Shopify-like)",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Hot Wheels",
+    "Trends Hobby"
+   ],
+   "scales_seen": "1:12, 1:18, 1:24, 1:64",
+   "notes": "Haravan: feed at /collections/all/products.json, 50 per page. VND has no ECB rate.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Dturman",
+   "url": "https://dturman.com/",
+   "domain": "dturman.com",
+   "country": "AE",
+   "currency": "AED",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "BBR",
+    "MR Collection",
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43, 1:64",
+   "notes": "Dubai, luxury 1:18 plus Hot Wheels 1:64. AED has no ECB rate, same open question as Grail27.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Models 4U",
+   "url": "https://diecastmodels4u.ie/",
+   "domain": "diecastmodels4u.ie",
+   "country": "IE",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Galway. 1:18/1:43/1:76 diecast, some aircraft.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Garage Chile",
+   "url": "https://diecastgaragechile.cl/",
+   "domain": "diecastgaragechile.cl",
+   "country": "CL",
+   "currency": "CLP",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Hot Wheels",
+    "Greenlight",
+    "Auto World",
+    "CM Model",
+    "Matchbox"
+   ],
+   "scales_seen": "1:64",
+   "notes": "CLP has no ECB rate.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Arab",
+   "url": "https://diecastarab.com/",
+   "domain": "diecastarab.com",
+   "country": "SA",
+   "currency": "SAR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:32",
+   "notes": "Small catalogue (10 products on the Store API), mostly 1:18. SAR has no ECB rate.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecastz",
+   "url": "https://diecastz.com/",
+   "domain": "diecastz.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Inno64",
+    "Pop Race",
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Moreno Valley, California.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "J Toys Hobby",
+   "url": "https://j-toys-hobby.com/",
+   "domain": "j-toys-hobby.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Inno64",
+    "Pop Race",
+    "Trends Hobby",
+    "Ignition Model"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Berne.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "MyGuy Collectibles",
+   "url": "https://myguycollectibles.com/",
+   "domain": "myguycollectibles.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Inno64",
+    "Pop Race",
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Covina, California.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Model Cars Houston",
+   "url": "https://modelcarshouston.com/",
+   "domain": "modelcarshouston.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Ignition Model",
+    "MotorHelix",
+    "Tarmac Works",
+    "Hobby Japan",
+    "Inno64"
+   ],
+   "scales_seen": "1:18, 1:43, 1:64",
+   "notes": "Friendswood, Texas. Many pre-orders.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Mid Atlantic Diecast",
+   "url": "https://midatlanticdiecastllc.com/",
+   "domain": "midatlanticdiecastllc.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Inno64",
+    "Pop Race",
+    "Hot Wheels",
+    "M2 Machines"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Mercersburg. Small catalogue (54 products).",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Carolinas Diecast",
+   "url": "https://carolinasdiecast.com/",
+   "domain": "carolinasdiecast.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Pop Race",
+    "Hot Wheels",
+    "Greenlight",
+    "Auto World"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Lexington.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Mini Diecast (India)",
+   "url": "https://minidiecast.com/",
+   "domain": "minidiecast.com",
+   "country": "IN",
+   "currency": "INR",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Inno64",
+    "Pop Race",
+    "CM Model",
+    "Time Micro"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Dindigul. Not the same shop as minidiecast.cl.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Motorsport Italia store",
+   "url": "https://store.motorsportitalia.it/",
+   "domain": "store.motorsportitalia.it",
+   "country": "IT",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Spark",
+    "Mini GT",
+    "Tarmac Works"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Homepage returned 503 during the check, but the Store API answered 200 with Spark 1:64 F1 and other models.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Les Miniatures",
+   "url": "https://lesminiatures.com/",
+   "domain": "lesminiatures.com",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Hot Wheels",
+    "Sparky",
+    "MCG",
+    "IXO"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Listed in the Mini PDLV directory of French miniature shops.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Minicarweb",
+   "url": "https://minicarweb.fr/",
+   "domain": "minicarweb.fr",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "LookSmart",
+    "BBR",
+    "Spark",
+    "Minichamps"
+   ],
+   "scales_seen": "1:43",
+   "notes": "1:43 specialist.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modelkars",
+   "url": "https://modelkars.com/",
+   "domain": "modelkars.com",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "AutoArt",
+    "BBR",
+    "GT Spirit",
+    "Otto",
+    "Spark",
+    "Minichamps"
+   ],
+   "scales_seen": "1:18",
+   "notes": "1:18 specialist.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Samochody w Skali",
+   "url": "https://samochodywskali.pl/",
+   "domain": "samochodywskali.pl",
+   "country": "PL",
+   "currency": "PLN",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Solido",
+    "IXO",
+    "Norev",
+    "DeAgostini"
+   ],
+   "scales_seen": "1:43",
+   "notes": "Mostly 1:43.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modeleo",
+   "url": "https://modeleo.pl/",
+   "domain": "modeleo.pl",
+   "country": "PL",
+   "currency": "PLN",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "IXO",
+    "Norev",
+    "Bburago",
+    "Solido",
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "1:18/1:24/1:43.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "AutoModelShop.sk",
+   "url": "https://automodelshop.sk/",
+   "domain": "automodelshop.sk",
+   "country": "SK",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Otto",
+    "Solido",
+    "IXO",
+    "Bburago",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "1:18/1:43/1:64.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Beepdiecast",
+   "url": "https://beepdiecast.com/",
+   "domain": "beepdiecast.com",
+   "country": "BG",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Kaido House",
+    "AutoArt",
+    "Minichamps",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Sofia.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Mudelautod.ee",
+   "url": "https://mudelautod.ee/",
+   "domain": "mudelautod.ee",
+   "country": "EE",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "IXO",
+    "MCG",
+    "Minichamps",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Estonian model car shop, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Maisto & Bburago Mexico",
+   "url": "https://maisto.mx/",
+   "domain": "maisto.mx",
+   "country": "MX",
+   "currency": "MXN",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Maisto",
+    "Bburago"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Official Maisto/Bburago Mexico store.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Vroomi",
+   "url": "https://vroomimodels.com/",
+   "domain": "vroomimodels.com",
+   "country": "CH",
+   "currency": "EUR",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "KK Scale",
+    "IXO",
+    "Norev",
+    "GT Spirit",
+    "Otto",
+    "Minichamps",
+    "BBR"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Stabio, Switzerland; sells in EUR. Marketplace-style.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "modelcarshop.ch",
+   "url": "https://modelcarshop.ch/",
+   "domain": "modelcarshop.ch",
+   "country": "CH",
+   "currency": "CHF",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "AutoArt",
+    "Otto",
+    "GT Spirit",
+    "Norev",
+    "Minichamps",
+    "BBR"
+   ],
+   "scales_seen": "1:18",
+   "notes": "1:18 specialist.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Prestige Model Cars",
+   "url": "https://prestigemodelcars.com/",
+   "domain": "prestigemodelcars.com",
+   "country": "AU",
+   "currency": "AUD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "BBR",
+    "Henson & Heaven"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Melbourne. Mostly 1:18.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Redline Diecast",
+   "url": "https://redlinediecast.com.au/",
+   "domain": "redlinediecast.com.au",
+   "country": "AU",
+   "currency": "AUD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Kaido House",
+    "Tarmac Works",
+    "Inno64",
+    "Pop Race",
+    "Hot Wheels",
+    "OZ Wheels"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Mostly Hot Wheels, with Mini GT and Kaido House.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Jays Models",
+   "url": "https://jaysmodels.com.au/",
+   "domain": "jaysmodels.com.au",
+   "country": "AU",
+   "currency": "AUD",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:50, 1:64",
+   "notes": "Melbourne. Diecast including 1:18 and 1:50 trucks.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Model Cars Canada",
+   "url": "https://modelcarscanada.com/",
+   "domain": "modelcarscanada.com",
+   "country": "CA",
+   "currency": "CAD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "GT Spirit",
+    "Solido",
+    "Otto",
+    "Kyosho"
+   ],
+   "scales_seen": "1:18",
+   "notes": "Mississauga. 1:18 specialist.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Racing Model Shop",
+   "url": "https://racingmodelshop.com/",
+   "domain": "racingmodelshop.com",
+   "country": "CA",
+   "currency": "CAD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Minichamps",
+    "BBR",
+    "Spark",
+    "LookSmart"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Pointe-Claire. F1 models 1:43/1:18.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Omega Diecast",
+   "url": "https://omegadiecast.co.nz/",
+   "domain": "omegadiecast.co.nz",
+   "country": "NZ",
+   "currency": "NZD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Bburago",
+    "Maisto",
+    "Jada",
+    "Tomica Limited Vintage"
+   ],
+   "scales_seen": "1:18, 1:24, 1:32, 1:43, 1:64",
+   "notes": "Auckland.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "AUTOart Models Shop Hong Kong",
+   "url": "https://autoartmodelsshop.myshopify.com/",
+   "domain": "autoartmodelsshop.myshopify.com",
+   "country": "HK",
+   "currency": "HKD",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "AutoArt"
+   ],
+   "scales_seen": "1:18, 1:43, 1:64",
+   "notes": "AUTOart brand shop on myshopify.com.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Unnew",
+   "url": "https://unnew.co.za/",
+   "domain": "unnew.co.za",
+   "country": "ZA",
+   "currency": "ZAR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Hot Wheels",
+    "Matchbox",
+    "Majorette",
+    "Bburago"
+   ],
+   "scales_seen": "1:43, 1:64",
+   "notes": "Hot Wheels and diecast store.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Zoladi",
+   "url": "https://zoladi.com/",
+   "domain": "zoladi.com",
+   "country": "PE",
+   "currency": "PEN",
+   "platform": "shopify",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Mini GT",
+    "Hot Wheels",
+    "Greenlight",
+    "PARA64"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Lima. Mixed toy shop with a scale-car range. PEN has no ECB rate.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "NNS Model",
+   "url": "https://nnsmodel.com/",
+   "domain": "nnsmodel.com",
+   "country": "TH",
+   "currency": "THB",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:32",
+   "notes": "Thai model car shop, mostly 1:32 pull-back models plus 1:18.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 SE",
+   "url": "https://models118.se/",
+   "domain": "models118.se",
+   "country": "SE",
+   "currency": "SEK",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 FI",
+   "url": "https://models118.fi/",
+   "domain": "models118.fi",
+   "country": "FI",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 FR",
+   "url": "https://models118.fr/",
+   "domain": "models118.fr",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 PT",
+   "url": "https://models118.pt/",
+   "domain": "models118.pt",
+   "country": "PT",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 PL",
+   "url": "https://models118.pl/",
+   "domain": "models118.pl",
+   "country": "PL",
+   "currency": "PLN",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 SI",
+   "url": "https://models118.si/",
+   "domain": "models118.si",
+   "country": "SI",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 BG",
+   "url": "https://models118.bg/",
+   "domain": "models118.bg",
+   "country": "BG",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 LT",
+   "url": "https://models118.lt/",
+   "domain": "models118.lt",
+   "country": "LT",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 DE",
+   "url": "https://models118.de/",
+   "domain": "models118.de",
+   "country": "DE",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 AT",
+   "url": "https://models118.at/",
+   "domain": "models118.at",
+   "country": "AT",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 BE",
+   "url": "https://models118.be/",
+   "domain": "models118.be",
+   "country": "BE",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 ES",
+   "url": "https://models118.es/",
+   "domain": "models118.es",
+   "country": "ES",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 IT",
+   "url": "https://models118.it/",
+   "domain": "models118.it",
+   "country": "IT",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 CZ",
+   "url": "https://models118.cz/",
+   "domain": "models118.cz",
+   "country": "CZ",
+   "currency": "CZK",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 SK",
+   "url": "https://models118.sk/",
+   "domain": "models118.sk",
+   "country": "SK",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 HU",
+   "url": "https://models118.hu/",
+   "domain": "models118.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 RO",
+   "url": "https://models118.ro/",
+   "domain": "models118.ro",
+   "country": "RO",
+   "currency": "RON",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 DK",
+   "url": "https://models118.dk/",
+   "domain": "models118.dk",
+   "country": "DK",
+   "currency": "DKK",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 EE",
+   "url": "https://models118.ee/",
+   "domain": "models118.ee",
+   "country": "EE",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 LV",
+   "url": "https://models118.lv/",
+   "domain": "models118.lv",
+   "country": "LV",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 LU",
+   "url": "https://models118.lu/",
+   "domain": "models118.lu",
+   "country": "LU",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Models118 GR",
+   "url": "https://models118.gr/",
+   "domain": "models118.gr",
+   "country": "GR",
+   "currency": "EUR",
+   "platform": "woocommerce",
+   "status": "verified_new_feed_ready",
+   "sample_brands": [
+    "Norev",
+    "Minichamps",
+    "GT Spirit",
+    "Otto",
+    "AutoArt",
+    "Spark",
+    "CMC"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "One Polish operator runs local-language Models118 storefronts per country, each priced in the local currency. The WooCommerce Store API answered, but slowly (15-40 s) and sometimes cut off mid-response, so a reader would need a long timeout. robots.txt allows the Store API for everyone.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Leksaksbilar.se",
+   "url": "https://leksaksbilar.se/",
+   "domain": "leksaksbilar.se",
+   "country": "SE",
+   "currency": "SEK",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Swedish toy and model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Ticko Modellbilar",
+   "url": "https://tickoracingshop.com/",
+   "domain": "tickoracingshop.com",
+   "country": "SE",
+   "currency": "SEK",
+   "platform": "wix",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "BBR",
+    "Minichamps",
+    "Spark",
+    "CMC",
+    "IXO"
+   ],
+   "scales_seen": "1:12, 1:18, 1:43",
+   "notes": "Exclusive collector models.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast-shoppen",
+   "url": "https://diecast-shoppen.dk/",
+   "domain": "diecast-shoppen.dk",
+   "country": "DK",
+   "currency": "DKK",
+   "platform": "opencart",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Greenlight",
+    "Spark",
+    "Solido"
+   ],
+   "scales_seen": "",
+   "notes": "Danish model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "racingstore.dk",
+   "url": "https://racingstore.dk/",
+   "domain": "racingstore.dk",
+   "country": "DK",
+   "currency": "DKK",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps",
+    "Spark",
+    "Otto"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Danish motorsport model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Pienoismallit.fi (Modeltoys)",
+   "url": "https://pienoismallit.fi/",
+   "domain": "pienoismallit.fi",
+   "country": "FI",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Finnish model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Hobbylinna",
+   "url": "https://hobbylinna.fi/",
+   "domain": "hobbylinna.fi",
+   "country": "FI",
+   "currency": "EUR",
+   "platform": "ikas",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "BBR",
+    "CMC",
+    "IXO"
+   ],
+   "scales_seen": "1:18, 1:24",
+   "notes": "Finnish hobby shop with a diecast range.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Fast 64",
+   "url": "https://fast64.be/",
+   "domain": "fast64.be",
+   "country": "BE",
+   "currency": "EUR",
+   "platform": "jumpseller",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Belgian 1:64 shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Miniaturen De Kimpe",
+   "url": "https://miniaturendekimpe.be/",
+   "domain": "miniaturendekimpe.be",
+   "country": "BE",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Belgian scale model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modelers Heaven",
+   "url": "https://modelers-heaven.be/",
+   "domain": "modelers-heaven.be",
+   "country": "BE",
+   "currency": "EUR",
+   "platform": "opencart",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Norev",
+    "Solido",
+    "Schuco"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Model kits, new and second-hand.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Doramas",
+   "url": "https://doramas.ch/",
+   "domain": "doramas.ch",
+   "country": "CH",
+   "currency": "CHF",
+   "platform": "epages",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Swiss 1:64 premium diecast shop (also cosmetics and gifts).",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Penguen Diecast",
+   "url": "https://penguendiecast.com/",
+   "domain": "penguendiecast.com",
+   "country": "TR",
+   "currency": "TRY",
+   "platform": "ikas",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "Turkish diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Smarttoys Diecast",
+   "url": "https://smarttoysdiecast.com/",
+   "domain": "smarttoysdiecast.com",
+   "country": "TR",
+   "currency": "TRY",
+   "platform": "ideasoft",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:24, 1:64",
+   "notes": "Turkish diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Lider Model",
+   "url": "https://lidermodel.com.tr/",
+   "domain": "lidermodel.com.tr",
+   "country": "TR",
+   "currency": "TRY",
+   "platform": "ideasoft",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "Norev",
+    "Otto",
+    "GT Spirit"
+   ],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "Large Turkish diecast store, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Max",
+   "url": "https://diecast-max.com/",
+   "domain": "diecast-max.com",
+   "country": "MX",
+   "currency": "MXN",
+   "platform": "wix",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Mexican Hot Wheels store.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "LaVitrina64",
+   "url": "https://lavitrina64.com/",
+   "domain": "lavitrina64.com",
+   "country": "MX",
+   "currency": "MXN",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Hot Wheels"
+   ],
+   "scales_seen": "1:18, 1:43, 1:64",
+   "notes": "Mexican scale car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Automodelli",
+   "url": "https://automodelli.com.mx/",
+   "domain": "automodelli.com.mx",
+   "country": "MX",
+   "currency": "MXN",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "GT Spirit",
+    "Kyosho"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Mexican collector model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Pasion Por Motor Autos a Escala",
+   "url": "https://pasionpormotorautosaescala.com/",
+   "domain": "pasionpormotorautosaescala.com",
+   "country": "MX",
+   "currency": "MXN",
+   "platform": "ecwid",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Jada",
+    "Maisto",
+    "Welly"
+   ],
+   "scales_seen": "1:18, 1:24, 1:32",
+   "notes": "Mexican scale car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "My64",
+   "url": "https://my64.com.my/",
+   "domain": "my64.com.my",
+   "country": "MY",
+   "currency": "MYR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Inno64"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Johor model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Toypanic",
+   "url": "https://toypanic.com/",
+   "domain": "toypanic.com",
+   "country": "MY",
+   "currency": "MYR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:12, 1:18, 1:64",
+   "notes": "Malaysian hobby and toy shop with diecast.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Saigontoys",
+   "url": "https://saigontoys.com.vn/",
+   "domain": "saigontoys.com.vn",
+   "country": "VN",
+   "currency": "VND",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Ho Chi Minh City 1:64 shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Sentock Diecast",
+   "url": "https://sentock.vn/",
+   "domain": "sentock.vn",
+   "country": "VN",
+   "currency": "VND",
+   "platform": "wordpress",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Vietnamese 1:64 diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "MoHinhXe.vn",
+   "url": "https://mohinhxe.vn/",
+   "domain": "mohinhxe.vn",
+   "country": "VN",
+   "currency": "VND",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:32",
+   "notes": "Vietnam Diecast Co., Ltd.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Oris Diecast",
+   "url": "https://oris-diecast.net/",
+   "domain": "oris-diecast.net",
+   "country": "ID",
+   "currency": "IDR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:43",
+   "notes": "Indonesian diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Collectables NZ",
+   "url": "https://diecastcollectables.co.nz/",
+   "domain": "diecastcollectables.co.nz",
+   "country": "NZ",
+   "currency": "NZD",
+   "platform": "wix",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Hot Wheels",
+    "Kaido House"
+   ],
+   "scales_seen": "1:64",
+   "notes": "NZ Hot Wheels and Kaido House shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "DiecastModels NZ",
+   "url": "https://diecastmodels.co.nz/",
+   "domain": "diecastmodels.co.nz",
+   "country": "NZ",
+   "currency": "NZD",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Norev",
+    "Kyosho"
+   ],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "NZ diecast shop, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modellautopont",
+   "url": "https://modellautopont.hu/",
+   "domain": "modellautopont.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "opencart",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Hungarian model car webshop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Model Garage",
+   "url": "https://diecastgarage.hu/",
+   "domain": "diecastgarage.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Hungarian diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "ModellGarazs",
+   "url": "https://modellgarazs.hu/",
+   "domain": "modellgarazs.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "Hungarian model car webshop and showroom.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "BayerModel",
+   "url": "https://bayermodel.hu/",
+   "domain": "bayermodel.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "Hungarian model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Junior Diecast",
+   "url": "https://juniordiecast.hu/",
+   "domain": "juniordiecast.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Hungarian diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Automania",
+   "url": "https://automania.modellauto.hu/",
+   "domain": "automania.modellauto.hu",
+   "country": "HU",
+   "currency": "HUF",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Budapest diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Machetemania",
+   "url": "https://machetemania.ro/",
+   "domain": "machetemania.ro",
+   "country": "RO",
+   "currency": "RON",
+   "platform": "woocommerce",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Romanian model shop (cars, planes, military). Store API answered but robots... see note.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "HobbyPlanet.ro",
+   "url": "https://hobbyplanet.ro/",
+   "domain": "hobbyplanet.ro",
+   "country": "RO",
+   "currency": "RON",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Romanian model car shop. Its Store API returned 429, so treated as directory-only.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modelauto24",
+   "url": "https://modelauto24.eu/",
+   "domain": "modelauto24.eu",
+   "country": "NL",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "Norev",
+    "IXO"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Dutch model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Selegnajuguetes",
+   "url": "https://selegnajuguetes.es/",
+   "domain": "selegnajuguetes.es",
+   "country": "ES",
+   "currency": "EUR",
+   "platform": "prestashop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Norev",
+    "Solido"
+   ],
+   "scales_seen": "1:24, 1:43",
+   "notes": "Spanish miniature car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Playmaniac",
+   "url": "https://playmaniac.es/",
+   "domain": "playmaniac.es",
+   "country": "ES",
+   "currency": "EUR",
+   "platform": "prestashop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Spanish miniatures shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modellautocenter",
+   "url": "https://modellautocenter.de/",
+   "domain": "modellautocenter.de",
+   "country": "DE",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Norev",
+    "Spark",
+    "GT Spirit"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "German model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Cartima Modelcars",
+   "url": "https://cartima-modelcars.de/",
+   "domain": "cartima-modelcars.de",
+   "country": "DE",
+   "currency": "EUR",
+   "platform": "shopware",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps",
+    "Spark",
+    "Norev",
+    "Schuco",
+    "CMC"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "German 1:43/1:18 shop. Left out in round 1 only because no 1:64 brands were seen; now in scope.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Minicar Shop Robinson",
+   "url": "https://minicarshop-robinson.com/",
+   "domain": "minicarshop-robinson.com",
+   "country": "JP",
+   "currency": "JPY",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Japanese minicar specialist shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Minicar Shop Kojima web",
+   "url": "https://mini-kojima.shop-pro.jp/",
+   "domain": "mini-kojima.shop-pro.jp",
+   "country": "JP",
+   "currency": "JPY",
+   "platform": "shop-pro",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Kyosho",
+    "Minichamps",
+    "Spark"
+   ],
+   "scales_seen": "",
+   "notes": "Japanese minicar shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Model Cars Australia",
+   "url": "https://diecastmodelcarsaustralia.com.au/",
+   "domain": "diecastmodelcarsaustralia.com.au",
+   "country": "AU",
+   "currency": "AUD",
+   "platform": "squarespace",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Australian diecast shop, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Pit Stop Models",
+   "url": "https://diecastmodels.net.au/",
+   "domain": "diecastmodels.net.au",
+   "country": "AU",
+   "currency": "AUD",
+   "platform": "opencart",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18, 1:43, 1:64",
+   "notes": "Australian diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Vinci Toys",
+   "url": "https://vincitoys.com.ar/",
+   "domain": "vincitoys.com.ar",
+   "country": "AR",
+   "currency": "ARS",
+   "platform": "nuvemshop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Argentine toy/diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Tu Coche a Escala",
+   "url": "https://tucocheaescala.com/",
+   "domain": "tucocheaescala.com",
+   "country": "CO",
+   "currency": "COP",
+   "platform": "jumpseller",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "IXO",
+    "Spark",
+    "Norev",
+    "Solido",
+    "Bburago"
+   ],
+   "scales_seen": "1:18, 1:24, 1:32, 1:43, 1:64",
+   "notes": "Colombian scale car shop, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Monkey Diecast",
+   "url": "https://monkeydiecast.cl/",
+   "domain": "monkeydiecast.cl",
+   "country": "CL",
+   "currency": "CLP",
+   "platform": "jumpseller",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Chilean 1:64 shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Tio Wheels",
+   "url": "https://tiowheels.cl/",
+   "domain": "tiowheels.cl",
+   "country": "CL",
+   "currency": "CLP",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Hot Wheels",
+    "Matchbox"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Chilean 1:64 shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Hobby Stop",
+   "url": "https://hobbystop.cl/",
+   "domain": "hobbystop.cl",
+   "country": "CL",
+   "currency": "CLP",
+   "platform": "woocommerce",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Welly",
+    "Maisto"
+   ],
+   "scales_seen": "1:24, 1:32",
+   "notes": "Chilean scale toy specialists. Store API answered (66 products).",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "RC Import Store",
+   "url": "https://rcimportstore.com/",
+   "domain": "rcimportstore.com",
+   "country": "CL",
+   "currency": "CLP",
+   "platform": "wix",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:64",
+   "notes": "Santiago 1:64 shop. Round 1 listed it as not fully checked; homepage is live.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Foxtoys (automodely.cz)",
+   "url": "https://automodely.cz/",
+   "domain": "automodely.cz",
+   "country": "CZ",
+   "currency": "CZK",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "IXO",
+    "Norev",
+    "Bburago"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Czech model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Svet Modelu",
+   "url": "https://svet-modelu.cz/",
+   "domain": "svet-modelu.cz",
+   "country": "CZ",
+   "currency": "CZK",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Czech model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Automodels.cz",
+   "url": "https://automodels.cz/",
+   "domain": "automodels.cz",
+   "country": "CZ",
+   "currency": "CZK",
+   "platform": "shoptet",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Norev",
+    "Solido",
+    "Bburago"
+   ],
+   "scales_seen": "1:18, 1:43, 1:64",
+   "notes": "Czech model car shop, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Macmodel",
+   "url": "https://macmodel.cz/",
+   "domain": "macmodel.cz",
+   "country": "CZ",
+   "currency": "CZK",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Czech model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Auto Model Shop Serbia",
+   "url": "https://automodelshop.rs/",
+   "domain": "automodelshop.rs",
+   "country": "RS",
+   "currency": "RSD",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Solido",
+    "Norev",
+    "Otto",
+    "IXO"
+   ],
+   "scales_seen": "1:18, 1:64",
+   "notes": "Serbian collector model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Diecast Ukraine",
+   "url": "https://diecast.com.ua/",
+   "domain": "diecast.com.ua",
+   "country": "UA",
+   "currency": "UAH",
+   "platform": "prestashop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Ukrainian scale model store, ships worldwide.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "MagScaleModels",
+   "url": "https://magscalemodels.com.ua/",
+   "domain": "magscalemodels.com.ua",
+   "country": "UA",
+   "currency": "UAH",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps",
+    "Spark",
+    "Norev",
+    "IXO"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Ukrainian scale model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Tiger Modelismo",
+   "url": "https://tigermodelismo.com/",
+   "domain": "tigermodelismo.com",
+   "country": "PE",
+   "currency": "PEN",
+   "platform": "wordpress",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Bburago",
+    "Maisto",
+    "Greenlight"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43, 1:64",
+   "notes": "Peruvian diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Coleccionables.uy",
+   "url": "https://coleccionables.uy/",
+   "domain": "coleccionables.uy",
+   "country": "UY",
+   "currency": "UYU",
+   "platform": "prestashop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Bburago",
+    "Maisto",
+    "Welly"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Uruguayan scale car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Mini Pasaulis",
+   "url": "https://minipasaulis.lt/",
+   "domain": "minipasaulis.lt",
+   "country": "LT",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Lithuanian toy and collector model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Auto Modelu Veikals",
+   "url": "https://automodel.lv/",
+   "domain": "automodel.lv",
+   "country": "LV",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Greenlight",
+    "Spark"
+   ],
+   "scales_seen": "",
+   "notes": "Latvian model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "modeliki.pl",
+   "url": "https://modeliki.pl/",
+   "domain": "modeliki.pl",
+   "country": "PL",
+   "currency": "PLN",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "Polish model car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "RoadDiecast.pl",
+   "url": "https://roaddiecast.pl/",
+   "domain": "roaddiecast.pl",
+   "country": "PL",
+   "currency": "PLN",
+   "platform": "shoper",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Polish diecast shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "RS Automobiles",
+   "url": "https://rs-automobiles.com/",
+   "domain": "rs-automobiles.com",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "prestashop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "French miniature car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "MiniatureAuto",
+   "url": "https://miniatureauto.fr/",
+   "domain": "miniatureauto.fr",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "magento",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Norev",
+    "Solido",
+    "IXO"
+   ],
+   "scales_seen": "1:18, 1:64",
+   "notes": "French miniature car shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Tacot",
+   "url": "https://tacot.com/",
+   "domain": "tacot.com",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark",
+    "Norev"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "French diecast miniature shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Miniatures Autos Motos",
+   "url": "https://miniatures-minichamps.com/",
+   "domain": "miniatures-minichamps.com",
+   "country": "FR",
+   "currency": "EUR",
+   "platform": "prestashop",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps",
+    "Spark",
+    "BBR"
+   ],
+   "scales_seen": "1:18, 1:43",
+   "notes": "French Spark/Minichamps shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Formula Diecast",
+   "url": "https://formuladiecast.com.br/",
+   "domain": "formuladiecast.com.br",
+   "country": "BR",
+   "currency": "BRL",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps",
+    "IXO",
+    "Bburago"
+   ],
+   "scales_seen": "1:18, 1:24, 1:43",
+   "notes": "Brazilian collectible miniatures shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "AutoMOTIVO Store",
+   "url": "https://automotivostore.com.br/",
+   "domain": "automotivostore.com.br",
+   "country": "BR",
+   "currency": "BRL",
+   "platform": "loja integrada",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "AutoArt",
+    "Minichamps",
+    "Spark"
+   ],
+   "scales_seen": "1:12, 1:18, 1:24, 1:43, 1:64",
+   "notes": "Brazilian miniatures shop, all scales.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "BR118 Miniaturas",
+   "url": "https://br118.com.br/",
+   "domain": "br118.com.br",
+   "country": "BR",
+   "currency": "BRL",
+   "platform": "custom",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "1:18",
+   "notes": "Brazilian 1:18 shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Automobilli",
+   "url": "https://automobilli.com.br/",
+   "domain": "automobilli.com.br",
+   "country": "BR",
+   "currency": "BRL",
+   "platform": "tray",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Brazilian collectible miniatures shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Street Colecionaveis",
+   "url": "https://streetcolecionaveis.com.br/",
+   "domain": "streetcolecionaveis.com.br",
+   "country": "BR",
+   "currency": "BRL",
+   "platform": "tray",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Brazilian collectibles shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Fasma Models",
+   "url": "https://fasmamodels.gr/",
+   "domain": "fasmamodels.gr",
+   "country": "GR",
+   "currency": "EUR",
+   "platform": "opencart",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Minichamps",
+    "GT Spirit",
+    "Norev"
+   ],
+   "scales_seen": "1:18",
+   "notes": "Greek model shop.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Modelinno64",
+   "url": "https://modelinno64.com/",
+   "domain": "modelinno64.com",
+   "country": "US",
+   "currency": "USD",
+   "platform": "woocommerce",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Inno64"
+   ],
+   "scales_seen": "1:64",
+   "notes": "Charlotte, NC. Store API answers, but robots.txt disallows /wp-json/ for everyone, so directory-only.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "HobbyDigi",
+   "url": "https://hobbydigi.com/",
+   "domain": "hobbydigi.com",
+   "country": "HK",
+   "currency": "HKD",
+   "platform": "magento",
+   "status": "verified_new_directory_only",
+   "sample_brands": [
+    "Model 1",
+    "MotorHelix"
+   ],
+   "scales_seen": "1:18",
+   "notes": "Hong Kong model car shop. Product feeds returned 403, so directory-only.",
+   "already_in_mymini164": false
+  },
+  {
+   "name": "Leo's Model",
+   "url": "https://leosmodel.com/",
+   "domain": "leosmodel.com",
+   "country": "TW",
+   "currency": "TWD",
+   "platform": "shopify",
+   "status": "verified_new_directory_only",
+   "sample_brands": [],
+   "scales_seen": "",
+   "notes": "Taiwan model shop. Shopify, but its certificate is self-signed and /products.json did not parse, so directory-only.",
+   "already_in_mymini164": false
+  }
+ ],
+ "excluded_candidates": [
+  {
+   "domain": "curbstone-models.com",
+   "reason": "same shop as modelauto.shop (Curbstone Models), already in round 1"
+  },
+  {
+   "domain": "metaltoycars.com",
+   "reason": "Amazon affiliate storefront: says it sells nothing directly, every link goes to Amazon"
+  },
+  {
+   "domain": "diecastvn.com",
+   "reason": "DiecastSG64, a private collector selling by DM, not a shop"
+  },
+  {
+   "domain": "utoys.ph",
+   "reason": "Shopify feed has 14 products, all unavailable; mostly apparel"
+  },
+  {
+   "domain": "rocketboxwarehouse.com",
+   "reason": "wholesale / B2B distributor"
+  },
+  {
+   "domain": "planetauto.ie",
+   "reason": "mostly number plates and car accessories"
+  },
+  {
+   "domain": "banbatoys.ie",
+   "reason": "general toy shop (already in round 1)"
+  },
+  {
+   "domain": "miniversos.pt",
+   "reason": "LEGO and board games"
+  },
+  {
+   "domain": "jakespecial.com",
+   "reason": "electronics components"
+  },
+  {
+   "domain": "eigrace.eu",
+   "reason": "general toy shop"
+  },
+  {
+   "domain": "toyspry.com",
+   "reason": "educational toys"
+  },
+  {
+   "domain": "toyville.co.za",
+   "reason": "general toy shop"
+  },
+  {
+   "domain": "popstop.co.nz",
+   "reason": "pop culture figures"
+  },
+  {
+   "domain": "andings.com.ph",
+   "reason": "general toy shop"
+  },
+  {
+   "domain": "nastars.com",
+   "reason": "Sri Lankan gaming/electronics store"
+  },
+  {
+   "domain": "kidult-hobby.co.kr",
+   "reason": "Tamiya mini 4WD / RC store"
+  },
+  {
+   "domain": "roketoyuncak.com.tr",
+   "reason": "general toy shop"
+  },
+  {
+   "domain": "toolstoy.com.tr",
+   "reason": "general toy shop"
+  },
+  {
+   "domain": "collect-world.com",
+   "reason": "agricultural and plant machinery miniatures"
+  },
+  {
+   "domain": "43quaidejavel.com",
+   "reason": "emergency vehicle miniatures specialist (miniatures-pompiers.com)"
+  },
+  {
+   "domain": "1001maquettes.fr",
+   "reason": "general hobby shop (redirects to 1001hobbies.fr)"
+  },
+  {
+   "domain": "miniracingstudios.com",
+   "reason": "slot car accessories"
+  },
+  {
+   "domain": "kiderella.gr",
+   "reason": "children's toy shop"
+  },
+  {
+   "domain": "modellbilar.brommahobby.com",
+   "reason": "bot verification page"
+  },
+  {
+   "domain": "xemohinhtinh.com",
+   "reason": "password-protected shop"
+  },
+  {
+   "domain": "robins.vn",
+   "reason": "now a finance blog"
+  },
+  {
+   "domain": "collection-voiture-miniature.com",
+   "reason": "HTTP 401"
+  },
+  {
+   "domain": "diecastdepot.ca",
+   "reason": "WooCommerce Store API returned HTML, not JSON; not confirmed as a diecast specialist"
+  }
+ ],
+ "blocked_candidates": [
+  "modelmania.eu",
+  "magazinulcolectionarului.ro",
+  "toysishop.com",
+  "whizz.ae",
+  "autosworld.ro",
+  "marksmodels.com",
+  "diecastextra.com",
+  "hobbytime.com.tr",
+  "hobbygallery.gr",
+  "hotwheelscolombia.com",
+  "automodellszalon.hu",
+  "hobbyland.bg",
+  "hobbylandbg.com",
+  "hobbycity.nz",
+  "agtom.eu",
+  "racingmodelismo.com",
+  "tadatoolgarage.com",
+  "hk.rcmart.com",
+  "stkmodelcar.com",
+  "cazamall.co.kr (cafe24 challenge)",
+  "minict.com (cafe24 challenge)",
+  "modelok.com.ua (visitor check)"
+ ],
+ "no_answer_candidates": [
+  "dan-toys.net",
+  "mini911.com",
+  "lanaclassic.com",
+  "sherwooddiecast.ca",
+  "vuamohinh.com",
+  "autotoys64.com",
+  "garagemescala.com",
+  "adsdiecast.ae",
+  "minimodel.com.tr",
+  "modelmania.fi",
+  "zaratren.com (HTTP 202, empty)"
+ ]
+}
