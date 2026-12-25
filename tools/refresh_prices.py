@@ -1426,9 +1426,22 @@ def prefetch(a, workers=16):
 
 
 # >>> rotation (20 Dec 2026, Rodrigo: "100 shops on Monday, 100 Tuesday and on")
-# Every shop belongs to one of PRICE_ROTATE_DAYS groups (default 2), dealt out in turn inside each kind of
-# reader so each day gets a fair share of the slow ones. A run reads only today's group; every other shop
-# keeps its last entry from --prev, with its own "checked" date. PRICE_ROTATE_DAYS=1 reads every shop.
+# A run reads one share (1 / PRICE_ROTATE_DAYS, default half) of the shops; every other shop keeps its last
+# entry from --prev, with its own "checked" date. PRICE_ROTATE_DAYS=1 reads every shop.
+# 25 Dec 2026: the share is the shops read longest ago, taken from the "checked" dates in --prev, and no
+# longer a fixed group picked by the calendar day. The fixed groups went wrong twice in one week: a skipped
+# day left a whole group unread for four days, and adding or switching off a shop moved others from one
+# group to the other. Longest ago first cannot drift: whatever was missed is read by the next run.
+# A shop with no good read on file (new, failed or stale) counts as the oldest, so it is tried by every run
+# inside the share, never on top of it: the number of shops a run reads stays the same.
+def rotate_pick(names, prev_shops, n):
+    """The shops this run reads: the 1/n read longest ago, a shop with no good read first."""
+    def last(s):
+        e = prev_shops.get(s) or {}
+        return (e.get("checked") or "") if e.get("ok") and not e.get("stale") else ""
+    order = sorted(names, key=lambda s: (last(s), s))
+    return set(order[:-(-len(order) // n)])
+
 def rotate_shops(a):
     n = int(os.environ.get("PRICE_ROTATE_DAYS", "2") or "1")
     if n <= 1 or a.only:
@@ -1436,21 +1449,26 @@ def rotate_shops(a):
     import product_page_reader as _ppr, page_only_reader as _por, woo_reader, sitemap_reader
     lists = [sorted(SHOPS), sorted(FX_SHOPS), sorted(_ppr.LIVE), sorted(_por.LIVE), ["Mach Run"],
              sorted(woo_reader.SHOPS), sorted(sitemap_reader.SHOPS)]
-    group, k = {}, 0
-    for names in lists:
-        for s in names:
-            group.setdefault(s, k % n)
-            k += 1
-    today_group = datetime.date.today().toordinal() % n
-    SKIP_TODAY.update(s for s, g in group.items() if g != today_group)
+    names = []
+    for part in lists:
+        for s in part:
+            if s not in names:
+                names.append(s)
+    try:
+        prev_shops = json.load(open(a.prev, encoding="utf-8")).get("shops", {}) if a.prev and os.path.exists(a.prev) else {}
+    except Exception as e:
+        print("rotation: --prev could not be read (%s), reading every shop" % e)
+        return
+    chosen = rotate_pick(names, prev_shops, n)
+    SKIP_TODAY.update(s for s in names if s not in chosen)
     for d in (SHOPS, FX_SHOPS, woo_reader.SHOPS, sitemap_reader.SHOPS):
         for s in list(d):
             if s in SKIP_TODAY:
                 del d[s]
     _ppr.LIVE = tuple(s for s in _ppr.LIVE if s not in SKIP_TODAY)
     _por.LIVE = tuple(s for s in _por.LIVE if s not in SKIP_TODAY)
-    print("rotation: group %d of %d today, %d shops to read, %d kept from the last run"
-          % (today_group + 1, n, sum(1 for g in group.values() if g == today_group), len(SKIP_TODAY)))
+    print("rotation: longest ago first, %d shops to read (%d with no good read on file), %d kept from the last run"
+          % (len(chosen), sum(1 for s in chosen if not ((prev_shops.get(s) or {}).get("ok") and (prev_shops.get(s) or {}).get("checked"))), len(SKIP_TODAY)))
 # <<< rotation
 
 

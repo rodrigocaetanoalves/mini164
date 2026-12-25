@@ -54,7 +54,7 @@ jobs:
           import datetime, json, os, subprocess, sys
 
           REFRESH_AUTHOR = "myMINI164 price refresh"
-          WINDOW = datetime.timedelta(hours=12)
+          WINDOW = datetime.timedelta(hours=4)   # 25 Dec 2026: both daily slots run, each reads the half read longest ago
 
           def parse_iso(value):
               return datetime.datetime.fromisoformat(value.replace("Z", "+00:00"))
@@ -105,7 +105,7 @@ jobs:
                       out.write("skip=yes\n")
               else:
                   print(
-                      f"No {REFRESH_AUTHOR} commit to p/prices.json in the last 12 hours; "
+                      f"No {REFRESH_AUTHOR} commit to p/prices.json in the last 4 hours; "
                       "running the refresh."
                   )
           except Exception as exc:
