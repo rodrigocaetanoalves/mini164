@@ -133,13 +133,14 @@ html.m164-plana-free #m164mvtot,html.m164-plana-free #m164msp{display:none!impor
   function fetchRows(cars, done){
     var need = cars.filter(function(n){ return !(n in DB); }), chunks = [], i;
     for(i = 0; i < need.length; i += 80) chunks.push(need.slice(i, i + 80));
-    Promise.all(chunks.map(function(c){
+    /* One request at a time: the view behind this reads every price row for each call, and seven at once made the database time out (25 Dec 2026). */
+    chunks.reduce(function(before, c){ return before.then(function(){
       var list = c.map(function(k){ return encodeURIComponent('"' + String(k).replace(/"/g, "") + '"'); }).join(",");
       return AUTH.restJSON("/market_value_shop_basis?select=car_number,value_now,now_day,prev_value&car_number=in.(" + list + ")").then(function(rows){
         c.forEach(function(k){ DB[k] = null; });
         (Array.isArray(rows) ? rows : []).forEach(function(r){ DB[r.car_number] = r; });
       }, function(){});
-    })).then(done, done);
+    }); }, Promise.resolve()).then(done, done);
   }
   /* The value the shops gave at the check before, on the same basis as the one shown. */
   function prevFor(d){
