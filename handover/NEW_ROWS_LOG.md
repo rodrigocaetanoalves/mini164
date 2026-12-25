@@ -10780,3 +10780,7 @@ Part a: cars one shop sells whose code the maker's own site also lists (BBR 293,
 ## 25 Dec 2026: batch 15 (3,116 rows)
 
 Lionel Racing 1,306, Brekina 428, Looksmart 381, Abrex 264 (maker's long code form), Wiking 257, Tecnomodel 104, Oxford Diecast 95, Sun Star 77, BBR 38, Greenlight 36, Hot Wheels 34 (year proven, Pull-Back Speeders at 1:43), Herpa 33 and small numbers of others. Source: each maker's own site (rows in handover/batch15/batch15_final.csv with the source address). 1,622 rows have a photograph; every photograph was looked at and only pictures of the model itself were kept. 674 rows are not yet released (released 0). Left out: model kits, farm machines, trailers, aircraft, and codes already used by another maker.
+
+## 25 Dec 2026: batch 16 (3,106 rows, ten makers new to the catalogue)
+
+MR Collection 1,461, GP Replicas 560, Premium X 286, Busch 284, IST Models 139, Eligor 129, Milezim 127, Provence Moulage 47, Bizarre 41, CIJ 25, Highway 61 7. Source: each maker's own site (Premium X and IST from ixomodels.com, Milezim and Bizarre from sparkmodel.com, Provence Moulage and CIJ from norev.com, Highway 61 from glcollect.com). Rows: handover/batch16/batch16_final.csv. No photographs yet; they follow after each is looked at. New makers registered in RANGE_OWNER and LINE_ORDER (builder/src/app_prefix.js). Left out: codes another maker already uses, tractors and excavators, hyphen-code GP Replicas rows. catalogue_publish.txt follows in a small commit of its own so the database publish starts by itself.
