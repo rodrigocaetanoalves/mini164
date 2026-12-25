@@ -406,7 +406,7 @@ function recount(){
     ["",line==="__all"?"Models tracked":(completable?"Catalogue":"In your collection"),
         (completable||line==="__all")?total.toLocaleString():owned],
     ["own","Owned",owned],["ord","On order",onord],
-    ["buy","Buyable now",buyable],
+    ["buy","Buyable now",buyable.toLocaleString()],
     ["dup","Duplicates",dupes],
     ["","Value",priv(totVal)]
   ].filter(([k])=>k!=="dup"||dupes>0).map(([k,l,v])=>{
@@ -1514,7 +1514,7 @@ function fillRarity(){
   row.hidden = false; if(lab) lab.hidden = false;
   const btn = (k, label, n, title) =>
     `<button type="button" class="chip${rarPick.has(k) ? " on" : ""}" data-rar="${esc(k)}"
-      aria-pressed="${rarPick.has(k)}" title="${esc(title)}">${esc(label)} <b>${n}</b></button>`;
+      aria-pressed="${rarPick.has(k)}" title="${esc(title)}">${esc(label)} <b>${typeof n==="number"?n.toLocaleString():n}</b></button>`;
   row.innerHTML =
     RAR_BANDS.filter(b => bands[b]).map(b =>
       btn(b, b, bands[b], "how scarce the release is, not what it is worth")).join("")
@@ -1611,7 +1611,7 @@ function chipRow(rowId, labId, entries, pick, none, noneLabel, noneTitle, dataKe
   row.hidden = false; if(lab) lab.hidden = false;
   const btn = (k, label, n, title) =>
     `<button type="button" class="chip${pick.has(k) ? " on" : ""}" data-${dataKey}="${esc(k)}"`
-    + ` aria-pressed="${pick.has(k)}" title="${esc(title)}">${esc(label)} <b>${n}</b></button>`;
+    + ` aria-pressed="${pick.has(k)}" title="${esc(title)}">${esc(label)} <b>${typeof n==="number"?n.toLocaleString():n}</b></button>`;
   row.innerHTML = entries.map(e => btn(e.k, e.lab, e.n, e.title)).join("")
     + (none ? btn("__none", noneLabel, none, noneTitle) : "");
 }
@@ -1752,13 +1752,13 @@ function fillLines(){
   const label = brand==="__all" ? "Everything · " : "All of "+brand+" · ";
   $("#line").innerHTML=
     (tracked.length ? `<optgroup label="${brand==="__all"?"In the catalogue":esc(brand)+" series"}">`
-      + tracked.map(b=>`<option value="${esc(b)}">${esc(lab(b))} (${n(b)}/${t(b)})</option>`).join("")
+      + tracked.map(b=>`<option value="${esc(b)}">${esc(lab(b))} (${n(b).toLocaleString()}/${t(b).toLocaleString()})</option>`).join("")
       + `</optgroup>` : "")
     + (loose.length ? `<optgroup label="Series you added">`
-      + loose.map(b=>`<option value="${esc(b)}">${esc(lab(b))} (${n(b)}/${t(b)})</option>`).join("")
+      + loose.map(b=>`<option value="${esc(b)}">${esc(lab(b))} (${n(b).toLocaleString()}/${t(b).toLocaleString()})</option>`).join("")
       + `</optgroup>` : "")
     + `<optgroup label="Combined">`
-    + `<option value="__all">${label}${bcnt(brand)}/${btot(brand)}</option>`
+    + `<option value="__all">${label}${bcnt(brand).toLocaleString()}/${btot(brand).toLocaleString()}</option>`
     + `</optgroup>`;
   
 
@@ -2194,7 +2194,8 @@ function emptyState(){
   const v=curView(), fs=activeFilters(), hasQ=(q||"").trim().length>0;
    
   const where = brand!=="__all" ? brand
-    : (v==="theirs" ? ((window.CP_OWNER_POSS||"this collector\u2019s")+" collection") : "your collection");
+    : (v==="theirs" ? ((window.CP_OWNER_POSS||"this collector\u2019s")+" collection")
+      : ((v==="own"||v==="order"||v==="want"||v==="dupe") ? "your collection" : "the catalogue"));
   const act=(label,id)=>`<button type="button" class="btn sec" data-empty="${id}">${label}</button>`;
   let icon='<circle cx="12" cy="12" r="9" stroke-dasharray="3 4"/>', head="", body="", acts=[];
   if(hasQ){
@@ -2484,7 +2485,7 @@ function paintFilters(){
   const sl=document.getElementById("sortlbl");
   if(sl){
     const o=[...document.getElementById("sort").options].find(o=>o.value===sort);
-    sl.textContent=o?o.text.replace(/,.*$/,"").replace(/ A–Z$/,"").trim():"Sort";
+    sl.textContent=o?o.text.replace(/,.*$/,"").replace(/ A–Z$/,"").replace(/ release first$| first$/,"").trim():"Sort";
   }
 }
 document.getElementById("activef").onclick=e=>{
@@ -3292,7 +3293,7 @@ function subset(){
     rare:(x,y)=>(y.rr==null?-1:y.rr)-(x.rr==null?-1:x.rr)||x.n.localeCompare(y.n),
     common:(x,y)=>(x.rr==null?101:x.rr)-(y.rr==null?101:y.rr)||x.n.localeCompare(y.n),
     new:(x,y)=>relKey(y)-relKey(x),
-    old:(x,y)=>relKey(x)-relKey(y)}[sort];
+    old:(x,y)=>(relKey(x)||1e9)-(relKey(y)||1e9)}[sort];
   return [...a].sort(s);
 }
 
@@ -3834,7 +3835,8 @@ function card(d,idx){
 
     if(d.tvar) pills.push(`<span class="pill p-col" title="how Tomytec's own product name distinguishes this release from the one before it">${esc(d.tvar)}</span>`);
   }
-  if(d.fam)
+  if(d.fam && !(!d.hwpos && d.br && line==="__all" && (brand==="__all" || mergedLine(d.br) !== brand)
+      && mergedLine(d.br).toLowerCase().split(/\s+/).includes(String(d.fam).toLowerCase())))
     pills.push(`<span class="pill p-series" title="the family this one belongs to inside its range">${esc(d.fam)}${d.hwpos?" "+esc(d.hwpos):""}</span>`);
   if(d.hwbox){
     const WORD={case:"sealed case", pack:"multi-pack", set:"series set"};
@@ -4204,7 +4206,7 @@ function render(){
     const have=current.filter(d=>d.o===1).length, coming=current.filter(d=>d.o===2).length;
     const what = excGroup==="007" ? "007 cars" : excGroup ? excLabel(excGroup)+" exclusives" : "exclusives";
     $("#count").textContent = current.length
-      ? have+" of "+current.length+" "+what+(coming?", "+coming+" on the way":"")
+      ? have.toLocaleString()+" of "+current.length.toLocaleString()+" "+what+(coming?", "+coming+" on the way":"")
       : "none";
   } else {
     
@@ -5223,7 +5225,7 @@ function openCard(i){
       `<a class="shop off" href="${url}" target="_blank" rel="noopener"><span class="nm">${nm}<span class="chk">not in stock at last check${ck?", "+shopDay(ck):""}</span></span><span class="pr">no price</span><span class="go">open ↗</span></a>`).join("");
     const _fn=_fx?`<p class="sub shopfx" style="font-size:11.5px;color:var(--tx3);margin:6px 0 0">* Converted to pounds from the shop's own currency</p>`:"";
     if(d.sh.length) return _hd+'<div class="shops">'+_in+_out+'</div>'+_fn;
-    return _hd+`<p class="sub" style="font-size:12.5px;color:var(--tx2);margin:0">None of the ${shopN()} tracked shops has this in stock. It is an eBay hunt.</p>`+(_out?'<div class="shops">'+_out+'</div>':"");
+    return _hd+`<p class="sub" style="font-size:12.5px;color:var(--tx2);margin:0">None of the ${shopN()} tracked shops has this in stock. ${d.s===1?"It is an eBay hunt.":"It is not released yet."}</p>`+(_out?'<div class="shops">'+_out+'</div>':"");
   })();
   const shopnote = d.x && d.sh.length
     ? `<p class="sub" style="font-size:12px;color:var(--tx2);margin:6px 0 0">These listings are for the standard release. Yours is the ${d.x}, which trades well above them.</p>` : "";

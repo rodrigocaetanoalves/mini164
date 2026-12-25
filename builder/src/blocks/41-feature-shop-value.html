@@ -28,7 +28,7 @@ html.m164-plana-free #m164mvtot,html.m164-plana-free #m164msp{display:none!impor
   function dayText(s){ try{ return new Date(s + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); }catch(e){ return s; } }
   function cash(v){ try{ return money(+v); }catch(e){ return "\u00a3" + (+v).toFixed(2); } }
   function label(d){
-    var n = d.vsn, w = "the typical of " + n + (n === 1 ? " shop" : " shops") + (n >= 5 ? " in stock" : "");
+    var n = d.vsn, w = n === 1 ? "the price at 1 shop" : "the typical of " + n + " shops" + (n >= 5 ? " in stock" : "");
     if(d.vsc) w += ", " + d.vsc + " priced from another currency*";
     return w;
   }
@@ -172,7 +172,7 @@ html.m164-plana-free #m164mvtot,html.m164-plana-free #m164msp{display:none!impor
     if(old) old.remove();
     var el = document.createElement("p"); el.id = "m164mvl"; el.setAttribute("data-k", key);
     var mv = moveText(d.vsv, pv);
-    el.innerHTML = "Market value: the typical of <b>" + d.vsn + (d.vsn === 1 ? " shop</b> that has it" : " shops</b> that have it") + " in stock, checked " + dayText(d.vsd) + (mv ? ". " + mv : "") + "."
+    el.innerHTML = "Market value: " + (d.vsn === 1 ? "the price at <b>the one shop</b> that has it" : "the typical of <b>" + d.vsn + " shops</b> that have it") + " in stock, checked " + dayText(d.vsd) + (mv ? ". " + mv : "") + "."
       + (d.vsc ? "<small>* " + d.vsc + (d.vsc === 1 ? " price is" : " prices are") + " converted to pounds from the shop\u2019s own currency at that day\u2019s rate.</small>" : "")
       + "<small>Shop asking prices, not sales.</small>";
     if(tile && tile.parentNode) tile.parentNode.insertBefore(el, tile.nextSibling); else dl.parentNode.insertBefore(el, dl);
