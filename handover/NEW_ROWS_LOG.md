@@ -10694,3 +10694,13 @@ By Claude Code. Small on purpose: the batch 4 merge changed 6,938 files and GitH
 - Checks: rebuild against live differs only in the expected files; catalogue_publish.txt gains exactly 4 lines and loses none; node --check passed. Shelf 107,874 to 107,878.
 - Note for later: the 13 Herpa Basic rows of batch 4 sit in range Herpa with family Herpa Basic, while the 7 older ones have Herpa Basic as their range. Harmless, to be made the same in a later batch.
 - Rollback: revert the merge commit.
+
+## 25 December 2026: batch 6, Oxford Diecast 1:43 and 1:76, from the maker's own site
+
+By Claude Code, on Rodrigo's standing instruction to publish checked rows.
+
+- 136 rows (1:43 126, 1:76 10), single vehicles from oxforddiecast.co.uk with the maker's photograph, in ranges Oxford Diecast 1/43 and Oxford Diecast 1/76 as the existing rows. Titles are the maker's with "Oxford Diecast" and the scale wording removed.
+- Photographs: 58 are the maker's older wide product shots of about 500 by 260 pixels; accepted because the long side is at least 480, seen on a contact sheet.
+- Held, not published: sets (50), rows whose marque is missing or not one the catalogue uses (110), Oxford aircraft and rail.
+- Checks: no code matches an existing number, with or without punctuation; contact sheet of 16 photographs matched titles and marques; rebuild against live differs only in the expected files; catalogue_publish.txt gains exactly 136 lines and loses none; node --check passed. Shelf 107,878 to 108,014.
+- Rollback: revert the merge commit.
