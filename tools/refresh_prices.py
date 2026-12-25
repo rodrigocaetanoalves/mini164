@@ -258,6 +258,59 @@ FX_SHOPS = {
     "303 Exclusive Diecasts": ("www.303diecastshop.in", "INR"),
     # <<< Indian shops
 }
+# >>> global shops (25 Dec 2026): from Dev 3's handover/global_diecast_shops list. Each was trial read with this
+# reader first; only shops with 50 or more catalogue cars in stock after the name check are here.
+# Trial table: handover/PRICE_SHOPS_GLOBAL_20261225.md. Shopify shops; the WooCommerce ones are in woo_reader.py.
+GLOBAL_SHOPS_25DEC = {
+    "All Gassed Up Diecast": ("allgassedupdiecast.com", "AUD", "AU"),
+    "Banba Toys": ("banbatoys.ie", "EUR", "IE"),
+    "Big Boy Toys": ("bigboytoysus.com", "USD", "US"),
+    "CarBro MC": ("carbromc.com", "CAD", "CA"),
+    "Carolinas Diecast": ("carolinasdiecast.com", "USD", "US"),
+    "DP Die Cast Store": ("dpdiecaststore.com", "USD", "US"),
+    "Dazas Diecast": ("dazasdiecast.co.nz", "NZD", "NZ"),
+    "Diecast Toyz SG": ("diecasttoyzsg.com", "SGD", "SG"),
+    "Diecastmanshop": ("diecastmanshop.com", "USD", "US"),
+    "Foundry Diecast": ("foundrydiecast.com", "USD", "US"),
+    "GP Models": ("gpmodels.co.za", "ZAR", "ZA"),
+    "Hanz Driven": ("hanzdriven.com", "CAD", "CA"),
+    "Hobbiestock Collectibles": ("hobbiestock.com", "PHP", "PH"),
+    "House of Cars Singapore": ("houseofcars-singapore.com", "SGD", "SG"),
+    "J Toys Hobby": ("j-toys-hobby.com", "USD", "US"),
+    "Karson Diecast Co.": ("karsondiecast.com", "USD", "US"),
+    "Little Luca's Toys": ("littlelucastoys.com", "AUD", "AU"),
+    "Mini Diecast (India)": ("minidiecast.com", "INR", "IN"),
+    "Model Cars Canada": ("modelcarscanada.com", "CAD", "CA"),
+    "ModelCars.com": ("modelcars.com", "USD", "US"),
+    "MyGuy Collectibles": ("myguycollectibles.com", "USD", "US"),
+    "Passion Diecast": ("passiondiecast.com", "CAD", "CA"),
+    "Racing Model Shop": ("racingmodelshop.com", "CAD", "CA"),
+    "Racing Models": ("racingmodels.jp", "JPY", "JP"),
+    "Toronto Motorsports": ("tomotorsports.com", "CAD", "CA"),
+    "Vroomi": ("vroomimodels.com", "EUR", "CH"),
+    "modelcarshop.ch": ("modelcarshop.ch", "CHF", "CH"),
+}
+for _n, (_h, _c, _cc) in GLOBAL_SHOPS_25DEC.items():
+    if _c == "GBP":
+        SHOPS[_n] = _h
+    else:
+        FX_SHOPS[_n] = (_h, _c)
+    SHOP_COUNTRY[_n] = _cc
+NAME_CHECKED |= set(GLOBAL_SHOPS_25DEC)
+GLOBAL_WOO_25DEC = {
+    "AutoModelShop.sk": "SK",
+    "BT Diecast": "US",
+    "Jays Models": "AU",
+    "Les Miniatures": "FR",
+    "Minicarweb": "FR",
+    "Modeleo": "PL",
+    "Mudelautod.ee": "EE",
+    "Pablo's Diecast Garage": "US",
+    "Toy Finder": "ES",
+}
+SHOP_COUNTRY.update(GLOBAL_WOO_25DEC)
+NAME_CHECKED |= set(GLOBAL_WOO_25DEC)
+# <<< global shops
 RATES_URL = "https://api.frankfurter.dev/v1/latest?base=GBP&symbols=%s"
 
 
