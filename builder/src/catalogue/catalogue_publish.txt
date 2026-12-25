@@ -112310,3 +112310,135 @@ US108|Spark|Spark|Sunbeam|1:43||1|0|0||||0
 YO64004|Sparky|Spark|Porsche|1:64||1|0|0||||0
 YO64005|Sparky|Spark|Porsche|1:64||1|0|0||||0
 YO64034|Sparky|Spark|Porsche|1:64||0|0|0||||0
+10886|Greenlight|Greenlight|Dallara|1:64||1|0|0||||0
+11102|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11186|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11192|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11197|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11199|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11214|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11215|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11243|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11253|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11513|Greenlight|Greenlight|Dallara|1:64||1|0|0||||0
+11582|Greenlight|Greenlight|Dallara|1:64||1|0|0||||0
+13575|Greenlight|Greenlight|Ford|1:18||1|0|0||||0
+13623|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
+13625|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
+18-31459|Bburago 1/18|Bburago|Lamborghini|1:18||1|0|0||||0
+19108|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
+30461|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+35724|Jada|Jada|Nissan|1:18||1|0|0||||0
+35726|Jada|Jada|Porsche|1:18||1|0|0||||0
+36382|Jada|Jada|Nissan|1:18||1|0|0||||0
+36463|Jada|Jada|Porsche|1:18||1|0|0||||0
+36465|Jada|Jada|Nissan|1:18||1|0|0||||0
+36472|Jada|Jada|Porsche|1:18||1|0|0||||0
+37000-MJS01|M2 Machines|M2 Machines|Nissan|1:64||1|0|0||||0
+37069|Jada|Jada|Nissan|1:18||1|0|0||||0
+413231101|Minichamps 1/43|Minichamps|Red Bull|1:43||1|1|0||||0
+73517BB|Motor Max|Motor Max|Ford|1:18||1|0|0||||0
+76469BB|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+76475BB|Motor Max|Motor Max|Dodge|1:24||1|0|0||||0
+76647|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+76648|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
+76810BK|Motor Max|Motor Max|Dodge|1:24||1|0|0||||0
+76810W|Motor Max|Motor Max|Dodge|1:24||1|0|0||||0
+76816BK|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
+76817W|Motor Max|Motor Max|Ram|1:24||1|0|0||||0
+76981BW|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+76981W|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+76988BW|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+76988GRY|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+76988W|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+79521BB|Motor Max|Motor Max|Ford|1:43||1|0|0||||0
+79541BW|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+79541W|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
+79547BL|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
+79622BB|Motor Max|Motor Max|Dodge|1:24||1|0|0||||0
+79623BKW|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
+79623W|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
+AMM1289|Auto World|Auto World|Plymouth|1:18||1|0|0||||0
+CP7961|Auto World|Auto World|Ford|1:24||1|0|0||||0
+CP8028|Auto World|Auto World|Chevrolet|1:24||1|0|0||||0
+HW18-FKF88|Mainline|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW25-JCB42|Mainline|Hot Wheels|Fiat|1:64||1|0|0||||0
+HW26-JKC11|Conventions|Hot Wheels|Nissan|1:64||1|1|0||||0
+HW26-JKD39|Mainline|Hot Wheels|Ford|1:64||1|0|0||||0
+HW26-JKL03|Hot Wheels XL|Hot Wheels|Nissan|1:43||1|0|0||||0
+HW26-JKP31|Other|Hot Wheels|Other|1:64||1|0|0||||0
+HW26-JKP33|Other|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW26-JKP36|Other|Hot Wheels|Volvo|1:64||1|0|0||||0
+HW26-JKY01|Themed Automotive|Hot Wheels|Nissan|1:64||1|0|0||||0
+HW26-JKY04|Themed Automotive|Hot Wheels|Chevrolet|1:64||1|0|0||||0
+HW26-JKY05|Themed Automotive|Hot Wheels|Aston Martin|1:64||1|0|0||||0
+HW26-JKY08|Themed Automotive|Hot Wheels|Mazda|1:64||1|0|0||||0
+HW27-JPP49|Vintage Racing Club|Hot Wheels|Jaguar|1:64||0|0|0||||0
+HW27-JPP50|Vintage Racing Club|Hot Wheels|Mercedes-Benz|1:64||0|0|0||||0
+HW27-JPP51|Vintage Racing Club|Hot Wheels|Alfa Romeo|1:64||0|0|0||||0
+HW27-JRP76|Car Culture|Hot Wheels|Mazda|1:64||0|0|0||||0
+HW27-JRP95|Car Culture|Hot Wheels|Toyota|1:64||0|0|0||||0
+HW27-JTD70|Themed Automotive|Hot Wheels|Other|1:64||1|0|0||||0
+JHM02|Matchbox|Matchbox|Audi|1:64||1|0|0||||0
+JHM05|Matchbox|Matchbox|Audi|1:64||1|0|0||||0
+JHM13|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+JHM18|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+JHM25|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
+JHM28|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JHM40|Matchbox|Matchbox|Volvo|1:64||1|0|0||||0
+JHM43|Matchbox|Matchbox|Holden|1:64||1|0|0||||0
+JHM46|Matchbox|Matchbox|Subaru|1:64||1|0|0||||0
+JHM53|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JHM58|Matchbox|Matchbox|Koenigsegg|1:64||1|0|0||||0
+JHM59|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JHM68|Matchbox|Matchbox|Maserati|1:64||1|0|0||||0
+JHM71|Matchbox|Matchbox|Porsche|1:64||1|0|0||||0
+JHM82|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JHM84|Matchbox|Matchbox|Acura|1:64||1|0|0||||0
+JHM92|Matchbox|Matchbox|Other|1:64||1|0|0||||0
+JHM93|Matchbox|Matchbox|Nissan|1:64||1|0|0||||0
+JHN03|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JHN13|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JHN14|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JHV25|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JHV32|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+JHV33|Matchbox|Matchbox|Subaru|1:64||1|0|0||||0
+JHV58|Matchbox|Matchbox|Mitsubishi|1:64||1|0|0||||0
+JJR45|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
+JJR50|Matchbox|Matchbox|Lamborghini|1:64||1|0|0||||0
+JJR70|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JJR71|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JJR73|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JJR74|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
+JKH33|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
+JKH37|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
+JLM49|Matchbox|Matchbox|Ram|1:64||1|0|0||||0
+JPY71|Matchbox|Matchbox|Lotus|1:64||1|0|0||||0
+JTP77|Matchbox|Matchbox|Subaru|1:64||1|0|0||||0
+LCD43008-BL|LCD Models|LCD Models|Honda|1:43||1|0|0||||0
+LCD43008-RE|LCD Models|LCD Models|Honda|1:43||1|0|0||||0
+MT6403C1|Micro Turbo|Micro Turbo|Mazda|1:64||1|0|0||||0
+OT1058|Otto Mobile|Otto Mobile|Renault|1:18||1|0|0||||0
+OT1118|Otto Mobile|Otto Mobile|Volkswagen|1:18||1|0|0||||0
+OT1238|Otto Mobile|Otto Mobile|Nissan|1:18||0|0|0||||0
+OT480|Otto Mobile|Otto Mobile|Toyota|1:18||1|1|0||||0
+OT899|Otto Mobile|Otto Mobile|Renault|1:18||1|0|0||||0
+OT920|Otto Mobile|Otto Mobile|Citroën|1:18||1|0|0||||0
+S1805823|Solido 1/18|Solido|Nissan|1:18||0|0|0||||0
+S1805824|Solido 1/18|Solido|Nissan|1:18||0|0|0||||0
+S1808307|Solido 1/18|Solido|Peugeot|1:18||1|0|0||||0
+S1813005|Solido 1/18|Solido|Nissan|1:18||0|0|0||||0
+S1813604|Solido 1/18|Solido|Toyota|1:18||0|0|0||||0
+S1815403|Solido 1/18|Solido|Abarth|1:18||0|0|0||||0
+S1815501|Solido 1/18|Solido|Toyota|1:18||0|0|0||||0
+S1815504|Solido 1/18|Solido|Toyota|1:18||0|0|0||||0
+S1815505|Solido 1/18|Solido|Toyota|1:18||0|0|0||||0
+S1815601|Solido 1/18|Solido|Nissan|1:18||0|0|0||||0
+S1815602|Solido 1/18|Solido|Nissan|1:18||0|0|0||||0
+S4319701|Solido 1/43|Solido|Nissan|1:43||0|0|0||||0
+S4319901|Solido 1/43|Solido|Nissan|1:43||0|0|0||||0
+S4319902|Solido 1/43|Solido|Nissan|1:43||0|0|0||||0
+S4320001|Solido 1/43|Solido|Nissan|1:43||0|0|0||||0
+S4320101|Solido 1/43|Solido|Mazda|1:43||0|0|0||||0
+S4320102|Solido 1/43|Solido|Mazda|1:43||0|0|0||||0
+SP919-1806|IXO Racing Cars|IXO Models|Porsche|1:18||1|0|0||||0
