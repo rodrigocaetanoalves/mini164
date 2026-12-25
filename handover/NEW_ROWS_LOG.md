@@ -10732,3 +10732,7 @@ Every title of batches 9 and 10 (3,375) was read; 801 needed a change: colours a
 ## 25 Dec 2026: ten makes corrected on today's shop-sourced rows
 
 Makes that the shop sweep took from a driver's or sponsor's name: IND64041, IND18043 and 11248 to Dallara; 5547 to MG; 31500-MJS50 to GMC; M097 and M271 (CMC race transporters) to Fiat; 99730 and 99800 (Deadpool taco truck) and 11307 (driver figure) to Other. List: handover/marque_fixes2_20261225/fixes.csv. Rollback: revert this commit.
+
+## 25 Dec 2026: 58 maker photographs added to cars published without one
+
+Photographs from the makers' own sites for rows of batches 9 and 10 (Jada 25, Tecnomodel 15, Looksmart 7, Pop Race 4, Sun Star 2, Ignition Model 2, TopSpeed 2, Greenlight 1, ACME 1). Each was looked at on a contact sheet against the row's title; 13 others were left out (photographs of the real car, box art, a driver figure) and 5 could not be fetched. Sources: handover/photos_existing_20261225/photos_existing1.csv. Tool: builder/add_photos.py (removes the no-photo gap in shelf column ph and adds the picture to the images index). The publish file is unchanged. Rollback: revert this commit.
