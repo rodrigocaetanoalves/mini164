@@ -108786,10 +108786,10 @@ IN64-S2000JS-PEAKO|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IND18012|IXO Racing Cars|IXO Models|Dallara|1:18||1|0|0||||0
 IND18021|IXO Racing Cars|IXO Models|Dallara|1:18||1|0|0||||0
 IND18030|IXO Racing Cars|IXO Models|Dallara|1:18||1|0|0||||0
-IND18043|IXO Racing Cars|IXO Models|Alexander|1:18||1|0|0||||0
+IND18043|IXO Racing Cars|IXO Models|Dallara|1:18||1|0|0||||0
 IND18047|IXO Racing Cars|IXO Models|Dallara|1:18||1|0|0||||0
 IND64037|IXO America Semi Trucks|IXO Models|Dallara|1:64||1|0|0||||0
-IND64041|IXO America Semi Trucks|IXO Models|Alexander|1:64||1|0|0||||0
+IND64041|IXO America Semi Trucks|IXO Models|Dallara|1:64||1|0|0||||0
 IND64045|IXO America Semi Trucks|IXO Models|McLaren|1:64||1|0|0||||0
 IND64046|IXO America Semi Trucks|IXO Models|McLaren|1:64||1|0|0||||0
 KS06930A2|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
@@ -109531,8 +109531,8 @@ W1806401|Werk83|Werk83|McLaren|1:18||1|0|0||||0
 11155|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
 11189|Greenlight|Greenlight|McLaren|1:18||1|0|0||||0
 11229|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
-11248|Greenlight|Greenlight|International|1:18||1|0|0||||0
-11307|Greenlight|Greenlight|Alexander|1:18||1|0|0||||0
+11248|Greenlight|Greenlight|Dallara|1:18||1|0|0||||0
+11307|Greenlight|Greenlight|Other|1:18||1|0|0||||0
 11550|Maisto|Maisto|Mack|1:64||1|0|0||||0
 12802PW|Welly|Welly|Suzuki|1:18||1|0|0||||0
 12809PW|Welly|Welly|Kawasaki|1:18||1|0|0||||0
@@ -110197,7 +110197,7 @@ W1806401|Werk83|Werk83|McLaren|1:18||1|0|0||||0
 31500-MJS46|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 31500-MJS47|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 31500-MJS49|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
-31500-MJS50|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
+31500-MJS50|M2 Machines|M2 Machines|GMC|1:64||1|0|0||||0
 31500-MJS53|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 31500-MJS59|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 31500-MJS62|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
@@ -110667,7 +110667,7 @@ W1806401|Werk83|Werk83|McLaren|1:18||1|0|0||||0
 52926BL|Maisto|Maisto|MINI|1:24||1|0|0||||0
 54040-C|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
 5512|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
-5547|Sun Star 1/18|Sun Star|International|1:18||1|0|0||||0
+5547|Sun Star 1/18|Sun Star|MG|1:18||1|0|0||||0
 5557|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
 56813|Maisto|Maisto|Cadillac|1:18||1|0|0||||0
 5823|Sun Star 1/18|Sun Star|Mitsubishi|1:18||1|0|0||||0
@@ -111323,8 +111323,8 @@ W1806401|Werk83|Werk83|McLaren|1:18||1|0|0||||0
 99686|Jada|Jada|Nissan|1:24||1|0|0||||0
 99723|Jada|Jada|Lykan|1:24||1|0|0||||0
 99725|Jada|Jada|MAN|1:24||1|0|0||||0
-99730|Jada|Jada|Deadpool|1:24||1|0|0||||0
-99800|Jada|Jada|Deadpool|1:32||1|0|0||||0
+99730|Jada|Jada|Other|1:24||1|0|0||||0
+99800|Jada|Jada|Other|1:32||1|0|0||||0
 A1805604|ACME Muscle Cars|ACME|Oldsmobile|1:18||1|0|0||||0
 A1805703|ACME Muscle Cars|ACME|Chevrolet|1:18||1|0|0||||0
 A1805706|ACME Muscle Cars|ACME|Chevrolet|1:18||1|0|0||||0
@@ -111520,7 +111520,7 @@ LL-053|DCT|DCT|Toyota|1:64||1|0|0||||0
 LL-056|DCT|DCT|Chrysler|1:64||1|0|0||||0
 LL-078|DCT|DCT|Volkswagen|1:64||1|0|0||||0
 M018|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
-M097|CMC|CMC|Maserati|1:18||1|0|0||||0
+M097|CMC|CMC|Fiat|1:18||1|0|0||||0
 M103|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
 M104|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
 M109|CMC|CMC|Maserati|1:18||1|0|0||||0
@@ -111547,7 +111547,7 @@ M249|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M250|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M253|CMC|CMC|Ferrari|1:18||1|0|0||||0
 M265|CMC|CMC|Ferrari|1:18||1|0|0||||0
-M271|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M271|CMC|CMC|Fiat|1:18||1|0|0||||0
 M279|CMC|CMC|Maserati|1:18||0|0|0||||0
 M280|CMC|CMC|Maserati|1:18||0|0|0||||0
 MB20VITRF36|Era Car|Era Car|Mercedes-Benz|1:64||1|0|0||||0
