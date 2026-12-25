@@ -10641,3 +10641,16 @@ Shelf 104048 to 104659 (611 added). Bundle `p/app-fb1896adbd6e.js`. Maker `Lione
 Shelf 104659 to 104990 (331 added). Bundle `p/app-94555e5c7f8f.js`. Source rows are the 477 verified `group_id` values from the 24 December 2026 shop sweep. Five of those rows were held because they clash with a live catalogue number or with another row in the same set: `17777`, `17486`, `17346`, `2943`, `2567`. A later review removed 135 rows whose maker code was not confirmed by two independent shops, then removed `OT1271` and `OT890` as duplicates of live `OTT1271` and `OTT890`, and held `M295`, `4642102`, `MOT79155` and `MJS46`. `GT573` is filed as `GT Spirit`. `G093` is scale `1:12`. The Muscle Machines rows `15573RD`, `15585BO` and `15588BO` use `br` `Maisto` and `bs` `["Maisto"]`. The four Vanguards rows use `br` `Corgi 1/43` and `bs` `["Corgi"]`. Review CSVs: `handover/clean_combined_batches_2_4/combined_clean.csv`, `removed_review_rows.csv`, `needs_a_look.csv`, `held_rows.csv`, `photo_less_rows.csv`.
 
 183 clean photographs, max side 600 px WebP, `ph` 1. The other 148 rows are in the catalogue with `ph` unset. Large WebPs are in `tools/photo-batch-combined/` and `p/large.json` was not touched. `p/prices.json` and `p/shop_titles.json` unchanged. Nothing written to Supabase.
+
+## 25 December 2026: Lionel Racing 1:64 from the maker's own site (2026 and 2027 cars)
+
+Shelf 104990 to 105382 (392 added). Bundle `p/app-9d368c65bd7d.js`. By Claude Code, from lionelracing.com product pages read on 25 December 2026. Maker `Lionel Racing`, series `NASCAR` in the shelf `fam` column and publish field 6, scale `1:64`, source `mfr`. Codes are Lionel's own item numbers as printed on each product page. No barcodes. `CAT_ALIAS`, `BARCODES` and `jan` unchanged. `p/prices.json` unchanged. Nothing written to Supabase by hand; the publish workflow adds the 392 lines.
+
+- Titles follow the 24 December batch: driver, year, car number, scheme, series. Words are written as the catalogue already writes them (NAPA, HendrickCars.com). Two maker typos corrected in the title (Valoline, Branon Jones).
+- `released` is 0 on 332 rows whose maker ship date is after 25 December 2026, and 1 on 60.
+- All 392 have the maker's own photograph, max side 600 px WebP, `ph` 1. For most rows Lionel's 1:64 page shows the image filed under the 1:24 item number of the same scheme, as noted for `C212661EERJP` on 24 December.
+- Checked before going live: no code matches an existing number or old number, also with punctuation removed; 12 random rows read back on the maker's pages (12 of 12 carry the code); the rebuilt bundle differs from the live one in the `CAT_SRC` line only; `diff_live.py` shows only the publish file, the page's bundle line, the app catalogue file and its meta, the images index and the last detail shards.
+- Held, not added (16): sets, haulers, two-packs and cars with no driver or number. List in `handover/lionel_maker_site_20261225/lionel_held.csv`. The added rows are in `lionel_batch.csv` beside it.
+- `CX32661BPMAD` has the same title as the existing `CX32661BPSAD`; both are Lionel item numbers on the maker's site, so both stay.
+
+Rollback: revert this commit. The publish workflow never deletes, so the 392 `catalogue_releases` lines would stay in the database until removed by hand; they are harmless without the bundle rows.
