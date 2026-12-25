@@ -10716,3 +10716,7 @@ Not new rows: the make (marque) of 547 existing cars corrected, from the catalog
 ## 25 Dec 2026, batch 8: 134 rows
 
 Almost Real 36 (maker's store, which its own address redirects to), Werk83 20 (brand owner's shop ck-modelcars.de), Schuco 1:87 and 1:32 20, ACME 22 and GMP 1 (acmediecast.com), Hobby Japan 13, Tomica Limited Vintage 7, GCD 4, Bburago 5, Norev 3, IXO 1, Majorette 1. Maker codes. 117 with a maker photograph; 17 without, because the maker shows one shared picture for several colours (Hobby Japan 13, GCD 4). Sets held back. List in handover/batch8_20261225/batch8.csv. Rollback: revert this commit.
+
+## 25 Dec 2026, batch 9: 1,305 rows from the shop sweep
+
+Cars that two independent shops list under the same maker code (source 3 of the catalogue rules), from makers whose code form is unmistakable: Otto Mobile, Model Car Group, LCD Models, BBR, Minichamps, Corgi, BM Creations, MotorHelix, Cult Models, Solido, Norev, GT Spirit, Hobby Japan, IXO, AUTOart, Pop Race, Inno64, Tecnomodel, Spark, Schuco, Looksmart, Tarmac Works, Werk83, Kyosho, Almost Real. No photographs (shop pictures are not used). Titles tidied by rule from the shop titles; a sample of about 150 was read. Left out: sets, accessories, titles in other languages, cars whose make is not named in the title, and any car whose title matches an existing row of the same maker and scale. Both shop addresses per row are in handover/batch9_20261225/batch9.csv. Rollback: revert this commit.
