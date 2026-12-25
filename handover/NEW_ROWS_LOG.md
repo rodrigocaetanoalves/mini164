@@ -10772,3 +10772,7 @@ Source: bbrmodels.it, read in full by the Europe research thread (805 list pages
 ## 25 Dec 2026: batch 14c part B, 1,624 BBR cars at 1:43 and 1:12 from the maker's own site (no photographs)
 
 Second half of the BBR maker list (see part A above for source and method): 1,419 at 1:43, 162 at 1:12, 43 at 1:18; 10 sets. List: handover/batch14c_20261225/batch14c_B.csv. Rollback: revert this commit (database rows would stay until removed by hand).
+
+## 25 Dec 2026: batch 14 parts a and b, 1,047 cars (Tecnomodel 754, BBR 293), 840 with a maker photograph
+
+Part a: cars one shop sells whose code the maker's own site also lists (BBR 293, Tecnomodel 68). Part b: every other Tecnomodel car on the maker's site (tecnomodelcar.com, 936 product pages read) that the catalogue lacked, 686 rows. Tecnomodel now has rows at 1:43 (168) and 1:12 (20) for the first time, under the same range name. Titles keep the maker's word order. Left out: about 105 TMD18 codes whose title equals a TM18 code (likely duplicates), rows with no usable title, titles over 90 characters. Photographs: every picture was looked at on contact sheets; nine BBR pictures without the display base were dropped as possibly the real car; 207 rows have no picture yet (the 1:43 and 1:12 Tecnomodel rows were not fetched). List: handover/batch14ab_20261225/batch14.csv. Rollback: revert this commit (database rows would stay until removed by hand).
