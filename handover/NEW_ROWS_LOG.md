@@ -10740,3 +10740,7 @@ Photographs from the makers' own sites for rows of batches 9 and 10 (Jada 25, Te
 ## 25 Dec 2026: 59 sets added (first rows published as sets by the builder)
 
 Sets and packs with the maker's own code, each named by two independent shops: Oxford Diecast 16, Bburago 13, Johnny Lightning 5, Jada 4, Tiny 4, Otto Mobile 3, Pop Race 2, M2 Machines 2, Majorette 2, Minichamps 2 and one each from MotorHelix, LCD Models, Maisto, CMC, Corgi, Star Race. Titles written by hand from the two shop titles. Stored with k 1 in the shelf and is_set 1 in the publish file, so they do not count as cars. No photographs. Left out of the 90 candidates: 31 that are single pieces of an assortment, not clearly a set, or named by one shop only. List with both shop addresses: handover/sets1_20261225/sets1.csv. Rollback: revert this commit (the database rows would then stay until removed by hand; they are sets and count in no total).
+
+## 25 Dec 2026: 64 makes corrected (Mini Coopers under "Cooper", two Dacia Dusters, two stray rows)
+
+60 rows whose title names a Mini but whose make was "Cooper" now read MINI (the Cooper racing cars T51 to T86 and the BMC Cooper S rally cars stay under Cooper). Norev 509053 and Solido S1804608 (Dacia Duster) move from Other to Dacia. Spark S9425 (Grid S2, a driver named Cooper) and M2 31502-S01 (Alice Cooper two-pack) move from Cooper to Other. List: handover/marque_fixes3_20261225/fixes.csv. Rollback: revert this commit.

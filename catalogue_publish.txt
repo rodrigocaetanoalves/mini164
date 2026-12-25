@@ -33720,7 +33720,7 @@ S8462|Spark|Spark|Other|1:43||1|0|0||||0
 S8604|Spark|Spark|Lola|1:43||1|0|0||||0
 S9177|Spark|Spark|Lancia|1:43||1|0|0||||0
 S9180|Spark|Spark|Lancia|1:43||1|0|0||||0
-S9425|Spark|Spark|Cooper|1:43||1|0|0||||0
+S9425|Spark|Spark|Other|1:43||1|0|0||||0
 S9501|Spark|Spark|Mercury|1:43||1|0|0||||0
 S9857|Spark|Spark|Porsche|1:43||1|0|0||||0
 S9858|Spark|Spark|Porsche|1:43||1|0|0||||0
@@ -57733,7 +57733,7 @@ NXF008|Oxford Diecast 1/148|Oxford Diecast|Jaguar|1:148||1|0|0||||0
 76MMT010|Oxford Diecast 1/76|Oxford Diecast|Morris|1:76||1|0|0||||0
 76MN001|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
 76MN002|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
-76MN003|Oxford Diecast 1/76|Oxford Diecast|Cooper|1:76||1|1|0||||0
+76MN003|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|1|0||||0
 76MN004|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
 76MN005|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
 76MN005S|Oxford Diecast 1/76|Oxford Diecast|MINI|1:76||1|0|0||||0
@@ -88416,7 +88416,7 @@ HW26-JRR45|Racing Culture|Hot Wheels|Ford|1:64||0|0|0||||0
 31502-SM01|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 31502-SM02|M2 Machines|M2 Machines|Chevrolet|1:64||1|0|0||||0
 31502-SM03|M2 Machines|M2 Machines|Toyota|1:64||1|0|0||||0
-31502-S01|M2 Machines|M2 Machines|Cooper|1:64||1|0|0||||0
+31502-S01|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
 31502-S02|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
 31502-S03|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
 31502-S04|M2 Machines|M2 Machines|Other|1:64||1|0|0||||0
@@ -92187,8 +92187,8 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 18038GY|Welly|Welly|Bentley|1:18||1|0|0||||0
 18041O|Welly|Welly|Lamborghini|1:18||1|0|0||||0
 18047R|Welly|Welly|Porsche|1:18||1|0|0||||0
-18050O|Welly|Welly|Cooper|1:18||1|0|0||||0
-18050R|Welly|Welly|Cooper|1:18||1|0|0||||0
+18050O|Welly|Welly|MINI|1:18||1|0|0||||0
+18050R|Welly|Welly|MINI|1:18||1|0|0||||0
 18051HS|Welly|Welly|Porsche|1:18||1|0|0||||0
 18053B|Welly|Welly|Volkswagen|1:18||1|0|0||||0
 18054R|Welly|Welly|Volkswagen|1:18||1|0|0||||0
@@ -92651,9 +92651,9 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 79639|Motor Max|Motor Max|Ford|1:12||1|0|0||||0
 8502101003E30|Majorette Collection|Majorette|BMW|1:64||1|0|0||||0
 8502101003T02|Majorette Collection|Majorette|BMW|1:64||1|0|0||||0
-8504101005CBU|Majorette Collection|Majorette|Cooper|1:64||1|0|0||||0
-8504101005MCB|Majorette Collection|Majorette|Cooper|1:64||1|0|0||||0
-8504101005MCR|Majorette Collection|Majorette|Cooper|1:64||1|0|0||||0
+8504101005CBU|Majorette Collection|Majorette|MINI|1:64||1|0|0||||0
+8504101005MCB|Majorette Collection|Majorette|MINI|1:64||1|0|0||||0
+8504101005MCR|Majorette Collection|Majorette|MINI|1:64||1|0|0||||0
 85609|Diecast Masters High Line|Diecast Masters|Other|1:64||1|0|0||||0
 85751|Diecast Masters|Diecast Masters|Other|1:50||1|0|0||||0
 950007|Norev|Norev|Dodge|1:43||1|0|0||||0
@@ -92904,8 +92904,8 @@ KS07066A1|Kyosho|Kyosho|Honda|1:64||1|0|0||||0
 KS07134LM1|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
 KSD08130C|Kyosho Original|Kyosho|Lancia|1:18||1|0|0||||0
 KT5048W|Kinsmart|Kinsmart|Mitsubishi|1:36||1|0|0||||0
-KT5059DB|Kinsmart|Kinsmart|Cooper|1:28||1|0|0||||0
-KT5059DG|Kinsmart|Kinsmart|Cooper|1:28||1|0|0||||0
+KT5059DB|Kinsmart|Kinsmart|MINI|1:28||1|0|0||||0
+KT5059DG|Kinsmart|Kinsmart|MINI|1:28||1|0|0||||0
 KT5329WW|Kinsmart|Kinsmart|Mitsubishi|1:36||1|0|0||||0
 KT5362W|Kinsmart|Kinsmart|Lotus|1:36||1|0|0||||0
 KT5456R|Kinsmart|Kinsmart|Lotus|1:34||1|0|0||||0
@@ -93226,7 +93226,7 @@ TOM-limited-vintage-2025-nissan-gt-r-premium-edition-silver|Tomica|Tomica|Nissan
 TOM-mall-mall-original-tomica-premium-scale-nissan-sileighty-rps|Tomica|Tomica|Nissan|1:62||1|0|0||||0
 TOM-mall-original-tomica-premium-mazda-savannah-rx-7-scale|Tomica|Tomica|Mazda|1:62||1|0|0||||0
 TOM-mf-ghost-vol-5-first-limited-edition-comic-tomica-toyota-86-|Tomica|Tomica|Toyota|1:64||1|0|0||||0
-TOM-mini-jwc-john-cooper-works|Tomica|Tomica|Cooper|1:57||1|0|0||||0
+TOM-mini-jwc-john-cooper-works|Tomica|Tomica|MINI|1:57||1|0|0||||0
 TOM-mitsuoka-buddy-no-21|Tomica|Tomica|Mitsuoka|1:66||1|0|0||||0
 TOM-nissan-fairlady-z-432-50th-anniversary-edition|Tomica|Tomica|Nissan|1:64||1|0|0||||0
 TOM-nissan-gt-r-blue-no-23-scale-takara-tomy|Tomica|Tomica|Nissan|1:62||1|0|0||||0
@@ -93363,7 +93363,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 12016|Maisto|Maisto|Lamborghini|1:18||1|0|0||||0
 123240524|Minichamps 1/12|Minichamps|Sauber|1:12||1|0|0||||0
 12884|Greenlight|Greenlight|Other|1:18||1|0|0||||0
-1300|Welly|Welly|Cooper|1:24||1|0|0||||0
+1300|Welly|Welly|MINI|1:24||1|0|0||||0
 13021B|Maisto|Maisto|Yamaha|1:12||1|0|0||||0
 13078|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 13100|Maisto|Maisto|Ducati|1:18||1|0|0||||0
@@ -93536,10 +93536,10 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 22490R|Welly|Welly|Alfa Romeo|1:24||1|0|0||||0
 22493BK|Welly|Welly|Audi|1:24||1|0|0||||0
 22495GN|Welly|Welly|Porsche|1:24||1|0|0||||0
-22496R|Welly|Welly|Cooper|1:24||1|0|0||||0
-22496SBR|Welly|Welly|Cooper|1:24||1|0|0||||0
-22496SBY|Welly|Welly|Cooper|1:24||1|0|0||||0
-22496Y|Welly|Welly|Cooper|1:24||1|0|0||||0
+22496R|Welly|Welly|MINI|1:24||1|0|0||||0
+22496SBR|Welly|Welly|MINI|1:24||1|0|0||||0
+22496SBY|Welly|Welly|MINI|1:24||1|0|0||||0
+22496Y|Welly|Welly|MINI|1:24||1|0|0||||0
 22498G|Welly|Welly|Land Rover|1:24||1|0|0||||0
 22498LG|Welly|Welly|Land Rover|1:24||1|0|0||||0
 22504R|Welly|Welly|Chevrolet|1:24||1|0|0||||0
@@ -93611,8 +93611,8 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 24047R|Welly|Welly|Porsche|1:24||1|0|0||||0
 24047W|Welly|Welly|Porsche|1:24||1|0|0||||0
 24048R|Welly|Welly|Alfa Romeo|1:24||1|0|0||||0
-24050B|Welly|Welly|Cooper|1:24||1|0|0||||0
-24050R|Welly|Welly|Cooper|1:24||1|0|0||||0
+24050B|Welly|Welly|MINI|1:24||1|0|0||||0
+24050R|Welly|Welly|MINI|1:24||1|0|0||||0
 24051K|Welly|Welly|Mercedes-Benz|1:24||1|0|0||||0
 24051W|Welly|Welly|Mercedes-Benz|1:24||1|0|0||||0
 24052BR|Welly|Welly|BMW|1:24||1|0|0||||0
@@ -93626,8 +93626,8 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 24056Y|Welly|Welly|Lamborghini|1:24||1|0|0||||0
 24057R|Welly|Welly|Audi|1:24||1|0|0||||0
 24057S|Welly|Welly|Audi|1:24||1|0|0||||0
-24058R|Welly|Welly|Cooper|1:24||1|0|0||||0
-24058Y|Welly|Welly|Cooper|1:24||1|0|0||||0
+24058R|Welly|Welly|MINI|1:24||1|0|0||||0
+24058Y|Welly|Welly|MINI|1:24||1|0|0||||0
 24059R|Welly|Welly|Range Rover|1:24||1|0|0||||0
 24059W|Welly|Welly|Range Rover|1:24||1|0|0||||0
 24060W|Welly|Welly|Jaguar|1:24||1|0|0||||0
@@ -93754,7 +93754,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 31149-OR|Maisto|Maisto|Lamborghini|1:18||1|0|0||||0
 31202B|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
 31214|Maisto|Maisto|Buick|1:24||1|0|0||||0
-31219G|Maisto|Maisto|Cooper|1:24||1|0|0||||0
+31219G|Maisto|Maisto|MINI|1:24||1|0|0||||0
 31246K|Maisto|Maisto|BMW|1:24||1|0|0||||0
 31281K|Maisto|Maisto|Audi|1:24||1|0|0||||0
 31290K|Maisto|Maisto|Volkswagen|1:24||1|0|0||||0
@@ -93794,7 +93794,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 32917G|Maisto|Maisto|Toyota|1:24||1|0|0||||0
 32920K|Maisto|Maisto|Toyota|1:24||1|0|0||||0
 32921R|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
-32926|Maisto|Maisto|Cooper|1:24||1|0|0||||0
+32926|Maisto|Maisto|MINI|1:24||1|0|0||||0
 32928K|Maisto|Maisto|Lamborghini|1:24||1|0|0||||0
 33665|Jada|Jada|Dodge|1:24||1|0|0||||0
 34249|Jada|Jada|Honda|1:32||1|1|0||||0
@@ -94837,7 +94837,7 @@ JBW74|Matchbox|Matchbox|Jeep|1:64||1|0|0||||0
 JBW75|Matchbox|Matchbox|Porsche|1:64||1|0|0||||0
 JBW77|Matchbox|Matchbox|Opel|1:64||1|0|0||||0
 JBW78|Matchbox|Matchbox|Morris|1:64||1|0|0||||0
-JBW79|Matchbox|Matchbox|Cooper|1:64||1|0|0||||0
+JBW79|Matchbox|Matchbox|MINI|1:64||1|0|0||||0
 JBW82|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 JBW83|Matchbox|Matchbox|Dodge|1:64||1|0|0||||0
 JBW89|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
@@ -95224,7 +95224,7 @@ TOM-SET-CIVIC|Tomica|Tomica|Honda|1:64||1|1|0||||0
 TOM-SILVIA|Tomica|Tomica|Nissan|1:64||1|0|0||||0
 TOM-acura-integra-blue|Tomica|Tomica|Acura|1:64||1|0|0||||0
 TOM-asia-original-a0-03-lamborghini-aventador-lp-700-4-scale-yel|Tomica|Tomica|Lamborghini|1:68||1|0|0||||0
-TOM-asia-original-a0-05-mini-john-cooper-works-scale-black|Tomica|Tomica|Cooper|1:57||1|0|0||||0
+TOM-asia-original-a0-05-mini-john-cooper-works-scale-black|Tomica|Tomica|MINI|1:57||1|0|0||||0
 TOM-asia-original-a0-07-honda-civic-type-r-scale-black|Tomica|Tomica|Honda|1:64||1|0|0||||0
 TOM-bmw-i4-white|Tomica|Tomica|BMW|1:64||1|0|0||||0
 TOM-bmw-z4-red|Tomica|Tomica|BMW|1:61||1|0|0||||0
@@ -95809,8 +95809,8 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 31101-PAN|Maisto|Maisto|Ducati|1:12||1|0|0||||0
 31116|Jada|Jada|Pontiac|1:32||1|0|0||||0
 31134|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
-31219B|Maisto|Maisto|Cooper|1:24||1|0|0||||0
-31219R|Maisto|Maisto|Cooper|1:24||1|0|0||||0
+31219B|Maisto|Maisto|MINI|1:24||1|0|0||||0
+31219R|Maisto|Maisto|MINI|1:24||1|0|0||||0
 31226D|Maisto|Maisto|Other|1:18||1|0|0||||0
 31226F|Maisto|Maisto|Ford|1:18||1|0|0||||0
 31273S|Maisto|Maisto|Other|1:24||1|0|0||||0
@@ -95870,7 +95870,7 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 31520-POL|Maisto|Maisto|Jeep|1:24||1|0|0||||0
 31520-VF|Maisto|Maisto|Jeep|1:24||1|0|0||||0
 31614|Maisto|Maisto|Mercedes-Benz|1:18||1|0|0||||0
-31619|Maisto|Maisto|Cooper|1:18||1|0|0||||0
+31619|Maisto|Maisto|MINI|1:18||1|0|0||||0
 31660|Maisto|Maisto|Porsche|1:18||1|0|0||||0
 31672|Maisto|Maisto|Nissan|1:18||1|0|0||||0
 31697R|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
@@ -96074,7 +96074,7 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 50232|Maisto|Maisto|Other|1:18||1|0|0||||0
 50301|AUTOart 1/43|AUTOart|Audi|1:43||1|0|0||||0
 50904|AUTOart 1/43|AUTOart|Bugatti|1:43||1|0|0||||0
-509053|Norev|Norev|Other|1:43||1|0|0||||0
+509053|Norev|Norev|Dacia|1:43||1|0|0||||0
 510954312|Minichamps 1/43|Minichamps|Other|1:43||1|0|0||||0
 510954318|Minichamps 1/43|Minichamps|Other|1:43||1|0|0||||0
 510964301|Minichamps 1/43|Minichamps|Other|1:43||1|0|0||||0
@@ -96134,7 +96134,7 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 54615|AUTOart 1/43|AUTOart|Lamborghini|1:43||1|0|0||||0
 54802|AUTOart 1/43|AUTOart|Range Rover|1:43||1|0|0||||0
 54803|AUTOart 1/43|AUTOart|Range Rover|1:43||1|0|0||||0
-54822|AUTOart 1/43|AUTOart|Cooper|1:43||1|0|0||||0
+54822|AUTOart 1/43|AUTOart|MINI|1:43||1|0|0||||0
 55313|AUTOart 1/43|AUTOart|Other|1:43||1|0|0||||0
 55356|AUTOart 1/43|AUTOart|Other|1:43||1|0|0||||0
 55358|AUTOart 1/43|AUTOart|Lotus|1:43||1|0|0||||0
@@ -96513,13 +96513,13 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 79589|Motor Max|Motor Max|Volkswagen|1:24||1|0|0||||0
 79646|Motor Max|Motor Max|Mercedes-Benz|1:24||1|0|0||||0
 79649|Motor Max|Motor Max|Volkswagen|1:24||1|0|0||||0
-79653|Motor Max|Motor Max|Cooper|1:24||1|0|0||||0
+79653|Motor Max|Motor Max|MINI|1:24||1|0|0||||0
 79656|Motor Max|Motor Max|Chevrolet|1:24||1|0|0||||0
 79658|Motor Max|Motor Max|Toyota|1:24||1|0|0||||0
 79660|Motor Max|Motor Max|Lotus|1:24||1|0|0||||0
 79667|Motor Max|Motor Max|Audi|1:24||1|0|0||||0
-79751|Motor Max|Motor Max|Cooper|1:24||1|0|0||||0
-79752|Motor Max|Motor Max|Cooper|1:24||1|0|0||||0
+79751|Motor Max|Motor Max|MINI|1:24||1|0|0||||0
+79752|Motor Max|Motor Max|MINI|1:24||1|0|0||||0
 80-0355D|First Gear|First Gear|Mack|1:87||1|0|0||||0
 80-0357D|First Gear|First Gear|Mack|1:87||1|0|0||||0
 800075|Norev|Norev|Subaru|1:43||1|0|0||||0
@@ -96651,7 +96651,7 @@ ATC35014|Tiny City 1/35|Tiny|Other|1:35||1|0|0||||0
 ATC43085|Tiny City 1/43|Tiny|BMW|1:43||1|0|0||||0
 ATC43125|Tiny City 1/43|Tiny|Toyota|1:43||1|0|0||||0
 ATC43184|Tiny City 1/43|Tiny|BMW|1:43||1|0|0||||0
-ATC64010|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC64010|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC64025|Tiny City 1/64|Tiny|Other|1:64||1|0|0||||0
 ATC64066|Tiny City 1/50|Tiny|Other|1:50||1|0|0||||0
 ATC64106|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
@@ -96662,18 +96662,18 @@ ATC64368|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 ATC64423|Tiny City 1/76|Tiny|Mercedes-Benz|1:76||1|0|0||||0
 ATC64450|Tiny City 1/50|Tiny|Other|1:50||1|0|0||||0
 ATC64574|Tiny City 1/64|Tiny|Hino|1:64||1|0|0||||0
-ATC64613|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC64613|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC64617|Tiny City 1/76|Tiny|Hino|1:76||1|0|0||||0
 ATC64623|Tiny City 1/64|Tiny|Mercedes-Benz|1:64||1|0|0||||0
-ATC64639|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-ATC64645|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC64639|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+ATC64645|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC64647|Tiny City 1/110|Tiny|Daimler|1:110||1|0|0||||0
-ATC64657|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-ATC64727|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-ATC64728|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-ATC64731|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-ATC64733|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-ATC64734|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC64657|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+ATC64727|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+ATC64728|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+ATC64731|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+ATC64733|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+ATC64734|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC64794|Tiny City 1/76|Tiny|Hino|1:76||1|0|0||||0
 ATC64832|Tiny City 1/76|Tiny|Iveco|1:76||1|0|0||||0
 ATC64871|Tiny City 1/76|Tiny|Other|1:76||1|0|0||||0
@@ -96684,7 +96684,7 @@ ATC64955|Tiny City 1/110|Tiny|Other|1:110||1|0|0||||0
 ATC64970|Tiny City 1/76|Tiny|Mercedes-Benz|1:76||1|0|0||||0
 ATC64977|Tiny City 1/64|Tiny|Mercedes-Benz|1:64||1|0|0||||0
 ATC65010|Tiny City 1/76|Tiny|Other|1:76||1|0|0||||0
-ATC65013|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC65013|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC65034|Tiny City 1/76|Tiny|Toyota|1:76||1|0|0||||0
 ATC65038|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 ATC65167|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
@@ -96704,13 +96704,13 @@ ATC65348|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 ATC65357|Tiny City 1/76|Tiny|Ford|1:76||1|0|0||||0
 ATC65418|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 ATC65767|Tiny City 1/64|Tiny|Toyota|1:64||1|0|0||||0
-ATC65867|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC65867|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC65937|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 ATC66104|Tiny City 1/64|Tiny|Nissan|1:64||1|0|0||||0
 ATC66129|Tiny City 1/110|Tiny|Other|1:110||1|0|0||||0
-ATC66149|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC66149|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC66167|Tiny City 1/76|Tiny|Leyland|1:76||1|0|0||||0
-ATC66229|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+ATC66229|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 ATC66472|Tiny City 1/76|Tiny|Mercedes-Benz|1:76||1|0|0||||0
 ATC66477|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 ATC76016|Tiny City 1/76|Tiny|Other|1:76||1|0|0||||0
@@ -97070,9 +97070,9 @@ CC82257|Corgi 1/36|Corgi|Other|1:36||1|0|0||||0
 CC82264|Corgi 1/36|Corgi|Other|1:36||1|0|0||||0
 CC82288|Corgi 1/36|Corgi|Other|1:36||1|0|0||||0
 CC85903|Corgi 1/36|Corgi|Austin|1:36||1|0|0||||0
-CC86504|Corgi 1/36|Corgi|Cooper|1:36||1|0|0||||0
+CC86504|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
 CC86509|Corgi 1/36|Corgi|BMW|1:36||1|0|0||||0
-CC86517|Corgi 1/36|Corgi|Cooper|1:36||1|0|0||||0
+CC86517|Corgi 1/36|Corgi|MINI|1:36||1|0|0||||0
 CC86603|Corgi 1/64|Corgi|Scania|1:64||1|0|0||||0
 CC86701|Corgi 1/64|Corgi|Volvo|1:64||1|0|0||||0
 CC86702|Corgi 1/64|Corgi|Volvo|1:64||1|0|0||||0
@@ -97187,7 +97187,7 @@ COKE004|Tiny City 1/120|Tiny|Other|1:120||1|0|0||||0
 COKE007|Tiny City 1/64|Tiny|Volkswagen|1:64||1|0|0||||0
 COKE021|Tiny City 1/76|Tiny|Other|1:76||1|0|0||||0
 COKE023|Tiny City 1/110|Tiny|Other|1:110||1|0|0||||0
-COKE124|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+COKE124|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 CP63224|Corgi 1/64|Corgi|Scania|1:64||1|0|0||||0
 CP7800-24|Auto World|Auto World|Nissan|1:64||1|0|0||||0
 CP7809-24|Auto World|Auto World|Other|1:64||1|0|0||||0
@@ -97609,7 +97609,7 @@ HJDM007B-14|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
 HJDM010-18|Hobby Japan|Hobby Japan|Other|1:64||1|0|0||||0
 HJS644092Y|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HYP00003|Tiny City 1/50|Tiny|Other|1:50||1|0|0||||0
-HYP00004|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+HYP00004|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 IG2061|Ignition Model|Ignition Model|Mazda|1:64||1|0|0||||0
 IG2125|Ignition Model|Ignition Model|Toyota|1:64||1|0|0||||0
 IG2768|Ignition Model|Ignition Model|Mitsubishi|1:18||1|0|0||||0
@@ -98031,9 +98031,9 @@ KS-073-425|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-078-445|GCD|GCD|MINI|1:64||1|0|0||||0
 KS-078-447|GCD|GCD|MINI|1:64||1|0|0||||0
 KS-078-448|GCD|GCD|MINI|1:64||1|0|0||||0
-KS-078-657|GCD|GCD|Cooper|1:64||1|0|0||||0
+KS-078-657|GCD|GCD|MINI|1:64||1|0|0||||0
 KS-078-658|GCD|GCD|MINI|1:64||1|0|0||||0
-KS-078-659|GCD|GCD|Cooper|1:64||1|0|0||||0
+KS-078-659|GCD|GCD|MINI|1:64||1|0|0||||0
 KS-078-660|GCD|GCD|MINI|1:64||1|0|0||||0
 KS-079-644|Shadow|Shadow|Nissan|1:64||1|0|0||||0
 KS-081-640|GCD|GCD|Other|1:64||1|0|0||||0
@@ -98692,11 +98692,11 @@ MH031GR|MotorHelix|MotorHelix|Other|1:18||1|0|0||||0
 MH64010MBK|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 MH64010NG|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 MH64011GR|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
-MINI0008|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+MINI0008|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 MINI001|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
-MINI0015|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-MINI0027|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
-MINI402C|Tiny City 1/50|Tiny|Cooper|1:50||1|0|0||||0
+MINI0015|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+MINI0027|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
+MINI402C|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 MM64-ALPHARD-001|ModelModel|ModelModel|Toyota|1:64||1|0|0||||0
 MM64-ALPHARD-002|ModelModel|ModelModel|Toyota|1:64||1|0|0||||0
 MM64-ALPHARD-005|ModelModel|ModelModel|Toyota|1:64||1|0|0||||0
@@ -99148,16 +99148,16 @@ S1001251|Solido 1/43|Solido|Alfa Romeo|1:43||1|0|0||||0
 S1001271|Solido 1/43|Solido|NSU|1:43||1|0|0||||0
 S1001282|Solido 1/43|Solido|Ford|1:43||1|0|0||||0
 S1017|Spark|Spark|Porsche|1:43||1|0|0||||0
-S1800606|Solido 1/18|Solido|Cooper|1:18||1|0|0||||0
-S1800608|Solido 1/18|Solido|Cooper|1:18||1|0|0||||0
-S1800610|Solido 1/18|Solido|Cooper|1:18||1|0|0||||0
+S1800606|Solido 1/18|Solido|MINI|1:18||1|0|0||||0
+S1800608|Solido 1/18|Solido|MINI|1:18||1|0|0||||0
+S1800610|Solido 1/18|Solido|MINI|1:18||1|0|0||||0
 S1801527|Solido 1/18|Solido|BMW|1:18||1|0|0||||0
 S1802104|Solido 1/18|Solido|Bugatti|1:18||1|0|0||||0
 S1802910|Solido 1/18|Solido|Shelby|1:18||1|0|0||||0
 S1803407|Solido 1/18|Solido|Porsche|1:18||1|0|0||||0
 S1803411|Solido 1/18|Solido|Porsche|1:18||1|0|0||||0
 S1804310|Solido 1/18|Solido|Nissan|1:18||1|0|0||||0
-S1804608|Solido 1/18|Solido|Other|1:18||1|0|0||||0
+S1804608|Solido 1/18|Solido|Dacia|1:18||1|0|0||||0
 S1805404|Solido 1/18|Solido|Porsche|1:18||1|0|0||||0
 S1806707|Solido 1/18|Solido|Volkswagen|1:18||1|0|0||||0
 S1807610A|Solido 1/18|Solido|Toyota|1:18||1|0|0||||0
@@ -99328,8 +99328,8 @@ TM643411|Time Micro|Time Micro|Nissan|1:64||1|0|0||||0
 TM643412|Time Micro|Time Micro|Nissan|1:64||1|0|0||||0
 TM643413|Time Micro|Time Micro|Nissan|1:64||1|0|0||||0
 TM643527|Time Micro|Time Micro|Porsche|1:64||1|0|0||||0
-TM643609|Time Micro|Time Micro|Cooper|1:64||1|0|0||||0
-TM643613|Time Micro|Time Micro|Cooper|1:64||1|0|0||||0
+TM643609|Time Micro|Time Micro|MINI|1:64||1|0|0||||0
+TM643613|Time Micro|Time Micro|MINI|1:64||1|0|0||||0
 TM643817|Time Micro|Time Micro|Other|1:64||1|0|0||||0
 TM644404|Time Micro|Time Micro|Toyota|1:64||1|0|0||||0
 TM644405|Time Micro|Time Micro|Toyota|1:64||1|0|0||||0
@@ -99396,7 +99396,7 @@ TY06901|Corgi 1/36|Corgi|Aston Martin|1:36||1|0|0||||0
 TY1239|Kinsmart|Kinsmart|Porsche|1:32||1|0|0||||0
 TY1241|Kinsmart|Kinsmart|BMW|1:38||1|0|0||||0
 TY1244|Kinsmart|Kinsmart|Bugatti|1:36||1|0|0||||0
-TY1245|Kinsmart|Kinsmart|Cooper|1:28||1|0|0||||0
+TY1245|Kinsmart|Kinsmart|MINI|1:28||1|0|0||||0
 TY2341|Kinsmart|Kinsmart|Land Rover|1:36||1|0|0||||0
 TY4257|Kinsmart|Kinsmart|Aston Martin|1:36||1|0|0||||0
 TY4260|Kinsmart|Kinsmart|Koenigsegg|1:36||1|0|0||||0
@@ -99472,7 +99472,7 @@ VA01124|Corgi 1/43|Corgi|Morris|1:43||1|0|0||||0
 VA01310|Corgi 1/43|Corgi|Austin|1:43||1|0|0||||0
 VA01421|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
 VA02110|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
-VA02529|Corgi 1/43|Corgi|Cooper|1:43||1|0|0||||0
+VA02529|Corgi 1/43|Corgi|MINI|1:43||1|0|0||||0
 VA03811|Corgi 1/43|Corgi|Vauxhall|1:43||1|0|0||||0
 VA04911|Corgi 1/43|Corgi|Jaguar|1:43||1|0|0||||0
 VA05207|Corgi 1/43|Corgi|Ford|1:43||1|0|0||||0
