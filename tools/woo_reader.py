@@ -68,6 +68,16 @@ SHOPS = {
     # 23 Dec 2026: Brazilian WooCommerce shops, reais, public Store API.
     "MG Minis": ("mgminis.com", "BRL", "BR"),
     "Universo Hot Wheels": ("universohotwheels.com.br", "BRL", "BR"),
+    # global shops (25 Dec 2026), trial read first: handover/PRICE_SHOPS_GLOBAL_20261225.md
+    "AutoModelShop.sk": ("automodelshop.sk", "EUR", "SK"),
+    "BT Diecast": ("btdiecast.com", "USD", "US"),
+    "Jays Models": ("jaysmodels.com.au", "AUD", "AU"),
+    "Les Miniatures": ("lesminiatures.com", "EUR", "FR"),
+    "Minicarweb": ("minicarweb.fr", "EUR", "FR"),
+    "Modeleo": ("modeleo.pl", "PLN", "PL"),
+    "Mudelautod.ee": ("mudelautod.ee", "EUR", "EE"),
+    "Pablo's Diecast Garage": ("pablosdiecastgarage.com", "USD", "US"),
+    "Toy Finder": ("toyfinder.es", "EUR", "ES"),
 }
 
 
