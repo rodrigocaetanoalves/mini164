@@ -10728,3 +10728,7 @@ Second part of the two-shop rows: Motor Max, Bburago, Jada, Greenlight, Maisto, 
 ## 25 Dec 2026: 801 titles corrected on today's shop-sourced rows
 
 Every title of batches 9 and 10 (3,375) was read; 801 needed a change: colours and odd capitals, stray dashes and letters, cut-off endings, shop wording ("| Buy in India", "Web only"), maker names and codes left in, doubled words, Portuguese and French words, "New" wrongly removed from New York and New Zealand. List with the reason per row: handover/title_fixes_20261225/title_fixes.csv. Tool: builder/apply_title_fixes.py (changes shelf column t only when the current title equals the old one). The publish file is unchanged, so nothing is sent to the database. Rollback: revert this commit.
+
+## 25 Dec 2026: ten makes corrected on today's shop-sourced rows
+
+Makes that the shop sweep took from a driver's or sponsor's name: IND64041, IND18043 and 11248 to Dallara; 5547 to MG; 31500-MJS50 to GMC; M097 and M271 (CMC race transporters) to Fiat; 99730 and 99800 (Deadpool taco truck) and 11307 (driver figure) to Other. List: handover/marque_fixes2_20261225/fixes.csv. Rollback: revert this commit.
