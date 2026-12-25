@@ -1,11 +1,11 @@
 {
   "detail_block": 250,
   "detail_blocks": 433,
-  "detail_ver": "b0bd229be1fd",
+  "detail_ver": "8b4c013a16f1",
   "extra_ver": "eaedfdddb5f9",
   "extra_sha256": "ca3c8841cba6bd5920a1b75adc3a945fea6039d1e5e1f08fd47186e381823771",
-  "level_commit": "25e5224ccaaa4f11cdee2f6170c0b4ec0868e23b",
-  "bundle": "app-0768fd3fc0e4.js",
-  "shelf_rows": 108044,
-  "publish_lines": 108089
+  "level_commit": "3abb6de08a43a5eae1030239155d48e0ae3c567a",
+  "bundle": "app-e5221d86bc75.js",
+  "shelf_rows": 108178,
+  "publish_lines": 108223
 }

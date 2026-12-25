@@ -10712,3 +10712,7 @@ Kyosho rows from dc.kyosho.com product pages (Mini Car & Book series, MOTN LED m
 ## 25 Dec 2026, make corrections: 547 existing rows
 
 Not new rows: the make (marque) of 547 existing cars corrected, from the catalogue quality audit (title names another make, make "Other" where the title starts with a known make, and second spellings merged: Mini to MINI, SEAT to Seat, Gaz to GAZ, iCAR to iCar, Xiaopeng to XPENG). Every row read before applying. Tool builder/apply_marque_fixes.py changes only the make, and only when the current make matches the list. List with old and new values in handover/marque_fixes_20261225/. Rollback: revert this commit (the database publish is an upsert, so the old makes return with it).
+
+## 25 Dec 2026, batch 8: 134 rows
+
+Almost Real 36 (maker's store, which its own address redirects to), Werk83 20 (brand owner's shop ck-modelcars.de), Schuco 1:87 and 1:32 20, ACME 22 and GMP 1 (acmediecast.com), Hobby Japan 13, Tomica Limited Vintage 7, GCD 4, Bburago 5, Norev 3, IXO 1, Majorette 1. Maker codes. 117 with a maker photograph; 17 without, because the maker shows one shared picture for several colours (Hobby Japan 13, GCD 4). Sets held back. List in handover/batch8_20261225/batch8.csv. Rollback: revert this commit.
