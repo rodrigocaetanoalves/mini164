@@ -1,0 +1,11 @@
+TEST invoice import - internal test, please ignore.
+
+Order confirmation
+Order number: TEST-1112
+Order date: 11 December 2026
+
+Item                          Qty   Price
+Mini GT MGT00026-L 1:64        1     £14.99
+
+Subtotal: £14.99
+Total: £14.99
