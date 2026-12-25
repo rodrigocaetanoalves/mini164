@@ -3179,6 +3179,8 @@ function matchesQ(d){
     
 
     if(P.seenAs && _numFor(d) === P.seenAs) return true;
+    // A car whose own number is the digits typed (rows with no sort number).
+    if(_numFor(d) === P.qa) return true;
     if(pre || !P.code.asWord) return false;
     if(P.code.asWord.test(d.t || "")) return true;
     if(P.code.asWord.test(d.m || "")) return true;
