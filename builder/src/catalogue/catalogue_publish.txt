@@ -111596,3 +111596,62 @@ YCOMBO64017|Tiny City 1/64|Tiny|Porsche|1:64||1|0|0||||0
 YCOMBO64022|Tiny City 1/64|Tiny|Porsche|1:64||1|0|0||||0
 YCOMBO64028|Tiny City 1/64|Tiny|Porsche|1:64||0|0|0||||0
 YCOMBO64029|Tiny City 1/64|Tiny|Porsche|1:64||0|0|0||||0
+18-30432|Bburago 1/43 Race|Bburago|Lamborghini|1:43||1|1|0||||0
+18-30506|Bburago 1/43 Race|Bburago|Porsche|1:43||1|1|0||||0
+18-30507|Bburago 1/43 Race|Bburago|Toyota|1:43||1|1|0||||0
+18-36102|Bburago 1/43 Race|Bburago|Ferrari|1:43||1|1|0||||0
+18-36864|Bburago 1/43 Race|Bburago|Ferrari|1:43||1|1|0||||0
+18-38071|Bburago 1/43 Race|Bburago|Mercedes-Benz|1:43||1|1|0||||0
+18-38168|Bburago 1/43 Race|Bburago|Red Bull|1:43||1|1|0||||0
+18-38169|Bburago 1/43 Race|Bburago|McLaren|1:43||1|1|0||||0
+18-38170|Bburago 1/43 Race|Bburago|Mercedes-Benz|1:43||1|1|0||||0
+18-38173|Bburago 1/43 Race|Bburago|Red Bull|1:43||1|1|0||||0
+18-38201|Bburago 1/43 Race|Bburago|Mercedes-Benz|1:43||1|1|0||||0
+18-38202|Bburago 1/43 Race|Bburago|McLaren|1:43||1|1|0||||0
+18-38213|Bburago 1/43 Race|Bburago|Red Bull|1:43||1|1|0||||0
+212053171|Majorette Collection|Majorette|Porsche|1:64||1|1|0||||0
+212057287|Majorette Collection|Majorette|Volvo|1:64||1|1|0||||0
+31500-MJS82|M2 Machines|M2 Machines|Volkswagen|1:64||1|1|0||||0
+31500-MJS96|M2 Machines|M2 Machines|Volkswagen|1:64||1|1|0||||0
+33399|Jada|Jada|DeLorean|1:32||1|1|0||||0
+34441|Jada|Jada|Ford|1:32||1|1|0||||0
+37542|Jada|Jada|Dodge|1:24||1|1|0||||0
+37543|Jada|Jada|Nissan|1:24||1|1|0||||0
+38099|Maisto|Maisto|Red Bull|1:43||1|1|0||||0
+447231010|Minichamps 1/43|Minichamps|Alpine|1:43||1|1|0||||0
+447239923|Minichamps 1/43|Minichamps|Williams|1:43||1|1|0||||0
+76SET22|Oxford Diecast 1/76|Oxford Diecast|Austin|1:76||1|1|0||||0
+76SET27|Oxford Diecast 1/76|Oxford Diecast|Bentley|1:76||1|1|0||||0
+76SET43|Oxford Diecast 1/76|Oxford Diecast|Aston Martin|1:76||1|1|0||||0
+76SET47|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|1|0||||0
+76SET53|Oxford Diecast 1/76|Oxford Diecast|Triumph|1:76||1|1|0||||0
+76SET56|Oxford Diecast 1/76|Oxford Diecast|Austin|1:76||1|1|0||||0
+76SET61|Oxford Diecast 1/76|Oxford Diecast|BMW|1:76||1|1|0||||0
+76SET67|Oxford Diecast 1/76|Oxford Diecast|Volkswagen|1:76||1|1|0||||0
+76SET68|Oxford Diecast 1/76|Oxford Diecast|Audi|1:76||1|1|0||||0
+76SET69|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|1|0||||0
+76SET72|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|1|0||||0
+76SET75|Oxford Diecast 1/76|Oxford Diecast|Jaguar|1:76||1|1|0||||0
+76SET78|Oxford Diecast 1/76|Oxford Diecast|Land Rover|1:76||1|1|0||||0
+76SET79|Oxford Diecast 1/76|Oxford Diecast|Mini|1:76||1|1|0||||0
+76SET83|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|1|0||||0
+76SET84|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|1|0||||0
+JLSP129|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||0|1|0||||0
+JLSP169A|Johnny Lightning|Johnny Lightning|Mazda|1:64||1|1|0||||0
+JLSP169B|Johnny Lightning|Johnny Lightning|Mazda|1:64||0|1|0||||0
+JLSP286A|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|1|0||||0
+JLSP286B|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|1|0||||0
+LCD64018-SET|LCD Models|LCD Models|Pagani|1:64||0|1|0||||0
+M184|CMC|CMC|Ferrari|1:18||1|1|0||||0
+M65713|MotorHelix|MotorHelix|Honda|1:64||1|1|0||||0
+OT360|Otto Mobile|Otto Mobile|Lancia|1:18||1|1|0||||0
+OT374|Otto Mobile|Otto Mobile|Porsche|1:18||1|1|0||||0
+OT491|Otto Mobile|Otto Mobile|Opel|1:18||1|1|0||||0
+PR640351|Pop Race|Pop Race|Nissan|1:64||1|1|0||||0
+PR640611|Pop Race|Pop Race|Nissan|1:64||1|1|0||||0
+SR64004|Star Race|Star Race|Porsche|1:64||1|1|0||||0
+VC01301|Corgi 1/43|Corgi|Ford|1:43||0|1|0||||0
+YCOMBO64005|Tiny City 1/64|Tiny|Porsche|1:64||0|1|0||||0
+YCOMBO64009|Tiny City 1/64|Tiny|Lamborghini|1:64||1|1|0||||0
+YCOMBO64013|Tiny City 1/64|Tiny|Porsche|1:64||0|1|0||||0
+YCOMBO64018|Tiny City 1/64|Tiny|Porsche|1:64||0|1|0||||0
