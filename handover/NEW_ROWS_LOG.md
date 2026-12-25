@@ -10720,3 +10720,7 @@ Almost Real 36 (maker's store, which its own address redirects to), Werk83 20 (b
 ## 25 Dec 2026, batch 9: 1,305 rows from the shop sweep
 
 Cars that two independent shops list under the same maker code (source 3 of the catalogue rules), from makers whose code form is unmistakable: Otto Mobile, Model Car Group, LCD Models, BBR, Minichamps, Corgi, BM Creations, MotorHelix, Cult Models, Solido, Norev, GT Spirit, Hobby Japan, IXO, AUTOart, Pop Race, Inno64, Tecnomodel, Spark, Schuco, Looksmart, Tarmac Works, Werk83, Kyosho, Almost Real. No photographs (shop pictures are not used). Titles tidied by rule from the shop titles; a sample of about 150 was read. Left out: sets, accessories, titles in other languages, cars whose make is not named in the title, and any car whose title matches an existing row of the same maker and scale. Both shop addresses per row are in handover/batch9_20261225/batch9.csv. Rollback: revert this commit.
+
+## 25 Dec 2026, batch 10: 2,070 rows from the shop sweep
+
+Second part of the two-shop rows: Motor Max, Bburago, Jada, Greenlight, Maisto, M2 Machines, Johnny Lightning, Welly, Auto World, Diecast Masters, CMC, GCD, Ignition Model, Sun Star and smaller makers. Same rules as batch 9, plus: the make must be named in both shops' titles, and a bare base code is left out when a suffixed version of it exists (Bburago, Maisto, Welly, Motor Max). No photographs. The selection script is handover/batch10_20261225/shop_batch.py; the list with both shop addresses per row is batch10.csv beside it. Rollback: revert this commit.
