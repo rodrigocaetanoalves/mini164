@@ -10764,3 +10764,7 @@ Cars one shop sells whose code the maker's own site also lists, titles written b
 ## 25 Dec 2026: 77 maker photographs added to cars that had none (no new rows)
 
 BBR 64, AUTOart 7, Tecnomodel 6, from the makers' own sites (bbrmodels.it, autoartmodels, tecnomodel). 97 candidates were fetched and each looked at on a contact sheet; 20 left out (photographs of the real car, a display stand, a plaque, a rendering, a picture with "sample" written across it). Tool: builder/add_photos.py; only the photo flag and the images index change, the publish file is untouched. List: handover/photos_existing2_20261225/. Rollback: revert this commit.
+
+## 25 Dec 2026: batch 14c part A, 1,994 BBR cars at 1:18 from the maker's own site (no photographs)
+
+Source: bbrmodels.it, read in full by the Europe research thread (805 list pages, 6,385 codes). Rows are model cars whose code the catalogue lacked; kits, helmets, cases, wheels and rows with no scale were left out, and 1,145 rows whose title equals another BBR row at the same scale are held back as likely duplicates. Titles are the maker's, tidied by rule and read as a sample (not row by row); pack wording such as "with Display Case" is kept because it is what tells codes apart. No photographs yet: the maker's pictures include many of the real car and need checking by eye first. List: handover/batch14c_20261225/batch14c_A.csv. Rollback: revert this commit (database rows would stay until removed by hand).
