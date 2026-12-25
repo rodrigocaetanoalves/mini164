@@ -1,0 +1,92 @@
+[
+  {
+    "id": "order_jlr35250993_jadlam",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: Order #JLR35250993 confirmed",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-11T23:22:19+00:00",
+    "html_file": "order_jlr35250993_jadlam.html",
+    "text_file": "order_jlr35250993_jadlam.txt",
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_5797_brans",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: Order #5797 confirmed",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-12T16:50:58+00:00",
+    "html_file": "order_5797_brans.html",
+    "text_file": null,
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_ebay_pickup",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: Pick-up order confirmed: 3 x Mini G...",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-12T17:01:16+00:00",
+    "html_file": "order_ebay_pickup.html",
+    "text_file": null,
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_modelmatic_abandoned",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: Your Modelmatic order (nearly)",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-13T22:43:33+00:00",
+    "html_file": "order_modelmatic_abandoned.html",
+    "text_file": null,
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_17475_machrun",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: Your MACHRUN Driving Events order has been received!",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-17T19:57:22+00:00",
+    "html_file": "order_17475_machrun.html",
+    "text_file": null,
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_ebay_update",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: \ud83d\ude9a Order update: Mini Gt LB *Works Lamborg...",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-17T20:19:14+00:00",
+    "html_file": "order_ebay_update.html",
+    "text_file": null,
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_krw6550",
+    "role": "regression_earlier_emailed_order",
+    "subject": "Fwd: Order #krw6550 confirmed",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-21T00:00:46+00:00",
+    "html_file": "order_krw6550.html",
+    "text_file": null,
+    "regression": "unchanged"
+  },
+  {
+    "id": "order_5505_gadsbys",
+    "role": "target_order_5505",
+    "subject": "Fwd: Order #5505 confirmed",
+    "from": "Test Collector <collector@example.com>",
+    "received_at": "2026-12-24T22:59:01+00:00",
+    "html_file": "order_5505_gadsbys.html",
+    "text_file": null,
+    "regression": "changes (this is the order being fixed)"
+  },
+  {
+    "id": "order_internal_test",
+    "role": "internal_test_email_not_imported",
+    "subject": "TEST invoice import",
+    "from": "myMINI164 test <test@mymini164.com>",
+    "received_at": "2026-12-11T22:46:26+00:00",
+    "html_file": null,
+    "text_file": "order_internal_test.txt",
+    "regression": "unchanged"
+  }
+]
