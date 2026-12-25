@@ -10760,3 +10760,7 @@ From the shop sweep, each named by two independent shops, titles by hand: Matchb
 ## 25 Dec 2026: batch 13b, 351 cars confirmed on the maker's own site (159 with a maker photograph)
 
 Cars one shop sells whose code the maker's own site also lists, titles written by hand from the maker's title: BBR 292 (bbrmodels.it), Kess 40 (carmodel.com, the brand's own shop), Tecnomodel 14, Tiny 3, AUTOart 2. 227 at 1:43, 120 at 1:18. 102 not yet released, 2 sets. Photographs: all 377 candidate pictures were looked at on contact sheets; kept only pictures of the model itself (BBR on its display base, Tecnomodel, AUTOart); dropped the Kess pictures (shop watermark) and about 150 BBR pictures that show the real car or a rendering. Left out by the quality pass: 60 (38 not model vehicles, 8 with no range at that scale, 7 where shop and maker disagree). List: handover/batch13b_20261225/batch13b.csv. Rollback: revert this commit (database rows would stay until removed by hand).
+
+## 25 Dec 2026: 77 maker photographs added to cars that had none (no new rows)
+
+BBR 64, AUTOart 7, Tecnomodel 6, from the makers' own sites (bbrmodels.it, autoartmodels, tecnomodel). 97 candidates were fetched and each looked at on a contact sheet; 20 left out (photographs of the real car, a display stand, a plaque, a rendering, a picture with "sample" written across it). Tool: builder/add_photos.py; only the photo flag and the images index change, the publish file is untouched. List: handover/photos_existing2_20261225/. Rollback: revert this commit.
