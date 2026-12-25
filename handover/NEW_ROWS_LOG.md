@@ -10744,3 +10744,7 @@ Sets and packs with the maker's own code, each named by two independent shops: O
 ## 25 Dec 2026: 64 makes corrected (Mini Coopers under "Cooper", two Dacia Dusters, two stray rows)
 
 60 rows whose title names a Mini but whose make was "Cooper" now read MINI (the Cooper racing cars T51 to T86 and the BMC Cooper S rally cars stay under Cooper). Norev 509053 and Solido S1804608 (Dacia Duster) move from Other to Dacia. Spark S9425 (Grid S2, a driver named Cooper) and M2 31502-S01 (Alice Cooper two-pack) move from Cooper to Other. List: handover/marque_fixes3_20261225/fixes.csv. Rollback: revert this commit.
+
+## 25 Dec 2026: batch 11, 318 cars with hand-written titles (44 with a maker photograph)
+
+Second-source round of the shop sweep: cars named by two independent shops or by the maker's own page, every title written by hand. Otto Mobile 92, Minichamps 28, Model Car Group 25, Norev 23, Bburago 18, AUTOart 18, BBR 16, IXO 13, Looksmart 12, Maisto 10, Wiking 9 and smaller; mostly 1:18. One Otto rally pack is stored as a set. 44 photographs from the makers' sites, each looked at on a contact sheet (five left out: four BBR pictures of the real car, one Corgi box painting). Held, not published: 121 Otto Mobile rows whose only second source is otto-models.com (handover/batch11_20261225/batch11_otto_held.csv), and that site's photographs, until it is settled whether its robots file allows us. List: handover/batch11_20261225/batch11.csv. Rollback: revert this commit (database rows would stay until removed by hand).
