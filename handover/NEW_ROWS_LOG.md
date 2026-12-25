@@ -10654,3 +10654,13 @@ Shelf 104990 to 105382 (392 added). Bundle `p/app-9d368c65bd7d.js`. By Claude Co
 - `CX32661BPMAD` has the same title as the existing `CX32661BPSAD`; both are Lionel item numbers on the maker's site, so both stay.
 
 Rollback: revert this commit. The publish workflow never deletes, so the 392 `catalogue_releases` lines would stay in the database until removed by hand; they are harmless without the bundle rows.
+
+## 25 December 2026: Greenlight from the maker's own site, and the Pop Race Starion
+
+By Claude Code, on Rodrigo's standing instruction to publish checked rows.
+
+- 233 Greenlight rows (1:64 119, 1:18 59, 1:43 41, 1:24 14) read from glcollect.com, the maker's own site, each with the maker's photograph (600 px WebP). Codes are the maker's item numbers. 42 are marked not yet released (the maker lists them as pre-order). "Solid Pack" (packaging) removed from the end of titles; nothing else changed in the maker's names.
+- 1 Pop Race row: PR64-STAR-85MGR10, Mitsubishi Starion #10 Macau Guia Race 1985 (Michael Lieu). The code and photograph come from the archived page of the maker's Japan shop (poprace.jp); the barcode 4562129853746 is noted here but not loaded.
+- Held back, not published (141): accessories and figures (61), already in the catalogue (29), marque missing or not one the catalogue uses, such as IndyCar (27), the new GLM range, which has twin codes with the same name and needs a closer look (17), codes that are case or set numbers (7). Lists in handover/greenlight_maker_site_20261225/.
+- Checks: no code matches an existing number or old number (punctuation removed); 10 of 10 random rows carry the code and scale on the maker's page; contact sheet of 8 photographs looked right; rebuild compared with live shows only the expected files; catalogue_publish.txt gains exactly 234 lines and loses none; index.html differs in the bundle line only; node --check passed. Shelf 105,382 to 105,616. Bundle p/app-553c0e22a5d2.js.
+- Rollback: revert the merge commit.
