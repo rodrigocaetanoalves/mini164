@@ -10724,3 +10724,7 @@ Cars that two independent shops list under the same maker code (source 3 of the 
 ## 25 Dec 2026, batch 10: 2,070 rows from the shop sweep
 
 Second part of the two-shop rows: Motor Max, Bburago, Jada, Greenlight, Maisto, M2 Machines, Johnny Lightning, Welly, Auto World, Diecast Masters, CMC, GCD, Ignition Model, Sun Star and smaller makers. Same rules as batch 9, plus: the make must be named in both shops' titles, and a bare base code is left out when a suffixed version of it exists (Bburago, Maisto, Welly, Motor Max). No photographs. The selection script is handover/batch10_20261225/shop_batch.py; the list with both shop addresses per row is batch10.csv beside it. Rollback: revert this commit.
+
+## 25 Dec 2026: 801 titles corrected on today's shop-sourced rows
+
+Every title of batches 9 and 10 (3,375) was read; 801 needed a change: colours and odd capitals, stray dashes and letters, cut-off endings, shop wording ("| Buy in India", "Web only"), maker names and codes left in, doubled words, Portuguese and French words, "New" wrongly removed from New York and New Zealand. List with the reason per row: handover/title_fixes_20261225/title_fixes.csv. Tool: builder/apply_title_fixes.py (changes shelf column t only when the current title equals the old one). The publish file is unchanged, so nothing is sent to the database. Rollback: revert this commit.
