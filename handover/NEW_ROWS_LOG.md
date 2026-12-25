@@ -10768,3 +10768,7 @@ BBR 64, AUTOart 7, Tecnomodel 6, from the makers' own sites (bbrmodels.it, autoa
 ## 25 Dec 2026: batch 14c part A, 1,994 BBR cars at 1:18 from the maker's own site (no photographs)
 
 Source: bbrmodels.it, read in full by the Europe research thread (805 list pages, 6,385 codes). Rows are model cars whose code the catalogue lacked; kits, helmets, cases, wheels and rows with no scale were left out, and 1,145 rows whose title equals another BBR row at the same scale are held back as likely duplicates. Titles are the maker's, tidied by rule and read as a sample (not row by row); pack wording such as "with Display Case" is kept because it is what tells codes apart. No photographs yet: the maker's pictures include many of the real car and need checking by eye first. List: handover/batch14c_20261225/batch14c_A.csv. Rollback: revert this commit (database rows would stay until removed by hand).
+
+## 25 Dec 2026: batch 14c part B, 1,624 BBR cars at 1:43 and 1:12 from the maker's own site (no photographs)
+
+Second half of the BBR maker list (see part A above for source and method): 1,419 at 1:43, 162 at 1:12, 43 at 1:18; 10 sets. List: handover/batch14c_20261225/batch14c_B.csv. Rollback: revert this commit (database rows would stay until removed by hand).
