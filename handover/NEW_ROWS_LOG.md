@@ -10704,3 +10704,7 @@ By Claude Code, on Rodrigo's standing instruction to publish checked rows.
 - Held, not published: sets (50), rows whose marque is missing or not one the catalogue uses (110), Oxford aircraft and rail.
 - Checks: no code matches an existing number, with or without punctuation; contact sheet of 16 photographs matched titles and marques; rebuild against live differs only in the expected files; catalogue_publish.txt gains exactly 136 lines and loses none; node --check passed. Shelf 107,878 to 108,014.
 - Rollback: revert the merge commit.
+
+## 25 Dec 2026, batch 7: 30 rows (Kyosho 1:64 28, Para64 2)
+
+Kyosho rows from dc.kyosho.com product pages (Mini Car & Book series, MOTN LED models, Kyosho 64 Collection); Para64 PA-55750 and PA-56881 from the maker's own shop. Maker codes, maker photographs. List in handover/batch7_20261225/asia3_batch.csv. Rollback: revert this commit.

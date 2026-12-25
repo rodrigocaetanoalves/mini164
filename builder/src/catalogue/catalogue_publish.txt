@@ -108057,3 +108057,33 @@ VA002|Oxford Diecast 1/43|Oxford Diecast|Volvo|1:43||1|0|0||||0
 VA003|Oxford Diecast 1/43|Oxford Diecast|Volvo|1:43||1|0|0||||0
 VF001|Oxford Diecast 1/43|Oxford Diecast|Vauxhall|1:43||1|0|0||||0
 WM004|Oxford Diecast 1/43|Oxford Diecast|Mercedes-Benz|1:43||1|0|0||||0
+K07002BLK|Kyosho|Kyosho|Shelby|1:64||1|0|0||||0
+K07009L|Kyosho|Kyosho|Lotus|1:64||1|0|0||||0
+K07009YK|Kyosho|Kyosho|Other|1:64||1|0|0||||0
+K07012LA|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07012LD|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07033B3|Kyosho|Kyosho|Mazda|1:64||1|0|0||||0
+K07041BL|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07058LB|Kyosho|Kyosho|Fiat|1:64||1|0|0||||0
+K07058Y|Kyosho|Kyosho|Fiat|1:64||1|0|0||||0
+K07062GM|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07066Y|Kyosho|Kyosho|Honda|1:64||1|0|0||||0
+K07067BLW|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07067TP|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07111BE|Kyosho|Kyosho|Suzuki|1:64||1|0|0||||0
+K07114BL|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07114WK|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07115J|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07117W|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07120P|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07121N22BK|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07121N22BL|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07122W|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
+K07129N23|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07129N23L|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07129N24|Kyosho|Kyosho|Subaru|1:64||1|0|0||||0
+K07130LBL|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07131LBK|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+K07135LR|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
+PA-55750|PARA64|PARA64|Toyota|1:64||1|0|0||||0
+PA-56881|PARA64|PARA64|Porsche|1:64||1|0|0||||0
