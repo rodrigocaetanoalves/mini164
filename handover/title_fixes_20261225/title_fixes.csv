@@ -1,0 +1,802 @@
+code,old_title,new_title,reason
+T64-032-18NUR912,Porsche 911 GT3 R Nürburgring 24h 2018 Winner Frédéric Makowiecki / Patrick Pilet / Richard Lietz / Nick,Porsche 911 GT3 R Nürburgring 24h 2018 Winner Frédéric Makowiecki / Patrick Pilet / Richard Lietz / Nick Tandy,"cut-off ending, last driver completed from the source link"
+T64-032-911,Porsche 911 GT3 R Presentation SPECIAL EDITION FOR 7-ELEVEN TAIWAN,Porsche 911 GT3 R Presentation Special Edition FOR 7-Eleven Taiwan,odd capitals
+T64-059-22GTM22,Porsche 911 GT3 R ADAC GT Masters 2022 Special Edition For 7-ELEVEN Taiwan,Porsche 911 GT3 R ADAC GT Masters 2022 Special Edition For 7-Eleven Taiwan,odd capitals
+T64-073-12BGT46N,Ferrari 458 Italia GT3 (2011) Blancpain Endurance Series 2012 #46 – Nurburgring V. Rossi / A. Salucci /,Ferrari 458 Italia GT3 (2011) Blancpain Endurance Series 2012 #46 – Nurburgring V. Rossi / A. Salucci,cut-off ending or stray mark
+T64G-TL090-RD-B,Kimera EVO38 – Red,Kimera EVO38 Red,stray dash
+IN64-DPLS-AE86-DK,"Toyota Sprinter Trueno AE86 Drift King, white/green DPLS LIMITED","Toyota Sprinter Trueno AE86 Drift King, White/Green DPLS Limited",odd capitals; colour not capitalised
+IN64-EVO3-95NZ10,Mitsubishi Lancer Evolution III #10 Rally Zealand 1995,Mitsubishi Lancer Evolution III #10 Rally New Zealand 1995,"""New"" removed by the tidy rule"
+IN64-FERS-WHILHD,Ford Escort RS Cosworth White - 64,Ford Escort RS Cosworth White,scale left in (- 64)
+IN64-INST-S13PV3-TASMY26,Pandem Rocket Bunney S13 V3 (TASM26),Pandem Rocket Bunny S13 V3 (TASM26),typo Bunney
+IN64-KPGC10-MDX230R,Nissan Skyline 2000 GT-R (KPGC10) - Malaysia Expo 2023 Event Edtion Orange,Nissan Skyline 2000 GT-R (KPGC10) - Malaysia Expo 2023 Event Edition Orange,typo Edtion
+IN64-LBWKRX7-15-SDCC26,"Mazda RX7 FD3S LB-Silhouette ""BlackCrow"" - EVENT EXCLUSIVE","Mazda RX7 FD3S LB-Silhouette ""BlackCrow"" - Event Exclusive",odd capitals
+IN64-MGP19-R3202,Macau Grand Prix Special Edition Nissan Skyline GTR R32 #23 Macua Guia Race 1990 -,Nissan Skyline GTR R32 #23 Macau Guia Race 1990 Macau Grand Prix Special Edition,"shop wording order, typo Macua, stray dash"
+IN64-R32-TS91,"Nissan Skyline GTR R32 #2 ""Taisan Klepper"" Jtc 1991","Nissan Skyline GTR R32 #2 ""Taisan Klepper"" JTC 1991",odd capitals
+PR640035,Eva Rt Production -02 Aston Martin GT3 With Figure Rt GT3 2 With Rq,EVA RT Production Model-02 Aston Martin GT3 with Figure,"garbled by the tidy rule, doubled words"
+PR640556,Mercedes-AMG GT3 Evo Uno Racing No.71 China GT Race 1 AMG GT3 Evo Uno Racing No.71 GT 1,Mercedes-AMG GT3 Evo Uno Racing No.71 China GT Race 1,doubled words
+PR64-PRE008,Pandem Civic EG6 – Pink,Pandem Civic EG6 Pink,stray dash
+PR64-PRE017,"Pandem GR Yaris RHD ""MoonEyes"" Yellow with Black Top and Graphics ""Enigma Exclusive Edition Die","Pandem GR Yaris RHD ""MoonEyes"" Yellow with Black Top and Graphics ""Enigma Exclusive Edition""",cut-off ending
+PR64-PRE018,Honda Civic EG6 Pandem Raw No Hood RHD Car,Honda Civic EG6 Pandem Raw No Hood RHD,shop wording (Car at the end)
+PR640179,Pandem Gr Supra D1GP 2023 Daigo Saito - Macau Dinner Exclusive,Pandem GR Supra D1GP 2023 Daigo Saito - Macau Dinner Exclusive,odd capitals
+PR640208,Pandem Civic EG6 Dark Chrome | The Show 2025 Tmcs,Pandem Civic EG6 Dark Chrome | The Show 2025 TMCS,odd capitals
+PR640243,Pandem GR Yaris & Pandem EG6 Philippines Exclusive - PR640247 &,Pandem GR Yaris & Pandem EG6 Philippines Exclusive,code and stray & left in
+64B0011,Aape Suzuki Jimny (JB74) 2018 (Rare),Aape Suzuki Jimny (JB74) 2018,shop wording (Rare)
+64B0039,"2005 Mitsubishi Pajero 3rd gen.LHD, white",2005 Mitsubishi Pajero 3rd Gen. LHD White,spacing and capitals
+64B0077,"Subaru Impreza WRX CG8 Type-R-ID version with famous figure, blue/gold","Subaru Impreza WRX CG8 Type-R-ID version with famous figure, Blue/Gold",colour not capitalised
+64B0111,JUNIOR Subaru 2009 Impreza WRX WHITE LHD with Extra Wheels and Lowering Parts,JUNIOR Subaru 2009 Impreza WRX White LHD with Extra Wheels and Lowering Parts,odd capitals
+64B0113,JUNIOR Subaru 2009 Impreza WRX BLACK,JUNIOR Subaru 2009 Impreza WRX Black,odd capitals
+64B0115,JUNIOR Mitsubishi Lancer EVO X BLUE LHD with Extra Wheels and Lowering Parts,JUNIOR Mitsubishi Lancer EVO X Blue LHD with Extra Wheels and Lowering Parts,odd capitals
+64B0117,JUNIOR Mitsubishi Lancer EVO X GREY LHD with Extra Wheels and Lowering Parts,JUNIOR Mitsubishi Lancer EVO X Grey LHD with Extra Wheels and Lowering Parts,odd capitals
+64B0139,"2015 Toyota FJ Cruiser right hand drive, black with white roof","2015 Toyota FJ Cruiser right hand drive, Black with White roof",colour not capitalised
+64B0141,"2015 Toyota FJ Cruiser, metallic dark grey with white roof","2015 Toyota FJ Cruiser, Metallic Dark Grey with White roof",colour not capitalised
+64B0191,"1983 Mitsubishi Pajero 1st gen. LHD, silver with extra accessory so you can make 2",1983 Mitsubishi Pajero 1st Gen. LHD Silver with Accessory,shop wording
+64B0205,Land Rover 1998 Discovery1 - Black Smile w/Accessory LHD,Land Rover 1998 Discovery 1 - Black Smile w/Accessory LHD,spacing
+64B0221,"2009 Subaru Impreza WRX STi, yellow","2009 Subaru Impreza WRX STi, Yellow",colour not capitalised
+64B0240,"1983 Mitsubishi 1st gen. Pajero, green left hand drive with lots of extra parts",1983 Mitsubishi Pajero 1st Gen. LHD Green with Extra Parts,shop wording
+64B0266,"1980 Toyota Hilux N60 pick-up, orange","1980 Toyota Hilux N60 pick-up, Orange",colour not capitalised
+64B0359,"Toyota 1980 Hilux N60, N70 -Matte Rusting White","Toyota 1980 Hilux N60, N70 - Matte Rusting White",stray dash
+64B0361,"Toyota 1980 Hilux N60, N70 -Matte Rusting Blue","Toyota 1980 Hilux N60, N70 - Matte Rusting Blue",stray dash
+64B0386,"Toyota 1980 Hilux N60, N70 -Yellow w/Accessory (LHD)","Toyota 1980 Hilux N60, N70 - Yellow w/Accessory (LHD)",stray dash
+64B0465,Nissan R34 Skyline GTR TOP SECRET - Midnight Purple - WTAC 2026,Nissan R34 Skyline GTR TOP Secret - Midnight Purple - WTAC 2026,odd capitals
+64B0482,Honda EG6 - Red Id Red W/figure(rhd) -FOSAN25,Honda EG6 Red with Figure (RHD) - FOSAN25,"garbled, doubled words"
+64B0496,Subaru BRZ Blue RHD | TMCS Singapore 2026 Exclusive (Chance of Chase),Subaru BRZ Blue RHD | TMCS Singapore 2026 Exclusive,shop wording (Chance of Chase)
+64B0507,Isuzu D-Max 2018 - China Police -LHD,Isuzu D-Max 2018 - China Police LHD,stray dash
+64B0508,Isuzu D-Max 2018 - Low Rider Fake POLICE -LHD,Isuzu D-Max 2018 - Low Rider Fake Police LHD,"stray dash, capitals"
+64B0510,Toyota GR86 orange RHD,Toyota GR86 Orange RHD,colour not capitalised
+M63401,Nissan Skyline GT-R (R34) V-Spec II - Midnight Purple (APA Xpo 2025 Event ),Nissan Skyline GT-R (R34) V-Spec II - Midnight Purple (APA Xpo 2025 Event),spacing
+M63510DZ,Nissan GT-R R35 Matte Grey / Gold Livery | TASKL25 EXCLUSIVE,Nissan GT-R R35 Matte Grey / Gold Livery | TASKL25 Exclusive,odd capitals
+M63512,Nissan GT-R (R35) Track Edition Solid red,Nissan GT-R (R35) Track Edition Solid Red,colour not capitalised
+M63513,Nissan GT-R (R35) Track Edition Bayside blue,Nissan GT-R (R35) Track Edition Bayside Blue,colour not capitalised
+M65002,Honda Civic TYPE R (EK9) - Sunlight Yellow MH65002,Honda Civic Type R (EK9) - Sunlight Yellow,code left in
+M68215,Audi S8 2008 Misano red,Audi S8 2008 Misano Red,colour not capitalised
+M85305,Honda Civic Type R (FL5) Sonic grey pearl 2022,Honda Civic Type R (FL5) Sonic Grey Pearl 2022,colour not capitalised
+M85405,Honda Civic Type R (FD2) Late Version Super Platinum silver,Honda Civic Type R (FD2) Late Version Super Platinum Silver,colour not capitalised
+M85410,Honda Civic Type R (FD2) 2007 Early Version Platinum silver metallic,Honda Civic Type R (FD2) 2007 Early Version Platinum Silver Metallic,colour not capitalised
+HJ641037AWK,Toyota COROLLA LEVIN AE86 3 Door GT APEX 1983 - White / Black 2 Tone,Toyota Corolla Levin AE86 3 Door GT APEX 1983 - White / Black 2 Tone,odd capitals
+HJ641038AGR,Toyota Landcruiser 70 Zx 4DOOR 1994 Olive Green (Customized Color),Toyota Landcruiser 70 ZX 4 Door 1994 Olive Green (Customized Color),odd capitals
+HJ641039BBK,Toyota Landcruiser 60 Gx 1988 Black,Toyota Landcruiser 60 GX 1988 Black,odd capitals
+HJ641039BBL,1988 Toyota Land Cruiser 60 GX blue,1988 Toyota Land Cruiser 60 GX Blue,colour not capitalised
+HJ641039BGR,Toyota Landcruiser 60 Gx 1988 Green,Toyota Landcruiser 60 GX 1988 Green,odd capitals
+HJ641039BW,Toyota Landcruiser 60 Gx 1988 White,Toyota Landcruiser 60 GX 1988 White,odd capitals
+HJ641050BR,Toyota Land Cruiser JA300W GR Sport red,Toyota Land Cruiser JA300W GR Sport Red,colour not capitalised
+HJ641085GM,Honda Prelude 2025 GRAY METALLIC,Honda Prelude 2025 Gray Metallic,odd capitals
+HJ641087BK,Toyota GR Yaris RZ High Performance 2024 Precous Black Pearl,Toyota GR Yaris RZ High Performance 2024 Precious Black Pearl,typo
+HJ641087GM,Toyota GR Yaris RZ High Performance 2024 Precous,Toyota GR Yaris RZ High Performance 2024 Precious,"typo; colour name is cut off, check"
+HJ642033BS,Mitsubishi Lancer Gsr Evolution 6 (T.m.e) (CP9A) 2000 With Mud Flap Silver,Mitsubishi Lancer GSR Evolution 6 (T.M.E) (CP9A) 2000 with Mud Flap Silver,odd capitals
+HJ642078CG,Toyota Alphard Z (H40W) Genuine,Toyota Alphard Z (H40W) Genuine Options,"cut-off ending, colour missing, check"
+HJ643024RPW,Toyota Grmn Yaris Rally Package With Gr Parts Platinum White Pearl Mica,Toyota GRMN Yaris Rally Package with GR Parts Platinum White Pearl Mica,odd capitals
+HJ643029BL,Honda CIVIC (AT) LATE VERSION / Genuine optional Parts BLUE HJ64302BL,Honda Civic (AT) Late Version / Genuine Optional Parts Blue,"code left in, capitals"
+HJ643029R,Honda CIVIC (AT) LATE VERSION / Genuine optional Parts RED,Honda Civic (AT) Late Version / Genuine Optional Parts Red,odd capitals
+HJ643029S,Honda CIVIC (AT) LATE VERSION / Genuine optional Parts SILVER,Honda Civic (AT) Late Version / Genuine Optional Parts Silver,odd capitals
+HJ643033RB,"2000 Mitsubishi Lancer GSR Evolution 6 (CP9A) Ralliart , white/red","2000 Mitsubishi Lancer GSR Evolution 6 (CP9A) Ralliart, White/Red",spacing; colour not capitalised
+HJ645063GM,Honda CIVIC TYPE R (FL5) RACING BLACK Package / Genuine Optional Parts GRAY,Honda Civic Type R (FL5) Racing Black Package / Genuine Optional Parts Gray,odd capitals
+HJ645063R,Honda CIVIC TYPE R (FL5) RACING BLACK Package / Genuine Optional Parts RED,Honda Civic Type R (FL5) Racing Black Package / Genuine Optional Parts Red,odd capitals
+LCD64015-IB,Pagani Huayra Roadster HEC 2026 Ice blue,Pagani Huayra Roadster HEC 2026 Ice Blue,colour not capitalised
+LCD64016-MB,Land Rover Defender 90 Works V8 70th edition- (Matte Black),Land Rover Defender 90 Works V8 70th Edition (Matte Black),stray dash
+LCD64018-WH,Pagani Zonda HP Barchetta white,Pagani Zonda HP Barchetta White,colour not capitalised
+LCD64028-BS,Pagani Huayra R black Carbon/ silver,Pagani Huayra R Black Carbon/ Silver,colour not capitalised
+LCD64032-GO,McLaren Speedtail dourado 2019,McLaren Speedtail Gold 2019,Portuguese word
+LCD64035-BL,LEXUS LX600 (Black),Lexus LX600 (Black),odd capitals
+LCD64036-SI,McLaren MP4/23 2008 #No.22 Lewis Hamilton,McLaren MP4/23 2008 #22 Lewis Hamilton,doubled number sign
+LCD64039-BW,Pagani Utopia Coupe white metallic/ Carbon,Pagani Utopia Coupe White Metallic/Carbon,colour not capitalised
+LCD18006-PU,McLaren 600LT roxo 2018,McLaren 600LT Purple 2018,Portuguese word
+LCD18006-YE,LCD18006YE McLaren 600LT - Yellow,McLaren 600LT Yellow,code left in
+LCD18007-OR,Land Rover Defender 90 Works V8 70th Edition laranja 2018,Land Rover Defender 90 Works V8 70th Edition Orange 2018,Portuguese word
+LCD18008-RE,Pagani Huayra Bc Roadster Red,Pagani Huayra BC Roadster Red,odd capitals
+LCD18013-ZX,Toyota Land Cruiser LC 300 ZX white,Toyota Land Cruiser LC 300 ZX White,colour not capitalised
+LCD18014-BU,McLaren F1 Road Car blue metallic 1995,McLaren F1 Road Car Blue Metallic 1995,colour not capitalised
+LCD18014-PU,Mclaren F1 1993 - WITH OPENINGS lilla metallic,McLaren F1 1993 with Openings Lilac Metallic,"capitals, foreign word"
+LCD18015-BU,McLaren ELVA - Blue,McLaren Elva - Blue,odd capitals
+LCD18015-GR,McLaren ELVA - Metallic Grey,McLaren Elva - Metallic Grey,odd capitals
+LCD18015-WH,McLaren ELVA - White,McLaren Elva - White,odd capitals
+LCD18016-WH,McLaren Senna GTR 2021 white/ black,McLaren Senna GTR 2021 White/Black,colour not capitalised
+LCD18018-BL,Honda Civic SiR II (EG6) VTEC 1993 black with Lift,Honda Civic SiR II (EG6) VTEC 1993 Black with Lift,colour not capitalised
+LCD18019-RE,Honda Integra Type R (DC5) – Red,Honda Integra Type R (DC5) Red,stray dash
+LCD18021-BL,Lexus LX600 SUV 2024 black,Lexus LX600 SUV 2024 Black,colour not capitalised
+LCD18021-GR,Lexus LX600 SUV 2024 grey metallic,Lexus LX600 SUV 2024 Grey Metallic,colour not capitalised
+LCD18021-NG,Lexus LX600 SUV 2024 Nori green metallic,Lexus LX600 SUV 2024 Nori Green Metallic,colour not capitalised
+LCD18021-WH,Lexus LX600 SUV 2024 white,Lexus LX600 SUV 2024 White,colour not capitalised
+LCD18022-RE,Honda NSX NA1 – Red,Honda NSX NA1 Red,stray dash
+LCD18022-WH,Honda NSX-NA1 MK1 white,Honda NSX-NA1 MK1 White,colour not capitalised
+LCD18022-YE,Honda NSX-NA1 MK1 yellow,Honda NSX-NA1 MK1 Yellow,colour not capitalised
+LCD18023-RE,Pagani Imola Coupe 2020 red metallic,Pagani Imola Coupe 2020 Red Metallic,colour not capitalised
+LCD18026-GR,Lamborghini Revuelto – Matt Grey,Lamborghini Revuelto Matt Grey,stray dash
+LCD43007-BL,McLaren 600LT Coupe black,McLaren 600LT Coupe Black,colour not capitalised
+LCD43007-OR,McLaren 600LT Coupe orange,McLaren 600LT Coupe Orange,colour not capitalised
+LCD43007-WH,McLaren 600LT Coupe white,McLaren 600LT Coupe White,colour not capitalised
+LCD43009-WH,Toyota Supra A80 – White,Toyota Supra A80 White,stray dash
+LCD43010-BL,Honda Civic SiR II (EG6) VTEC 1993 black,Honda Civic SiR II (EG6) VTEC 1993 Black,colour not capitalised
+LCD43010-BU,Honda Civic SiR II (EG6) VTEC 1993 blue metallic,Honda Civic SiR II (EG6) VTEC 1993 Blue Metallic,colour not capitalised
+LCD43010-RE,Honda Civic SiR II (EG6) VTEC 1993 red,Honda Civic SiR II (EG6) VTEC 1993 Red,colour not capitalised
+LCD43010-YE,Honda Civic SiR II (EG6) VTEC 1993 yellow,Honda Civic SiR II (EG6) VTEC 1993 Yellow,colour not capitalised
+LCD43011-GR,Toyota Land Cruiser LC300 GR Sport black,Toyota Land Cruiser LC300 GR Sport Black,colour not capitalised
+LCD43013-NG,Lexus LX600 SUV 2024 Nori green metallic,Lexus LX600 SUV 2024 Nori Green Metallic,colour not capitalised
+LCD43013-SI,LEXUS LX600 (Silver),Lexus LX600 (Silver),odd capitals
+LCD43014-BL,Land Rover Range Rover SV SERENITY (Black),Land Rover Range Rover SV Serenity (Black),odd capitals
+LCD43014-BU,Land Rover Range Rover SV SERENITY (Blue),Land Rover Range Rover SV Serenity (Blue),odd capitals
+LCD43014-GO,Land Rover Range Rover SV SERENITY (Gold),Land Rover Range Rover SV Serenity (Gold),odd capitals
+LCD43014-GW,Land Rover Range Rover SV SERENITY (Green with White Roof),Land Rover Range Rover SV Serenity (Green with White Roof),odd capitals
+LCD43014-RE,Land Rover Range Rover SV SERENITY (Red),Land Rover Range Rover SV Serenity (Red),odd capitals
+LCD43014-SI,Land Rover Range Rover SV SERENITY (Silver),Land Rover Range Rover SV Serenity (Silver),odd capitals
+LCD43014-WH,Land Rover Range Rover SV SERENITY (White),Land Rover Range Rover SV Serenity (White),odd capitals
+LCD43017-PW,Pagani Huayra R 2021 pearl white,Pagani Huayra R 2021 Pearl White,colour not capitalised
+452022400,Porsche 911 3.0 TURBO Silver,Porsche 911 3.0 Turbo Silver,odd capitals
+450031700,Porsche - 356 Spider Hard-Top Closed Outlaw 1952(red&silver),Porsche 356 Spider Hard-Top Closed Outlaw 1952 (Red & Silver),"stray dash, spacing"
+450031800,Porsche - 356 Speedster Open Top-1952(blue),Porsche 356 Speedster Open Top 1952 (Blue),stray dashes
+450039700,Porsche - 911 991 Carrera GTS Coupe 2014-(blue),Porsche 911 991 Carrera GTS Coupe 2014 (Blue),stray dashes
+450218000,BMW 507 noire e,BMW 507 Black,French word and stray letter; check colour
+450888700,Porsche 911 993 3.8 Cup e,Porsche 911 993 3.8 Cup,stray letter at the end
+S1803507,1982 VW Caddy Mk1 Mat Green,1982 VW Caddy Mk1 Matt Green,typo
+S1804313,Nissan Skyline GT-R (BNR34) w/NISMO Parts Red 1999 Car,Nissan Skyline GT-R (BNR34) w/NISMO Parts Red 1999,shop wording (Car at the end)
+S1805506,Porsche 956 Turbo Team Canon Racing N 14 24h Le Mans 1983 J.palmer - J.lammers - R.lloyd Red,Porsche 956 Turbo Team Canon Racing #14 24h Le Mans 1983 J. Palmer - J. Lammers - R. Lloyd Red,odd capitals
+S1811904,Porsche Cayenne Turbo GT Coupe Works Orange 2024 Car,Porsche Cayenne Turbo GT Coupe Works Orange 2024,shop wording (Car at the end)
+S1812109,Porsche 911 GT3 RS Ring Taxi 2024 Car,Porsche 911 GT3 RS Ring Taxi 2024,shop wording (Car at the end)
+S1813704,BMW M3 Touring w/Performance Parts Mint Green 2024 Car,BMW M3 Touring w/Performance Parts Mint Green 2024,shop wording (Car at the end)
+S4310401,1994 BMW Alpina E34 B10 BiTurbo blue,1994 BMW Alpina E34 B10 BiTurbo Blue,colour not capitalised
+S4310402,1994 BMW Alpina E34 B10 BiTurbo red,1994 BMW Alpina E34 B10 BiTurbo Red,colour not capitalised
+S4315503,2022 PANDEM Nissan FAIRLADY Z Green,2022 Pandem Nissan Fairlady Z Green,odd capitals
+S4316404,VW Golf Mk3 VR6 Tornado Red 1994 Car,VW Golf Mk3 VR6 Tornado Red 1994,shop wording (Car at the end)
+S4317601,Porsche 911 (992) Carrera 4 GTS 2023 orange,Porsche 911 (992) Carrera 4 GTS 2023 Orange,colour not capitalised
+S4319003,Volvo Trucks FH500 Performance Edition Grey 2024 Truck,Volvo FH500 Performance Edition Grey 2024,doubled word Truck
+183315,Opel Manta Cc Gt/e Coupe 1982 Red,Opel Manta CC GT/E Coupe 1982 Red,odd capitals
+183387,1997 Mercedes C Class T- Metallic Obsidian Black,1997 Mercedes C Class T Metallic Obsidian Black,stray dash
+183567,Mercedes 300 CE-24 W124 KABRIOLET Convertible Purple Metallic,Mercedes 300 CE-24 W124 Convertible Purple Metallic,doubled word in German
+183831,Mercedes Benz 190E 2.3 1984 Smoke Silver Metallic REF,Mercedes Benz 190E 2.3 1984 Smoke Silver Metallic,shop wording REF
+187405,Porsche 962 C 1987 Le Mans Franz KONRAD / FOUCHE / TAYLOR,Porsche 962 C 1987 Le Mans Franz Konrad / Fouche / Taylor,odd capitals
+187409,Porsche 962C 1986 IMSA 12 Stunden Sebring Jo GARTNER / Hans Joachim STUCK / Bob AKIN 1986,Porsche 962C IMSA 12h Sebring 1986 Jo Gartner / Hans Joachim Stuck / Bob Akin,"German word, doubled year, capitals"
+187880,Alfa Romeo 2000 Spider 1978 W/soft Top Red,Alfa Romeo 2000 Spider 1978 w/Soft Top Red,odd capitals
+188415,VW Golf 3 III GTI 1996 „20 years Anniversary Edition“ black metallic,"VW Golf III GTI 1996 ""20 Years Anniversary Edition"" Black Metallic","doubled 3 III, German quote marks"
+188509,Volkswagen Golf III 3 GTi VR6 1996 - Black,Volkswagen Golf III GTi VR6 1996 - Black,doubled III 3
+188724,Volvo 1800 ES 1973 - Dark blue/Black Interior,Volvo 1800 ES 1973 - Dark Blue/Black Interior,colour not capitalised
+188761,Volvo 850 T-5R T5 Estate Sw Station Wagon 1994 Yellow,Volvo 850 T-5R Estate 1994 Yellow,"doubled words (T5, Sw Station Wagon)"
+870018,Volvo V60 2018 e,Volvo V60 2018,stray letter at the end
+910010,Cadillac CTS Grise Silver,Cadillac CTS Silver,"French word, doubled colour"
+S0059,Dome S 101 H Mughen N.5 LM 2005,Dome S101 H Mugen No.5 Le Mans 2005,"typo Mughen, shop shorthand"
+S1305,Abarth Simca 1300 1962 Le Mans DELAGENESTE / ROLLAND,Abarth Simca 1300 1962 Le Mans Delageneste / Rolland,odd capitals
+SG407,Porsche 911 GT3 R GT 24H Nurburgring 2018 Ref Ltd 300,Porsche 911 GT3 R 24H Nurburgring 2018,"shop wording (Ref Ltd 300), doubled GT"
+SG501,Porsche 911 GT3 R GT Masters 2018 REF LTD 300,Porsche 911 GT3 R GT Masters 2018,shop wording (REF LTD 300)
+643062120,Porsche 911 (992) GT3 RS - 2024 Cldc,Porsche 911 (992) GT3 RS - 2024 CLDC,odd capitals
+643062121,Porsche 911 (992) GT3 RS - 2024 Cldc,Porsche 911 (992) GT3 RS - 2024 CLDC,odd capitals
+643062122,Porsche 911 (992) GT3 RS - 2024 - Grey Metallic W Weissach - Exclusive For Cldc,Porsche 911 (992) GT3 RS - 2024 - Grey Metallic w/ Weissach - Exclusive for CLDC,odd capitals
+643064003,Porsche 718 Spyder RS - Vanadium Grey Metallic - x,Porsche 718 Spyder RS - Vanadium Grey Metallic,stray x at the end (collab mark)
+643064004,Porsche 718 Spyder RS - Ruby Star - x,Porsche 718 Spyder RS - Ruby Star,stray x at the end (collab mark)
+643064005,Porsche 718 Spyder RS Mint Green - T64MC-008-MG,Porsche 718 Spyder RS Mint Green,code left in
+643064008,Porsche 718 Spyder RS - Viola Metallic Purple - x,Porsche 718 Spyder RS - Viola Metallic Purple,stray x at the end (collab mark)
+643064138,Porsche 911 (992.2) Carrera GTS Cabriolet Spirit 70 - 2025 - Green - Exclusive For,Porsche 911 (992.2) Carrera GTS Cabriolet Spirit 70 - 2025 - Green,cut-off ending
+643064224,Porsche 911 (992.2) GT3-2025-WHITE W Weissach Package - Exclusive For Cldc,Porsche 911 (992.2) GT3 - 2025 - White w/ Weissach Package - Exclusive for CLDC,capitals and dashes
+643064233,Porsche 911 (992.2) GT3 Touring - 2025 - Red Cldc,Porsche 911 (992.2) GT3 Touring - 2025 - Red CLDC,odd capitals
+643064235,Porsche 911 (992.2) GT3 Touring - 2025 - Silver Cldc,Porsche 911 (992.2) GT3 Touring - 2025 - Silver CLDC,odd capitals
+643766340,1976 Le Mans 24h - #40 Martini Porsche 935/76 - x,1976 Le Mans 24h - #40 Martini Porsche 935/76,stray x at the end (collab mark)
+113230163,Mercedes-AMG F1 W14 Mercedes-AMG Petronas Formula One No. 63 George Russell 7th Bahrain GP 2023 with Pit,Mercedes-AMG F1 W14 Mercedes-AMG Petronas Formula One No. 63 George Russell 7th Bahrain GP 2023,"cut-off ending (with Pit ...), check"
+113242646,BMW 4-Series M4 GT3 #46 - Valentino Rossi / Maxime Martin / Ahmad Al Harthy - 6H Sau Paulo 2024,BMW 4-Series M4 GT3 #46 - Valentino Rossi / Maxime Martin / Ahmad Al Harthy - 6H Sao Paulo 2024,typo
+147050405,F1 Renault Team R25 #5 1st San Marion GP 2025,Renault R25 #5 1st San Marino GP 2005,"typo Marion; R25 raced in 2005 not 2025, check"
+IND64041,20 Alexander Rossi / Ed Carpenter Racing TBD Road Course (2026 NTT INDYCAR Series) -,#20 Alexander Rossi / Ed Carpenter Racing (Road Course) 2026 NTT INDYCAR Series,"shop wording TBD, number sign lost, stray dash"
+IND64045,"2026 NTT INDYCAR Series - #7 Christian Lundgaard / Arrow McLaren, TBD (Road Course)",2026 NTT INDYCAR Series - #7 Christian Lundgaard / Arrow McLaren (Road Course),shop wording TBD
+IND64046,"6 Nolan Siegel / Arrow McLaren, TBD Road Course (2026 NTT INDYCAR Series)",#6 Nolan Siegel / Arrow McLaren (Road Course) 2026 NTT INDYCAR Series,"shop wording TBD, number sign lost"
+18RMC269C,Toyota Gr Yaris N.1 RALLY1 Monte Carlo 2026 Ogier-Landais,Toyota GR Yaris Rally1 No.1 Monte Carlo 2026 Ogier-Landais,odd capitals
+CLC269,Mercedes 300 SLR 1955 e,Mercedes 300 SLR 1955,stray letter at the end
+CLC387N,Skoda 100L orange e,Skoda 100L Orange,stray letter
+LEGT43017,Porsche 911 GT3 R Falken Camouflage Design N 4 Vln Nurburgring 2018 Ragginger – Tandy –,Porsche 911 GT3 R Falken Camouflage Design No.4 VLN Nurburgring 2018 Ragginger - Tandy,"cut-off ending, capitals"
+LEGT43037,Porsche 911 991-2 GT3 R Team Falken Motorsports N 33 24h Nurburgring 2020 K.bachler – S.muller – C.engelhart –,Porsche 911 991-2 GT3 R Team Falken Motorsports No.33 24h Nurburgring 2020 K. Bachler - S. Muller - C. Engelhart,"cut-off ending, capitals"
+TRU009,Mercedes Benz 1113 LKW TRUCK,Mercedes Benz 1113 Truck,German word doubled with Truck
+50908,Bugatti EB 16.4 Veyron (production car) Pearl/Ice Blue Ref (dealer box),Bugatti EB 16.4 Veyron (Production Car) Pearl/Ice Blue (Dealer Box),shop wording Ref
+60421,Dodge Viper Competition Coupe Black Ref,Dodge Viper Competition Coupe Black,shop wording (Ref)
+73500,Jaguar C Type -Green,Jaguar C Type - Green,stray dash
+73510,Jaguar XK 22 1956 Blue Ref,Jaguar XK 22 1956 Blue,shop wording (Ref)
+74693,Lamborghini Gallardo LP570 Supertrofeo- White,Lamborghini Gallardo LP570 Supertrofeo White,stray dash
+80538,Citroen Xsara WRC 2005 Rally Zypern STOHL / MINOR,Citroen Xsara WRC 2005 Rally Cyprus Stohl / Minor,"German word, capitals"
+81415,Toyota TS040 Hybrid 2014 Le Mans WURZ / SARRAZIN / KAKAJIMA,Toyota TS040 Hybrid 2014 Le Mans Wurz / Sarrazin / Nakajima,"typo, capitals"
+85387,Jaguar C-Type Le Mans winner 1953 Dark green,Jaguar C-Type Le Mans winner 1953 Dark Green,colour not capitalised
+86428,Ford Cortina MK I GT 1964 Sieger Rally Safari HUGES / YOUNG,Ford Cortina MK I GT 1964 Winner Safari Rally Hughes / Young,"German word, typo, capitals"
+820141,Almost-Real Mercedes Benz S-Class S600 V12,Mercedes Benz S-Class S600 V12,maker name left in
+820203,Mercedes Benz G 500 4X4 (2) 2016 Polar White,Mercedes Benz G 500 4X4² 2016 Polar White,garbled 4X4 (2)
+BBRC1853A,Porsche 936/81 Turbo 24 H. Le Mans 1981 Winner Bell/Ickx N° 11,Porsche 936/81 Turbo 24h Le Mans 1981 Winner Bell/Ickx No.11,shop shorthand
+BBR1219,Ferrari 499P Winner Le Mans 2023 Car N.51,Ferrari 499P Winner Le Mans 2023 No.51,shop shorthand
+BBR1228A,Ferrari AFCorse 499P No.50 24h Le Mans 2025 dq,Ferrari AF Corse 499P No.50 24h Le Mans 2025 DQ,"spacing, capitals"
+BBR1228B,Ferrari AFCorse 499P No.51 24h Le Mans 2025 3rd,Ferrari AF Corse 499P No.51 24h Le Mans 2025 3rd,spacing
+BBR1228C,Ferrari AFCorse 499P No.83 WINNER 24h Le Mans 2025,Ferrari AF Corse 499P No.83 Winner 24h Le Mans 2025,"spacing, capitals"
+BBR1230A,Ferrari 499P 24h Le Mans 2026 Car N. 50,Ferrari 499P 24h Le Mans 2026 No.50,shop shorthand
+BBR1230B,Ferrari 499P Car N. 51 – 24h Le Mans 2026,Ferrari 499P No.51 24h Le Mans 2026,"shop shorthand, stray dash"
+BBR182242,Ferrari LaFerrari 2013 Mat Black,Ferrari LaFerrari 2013 Matt Black,typo
+BBR1849A,Ferrari 400 Superamerica Coupe Serie 1 1961|red,Ferrari 400 Superamerica Coupe Serie 1 1961 Red,stray bar
+BBR211816DRY,Ferrari SF21 GP Italy e dell Emilia Romagna C. Leclerc Red Soft Tyres,Ferrari SF21 Emilia Romagna GP C. Leclerc Red Soft Tyres,Italian words left in
+BBR221865,Ferrari F1- 75 GP Australian 2022|C. Sainz,Ferrari F1-75 Australian GP 2022 C. Sainz,stray bar and space
+BBR241816C,Ferrari F1 SF-24 #16 Charles Leclerc Winner Monaco GP 2024 Polifoam Packing,Ferrari F1 SF-24 #16 Charles Leclerc Winner Monaco GP 2024,shop wording (Polifoam Packing)
+BBRC1812BV,ALFA ROMEO Freccia D Oro 1949 |Sliding Roof,Alfa Romeo Freccia d'Oro 1949 Sliding Roof,"capitals, stray bar"
+BBRC1812GI,Alfa Romeo Freccia d Oro|Ammiraglia Giro d Italia,Alfa Romeo Freccia d'Oro Ammiraglia Giro d'Italia,"stray bar, apostrophes lost"
+BBRC285P,Ferrari SF90 Xx Stradale N 78 2024 Bianto Italia - Matt White Black,Ferrari SF90 XX Stradale No.78 2024 Bianco Italia - Matt White Black,"capitals, typo Bianto"
+BBRC312B,Ferrari SF-24 #55 - Carlos Sainz - GP dos EUA 2024,Ferrari SF-24 #55 - Carlos Sainz - USA GP 2024,Portuguese words
+BBRC321A16,Ferrari SF-25 F1 Spring Race China GP #16 - Charles Leclerc,Ferrari SF-25 F1 Sprint Race China GP #16 - Charles Leclerc,typo Spring
+BBRC323LM,Ferrari 296 Speciale N 51 (499P 24h Le Mans Livery) 2025 Red Yellow,Ferrari 296 Speciale No.51 (499P 24h Le Mans Livery) 2025 Red Yellow,shop shorthand
+BBRC325A,2025 LeMans 24h - #50 Ferrari 499P,2025 Le Mans 24h - #50 Ferrari 499P,spacing
+BBRC325B,2025 LeMans 24h 3rd Place - #51 Ferrari 499P,2025 Le Mans 24h 3rd Place - #51 Ferrari 499P,spacing
+BBRC325C,2025 LeMans 24h Winner - #83 Ferrari 499P,2025 Le Mans 24h Winner - #83 Ferrari 499P,spacing
+CS18014,"""Ferrari 296 GT3 #81 DragonSpeed 2025 IMSA Daytona 24 Hrs""",Ferrari 296 GT3 #81 DragonSpeed 2025 IMSA Daytona 24 Hrs,quote marks round the whole title
+P18271A,Ferrari 499P car n. 50 – 24h Le Mans 2025 drivers Fuoco Nielsen Molina,Ferrari 499P No.50 24h Le Mans 2025 Fuoco - Nielsen - Molina,shop wording
+P18271B,Ferrari 499P car n. 51 – 24h Le Mans 2025 drivers Pier Guidi – Giovinazzi – Calado,Ferrari 499P No.51 24h Le Mans 2025 Pier Guidi - Giovinazzi - Calado,shop wording
+P18271C,Ferrari AFCorse 499P No.83 WINNER 24h Le Mans 2025,Ferrari AF Corse 499P No.83 Winner 24h Le Mans 2025,"spacing, capitals"
+VA01206,Lledo Volkswagen Beetle Retro California Ref,Volkswagen Beetle Retro California,other maker name (Lledo) and Ref left in
+VA04111,Ford Lotus CORTINA MKII 1967 Gulf London Marathon,Ford Lotus Cortina MKII 1967 Gulf London Marathon,odd capitals
+VA04606,Ford Zephyr 6 MK3 Apollo Lea valley,Ford Zephyr 6 MK3 Apollo Lea Valley,capitals
+VA05508,Ford Consul 3000 gt Antwerpern,Ford Consul 3000 GT Antwerpen,"capitals, typo"
+VA05802,"Morris Minor, Lledo/Vanguards",Morris Minor,"maker names left in (Lledo/Vanguards); title has no detail, check"
+VA06103,Ford Zephyr MKII Rijkspolitie Dutch Police Ref,Ford Zephyr MKII Rijkspolitie Dutch Police,shop wording (Ref)
+VA06105,Ford Zephyr MKII Zealand Police Ref,Ford Zephyr MKII New Zealand Police,"shop wording (Ref); ""New"" removed by the tidy rule"
+VA06106,Ford Zephyr MK2 1959 RAC Rally #66 G.Burgess Ref,Ford Zephyr MK2 1959 RAC Rally #66 G.Burgess,shop wording (Ref)
+VA10806,Ford Capri III 3.0S 1982 British Championship Vince WOODMAN,Ford Capri III 3.0S 1982 British Championship Vince Woodman,odd capitals
+VA11000,Ford Escort MK3 RS 1600i R.LONGMAN,Ford Escort MK3 RS 1600i R.Longman,odd capitals
+VA11007,Morris Minor Service Ref,Morris Minor Service,shop wording (Ref)
+CML034,Aston Martin V8 Zagato noire e,Aston Martin V8 Zagato Black,"French word, stray letter"
+CML047,Jaguar 2.4 MK I blue 1955,Jaguar 2.4 MK I Blue 1955,colour not capitalised
+CML054,Jaguar S-Type grey metallic 1965,Jaguar S-Type Grey Metallic 1965,colour not capitalised
+CML055,Alfa Romeo 6C 2500S Berl. T. blue 1939,Alfa Romeo 6C 2500S Berl. T. Blue 1939,colour not capitalised
+CML060,3 1937 Rolls-Royce 25-30 Gurney Nutting Tourer,1937 Rolls-Royce 25-30 Gurney Nutting Tourer,stray number at start
+CML067,Toyota Landcruiser BJ70 green ’84-’89,Toyota Landcruiser BJ70 Green ’84-’89,colour not capitalised
+CML081,Land-Rover Discovery MK1 1989 White,Land Rover Discovery MK1 1989 White,stray dash in make
+CML095,4 - SAAB 99 Turbo - Red,Saab 99 Turbo Red,"stray number and dashes, capitals"
+CML109,Mini Moke red 1965,Mini Moke Red 1965,colour not capitalised
+CML130,Volvo 244DL beige 1975,Volvo 244DL Beige 1975,colour not capitalised
+CML144,2 - TVR Griffith 1991-93 - Blue Metallic,TVR Griffith 1991-93 Blue Metallic,stray number and dashes
+CML152,Austin Maxi carmine 1971-1979 (red),Austin Maxi Carmine Red 1971-1979,doubled colour
+CML159,Maserati Quattroporte III – Red,Maserati Quattroporte III Red,stray dash
+CML181,Volvo V70 XC Cross Country black 96-99 -4,Volvo V70 XC Cross Country Black 96-99,stray -4
+GT1002,Koenigsegg Jesko Blahaj 2025 blue/ black,Koenigsegg Jesko Blahaj 2025 Blue/Black,colour not capitalised
+GT1006,Porsche 959 S Sport Coupe Grand Prix white 1987,Porsche 959 S Sport Coupe Grand Prix White 1987,colour not capitalised
+GT471,2019 BMW M340i Xdrive M Gray Metallic,2019 BMW M340i xDrive M Gray Metallic,odd capitals
+GT478,BMW M760I V12 Final Edition Grey 2020,BMW M760i V12 Final Edition Grey 2020,odd capitals
+GT479,Aston Martin DB12 Volante Carribbean Blue Pearl 2 2023,Aston Martin DB12 Volante Caribbean Blue Pearl 2 2023,typo
+GT480,Aston Martin Valour Coupe 2024 green metallic,Aston Martin Valour Coupe 2024 Green Metallic,colour not capitalised
+GT487,BMW 5 Series G30 Alpina B5 Saloon 2023 Alpina blue metallic,BMW 5 Series G30 Alpina B5 Saloon 2023 Alpina Blue Metallic,colour not capitalised
+GT493,BMW M850I Xdrive M Performance Aventurine Red 2023,BMW M850i xDrive M Performance Aventurine Red 2023,odd capitals
+GT497,Porsche 911 [992.1] GT3 RS Blue 2022,Porsche 911 (992.1) GT3 RS Blue 2022,square brackets
+GT501,Koenigsegg Jesko 2019 Crystal white,Koenigsegg Jesko 2019 Crystal White,colour not capitalised
+GT504,BMW M240I Thundernight Metallic 2023,BMW M240i Thundernight Metallic 2023,odd capitals
+GT517,Land Rover Defender P400 X Dynamic Hse Pangea Green 2021,Land Rover Defender P400 X Dynamic HSE Pangea Green 2021,odd capitals
+GT529,Nissan R390 GT1 #32 3rd 24h LeMans 1998 Nissan Motorsport,Nissan R390 GT1 #32 3rd 24h Le Mans 1998 Nissan Motorsport,spacing (Le Mans)
+GT539,Range Rover Sport SV Edition Two Marl grey gloss 2024,Range Rover Sport SV Edition Two Marl Grey gloss 2024,colour not capitalised
+GT541,BMW Alpina B4 GT gran coupe 2024 fashion grey,BMW Alpina B4 GT Gran Coupe 2024 Fashion Grey,odd capitals
+GT550,Porsche 911 991.2 GT3 Coupe mint green 2018,Porsche 911 991.2 GT3 Coupe Mint Green 2018,colour not capitalised
+GT577,Porsche 911 992.2 GT3 Touring Slate grey 2025,Porsche 911 992.2 GT3 Touring Slate Grey 2025,colour not capitalised
+GT903,Koenigsegg CC850 Coupe 2024 Crystal white,Koenigsegg CC850 Coupe 2024 Crystal White,colour not capitalised
+GT957,McLaren GTS Coupe 2025 orange/ black,McLaren GTS Coupe 2025 Orange/Black,colour not capitalised
+GT967,BMW BMW X5 M F95 Competition Marina Bay Blue Metallic,BMW X5 M F95 Competition Marina Bay Blue Metallic,doubled word
+GT968,Land Rover Defender 110 SW Adventure Edition 2016 Corris grey,Land Rover Defender 110 SW Adventure Edition 2016 Corris Grey,colour not capitalised
+LS554A,Lamborghini Urus SE Arancio Egon e,Lamborghini Urus SE Arancio Egon,stray letter at the end
+LSLM163,Ferrari 488 GTE EVO No.21 AF CORSE 24H Le Mans 2023S. Mann - J. Piguet - U. de Pauw,Ferrari 488 GTE EVO No.21 AF Corse 24H Le Mans 2023 S. Mann - J. Piguet - U. de Pauw,"missing space, capitals"
+LSLM165,Ferrari 488 GTE EVO No.57 KESSEL RACING 24H Le Mans 2023T. Kimura - S. Huffaker - D.,Ferrari 488 GTE EVO No.57 Kessel Racing 24H Le Mans 2023 T. Kimura - S. Huffaker,"cut-off ending (third driver lost), missing space, capitals"
+LSLM166,Ferrari 488 GTE EVO No.66 JMW MOTORSPORT 24H Le Mans 2023T. Neubauer - L. Prette - G.,Ferrari 488 GTE EVO No.66 JMW Motorsport 24H Le Mans 2023 T. Neubauer - L. Prette,"cut-off ending (third driver lost), missing space, capitals"
+LSLM183,2024 LeMans 24h 3rd Place - #51 Ferrari 499P,2024 Le Mans 24h 3rd Place - #51 Ferrari 499P,spacing (Le Mans)
+LSLM194,Ferrari 296 LMGT3 No.54 VISTA AF CORSE Le Mans 24H 2025 T. Flohr - F. Castellacci - D.,Ferrari 296 LMGT3 No.54 Vista AF Corse Le Mans 24H 2025 T. Flohr - F. Castellacci,"cut-off ending (third driver lost), capitals"
+MCG18009,BARKAS B 1000 Kleinbus Volkspolizei 1965,Barkas B 1000 Minibus Volkspolizei 1965,"German word, capitals"
+MCG18084,Ford Capri I 1973 hellblau metallik,Ford Capri I 1973 Light Blue Metallic,German words
+MCG18088,Citroen CX 2500D Kombi Super Break Serie I 1976 beige,Citroen CX 2500D Super Break Serie I 1976 Beige,"doubled word (Kombi, Break)"
+MCG18255,18255 Lada Niva 1976 Olive,Lada Niva 1976 Olive,stray number at start
+MCG18331,BMW 5-SERIES B10 4.6 Alpina Touring (E34) Sw Station Wagon 1989 Green Met,BMW 5-Series B10 4.6 Alpina Touring (E34) 1989 Green Met,"doubled words (Sw Station Wagon), capitals"
+MCG18336,Opel Diplomat B 1972 Met.dark Blue/matt Black,Opel Diplomat B 1972 Met. Dark Blue/Matt Black,"spacing, capitals"
+MCG18354,Ford England Sierra Cosworth 4x4 1990 Dark Red,Ford Sierra Cosworth 4x4 1990 Dark Red,shop wording (Ford England)
+MCG18421,"1985 Ford Escort Mk3 RS Turbo (S1), No.7, Haspengouw Rally, S.Andervang/A.Schoonenwolf, 1985 - MCG18841","1985 Ford Escort Mk3 RS Turbo (S1), No.7, Haspengouw Rally, S.Andervang/A.Schoonenwolf, 1985",code left in
+MCG18429,Alfa Romeo 75 Turbo Evoluzione black 1987,Alfa Romeo 75 Turbo Evoluzione Black 1987,colour not capitalised
+MCG18430,Alfa Romeo 75 Evolutione 1987 White,Alfa Romeo 75 Evoluzione 1987 White,typo
+MCG18449,"Audi RS3 Limousine 2022 Light Green "" For """,Audi RS3 Limousine 2022 Light Green,stray quote marks and For
+MCG18450,"Audi RS3 Limousine 2022 Black "" For """,Audi RS3 Limousine 2022 Black,stray quote marks and For
+MCG18591,Renault R11 Txe 1985 Blue,Renault R11 TXE 1985 Blue,odd capitals
+MCG18810,"Lancia Beta Montecarlo Gr.5, DRM, ADAC Supersprint Nürburgring, 1981, GS Sport, Fruit of the Loom, #1,","Lancia Beta Montecarlo Gr.5, DRM, ADAC Supersprint Nürburgring, 1981, GS Sport, Fruit of the Loom, #1",cut-off ending or stray mark
+MCG18826,Saab 99 Ems N.4,Saab 99 EMS No.4,odd capitals
+G049,"1983 Volkswagen Golf GTI Mk1 1800 Plus, helios blue","1983 Volkswagen Golf GTI Mk1 1800 Plus, Helios Blue",colour not capitalised
+G059,"1982 Volkswagen Golf A1 Oettinger, alpine white","1982 Volkswagen Golf A1 Oettinger, Alpine White",colour not capitalised
+G063,Renault 5 Maxi Turbo Tour De Course 1986 A.Chatriot,Renault 5 Maxi Turbo Tour de Corse 1986 A.Chatriot,typo Course
+G068,"1998 Peugeot 406 Taxi, white","1998 Peugeot 406 Taxi, White",colour not capitalised
+G094,Nissan Skyline 2000 GT-R (KPGC10) silver 1971,Nissan Skyline 2000 GT-R (KPGC10) Silver 1971,colour not capitalised
+G097,"LANCIA DELTA INTEGRALE HF Gr.A Rally Monte Carlo 1992 , White",Lancia Delta Integrale HF Gr.A Rally Monte Carlo 1992 White,"capitals, stray comma"
+G108,Peugeot 106 1.3 Rallye 1993 Red -Mobile,Peugeot 106 1.3 Rallye 1993 Red,maker name remnant (-Mobile)
+OT085,BMW E30 M3 Gr.A 1989 Rally Monte Carlo Marc DUEZ / Alain LOPES,BMW E30 M3 Gr.A 1989 Rally Monte Carlo Marc Duez / Alain Lopes,odd capitals
+OT1035,Nissan Silvia S15 Nismo S-Tune Coupe white 2000,Nissan Silvia S15 Nismo S-Tune Coupe White 2000,colour not capitalised
+OT1038,Ford Escort RS Cosworth Gr.a White B. Thiry San Remo 1994,Ford Escort RS Cosworth Gr.A White B. Thiry San Remo 1994,odd capitals
+OT1062,Mazda RX7 Khyzyl Saleem Tuners red 2020,Mazda RX7 Khyzyl Saleem Tuners Red 2020,colour not capitalised
+OT1072,Toyota Corolla GR Circuit Edition 2022 Supersonic red,Toyota Corolla GR Circuit Edition 2022 Supersonic Red,colour not capitalised
+OT1075,BMW M440i xDrive Gran Coupe Aventurin red III,BMW M440i xDrive Gran Coupe Aventurin Red III,colour not capitalised
+OT1095,Alpine A110 Pikes Peak Pikes Peak 2023,Alpine A110 Pikes Peak 2023,doubled words
+OT1100,Fiat coupé 20V 1997,Fiat Coupé 20V 1997,odd capitals
+OT1103,Ligier Js2 1971,Ligier JS2 1971,odd capitals
+OT1110,Volkswagen Golf III by Khyzyl Saleem 2024 White L.E,Volkswagen Golf III by Khyzyl Saleem 2024 White,shop wording (L.E)
+OT1116,Talbot Samba Rallye Gr.b White J.p.bouquet Tdc 1985,Talbot Samba Rallye Gr.B White J.P. Bouquet TDC 1985,odd capitals
+OT1125,BMW M4 GT4 Coupe #1 black/red/blue 2024,BMW M4 GT4 Coupe #1 Black/Red/Blue 2024,colour not capitalised
+OT1129,"2001 VW Volkswagen Lupo GTI, Tornado Red","2001 Volkswagen Lupo GTI, Tornado Red",doubled make
+OT1133,Honda Civic Type R Mugen Group B matt silver 2024,Honda Civic Type R Mugen Group B Matt Silver 2024,colour not capitalised
+OT1156,Renault 18 Turbo Police Nationale white 1982,Renault 18 Turbo Police Nationale White 1982,colour not capitalised
+OT1167,PANDEM Nissan Fairlady Z 2015 White,Pandem Nissan Fairlady Z 2015 White,odd capitals
+OT1169,Toyota Corolla Gr Circuit Edition Flame Blue 2022,Toyota Corolla GR Circuit Edition Flame Blue 2022,odd capitals
+OT1176,BMW E36 Khyzyl Saleem white 2024 Kamiwaza,BMW E36 Khyzyl Saleem White 2024 Kamiwaza,colour not capitalised
+OT1178,Renault Espace 2000 TSE 1984 Cornaline red/ gold,Renault Espace 2000 TSE 1984 Cornaline Red/Gold,colour not capitalised
+OT1194,BMW 325i E30 Convertible Bright red 1986,BMW 325i E30 Convertible Bright Red 1986,colour not capitalised
+OT1210,Nissan Skyline 2000 GT-R KPGC110 by LB WORKS blue 2024,Nissan Skyline 2000 GT-R KPGC110 by LB Works Blue 2024,odd capitals; colour not capitalised
+OT1229,Nissan Z GT4 Coupe SEMA Show red/black 2022,Nissan Z GT4 Coupe SEMA Show Red/Black 2022,colour not capitalised
+OT1248,Renault Espace RXE V6 i Malaga red 1991,Renault Espace RXE V6 i Malaga Red 1991,colour not capitalised
+OT1269,BMW M135 xDrive Alpine white Solid 2024,BMW M135 xDrive Alpine White Solid 2024,colour not capitalised
+OT1272,Audi RS4 RS 4 B5 2000 Nogaro Blue,Audi RS4 B5 2000 Nogaro Blue,doubled words
+OT1284,Peugeot 406 by Khyzyl Saleem white 2024,Peugeot 406 by Khyzyl Saleem White 2024,colour not capitalised
+OT1303,Mini Cooper JCW Cabriolet Zesty yellow 2021,Mini Cooper JCW Cabriolet Zesty Yellow 2021,colour not capitalised
+OT1342,Volkswagen T6 T6.1 California 2021 Ocean Fortana Red/Reflex,Volkswagen T6.1 California 2021 Ocean Fortana Red/Reflex,"doubled words; colour looks cut off (Reflex Silver?), check"
+OT311,Mercedes-Benz 300SL AMG 1974 red,Mercedes-Benz 300SL AMG 1974 Red,colour not capitalised
+OT402,Alfa Romeo Giulia GTAm e,Alfa Romeo Giulia GTAm,stray letter at the end
+OT405,Volkswagen Golf IIl GTi in Red,Volkswagen Golf III GTi in Red,"""IIl"" typed with a small L; check whether II or III"
+OT421,Volkswagen VW SP2 blue 1972,Volkswagen SP2 Blue 1972,doubled make
+OT442,"Porsche 924 Carrera GT4 Gr.4 Gold W.rohl ADAC Rally Hessen 1981, Gold",Porsche 924 Carrera GT4 Gr.4 W. Rohrl ADAC Rally Hessen 1981 Gold,"doubled colour, capitals"
+OT444B,Toyota Sprinter Trueno AE86 1985 white,Toyota Sprinter Trueno AE86 1985 White,colour not capitalised
+OT450,Ford Focus ST MK5 Phase 2 green metallic 2022,Ford Focus ST MK5 Phase 2 Green Metallic 2022,colour not capitalised
+OT451,Toyota Corolla GR Morizo Edition 2022 dark grey,Toyota Corolla GR Morizo Edition 2022 Dark Grey,colour not capitalised
+OT453,BMW i4 M50 – Blue,BMW i4 M50 Blue,stray dash
+OT454,BMW M440I X Drive Gran Coupe Brooklyn Grey Metallic C4P 2021,BMW M440i xDrive Gran Coupe Brooklyn Grey Metallic C4P 2021,odd capitals
+OT455,Peugeot 208 WRX S.loeb Belgium GP 2018,Peugeot 208 WRX S. Loeb Belgium GP 2018,odd capitals
+OT456,Ford PUMA Super 1600 2002 Monte Carlo #55 Duval/Fortin,Ford Puma Super 1600 2002 Monte Carlo #55 Duval/Fortin,odd capitals
+OT462,BMW 318 TI Compact (E46) 2002 estoril blue,BMW 318 TI Compact (E46) 2002 Estoril Blue,colour not capitalised
+OT471,Nissan Stagea Autech Version 260RS KR4 Sonic silver 1997,Nissan Stagea Autech Version 260RS KR4 Sonic Silver 1997,colour not capitalised
+OT473,Opel Astra (H) Opc Ardenblau 2006,Opel Astra (H) OPC Arden Blue 2006,"capitals, German word"
+OT476,"2021 VW Volkswagen Golf II GTI By Khyzyl Saleem, Ascot Grey Metallic","2021 Volkswagen Golf II GTI By Khyzyl Saleem, Ascot Grey Metallic",doubled make
+OT482,Volvo 850 Kombi Break Estate 1994 BTCC Jan LAMMERS,Volvo 850 Estate 1994 BTCC Jan Lammers,"doubled words (Kombi Break Estate), capitals"
+OT487,Fiat Uno Turbo i.e 1990 racing red,Fiat Uno Turbo i.e 1990 Racing Red,colour not capitalised
+OT489,Volkswagen VW Tiguan e Tsi R-Line 2024 red metallic,Volkswagen Tiguan eTSI R-Line 2024 Red Metallic,"doubled make, capitals"
+OT490,Subaru Impreza WRX Type Ra STI Pure White 2000,Subaru Impreza WRX Type RA STI Pure White 2000,odd capitals
+OT492,Suzuki Vitara Cabrio JLX deep blue pearl metallic 1994,Suzuki Vitara Cabrio JLX Deep Blue Pearl Metallic 1994,colour not capitalised
+OT498,Subaru Brz Wr Blue Pearl 2024,Subaru BRZ WR Blue Pearl 2024,odd capitals
+OT499,BMW Z4 M Coupe e86 Interlagos Blue Metallic 2006,BMW Z4 M Coupe E86 Interlagos Blue Metallic 2006,odd capitals
+OT693,Volkswagen Golf Cabriolet Young Line JasmineGelb 1991,Volkswagen Golf Cabriolet Young Line Jasmine Yellow 1991,German word
+OT763,Citroen BX 4TC Client Serie 200 black 1985,Citroen BX 4TC Client Serie 200 Black 1985,colour not capitalised
+OT828,Peugeot 406 BTCC 1996 P.WATTS Green Gold,Peugeot 406 BTCC 1996 P.Watts Green Gold,odd capitals
+OT847,Nissan Nismo S14 270r ( 1994) in Black,Nissan Nismo S14 270R (1994) in Black,"capitals, spacing"
+OT888,Fiat Ritmo Abarth Gr. 2 N.15 Rally Montecarlo 1980 White Blue,Fiat Ritmo Abarth Gr. 2 No.15 Rally Montecarlo 1980 White Blue,shop shorthand for the race number
+OT915,Opel Kadett Astra Mk2 Group A Zealand 1988,Opel Kadett Astra Mk2 Group A New Zealand 1988,"""New"" removed by the tidy rule"
+OT919,Mobile - Renault 12 Gordini - Blue,Renault 12 Gordini - Blue,maker name remnant (Mobile -)
+OT921,Opel Manta 400 e,Opel Manta 400,stray letter at the end
+OT925,Volkswagen GOLF A7 R400 Concept Grey,Volkswagen Golf A7 R400 Concept Grey,odd capitals
+OT932,Opel Manta R #14 RAC RALLY 1985,Opel Manta R #14 RAC Rally 1985,odd capitals
+OT939,JEEP Cherokee 1989 Renault Assistance,Jeep Cherokee 1989 Renault Assistance,odd capitals
+OT940,Audi 80 Quattro (B2 ) in Zermatt Silver,Audi 80 Quattro (B2) in Zermatt Silver,spacing
+OT946,Renault Clio 4 R.s. 18 Black 2018,Renault Clio 4 R.S. 18 Black 2018,odd capitals
+OT961,"Ford Focus MK2 St 2,5 Orange 2006",Ford Focus MK2 ST 2.5 Orange 2006,"capitals, decimal comma"
+OT964,VW Golf IV R32 ( 2003),VW Golf IV R32 (2003),spacing
+OT966,Renault 5 Alpine Turbo Special ( 1984) in Blue,Renault 5 Alpine Turbo Special (1984) in Blue,spacing
+OT982,Mini Cooper S 2021 blue,Mini Cooper S 2021 Blue,colour not capitalised
+OT991,Lexus IS200 Millenium Silver Lexus,Lexus IS200 Millenium Silver,doubled make
+OT994,Ford Escort Cosworth Gr.A Michelin N.8 Rally RAC Lombard 1993 M. Wilson Blue Yellow,Ford Escort Cosworth Gr.A Michelin No.8 Rally RAC Lombard 1993 M. Wilson Blue Yellow,shop shorthand for the race number
+OT1044,Toyota Celica RA21 White Rac Rally 1977,Toyota Celica RA21 White RAC Rally 1977,odd capitals
+OT1175,Renault 5 Turbo 3E E-Tech blue 2023,Renault 5 Turbo 3E E-Tech Blue 2023,colour not capitalised
+OT481B,Toyota Hilux SR5 Back to the Future Glossy black 1985,Toyota Hilux SR5 Back to the Future Glossy Black 1985,colour not capitalised
+TM18-369C,Toleman TG184 Hart Turbo #20 - Johnny Cecotto - GP dos EUA 1984,Toleman TG184 Hart Turbo #20 - Johnny Cecotto - USA GP 1984,Portuguese words
+TM18-429F,1996 Le Mans 24h - #56 PILOT Ferrari F40 LM,1996 Le Mans 24h - #56 Pilot Ferrari F40 LM,odd capitals
+W18003004,BMW M1 Procar Marc Surer #90 M1 ProCar Serie 1980,BMW M1 Procar #90 Marc Surer Procar Serie 1980,doubled words
+13715,1979 Ford F-250 Monster Truck – Bigfoot 50th Anniversary - Gold Chrome with Bob Chandler Standing,1979 Ford F-250 Monster Truck – Bigfoot 50th Anniversary - Gold Chrome with Bob Chandler Standing Figure,"cut-off ending, completed from the source link"
+30361,1953 Studebaker Starliner - United States Postal Service (USPS) America on the Move: 50s Sporty,1953 Studebaker Starliner - United States Postal Service (USPS) America on the Move: 50s Sporty Cars,cut-off ending
+13260-A,1953 Studebaker Commander no 17 - La Carrera Panamericana 2 - 1-64 - 13260 A,1953 Studebaker Commander #17 - La Carrera Panamericana,scale and code left in
+13300-F,2021 Ford Mustang Mach 1 ( White),2021 Ford Mustang Mach 1 (White),spacing
+30049,1970 Oldsmobile Vista Cruiser 54th Indianapolis 500 Mile Race Official Pace,1970 Oldsmobile Vista Cruiser 54th Indianapolis 500 Mile Race Official Pace Car,cut-off ending
+30115,Jeep Jeepster Commando 1971 - Hurst Edition - 1-64,Jeep Jeepster Commando 1971 - Hurst Edition,scale left in
+30173,2017 RAM 2500 - York City Department of Transportation Brooklyn Street Maintenance - Hobby,2017 RAM 2500 - New York City Department of Transportation Brooklyn Street Maintenance - Hobby Exclusive,"""New"" removed by the tidy rule, cut-off ending"
+30221,Thanksgiving 2020 VOLKSWAGEN Type 2 Panel Van,Thanksgiving 2020 Volkswagen Type 2 Panel Van,odd capitals
+30222,Volkswagen Panel Van “Happy Year 2021”,Volkswagen Panel Van “Happy New Year 2021”,"""New"" removed by the tidy rule"
+30230,68th Annual Indianapolis- 1984 GMC S-15 - Hobby Exclusive,68th Annual Indianapolis - 1984 GMC S-15 - Hobby Exclusive,spacing
+30273,1969 Plymouth Road Runner - Riverside International Raceway Official Pace,1969 Plymouth Road Runner - Riverside International Raceway Official Pace Car,cut-off ending
+30306,2009 Dodge Challenger R/T - Hurst Performance Edition Hobby Exclusive - GL,2009 Dodge Challenger R/T - Hurst Performance Edition Hobby Exclusive,maker initials left in
+30374,(USPS) 2022 Pony Car Stamp Collection Artist Tom Fritz - 1970 Dodge Challenger R/T - Hobby,(USPS) 2022 Pony Car Stamp Collection Artist Tom Fritz - 1970 Dodge Challenger R/T - Hobby Exclusive,cut-off ending
+51244,2017 Ford F-150 with Aerovault Falken Tires - Hitch & Tow - & - 1-64,2017 Ford F-150 with Aerovault Falken Tires - Hitch & Tow,scale and stray & left in
+51267,"1970 Chevrolet K-10 Goodyear Monster Truck, blue","1970 Chevrolet K-10 Goodyear Monster Truck, Blue",colour not capitalised
+51272,"1974 Ford F-250 Monster Truck ""Firestone"" Black and Red "" Exclusive"" by for","1974 Ford F-250 Monster Truck ""Firestone"" Black and Red",shop wording remnants
+51424,2018 Dodge Charger Daytona 392 Hemi Blue - Exclusive,2018 Dodge Charger Daytona 392 Hemi Blue,bare Exclusive left after the shop name was removed
+51453,"2021 Jeep Gladiator GULF With Driver Limited 3,600",2021 Jeep Gladiator Gulf with Driver,"capitals, shop wording (Limited 3,600)"
+51504,"1963 Chevrolet Impala #13 Johnny Rutherford ""Smokey Yunick's Garage Daytona 500"" (1963) by","1963 Chevrolet Impala #13 Johnny Rutherford ""Smokey Yunick's Garage Daytona 500"" (1963)",cut-off ending or stray mark
+51525,"Jeep Gladiator Marine with Indian Scout, brown Indonesia Exclusive","Jeep Gladiator Marine with Indian Scout, Brown Indonesia Exclusive",colour not capitalised
+51551,1964 Chevrolet Impala SS Lowriders - Metallic Gold – Exclusive,1964 Chevrolet Impala SS Lowriders - Metallic Gold,bare Exclusive left after the shop name was removed
+51552,1963 Chevrolet Impala SS Lowriders - Metallic Green – Exclusive,1963 Chevrolet Impala SS Lowriders - Metallic Green,bare Exclusive left after the shop name was removed
+51640-B,DGA Homie Rollers 2025 Series 1 1963 Chevrolet Impala SS Convertible w/ Big Los &,DGA Homie Rollers 2025 Series 1 1963 Chevrolet Impala SS Convertible w/ Big Los,"cut-off ending (second figure name lost), check"
+90210,1994 Jeep Wrangler - Beverly Hills - Hollywood Series 37 - 44970 B,1994 Jeep Wrangler - Beverly Hills - Hollywood Series 37,code left in
+11248,21 Rinus VeeKay / Ed Carpenter Racing Risk On International (2024 NTT IndyCar Series),#21 Rinus VeeKay / Ed Carpenter Racing Risk On International (2024 NTT IndyCar Series),number sign lost
+13613,Pontiac Firebird Trans-Am Vse 1979,Pontiac Firebird Trans-Am VSE 1979,odd capitals
+13652,York City Police Department (NYPD) - 1967 Chevrolet C-30 Dually Wrecker,New York City Police Department (NYPD) - 1967 Chevrolet C-30 Dually Wrecker,"""New"" removed by the tidy rule"
+18301,1970 BRE Datsun 240z Tokyo Torque,1970 BRE Datsun 240Z Tokyo Torque,odd capitals
+18302,1970 Bre Datsun 240Z #70 - Lt Blue/Orange,1970 BRE Datsun 240Z #70 - Lt Blue/Orange,odd capitals
+19080,1977 Pontiac Firebird Trans AM - Black,1977 Pontiac Firebird Trans Am - Black,odd capitals
+19104,1969 Ford Baja Bronco no.56 Purolator Tribute Edition,1969 Ford Baja Bronco #56 Purolator Tribute Edition,shop shorthand
+19121,1996 Ford Bronco XLT - York State Police (Artisan Collection),1996 Ford Bronco XLT - New York State Police (Artisan Collection),"""New"" removed by the tidy rule"
+51095,Ford Transit Custom V362 2016 shadow black,Ford Transit Custom V362 2016 Shadow Black,colour not capitalised
+86042,Jeep Wrangler US Army hard-top e,Jeep Wrangler US Army hard-top,stray letter at the end
+86068,Jeep Wrangler 5 p. US Army e,Jeep Wrangler 5-Door US Army,"foreign shorthand (5 p.), stray letter"
+86192,Ford GT Heritage Ed. n°98 e,Ford GT Heritage Edition #98,"foreign shorthand, stray letter"
+86196,Checker Marathon UPS Canada e,Checker Marathon UPS Canada,stray letter at the end
+86204,Mazda RX-7 Rx 7 1993 Fast & Furious,Mazda RX-7 1993 Fast & Furious,doubled words
+86310,Jeep CJ-5 Elvis Presley e,Jeep CJ-5 Elvis Presley,stray letter at the end
+86528,Jeep CJ-7 « The A-Team » e,"Jeep CJ-7 ""The A-Team""","French quote marks, stray letter"
+86621,Ford Mustang « Creed II » e,"Ford Mustang ""Creed II""","French quote marks, stray letter"
+AWSP164,A 2023 Dodge Ram 1500 Rebel Havoc Edition Baja Yellow,2023 Dodge Ram 1500 Rebel Havoc Edition Baja Yellow,stray letter at start
+AWSP166B,"1983 Toyota Celica Supra, white Long Beach Official Pace",1983 Toyota Celica Supra White Long Beach Official Pace Car,"cut-off ending, capitals"
+CP7777,"Chevrolet C10 Pickup ""BNSF"" - 1stop/The Yard exclusive","Chevrolet C10 Pickup ""BNSF""",shop name left in
+CP7789,"Chevrolet C10 Pickup ""Union Pacific"" - 1stop/The Yard exclusive","Chevrolet C10 Pickup ""Union Pacific""",shop name left in
+CP7950,"Chevrolet Silverado 1983 K10 ""Cha Cha Sirley - Muldowney""","Chevrolet Silverado 1983 K10 ""Cha Cha Shirley - Muldowney""",typo
+AMM1254,AW 1961 Pontiac Catalina,1961 Pontiac Catalina,maker initials left in
+AMM1290,AW 1969 Shelby GT-500 Mustang 2+2 MCACN,1969 Shelby GT-500 Mustang 2+2 MCACN,maker initials left in
+AW292,06 - 1934 Ford 3-Window Coupe - Black,1934 Ford 3-Window Coupe - Black,stray number at start
+AWSS135,06 Barbie 1957 Chevy Bel Air Convertible,Barbie 1957 Chevy Bel Air Convertible,stray number at start
+JLCP7139,"2002 Chevy Camaro ZL1, arctic white/black","2002 Chevy Camaro ZL1, Arctic White/Black",colour not capitalised
+JLCP7350,1959 Cadillac Ambulance White - Exclusive,1959 Cadillac Ambulance White,bare Exclusive left after the shop name was removed
+JLCP7370,"JL Chevy 1980 Silverado Zinger GULF 4,800 Blue",Chevy 1980 Silverado Zinger Gulf Blue,"maker initials, capitals, edition size left in"
+JLCP7371,JL 1980 Chevy Silverado Zinger Rat Fink Green,1980 Chevy Silverado Zinger Rat Fink Green,maker initials left in
+JLCP7373,"1966 Cadillac Hearse 2021"" Dia De Los Muertos"" Limited","1966 Cadillac Hearse ""Dia De Los Muertos"" 2021","misplaced quote marks, shop wording"
+JLCP7442,1965 Volkswagen Type 2 Transporter GULF With 2 GULF Barrels Limited,1965 Volkswagen Type 2 Transporter Gulf with 2 Gulf Barrels,"capitals, shop wording"
+JLCP7455,"1999 Nissan GT-R R34 Manga Racing - Blue - Limited 3,600 Pieces",1999 Nissan GT-R R34 Manga Racing - Blue,"shop wording (Limited 3,600 Pieces)"
+JLCP7464,1980 Toyota land Cruiser Speed Racer Livery #5 White,1980 Toyota Land Cruiser Speed Racer Livery #5 White,odd capitals
+JLSP065,1941 Jeep Willy w/ Godzilla,1941 Jeep Willys w/ Godzilla,typo
+JLSP125,Johnny Ligtning James Bond 007 You Only Live Twice 1967 Toyota 2000GT White,James Bond 007 You Only Live Twice 1967 Toyota 2000GT White,maker name (misspelt) left in
+JLSP147A,JL 2010 Dodge Challenger Collector Tin Yellow,2010 Dodge Challenger Collector Tin Yellow,maker initials left in
+JLSP148A,"1984 Pontiac Firebird, silver sand grey","1984 Pontiac Firebird, Silver Sand Grey",colour not capitalised
+JLSP153B,"1971 Plymouth Cuda Convertible, grey","1971 Plymouth Cuda Convertible, Grey",colour not capitalised
+JLSP167A,JL 1976 Dodge Tradesman Van Orange,1976 Dodge Tradesman Van Orange,maker initials left in
+JLSP210,1993 Pontiac Firebird T/A in Black with Red Firebird Flames - Black with Flames - A,1993 Pontiac Firebird T/A in Black with Red Firebird Flames,"doubled words, stray letter"
+JLSP305,"You Only Live Twice 1967 Toyota 2000 GT, #007, white","You Only Live Twice 1967 Toyota 2000 GT, #007, White",colour not capitalised
+JLSP307A,1955 Chevrolet Nomad with Enclosed Trailer NHRA - Race Safety -Drag Safari,1955 Chevrolet Nomad with Enclosed Trailer NHRA - Race Safety - Drag Safari,stray dash
+JLSP321A,1978 Ford Mustang Cobra II Gloss Black / Gold Stripes - JLSP321 A,1978 Ford Mustang Cobra II Gloss Black / Gold Stripes,code left in
+JLSP355B,"1963 Pontiac Tempest Funny Farmer, orange with tiger stripes - Classic Gold","1963 Pontiac Tempest Funny Farmer, Orange with tiger stripes - Classic Gold",colour not capitalised
+JLSP357A,"2005 Ford GT, gunmetal with orange - Classic Gold","2005 Ford GT, gunmetal with Orange - Classic Gold",colour not capitalised
+JLSP358A,1954 Chevrolet Corvair Concept Car - blue met,1954 Chevrolet Corvair Concept Car - Blue met,colour not capitalised
+JLSP365,1965 CHEVY TOW TRUCK ZINGER - limited to 2496,1965 Chevy Tow Truck Zinger,"capitals, shop wording"
+JLSP412,Toyota 2000 GT Speed Racer 1967 Johnny Lighting,Toyota 2000 GT Speed Racer 1967,maker name (misspelt) left in
+31500-DCS16,Chevy Camaro Z28 1969 Funny Car Dinner Car Weekend of Wheels 2023 DCS16,Chevy Camaro Z28 1969 Funny Car Dinner Car Weekend of Wheels 2023,code left in
+31500-HS36,1966 Chevrolet Corvette 427 Schwinn Apple Krate - Machine - Hobby Exclusive,1966 Chevrolet Corvette 427 Schwinn Apple Krate - Hobby Exclusive,maker name remnant (Machine)
+31500-HS43,1932 Ford Roadster Planters Peanut - Hobby Exclusive - Machine,1932 Ford Roadster Planters Peanut - Hobby Exclusive,maker name remnant (Machine)
+31500-HS65,1973 Chevrolet Cheyenne Super 10 Custom SS “SS454” Holiday Edition – Hobby,1973 Chevrolet Cheyenne Super 10 Custom SS “SS454” Holiday Edition – Hobby Exclusive,cut-off ending
+31500-HS68,Exclusive 1989 GMC Sierra 1500 Custom Pink & Black Truck,1989 GMC Sierra 1500 Custom Pink & Black Truck,bare Exclusive at start
+31500-HS92,1973 Chevrolet Custom Deluxe 10 “GULF” – White – Hobby Exclusive,1973 Chevrolet Custom Deluxe 10 “Gulf” – White – Hobby Exclusive,odd capitals
+31500-MJS36,1941 Willys Coupe Gasser Mooneyes - Machine Exclusive,1941 Willys Coupe Gasser Mooneyes Exclusive,maker name remnant (Machine)
+31500-MJS38,1979 Chevrolet Silverado with Surfboard Custom - Machine,1979 Chevrolet Silverado with Surfboard Custom,maker name remnant (Machine)
+31500-MJS41,1973 Chevrolet K5 Blazer Custom Violet White - Machine,1973 Chevrolet K5 Blazer Custom Violet White,maker name remnant (Machine)
+31500-MJS42,1979 Chevrolet Silverado Pickup Truck Square Body Truck Blue With Flames - Machine,1979 Chevrolet Silverado Square Body Pickup Truck Blue with Flames,doubled words
+31500-MJS43,1979 Chevrolet Silverado Go With Edelbrock - Machine,1979 Chevrolet Silverado Go With Edelbrock,maker name remnant (Machine)
+31500-MJS44,1975 Chevrolet Silverado CHEVROLET EQUIPMENT Weathered - Machine,1975 Chevrolet Silverado Chevrolet Equipment Weathered,"odd capitals, maker remnant"
+31500-MJS45,1973 Chevrolet K5 Blazer With Removeable Hardtop Custom - Machine,1973 Chevrolet K5 Blazer With Removeable Hardtop Custom,maker name remnant (Machine)
+31500-MJS46,1973 Chevrolet K5 Blazer Open Top 4×4 Holley ( Grey ) - Machine,1973 Chevrolet K5 Blazer Open Top 4×4 Holley (Grey),spacing; maker name remnant (Machine)
+31500-MJS47,1979 Chevrolet Silverado Pickup Stars and Stripes 2022 - Machine,1979 Chevrolet Silverado Pickup Stars and Stripes 2022,maker name remnant (Machine)
+31500-MJS49,1973 Chevrolet Custom Deluxe 10 Truck ” Dias De Los Muertos ” 2022 - Exclusive,"1973 Chevrolet Custom Deluxe 10 Truck ""Dias De Los Muertos"" 2022","quote marks, bare Exclusive"
+31500-MJS50,1973 Chevrolet GMC Jimmy Sierra - Dias De Los Muertos - Machine,1973 Chevrolet GMC Jimmy Sierra - Dias De Los Muertos,maker name remnant (Machine)
+31500-MJS53,1992 Chevrolet C1500 SS454 Black - Machine - Hobby Exclusive,1992 Chevrolet C1500 SS454 Black - Hobby Exclusive,maker name remnant (Machine)
+31500-MJS59,1980 Chevrolet Silverado White w/ Blue Flames – Exclusive,1980 Chevrolet Silverado White w/ Blue Flames,bare Exclusive left after the shop name was removed
+31500-MJS66,31500 MJS66 1960 Volkswagen Delivery Van QUAKER STATE Weathered,1960 Volkswagen Delivery Van Quaker State Weathered,"code left in, capitals"
+31500-MJS67,1960 Volkswagen Single Cab Tow Truck SHELL OIL Weathered,1960 Volkswagen Single Cab Tow Truck Shell Oil Weathered,odd capitals
+31500-MJS68,"1960 Volkswagen Delivery Peace & Love Weathered 4,800 Pieces - Machine",1960 Volkswagen Delivery Peace & Love Weathered,"shop wording, maker remnant"
+31500-MJS77,1960 Volkswagen Delivery Shor Van Lowriders - Metallic Pink - Machine,1960 Volkswagen Delivery Short Van Lowriders - Metallic Pink,"typo, maker remnant"
+31500-MJS84,1960 Volkswagen Delivery van Custom GULF - Blue - Machine,1960 Volkswagen Delivery Van Custom Gulf - Blue,"capitals, maker remnant"
+31500-MJS87,1977 Chevrolet Cheyenne 10 - Blue - C10s In The Park - Machine,1977 Chevrolet Cheyenne 10 - Blue - C10s In The Park,maker name remnant (Machine)
+31500-MJS94,1978 Chevrolet Cheyenne Super 30 Custom EDELBROCK – Red – Exclusive,1978 Chevrolet Cheyenne Super 30 Custom Edelbrock Red,"capitals, bare Exclusive"
+31600-GS05,1950 Studebaker 2R Truck Gassers - South Bend Shaker Blue - Machine Hobby Exclusive,1950 Studebaker 2R Truck Gassers - South Bend Shaker Blue Hobby Exclusive,maker name remnant (Machine)
+31600-GS09,HE Gasser 1957 Chevy Sedan Delivery Competition Cams - Machine Hobby Exclusive - 31600 GS09,1957 Chevy Sedan Delivery Gasser Competition Cams - Hobby Exclusive,code and maker remnants
+31600-GS13,1941 Willys Coupe Gasser B & M Automotive - Machine Exclusive - 31600 GS13,1941 Willys Coupe Gasser B & M Automotive,code and maker remnants
+31600-GS14,1965 Ford Econoline Van Gasser - Machine - Hobby Exclusive,1965 Ford Econoline Van Gasser - Hobby Exclusive,maker name remnant (Machine)
+36000-100,1970 Ford C-600 Truck & 1966 Ford GT40 MK2 - A,1970 Ford C-600 Truck & 1966 Ford GT40 MK2,stray letter
+39000-MJS04,1973 Chevrolet Cheyenne Super 30 Dually with Camper Shell – Blue – Exclusive,1973 Chevrolet Cheyenne Super 30 Dually with Camper Shell Blue,bare Exclusive left after the shop name was removed; stray dash
+39000-MJS07,1973 Chevrolet Cheyenne Super 30 Stars & Stripes (,1973 Chevrolet Cheyenne Super 30 Stars & Stripes,cut-off ending or stray mark
+39000-MJS09,1980 Chevrolet Cheyenne Super 30 Dually Gulf Wimbledon White – Exclusive,1980 Chevrolet Cheyenne Super 30 Dually Gulf Wimbledon White,bare Exclusive left after the shop name was removed
+39100-MJS02,Chevrolet Cheyenne Super 30 Custom Camper 1974 – Beige et brun,Chevrolet Cheyenne Super 30 Custom Camper 1974 – Beige and Brown,French words
+51500-HS01,1973 Chevrolet K5 Blazer Coca-Cola With Removable Hardtop HS01,1973 Chevrolet K5 Blazer Coca-Cola With Removable Hardtop,code left in
+51500-HS02,Coca Cola 1966 Ford Econoline - Machine - Hobby Exclusive,Coca Cola 1966 Ford Econoline - Hobby Exclusive,maker name remnant (Machine)
+67500-MJS03,1956 Chevrolet Bel Air Lowriders with 2 Dad & Son Figures – Beige Gold,1956 Chevrolet Bel Air Lowriders with 2 Dad & Son Figures Beige Gold,stray dash
+40100-HS03,1973 Chevrolet Custom Deluxe 10 CELEBRATING 125 YEARS GULF – Hobby Exclusives,1973 Chevrolet Custom Deluxe 10 Celebrating 125 Years Gulf – Hobby Exclusive,odd capitals
+40100-MJS01,1976 GMC Sierra Grande 15 Mooneyes Custom – Exclusive,1976 GMC Sierra Grande 15 Mooneyes Custom,bare Exclusive left after the shop name was removed
+40300-107B,1969 Chevrolet Camaro SS/RS DART - Black with Red Stripes,1969 Chevrolet Camaro SS/RS Dart - Black with Red Stripes,odd capitals
+40300-110B,40300 110B 1970 Dodge Challenger R/T HEMI VP Racing Red White Blue,1970 Dodge Challenger R/T HEMI VP Racing Red White Blue,code left in
+40300-135B,1970 Ford Mustang Custom GULF – Blue (Release 135B),1970 Ford Mustang Custom Gulf – Blue (Release 135B),odd capitals
+40300-143B,1979 Chevrolet Scottdale Chevy Sport- Release 143B,1979 Chevrolet Scottsdale Chevy Sport - Release 143B,"typo, stray dash"
+40300-146A,1991 GMC Sierra Custom w/ Camper Shell - Black and White (Release 146A) - Machine,1991 GMC Sierra Custom w/ Camper Shell - Black and White (Release 146A),maker name remnant (Machine)
+40300-77B,"1960 Volkswagen Delivery Van Black Pearl ""Kelly Crazy Painter","1960 Volkswagen Delivery Van Black Pearl ""Kelly Crazy Painter""","cut-off ending, quote not closed"
+40300-92B,1969 Chevrolet Camaro SS/RS 396 HURST,1969 Chevrolet Camaro SS/RS 396 Hurst,odd capitals
+MB214X4RF50,Mercedes-Benz G63 AMG -1st Special Edition - Military Camouflage,Mercedes-Benz G63 AMG - 1st Special Edition - Military Camouflage,stray dash
+NS20GTRRF33B,Nissan GT-R (R35) Nismo 2020 – Gray,Nissan GT-R (R35) Nismo 2020 Gray,stray dash
+KS-034-232,Audi S8 (D5) 2021 LHD – Gray Metallic | Premium,Audi S8 (D5) 2021 LHD Gray Metallic,shop wording (Premium)
+KS-042-159,Toyota Land Cruiser LC300 GR SPORT | Premium Full SUV,Toyota Land Cruiser LC300 GR Sport,"shop wording, capitals"
+KS-051-653,Toyota 4RUNNER Widebody PRE-Runner laranja 2018,Toyota 4Runner Widebody Pre-Runner Orange 2018,"Portuguese word, capitals"
+KS-051-656,Toyota 4RUNNER Widebody PRE-Runner Camouflage 2018,Toyota 4Runner Widebody Pre-Runner Camouflage 2018,odd capitals
+KS-068-437,2023 Toyota Sequoia TRD Pro (Black)437,2023 Toyota Sequoia TRD Pro (Black),stray number
+KS-073-806,FIST TEAM LBWK Mitsubishi FUSO Super Great Container Truck APA Xpo Foshan 2026 RHD,Fist Team LBWK Mitsubishi FUSO Super Great Container Truck APA Xpo Foshan 2026 RHD,odd capitals
+11550,Mack B-61 Flatbed turquesa 1953,Mack B-61 Flatbed Turquoise 1953,Portuguese word
+15542,"1966 Dodge Charger Series 1, orange/blue","1966 Dodge Charger Series 1, Orange/Blue",colour not capitalised
+15550,"2020 Shelby Mustang GT500, green/black","2020 Shelby Mustang GT500, Green/Black",colour not capitalised
+15555,1987 Buick GNX Black - Muscle Machines - BK,1987 Buick GNX Black - Muscle Machines,colour code left in
+15558,Ferrari F40 Red - Muscle Machines - RD,Ferrari F40 Red - Muscle Machines,colour code left in
+15572,1993 Chevrolet 454 SS Pickup - Black - Muscle Machines - BK,1993 Chevrolet 454 SS Pickup - Black - Muscle Machines,colour code left in
+15575,"Ferrari F40, white","Ferrari F40, White",colour not capitalised
+15576,"2020 Ford Mustang Shelby GT500, blue","2020 Ford Mustang Shelby GT500, Blue",colour not capitalised
+15579,1983-85 Toyota Sprinter Trueno (AE86) - White - Muscle Machines - WH,1983-85 Toyota Sprinter Trueno (AE86) - White - Muscle Machines,colour code left in
+15582,Ford F-100 Pick Up bronze 1949,Ford F-100 Pick Up Bronze 1949,colour not capitalised
+15584,"1993 Chevrolet 454 SS Pick-up, black","1993 Chevrolet 454 SS Pick-up, Black",colour not capitalised
+15713PL,Ford Mustang GTD Coupé roxo 2025,Ford Mustang GTD Coupe Purple 2025,Portuguese word
+21239,11cm Long Mack Cement Mixer Truck Blue/White,Mack Cement Mixer Truck Blue/White,shop wording (11cm Long)
+06487,Lamborghini Revuelto Hybrid 2023 Exclusive Carmodel Yellow,Lamborghini Revuelto Hybrid 2023 Yellow,shop name left in
+06488,Lamborghini Revuelto Hybrid 2023 Exclusive Carmodel Gray,Lamborghini Revuelto Hybrid 2023 Gray,shop name left in
+16301,2023 Ferrari 499P #51 Winner 24h LeMans,2023 Ferrari 499P #51 Winner 24h Le Mans,spacing (Le Mans)
+16917,Ferrari F80 Signature Series for (Red),Ferrari F80 Signature Series (Red),stray word
+24894,Ford Mustang 2024 Dark Horse e,Ford Mustang 2024 Dark Horse,stray letter at the end
+31128Y,Dodge Viper Gst 2013 Yellow W/black Stripes,Dodge Viper GTS 2013 Yellow w/Black Stripes,"typo, capitals"
+31173,Chevrolet Camaro SS RS 2010 Yellow/black,Chevrolet Camaro SS RS 2010 Yellow/Black,colour not capitalised
+31462C,Ford F-150 Pick-Up Truck 1979 Brown Creme Pickup,Ford F-150 Pick-Up Truck 1979 Brown Creme,doubled word
+31844,Lamborghini Diablo Sv 1995 Black,Lamborghini Diablo SV 1995 Black,odd capitals
+32175O,Ford USA - A Custom Harley-Davidson #1 1929,Ford Model A Custom Harley-Davidson #1 1929,shop wording (Ford USA - A)
+32333BK,Hd - 2015 Harley-Davidson Street 750,2015 Harley-Davidson Street 750,stray abbreviation at start
+34396,Ducati Desmosedici GP23 #23 - Enea Bastianini - Temporada Motogp 2023,Ducati Desmosedici GP23 #23 - Enea Bastianini - MotoGP Season 2023,"Portuguese word, capitals"
+36407,Ducati Desmosedici GP25 #63 - Francesco Bagnaia - Temporada Motogp 2025,Ducati Desmosedici GP25 #63 - Francesco Bagnaia - MotoGP Season 2025,"Portuguese word, capitals"
+38864,Porsche 911 GT1 LeMans 1998 - number 25,Porsche 911 GT1 Le Mans 1998 #25,"spacing, shop wording"
+51134BK,Mercedes-Benz AMG GT matte black,Mercedes-Benz AMG GT Matte Black,colour not capitalised
+51166,1967 Ford Mustang GTA Fastback green,1967 Ford Mustang GTA Fastback Green,colour not capitalised
+51295,1955 Buick Century Vehicle,1955 Buick Century,shop wording (Vehicle)
+51467BU,1974 Chevrolet Cheyenne Super C-10 blue,1974 Chevrolet Cheyenne Super C-10 Blue,colour not capitalised
+51468GY,2025 Ford Mustang GTD – Grey,2025 Ford Mustang GTD Grey,stray dash
+51514,Bugatti Chiron for (Blue-Black) in Arcylic Case,Bugatti Chiron (Blue-Black) in Acrylic Case,"stray word, typo"
+51684,1967 Chevrolet Camaro SS 396 Convertible red,1967 Chevrolet Camaro SS 396 Convertible Red,colour not capitalised
+52547,1964 Chevrolet Impala SS Custom with Clear Case | Classic Lowrider | Buy in India,1964 Chevrolet Impala SS Custom with Clear Case,shop wording
+52908B,1964 Chevrolet Impala SS (Blue) | Classic American Muscle,1964 Chevrolet Impala SS (Blue),shop wording
+56813,Cadillac Eldorado Biarritz (1959) by (Pink),Cadillac Eldorado Biarritz (1959) (Pink),stray word
+91092OR,Lamborghini Huracan Performante (Orange) (Orange) with Plex Case,Lamborghini Huracan Performante (Orange) with Plex Case,doubled word
+91110W,2023 Fiat 500e white,2023 Fiat 500e White,colour not capitalised
+92029W,1955 Volkswagen Kafer-Beetle (Off White),1955 Volkswagen Beetle (Off White),German word doubled
+18-01545,Ferrari 312 T4 'Short Tail' #11 Jody Scheckter – Monaco GP 1979 Winner – with,Ferrari 312 T4 'Short Tail' #11 Jody Scheckter – Monaco GP 1979 Winner,cut-off ending
+18-24936WT,Lamborghini Countach LPI 800-4 white,Lamborghini Countach LPI 800-4 White,colour not capitalised
+18-24938BK,Porsche 911 GT3 Black | Buy in India,Porsche 911 GT3 Black,shop wording
+18-25851RD,Ferrari F80 Red Supercar,Ferrari F80 Red,shop wording (Supercar)
+18-25947RD,Ferrari 488 Pista Red Supercar,Ferrari 488 Pista Red,shop wording (Supercar)
+18-25948RD,Ferrari Roma red,Ferrari Roma Red,colour not capitalised
+18-56019RD,Ferrari Monza SP1 red,Ferrari Monza SP1 Red,colour not capitalised
+18-56321RD,Ferrari 812 Competizione red,Ferrari 812 Competizione Red,colour not capitalised
+18-56322RD,Ferrari Daytona SP3 red,Ferrari Daytona SP3 Red,colour not capitalised
+18-56801CL,F1 2025 Ferrari SF-25 #16 Charles Leclerc Racing Formula,F1 2025 Ferrari SF-25 #16 Charles Leclerc,shop wording (Racing Formula)
+18-56801LH,F1 2025 Ferrari SF-25 #44 Lewis Hamilton – Racing Formula,F1 2025 Ferrari SF-25 #44 Lewis Hamilton,shop wording (Racing Formula)
+18-58001LN,F1 2025 McLaren MCL39 #4 Lando Norris Racing Formula,F1 2025 McLaren MCL39 #4 Lando Norris,shop wording (Racing Formula)
+18-58001OP,F1 2025 McLaren MCL39 #81 Oscar Piastri Racing Formula,F1 2025 McLaren MCL39 #81 Oscar Piastri,shop wording (Racing Formula)
+18-58002GR,F1 2025 Mercedes AMG F1 W16 #63 George Russell (Formula Racing),F1 2025 Mercedes AMG F1 W16 #63 George Russell,shop wording (Formula Racing)
+18-59021R,Dodge Viper STR 10 red,Dodge Viper STR 10 Red,colour not capitalised
+18-59074WT,2020 Shelby Mustang GT500 white,2020 Shelby Mustang GT500 White,colour not capitalised
+18-59089BL,Porsche 911 GT2 RS Blue | Buy in India,Porsche 911 GT2 RS Blue,shop wording
+18-01446,Alfa Romeo Giulia GTA Montral Green Met 2020,Alfa Romeo Giulia GTA Montreal Green Met 2020,typo
+18-01447,Alfa Romeo Giulia Gtam 2020 Green,Alfa Romeo Giulia GTAm 2020 Green,odd capitals
+18-01929,Ferrari SF-24 2024 Carlos SAINZ,Ferrari SF-24 2024 Carlos Sainz,odd capitals
+18-16012B,Ferrari Fxx-K Evo N.27 Blue,Ferrari FXX-K Evo No.27 Blue,"odd capitals, shorthand"
+18-16012G,Ferrari Fxx-K Evo N.70 White,Ferrari FXX-K Evo No.70 White,"odd capitals, shorthand"
+18-16016Y,Ferrari SF90 Stradale Hybrid Spider 2020 Met.gold,Ferrari SF90 Stradale Hybrid Spider 2020 Met. Gold,"spacing, capitals"
+18-16306,Ferrari 499P 3.0L TURBO V6 #50 - A. Fuoco / M. Molina - 24H Le Mans 2025,Ferrari 499P 3.0L Turbo V6 #50 - A. Fuoco / M. Molina - 24H Le Mans 2025,odd capitals
+18-16808VM,Ferrari F1 SF1000 N.5 1000th Tuscany GP 2020 Sebastian Vettel,Ferrari F1 SF1000 No.5 1000th Tuscany GP 2020 Sebastian Vettel,shop shorthand for the race number
+18-16811LE,Ferrari F1-75 N°16 Leclerc Monza 2022,Ferrari F1-75 No.16 Leclerc Monza 2022,shop shorthand for the race number
+18-16811LM,Ferrari F1-75 N.16 C.leclerc Monza 2022 75th Anniv.w/helmet,Ferrari F1-75 No.16 C. Leclerc Monza 2022 75th Anniv. w/Helmet,"spacing, capitals"
+18-16811S,Ferrari F1-75 N.55 2022 Carlos Sainz,Ferrari F1-75 No.55 2022 Carlos Sainz,shop shorthand for the race number
+18-16812L,Ferrari F-23 N.16 2023 Charles Leclerc,Ferrari SF-23 No.16 2023 Charles Leclerc,typo F-23
+18-16815S,Ferrari Sf-24 N.55 F1 2024 Carlos Sainz,Ferrari SF-24 No.55 F1 2024 Carlos Sainz,odd capitals
+18-16907B,Ferrari FXX K Black Yellow Supercar,Ferrari FXX K Black Yellow,shop wording (Supercar)
+18-16908R,Ferrari FXX K Evoluzione #54 Signature Serie,Ferrari FXX K Evoluzione #54 Signature Series,typo
+18-18003SP,Oracle Red Bull Racing RB19 2023 #11 Sergio Perez Matte Dark Blue – (Race Fomula 1),Oracle Red Bull Racing RB19 2023 #11 Sergio Perez Matte Dark Blue,shop wording with typo
+18-21077BK,Porsche Macan Porsche Macan 2014 Black,Porsche Macan 2014 Black,doubled words
+18-21090R,Audi RS 5 Coupe 2019 red,Audi RS 5 Coupe 2019 Red,colour not capitalised
+18-21099R,Bur - Lamborghini Sian FKP 37,Lamborghini Sian FKP 37,maker name remnant (Bur)
+18-21102R,Lamborghini COUNTACH LPI 800-4 2022 Red,Lamborghini Countach LPI 800-4 2022 Red,odd capitals
+18-22079R,Porsche 356 B Coupe' 1961 Red,Porsche 356 B Coupe 1961 Red,stray apostrophe
+18-26316,Ferrari 499P N.50 Le Mans 2025 Fuoco-Nielsen-Molina,Ferrari 499P No.50 Le Mans 2025 Fuoco-Nielsen-Molina,shop shorthand for the race number
+18-26806S,Ferrari F1-75 N.55 Carlos Sainz Monza 2022 75th Anniv.w/hard Case,Ferrari F1-75 No.55 Carlos Sainz Monza 2022 75th Anniv. w/Hard Case,"spacing, capitals"
+18-26808S,Ferrari F1 SF-23 2023 55 Carlos,Ferrari F1 SF-23 2023 #55 Carlos Sainz,"cut-off ending, number sign lost"
+18-26809S,Ferrari Sf-23 N.55 Carlos Sainz F1 2023 With Driver,Ferrari SF-23 No.55 Carlos Sainz F1 2023 With Driver,odd capitals
+18-26821L,2024 Ferrari SF24 #16 Clarles Leclerc Formula 1,2024 Ferrari SF24 #16 Charles Leclerc Formula 1,typo
+18-26823CL,"Ferrari SF-24 #16 Charles Leclerc Formula One F1 World Championship (2024) with Driver Figure ""Formula",Ferrari SF-24 #16 Charles Leclerc Formula One F1 World Championship (2024) with Driver Figure,cut-off ending
+18-28030PA,Red Bull RB19 #11 - S. Perez - GP dos EUA 2023,Red Bull RB19 #11 - S. Perez - USA GP 2023,Portuguese words
+18-28056,Red Bull RB20 #11 - Sergio Perez - Temporada 2024,Red Bull RB20 #11 - Sergio Perez - Season 2024,Portuguese word
+18-28070S,Aston Martin AMR25 #18 Lance Stroll Formula 1 | Official F1,Aston Martin AMR25 #18 Lance Stroll Formula 1,shop wording
+18-36318,Ferrari 499P 3.0L TURBO V6 #50 - A. Fuoco / M. Molina - 24H Le Mans 2025,Ferrari 499P 3.0L Turbo V6 #50 - A. Fuoco / M. Molina - 24H Le Mans 2025,odd capitals
+18-36819L,Ferrari SF1000 Charles Leclerc 2020 N.16 Austrian GP Signature,Ferrari SF1000 Charles Leclerc 2020 No.16 Austrian GP Signature,shop shorthand for the race number
+18-36828L,Ferrari F1 SF21 N.16 2021 Charles Leclerc Signature,Ferrari F1 SF21 No.16 2021 Charles Leclerc Signature,shop shorthand for the race number
+18-36832L,Ferrari F1-75 Ferrari 2022 Charles LECLERC ohne Fahrer,Ferrari F1-75 2022 Charles Leclerc without Driver,"German words, doubled make, capitals"
+18-36835LE,Ferrari SF-23 #16 - Charles Leclerc - Temporada 2023,Ferrari SF-23 #16 - Charles Leclerc - Season 2023,Portuguese word
+18-36835SA,Ferrari SF-23 #55 - Carlos Sainz - Temporada 2023,Ferrari SF-23 #55 - Carlos Sainz - Season 2023,Portuguese word
+18-36901,Ferrari 458 Speciale Red Signature Serie,Ferrari 458 Speciale Red Signature Series,typo
+18-38038VB,Mercedes-AMG F1 W12 E Performance #77 Valterri Bottas,Mercedes-AMG F1 W12 E Performance #77 Valtteri Bottas,typo
+18-38039,MV Red Bull Formula F 1 Aston Martin #33 Max Verstappen,Red Bull Racing Aston Martin F1 #33 Max Verstappen,garbled start (MV ... Formula F 1): check
+18-38055P,Red Bull RB16B Sergio Perez 2021 N.11,Red Bull RB16B Sergio Perez 2021 No.11,shop shorthand for the race number
+18-38055VT,Red Bull RB16B Max Verstappen 2021 N.33 Turkish GP,Red Bull RB16B Max Verstappen 2021 No.33 Turkish GP,shop shorthand for the race number
+18-38056V,F1 Red Bull Honda racing RB16 M.Verstappen Champion du monde 2021,F1 Red Bull Honda Racing RB16 M. Verstappen World Champion 2021,"French words, capitals"
+18-38058VB,2021 Mercedes-AMG F1 W12 E Performance #77 Valterri Bottas,2021 Mercedes-AMG F1 W12 E Performance #77 Valtteri Bottas,typo
+18-38060,Red Bull Racing Honda RB16B Max Verstappen (Special Livery Turkish GP 2021) in,Red Bull Racing Honda RB16B Max Verstappen (Special Livery Turkish GP 2021),cut-off ending or stray mark
+18-38072O,Bwt Alpine A523 N.31 2023 Esteban Ocon,BWT Alpine A523 No.31 2023 Esteban Ocon,odd capitals
+18-38080H,Mercedes W14 N.44 2023 Lewis Hamilton,Mercedes W14 No.44 2023 Lewis Hamilton,shop shorthand for the race number
+18-38080R,Mercedes W14 N.63 2023 George Russell,Mercedes W14 No.63 2023 George Russell,shop shorthand for the race number
+18-38082P,Red Bull RB19 N.11 2023 Sergio Perez,Red Bull RB19 No.11 2023 Sergio Perez,shop shorthand for the race number
+18-38082PA,Red Bull RB19 #11 - S. Perez - GP dos EUA 2023,Red Bull RB19 #11 - S. Perez - USA GP 2023,Portuguese words
+18-38083PA,Red Bull RB19 #11 - S. Perez - GP dos EUA 2023,Red Bull RB19 #11 - S. Perez - USA GP 2023,Portuguese words
+18-38083VA,Red Bull RB19 #1 - M. Verstappen - GP dos EUA 2023,Red Bull RB19 #1 - M. Verstappen - USA GP 2023,Portuguese words
+18-38085B,Alfa Romeo F1 C43 N.77 Valtteri Bottas 2023,Alfa Romeo F1 C43 No.77 Valtteri Bottas 2023,shop shorthand for the race number
+18-38088P,McLaren F1 Mcl60 #81 Oscar Piastri - W/Case + Figure,McLaren F1 MCL60 #81 Oscar Piastri - W/Case + Figure,odd capitals
+18-38091FA,F1 Aston Martin AMR23 #14 F. Alonso 2023 W/D,F1 Aston Martin AMR23 #14 F. Alonso 2023 w/Driver,shop shorthand
+18-38126,F1 2016 Mercedes Amg Team Car Lewis Hamilton”,F1 2016 Mercedes AMG Team Car Lewis Hamilton,"stray quote mark, capitals"
+18-38208H,Mercedes AMG W15 N.44 2024 Lewis Hamilton,Mercedes AMG W15 No.44 2024 Lewis Hamilton,shop shorthand for the race number
+18-38208R,Mercedes AMG W15 N.63 2024 George Russell,Mercedes AMG W15 No.63 2024 George Russell,shop shorthand for the race number
+18-38209H,Mercedes-AMG F1 W15 E PERFORMANCE #44 F1 2024 Lewis Hamilton (w/helmet),Mercedes-AMG F1 W15 E Performance #44 F1 2024 Lewis Hamilton (w/Helmet),odd capitals
+18-38215N,2024 F1- Mclaren F1 MCL38 With Driver Figure #4 Lando Norris,2024 F1 McLaren F1 MCL38 With Driver Figure #4 Lando Norris,"stray dash, capitals"
+18-38219G,Bwt Racing Alpine A524 N.10 2024 Pierre Gasly,BWT Racing Alpine A524 No.10 2024 Pierre Gasly,odd capitals
+18-38219O,Bwt Racing Alpine A524 N.31 2024 Esteban Ocon,BWT Racing Alpine A524 No.31 2024 Esteban Ocon,odd capitals
+18-38303,Bur - Alpine A110 Cup,Alpine A110 Cup,maker name remnant (Bur)
+18-38311,Audi S1 E-Tron Quattro Hoonitron 2023 | Premium Racing,Audi S1 E-Tron Quattro Hoonitron 2023,shop wording
+18-38316,2024 Toyota GR Yaris Rally1 Hybrid WRC #33 | Rally,2024 Toyota GR Yaris Rally1 Hybrid WRC #33,shop wording
+18-91049,Ktm 1190 RC8 R,KTM 1190 RC8 R,odd capitals
+18-91052OR,Lamborghini Temerario for (Orange),Lamborghini Temerario (Orange),stray word
+18-91065B,Porsche 911 Carrera S black,Porsche 911 Carrera S Black,colour not capitalised
+18-91066,2016 Xdiavel S Ducati,2016 Ducati XDiavel S,"word order, capitals"
+18-91080,Ducati Panigale V4 bike,Ducati Panigale V4,shop wording (bike)
+18-91092OR,Lamborghini Huracan Performante (Orange) (Orange) with Plex Case,Lamborghini Huracan Performante (Orange) with Plex Case,doubled word
+18-91098B,Porsche Taycan Turbo S blue,Porsche Taycan Turbo S Blue,colour not capitalised
+18-91100R,1988 BMW 3 Series M3 E30 red,1988 BMW 3 Series M3 E30 Red,colour not capitalised
+18-91102R,Lamborghini Countach LPI 800-4 red,Lamborghini Countach LPI 800-4 Red,colour not capitalised
+18-91104O,2022 Porsche 911 GT3 (Orange) for,2022 Porsche 911 GT3 (Orange),stray word
+18-91110W,2023 Fiat 500e white,2023 Fiat 500e White,colour not capitalised
+18-91112WT,BMW M3 Touring (2023) White – Premium,BMW M3 Touring (2023) White,shop wording
+18-91113YL,Renault 5 E-Tech Yellow | Premium,Renault 5 E-Tech Yellow,shop wording
+18-91116BL,Lamborghini Temerario Blue with Clear Case | Hybrid Supercar | Buy in India,Lamborghini Temerario Blue with Clear Case,shop wording
+18-92018,"Jaguar XK 120 Roadster (1951) – British Racing Green, Beige Interior & Classic Whitewall","Jaguar XK 120 Roadster (1951) – British Racing Green, Beige Interior",cut-off ending
+18-92023R,Mercedes-Benz 300 SL 1954 (Red) for,Mercedes-Benz 300 SL 1954 (Red),stray word
+18-92023S,1954 Mercedes-Benz 300 SL silver,1954 Mercedes-Benz 300 SL Silver,colour not capitalised
+18-92029G,1955 Grey VW Kafer Beetle,1955 VW Beetle Grey,"German word doubled, word order"
+18-92029W,Volkswagen Beetle 1955 (Off-White) – Vintage Classic,Volkswagen Beetle 1955 (Off-White),shop wording
+18-92044,Jaguar E-Type 1961 Coupe – Metallic Blue Classic,Jaguar E-Type 1961 Coupe Metallic Blue,shop wording (Classic)
+18-92063,Land Rover Series II Year,Land Rover Series II,cut-off ending (Year ...)
+18-92120,Lamborghini Murcielago LP 670-4 SV (China ) – With Plex Case,Lamborghini Murcielago LP 670-4 SV (China) – With Plex Case,spacing
+18-96001,Ferrari LaFerrari red with Clear Case,Ferrari LaFerrari Red with Clear Case,colour not capitalised
+18-96006,Enzo Ferrari red with Clear Case,Enzo Ferrari Red with Clear Case,colour not capitalised
+18-96022,Ferrari Laferrari Aperta Red Black,Ferrari LaFerrari Aperta Red Black,odd capitals
+18-96027,Ferrari Monza SP1 silver with Clear case,Ferrari Monza SP1 Silver with Clear case,colour not capitalised
+18-96034BK,Ferrari F80 with Clear Case matte black | Hypercar | Buy in India,Ferrari F80 with Clear Case Matte Black,shop wording
+18-98048,Porsche 911 GT3 R black with Clear Case | Motorsport | Buy in India,Porsche 911 GT3 R Black with Clear Case,shop wording
+18-98072,1985 Audi Sport Quattro S1 E2 Rally Car | Group B Legend | Buy in India,1985 Audi Sport Quattro S1 E2 Rally Car,shop wording
+A1805703,Acme - 1967 Chevrolet Camero Z28 - Joe Heishman,1967 Chevrolet Camaro Z28 - Joe Heishman,"maker name left in, typo Camero"
+A1805706,1967 Chevrolet Camaro 427 SS Nickey – Blue Metallic,1967 Chevrolet Camaro 427 SS Nickey Blue Metallic,stray dash
+A1806031,1970 Dodge Challenger BOYCOTT - Dick Landy,1970 Dodge Challenger Boycott - Dick Landy,odd capitals
+M097,Maserati AUTOTRANSPORTER Typ Fiat 642 RN2 Bartoletti 1957,Maserati Racing Transporter Fiat 642 RN2 Bartoletti 1957,"German words, capitals"
+M210,Ferrari 275 Gtb/c Coupe 1966 Red,Ferrari 275 GTB/C Coupe 1966 Red,odd capitals
+M219,Alfa-Romeo P3 Nuvolari 1932 GP Italy Winner #8,Alfa Romeo P3 Nuvolari 1932 GP Italy Winner #8,stray dash in make
+M232,Porsche 904 Carrera GTS Ch.904-025 N 26 Silverstone International Grand Touring 1964 Innes Ireland,Porsche 904 Carrera GTS Ch.904-025 No.26 Silverstone International Grand Touring 1964 Innes Ireland,shop shorthand for the race number
+M233,Porsche 904 Carrera GTS Ch.904-025 N 26 Silverstone International Grand Touring 1964 Innes Ireland Silver,Porsche 904 Carrera GTS Ch.904-025 No.26 Silverstone International Grand Touring 1964 Innes Ireland Silver,shop shorthand for the race number
+M271,"Ferrari racing transporter typ Fiat 642 RN2 Bartoletti, 1957",Ferrari Racing Transporter Fiat 642 RN2 Bartoletti 1957,"German word, capitals, stray comma"
+LL-011,Alfa Romeo Giulia GTAm Yellow -46 Premium,Alfa Romeo Giulia GTAm Yellow #46,"shop wording (Premium), stray dash"
+LL-021,Honda Civic Type-R FD2- White,Honda Civic Type-R FD2 White,stray dash
+LL-056,2005 Chrysler 300C SR18 - RED,2005 Chrysler 300C SR18 - Red,odd capitals
+71008,Truck - International HX620 Tridem Tractor,International HX620 Tridem Tractor,shop wording at start
+84401,CAT Caterpillar D5M Track-Type Tractor Yellow (HO),Caterpillar D5M Track-Type Tractor Yellow (HO),doubled make
+85025C,"CAT Caterpillar D11R Track Type Tractor with Operator ""Core Classics Series""","Caterpillar D11R Track Type Tractor with Operator ""Core Classics Series""",doubled make
+85073C,CAT Caterpillar 725 Articulated Truck w/ Operator (Core Classics Series),Caterpillar 725 Articulated Truck w/ Operator (Core Classics Series),doubled make
+85099C,"CAT Caterpillar D8R Series II Track Type with Operator ""Core Classics Series""","Caterpillar D8R Series II Track Type with Operator ""Core Classics Series""",doubled make
+85104C,CAT Caterpillar 777D Off Highway Dump Truck Core Classics Construction Vehicle,Caterpillar 777D Off Highway Dump Truck Core Classics,"doubled make, shop wording"
+85140C,CAT Caterpillar R1700G Mining Loader Core Classics Construction Vehicle,Caterpillar R1700G Mining Loader Core Classics,"doubled make, shop wording"
+85143C,CAT Caterpillar 420E IT Backhoe Loader (Core Classics Series),Caterpillar 420E IT Backhoe Loader (Core Classics Series),doubled make
+85171C,CAT Caterpillar M316D Wheel Excavator (Core Classics),Caterpillar M316D Wheel Excavator (Core Classics),doubled make
+85175C,CAT Caterpillar 657G Wheel Tractor Scraper (Core Classics Series),Caterpillar 657G Wheel Tractor Scraper (Core Classics Series),doubled make
+85199C,Caterpillar CAT 330D L Hydraulic Excavator (Core Classics Series),Caterpillar 330D L Hydraulic Excavator (Core Classics Series),doubled make
+85241C,CAT 336D L Hydraulic Excavator - Caterpillar,Caterpillar 336D L Hydraulic Excavator,doubled make
+85256C,CAT Caterpillar DP25N Lift Truck (Core Classics Series),Caterpillar DP25N Lift Truck (Core Classics Series),doubled make
+85280C,CAT Caterpillar 320D L Hydraulic Excavator w/ Hammer (Core Classics Series),Caterpillar 320D L Hydraulic Excavator w/ Hammer (Core Classics Series),doubled make
+85566C,CAT Caterpillar D8T Track Type Tractor,Caterpillar D8T Track Type Tractor,doubled make
+85910C,CAT Caterpillar D6R Track-Type Tractor (Core Classics Series),Caterpillar D6R Track-Type Tractor (Core Classics Series),doubled make
+IG3765,Nissan 180SX TYPE X (RPS13) White,Nissan 180SX Type X (RPS13) White,odd capitals
+IG1859,Ignition Toyota Supra JZA80 RZ White,Toyota Supra JZA80 RZ White,maker name left in
+IG3951,Rocket Bunny NISSAN S14 Silvia BOSS V2 Red/White,Rocket Bunny Nissan S14 Silvia BOSS V2 Red/White,odd capitals
+IG4246,Nissan Silvia spec R (S15) Black,Nissan Silvia Spec R (S15) Black,odd capitals
+30739,Mia’s 1994 Acura Integra Fast & Furious – Blue,Mia’s 1994 Acura Integra Fast & Furious Blue,stray dash
+30747,Mazda RX-7 Julius’s 1993 -Fast & Furious,Julius's 1993 Mazda RX-7 - Fast & Furious,"word order, stray dash"
+32097,Toyota 2020 GR Supra Han’s – Fast & Furious F9 (Scratch and Dent),Toyota 2020 GR Supra Han’s – Fast & Furious F9,shop wording (Scratch and Dent)
+30738,Brian & Toyota Supra 1995 Orange Fast & Furious W/figure,Brian & Toyota Supra 1995 Orange Fast & Furious w/Figure,odd capitals
+31102,Nightmare On ELM Street 1958 Cadillac Series 62 with Freddy Krueger Figure,Nightmare On Elm Street 1958 Cadillac Series 62 with Freddy Krueger Figure,odd capitals
+31202,1963 Volkswagen Pick Up / Groot Figure - Guardiens of the Galaxy,1963 Volkswagen Pick Up / Groot Figure - Guardians of the Galaxy,typo
+31378,I Love the 1990 s 1999 Ford F-150 SVT Lightning,I Love the 1990's 1999 Ford F-150 SVT Lightning,apostrophe lost
+31382,I Love The 50 s – 1959 Volkswagen Beetle,I Love The 50's – 1959 Volkswagen Beetle,apostrophe lost
+31389,I Love the 1960’s – 1969 Dodge Charger Daytona (Orange,I Love the 1960’s – 1969 Dodge Charger Daytona (Orange),bracket not closed
+31609,I Love The 70’S 1979 Ford F-150 Pick Up Truck Beige,I Love The 70's 1979 Ford F-150 Pick Up Truck Beige,odd capitals
+31751,Sesame Street - 1962 Volkswagen Bus & Cookie Monster figure - 1-24,Sesame Street - 1962 Volkswagen Bus & Cookie Monster Figure,scale left in
+31786,1962 Volkswagen Bus & Leonardo Teenage Mutant Turtles,1962 Volkswagen Bus & Leonardo Teenage Mutant Ninja Turtles,word missing
+31843,Power Rangers- 2002 Honda NSX Type-R Japan SPEC - Green,Power Rangers - 2002 Honda NSX Type-R Japan Spec - Green,"spacing, capitals"
+32027,1965 Ford Econoline Bus Hollywood Rides Series Brown Metallic and Silver Bus,1965 Ford Econoline Bus Hollywood Rides Series Brown Metallic and Silver,doubled word
+32185,Back to the Future Time Machine Dmc DeLorean Brushed,Back to the Future Time Machine DMC DeLorean Brushed,odd capitals
+32275,"MCLAREN 720S Red ""Hyper-Spec""","McLaren 720S Red ""Hyper-Spec""",odd capitals
+32504,Batman A Batmobile 2022 – The Batman Movie,Batman & Batmobile 2022 – The Batman Movie,stray letter
+32538,Red 2020 Chevy Corvette Stingray - Big Time Muscle,Red 2020 Chevy Corvette Stingray - Bigtime Muscle,series name spelling
+32775,1969 Chevrolet Corvette Stingray ZL-1 Black/Silver - Big Time muscle,1969 Chevrolet Corvette Stingray ZL-1 Black/Silver - Bigtime Muscle,series name spelling
+32795,Power Ranger White Ranger & 2002 Honda NSX Type-R Japan Spec (White) - Hollywood,Power Ranger White Ranger & 2002 Honda NSX Type-R Japan Spec (White) - Hollywood Rides,cut-off ending
+33741,Volkswagen Beetle 1962 - Michelangelo Ninja Turtles - Tartarughe Ninja Yellow Green,Volkswagen Beetle 1962 - Michelangelo Ninja Turtles - Yellow Green,Italian words
+33849,1973 Ford Bronco Pickup Truck Gray with Black Stripes Pickup,1973 Ford Bronco Pickup Truck Gray with Black Stripes,doubled word
+33854,2011 Ford F-150 SVT Raptor Candy Red Metallic Pickup,2011 Ford F-150 SVT Raptor Candy Red Metallic,shop wording (Pickup at end)
+33858,1973 Ford Mustang Mach 1 Mike s Performance Shop MSP - Bigtime Muscle,1973 Ford Mustang Mach 1 Mike's Performance Shop MSP - Bigtime Muscle,apostrophe lost
+34190,2020 Jeep Gladiator Rubicon Red Just Trucks Pickup,2020 Jeep Gladiator Rubicon Red Just Trucks,shop wording (Pickup at end)
+34199,Bigtime Muscle :24 1987 Buick Grand National Blackbird Black,Bigtime Muscle 1987 Buick Grand National Blackbird Black,scale remnant (:24)
+34294,1955 Chevrolet Stepside Pickup Truck Just Trucks Matt Black Yellow Flames Pickup,1955 Chevrolet Stepside Pickup Truck Just Trucks Matt Black Yellow Flames,doubled word
+34392,Web only Yellow Ranger & 2015 Dodge Challenger SRT Hellcat - Power Rangers,Yellow Ranger & 2015 Dodge Challenger SRT Hellcat - Power Rangers,shop wording (Web only)
+34501,Toyota Trueno (AE86) White and Black with Graphics and Takumi Figure Initial D - Hollywood,Toyota Trueno (AE86) White and Black with Graphics and Takumi Figure Initial D - Hollywood Rides,cut-off ending
+35062,1971 Chevrolet Chevelle SS 2 Tone BlackBlue - Pink Slips,1971 Chevrolet Chevelle SS 2-Tone Black Blue - Pink Slips,spacing
+35066,Pink Slip 2005 Porsche Carrera GT Light Blue,Pink Slips 2005 Porsche Carrera GT Light Blue,series name spelling
+35130,Tasmanian Devil & Chevrolet Al Camino,Tasmanian Devil & Chevrolet El Camino,typo
+35133,2002 Nissan Skyline GT-R R34 Godzilla - Red & Grey - Godzilla vs Destoroyah - Hollywood,2002 Nissan Skyline GT-R R34 Godzilla - Red & Grey - Godzilla vs Destoroyah - Hollywood Rides,cut-off ending
+35433,Lamborghini Veneno Sonic Jadatoys,Lamborghini Veneno Sonic,maker name left in
+35470,Kellogg’s Frosted Flakes Tony the Tiger & 2017 Ford F-150 Raptor – Orange/White with Tiger Stripes – Hollywood,Kellogg’s Frosted Flakes Tony the Tiger & 2017 Ford F-150 Raptor – Orange/White with Tiger Stripes – Hollywood Rides,cut-off ending
+35668,1993 Mazda RX-7 With Saru Figure LAB MONKEYS - Black - Hollywood Rides,1993 Mazda RX-7 With Saru Figure LAB Monkeys - Black - Hollywood Rides,odd capitals
+35856,"1985 Chevrolet C10 Pickup with Cartelli Wheels Purple White - Just Trucks - Limited 2,400",1985 Chevrolet C10 Pickup with Cartelli Wheels Purple White - Just Trucks,"shop wording (Limited 2,400)"
+36817,Fast & Furious 25th Anniversary Brian's 1995 Mitsubishi Eclipse -Brush Finish,Fast & Furious 25th Anniversary Brian's 1995 Mitsubishi Eclipse - Brush Finish,stray dash
+36818,Fast & Furious 25th Anniversary BRIAN's Nissan Skyline GT-R 34 Brush Finish,Fast & Furious 25th Anniversary Brian's Nissan Skyline GT-R 34 Brush Finish,odd capitals
+36909,Star War 2005 Ford GT with Boba Fett Figure Weathered Green,Star Wars 2005 Ford GT with Boba Fett Figure Weathered Green,typo
+36993,2024 Ford Mustang Dark Horse – Green Metallic with Gray Top – Marvel Doctor Doom – Hollywood,2024 Ford Mustang Dark Horse – Green Metallic with Gray Top – Marvel Doctor Doom – Hollywood Rides,cut-off ending
+37584,Volkswagen Beetle No.53 Herbie White with Stripes The Love Bug (1968) Movie with Extra,Volkswagen Beetle No.53 Herbie White with Stripes The Love Bug (1968) Movie,"cut-off ending (with Extra ...), check"
+37874,Brians Mitsubishi Lancer Evolution VII Green Color Brush Finish - Fast & Furious 25,Brian's Mitsubishi Lancer Evolution VII Green Color Brush Finish - Fast & Furious 25 Years,"cut-off ending, apostrophe lost"
+37876,Ford F-150 SVT Lightning Pickup Truck Red Color Brush Finish - Fast & Furious 25,Ford F-150 SVT Lightning Pickup Truck Red Color Brush Finish - Fast & Furious 25 Years,cut-off ending
+38057,JDM Tunders 2012 Subaru Impreza WRX STI Metallic Blue,JDM Tuners 2012 Subaru Impreza WRX STI Metallic Blue,typo
+98647,2009 Nissan GT-R (R35) Ben Sopra Blue - JDM Tuners - BL,2009 Nissan GT-R (R35) Ben Sopra Blue - JDM Tuners,colour code left in
+99084,1967 Ford Shelby GT-500 #3 Big Time Muscle,1967 Ford Shelby GT-500 #3 Bigtime Muscle,series name spelling
+MX40907,Isotta Fraschini 8A SS Castagna e,Isotta Fraschini 8A SS Castagna,stray letter at the end
+MX41804,072 - 1932 Stutz DV32 Super Bearcat - Green,1932 Stutz DV32 Super Bearcat - Green,stray number at start
+MX51207,Lamborghini Miura P400S Millechiodi verte e,Lamborghini Miura P400S Millechiodi Green,"French word, stray letter"
+MT6404B5,MicroTurbo Hino 300 Custom Box Truck Pink #43 Livery,Hino 300 Custom Box Truck Pink #43 Livery,maker name left in
+73110W,1960 Chevrolet Impala for 14+ (White),1960 Chevrolet Impala (White),shop wording (for 14+)
+73152P,Buick Road Master,Buick Roadmaster,spacing
+73233AC,1937 Ford Pickup Truck Blue Metallic and Black Pickup,1937 Ford Pickup Truck Blue Metallic and Black,doubled word (Pickup)
+73306BK,Mercedes Mclaren SLR Metallic Black,Mercedes McLaren SLR Metallic Black,odd capitals
+73327B,Ford Mustang sportsroof 1971,Ford Mustang Sportsroof 1971,odd capitals
+73331BUR,1979 Chrysler Lebaron Town And Country Burgundy,1979 Chrysler LeBaron Town and Country Burgundy,odd capitals
+73331CRM,1979 Chrysler Lebaron Town & Country Cream,1979 Chrysler LeBaron Town & Country Cream,odd capitals
+76652,2019 Ford F-150 Lariat Supercrew Mexico Policia Federal Police – Blue,2019 Ford F-150 Lariat Supercrew Mexico Policia Federal Police Blue,stray dash
+76653,2019 Ram 1500 Laramie Crew Cab Police Policia Ciudad De Mexico – White,2019 Ram 1500 Laramie Crew Cab Police Policia Ciudad De Mexico White,stray dash
+76654,2017 Chevrolet Silverado 1500 LT Z71 Crew Cab Guardia Nacional – White,2017 Chevrolet Silverado 1500 LT Z71 Crew Cab Guardia Nacional White,stray dash
+76994,2022 Ford Police Interceptor Utility Los Angeles Police Department LAPD Black /,2022 Ford Police Interceptor Utility Los Angeles Police Department LAPD Black / White,cut-off ending
+76997,2019 RAM 1500 Laramine Crew Cab - California Highway Patrol - Black - 1-27,2019 RAM 1500 Laramie Crew Cab - California Highway Patrol - Black,"typo, scale left in"
+79027GRN,1948 Chevrolet Aereosedan Fleetside Lowrider - Two Tone Green (Get Low),1948 Chevrolet Aerosedan Fleetline Lowrider - Two Tone Green (Get Low),typos (the car is the Aerosedan Fleetline)
+79027PU,1948 Chevrolet Aereosedan Fleetside Lowrider - Two Tone Purple (Get Low),1948 Chevrolet Aerosedan Fleetline Lowrider - Two Tone Purple (Get Low),typos (the car is the Aerosedan Fleetline)
+79032TUR,1957 Chevrolet 3100 Stepside Pickup Truck Lowrider Turquoise Metallic Pickup,1957 Chevrolet 3100 Stepside Pickup Truck Lowrider Turquoise Metallic,doubled word (Pickup)
+79071BL,1955 GMC Blue Chip Pickup Truck Matt Blue Rusted Pickup,1955 GMC Blue Chip Pickup Truck Matt Blue Rusted,doubled word (Pickup)
+79135GRN,1958 Chevrolet Apache Fleetside Pickup Truck Off Road Green Pickup,1958 Chevrolet Apache Fleetside Pickup Truck Off Road Green,doubled word (Pickup)
+79343R,VW T1 Doppelkabine Pritsche Red,VW T1 Double Cab Pickup Red,German words
+79361S,2019 GMC Sierra 1500 SLT Crew Cab Pickup Truck - Silver Metallic Pickup,2019 GMC Sierra 1500 SLT Crew Cab Pickup Truck - Silver Metallic,doubled word (Pickup)
+79363R,2019 Ford F-150 Lariat Crew Cab Pickup Truck - Red Pickup,2019 Ford F-150 Lariat Crew Cab Pickup Truck - Red,doubled word (Pickup)
+79363W,2019 Ford F-150 Lariat Crew Cab Pickup Truck - White Pickup,2019 Ford F-150 Lariat Crew Cab Pickup Truck - White,doubled word (Pickup)
+79377CRM,1931 Ford AA Pickup Truck Cream And Black Pickup,1931 Ford AA Pickup Truck Cream And Black,doubled word (Pickup)
+79377GRN,1931 Ford AA Pickup Truck Dark Green and Black Pickup,1931 Ford AA Pickup Truck Dark Green and Black,doubled word (Pickup)
+79383W,1957 GMC Blue Chip Pickup Truck White Timeless Legends Pickup,1957 GMC Blue Chip Pickup Truck White Timeless Legends,doubled word (Pickup)
+79384BL,1972 Ford F-100 Pickup Blue Timeless Legends Pickup,1972 Ford F-100 Pickup Blue Timeless Legends,doubled word (Pickup)
+79392BK,2025 Chevrolet Tahoe Z71 – Black,2025 Chevrolet Tahoe Z71 Black,stray dash
+79532,2011 Dodge Charger Pursuit Police White White,2011 Dodge Charger Pursuit Police White,doubled word
+79536,Ford 2015 Police Interceptor Utility Black and White with Flashing Light Bar and Front and Rear Lights and 2,Ford 2015 Police Interceptor Utility Black and White with Flashing Light Bar and Front and Rear Lights,cut-off ending
+79627,2025 Chevrolet Tahoe PPV Los Angeles Police Department with Light and Sound Black /,2025 Chevrolet Tahoe PPV Los Angeles Police Department with Light and Sound Black / White,cut-off ending
+79629,2025 Chevrolet Tahoe PPV California Highway Patrol with Light and Sound Black /,2025 Chevrolet Tahoe PPV California Highway Patrol with Light and Sound Black / White,cut-off ending
+79647,Ford F-100 Pickup Gulf 1956 Pickup,Ford F-100 Pickup Gulf 1956,doubled word (Pickup)
+79655,Web only Volkswagen Beetle Gulf (Light Blue) - 1-24,Volkswagen Beetle Gulf (Light Blue),"shop wording (Web only), scale left in"
+79674,Volkswagen Type 2 T1 Service Pick Truck with Oil Trailer Orange,Volkswagen Type 2 T1 Service Pickup Truck with Oil Trailer Orange,typo
+79676,Volkswagen T1 Pickup Road Service Green White Pickup,Volkswagen T1 Pickup Road Service Green White,doubled word (Pickup)
+79681,1966 VW Volkswagen Beetle Off Road Custom Blue / White,1966 Volkswagen Beetle Off Road Custom Blue / White,doubled make
+79742,1961-1967 Morris Mini Cooper Police - WH,1961-1967 Morris Mini Cooper Police White,colour code left in
+KS-094,Lamborghini LM002 Pro | Classic Off-Road SUV | Buy in India,Lamborghini LM002 Pro,shop wording
+1352,1957 Ford Fairline 500 Skyliner,1957 Ford Fairlane 500 Skyliner,typo
+3593,Mercedes 220 Se Cabrio 1960 Grey/dark Grey,Mercedes 220 SE Cabrio 1960 Grey/Dark Grey,odd capitals
+4257,Audi Quattro A2 Ardennes 1986 #5 Bosch/Bond LE,Audi Quattro A2 Ardennes 1986 #5 Bosch/Bond,shop wording (LE)
+4259,Audi Quattro A1 N.3 Winner Rally Haspengouw 1983 Duez-Lux,Audi Quattro A1 No.3 Winner Rally Haspengouw 1983 Duez-Lux,shop shorthand for the race number
+4475F,Citroen Xsara WRC Gymkhana Grid 2016 #11 Solberg Ref with figure,Citroen Xsara WRC Gymkhana Grid 2016 #11 Solberg with Figure,shop wording (Ref)
+4861,Ford Escort RS 1800 N.2 Historic Rally Killarney 2019 Breen-Nagle,Ford Escort RS 1800 No.2 Historic Rally Killarney 2019 Breen-Nagle,shop shorthand for the race number
+5547,MG Metro 6R4 Topaz Donegal International Rally 2010 #18 D.Bogie ref,MG Metro 6R4 Topaz Donegal International Rally 2010 #18 D.Bogie,shop wording (Ref)
+5557,Subaru WRX Sti Customised Version Black,Subaru WRX STI Customised Version Black,odd capitals
+TSM430536,Audi RS6 Avant 2019 grise (Truescale) e,Audi RS6 Avant 2019 Grey,"French word, other maker name, stray letter"
+YCOMBO64017,Sparky X Porsche 911 GT1 Blue Coral & 1997 D ROHR Exclusive,Sparky X Porsche 911 GT1 Blue Coral & 1997 D Rohr Exclusive,odd capitals
+YCOMBO64028,Porsche 953 1984 Paris-Dakar Rally #175 & #177 Exclusive),Porsche 953 1984 Paris-Dakar Rally #175 & #177 Exclusive,stray bracket
+TOP147C,Ken Block Ford Escort - GYMKHANA TEN,Ken Block Ford Escort - Gymkhana Ten,odd capitals
+TOP147D,Ken Block Ford Escort - GYMKHANA TEN without Tyres,Ken Block Ford Escort - Gymkhana Ten without Tyres,odd capitals
+TS0498,Automibili Pininfarina Battista Geneva 2019 Blue,Automobili Pininfarina Battista Geneva 2019 Blue,typo
+TS0583,2024 IMSA Motul Course de Monterey - #9 McLaren 720 GT3 EVO,2024 IMSA Motul Course de Monterey - #9 McLaren 720S GT3 EVO,model name typo (720)
+UH6645,CLAAS Arion 530 Tractor 2020 Light Green,Claas Arion 530 Tractor 2020 Light Green,odd capitals
+18044BK,Porsche 911 Carrera RS 1973 Black/red,Porsche 911 Carrera RS 1973 Black/Red,odd capitals
+18044GR,Porsche 911 Carrera RS 1973 Green/black,Porsche 911 Carrera RS 1973 Green/Black,odd capitals
+22087CRM,1953 Chevrolet 3100 Pickup Truck Cream -,1953 Chevrolet 3100 Pickup Truck Cream,cut-off ending or stray mark
+22095R,VW T1 Bus 1962 Red White Bus,VW T1 Bus 1962 Red White,doubled word
+22495O,Porsche 911 GT3 RS (Type 997) in orange,Porsche 911 GT3 RS (Type 997) in Orange,colour not capitalised
+22522R,Ford Mustang GT (1967) in red,Ford Mustang GT (1967) in Red,colour not capitalised
+24009YBK,Citroen 2CV (Charleston 1982) in yellow and black,Citroen 2CV (Charleston 1982) in Yellow and Black,colour not capitalised
+24012BK,Mercedes-Benz G-Class Wagon – Black,Mercedes-Benz G-Class Wagon Black,stray dash
+24018GY,Bentley Continental Supersports grey,Bentley Continental Supersports Grey,colour not capitalised
+24064S,"Mercedes Benz 300 SL (W198), silver","Mercedes Benz 300 SL (W198), Silver",colour not capitalised
+24067R,Ford Mustang Boss 429 (1969) in red,Ford Mustang Boss 429 (1969) in Red,colour not capitalised
+24067WBK,Ford Mustang BOSS 429 Black,Ford Mustang Boss 429 Black,odd capitals
+24075B,Pontiac Firebird TransAm (1972) in Blue,Pontiac Firebird Trans Am (1972) in Blue,spacing
+24079BK,"2016 Dodge Charger R/T Black ""NEX "" -",2016 Dodge Charger R/T Black,maker range name remnant (NEX)
+24080W,Porsche 911 GT3 RS in white,Porsche 911 GT3 RS in White,colour not capitalised
+24094W,"Lamborghini Urus White ""NEX """,Lamborghini Urus White,maker range name remnant (NEX)
+24095GY,Aston Martin DBS Superleggera (2019) in grey,Aston Martin DBS Superleggera (2019) in Grey,colour not capitalised
+24099Y,Porsche 911 Carrera 4S in yellow,Porsche 911 Carrera 4S in Yellow,colour not capitalised
+24102W,"Volvo 240 GL White ""NEX """,Volvo 240 GL White,maker range name remnant (NEX)
+24121BK,1963 Mercedes-Benz 600 – Black (NEX),1963 Mercedes-Benz 600 Black,maker range name remnant (NEX)
+24128W,Land Rover Range Rover /Nex,Land Rover Range Rover,maker range name remnant (Nex)
