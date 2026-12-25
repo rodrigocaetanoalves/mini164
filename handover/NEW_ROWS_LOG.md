@@ -10708,3 +10708,7 @@ By Claude Code, on Rodrigo's standing instruction to publish checked rows.
 ## 25 Dec 2026, batch 7: 30 rows (Kyosho 1:64 28, Para64 2)
 
 Kyosho rows from dc.kyosho.com product pages (Mini Car & Book series, MOTN LED models, Kyosho 64 Collection); Para64 PA-55750 and PA-56881 from the maker's own shop. Maker codes, maker photographs. List in handover/batch7_20261225/asia3_batch.csv. Rollback: revert this commit.
+
+## 25 Dec 2026, make corrections: 547 existing rows
+
+Not new rows: the make (marque) of 547 existing cars corrected, from the catalogue quality audit (title names another make, make "Other" where the title starts with a known make, and second spellings merged: Mini to MINI, SEAT to Seat, Gaz to GAZ, iCAR to iCar, Xiaopeng to XPENG). Every row read before applying. Tool builder/apply_marque_fixes.py changes only the make, and only when the current make matches the list. List with old and new values in handover/marque_fixes_20261225/. Rollback: revert this commit (the database publish is an upsert, so the old makes return with it).
