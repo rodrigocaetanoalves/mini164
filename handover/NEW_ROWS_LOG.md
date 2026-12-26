@@ -10814,3 +10814,9 @@ Also: "Ferarri" spelling corrected on five Kyosho and Looksmart titles (handover
 From the European research file, each row checked against the live codes exactly and with punctuation stripped. GP Replicas from the maker's site (codes written GPR-, the 18 "T.R.L" cars filed under Tyrrell, titles in the maker's wording), Looksmart and Tecnomodel from the makers' sites, Wiking from the maker's site (3 N-scale sets), Brekina from ModelCarWorld, the shop brekina.de sends buyers to (1 set). 81 photographs, each looked at; the boxed pictures of GPR-43-13A and GPR-GV02 were left out. Not published: Brumm S2003 and S2004 and Brekina 10227 (kits by their pictures), GPR-167-1C, -1D, -1DWD (may be a second edition of live rows). Released was empty in the source for 59 rows (GP Replicas, Brekina, Wiking) and is published as released.
 
 Also: 08164B, 08173K, 08173R, RC218 make Other to Ferrari; five small title corrections (handover/batch22/).
+
+## 26 Dec 2026: batch 23 (215 rows, four makers new to the catalogue)
+
+Hi-Story 113 (1:43, from shopping-interallied.com, the maker's own shop; 12 listed as pre-order are marked not released), Rai's 50 (1:64 and 1:43) and Gachi Models 12 (1:64), both from hiko7.co.jp, the maker's own site, and California Classics 40 (1:24, the maker's own site, held since batch 21). Each code is the maker's own and was checked against the live codes exactly and with punctuation stripped. 151 pictures, each looked at against its title; CAL24207C and CAL24233B go without (boxed and display-case pictures) and the 62 Rai's and Gachi rows go without (the maker's pictures are 270 px, under the size limit). Rai's and Gachi Models give no release state; published as released.
+
+Held (handover/batch23/batch23_held_one_source.csv): 103 American rows (Greenlight, Jada, ACME, Johnny Lightning, Highway 61) that rest on one wholesale shop only; waiting for a second source.
