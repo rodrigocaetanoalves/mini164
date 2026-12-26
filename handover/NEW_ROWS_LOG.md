@@ -10784,3 +10784,7 @@ Lionel Racing 1,306, Brekina 428, Looksmart 381, Abrex 264 (maker's long code fo
 ## 25 Dec 2026: batch 16 (3,106 rows, ten makers new to the catalogue)
 
 MR Collection 1,461, GP Replicas 560, Premium X 286, Busch 284, IST Models 139, Eligor 129, Milezim 127, Provence Moulage 47, Bizarre 41, CIJ 25, Highway 61 7. Source: each maker's own site (Premium X and IST from ixomodels.com, Milezim and Bizarre from sparkmodel.com, Provence Moulage and CIJ from norev.com, Highway 61 from glcollect.com). Rows: handover/batch16/batch16_final.csv. No photographs yet; they follow after each is looked at. New makers registered in RANGE_OWNER and LINE_ORDER (builder/src/app_prefix.js). Left out: codes another maker already uses, tractors and excavators, hyphen-code GP Replicas rows. catalogue_publish.txt follows in a small commit of its own so the database publish starts by itself.
+
+## 26 Dec 2026: batch 17 (952 rows)
+
+Rietze 662 (new maker, 1:87 buses, vans and emergency vehicles from rietze.de, titles in the maker's German wording; rows whose five-digit number another maker uses are held back) and BBR 290 (variants whose title now tells them apart from their twin, from the maker's own pages: edition size, wheels, display case). Rows: handover/batch17/batch17_final.csv. No photographs yet. Rietze registered in RANGE_OWNER and LINE_ORDER. catalogue_publish.txt follows in its own commit.
