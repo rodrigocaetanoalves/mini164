@@ -10834,3 +10834,11 @@ Also (later the same day): 63 pictures added to batch 24 American rows from shop
 From the European research file, each row checked against the live codes exactly and with punctuation stripped. GP Replicas from the maker's site (GPR- form; GPR-167-1C is the Japanese GP car without the driver figure, -1D and -1DWD the Canadian GP car without and with it), Oxford Diecast from the maker's shop (titles in the maker's wording, as the live rows of the same families are), Wiking and Herpa from the makers' sites (2 Wiking N-scale sets). 49 pictures, each looked at against its title. Rows with no release state at the source were published as released.
 
 Held (handover/batch25/batch25_held_lorries.csv): WSI 50 and IMC Models 31, 1:50 lorry makers the catalogue does not carry; waiting for Rodrigo's decision.
+
+## 26 Dec 2026: batch 26 (87 rows: Rai's 76, Modeler's 5, Car-Nel 4, LCD Models 2) and 3 title fixes
+
+From the Asian research file (asia_batch25.csv), every code checked against the live codes. Rai's and Car-Nel from the maker's distributor Hiko Seven (names from the page's product data, since the title tag is stale on eight pages), Modeler's and LCD Models from Interallied. All 87 have a picture (Hiko's 540 px file), each looked at against its title. Released is 1 where the page gives a release month; the rest were published as released. Rai's unit names are translations of the maker's Japanese.
+
+Title fixes (handover/batch26/batch26_title_fixes.csv): H7432006, H7431604 and H7439509 lost a bracket word in batch 23.
+
+Left out (handover/batch26/batch26_left_out.csv): 40 rows, mostly lorries, buses and riot vehicles, and codes sharing one maker name.
