@@ -10802,3 +10802,9 @@ Kess: 38 at 1:43 and 3 at 1:18 from carmodel.com (the shop of the brand's owner)
 MR Collection, 64 sold-out editions (1:43 and 1:18) from the maker's own site mrcollection.com, codes as the maker writes them. The pages show only "Sold out" for most, so the colour in 57 titles is described from the row's own photograph in plain words (not the maker's paint name); each picture was looked at before publishing. Held (handover/batch20/batch20_held.csv and notes): 13 Collezione Tecnica display pieces, 6 rows that share model and colour with a live row, and BUG01F3, BUG01H5, MR141B whose colour was not clear in the photograph.
 
 Also in this change: 23 title corrections and one make correction (handover/batch20/title_fixes_20.csv, marque_fixes_20.csv), photographs for 41 older Kess rows and for BBR "CAR 14" and "CAR 15".
+
+## 26 Dec 2026: batch 21 (112 rows, 21 makers)
+
+From the American and Asian research files, each row checked against the live codes exactly and with punctuation stripped: Lionel Racing 18 (5 sets), Sun Star 19 (ACME Trading, the US distributor), Kinsmart 9, GCD 8, Universal Hobbies 8, Abrex 7, Shelby Collectibles 5, Greenlight 5, Bburago 5, Shadow 5, MR Collection 5 (the rows settled against their live twins by picture), DCT 4, Tiny 4, Auto World 2 sets, ATS Model 2, Hobby Japan 1, Highway 61, ModelModel, Liomio, Era Car, Vitesse 1 each. 75 have a photograph (each looked at); 37 have none (shipment notices without pictures, pictures too small, or pictures of the real car). Held (handover/batch21/batch21_held.csv): 40 California Classics (new brand, name to settle), 26 Vitesse numbers that are also old Hot Wheels alias numbers, 5 BM Creations with one source; also HJ643008RB and HJ644008RB, whose pictures show a white car against a "Red/Black" title.
+
+Also: "Ferarri" spelling corrected on five Kyosho and Looksmart titles (handover/batch21/title_fixes_21.csv).
