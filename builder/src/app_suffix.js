@@ -3070,7 +3070,7 @@ function _hayFor(d){
     if(d.pnum) s += "\u0000no." + d.pnum;
     const bs = brandsOf(d);
     for(let i = 0; i < bs.length; i++) s += "\u0000" + bs[i];
-    hay = s.toLowerCase();
+    hay = s.toLowerCase().replace(/[\u2018\u2019\u02bc]/g, "'");
     _hayCache.set(d, hay);
   }
   return hay;
@@ -3109,7 +3109,8 @@ function deconfuse(t){
 let _qPlan = null;
 function queryPlan(){
   if(_qPlan && _qPlan.raw === q) return _qPlan;
-  const ql = (q || "").trim().toLowerCase();
+  // Phone keyboards type a curly apostrophe; the catalogue writes a straight one ("Rai's") (26 Dec 2026).
+  const ql = (q || "").trim().toLowerCase().replace(/[\u2018\u2019\u02bc]/g, "'");
    
   const qc = deconfuse(ql);
   
