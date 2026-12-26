@@ -124803,3 +124803,58 @@ S2602|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
 S2623|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
 S5707B|Brumm|Brumm|Fiat|1:43||1|0|0||||0
 SET002|Brumm|Brumm|Fiat|1:43||1|1|0||||0
+18005A|Kess|Kess|Porsche|1:18||1|0|0||||0
+18005B|Kess|Kess|Porsche|1:18||1|0|0||||0
+18005C|Kess|Kess|Porsche|1:18||1|0|0||||0
+43000190|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000250|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000310|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000320|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000350|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000360|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000361|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000420|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000430|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000431|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000440|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000452|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43000453|Kess|Kess|Alfa Romeo|1:43||1|0|0||||0
+43011020|Kess|Kess|Citroën|1:43||1|0|0||||0
+43011031|Kess|Kess|Citroën|1:43||1|0|0||||0
+43022020|Kess|Kess|Autobianchi|1:43||1|0|0||||0
+43022021|Kess|Kess|Autobianchi|1:43||1|0|0||||0
+43022022|Kess|Kess|Autobianchi|1:43||1|0|0||||0
+43034011|Kess|Kess|Dodge|1:43||1|0|0||||0
+43039011|Kess|Kess|Isotta Fraschini|1:43||1|0|0||||0
+43043011|Kess|Kess|Bentley|1:43||1|0|0||||0
+43043021|Kess|Kess|Bentley|1:43||1|0|0||||0
+43053000|Kess|Kess|Plymouth|1:43||1|0|0||||0
+43055001|Kess|Kess|Duesenberg|1:43||1|0|0||||0
+43056071|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056170|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056190|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056210|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056211|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056251|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056272|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056290|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056291|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056320|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056321|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056322|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43056491|Kess|Kess|Ferrari|1:43||1|0|0||||0
+43057002|Kess|Kess|Triumph|1:43||1|0|0||||0
+AS46|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BR003-10|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BR051B|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BR067|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BR067B|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+EF03|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+MI001|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+P014|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+R171-CH|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+R172B-CH|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+R191B-CH|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+R475-01|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+R475-02|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+S0716|Brumm|Brumm|Fiat|1:43||1|0|0||||0
