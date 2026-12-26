@@ -10796,3 +10796,9 @@ Brumm models at 1:43 from the maker's own shop (brummshop.company.site, linked f
 ## 26 Dec 2026: batch 19 (55 rows: Kess 41, Brumm 14)
 
 Kess: 38 at 1:43 and 3 at 1:18 from carmodel.com (the shop of the brand's owner), each product page read for the colour so that no two titles are the same; codes without the KE prefix, as the catalogue writes Kess. Two Riva motor boats left out. Brumm: the second row of ten pairs held from batch 18, told apart from the maker's product pages (open or closed roof, with driver figure, different driver, different car where the shop's list title was copied from the twin), and four held items now identified as cars (BR067, BR067B, MI001, BR003-10). 53 with a photograph, each looked at (MI001 left out: mostly magazines; EF03 too small to use). List: handover/batch19/batch19_final.csv. Rollback: revert this commit and the publish-file commit after it (database rows would stay until removed by hand).
+
+## 26 Dec 2026: batch 20 (64 rows: MR Collection)
+
+MR Collection, 64 sold-out editions (1:43 and 1:18) from the maker's own site mrcollection.com, codes as the maker writes them. The pages show only "Sold out" for most, so the colour in 57 titles is described from the row's own photograph in plain words (not the maker's paint name); each picture was looked at before publishing. Held (handover/batch20/batch20_held.csv and notes): 13 Collezione Tecnica display pieces, 6 rows that share model and colour with a live row, and BUG01F3, BUG01H5, MR141B whose colour was not clear in the photograph.
+
+Also in this change: 23 title corrections and one make correction (handover/batch20/title_fixes_20.csv, marque_fixes_20.csv), photographs for 41 older Kess rows and for BBR "CAR 14" and "CAR 15".
