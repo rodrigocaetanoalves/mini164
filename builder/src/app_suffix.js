@@ -9735,6 +9735,10 @@ function paintProfileEditor(){
 
   async function searchInto(host){
     const rows = many(await rpc("find_collectors", { q: st.q || null, limit_n: 30, offset_n: 0 }));
+    /* With fewer than two letters typed the server returns only your friends, the people you follow and pending requests, never the whole membership. */
+    const short = String(st.q || "").trim().length < 2;
+    if(short) return (rows.length ? `<p class="soc-note" style="margin:0 0 10px">Your friends and the people you follow. Type at least 2 letters to find another collector.</p>` + rows.map(p => personRow(p)).join("")
+                                  : `<p class="soc-none">Type at least 2 letters of a name, a handle, or a make somebody collects.</p>`);
     return rows.length
       ? rows.map(p => personRow(p)).join("")
       : `<p class="soc-none">Nobody by that name. Try part of a name, a handle, or a make
@@ -9755,7 +9759,7 @@ function paintProfileEditor(){
     }, 0);
     return `<p class="soc-h">Find a collector</p>
       <input class="soc-in" id="socq" type="search" placeholder="A name, a handle, or a make they collect" maxlength="60">
-      <p class="soc-note">Every collector here can be found. What they own is a separate
+      <p class="soc-note">Every collector here can be found by name. What they own is a separate
         question and stays theirs: finding somebody does not open their collection.</p>
       <div id="clubresults" style="margin-top:16px">${list}</div>`;
   }
