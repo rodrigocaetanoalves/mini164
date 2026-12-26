@@ -10851,3 +10851,7 @@ Rodrigo's decision of 26 Dec ("Yes, add them") to carry 1:50 lorry makers. From 
 
 - IMC Models 32-0298: its picture was a photograph of the real lorry with a photographer's credit, not the model. Removed with the new builder/remove_photos.py (the opposite of add_photos.py); the row stays, without a picture.
 - 16 Rai's unmarked police cars now say so in the title, "(Unmarked <Colour>)", where the maker's page says the car is unmarked (handover/batch26/batch26_title_fixes2_unmarked.csv).
+
+## 26 Dec 2026: HW84-3290 Hot Wheels Rolls-Royce Phantom II (1 row)
+
+Rodrigo's request after a follower asked about a loose one on Instagram; row prepared by the Cowork session (commit a601575e, built on an older main) and rebuilt here on today's main from its incoming file, unchanged. Mattel toy number 3290 (the UPC 074299032905 on carded examples carries it), first released 1984 (Mainline, also sold on the 1984 Classics card); metalflake light blue with a removable tan roof, clear windscreen, unpainted metal base dated 1982, made in Malaysia, whitewall and blackwall wheel versions. Source: the Hot Wheels wiki versions table. No picture. Later issues of the same toy number (1985 France, 1987, 1989, 1990, 1995 Treasure Hunt 13356, FAO Schwarz 14063) are not added yet. Root publish file in the same commit (one row).
