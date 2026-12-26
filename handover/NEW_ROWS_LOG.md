@@ -10828,3 +10828,9 @@ Rai's 200 more (1:43, hiko7.co.jp, the maker's own site; the English unit names 
 Search: a curly apostrophe typed on a phone now matches the straight one the catalogue writes (app_suffix.js, queryPlan and _hayFor).
 
 Also (later the same day): 63 pictures added to batch 24 American rows from shops whose pictures carry no watermark (handover/batch24/batch24_photo_sources.csv); 8 left without (box-only pictures).
+
+## 26 Dec 2026: batch 25 (87 rows: GP Replicas 38, Oxford Diecast 32, Wiking 16, Herpa 1)
+
+From the European research file, each row checked against the live codes exactly and with punctuation stripped. GP Replicas from the maker's site (GPR- form; GPR-167-1C is the Japanese GP car without the driver figure, -1D and -1DWD the Canadian GP car without and with it), Oxford Diecast from the maker's shop (titles in the maker's wording, as the live rows of the same families are), Wiking and Herpa from the makers' sites (2 Wiking N-scale sets). 49 pictures, each looked at against its title. Rows with no release state at the source were published as released.
+
+Held (handover/batch25/batch25_held_lorries.csv): WSI 50 and IMC Models 31, 1:50 lorry makers the catalogue does not carry; waiting for Rodrigo's decision.
