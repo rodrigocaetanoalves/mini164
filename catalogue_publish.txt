@@ -88250,7 +88250,6 @@ T64S-003-94LM|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
 452661800|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
 452659500|Schuco 1/87|Schuco|Land Rover|1:87||1|0|0||||0
 452661400|Schuco 1/87|Schuco|Hanomag|1:87||1|0|0||||0
-452026600|Schuco|Schuco|Volkswagen|1:64||1|0|0||||0
 452651000|Schuco 1/87|Schuco|Audi|1:87||1|0|0||||0
 452650400|Schuco 1/87|Schuco|Vespa|1:87||1|0|0||||0
 310975|Norev|Norev|Renault|1:64||1|0|0||||0
