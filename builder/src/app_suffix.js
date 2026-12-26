@@ -3194,7 +3194,7 @@ function matchesQ(d){
   if(P.canon && String(d.n).toUpperCase() === P.canon) return true;
   
 
-  if(P.numSearch && _numFor(d).includes(P.qa)) return true;
+  if(P.numSearch && !(P.makerWord && !/\d/.test(ql)) && _numFor(d).includes(P.qa)) return true;
    
   if(P.seenAs && _numFor(d) === P.seenAs) return true;
   
