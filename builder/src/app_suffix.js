@@ -5227,8 +5227,8 @@ function openCard(i){
     const _fx=d.sh.some(r=>r[5]);
     const _in=[...d.sh].sort((a,b)=>a[1]-b[1]).map(([nm,pr,url,ck,fl,fx])=>
       `<a class="shop" href="${url}" target="_blank" rel="noopener"><span class="nm">${nm}${shopChecked(ck,fl)}</span><span class="pr"${fx?` title="${fxTitle(fx)}"`:""}>${shopMoney(pr,"GBP")}<span class="fxs" aria-hidden="true">${fx?"*":""}</span>${CUR!=="GBP"?`<span class='est'>≈ ${money(pr)}</span>`:""}</span><span class="go">open ↗</span></a>`).join("");
-    const _out=_x.map(([nm,url,ck])=>
-      `<a class="shop off" href="${url}" target="_blank" rel="noopener"><span class="nm">${nm}<span class="chk">not in stock at last check${ck?", "+shopDay(ck):""}</span></span><span class="pr">no price</span><span class="go">open ↗</span></a>`).join("");
+    const _out=_x.map(([nm,url,ck,fl])=>
+      `<a class="shop off" href="${url}" target="_blank" rel="noopener"><span class="nm">${nm}<span class="chk">${fl==="old"?"not re-checked"+(ck?" since "+shopDay(ck):" lately")+", open the shop to see":"not in stock at last check"+(ck?", "+shopDay(ck):"")}</span></span><span class="pr">no price</span><span class="go">open ↗</span></a>`).join("");
     const _fn=_fx?`<p class="sub shopfx" style="font-size:11.5px;color:var(--tx3);margin:6px 0 0">* Converted to pounds from the shop's own currency</p>`:"";
     if(d.sh.length) return _hd+'<div class="shops">'+_in+_out+'</div>'+_fn;
     return _hd+`<p class="sub" style="font-size:12.5px;color:var(--tx2);margin:0">None of the ${shopN()} tracked shops has this in stock. ${d.s===1?"It is an eBay hunt.":"It is not released yet."}</p>`+(_out?'<div class="shops">'+_out+'</div>':"");
@@ -13428,6 +13428,18 @@ function applyPrices(j){
     SHOP_CK[shop]=s.checked||null; SHOP_CK_LOADED=true;
     const usable=s.ok||(s.fx&&s.stale&&s.in);
     if(!usable){
+      /* A shop that cannot be read and was last read over 30 days ago is no longer shown as in stock: its rows move to the not-in-stock list with their own wording, so they stop counting as buyable or cheapest. */
+      const _asof=s.asof||s.checked||null;
+      const _old=!_asof||(Date.now()-Date.parse(_asof+"T12:00:00Z"))/864e5>30;
+      if(_old){
+        for(const d of DATA){
+          if(!d.sh||!d.sh.length||!d.sh.some(r=>r[0]===shop)) continue;
+          const r0=d.sh.find(r=>r[0]===shop);
+          d.sh=d.sh.filter(r=>r[0]!==shop);
+          d.shx=(d.shx||[]).filter(r=>r[0]!==shop).concat([[shop,r0[2],_asof,"old"]]); n++;
+        }
+        continue;
+      }
       for(const d of DATA){
         if(!d.sh||!d.sh.length) continue;
         if(d.sh.some(r=>r[0]===shop)){ d.sh=d.sh.map(r=>r[0]===shop?[r[0],r[1],r[2],s.asof||s.checked||null,"skip"]:r); n++; }
@@ -13453,10 +13465,52 @@ function applyPrices(j){
   }
   return n;
 }
+function _shSig(d){ const r=d.sh||[]; return r.length?r.length+":"+Math.min.apply(null,r.map(x=>x[1])):""; }
 function loadPrices(){
   fetch(PRICES_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{
-    if(!j||!applyPrices(j)) return;
-    try{ if(typeof clearSearchCache==="function") clearSearchCache(); recount(); render(); paintFilters(); }catch(e){}
+    if(!j) return;
+    /* Live prices arrive after first paint. Keep the member where they are: no jump back to the top of a list they have scrolled or extended, and an open car page gets the new shop rows without losing what is typed, its place or its photo. */
+    const g=document.getElementById("grid");
+    const drawn=g?Array.from(g.querySelectorAll("article.c[data-i]")):[];
+    const sig=new Map();
+    try{ for(const el of drawn){ const d=current[+el.dataset.i]; if(d) sig.set(el,_shSig(d)); } }catch(e){}
+    if(!applyPrices(j)) return;
+    try{
+      if(typeof clearSearchCache==="function") clearSearchCache();
+      const m=document.getElementById("mask");
+      const openD=(m&&m.classList.contains("on")&&typeof OPEN_AT!=="undefined"&&OPEN_AT>-1)?current[OPEN_AT]:null;
+      const deep=(typeof shownN!=="undefined"&&shownN>pageStep())||(window.scrollY||0)>600;
+      recount();
+      if(!deep&&!openD) render();
+      else{
+        let ch=0;
+        for(const el of drawn){
+          const i=+el.dataset.i, d=current[i];
+          if(!d||!el.isConnected||d.n!==el.dataset.n||sig.get(el)===_shSig(d)) continue;
+          el.outerHTML=card(d,i); ch++;
+        }
+        if(ch&&typeof queuePhotos==="function") queuePhotos();
+      }
+      paintFilters();
+      if(openD){
+        const typed=Array.from(m.querySelectorAll("input,textarea,select")).some(el=>el===document.activeElement||(typeof el.defaultValue==="string"&&el.type!=="checkbox"&&el.type!=="radio"&&el.value!==el.defaultValue));
+        const i=current.indexOf(openD);
+        if(!typed&&i>-1){
+          const path=el=>{ const a=[]; while(el&&el!==m){ a.unshift(Array.prototype.indexOf.call(el.parentNode.children,el)); el=el.parentNode; } return a; };
+          const tops=[m].concat(Array.from(m.querySelectorAll("*"))).filter(el=>el.scrollTop>0).map(el=>[path(el),el.scrollTop]);
+          const at=GAL.n===openD.n?GAL.at:0;
+          openCard(i);
+          if(at>0&&GAL.n===openD.n&&at<GAL.shots.length) galShow(at);
+          /* openCard fills the page in over the next few hundred ms, so put the place and the photo back a few times, and stop as soon as the member touches the page. */
+          let live=true; const stop=()=>{ live=false; };
+          ["wheel","touchstart","keydown","pointerdown"].forEach(ev=>m.addEventListener(ev,stop,{once:true,passive:true,capture:true}));
+          const back=()=>{ if(!live||!m.classList.contains("on")||current[OPEN_AT]!==openD) return;
+            if(at>0&&GAL.n===openD.n&&GAL.at!==at&&at<GAL.shots.length) galShow(at);
+            for(const [pa,t] of tops){ let el=m; for(const k of pa){ el=el&&el.children[k]; } if(el&&el.scrollTop!==t) el.scrollTop=t; } };
+          back(); [0,80,200,400,800].forEach(ms=>setTimeout(back,ms));
+        }
+      }
+    }catch(e){ try{ console.warn("prices refresh",e); }catch(_){} }
   }).catch(()=>{});
 }
 setTimeout(loadPrices,0);
