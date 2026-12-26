@@ -10826,3 +10826,5 @@ Held (handover/batch23/batch23_held_one_source.csv): 103 American rows (Greenlig
 Rai's 200 more (1:43, hiko7.co.jp, the maker's own site; the English unit names are our translations, the maker's Japanese name is in the research file), and 71 American rows that a second shop confirms with the same code for the same car (Greenlight 41, Jada 24, Highway 61 5 written HWY- as the live rows are, ACME 1), plus Hobby Japan HJ643008RB and HJ644008RB with their own pictures. Only those two rows have a picture: the Rai's pictures are under the size limit and the Toy Wonders pictures carry the shop's watermark. Held: 32 American rows with no second source (handover/batch24/).
 
 Search: a curly apostrophe typed on a phone now matches the straight one the catalogue writes (app_suffix.js, queryPlan and _hayFor).
+
+Also (later the same day): 63 pictures added to batch 24 American rows from shops whose pictures carry no watermark (handover/batch24/batch24_photo_sources.csv); 8 left without (box-only pictures).
