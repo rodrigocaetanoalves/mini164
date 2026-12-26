@@ -10859,3 +10859,7 @@ Rodrigo's request after a follower asked about a loose one on Instagram; row pre
 ## 26 Dec 2026: batch 28, 775 lorries (WSI 599, IMC Models 176)
 
 Rodrigo's yes to 1:50 lorry makers. Codes are the makers' own article numbers, each row from the maker's own page (handover/batch28/batch28_rows.csv). All 1:50 except IMC 70-1003 (1:32) and 31-0163 (1:87), both checked on the maker's page; IMC 32-0183 is a set of two (k 1). 553 rows have the maker's picture of the model. 222 pictures were not used because they are photographs of the real lorry or design drawings, not the model (handover/batch28/batch28_pictures_not_used.txt); those rows go without a picture. Rows the maker has only announced are marked not released.
+
+## 26 Dec 2026: TBC-SCANIA, BRRRRT Scania S730 V8 RC Truck, The Boring Concept x The Scale Lab (1 row, new maker)
+
+Rodrigo's yes ("Add it") after a follower's Instagram haul. BRRRRT is new to the catalogue and this is a 1:64 radio-control truck, not a diecast. Code TBC-SCANIA is the maker's own stock code on its own page, https://brrrrt.com/products/tbc-the-scale-lab-limited-edition-scania-s730-v8-rc-truck (officially licensed Scania, Boring White livery, number 33, container trailer, limited edition). Picture is the maker's own (carries the maker's logo), looked at against the title and the follower's box. Root publish file in the same commit (one row).
