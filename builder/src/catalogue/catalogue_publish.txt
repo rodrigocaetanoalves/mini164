@@ -126640,3 +126640,4 @@ HW84-3290|Mainline|Hot Wheels|Rolls-Royce|1:64|Mainline / Classics|1|0|0||||0
 70-1003|IMC Models|IMC Models|DAF|1:32||1|0|0||||0
 80-1031|IMC Models|IMC Models|Scania|1:50||1|0|0||||0
 80-1032|IMC Models|IMC Models|Scania|1:50||1|0|0||||0
+TBC-SCANIA|BRRRRT|BRRRRT|Scania|1:64||1|0|0||||0
