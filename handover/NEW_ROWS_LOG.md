@@ -10788,3 +10788,7 @@ MR Collection 1,461, GP Replicas 560, Premium X 286, Busch 284, IST Models 139, 
 ## 26 Dec 2026: batch 17 (952 rows)
 
 Rietze 662 (new maker, 1:87 buses, vans and emergency vehicles from rietze.de, titles in the maker's German wording; rows whose five-digit number another maker uses are held back) and BBR 290 (variants whose title now tells them apart from their twin, from the maker's own pages: edition size, wheels, display case). Rows: handover/batch17/batch17_final.csv. No photographs yet. Rietze registered in RANGE_OWNER and LINE_ORDER. catalogue_publish.txt follows in its own commit.
+
+## 26 Dec 2026: batch 18 (171 rows, Brumm 1:43)
+
+Brumm models at 1:43 from the maker's own shop (brummshop.company.site, linked from brumm.it), codes as the maker writes them, titles in the maker's wording with words in capitals set to normal case. 6 sets. 166 with the maker's photograph, each looked at on a contact sheet (2 left out: box only; 3 could not be fetched). Held back, in handover/batch18/batch18_held.csv: 10 rows whose title equals another row's, 2 kits, a driver figure, a T-shirt bundle, a transporter set, two fantasy cars with no marque, an item with no title, a model that is not a car, one unclear item. List: handover/batch18/batch18_final.csv. Rollback: revert this commit and the publish-file commit after it (database rows would stay until removed by hand).
