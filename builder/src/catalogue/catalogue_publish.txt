@@ -90649,7 +90649,7 @@ PR640564|Pop Race|Pop Race|Porsche|1:64|Gravity UK 2026 exclusive, limited to 99
 PR640567|Pop Race|Pop Race|Other|1:64|Figure set|0|1|0||||0
 PRB003|Pop Race|Pop Race|Porsche|1:64|Event exclusive|1|0|0||||0
 KS-078-446|GCD|GCD|MINI|1:64||1|0|0||||0
-80442447939|Maisto|Maisto|MINI|||1|0|0||||0
+80442447939|Maisto|Maisto|MINI|1:43||1|0|0||||0
 HW26-JKX79|Themed Automotive|Hot Wheels|Lamborghini|1:64|Exotics|1|0|0||||0
 HW27-JNX35|Mainline|Hot Wheels|Ferrari|1:64|Ferrari|1|0|0||||0
 HW27-JPD10|Mainline|Hot Wheels|Other|1:64|HW Hall Of Famers|1|0|0||||0
@@ -90658,9 +90658,9 @@ JHN37|Matchbox|Matchbox|Audi|1:64||1|0|0||||0
 JHN40|Matchbox|Matchbox|Audi|1:64||1|0|0||||0
 JKF08|Matchbox|Matchbox|Cadillac|1:64||1|0|0||||0
 JKK49|Matchbox|Matchbox|Chevrolet|1:64|The Movie|1|0|0||||0
-MAI-PB-BMW-3.0CSL-HOMMAGE|Maisto|Maisto|BMW|||1|0|0||||0
-MAI-PB-BMW-M6|Maisto|Maisto|BMW|||1|0|0||||0
-MAI-PB-BMW-X6M|Maisto|Maisto|BMW|||1|0|0||||0
+MAI-PB-BMW-3.0CSL-HOMMAGE|Maisto|Maisto|BMW|1:43||1|0|0||||0
+MAI-PB-BMW-M6|Maisto|Maisto|BMW|1:43||1|0|0||||0
+MAI-PB-BMW-X6M|Maisto|Maisto|BMW|1:43||1|0|0||||0
 HW25-JBY86|Themed Automotive|Hot Wheels|Porsche|1:64||1|0|0||||0
 HW25-JBY87|Themed Automotive|Hot Wheels|Ford|1:64||1|0|0||||0
 HW25-JBY88|Themed Automotive|Hot Wheels|Fiat|1:64||1|0|0||||0
