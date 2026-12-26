@@ -10863,3 +10863,7 @@ Rodrigo's yes to 1:50 lorry makers. Codes are the makers' own article numbers, e
 ## 26 Dec 2026: TBC-SCANIA, BRRRRT Scania S730 V8 RC Truck, The Boring Concept x The Scale Lab (1 row, new maker)
 
 Rodrigo's yes ("Add it") after a follower's Instagram haul. BRRRRT is new to the catalogue and this is a 1:64 radio-control truck, not a diecast. Code TBC-SCANIA is the maker's own stock code on its own page, https://brrrrt.com/products/tbc-the-scale-lab-limited-edition-scania-s730-v8-rc-truck (officially licensed Scania, Boring White livery, number 33, container trailer, limited edition). Picture is the maker's own (carries the maker's logo), looked at against the title and the follower's box. Root publish file in the same commit (one row).
+
+## 26 Dec 2026: seven UD Quon rows given the make UD Trucks
+
+GCD KS-099-797, KS-099-853, KS-110-860 and MotorHelix M61205, M61206, M61212DZ-JZ were "Other"; MotorHelix M61216DZ-WT ("LB Trucks UD Quon Head") was "Porsche". All are UD Trucks Quon lorries by their titles. By builder/apply_marque_fixes.py (handover/batch28/ud_quon_marque_fixes.csv). Root publish file in the same commit (7 lines changed, count unchanged).
