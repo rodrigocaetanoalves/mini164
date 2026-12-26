@@ -10846,3 +10846,8 @@ Left out (handover/batch26/batch26_left_out.csv): 40 rows, mostly lorries, buses
 ## 26 Dec 2026: batch 27 (81 rows: WSI 50, IMC Models 31), two makers new to the catalogue
 
 Rodrigo's decision of 26 Dec ("Yes, add them") to carry 1:50 lorry makers. From the makers' own sites (wsi-models.com, imcmodels.eu), maker's article numbers as codes, every code checked against the live codes. All 81 have the maker's own picture, each looked at against its title. WSI: tractor units shown as Available. IMC: 23 released (22 of them sold out in the maker's archive), 8 announced. WSI titles are vehicle then operator; IMC titles are the maker's own headings. Several IMC rows are a lorry with its trailer.
+
+## 26 Dec 2026: one picture removed, 16 Rai's titles corrected
+
+- IMC Models 32-0298: its picture was a photograph of the real lorry with a photographer's credit, not the model. Removed with the new builder/remove_photos.py (the opposite of add_photos.py); the row stays, without a picture.
+- 16 Rai's unmarked police cars now say so in the title, "(Unmarked <Colour>)", where the maker's page says the car is unmarked (handover/batch26/batch26_title_fixes2_unmarked.csv).
