@@ -8850,9 +8850,6 @@ function drawBadges(){
   
 
   let html = '<div class="bhead">'
-   + '<p class="sub">Every badge is a rule with a number behind it. Nothing is awarded by hand '
-   + 'except the honours at the foot of the page, and a badge you have earned stays earned '
-   + 'even if the car leaves the shelf.</p>'
    + '<div class="btiers">' + BADGE_TIER_ORDER.map(t =>
       '<span class="btchip bt-' + t + '"><i></i>' + esc(BADGE_TIERS[t].name) + ' <b>' + (byTier[t]||0) + '</b></span>'
      ).join("") + '</div>'
