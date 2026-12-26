@@ -125121,3 +125121,218 @@ WK033602|Wiking|Wiking|Other|1:87||1|0|0||||0
 WK090302|Wiking|Wiking|Other|1:160||1|1|0||||0
 WK091104|Wiking|Wiking|Other|1:160||1|1|0||||0
 WK091307|Wiking|Wiking|Other|1:160||1|1|0||||0
+CAL24205A|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24205B|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24205C|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24206A|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24206C|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24206E|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24207A|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24207B|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24207C|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24208B|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24208C|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24208D|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24208E|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24209A|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24209B|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24209C|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24209D|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24209E|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24210A|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24210B|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24210E|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24211A|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24211B|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24211C|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24212B|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24214A|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24215A|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24215B|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24215C|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24215D|California Classics|California Classics|Ford|1:24||1|0|0||||0
+CAL24216A|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24216B|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24216E|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24216F|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24223A|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24223B|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24223C|California Classics|California Classics|Chevrolet|1:24||1|0|0||||0
+CAL24230A|California Classics|California Classics|Volkswagen|1:24||1|0|0||||0
+CAL24233A|California Classics|California Classics|Fiat|1:24||1|0|0||||0
+CAL24233B|California Classics|California Classics|Fiat|1:24||1|0|0||||0
+GM64001BK|Gachi Models|Gachi Models|Mitsubishi|1:64||1|0|0||||0
+GM64001RE|Gachi Models|Gachi Models|Mitsubishi|1:64||1|0|0||||0
+GM64001SL|Gachi Models|Gachi Models|Mitsubishi|1:64||1|0|0||||0
+GM64001WH|Gachi Models|Gachi Models|Mitsubishi|1:64||1|0|0||||0
+GM64002BK|Gachi Models|Gachi Models|Nissan|1:64||1|0|0||||0
+GM64002RE|Gachi Models|Gachi Models|Nissan|1:64||1|0|0||||0
+GM64002SL|Gachi Models|Gachi Models|Nissan|1:64||1|0|0||||0
+GM64002WH|Gachi Models|Gachi Models|Nissan|1:64||1|0|0||||0
+GM64003BK|Gachi Models|Gachi Models|Toyota|1:64||1|0|0||||0
+GM64003RE|Gachi Models|Gachi Models|Toyota|1:64||1|0|0||||0
+GM64003SL|Gachi Models|Gachi Models|Toyota|1:64||1|0|0||||0
+GM64003WH|Gachi Models|Gachi Models|Toyota|1:64||1|0|0||||0
+H7431308|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7431806|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432010|Rai's|Rai's|Nissan|1:43||1|0|0||||0
+H7432011|Rai's|Rai's|Nissan|1:43||1|0|0||||0
+H7432201|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432202|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432203|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432206|Rai's|Rai's|Nissan|1:43||1|0|0||||0
+H7432302|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432303|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432304|Rai's|Rai's|Nissan|1:43||1|0|0||||0
+H7432306|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432307|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432401|Rai's|Rai's|Nissan|1:43||1|0|0||||0
+H7432402|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432501|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432502|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7432503|Rai's|Rai's|Toyota|1:43||1|0|0||||0
+H7438403|Rai's|Rai's|Nissan|1:43||1|0|0||||0
+H7640001|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640002|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640004|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640006|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640008|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640010|Rai's|Rai's|Nissan|1:64||1|0|0||||0
+H7640011|Rai's|Rai's|Mazda|1:64||1|0|0||||0
+H7640012|Rai's|Rai's|Honda|1:64||1|0|0||||0
+H7640013|Rai's|Rai's|Nissan|1:64||1|0|0||||0
+H7640014|Rai's|Rai's|Nissan|1:64||1|0|0||||0
+H7640015|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640016|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640017|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640018|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640019|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640020|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640021|Rai's|Rai's|Mazda|1:64||1|0|0||||0
+H7640022|Rai's|Rai's|Mazda|1:64||1|0|0||||0
+H7640023|Rai's|Rai's|Honda|1:64||1|0|0||||0
+H7640024|Rai's|Rai's|Mitsubishi|1:64||1|0|0||||0
+H7640025|Rai's|Rai's|Mitsubishi|1:64||1|0|0||||0
+H7640026|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640027|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640028|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640039|Rai's|Rai's|Nissan|1:64||1|0|0||||0
+H7640040|Rai's|Rai's|Nissan|1:64||1|0|0||||0
+H7640041|Rai's|Rai's|Nissan|1:64||1|0|0||||0
+H7640042|Rai's|Rai's|Honda|1:64||1|0|0||||0
+H7640043|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640044|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+H7640045|Rai's|Rai's|Toyota|1:64||1|0|0||||0
+HS136BL|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS136RE|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS136TI|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS137BK|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS137DB|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS137GY|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS137SL|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS137WH|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS138GY|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS138SL|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS138TI|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS330BK|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS330KH|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS331WH|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS332BL|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS332RE|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS333KH|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS346GY|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS346WH|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS347BK|Hi-Story|Hi-Story|Other|1:43||1|0|0||||0
+HS347BL|Hi-Story|Hi-Story|Other|1:43||1|0|0||||0
+HS347RE|Hi-Story|Hi-Story|Other|1:43||1|0|0||||0
+HS359PG|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS376RE|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS402WH|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS415SL|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS416BK|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS416DB|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS419BK|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS419RE|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS419SL|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS419WH|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS421BL|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS421GR|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS421OR|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS422BK|Hi-Story|Hi-Story|Nissan|1:43||1|0|0||||0
+HS422RE2|Hi-Story|Hi-Story|Nissan|1:43||1|0|0||||0
+HS422WH|Hi-Story|Hi-Story|Nissan|1:43||1|0|0||||0
+HS423BK|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS425WH|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS430BK|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS431BL|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS431GR|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS431WH|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS431YE|Hi-Story|Hi-Story|Daihatsu|1:43||1|0|0||||0
+HS432BL|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS433SL|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS447BK|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS447RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS457RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS467GR|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS472BK|Hi-Story|Hi-Story|Isuzu|1:43||1|0|0||||0
+HS473SL|Hi-Story|Hi-Story|Mitsubishi|1:43||1|0|0||||0
+HS474GR|Hi-Story|Hi-Story|Mitsubishi|1:43||1|0|0||||0
+HS476BK|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS482GY|Hi-Story|Hi-Story|Suzuki|1:43||1|0|0||||0
+HS483WH|Hi-Story|Hi-Story|Honda|1:43||1|0|0||||0
+HS484BG|Hi-Story|Hi-Story|Honda|1:43||1|0|0||||0
+HS489WHS|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS495GY|Hi-Story|Hi-Story|Mitsubishi|1:43||1|0|0||||0
+HS496SL|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS501BL|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS505BL|Hi-Story|Hi-Story|Mitsubishi|1:43||1|0|0||||0
+HS511GY|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS512GY|Hi-Story|Hi-Story|Subaru|1:43||1|0|0||||0
+HS519RE|Hi-Story|Hi-Story|Suzuki|1:43||1|0|0||||0
+HS527RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS541|Hi-Story|Hi-Story|Mitsubishi|1:43||1|0|0||||0
+HS547AG|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS547MG|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS547RE|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS562AG|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS562BK|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS562MG|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS562PG|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS562RE|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS562WH|Hi-Story|Hi-Story|Mazda|1:43||1|0|0||||0
+HS563BL|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS563GR|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS564OR|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS565RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS565WH|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS566GR|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS567YE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS573BK|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS573GY|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS573RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS573WH|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS573WP|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS574BK|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS574GY|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS574RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS574WH|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS574WP|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS575BK|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS575BL|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS575GY|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS575RE|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS575WH|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS576|Hi-Story|Hi-Story|Toyota|1:43||0|0|0||||0
+HS577|Hi-Story|Hi-Story|Toyota|1:43||1|0|0||||0
+HS578|Hi-Story|Hi-Story|Toyota|1:43||0|0|0||||0
+HS579|Hi-Story|Hi-Story|Toyota|1:43||0|0|0||||0
+HS580|Hi-Story|Hi-Story|Toyota|1:43||0|0|0||||0
+HS586AG|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS586BK|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS586BL|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS586MG|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS586PG|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS586RE|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS586WH|Hi-Story|Hi-Story|Mazda|1:43||0|0|0||||0
+HS587BG|Hi-Story|Hi-Story|Mitsubishi|1:43||1|0|0||||0
+HS592GY|Hi-Story|Hi-Story|Toyota|1:43||0|0|0||||0
