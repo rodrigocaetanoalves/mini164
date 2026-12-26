@@ -95518,9 +95518,9 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 08151K|Kyosho Original|Kyosho|Lotus|1:18||1|0|0||||0
 08151W|Kyosho Original|Kyosho|Lotus|1:18||1|0|0||||0
 08163R|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
-08164B|Kyosho Original|Kyosho|Other|1:18||1|0|0||||0
-08173K|Kyosho Original|Kyosho|Other|1:18||1|0|0||||0
-08173R|Kyosho Original|Kyosho|Other|1:18||1|0|0||||0
+08164B|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
+08173K|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
+08173R|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
 08173Y|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
 08182Y|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
 08311B|Kyosho Original|Kyosho|Lamborghini|1:18||1|0|0||||0
@@ -102576,7 +102576,7 @@ RC199|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC201|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC202|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC203|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC218|Looksmart|Looksmart|Other|1:43||1|0|0||||0
+RC218|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC224|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 SET01|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 SET02|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
@@ -125033,3 +125033,91 @@ WXX2665BYARD|Lionel Racing|Lionel Racing|Chevrolet|1:64||1|1|0||||0
 WXX2665BYARDAUT|Lionel Racing|Lionel Racing|Chevrolet|1:64||1|1|0||||0
 Z252465HOFVS|Lionel Racing|Lionel Racing|Ford|1:64||1|0|0||||0
 Z272623HOFVS|Lionel Racing|Lionel Racing|Ford|1:24||0|0|0||||0
+18255|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+20136|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20139|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20436|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20475|Brekina|Brekina|Opel|1:87||1|0|0||||0
+33556|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+90500|Brekina|Brekina|Dodge|1:87||1|1|0||||0
+GPR-089A|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-089B|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-089C|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-089D|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-118B|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-118D|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-12-14A|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-14B|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-14C|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-14D|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-15A|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-15B|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-15C|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-15D|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-15E|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-19A|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-19B|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-19C|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-19D|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-20A|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-20B|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-20C|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-20D|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-12-20H|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-142A|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-142AWD|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-142B|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-142BWD|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-145A|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-145AWD|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-145B|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-145BWD|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-21A|GP Replicas|GP Replicas|Alfa Romeo|1:18||1|0|0||||0
+GPR-21B|GP Replicas|GP Replicas|Alfa Romeo|1:18||1|0|0||||0
+GPR-21C|GP Replicas|GP Replicas|Alfa Romeo|1:18||1|0|0||||0
+GPR-21D|GP Replicas|GP Replicas|Alfa Romeo|1:18||1|0|0||||0
+GPR-29A|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-29B|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-43-13A|GP Replicas|GP Replicas|Ferrari|1:43||1|0|0||||0
+GPR-43-13B|GP Replicas|GP Replicas|Ferrari|1:43||1|0|0||||0
+GPR-43-32D|GP Replicas|GP Replicas|Ferrari|1:43||1|0|0||||0
+GPR-68A|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-68B|GP Replicas|GP Replicas|Tyrrell|1:18||1|0|0||||0
+GPR-83A|GP Replicas|GP Replicas|Alfa Romeo|1:18||1|0|0||||0
+GPR-83B|GP Replicas|GP Replicas|Alfa Romeo|1:18||1|0|0||||0
+GPR-GV02|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+LS054|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS175|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS176B|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS176SE|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS177A|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS177B|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS178|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS179|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS207A|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS349|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS360A|Looksmart|Looksmart|Porsche|1:43||1|0|0||||0
+LS421A|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS421B|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS421D|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS421E|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS421F|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS515|Looksmart|Looksmart|Lamborghini|1:43||1|0|0||||0
+TM18-369B|Tecnomodel|Tecnomodel|Toleman|1:18||1|0|0||||0
+TM18-398A|Tecnomodel|Tecnomodel|March|1:18||0|0|0||||0
+TM18-398B|Tecnomodel|Tecnomodel|March|1:18||0|0|0||||0
+TM18-398C|Tecnomodel|Tecnomodel|March|1:18||0|0|0||||0
+TM18-398D|Tecnomodel|Tecnomodel|March|1:18||0|0|0||||0
+TM18-398E|Tecnomodel|Tecnomodel|March|1:18||0|0|0||||0
+TM18-407C|Tecnomodel|Tecnomodel|Ferrari|1:18||0|0|0||||0
+TM18-407D|Tecnomodel|Tecnomodel|Ferrari|1:18||0|0|0||||0
+TM18-407E|Tecnomodel|Tecnomodel|Ferrari|1:18||0|0|0||||0
+TM18-431B|Tecnomodel|Tecnomodel|BRM|1:18||0|0|0||||0
+TM18-431C|Tecnomodel|Tecnomodel|BRM|1:18||0|0|0||||0
+TMD18-318A|Tecnomodel|Tecnomodel|Ferrari|1:18||1|0|0||||0
+TMD18-441A|Tecnomodel|Tecnomodel|Toleman|1:18||1|0|0||||0
+WK033601|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK033602|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK090302|Wiking|Wiking|Other|1:160||1|1|0||||0
+WK091104|Wiking|Wiking|Other|1:160||1|1|0||||0
+WK091307|Wiking|Wiking|Other|1:160||1|1|0||||0
