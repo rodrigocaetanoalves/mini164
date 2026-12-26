@@ -10867,3 +10867,7 @@ Rodrigo's yes ("Add it") after a follower's Instagram haul. BRRRRT is new to the
 ## 26 Dec 2026: seven UD Quon rows given the make UD Trucks
 
 GCD KS-099-797, KS-099-853, KS-110-860 and MotorHelix M61205, M61206, M61212DZ-JZ were "Other"; MotorHelix M61216DZ-WT ("LB Trucks UD Quon Head") was "Porsche". All are UD Trucks Quon lorries by their titles. By builder/apply_marque_fixes.py (handover/batch28/ud_quon_marque_fixes.csv). Root publish file in the same commit (7 lines changed, count unchanged).
+
+## 26 Dec 2026: batch 30, 800 WSI lorries (01-3622 to 01-5040)
+
+Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch30/batch30_rows.csv). All 1:50, all released (759 sold out, 41 available at the maker). 788 rows have the maker's studio picture of the model on white; all 788 looked at on contact sheets. 12 rows have no picture (3 where the maker shows only a design drawing, 9 with no large picture). The maker's robots file and disclaimer were read first: product pages are not disallowed and nothing forbids automated reading; the site states the maker's copyright in its content.
