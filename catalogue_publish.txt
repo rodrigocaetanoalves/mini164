@@ -125609,3 +125609,90 @@ HWY-18028|Highway 61|Highway 61|Chevrolet|1:18||1|0|0||||0
 HWY-18032|Highway 61|Highway 61|Chevrolet|1:18||1|0|0||||0
 HWY-18033|Highway 61|Highway 61|Ford|1:18||1|0|0||||0
 HWY-18035|Highway 61|Highway 61|Ford|1:18||1|0|0||||0
+747332|Herpa|Herpa|Scania|1:87||1|0|0||||0
+ANG008|Oxford Diecast 1/43|Oxford Diecast|Ford|1:43||1|0|0||||0
+ASH001|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+ASH002|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+ASH004|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+ASL001|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+ASL002|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+GPR-008DWD|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-008EWD|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-014A|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-015D|GP Replicas|GP Replicas|Mercedes-Benz|1:18||1|0|0||||0
+GPR-026F|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-026G|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-02B|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-02D|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-02F|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-037C|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-110DWD|GP Replicas|GP Replicas|McLaren|1:18||1|0|0||||0
+GPR-1210B|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-1210G|GP Replicas|GP Replicas|Ferrari|1:12||1|0|0||||0
+GPR-125C|GP Replicas|GP Replicas|Cooper|1:18||1|0|0||||0
+GPR-125D|GP Replicas|GP Replicas|Cooper|1:18||1|0|0||||0
+GPR-128DWD|GP Replicas|GP Replicas|Mercedes-Benz|1:18||1|0|0||||0
+GPR-128EWD|GP Replicas|GP Replicas|Mercedes-Benz|1:18||1|0|0||||0
+GPR-130C|GP Replicas|GP Replicas|Brabham|1:18||1|0|0||||0
+GPR-130CWD|GP Replicas|GP Replicas|Brabham|1:18||1|0|0||||0
+GPR-130D|GP Replicas|GP Replicas|Brabham|1:18||1|0|0||||0
+GPR-156E|GP Replicas|GP Replicas|Lotus|1:18||1|0|0||||0
+GPR-156F|GP Replicas|GP Replicas|Lotus|1:18||1|0|0||||0
+GPR-167-1C|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-167-1D|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-167-1DWD|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-167A|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-17A|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-182B|GP Replicas|GP Replicas|McLaren|1:18||1|0|0||||0
+GPR-182BWD|GP Replicas|GP Replicas|McLaren|1:18||1|0|0||||0
+GPR-182CWD|GP Replicas|GP Replicas|McLaren|1:18||1|0|0||||0
+GPR-19C|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-19D|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-4346FWD|GP Replicas|GP Replicas|McLaren|1:43||1|0|0||||0
+GPR-45DWD|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-50DWD|GP Replicas|GP Replicas|Williams|1:18||1|0|0||||0
+GPR-87AWD|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-MZ03|GP Replicas|GP Replicas|Ferrari|1:18||1|0|0||||0
+GPR-WC005|GP Replicas|GP Replicas|McLaren|1:18||1|0|0||||0
+HT001|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+RM001|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM002|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM003|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM004|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM005|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM006|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM007|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM009|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM010|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM011|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM012|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RM013|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT001|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT002|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT003|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT004|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT005|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT006|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+RT007|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+SP002|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
+TX4001|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+TX4002|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+TX4003|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+TX4004|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+TX4005|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
+WK043048|Wiking|Wiking|Other|1:43||1|0|0||||0
+WK043110|Wiking|Wiking|Other|1:43||1|0|0||||0
+WK044604|Wiking|Wiking|International|1:87||1|0|0||||0
+WK049304|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK050404|Wiking|Wiking|Magirus-Deutz|1:87||1|0|0||||0
+WK051330|Wiking|Wiking|International|1:87||1|0|0||||0
+WK052501|Wiking|Wiking|International|1:87||1|0|0||||0
+WK053606|Wiking|Wiking|MAN|1:87||1|0|0||||0
+WK055407|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK062648|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK063103|Wiking|Wiking|Chevrolet|1:87||1|0|0||||0
+WK080898|Wiking|Wiking|Magirus|1:87||1|0|0||||0
+WK086149|Wiking|Wiking|Magirus|1:87||1|0|0||||0
+WK093449|Wiking|Wiking|Other|1:160||1|1|0||||0
+WK093500|Wiking|Wiking|Other|1:160||1|1|0||||0
+WK097303|Wiking|Wiking|Other|1:160||1|0|0||||0
