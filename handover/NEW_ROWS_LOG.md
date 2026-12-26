@@ -10820,3 +10820,9 @@ Also: 08164B, 08173K, 08173R, RC218 make Other to Ferrari; five small title corr
 Hi-Story 113 (1:43, from shopping-interallied.com, the maker's own shop; 12 listed as pre-order are marked not released), Rai's 50 (1:64 and 1:43) and Gachi Models 12 (1:64), both from hiko7.co.jp, the maker's own site, and California Classics 40 (1:24, the maker's own site, held since batch 21). Each code is the maker's own and was checked against the live codes exactly and with punctuation stripped. 151 pictures, each looked at against its title; CAL24207C and CAL24233B go without (boxed and display-case pictures) and the 62 Rai's and Gachi rows go without (the maker's pictures are 270 px, under the size limit). Rai's and Gachi Models give no release state; published as released.
 
 Held (handover/batch23/batch23_held_one_source.csv): 103 American rows (Greenlight, Jada, ACME, Johnny Lightning, Highway 61) that rest on one wholesale shop only; waiting for a second source.
+
+## 26 Dec 2026: batch 24 (273 rows) and the search apostrophe fix
+
+Rai's 200 more (1:43, hiko7.co.jp, the maker's own site; the English unit names are our translations, the maker's Japanese name is in the research file), and 71 American rows that a second shop confirms with the same code for the same car (Greenlight 41, Jada 24, Highway 61 5 written HWY- as the live rows are, ACME 1), plus Hobby Japan HJ643008RB and HJ644008RB with their own pictures. Only those two rows have a picture: the Rai's pictures are under the size limit and the Toy Wonders pictures carry the shop's watermark. Held: 32 American rows with no second source (handover/batch24/).
+
+Search: a curly apostrophe typed on a phone now matches the straight one the catalogue writes (app_suffix.js, queryPlan and _hayFor).
