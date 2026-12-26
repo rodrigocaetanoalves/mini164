@@ -3326,6 +3326,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       try{ window.CARS_OUTSIDE_THIS_BUILD = _notInThisBuild.slice(); }catch(e){}
     }
     reindex();
+    /* The list was rebuilt from the shipped catalogue above, so put today's shop prices back before anything is counted or drawn. */
+    if(typeof reapplyPrices === "function") reapplyPrices();
     rebuildOrders();
     DB = adapter;
     app.setSync("synced");

@@ -402,14 +402,19 @@ function recount(){
   
 
   const completable = (!!scope && (official || hasCat)) || (line==="__all" && brand==="__all" && hasCat);
+  /* Start-up: until the member's own cars have come from the account, and until today's shop prices have arrived, the figures that depend on them show a quiet placeholder instead of an old number that is about to change. */
+  let _mineWait=false, _priceWait=false;
+  try{ _mineWait = typeof SUPA==="object" && !!SUPA && !!SUPA.url && (syncState==="connecting" || (!window.__M164_SYNC_SEEN && !!localStorage.getItem("m164-session"))); }catch(e){}
+  try{ _priceWait = !PRICES_READY; }catch(e){}
+  const _ph="\u2026";
   $("#kpis").innerHTML=[
     ["",line==="__all"?"Models tracked":(completable?"Catalogue":"In your collection"),
-        (completable||line==="__all")?total.toLocaleString():owned],
-    ["own","Owned",owned],["ord","On order",onord],
-    ["buy","Buyable now",buyable.toLocaleString()],
+        (completable||line==="__all")?total.toLocaleString():(_mineWait?_ph:owned)],
+    ["own","Owned",_mineWait?_ph:owned],["ord","On order",_mineWait?_ph:onord],
+    ["buy","Buyable now",(_priceWait||_mineWait)?_ph:buyable.toLocaleString()],
     ["dup","Duplicates",dupes],
-    ["","Value",priv(totVal)]
-  ].filter(([k])=>k!=="dup"||dupes>0).map(([k,l,v])=>{
+    ["","Value",_mineWait?_ph:priv(totVal)]
+  ].filter(([k])=>k!=="dup"||(dupes>0&&!_mineWait)).map(([k,l,v])=>{
       const tab={own:"own",ord:"order",buy:"buy",dup:"dupe"}[k] || (l==="Value"?"value":"");
       return `<div class="kpi ${k}${tab?" tap":""}"${tab?` data-tab="${tab}" role="button" tabindex="0" title="Show them"`:""}><b>${v}</b><i>${l}</i></div>`;
     }).join("");
@@ -6004,7 +6009,7 @@ async function fsBoot(){
       const j = JSON.parse(txt);
       fsMerge(j.edits);
       DATA.length = 0; baseRows().forEach(d => DATA.push(JSON.parse(JSON.stringify(d))));
-      reindex(); applyEdits(); saveStore(); markDirty(); recount(); render();
+      reindex(); applyEdits(); reapplyPrices(); saveStore(); markDirty(); recount(); render();
     }
     setSync("file");
   }catch(e){ setSync("fileask"); }
@@ -6021,7 +6026,7 @@ async function fsReconnect(){
       const j = JSON.parse(txt);
       fsMerge(j.edits);
       DATA.length = 0; baseRows().forEach(d => DATA.push(JSON.parse(JSON.stringify(d))));
-      reindex(); applyEdits(); saveStore(); markDirty(); recount(); render();
+      reindex(); applyEdits(); reapplyPrices(); saveStore(); markDirty(); recount(); render();
     }
     setSync("file");
     fsFlush();
@@ -6318,7 +6323,7 @@ function markDirty(){
 }
 
  
-function setSync(s){ syncState = s; paintSync(); }
+function setSync(s){ const _was = syncState, _first = !window.__M164_SYNC_SEEN; window.__M164_SYNC_SEEN = true; syncState = s; paintSync(); if(_first || (_was!==s && (_was==="connecting" || s==="connecting"))){ try{ recount(); }catch(e){} } }
 function paintSync(){
   const el = document.getElementById("syncdot"); if(!el) return;
   const map = {
@@ -6868,7 +6873,7 @@ function loadChanges(file){
     try{
       EDITS = normaliseEdits(j.edits);
       DATA.length = 0; baseRows().forEach(d=>DATA.push(JSON.parse(JSON.stringify(d))));
-      reindex(); applyEdits();
+      reindex(); applyEdits(); reapplyPrices();
       if(DB){ for(const n of new Set([...Object.keys(EDITS.patches), ...EDITS.added.map(x=>x.n), ...EDITS.removed])) queueWrite(n); }
       else { saveStore(); fsQueue(); }
       markDirty(); recount(); render();
@@ -13393,6 +13398,10 @@ function variantFocus(d, quiet){
 
 /*wtb-overlay*/
 var PRICES_URL="p/prices.json";
+var PRICES_READY=false, LAST_PRICES=null;
+function _pricesReady(){ if(PRICES_READY) return; PRICES_READY=true; try{ recount(); }catch(e){} }
+/* Called after the list of cars is rebuilt from the shipped catalogue (sign-in, restore), so today's shop prices are not lost. */
+function reapplyPrices(){ try{ if(LAST_PRICES) applyPrices(LAST_PRICES); }catch(e){} }
 (function(){
   if(document.getElementById("wtbcss")) return;
   const s=document.createElement("style"); s.id="wtbcss";
@@ -13469,13 +13478,15 @@ function applyPrices(j){
 function _shSig(d){ const r=d.sh||[]; return r.length?r.length+":"+Math.min.apply(null,r.map(x=>x[1])):""; }
 function loadPrices(){
   fetch(PRICES_URL,{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{
-    if(!j) return;
+    if(!j){ _pricesReady(); return; }
+    LAST_PRICES=j;
     /* Live prices arrive after first paint. Keep the member where they are: no jump back to the top of a list they have scrolled or extended, and an open car page gets the new shop rows without losing what is typed, its place or its photo. */
     const g=document.getElementById("grid");
     const drawn=g?Array.from(g.querySelectorAll("article.c[data-i]")):[];
     const sig=new Map();
     try{ for(const el of drawn){ const d=current[+el.dataset.i]; if(d) sig.set(el,_shSig(d)); } }catch(e){}
-    if(!applyPrices(j)) return;
+    if(!applyPrices(j)){ _pricesReady(); return; }
+    PRICES_READY=true;
     try{
       if(typeof clearSearchCache==="function") clearSearchCache();
       const m=document.getElementById("mask");
@@ -13512,9 +13523,10 @@ function loadPrices(){
         }
       }
     }catch(e){ try{ console.warn("prices refresh",e); }catch(_){} }
-  }).catch(()=>{});
+  }).catch(()=>{ _pricesReady(); });
 }
 setTimeout(loadPrices,0);
+setTimeout(_pricesReady,5000);
 
 /*wtb-fx*/
 function fxTitle(fx){
