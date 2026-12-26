@@ -10842,3 +10842,7 @@ From the Asian research file (asia_batch25.csv), every code checked against the 
 Title fixes (handover/batch26/batch26_title_fixes.csv): H7432006, H7431604 and H7439509 lost a bracket word in batch 23.
 
 Left out (handover/batch26/batch26_left_out.csv): 40 rows, mostly lorries, buses and riot vehicles, and codes sharing one maker name.
+
+## 26 Dec 2026: batch 27 (81 rows: WSI 50, IMC Models 31), two makers new to the catalogue
+
+Rodrigo's decision of 26 Dec ("Yes, add them") to carry 1:50 lorry makers. From the makers' own sites (wsi-models.com, imcmodels.eu), maker's article numbers as codes, every code checked against the live codes. All 81 have the maker's own picture, each looked at against its title. WSI: tractor units shown as Available. IMC: 23 released (22 of them sold out in the maker's archive), 8 announced. WSI titles are vehicle then operator; IMC titles are the maker's own headings. Several IMC rows are a lorry with its trailer.
