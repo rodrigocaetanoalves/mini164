@@ -103252,7 +103252,7 @@ TR269B|IXO Models|IXO Models|DAF|1:43||1|0|0||||0
 43055031|Kess|Kess|Duesenberg|1:43||1|0|0||||0
 43055030|Kess|Kess|Duesenberg|1:43||1|0|0||||0
 4-91852|Cararama|Cararama|Other|1:43||1|0|0||||0
-43056361|Kess|Kess|Other|1:43||1|0|0||||0
+43056361|Kess|Kess|Ferrari|1:43||1|0|0||||0
 43056440|Kess|Kess|Ferrari|1:43||1|0|0||||0
 43056420|Kess|Kess|Ferrari|1:43||1|0|0||||0
 43056401|Kess|Kess|Ferrari|1:43||1|0|0||||0
@@ -124857,3 +124857,67 @@ R191B-CH|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
 R475-01|Brumm|Brumm|Fiat|1:43||1|0|0||||0
 R475-02|Brumm|Brumm|Fiat|1:43||1|0|0||||0
 S0716|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+430SCUDRED|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+458YLW|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+599RED|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+ALFA02B|MR Collection|MR Collection|Alfa Romeo|1:18||1|0|0||||0
+ALFA02C|MR Collection|MR Collection|Alfa Romeo|1:18||1|0|0||||0
+BUG01B7|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG01C7|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG01D4|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG01E3|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG01G|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG02B|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG02C|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG02D|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG02E|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG02G|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG02H|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG03B|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG03C|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG03E|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG03SE|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG04C|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUG04E|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+BUGSPECIAL01B|MR Collection|MR Collection|Bugatti|1:18||1|0|0||||0
+FE03C|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE03D|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE03E|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE03SE|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE05B|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE05C|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE05D|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+FE05E|MR Collection|MR Collection|Ferrari|1:18||1|0|0||||0
+MR-C10|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MR-C3|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MR-C5|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MR143A|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MR143B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MR178SE|MR Collection|MR Collection|Lamborghini|1:43||1|0|0||||0
+MRBOS03A|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MRBOS03B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+MRLIMITED07|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC08SE|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC08SE2|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC08SE4|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC08SE5|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC17A|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC17B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC24B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC24C|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC24D|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC24E|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC25B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC25C|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC26B|MR Collection|MR Collection|Lamborghini|1:43||1|0|0||||0
+OC26C|MR Collection|MR Collection|Lamborghini|1:43||1|0|0||||0
+OC28B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC28C|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC28E|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC30A|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC30B|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC33A|MR Collection|MR Collection|Ferrari|1:43||1|0|0||||0
+OC34|MR Collection|MR Collection|Lamborghini|1:43||1|0|0||||0
+SV-IT|MR Collection|MR Collection|Lamborghini|1:43||1|0|0||||0
+SV-IT2|MR Collection|MR Collection|Lamborghini|1:43||1|0|0||||0
+ZAGTZ3C|MR Collection|MR Collection|Alfa Romeo|1:18||1|0|0||||0
