@@ -41275,7 +41275,7 @@ MHO30ISM|MotorHelix|MotorHelix|Audi|1:18||1|0|0||||0
 M60112|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60113|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60204L|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
-M61216DZ-WT|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
+M61216DZ-WT|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
 M62104|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
 M62105|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
 M62106|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
@@ -92930,7 +92930,7 @@ LMM253|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||0
 LMM255|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||0
 M60204|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60204R|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
-M61205|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
+M61205|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
 M63406|MotorHelix|MotorHelix|Nissan|1:64||1|0|0||||0
 M63416|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M63421|MotorHelix|MotorHelix|Nissan|1:64||1|0|0||||0
@@ -94947,8 +94947,8 @@ KS-081-639|GCD|GCD|Toyota|1:64||1|0|0||||0
 KS-082-487|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-082-488|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-082-489|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
-KS-099-853|GCD|GCD|Other|1:64||1|0|0||||0
-KS-110-860|GCD|GCD|Other|1:64||1|0|0||||0
+KS-099-853|GCD|GCD|UD Trucks|1:64||1|0|0||||0
+KS-110-860|GCD|GCD|UD Trucks|1:64||1|0|0||||0
 KS-118-687|GCD|GCD|Hino|1:64||1|0|0||||0
 KS-118-688|GCD|GCD|Hino|1:64||1|0|0||||0
 KS-118-814|GCD|GCD|Hino|1:64||1|0|0||||0
@@ -95003,7 +95003,7 @@ M60401|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M60804|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M61103|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M61207|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
-M61212DZ-JZ|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
+M61212DZ-JZ|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
 M61214|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M62101DZ-JZ|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M62102|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
@@ -98040,7 +98040,7 @@ KS-081-780|GCD|GCD|Toyota|1:64||1|0|0||||0
 KS-082-633|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-082-634|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-094-504|GCD|GCD|Lamborghini|1:64||1|0|0||||0
-KS-099-797|GCD|GCD|Other|1:64||1|0|0||||0
+KS-099-797|GCD|GCD|UD Trucks|1:64||1|0|0||||0
 KS-102-650|GCD|GCD|Jeep|1:64||1|0|0||||0
 KS-103-631|GCD|GCD|Dodge|1:64||1|0|0||||0
 KS-107-597|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
@@ -98335,7 +98335,7 @@ M60202L|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60205L|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60207L|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60816DZ-JZ|MotorHelix|MotorHelix|Nissan|1:64||1|0|0||||0
-M61206|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
+M61206|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
 M62012|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 M62111DZ-YJ|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
 M62125DZ-HK|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
