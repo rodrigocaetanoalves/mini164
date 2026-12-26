@@ -10855,3 +10855,7 @@ Rodrigo's decision of 26 Dec ("Yes, add them") to carry 1:50 lorry makers. From 
 ## 26 Dec 2026: HW84-3290 Hot Wheels Rolls-Royce Phantom II (1 row)
 
 Rodrigo's request after a follower asked about a loose one on Instagram; row prepared by the Cowork session (commit a601575e, built on an older main) and rebuilt here on today's main from its incoming file, unchanged. Mattel toy number 3290 (the UPC 074299032905 on carded examples carries it), first released 1984 (Mainline, also sold on the 1984 Classics card); metalflake light blue with a removable tan roof, clear windscreen, unpainted metal base dated 1982, made in Malaysia, whitewall and blackwall wheel versions. Source: the Hot Wheels wiki versions table. No picture. Later issues of the same toy number (1985 France, 1987, 1989, 1990, 1995 Treasure Hunt 13356, FAO Schwarz 14063) are not added yet. Root publish file in the same commit (one row).
+
+## 26 Dec 2026: batch 28, 775 lorries (WSI 599, IMC Models 176)
+
+Rodrigo's yes to 1:50 lorry makers. Codes are the makers' own article numbers, each row from the maker's own page (handover/batch28/batch28_rows.csv). All 1:50 except IMC 70-1003 (1:32) and 31-0163 (1:87), both checked on the maker's page; IMC 32-0183 is a set of two (k 1). 553 rows have the maker's picture of the model. 222 pictures were not used because they are photographs of the real lorry or design drawings, not the model (handover/batch28/batch28_pictures_not_used.txt); those rows go without a picture. Rows the maker has only announced are marked not released.
