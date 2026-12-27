@@ -41,6 +41,7 @@ CATALOGUE_FILES = (
 STATIC_FILES = (
     '404.html',
     'contact.html',
+    'delete-account.html',
     'privacy.html',
     'terms.html',
     'robots.txt',
