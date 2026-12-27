@@ -10913,3 +10913,7 @@ The lines left out of batches 1 and 2: Color Shifters, Color Reveal, Mystery Mod
 ## 27 Dec 2026: 585 pictures for the new Hot Wheels rows
 
 Shop photographs matched by exact Mattel number and car name, each looked at against its title. Left out: pictures with a shop mark or advert, wrong car or colour, and whole playsets shown for one car. Sources in handover/hotwheels_pictures/sources.csv. Two titles corrected (HW23-HRL24, HW26-JKG13).
+
+## 27 Dec 2026: batch 31, 800 WSI lorries (01-2584 to 01-3621)
+
+Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch31/batch31_rows.csv). All 1:50, all released. 799 rows have the maker's studio picture of the model on white, all looked at on contact sheets; 01-3519 has no picture on the maker's page. 01-2841 and 01-3529 are sets of two lorries. Left for later: 1,025 more in range 01-, 1,135 in ranges 02- to 07-, and lorries with loader cranes. Rollback: revert the pull request; the database rows must then be deleted by hand.
