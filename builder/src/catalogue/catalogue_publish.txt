@@ -127441,3 +127441,4 @@ TBC-SCANIA|BRRRRT|BRRRRT|Scania|1:64||1|0|0||||0
 01-5037|WSI|WSI|Scania|1:50||1|0|0||||0
 01-5039|WSI|WSI|Volvo|1:50||1|0|0||||0
 01-5040|WSI|WSI|Scania|1:50||1|0|0||||0
+241083M|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
