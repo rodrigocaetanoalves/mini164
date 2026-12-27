@@ -91312,7 +91312,7 @@ E43004|EFE|EFE|Daimler|1:76||1|0|0||||0
 E43005|EFE|EFE|Daimler|1:76||1|0|0||||0
 E99944|EFE|EFE|Other|1:76||1|1|0||||0
 E99945|EFE|EFE|Other|1:76||1|1|0||||0
-FGD57|Disney Pixar Cars|Mattel|Other|1:55||0|0|0||||0
+FGD57|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 FGD64|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 FHG19|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 FJH95|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
@@ -104849,7 +104849,7 @@ HW27-JPP65|Themed Automotive|Hot Wheels|Dodge|1:64||0|0|0||||0
 HW27-JPP66|Themed Automotive|Hot Wheels|Datsun|1:64||0|0|0||||0
 HW27-JPP68|Themed Automotive|Hot Wheels|Chevrolet|1:64||0|0|0||||0
 HW27-JPP69|Themed Automotive|Hot Wheels|Nissan|1:64||0|0|0||||0
-HW27-JRP25|Pop Culture|Hot Wheels|Rick and Morty|1:64||0|0|0||||0
+HW27-JRP25|Pop Culture|Hot Wheels|Rick and Morty|1:64||1|0|0||||0
 HW27-JRP37|Pop Culture|Hot Wheels|Deadpool|1:64||0|0|0||||0
 HW27-JRP38|Pop Culture|Hot Wheels|Ford|1:64||0|0|0||||0
 HW27-JRP50|Pop Culture|Hot Wheels|Hiway Hauler|1:64||0|0|0||||0
