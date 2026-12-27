@@ -10884,3 +10884,12 @@ Rodrigo bought both at Smyths UK on 27 Dec 2026; source is his photos of the fro
 | --- | --- | --- |
 | HW26-JTK00 | Hot Wheels BWT Alpine F1 Team A526 - Pierre Gasly | released |
 | HW26-JTK01 | Hot Wheels Mercedes-AMG PETRONAS F1 Team W17 - George Russell | released |
+
+## 27 Dec 2026: FGD57 and HW27-JRP25 marked released (2 rows, status only)
+
+Rodrigo bought both at Smyths UK on 27 Dec 2026 (shop-bought copies in hand), so both move from upcoming to released, shelf and publish line. Nothing else on the rows changes. Backup: handover/ROW_BACKUP_20261227_FGD57_HW27-JRP25_released.json.
+
+| Code | Title | Before | After |
+| --- | --- | --- | --- |
+| FGD57 | Fabulous Lightning McQueen | upcoming | released |
+| HW27-JRP25 | Hot Wheels - Jerry's Station Wagon - Rick and Morty | upcoming | released |
