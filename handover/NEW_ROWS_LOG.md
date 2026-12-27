@@ -10905,3 +10905,7 @@ Source: the wiki database file hotwheels_pages_current.xml.7z of 20 October 2026
 ## 27 Dec 2026: 122 repeated Hot Wheels taken out
 
 122 rows of batch 1 were cars already held under older code styles. The older row is kept each time. List: handover/hotwheels_wiki_1/repeats_removed.csv. Rodrigo gave the go-ahead on 27 Dec.
+
+## 27 Dec 2026: Hot Wheels from the Hot Wheels Wiki, batch 3 (3,747 rows)
+
+The lines left out of batches 1 and 2: Color Shifters, Color Reveal, Mystery Models, Super Rigs, haulers, RacerVerse, playsets with a car, Pull-Back Speeders, Crack-Ups, Charawheels, Sizzlers, 1:18, 1:24, 1:43, 1:50 and 1:87 cars, and packs that were unclear. 3,047 vehicles, 639 packs and 61 playsets (sets). Confidence A or B per row in handover/hotwheels_wiki_3/rows.csv. Same source and licence, no pictures. Rodrigo asked for these on 27 Dec.
