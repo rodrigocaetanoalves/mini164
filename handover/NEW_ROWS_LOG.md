@@ -10871,3 +10871,7 @@ GCD KS-099-797, KS-099-853, KS-110-860 and MotorHelix M61205, M61206, M61212DZ-J
 ## 26 Dec 2026: batch 30, 800 WSI lorries (01-3622 to 01-5040)
 
 Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch30/batch30_rows.csv). All 1:50, all released (759 sold out, 41 available at the maker). 788 rows have the maker's studio picture of the model on white; all 788 looked at on contact sheets. 12 rows have no picture (3 where the maker shows only a design drawing, 9 with no large picture). The maker's robots file and disclaimer were read first: product pages are not disallowed and nothing forbids automated reading; the site states the maker's copyright in its content.
+
+## 27 Dec 2026: 241083M Trends Hobby Huracan GT3 EVO2 Carbon Fiber Edition, HCFC 2026 (1 row)
+
+Rodrigo owns it (photo of his box, 27 Dec). Product code 241083(M), written 241083M as the live Trends Hobby rows are. Event exclusive of Hobby Culture Festival China (HCFC) 2026, Hangzhou, released October 2026, limited to 3,000 pieces. Sources: trendshobby.wiki/r/EX-HCFC26-HUR-CF/ (product code, event, release) and 303diecastshop.in (241083(M), Carbon Fiber Edition, HCFC 2026, 3,000 pcs). Trends Hobby has no maker site of its own. No picture. Root catalogue_publish.txt left for the next publish-file commit.
