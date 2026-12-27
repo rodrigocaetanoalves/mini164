@@ -1,0 +1,20 @@
+{
+  "code": "HW26-JTK01",
+  "brand": "Formula 1",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "marque": "Mercedes-Benz",
+  "title": "Hot Wheels Mercedes-AMG PETRONAS F1 Team W17 - George Russell",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2026,
+  "box": 2026,
+  "family": "Formula One Collection",
+  "source": "rodrigo-list",
+  "photo": false,
+  "brands": "Hot Wheels",
+  "extra": {
+    "fam": "Formula One Collection"
+  }
+}

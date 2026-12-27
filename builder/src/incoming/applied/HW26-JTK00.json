@@ -1,0 +1,20 @@
+{
+  "code": "HW26-JTK00",
+  "brand": "Formula 1",
+  "brands_list": [
+    "Hot Wheels"
+  ],
+  "marque": "Alpine",
+  "title": "Hot Wheels BWT Alpine F1 Team A526 - Pierre Gasly",
+  "scale": "1:64",
+  "released": 1,
+  "year": 2026,
+  "box": 2026,
+  "family": "Formula One Collection",
+  "source": "rodrigo-list",
+  "photo": false,
+  "brands": "Hot Wheels",
+  "extra": {
+    "fam": "Formula One Collection"
+  }
+}
