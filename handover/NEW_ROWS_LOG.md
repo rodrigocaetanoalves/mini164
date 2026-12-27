@@ -10901,3 +10901,7 @@ Source: the wiki database file hotwheels_pages_current.xml.7z of 20 October 2026
 ## 27 Dec 2026: Hot Wheels from the Hot Wheels Wiki, batch 2 (2,457 rows)
 
 1,007 packs (sets, k 1), 622 Monster Trucks (36 Oversized at 1:24) and 828 character cars. Same source and licence as batch 1, no pictures. Checked against every older Hot Wheels code style. Rows and known pack contents: handover/hotwheels_wiki_2/rows.csv. Rodrigo asked for these on 27 Dec.
+
+## 27 Dec 2026: 122 repeated Hot Wheels taken out
+
+122 rows of batch 1 were cars already held under older code styles. The older row is kept each time. List: handover/hotwheels_wiki_1/repeats_removed.csv. Rodrigo gave the go-ahead on 27 Dec.

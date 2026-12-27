@@ -131146,7 +131146,6 @@ HW14-BDL77|Other|Hot Wheels|Ford|1:64|Mustang 50 Years|1|0|0||||0
 HW14-BDL78|Other|Hot Wheels|Ford|1:64|Mustang 50 Years|1|0|0||||0
 HW14-BDL79|Other|Hot Wheels|Ford|1:64|Mustang 50 Years|1|0|0||||0
 HW14-BDM79|Other|Hot Wheels|Other|1:64|6|1|0|0||||0
-HW14-BDM81|Other|Hot Wheels|Other|1:64|7|1|0|0||||0
 HW14-BDR22|Mainline|Hot Wheels|Ford|1:64|Cool Classics|1|0|0||||0
 HW14-BDR23|Mainline|Hot Wheels|Oldsmobile|1:64|Cool Classics|1|0|0||||0
 HW14-BDR24|Mainline|Hot Wheels|Pontiac|1:64|Cool Classics|1|0|0||||0
@@ -131402,14 +131401,6 @@ HW15-CGB34|Other|Hot Wheels|Other|1:64|Extreme Shoxx|1|0|0||||0
 HW15-CGB38|Other|Hot Wheels|Other|1:64|Extreme Shoxx|1|0|0||||0
 HW15-CGB39|Other|Hot Wheels|Other|1:64|Extreme Shoxx|1|0|0||||0
 HW15-CGB45|Other|Hot Wheels|Other|1:64|Extreme Shoxx|1|0|0||||0
-HW15-CGB64|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW15-CGB65|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW15-CGB66|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW15-CGB67|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW15-CGB68|Other|Hot Wheels|Porsche|1:64|Porsche Series|1|0|0||||0
-HW15-CGB69|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW15-CGB70|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW15-CGB71|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
 HW15-CGB73|Other|Hot Wheels|Ford|1:64|James Bond|1|0|0||||0
 HW15-CGB74|Other|Hot Wheels|Lotus|1:64|James Bond|1|0|0||||0
 HW15-CGB78|Other|Hot Wheels|Aston Martin|1:64|James Bond|1|0|0||||0
@@ -131446,10 +131437,7 @@ HW15-CMJ30|Other|Hot Wheels|Other|1:64|Tom and Jerry|1|0|0||||0
 HW15-CMJ31|Other|Hot Wheels|Other|1:64|Tom and Jerry|1|0|0||||0
 HW15-CMJ32|Other|Hot Wheels|Other|1:64|Tom & Jerry|1|0|0||||0
 HW15-CMJ82|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
-HW15-CMJ83|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
 HW15-CMJ84|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
-HW15-CMJ85|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
-HW15-CMJ86|Other|Hot Wheels|Other|1:64|Ultimate Spider‑Man|1|0|0||||0
 HW15-CMJ87|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
 HW15-CMJ88|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
 HW15-CMJ89|Other|Hot Wheels|Other|1:64|Ultimate Spider-Man|1|0|0||||0
@@ -131856,7 +131844,6 @@ HW17-DWJ85|Other|Hot Wheels|Other|1:64|Replica Entertainment: Halo|1|0|0||||0
 HW17-DWJ86|Other|Hot Wheels|Other|1:64|Replica Entertainment: Halo|1|0|0||||0
 HW17-DWJ87|Other|Hot Wheels|Other|1:64|Replica Entertainment: Guardians of the Galaxy Vol. 2|1|0|0||||0
 HW17-DWJ88|Other|Hot Wheels|Nissan|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
-HW17-DWJ89|Other|Hot Wheels|Other|1:64|Replica Entertainment: Peanuts|1|0|0||||0
 HW17-DWJ91|Other|Hot Wheels|Other|1:64|Replica Entertainment: Batman v Superman|1|0|0||||0
 HW17-DWJ92|Other|Hot Wheels|Ford|1:64|Replica Entertainment: Forza Motorsport|1|0|0||||0
 HW17-DWJ93|Other|Hot Wheels|Porsche|1:64|Replica Entertainment: Forza Motorsport|1|0|0||||0
@@ -132015,13 +132002,10 @@ HW18-FLD21|Other|Hot Wheels|BMW|1:64|Replica Entertainment: Forza Motorsport|1|0
 HW18-FLD27|Other|Hot Wheels|Other|1:64|Replica Entertainment (Marvel): Deadpool|1|0|0||||0
 HW18-FLD28|Other|Hot Wheels|Other|1:64|Replica Entertainment (Marvel): Guardians of the Galaxy Vol. 2|1|0|0||||0
 HW18-FLD29|Other|Hot Wheels|Other|1:64|Replica Entertainment (Marvel): The Punisher|1|0|0||||0
-HW18-FLD30|Other|Hot Wheels|Dodge|1:64|Replica Entertainment (Marvel): Ghost Rider|1|0|0||||0
-HW18-FLD31|Other|Hot Wheels|Other|1:64|Replica Entertainment (Marvel): Spider-Man|1|0|0||||0
 HW18-FLF36|Other|Hot Wheels|Datsun|1:64|50th Anniversary Favorites|1|0|0||||0
 HW18-FLF37|Other|Hot Wheels|AMC|1:64|50th Anniversary Favorites|1|0|0||||0
 HW18-FLF38|Other|Hot Wheels|Chevrolet|1:64|50th Anniversary Favorites|1|0|0||||0
 HW18-FLF39|Other|Hot Wheels|Volkswagen|1:64|50th Anniversary Favorites|1|0|0||||0
-HW18-FLF40|Other|Hot Wheels|Ford|1:64|50th Anniversary Favorites|1|0|0||||0
 HW18-FLF41|Other|Hot Wheels|Volkswagen|1:64|50th Anniversary Favorites|1|0|0||||0
 HW18-FLF42|Other|Hot Wheels|Dodge|1:64|50th Anniversary Favorites|1|0|0||||0
 HW18-FLF43|Other|Hot Wheels|Chevrolet|1:64|50th Anniversary Favorites|1|0|0||||0
@@ -132303,14 +132287,12 @@ HW19-GDF77|Red Line Club|Hot Wheels|Chevrolet|1:64|33rd Annual Hot Wheels Collec
 HW19-GDF78|Red Line Club|Hot Wheels|Other|1:64|33rd Annual Hot Wheels Collectors Convention|1|0|0||||0
 HW19-GDF79|Red Line Club|Hot Wheels|Chevrolet|1:64|33rd Annual Hot Wheels Collectors Convention|1|0|0||||0
 HW19-GDF95|Other|Hot Wheels|Other|1:64|San Diego Comic-Con|1|0|0||||0
-HW19-GDM32|Other|Hot Wheels|Other|1:64|Replica Entertainment (DC Cinematic): The Dark Knight Rises|1|0|0||||0
 HW19-GDM56|Other|Hot Wheels|Other|1:64|Disney Mickey & Friends|1|0|0||||0
 HW19-GDM57|Other|Hot Wheels|Other|1:64|Disney Mickey & Friends|1|0|0||||0
 HW19-GDV15|Other|Hot Wheels|Datsun|1:64|Hot Wheels Legends Tour Special Edition|1|0|0||||0
 HW19-GFT04|Other|Hot Wheels|Other|1:64|Replica Entertainment (DC Cinematic): Batman|1|0|0||||0
 HW19-GGC35|Other|Hot Wheels|Other|1:64|Nico Rosberg|1|0|0||||0
 HW19-GGC36|Other|Hot Wheels|Other|1:64|Nico Rosberg|1|0|0||||0
-HW19-GGC37|Other|Hot Wheels|Other|1:64|Nico Rosberg|1|0|0||||0
 HW19-GJJ22|Mattel Creations|Hot Wheels|Other|1:64|San Diego Comic-Con Exclusive|1|0|0||||0
 HW19-GLC17|Other|Hot Wheels|Other|1:64|Indy 500 Special Edition|1|0|0||||0
 HW19-GML53|Other|Hot Wheels|Other|1:64|Hot Wheels id: Star Wars|1|0|0||||0
@@ -132332,13 +132314,10 @@ HW20-GJR38|Retro Entertainment|Hot Wheels|Other|1:64|Replica Entertainment: Knig
 HW20-GJR39|Other|Hot Wheels|Other|1:64|Replica Entertainment: Ghostbusters|1|0|0||||0
 HW20-GJR40|Other|Hot Wheels|Porsche|1:64|Replica Entertainment: Gran Turismo|1|0|0||||0
 HW20-GJR41|Other|Hot Wheels|Lotus|1:64|Replica Entertainment: The Spy Who Loved Me|1|0|0||||0
-HW20-GJR43|Other|Hot Wheels|Lamborghini|1:64|Replica Entertainment: The Dark Knight Rises|1|0|0||||0
 HW20-GJR46|Other|Hot Wheels|Other|1:64|Replica Entertainment: Scooby-Doo!|1|0|0||||0
 HW20-GJR47|Other|Hot Wheels|Other|1:64|Replica Entertainment: Rick and Morty|1|0|0||||0
 HW20-GJR48|Other|Hot Wheels|Volkswagen|1:64|Replica Entertainment: Forza Motorsport 7|1|0|0||||0
 HW20-GJR49|Other|Hot Wheels|Mazda|1:64|Replica Entertainment: Gran Turismo|1|0|0||||0
-HW20-GJR50|Other|Hot Wheels|Other|1:64|Replica Entertainment: Teenage Mutant Ninja Turtles|1|0|0||||0
-HW20-GJR51|Other|Hot Wheels|Pagani|1:64|Replica Entertainment: Gumball 3000|1|0|0||||0
 HW20-GJV08|Other|Hot Wheels|Other|1:64|Teenage Mutant Ninja Turtles|1|0|0||||0
 HW20-GJV09|Other|Hot Wheels|Other|1:64|Teenage Mutant Ninja Turtles|1|0|0||||0
 HW20-GJV10|Other|Hot Wheels|Other|1:64|Teenage Mutant Ninja Turtles|1|0|0||||0
@@ -132367,7 +132346,6 @@ HW20-GJV66|Other|Hot Wheels|Volkswagen|1:64|HW Police|1|0|0||||0
 HW20-GJV67|Other|Hot Wheels|Land Rover|1:64|Forza Motorsport|1|0|0||||0
 HW20-GJV68|Other|Hot Wheels|Acura|1:64|Forza Motorsport|1|0|0||||0
 HW20-GJV69|Other|Hot Wheels|Audi|1:64|Forza Motorsport|1|0|0||||0
-HW20-GJV70|Other|Hot Wheels|Shelby|1:64|Forza Motorsport|1|0|0||||0
 HW20-GJV71|Other|Hot Wheels|Porsche|1:64|Forza Motorsport|1|0|0||||0
 HW20-GJV76|Other|Hot Wheels|Other|1:64|Spring Series|1|0|0||||0
 HW20-GJV79|Seasonal|Hot Wheels|Other|1:64|Spring|1|0|0||||0
@@ -132386,7 +132364,6 @@ HW20-GJV98|Seasonal|Hot Wheels|Other|1:64|Happy Halloween!|1|0|0||||0
 HW20-GJV99|Seasonal|Hot Wheels|Other|1:64|Happy Halloween!|1|0|0||||0
 HW20-GJW49|Other|Hot Wheels|Ford|1:64|Pearl and Chrome|1|0|0||||0
 HW20-GJW50|Other|Hot Wheels|Other|1:64|Pearl and Chrome|1|0|0||||0
-HW20-GJW51|Other|Hot Wheels|Chevrolet|1:64|Pearl and Chrome|1|0|0||||0
 HW20-GJW52|Other|Hot Wheels|Chevrolet|1:64|Pearl and Chrome|1|0|0||||0
 HW20-GJW54|Other|Hot Wheels|Volkswagen|1:64|Pearl and Chrome|1|0|0||||0
 HW20-GJW55|Other|Hot Wheels|Other|1:64|Pearl and Chrome|1|0|0||||0
@@ -132394,19 +132371,14 @@ HW20-GJW65|Other|Hot Wheels|Other|1:64|American Steel|1|0|0||||0
 HW20-GJW66|Other|Hot Wheels|Ford|1:64|American Steel|1|0|0||||0
 HW20-GJW67|Other|Hot Wheels|Pontiac|1:64|American Steel|1|0|0||||0
 HW20-GJW68|Other|Hot Wheels|Shelby|1:64|American Steel|1|0|0||||0
-HW20-GJW69|Other|Hot Wheels|Chevrolet|1:64|American Steel|1|0|0||||0
-HW20-GJW70|Other|Hot Wheels|Ford|1:64|American Steel|1|0|0||||0
-HW20-GJW71|Other|Hot Wheels|Mercury|1:64|American Steel|1|0|0||||0
 HW20-GJW72|Other|Hot Wheels|Pontiac|1:64|American Steel|1|0|0||||0
 HW20-GJW73|Other|Hot Wheels|Chevrolet|1:64|American Steel|1|0|0||||0
-HW20-GJW75|Other|Hot Wheels|Chevrolet|1:64|Stars & Stripes|1|0|0||||0
 HW20-GJW76|Other|Hot Wheels|Buick|1:64|American Steel|1|0|0||||0
 HW20-GJW77|Other|Hot Wheels|AMC|1:64|Stars & Stripes|1|0|0||||0
 HW20-GJW78|Other|Hot Wheels|Other|1:64|Stars & Stripes|1|0|0||||0
 HW20-GJW79|Other|Hot Wheels|Chevrolet|1:64|Stars & Stripes|1|0|0||||0
 HW20-GJW80|Other|Hot Wheels|Plymouth|1:64|Stars & Stripes|1|0|0||||0
 HW20-GJW81|Other|Hot Wheels|Plymouth|1:64|Stars & Stripes|1|0|0||||0
-HW20-GJW83|Other|Hot Wheels|Chevrolet|1:64|Stars & Stripes|1|0|0||||0
 HW20-GJW94|Other|Hot Wheels|Nissan|1:64|Flying Customs|1|0|0||||0
 HW20-GJW95|Other|Hot Wheels|Chevrolet|1:64|Flying Customs|1|0|0||||0
 HW20-GJW96|Other|Hot Wheels|Chevrolet|1:64|Flying Customs|1|0|0||||0
@@ -132471,9 +132443,7 @@ HW21-GDG44|Other|Hot Wheels|Dodge|1:64|Forza Horizon|1|0|0||||0
 HW21-GLH97|Conventions|Hot Wheels|Chevrolet|1:64|Hot Wheels Collectors Japan Convention|1|0|0||||0
 HW21-GNN35|Other|Hot Wheels|Other|1:64|Fast & Furious Spy Racers|1|0|0||||0
 HW21-GRL60|Pop Culture|Hot Wheels|Other|1:64|Replica Entertainment: Masters of the Universe|1|0|0||||0
-HW21-GRL61|Other|Hot Wheels|Other|1:64|Replica Entertainment: Rugrats|1|0|0||||0
 HW21-GRL62|Other|Hot Wheels|Other|1:64|Replica Entertainment: Top Gun|1|0|0||||0
-HW21-GRL64|Mainline|Hot Wheels|Aston Martin|1:64|Replica Entertainment: No Time to Die|1|0|0||||0
 HW21-GRL65|Pop Culture|Hot Wheels|Ram|1:64|Replica Entertainment: Masters of the Universe|1|0|0||||0
 HW21-GRL68|Other|Hot Wheels|Koenigsegg|1:64|Replica Entertainment: Gumball 3000|1|0|0||||0
 HW21-GRL69|Other|Hot Wheels|Nissan|1:64|Replica Entertainment: Forza Horizon 4|1|0|0||||0
@@ -132481,15 +132451,12 @@ HW21-GRL76|Other|Hot Wheels|Other|1:64|Replica Entertainment: Spider-Man|1|0|0||
 HW21-GRL77|Other|Hot Wheels|Porsche|1:64|Replica Entertainment: Forza Horizon 4|1|0|0||||0
 HW21-GRL78|Other|Hot Wheels|Other|1:64|Replica Entertainment: Deadpool|1|0|0||||0
 HW21-GRL88|Other|Hot Wheels|Other|1:64|Replica Entertainment: 101 Dalmatians|1|0|0||||0
-HW21-GRP18|Other|Hot Wheels|Ford|1:64|Cult Racers|1|0|0||||0
 HW21-GRP19|Other|Hot Wheels|Nissan|1:64|Cult Racers|1|0|0||||0
-HW21-GRP20|Other|Hot Wheels|Volkswagen|1:64|Cult Racers|1|0|0||||0
 HW21-GRP21|Other|Hot Wheels|Honda|1:64|Cult Racers|1|0|0||||0
 HW21-GRP22|Other|Hot Wheels|Other|1:64|Cult Racers|1|0|0||||0
 HW21-GRP23|Other|Hot Wheels|Ford|1:64|Hot Pickups|1|0|0||||0
 HW21-GRP24|Other|Hot Wheels|Mazda|1:64|Hot Pickups|1|0|0||||0
 HW21-GRP25|Other|Hot Wheels|Datsun|1:64|Hot Pickups|1|0|0||||0
-HW21-GRP26|Other|Hot Wheels|Land Rover|1:64|Hot Pickups|1|0|0||||0
 HW21-GRP27|Other|Hot Wheels|Chevrolet|1:64|Hot Pickups|1|0|0||||0
 HW21-GRP28|Other|Hot Wheels|McLaren|1:64|1/4 Mile Finals|1|0|0||||0
 HW21-GRP29|Other|Hot Wheels|Dodge|1:64|1/4 Mile Finals|1|0|0||||0
@@ -132527,12 +132494,8 @@ HW21-GRR09|Other|Hot Wheels|Ford|1:64|Orange and Blue|1|0|0||||0
 HW21-GRR10|Seasonal|Hot Wheels|Ford|1:64|HW Winter|1|0|0||||0
 HW21-GRR11|Seasonal|Hot Wheels|Other|1:64|HW Winter|1|0|0||||0
 HW21-GRR12|Seasonal|Hot Wheels|Dodge|1:64|HW Winter|1|0|0||||0
-HW21-GRR14|Seasonal|Hot Wheels|Ford|1:64|Happy Halloween|1|0|0||||0
 HW21-GRR15|Seasonal|Hot Wheels|Other|1:64|Happy Halloween|1|0|0||||0
-HW21-GRR16|Seasonal|Hot Wheels|Chevrolet|1:64|Happy Halloween|1|0|0||||0
-HW21-GRR17|Seasonal|Hot Wheels|Other|1:64|Happy Halloween|1|0|0||||0
 HW21-GRR18|Other|Hot Wheels|Chevrolet|1:64|Orange and Blue|1|0|0||||0
-HW21-GRR19|Seasonal|Hot Wheels|Chevrolet|1:64|Happy Halloween|1|0|0||||0
 HW21-GRR36|Other|Hot Wheels|Chevrolet|1:64|Orange and Blue|1|0|0||||0
 HW21-GRR37|Other|Hot Wheels|Ford|1:64|Orange & Blue|1|0|0||||0
 HW21-GRR38|Other|Hot Wheels|Chevrolet|1:64|Orange and Blue|1|0|0||||0
@@ -132540,25 +132503,16 @@ HW21-GRR39|Other|Hot Wheels|Porsche|1:64|Orange and Blue|1|0|0||||0
 HW21-GRR40|Other|Hot Wheels|Other|1:64|Orange and Blue|1|0|0||||0
 HW21-GRR41|Other|Hot Wheels|Other|1:64|Orange and Blue|1|0|0||||0
 HW21-GRR42|Other|Hot Wheels|Cadillac|1:64|Orange and Blue|1|0|0||||0
-HW21-GRT02|Other|Hot Wheels|Cadillac|1:64|Factory 500 H.P.|1|0|0||||0
-HW21-GRT03|Other|Hot Wheels|Shelby|1:64|Factory 500 H.P.|1|0|0||||0
-HW21-GRT04|Other|Hot Wheels|Shelby|1:64|Factory 500 H.P.|1|0|0||||0
 HW21-GRT05|Other|Hot Wheels|Chevrolet|1:64|Factory 500 H.P.|1|0|0||||0
-HW21-GRT06|Other|Hot Wheels|Chevrolet|1:64|Factory 500 H.P.|1|0|0||||0
 HW21-GRT07|Other|Hot Wheels|Bentley|1:64|Factory 500 H.P.|1|0|0||||0
 HW21-GRT08|Other|Hot Wheels|Dodge|1:64|Factory 500 H.P.|1|0|0||||0
 HW21-GRT09|Other|Hot Wheels|Lamborghini|1:64|Factory 500 H.P.|1|0|0||||0
-HW21-GRT10|Other|Hot Wheels|McLaren|1:64|Factory 500 H.P.|1|0|0||||0
 HW21-GRT11|Other|Hot Wheels|Porsche|1:64|Factory 500 H.P.|1|0|0||||0
-HW21-GRT12|Other|Hot Wheels|Lincoln|1:64|Convertibles Series|1|0|0||||0
 HW21-GRT13|Other|Hot Wheels|Ford|1:64|Convertibles|1|0|0||||0
-HW21-GRT14|Other|Hot Wheels|Jaguar|1:64|Convertibles|1|0|0||||0
 HW21-GRT15|Other|Hot Wheels|Pontiac|1:64|Convertibles|1|0|0||||0
 HW21-GRT16|Other|Hot Wheels|Chevrolet|1:64|Convertibles|1|0|0||||0
-HW21-GRT17|Other|Hot Wheels|Chevrolet|1:64|Convertibles|1|0|0||||0
 HW21-GRT18|Other|Hot Wheels|Porsche|1:64|Convertibles Series|1|0|0||||0
 HW21-GRT19|Other|Hot Wheels|Pagani|1:64|Convertibles|1|0|0||||0
-HW21-GRT20|Other|Hot Wheels|Mercedes-Benz|1:64|Convertibles|1|0|0||||0
 HW21-GRT21|Other|Hot Wheels|Chevrolet|1:64|Convertibles|1|0|0||||0
 HW21-GRT23|Other|Hot Wheels|Volkswagen|1:64|Flying Customs|1|0|0||||0
 HW21-GRT25|Other|Hot Wheels|Ford|1:64|Flying Customs|1|0|0||||0
@@ -132617,7 +132571,6 @@ HW21-HBG13|Hot Wheels id|Hot Wheels|Nissan|1:64|Hot Wheels id: Drift Domination|
 HW21-HBG16|Hot Wheels id|Hot Wheels|Porsche|1:64|Hot Wheels id: HW Euro Sport|1|0|0||||0
 HW21-HBG18|Hot Wheels id|Hot Wheels|Mazda|1:64|Hot Wheels id: Drift Domination|1|0|0||||0
 HW21-HBG19|Hot Wheels id|Hot Wheels|Chevrolet|1:64|Hot Wheels id: Rod Squad|1|0|0||||0
-HW21-HBG20|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels id: Rod Squad|1|0|0||||0
 HW21-HBG21|Hot Wheels id|Hot Wheels|Tesla|1:64|Hot Wheels id: HW Hot Trucks|1|0|0||||0
 HW21-HBG23|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels id: HW Metro|1|0|0||||0
 HW21-HBG29|Hot Wheels id|Hot Wheels|Other|1:64|Hot Wheels id: HW Metro|1|0|0||||0
@@ -132637,26 +132590,15 @@ HW22-GXJ09|Conventions|Hot Wheels|Datsun|1:64|Hot Wheels Collection Japan Conven
 HW22-HBG31|Hot Wheels id|Hot Wheels|Mercedes-Benz|1:64|Hot Wheels id: Baja Blazers|1|0|0||||0
 HW22-HBG33|Hot Wheels id|Hot Wheels|Lamborghini|1:64|Hot Wheels id: HW Screen Time|1|0|0||||0
 HW22-HBG35|Hot Wheels id|Hot Wheels|Pininfarina|1:64|Hot Wheels id: Moving Forward|1|0|0||||0
-HW22-HCP04|Other|Hot Wheels|Porsche|1:64|Replica Entertainment: Cyberpunk 2077|1|0|0||||0
 HW22-HCP05|Other|Hot Wheels|Other|1:64|Replica Entertainment: Jay Leno's Garage|1|0|0||||0
 HW22-HCP06|Other|Hot Wheels|Lincoln|1:64|Replica Entertainment: The Matrix|1|0|0||||0
-HW22-HCP08|Other|Hot Wheels|Mercedes-Benz|1:64|Replica Entertainment: Jurassic World|1|0|0||||0
 HW22-HCP09|Other|Hot Wheels|Other|1:64|Replica Entertainment: Onward|1|0|0||||0
 HW22-HCP10|Other|Hot Wheels|Other|1:64|Replica Entertainment: Batman Classic TV Series|1|0|0||||0
-HW22-HCP11|Other|Hot Wheels|Mitsubishi|1:64|Replica Entertainment: Forza Horizon 5|1|0|0||||0
-HW22-HCP13|Fast & Furious|Hot Wheels|Pontiac|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
-HW22-HCP15|Fast & Furious|Hot Wheels|Ford|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
 HW22-HCP16|Fast & Furious|Hot Wheels|Buick|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
-HW22-HCP17|Fast & Furious|Hot Wheels|Dodge|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
 HW22-HCP18|Other|Hot Wheels|Other|1:64|Replica Entertainment: Scooby-Doo!|1|0|0||||0
-HW22-HCP20|Other|Hot Wheels|Other|1:64|Replica Entertainment: Deadpool|1|0|0||||0
-HW22-HCP22|Other|Hot Wheels|Other|1:64|Replica Entertainment: Back to the Future Part III|1|0|0||||0
-HW22-HCP23|Other|Hot Wheels|Other|1:64|Replica Entertainment: Loki|1|0|0||||0
 HW22-HCP26|Fast & Furious|Hot Wheels|Nissan|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
-HW22-HCP27|Fast & Furious|Hot Wheels|Nissan|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
 HW22-HCP28|Fast & Furious|Hot Wheels|Nissan|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
 HW22-HCP29|Fast & Furious|Hot Wheels|Mitsubishi|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
-HW22-HCP30|Fast & Furious|Hot Wheels|Acura|1:64|Replica Entertainment: Fast & Furious|1|0|0||||0
 HW22-HCR80|Mainline|Hot Wheels|Bronco|1:64|Collector Edition|1|0|0||||0
 HW22-HCW06|Other|Hot Wheels|Nissan|1:64|Legends Tour Special Edition|1|0|0||||0
 HW22-HCW07|Mainline|Hot Wheels|Ford|1:64|Collector Edition|1|0|0||||0
@@ -132723,17 +132665,13 @@ HW22-HDH12|Other|Hot Wheels|Porsche|1:64|Luxury Sedans|1|0|0||||0
 HW22-HDH13|Other|Hot Wheels|Lamborghini|1:64|Luxury Sedans|1|0|0||||0
 HW22-HDH14|Other|Hot Wheels|Tesla|1:64|Luxury Sedans|1|0|0||||0
 HW22-HDH15|Other|Hot Wheels|Jaguar|1:64|Luxury Sedans|1|0|0||||0
-HW22-HDH16|Other|Hot Wheels|Cadillac|1:64|Luxury Sedans|1|0|0||||0
 HW22-HDH17|Other|Hot Wheels|Honda|1:64|Honda Civic|1|0|0||||0
 HW22-HDH18|Other|Hot Wheels|Honda|1:64|Honda Civic|1|0|0||||0
 HW22-HDH19|Other|Hot Wheels|Honda|1:64|Honda Civic|1|0|0||||0
 HW22-HDH20|Other|Hot Wheels|Honda|1:64|Honda Civic|1|0|0||||0
 HW22-HDH21|Other|Hot Wheels|Honda|1:64|Honda Civic|1|0|0||||0
 HW22-HDH22|Other|Hot Wheels|McLaren|1:64|World Class Racers|1|0|0||||0
-HW22-HDH23|Other|Hot Wheels|Lamborghini|1:64|World Class Racers|1|0|0||||0
-HW22-HDH24|Other|Hot Wheels|Aston Martin|1:64|World Class Racers|1|0|0||||0
 HW22-HDH25|Other|Hot Wheels|Ford|1:64|World Class Racers|1|0|0||||0
-HW22-HDH26|Other|Hot Wheels|Audi|1:64|World Class Racers|1|0|0||||0
 HW22-HDH29|Other|Hot Wheels|Chevrolet|1:64|HW Stars & Stripes|1|0|0||||0
 HW22-HDH30|Other|Hot Wheels|Pontiac|1:64|HW Stars & Stripes|1|0|0||||0
 HW22-HDH31|Other|Hot Wheels|Ford|1:64|HW Stars & Stripes|1|0|0||||0
@@ -132836,9 +132774,7 @@ HW23-DAP05|Other|Hot Wheels|Nissan|1:64|PTMI Mattel Leadership Offsite Exclusive
 HW23-HCW14|Conventions|Hot Wheels|Porsche|1:64|Toy Fair|1|0|0||||0
 HW23-HGK72|Conventions|Hot Wheels|Nissan|1:64|Hot Wheels Collectors Japan Convention|1|0|0||||0
 HW23-HKC22|Other|Hot Wheels|Other|1:64|Replica Entertainment: Batman|1|0|0||||0
-HW23-HKC24|Other|Hot Wheels|Chevrolet|1:64|Replica Entertainment: Jaws|1|0|0||||0
 HW23-HKC26|Other|Hot Wheels|Other|1:64|Replica Entertainment: The Jetsons|1|0|0||||0
-HW23-HKC32|Other|Hot Wheels|Audi|1:64|Replica Entertainment: Forza|1|0|0||||0
 HW23-HKL64|Other|Hot Wheels|Honda|1:64|Legends Tour Special Edition|1|0|0||||0
 HW23-HKL65|Mainline|Hot Wheels|Pontiac|1:64|Collector Edition|1|0|0||||0
 HW23-HKL66|Mainline|Hot Wheels|Nissan|1:64|Collector Edition|1|0|0||||0
@@ -132912,14 +132848,8 @@ HW23-HLK20|Other|Hot Wheels|Chevrolet|1:64|Mud Runners|1|0|0||||0
 HW23-HLK21|Other|Hot Wheels|Bronco|1:64|Mud Runners|1|0|0||||0
 HW23-HLK22|Other|Hot Wheels|Ford|1:64|Mud Runners|1|0|0||||0
 HW23-HLK23|Other|Hot Wheels|Toyota|1:64|Mud Runners|1|0|0||||0
-HW23-HLK24|Other|Hot Wheels|Alfa Romeo|1:64|Forza|1|0|0||||0
-HW23-HLK25|Other|Hot Wheels|BMW|1:64|Forza|1|0|0||||0
-HW23-HLK26|Other|Hot Wheels|Bugatti|1:64|Forza|1|0|0||||0
-HW23-HLK27|Other|Hot Wheels|Jaguar|1:64|Forza|1|0|0||||0
-HW23-HLK28|Other|Hot Wheels|Porsche|1:64|Forza|1|0|0||||0
 HW23-HLK29|Other|Hot Wheels|Dodge|1:64|Warner Bros. 100th Anniversary|1|0|0||||0
 HW23-HLK30|Other|Hot Wheels|Other|1:64|Warner Bros. 100th Anniversary|1|0|0||||0
-HW23-HLK31|Other|Hot Wheels|Ford|1:64|Warner Bros. 100th Anniversary|1|0|0||||0
 HW23-HLK32|Other|Hot Wheels|Other|1:64|Warner Bros. 100th Anniversary|1|0|0||||0
 HW23-HLK33|Other|Hot Wheels|Other|1:64|Warner Bros. 100th Anniversary|1|0|0||||0
 HW23-HLK34|Other|Hot Wheels|Other|1:64|X-Men|1|0|0||||0
@@ -132931,11 +132861,6 @@ HW23-HLK40|Seasonal|Hot Wheels|Other|1:64|Disney 100 Holiday|1|0|0||||0
 HW23-HLK41|Seasonal|Hot Wheels|MINI|1:64|Disney 100 Holiday|1|0|0||||0
 HW23-HLK42|Seasonal|Hot Wheels|Other|1:64|Disney 100 Holiday|1|0|0||||0
 HW23-HLK43|Seasonal|Hot Wheels|Other|1:64|Disney 100 Holiday|1|0|0||||0
-HW23-HLK44|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
-HW23-HLK45|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
-HW23-HLK46|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
-HW23-HLK47|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
-HW23-HLK48|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW23-HLK53|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW23-HLK54|Mainline|Hot Wheels|Ford|1:64|Batman|1|0|0||||0
 HW23-HLK56|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
@@ -133008,16 +132933,11 @@ HW24-HRR96|Other|Hot Wheels|Chevrolet|1:64|Tubular Trucks|1|0|0||||0
 HW24-HRR97|Other|Hot Wheels|Bronco|1:64|Tubular Trucks|1|0|0||||0
 HW24-HRR98|Other|Hot Wheels|Toyota|1:64|Tubular Trucks|1|0|0||||0
 HW24-HRR99|Other|Hot Wheels|Jeep|1:64|Tubular Trucks|1|0|0||||0
-HW24-HRT02|Themed Automotive|Hot Wheels|Toyota|1:64|Hot Wheels J-Imports|1|0|0||||0
-HW24-HRT03|Themed Automotive|Hot Wheels|Honda|1:64|Hot Wheels J-Imports|1|0|0||||0
 HW24-HRV53|Other|Hot Wheels|Other|1:64|SpongeBob 25|1|0|0||||0
 HW24-HRV54|Other|Hot Wheels|Other|1:64|SpongeBob 25|1|0|0||||0
 HW24-HRV55|Other|Hot Wheels|Other|1:64|SpongeBob 25|1|0|0||||0
 HW24-HRV56|Other|Hot Wheels|Other|1:64|SpongeBob 25|1|0|0||||0
 HW24-HRV57|Other|Hot Wheels|Other|1:64|SpongeBob 25|1|0|0||||0
-HW24-HRV60|Other|Hot Wheels|Ford|1:64|Transformers|1|0|0||||0
-HW24-HRV61|Other|Hot Wheels|Bugatti|1:64|Transformers|1|0|0||||0
-HW24-HRV62|Other|Hot Wheels|Pagani|1:64|Transformers|1|0|0||||0
 HW24-HRW17|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW24-HRW18|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW24-HRW19|Mainline|Hot Wheels|Ford|1:64|Batman|1|0|0||||0
@@ -133037,10 +132957,7 @@ HW24-HRW32|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW24-HRW33|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW24-HRW34|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW24-HRW35|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
-HW24-HRW60|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
 HW24-HRW61|Mainline|Hot Wheels|Porsche|1:64|Porsche|1|0|0||||0
-HW24-HRW63|Other|Hot Wheels|Chevrolet|1:64|Stars & Stripes|1|0|0||||0
-HW24-HRW65|Other|Hot Wheels|Shelby|1:64|Stars & Stripes|1|0|0||||0
 HW24-HRX00|Mainline|Hot Wheels|Pontiac|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX01|Mainline|Hot Wheels|Triumph|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX02|Mainline|Hot Wheels|AMC|1:64|Ultra Hots|1|0|0||||0
@@ -133053,7 +132970,6 @@ HW24-HRX08|Mainline|Hot Wheels|Dodge|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX09|Mainline|Hot Wheels|Datsun|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX10|Mainline|Hot Wheels|Nissan|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX11|Mainline|Hot Wheels|Porsche|1:64|Ultra Hots|1|0|0||||0
-HW24-HRX12|Mainline|Hot Wheels|Toyota|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX13|Mainline|Hot Wheels|Honda|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX14|Mainline|Hot Wheels|Ford|1:64|Ultra Hots|1|0|0||||0
 HW24-HRX15|Mainline|Hot Wheels|Volkswagen|1:64|Ultra Hots|1|0|0||||0
@@ -133071,17 +132987,14 @@ HW24-HVW99|Other|Hot Wheels|Honda|1:64|Green and Gold|1|0|0||||0
 HW24-HVX00|Other|Hot Wheels|Chevrolet|1:64|Green and Gold|1|0|0||||0
 HW24-HVX01|Other|Hot Wheels|Toyota|1:64|Green and Gold|1|0|0||||0
 HW24-HVX02|Other|Hot Wheels|Bronco|1:64|Green and Gold|1|0|0||||0
-HW24-HVX03|Other|Hot Wheels|Other|1:64|Green and Gold|1|0|0||||0
 HW24-HVX04|Other|Hot Wheels|Ford|1:64|Green and Gold|1|0|0||||0
 HW24-HVX05|Other|Hot Wheels|Nissan|1:64|Green and Gold|1|0|0||||0
 HW24-HVX06|Other|Hot Wheels|Toyota|1:64|Green and Gold|1|0|0||||0
 HW24-HVX07|Other|Hot Wheels|Volkswagen|1:64|Green and Gold|1|0|0||||0
-HW24-HVX09|Other|Hot Wheels|Dodge|1:64|Green and Gold|1|0|0||||0
 HW24-HVX10|Seasonal|Hot Wheels|Other|1:64|Halloween|1|0|0||||0
 HW24-HVX11|Seasonal|Hot Wheels|Other|1:64|Halloween|1|0|0||||0
 HW24-HVX13|Seasonal|Hot Wheels|Other|1:64|Halloween|1|0|0||||0
 HW24-HVX14|Seasonal|Hot Wheels|Other|1:64|Halloween|1|0|0||||0
-HW24-HVX15|Seasonal|Hot Wheels|Other|1:64|HW Winter|1|0|0||||0
 HW24-HVX16|Seasonal|Hot Wheels|Other|1:64|HW Winter|1|0|0||||0
 HW24-HVX17|Seasonal|Hot Wheels|Other|1:64|HW Winter|1|0|0||||0
 HW24-HVX18|Seasonal|Hot Wheels|Chevrolet|1:64|HW Winter|1|0|0||||0
@@ -133099,7 +133012,6 @@ HW24-HWF33|Conventions|Hot Wheels|Nissan|1:64|38th Annual Hot Wheels Collectors 
 HW24-HWF34|Conventions|Hot Wheels|Ford|1:64|38th Annual Hot Wheels Collectors Convention|1|0|0||||0
 HW24-HWF35|Conventions|Hot Wheels|Porsche|1:64|38th Annual Hot Wheels Collectors Convention|1|0|0||||0
 HW24-HWF38|Other|Hot Wheels|Nissan|1:64|NISMO Festival Exclusive|1|0|0||||0
-HW24-HWV25|Mattel Creations|Hot Wheels|Other|1:64|Mattel Creations Collaboratory|1|0|0||||0
 HW24-HWW83|Other|Hot Wheels|Dodge|1:64|NFT Garage (Series 6) #29|1|0|0||||0
 HW24-HWW85|Other|Hot Wheels|Jeep|1:64|NFT Garage (Series 6) #01|1|0|0||||0
 HW24-HWW87|Other|Hot Wheels|Chevrolet|1:64|NFT Garage (Series 6) #28|1|0|0||||0
@@ -133133,7 +133045,6 @@ HW25-AA055|Other|Hot Wheels|Other|1:64|Mattel Malaysia Sdn. Bhd. Employee Exclus
 HW25-HGR67|Other|Hot Wheels|Other|1:64|Hot Wheels Magazine Exclusive|1|0|0||||0
 HW25-HTF99|Conventions|Hot Wheels|Land Rover|1:64|Toy Fair|1|0|0||||0
 HW25-HWF37|Conventions|Hot Wheels|Nissan|1:64|2025 Japan Collectors Convention|1|0|0||||0
-HW25-HWR97|Elite 64|Hot Wheels|Toyota|1:64|Elite 64: Mod Shop|1|0|0||||0
 HW25-HXN10|Other|Hot Wheels|Dodge|1:64|Virtual Garage (Series 10) #38|1|0|0||||0
 HW25-JBY07|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW25-JBY08|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
@@ -133154,20 +133065,13 @@ HW25-JBY23|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW25-JBY24|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW25-JBY25|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
 HW25-JBY26|Mainline|Hot Wheels|Other|1:64|Batman|1|0|0||||0
-HW25-JBY51|Other|Hot Wheels|Ford|1:64|Mustang 60 Years|1|0|0||||0
-HW25-JBY52|Other|Hot Wheels|Ford|1:64|Mustang 60 Years|1|0|0||||0
-HW25-JBY53|Other|Hot Wheels|Ford|1:64|Mustang 60 Years|1|0|0||||0
 HW25-JBY54|Other|Hot Wheels|Ford|1:64|Mustang 60 Years|1|0|0||||0
-HW25-JBY60|Mainline|Hot Wheels|Ford|1:64|Ultra Hots|1|0|0||||0
 HW25-JBY63|Mainline|Hot Wheels|Honda|1:64|Ultra Hots|1|0|0||||0
 HW25-JBY64|Mainline|Hot Wheels|Porsche|1:64|Ultra Hots|1|0|0||||0
-HW25-JBY66|Mainline|Hot Wheels|Toyota|1:64|Ultra Hots|1|0|0||||0
 HW25-JBY70|Mainline|Hot Wheels|Volkswagen|1:64|The Hot Ones|1|0|0||||0
 HW25-JBY73|Mainline|Hot Wheels|Honda|1:64|The Hot Ones|1|0|0||||0
 HW25-JBY75|Mainline|Hot Wheels|Porsche|1:64|The Hot Ones|1|0|0||||0
 HW25-JBY76|Mainline|Hot Wheels|BMW|1:64|The Hot Ones|1|0|0||||0
-HW25-JBY84|Other|Hot Wheels|Ford|1:64|Salt Flat Racers|1|0|0||||0
-HW25-JBY85|Other|Hot Wheels|Ford|1:64|Salt Flat Racers|1|0|0||||0
 HW25-JCB37|Other|Hot Wheels|Porsche|1:64|Legends Tour Special Edition|1|0|0||||0
 HW25-JCB38|Mainline|Hot Wheels|Mazda|1:64|Collector Edition|1|0|0||||0
 HW25-JCB39|Mainline|Hot Wheels|Chevrolet|1:64|Collector Edition|1|0|0||||0
@@ -133177,17 +133081,6 @@ HW25-JCB44|Other|Hot Wheels|Other|1:64|International Gold Editions|1|0|0||||0
 HW25-JCB45|Other|Hot Wheels|Other|1:64|Gold Edition|1|0|0||||0
 HW25-JCB56|Themed Automotive|Hot Wheels|Honda|1:64|'90s Street Scene|1|0|0||||0
 HW25-JCB57|Themed Automotive|Hot Wheels|Nissan|1:64|'90s Street Scene|1|0|0||||0
-HW25-JCB62|Other|Hot Wheels|Volkswagen|1:64|Tooned Gulf|1|0|0||||0
-HW25-JCB63|Other|Hot Wheels|Dodge|1:64|Tooned Gulf|1|0|0||||0
-HW25-JCB65|Other|Hot Wheels|Toyota|1:64|Tooned Gulf|1|0|0||||0
-HW25-JCB67|Mainline|Hot Wheels|Chevrolet|1:64|Surf's Up|1|0|0||||0
-HW25-JCB70|Mainline|Hot Wheels|Volkswagen|1:64|Surf's Up|1|0|0||||0
-HW25-JCB71|Themed Automotive|Hot Wheels|Toyota|1:64|Toyota|1|0|0||||0
-HW25-JCB72|Themed Automotive|Hot Wheels|Toyota|1:64|Toyota|1|0|0||||0
-HW25-JCB74|Themed Automotive|Hot Wheels|Toyota|1:64|Toyota|1|0|0||||0
-HW25-JCB75|Themed Automotive|Hot Wheels|Toyota|1:64|Toyota|1|0|0||||0
-HW25-JCB77|Themed Automotive|Hot Wheels|Lamborghini|1:64|Hybrid Speed|1|0|0||||0
-HW25-JCB79|Themed Automotive|Hot Wheels|Porsche|1:64|Hybrid Speed|1|0|0||||0
 HW25-JCB81|Other|Hot Wheels|Volkswagen|1:64|Peanuts 75 Years|1|0|0||||0
 HW25-JCB82|Other|Hot Wheels|Honda|1:64|Peanuts 75 Years|1|0|0||||0
 HW25-JCB85|Other|Hot Wheels|Fiat|1:64|Peanuts 75 Years|1|0|0||||0
@@ -133224,7 +133117,6 @@ HW25-JDM26|Other|Hot Wheels|Chevrolet|1:64|Purple and Gold|1|0|0||||0
 HW25-JDM28|Other|Hot Wheels|Nissan|1:64|Purple and Gold|1|0|0||||0
 HW25-JDM29|Other|Hot Wheels|Shelby|1:64|Purple and Gold|1|0|0||||0
 HW25-JDM30|Other|Hot Wheels|Porsche|1:64|Purple and Gold|1|0|0||||0
-HW25-JDM31|Other|Hot Wheels|Other|1:64|Purple and Gold|1|0|0||||0
 HW25-JGF54|Other|Hot Wheels|Toyota|1:64|7-Eleven|1|0|0||||0
 HW25-JGL65|Other|Hot Wheels|Other|1:64|Virtual Garage (Series 10) #26|1|0|0||||0
 HW25-JGL67|Other|Hot Wheels|Audi|1:64|Virtual Garage Series 10 #01|1|0|0||||0
@@ -133249,10 +133141,8 @@ HW26-JKC03|Conventions|Hot Wheels|Nissan|1:64|40th Annual Hot Wheels Collectors 
 HW26-JKC05|Conventions|Hot Wheels|GMC|1:64|40th Annual Hot Wheels Collectors Convention|0|0|0||||0
 HW26-JKC10|Conventions|Hot Wheels|Nissan|1:64|4th Annual Malaysia Collectors Convention|1|0|0||||0
 HW26-JKC12|Conventions|Hot Wheels|Nissan|1:64|1st Annual Hot Wheels Collectors Convention Singapore 2026|1|0|0||||0
-HW26-JKD35|Other|Hot Wheels|Ford|1:64|Legends Tour Special Edition|1|0|0||||0
 HW26-JKD36|Mainline|Hot Wheels|Range Rover|1:64|Collector Edition|1|0|0||||0
 HW26-JKD37|Mainline|Hot Wheels|Toyota|1:64|Collector Edition|0|0|0||||0
-HW26-JKD38|Mainline|Hot Wheels|Porsche|1:64|Collector Edition|1|0|0||||0
 HW26-JKD40|Mainline|Hot Wheels|GMC|1:64|Collector Edition|1|0|0||||0
 HW26-JKD41|Mainline|Hot Wheels|BMW|1:64|Collector Edition|0|0|0||||0
 HW26-JKD42|Other|Hot Wheels|Other|1:64|International Gold Editions|1|0|0||||0
@@ -133297,13 +133187,6 @@ HW26-JKX51|Mainline|Hot Wheels|BMW|1:64|The Hot Ones|1|0|0||||0
 HW26-JKX52|Mainline|Hot Wheels|Lamborghini|1:64|The Hot Ones|1|0|0||||0
 HW26-JKX54|Mainline|Hot Wheels|Chevrolet|1:64|The Hot Ones|1|0|0||||0
 HW26-JKX55|Mainline|Hot Wheels|Datsun|1:64|The Hot Ones|1|0|0||||0
-HW26-JKX63|Themed Automotive|Hot Wheels|Ford|1:64|Rally Racers|1|0|0||||0
-HW26-JKX71|Other|Hot Wheels|Chevrolet|1:64|Performance Trucks|1|0|0||||0
-HW26-JKX72|Other|Hot Wheels|Ram|1:64|Performance Trucks|1|0|0||||0
-HW26-JKX73|Other|Hot Wheels|Jeep|1:64|Performance Trucks|1|0|0||||0
-HW26-JKX74|Other|Hot Wheels|Ford|1:64|Performance Trucks|1|0|0||||0
-HW26-JKX75|Other|Hot Wheels|Bronco|1:64|Performance Trucks|1|0|0||||0
-HW26-JKX80|Themed Automotive|Hot Wheels|Other|1:64|Exotics|1|0|0||||0
 HW26-JKX81|Other|Hot Wheels|Other|1:64|Blue and Gold|1|0|0||||0
 HW26-JKX82|Other|Hot Wheels|Honda|1:64|Blue and Gold|1|0|0||||0
 HW26-JKX83|Other|Hot Wheels|Chevrolet|1:64|Blue and Gold|1|0|0||||0
@@ -133314,10 +133197,6 @@ HW26-JKX88|Other|Hot Wheels|Toyota|1:64|Blue and Gold|0|0|0||||0
 HW26-JKX90|Other|Hot Wheels|Ford|1:64|Blue and Gold|0|0|0||||0
 HW26-JKX91|Other|Hot Wheels|Fiat|1:64|Blue and Gold|1|0|0||||0
 HW26-JKX92|Other|Hot Wheels|Other|1:64|Blue and Gold|1|0|0||||0
-HW26-JKY10|Other|Hot Wheels|Pontiac|1:64|Pontiac 100th Anniversary|1|0|0||||0
-HW26-JKY14|Other|Hot Wheels|Pontiac|1:64|Pontiac 100th Anniversary|1|0|0||||0
-HW26-JKY19|Other|Hot Wheels|Audi|1:64|Audi|1|0|0||||0
-HW26-JKY20|Themed Automotive|Hot Wheels|Lamborghini|1:64|Vintage Club|1|0|0||||0
 HW26-JKY36|Other|Hot Wheels|Nissan|1:64|7-Eleven|1|0|0||||0
 HW26-JKY39|Seasonal|Hot Wheels|Other|1:64|Spring|1|0|0||||0
 HW26-JKY40|Seasonal|Hot Wheels|Other|1:64|Spring|1|0|0||||0
@@ -133329,7 +133208,6 @@ HW26-JKY45|Seasonal|Hot Wheels|Dodge|1:64|Halloween|1|0|0||||0
 HW26-JKY46|Seasonal|Hot Wheels|Other|1:64|Halloween|1|0|0||||0
 HW26-JKY56|Themed Automotive|Hot Wheels|Porsche|1:64|Pantone|0|0|0||||0
 HW26-JKY59|Themed Automotive|Hot Wheels|Nissan|1:64|Pantone|0|0|0||||0
-HW26-JMT03|Mattel Creations|Hot Wheels|Other|1:64|Mattel Creations Collaboratory|1|0|0||||0
 HW26-JNJ36|Mainline|Hot Wheels|Other|1:64|Masters of the Universe|1|0|0||||0
 HW26-JNP71|Conventions|Hot Wheels|Nissan|1:64|Hot Wheels Indonessia Collectors Convention 2026|1|0|0||||0
 HW26-JNP72|Other|Hot Wheels|Nissan|1:64|2026 Australian Diecast Expo|1|0|0||||0
