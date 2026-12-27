@@ -127442,3 +127442,5 @@ TBC-SCANIA|BRRRRT|BRRRRT|Scania|1:64||1|0|0||||0
 01-5039|WSI|WSI|Volvo|1:50||1|0|0||||0
 01-5040|WSI|WSI|Scania|1:50||1|0|0||||0
 241083M|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
+HW26-JTK00|Formula 1|Hot Wheels|Alpine|1:64|Formula One Collection|1|0|0||||0
+HW26-JTK01|Formula 1|Hot Wheels|Mercedes-Benz|1:64|Formula One Collection|1|0|0||||0

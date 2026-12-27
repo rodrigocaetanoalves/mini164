@@ -10875,3 +10875,12 @@ Maker's own article numbers, each row from the maker's own page on wsi-models.co
 ## 27 Dec 2026: 241083M Trends Hobby Huracan GT3 EVO2 Carbon Fiber Edition, HCFC 2026 (1 row)
 
 Rodrigo owns it (photo of his box, 27 Dec). Product code 241083(M), written 241083M as the live Trends Hobby rows are. Event exclusive of Hobby Culture Festival China (HCFC) 2026, Hangzhou, released October 2026, limited to 3,000 pieces. Sources: trendshobby.wiki/r/EX-HCFC26-HUR-CF/ (product code, event, release) and 303diecastshop.in (241083(M), Carbon Fiber Edition, HCFC 2026, 3,000 pcs). Trends Hobby has no maker site of its own. No picture. Root catalogue_publish.txt left for the next publish-file commit.
+
+## 27 Dec 2026: HW26-JTK00 and HW26-JTK01, Hot Wheels Premium Formula 1 (2 rows)
+
+Rodrigo bought both at Smyths UK on 27 Dec 2026; source is his photos of the front and back of each card (read by the Lead Developer bot, not seen by Claude Code). Assortment HRV11, cards dated 2026, same form as HW26-JTK03. Released, because he holds shop-bought copies. No pictures. Card barcodes, for reference only: JTK00 0194735438129, JTK01 0194735437832. The two wider lines in handover/needs_code.csv (Alpine A526 and Mercedes W17, both drivers and 2-pack) stay, as only one driver per team is identified. Root catalogue_publish.txt left for the publish-file commit.
+
+| Code | Title | State |
+| --- | --- | --- |
+| HW26-JTK00 | Hot Wheels BWT Alpine F1 Team A526 - Pierre Gasly | released |
+| HW26-JTK01 | Hot Wheels Mercedes-AMG PETRONAS F1 Team W17 - George Russell | released |
