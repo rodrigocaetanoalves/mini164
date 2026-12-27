@@ -10897,3 +10897,7 @@ Rodrigo bought both at Smyths UK on 27 Dec 2026 (shop-bought copies in hand), so
 ## 27 Dec 2026: Hot Wheels from the Hot Wheels Wiki, batch 1 (7,652 rows)
 
 Source: the wiki database file hotwheels_pages_current.xml.7z of 20 October 2026 (text CC BY-SA, credited on terms.html). One row per Mattel toy number, single 1:64 cars only, no pictures; 2027 rows are upcoming. Packs, sets, Monster Trucks, character cars, Team Transport and other scales left for later. Rows: handover/hotwheels_wiki_1/rows.csv. Rodrigo gave the go-ahead on 27 Dec.
+
+## 27 Dec 2026: Hot Wheels from the Hot Wheels Wiki, batch 2 (2,457 rows)
+
+1,007 packs (sets, k 1), 622 Monster Trucks (36 Oversized at 1:24) and 828 character cars. Same source and licence as batch 1, no pictures. Checked against every older Hot Wheels code style. Rows and known pack contents: handover/hotwheels_wiki_2/rows.csv. Rodrigo asked for these on 27 Dec.
