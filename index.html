@@ -3824,10 +3824,13 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     <div id="acctplan" hidden>
       <p class="fl">Your plan</p>
       <div class="acctrow"><span class="k">Plan</span><span class="v" id="a-planval">Free</span></div>
+      <div class="acctrow" id="a-giftend" hidden><span class="k">Ends</span><span class="v" id="a-giftendval"></span></div>
       <div class="acctrow"><span class="k">Cars counted</span><span class="v" id="a-heldval"></span></div>
+      <p class="hint" id="a-giftnote" hidden style="margin:8px 0">Nothing is charged, and it does not renew by itself.</p>
       <div id="a-subbtns" hidden>
         <button type="button" class="gobtn" id="a-submonthly" style="width:100%;min-height:42px">Subscribe monthly, £1.99</button>
         <button type="button" class="iconbtn" id="a-subyearly" style="width:100%;min-height:42px;margin-top:8px">Subscribe yearly, £14.99</button>
+        <p class="hint" id="a-giftkeep" hidden style="margin:8px 0 0"></p>
       </div>
       <div id="a-manage" hidden>
         <button type="button" class="iconbtn" id="a-managego" style="width:100%;min-height:42px">Manage subscription</button>
@@ -4020,6 +4023,31 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   const GOOGLE_NOTE = "You subscribed in the Android app. Manage your subscription in Google Play, Payments and subscriptions.";
   const isGoogleBilled = st => !!(st && st.billing_source === "google" && st.state === "subscriber");
   const isAppleBilled = st => !!(st && st.billing_source === "apple" && st.state === "subscriber");
+  /* A GIFTED MONTH (28 Dec 2026): a plan nobody is billed for, with an end date. The member sees
+     when it ends and can renew early; billing-webhook then moves the next payment by the days left. */
+  const giftEnd = st => {
+    if(!st || st.state !== "subscriber" || st.billing_source !== null || !st.expires_at) return null;
+    const d = new Date(st.expires_at);
+    return d > new Date() ? d : null;
+  };
+  function paintGift(end){
+    const day = d => d.toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric" });
+    const later = months => {
+      const now = new Date(), d = new Date(now);
+      d.setMonth(d.getMonth() + months);
+      if(d.getDate() !== now.getDate()) d.setDate(0);   // 31 January plus a month is the end of February
+      return day(new Date(+d + (end - now)));
+    };
+    ["a-giftend", "a-giftnote", "a-giftkeep"].forEach(id => { if(g(id)) g(id).hidden = !end; });
+    const verb = end ? "Renew" : "Subscribe";
+    g("a-submonthly").textContent = verb + " monthly, £1.99";
+    g("a-subyearly").textContent = verb + " yearly, £14.99";
+    if(!end) return;
+    const n = Math.max(1, Math.round((end - new Date()) / 864e5)), left = n + (n === 1 ? " day" : " days");
+    g("a-planval").textContent = n > 31 ? "Collector, free" : "Collector, free month";
+    g("a-giftendval").textContent = day(end) + " (" + left + " left)";
+    g("a-giftkeep").textContent = "You pay today and keep your " + (n === 1 ? "free day" : n + " free days") + ". Your next payment would be " + later(1) + " (monthly) or " + later(12) + " (yearly).";
+  }
   async function paintPlanAndReferral(){
     if(!PAYWALL_UI || !AUTH || !AUTH.me) return;
     let st = null, rs = null;
@@ -4035,8 +4063,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         const names = { founding:"Founding Collector, full access for life", subscriber:"Subscribed", free:"Free" };
         g("a-planval").textContent = names[st.state] || "Free";
         g("a-heldval").textContent = st.allowance == null ? (st.held + ", no limit") : (st.held + " of " + st.allowance);
-        g("a-subbtns").hidden = st.state !== "free" || appleBilled || googleBilled;
-        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber" || appleBilled || googleBilled;
+        const gift = giftEnd(st);
+        g("a-subbtns").hidden = (st.state !== "free" && !gift) || appleBilled || googleBilled;
+        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber" || !!gift || appleBilled || googleBilled;
+        paintGift(gift);
         if(g("a-applenote")){ g("a-applenote").hidden = !(appleBilled || googleBilled); if(googleBilled) g("a-applenote").textContent = GOOGLE_NOTE; }
       }
     }
@@ -4088,7 +4118,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     app.toast("Thank you. Confirming your subscription…", "good", 0);
     let state = null;
     for(let i = 0; i < 10; i++){
-      try{ const st = await rpcCall("my_paywall_status"); state = st && st.state; }catch(e){}
+      try{ const st = await rpcCall("my_paywall_status"); state = giftEnd(st) ? "gift" : st && st.state; }catch(e){}
       if(state === "subscriber") break;
       await new Promise(r => setTimeout(r, 2000));
     }
