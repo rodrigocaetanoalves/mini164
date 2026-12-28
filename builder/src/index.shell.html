@@ -2250,6 +2250,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   border:1px solid color-mix(in srgb,var(--bad,#e5484d) 45%,transparent);color:var(--tx)}
 .gatemsg.good{background:color-mix(in srgb,var(--ok,#30a46c) 13%,transparent);
   border:1px solid color-mix(in srgb,var(--ok,#30a46c) 45%,transparent);color:var(--tx)}
+#apploading{margin:0;padding:38vh 24px 0;text-align:center;font:500 14px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)}
 .gatenote{margin:18px 2px 0;font-size:11.5px;line-height:1.55;color:var(--tx3)}
 
 .m164b[hidden],.m164g[hidden],[data-m164-row][hidden]{display:none}
@@ -3093,8 +3094,22 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      page, so the gate stays up, says so, and offers the retry rather than leaving
      them to work out that reloading is what they are meant to do. */
   async function needApp(){
+    /* SAY THAT IT IS LOADING (28 Dec 2026). The application is over 4 MB to fetch. On a slow
+       phone that was half a minute of an empty page, or of a greyed-out Sign in button, with
+       not a word. The application replaces everything in #approot, this line included. */
+    const slow = setTimeout(() => {
+      const words = "Loading the catalogue\u2026 On a slow connection this can take up to a minute.";
+      const root = g("approot");
+      if(g("gate").classList.contains("on")) say("Signed in. " + words, "good");
+      else if(root && !root.firstChild){
+        const p = document.createElement("p");
+        p.id = "apploading"; p.setAttribute("role", "status"); p.textContent = words;
+        root.appendChild(p);
+      }
+    }, 600);
     try{ await loadApp(); return true; }
     catch(e){
+      const p = g("apploading"); if(p) p.remove();
       showGate("in");
       say("Signed in, but the application did not load. Check your connection and try again.", "bad");
       const rt = g("gateretry");
@@ -3107,7 +3122,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         };
       }
       return false;
-    }
+    }finally{ clearTimeout(slow); }
   }
 
   /* ---------- boot ---------- */
@@ -3443,7 +3458,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     g("fld-name").hidden = !up;
     g("fld-pass").hidden = fg;
     g("passhint").hidden = !(up || rs);
-    g("gateforgot").hidden = rs || fg;
+    g("gateforgot").hidden = rs || fg || up;
     g("gateback").hidden = !(rs || fg);
     g("gateresend").hidden = true;
     g("gateretry").hidden = true;

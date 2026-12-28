@@ -3093,7 +3093,8 @@ function _hayFor(d){
 
 /* EVERY-WORD SEARCH (28 Dec 2026). "ford mustang 1967" finds a car when each typed word is found in it,
    in any order. The rule, the same for the website and both apps:
-   1. Plain text: lower case, accents and apostrophes dropped, "&" becomes "and", everything else that is
+   1. Plain text: lower case, accents and apostrophes dropped, letters that are not an accent written
+      plainly (\u00f8 is o, \u00e6 is ae, \u0153 is oe, \u0142 is l, \u0111 and \u00f0 are d, \u00fe is th, \u0131 is i, \u00df is ss), "&" becomes "and", everything else that is
       not a letter or a digit becomes a space. Before that, a scale is made one word ("1:64", "1/64" and
       "1-64" are 1x64) and a race number is spelt out ("#23" is no 23). The car's text is what search
       already read, plus its two years.
@@ -3108,6 +3109,7 @@ function _hayFor(d){
    4. A maker's name of two or more words, typed among others, must be found as that whole name ("mini gt
       porsche" does not find a Minichamps Porsche GT3).
    Number, barcode, retired-number and maker-name searches keep their own rules and never reach this. */
+const _PLAIN_LETTERS = {"\u00f8":"o","\u00e6":"ae","\u0153":"oe","\u0142":"l","\u0111":"d","\u00f0":"d","\u00fe":"th","\u0131":"i","\u00df":"ss"};
 function plainWords(t){
   let s = String(t == null ? "" : t).toLowerCase();
   if(s.includes("&")) s = s.replace(/&/g, " and ");
@@ -3115,7 +3117,7 @@ function plainWords(t){
   s = s.replace(/(^|[^0-9a-z])1 ?[:\/-] ?([0-9]{1,3})(?![0-9a-z])/g, "$1 1x$2 ");
   if(/[^\x00-\x7f]/.test(s)) s = s.replace(/[\u00a0\u00d7\u2010-\u2015\u201c\u201d\u2026\u2605]/g, " ");   // the common marks, quickly
   if(/[^\x00-\x7f]/.test(s)){
-    s = s.normalize("NFKD").replace(/[\u0300-\u036f\u2018\u2019\u02bc]/g, "").replace(/\u00df/g, "ss").toLowerCase();
+    s = s.normalize("NFKD").replace(/[\u0300-\u036f\u2018\u2019\u02bc]/g, "").toLowerCase().replace(/[\u00f8\u00e6\u0153\u0142\u0111\u00f0\u00fe\u0131\u00df]/g, c => _PLAIN_LETTERS[c]);
     return s.replace(/'/g, "").replace(/[^\p{L}\p{N}\u3099\u309a]+/gu, " ").trim();
   }
   if(s.includes("'")) s = s.replace(/'/g, "");
