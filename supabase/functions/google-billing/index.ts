@@ -47,6 +47,10 @@ Deno.serve(async (req: Request) => {
       const { error } = await admin.rpc("gift_days_done", { p_provider: "google_play", p_subscription_id: t });
       if (error) throw new Error("gift_days_done " + error.code);
     },
+    giftRefused: async (t, why) => {
+      const { error } = await admin.rpc("gift_days_failed", { p_provider: "google_play", p_subscription_id: t, p_why: why });
+      if (error) throw new Error("gift_days_failed " + error.code);
+    },
     pushOk: async (jwt) => !!pushEmail && await pushIsFromGoogle(jwt, `${url}/functions/v1/google-billing`, pushEmail),
     now: () => Date.now(),
     uuid: () => crypto.randomUUID(),

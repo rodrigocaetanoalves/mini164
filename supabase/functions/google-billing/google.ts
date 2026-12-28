@@ -6,6 +6,9 @@ const b64url = (b: Uint8Array) => btoa(String.fromCharCode(...b)).replace(/\+/g,
 const unb64 = (s: string) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 const RSA = { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" };
 
+/** The app is waiting while this runs, and it gives up after about 10 seconds. A call cut short is tried again, and never adds the days twice. */
+export const DEFER_MS = 5000;
+
 export interface ServiceAccount { client_email: string; private_key: string }
 
 export async function signJwt(sa: ServiceAccount, claims: Record<string, unknown>): Promise<string> {
@@ -39,8 +42,13 @@ export function playApi(sa: ServiceAccount, packageName: string, f: FetchLike = 
     /** Moves the next payment later by whole seconds. The etag is the one Google sent with the subscription just read. Returns the new end. */
     async defer(token: string, etag: string, seconds: number): Promise<string | null> {
       const r = await f(`${base}/subscriptionsv2/tokens/${encodeURIComponent(token)}:defer`, { method: "POST", headers: { authorization: "Bearer " + await bearer(), "content-type": "application/json" },
-        body: JSON.stringify({ deferralContext: { etag, deferDuration: seconds + "s", validateOnly: false } }) });
-      if (!r.ok) { await r.body?.cancel(); throw new Error("google defer " + r.status); }
+        body: JSON.stringify({ deferralContext: { etag, deferDuration: seconds + "s", validateOnly: false } }), signal: AbortSignal.timeout(DEFER_MS) });
+      if (!r.ok) {
+        const e = (await r.json().catch(() => null))?.error;
+        // Codes only: Google's sentence could hold the token. It is read here just for the word etag.
+        const code = String(e?.errors?.[0]?.reason ?? e?.status ?? "").replace(/[^A-Za-z_]/g, "").slice(0, 60);
+        throw Object.assign(new Error("google defer " + r.status), { status: r.status, code, etag: /etag/i.test(String(e?.message ?? "")) });
+      }
       const j = await r.json();
       return (j?.itemExpiryTimeDetails ?? []).find((i: { productId: string }) => i?.productId === "collector")?.expiryTime ?? null;
     },

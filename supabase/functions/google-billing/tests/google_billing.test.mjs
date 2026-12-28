@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { handle, read } from "../handler.ts";
-import { playApi, pushIsFromGoogle, signJwt } from "../google.ts";
+import { DEFER_MS, playApi, pushIsFromGoogle, signJwt } from "../google.ts";
 
 const NOW = Date.parse("2027-01-10T12:00:00Z"), ME = "11111111-2222-4333-8444-555555555555", OTHER = "99999999-2222-4333-8444-555555555555";
 const LATER = "2027-02-10T12:00:00Z", EARLIER = "2027-01-01T12:00:00Z";
@@ -17,6 +17,7 @@ function world(s, rows = [], o = {}) {
     acknowledge: async (p, t) => { log.push(["ack", p, t]); }, entitlements: async () => rows,
     apply: async (id, type, live, user, e) => { log.push(["apply", id, type, live, user, e]); return "applied"; },
     giftDue: async () => null, defer: async (tok, etag, s) => { log.push(["defer", tok, etag, s]); return null; }, giftDone: async (tok) => { log.push(["done", tok]); },
+    giftRefused: async (tok, why) => { log.push(["refused", tok, why]); },
     pushOk: async (j) => j === "google", now: () => NOW, uuid: () => "u", ...o };
   const post = async (body, auth) => { const r = await handle(new Request("https://x/", { method: "POST", body: JSON.stringify(body), headers: auth ? { authorization: "Bearer " + auth } : {} }), d); return [r.status, await r.json()]; };
   return { log, app: (auth = "good", body = { purchase_token: "tok" }) => post(body, auth),
@@ -123,7 +124,7 @@ test("free days from a push, and not for a purchase that another one replaced", 
 });
 // Google as it behaves: every change gives a new etag, and an etag that is not the latest is refused.
 function playStore() {
-  const g = { etag: 1, end: LATER, acked: false, defers: 0, due: GIFT, stored: null, clock: NOW };
+  const g = { etag: 1, end: LATER, acked: false, defers: 0, due: GIFT, stored: null, clock: NOW, ids: new Set() };
   const tick = () => new Promise((r) => setTimeout(r, 1));
   g.deps = {
     now: () => ++g.clock,
@@ -131,7 +132,7 @@ function playStore() {
     acknowledge: async () => { await tick(); g.acked = true; g.etag++; },
     defer: async (_t, etag, s) => { await tick(); if (etag !== "E" + g.etag) throw new Error("google defer 409"); g.etag++; g.defers++; g.end = new Date(Date.parse(g.end) + s * 1000).toISOString(); return g.end; },
     giftDue: async () => g.due, giftDone: async () => { g.due = null; },
-    apply: async (_i, _t, _l, _u, e) => { await tick(); if (g.stored && g.stored.observed_at > e.observed_at) return "stale"; g.stored = e; return "applied"; },
+    apply: async (id, _t, _l, _u, e) => { await tick(); if (g.ids.has(id)) return "duplicate"; g.ids.add(id); if (g.stored && g.stored.observed_at > e.observed_at) return "stale"; g.stored = e; return "applied"; },
   };
   return g;
 }
@@ -147,6 +148,42 @@ test("the app and Google's message at the same moment add the days once", async 
   assert.equal(g.defers, 1); assert.equal(g.end, GIFT); assert.equal(g.stored.current_period_end, GIFT);
   assert.equal((await w.push(renew))[0], 200);   // sent again: nothing more is added
   assert.equal(g.defers, 1); assert.equal(g.end, GIFT); assert.equal(g.due, null); assert.equal(g.stored.current_period_end, GIFT);
+});
+const refusal = (status, o = {}) => Object.assign(new Error("google defer " + status), { status, code: "", etag: false, ...o });
+test("Google refuses for good: written down as owed, answered 200, the plan stands", async () => {
+  for (const status of [400, 403, 404, 410]) for (const from of ["app", "push"]) {
+    const w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, defer: async () => { throw refusal(status, { code: "deferNotAllowed" }); } });
+    const [code, b] = from === "app" ? await w.app() : await w.push(renew);
+    assert.equal(code, 200); assert.equal(b.gift, "owed");
+    assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack", "refused"]); assert.deepEqual(w.log[2], ["refused", "tok", status + " deferNotAllowed"]);
+  }
+});
+test("a refusal that passes is tried again, and nothing is written down", async () => {
+  for (const e of [refusal(408), refusal(409), refusal(412), refusal(429), refusal(403, { code: "rateLimitExceeded" }), refusal(403, { code: "quotaExceeded" }), refusal(400, { etag: true }), refusal(500), refusal(503), new DOMException("late", "TimeoutError")]) {
+    const w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, defer: async () => { throw e; } });
+    assert.equal((await w.push(renew))[0], 500); assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack"]);
+  }
+});
+test("a plain 400 after the subscription changed is a stale etag: tried again", async () => {
+  let n = 0; const w = world(null, [], { subscription: async () => sub({ etag: "E" + ++n }), giftDue: async () => GIFT, defer: async () => { throw refusal(400); } });
+  assert.equal((await w.push(renew))[0], 500); assert.ok(!w.log.some((x) => x[0] === "refused"));
+});
+test("a refusal that could not be written down is tried again", async () => {
+  const w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, defer: async () => { throw refusal(400); }, giftRefused: async () => { throw new Error("db"); } });
+  assert.equal((await w.push(renew))[0], 500);
+});
+test("a message the database set aside moves nothing", async () => {
+  for (const outcome of ["stale", "kept_other_provider"]) {
+    let asked = 0; const w = world(sub({ etag: "E1" }), [], { giftDue: async () => { asked++; return GIFT; }, apply: async () => outcome });
+    const [code, b] = await w.push(renew); assert.equal(code, 200); assert.equal(b.gift, undefined); assert.equal(asked, 0);
+    assert.deepEqual(w.log.map((x) => x[0]), ["ack"]);
+  }
+});
+test("Google moved the date but its answer never came: sent again, stored, and not added twice", async () => {
+  const g = playStore(), real = g.deps.defer; let cut = true;
+  const w = world(null, [], { ...g.deps, defer: async (...a) => { const r = await real(...a); if (cut) { cut = false; throw new DOMException("late", "TimeoutError"); } return r; } });
+  assert.equal((await w.push(renew))[0], 500); assert.equal(g.stored.current_period_end, new Date(LATER).toISOString());
+  assert.equal((await w.push(renew))[1].gift, "kept"); assert.equal(g.defers, 1); assert.equal(g.stored.current_period_end, GIFT); assert.equal(g.due, null);
 });
 test("taken again from the Play Store keeps its owner, and a test purchase is marked", async () => {
   const s = sub({ externalAccountIdentifiers: undefined, outOfAppPurchaseContext: { expiredExternalAccountIdentifiers: { obfuscatedExternalAccountId: ME } }, testPurchase: {} });
@@ -172,6 +209,18 @@ test("Google's signature and API calls, with a throwaway key", async () => {
   assert.ok(seen[1].endsWith("/com.x/purchases/subscriptionsv2/tokens/a%2Fb")); assert.ok(seen[2].endsWith("/subscriptions/collector/tokens/a%2Fb:acknowledge"));
   assert.equal(await api.defer("a/b", "E1", 86400), GIFT); assert.ok(seen[3].endsWith("/com.x/purchases/subscriptionsv2/tokens/a%2Fb:defer"));
   assert.deepEqual(bodies[0], { deferralContext: { etag: "E1", deferDuration: "86400s", validateOnly: false } });
-  status = 409; await assert.rejects(api.defer("a/b", "old", 60));
+  status = 409; await assert.rejects(api.defer("a/b", "old", 60), { status: 409 });
+  const answer = (body) => playApi(sa, "com.x", async (u) => String(u).includes("oauth2") ? Response.json({ access_token: "t", expires_in: 3600 }) : body());
+  const says = (error) => answer(() => Response.json({ error }, { status: 400 })).defer("secret", "E1", 60).then(() => null, (e) => e);
+  let e = await says({ status: "INVALID_ARGUMENT", message: "secret cannot be moved", errors: [{ reason: "tooLate" }] });
+  assert.equal(e.code, "tooLate"); assert.equal(e.etag, false); assert.ok(!JSON.stringify({ ...e, m: e.message }).includes("secret"));
+  e = await says({ status: "INVALID_ARGUMENT", message: "The ETag is out of date" }); assert.equal(e.code, "INVALID_ARGUMENT"); assert.equal(e.etag, true);
+  const timeout = AbortSignal.timeout; let ms;
+  AbortSignal.timeout = (n) => { ms = n; return timeout.call(AbortSignal, 5); };
+  const keep = setTimeout(() => {}, 2000);
+  try {
+    const slow = playApi(sa, "com.x", (u, init) => String(u).includes("oauth2") ? Promise.resolve(Response.json({ access_token: "t", expires_in: 3600 })) : new Promise((_, no) => init.signal.addEventListener("abort", () => no(init.signal.reason))));
+    await assert.rejects(slow.defer("a/b", "E1", 60), { name: "TimeoutError" }); assert.equal(ms, DEFER_MS);
+  } finally { AbortSignal.timeout = timeout; clearTimeout(keep); }
   status = 404; assert.equal(await api.subscription("z"), null); status = 403; await assert.rejects(api.subscription("z"));
 });
