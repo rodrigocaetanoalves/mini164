@@ -121,6 +121,33 @@ test("free days from a push, and not for a purchase that another one replaced", 
   assert.deepEqual(w.log.find((x) => x[0] === "defer"), ["defer", "tok", "E1", 17 * 86400]); assert.equal(w.log.find((x) => x[2] === "google_gift_days")[1], "m1:gift");
   w = world(sub({ etag: "E1" }), [ent({ provider: "paddle" })], { giftDue: async () => GIFT }); await w.app(); assert.equal(w.log.length, 0);
 });
+// Google as it behaves: every change gives a new etag, and an etag that is not the latest is refused.
+function playStore() {
+  const g = { etag: 1, end: LATER, acked: false, defers: 0, due: GIFT, stored: null, clock: NOW };
+  const tick = () => new Promise((r) => setTimeout(r, 1));
+  g.deps = {
+    now: () => ++g.clock,
+    subscription: async () => { const s = sub({ etag: "E" + g.etag, lineItems: line({ expiryTime: g.end }), ...(g.acked ? { acknowledgementState: "ACKNOWLEDGEMENT_STATE_ACKNOWLEDGED" } : {}) }); await tick(); return s; },
+    acknowledge: async () => { await tick(); g.acked = true; g.etag++; },
+    defer: async (_t, etag, s) => { await tick(); if (etag !== "E" + g.etag) throw new Error("google defer 409"); g.etag++; g.defers++; g.end = new Date(Date.parse(g.end) + s * 1000).toISOString(); return g.end; },
+    giftDue: async () => g.due, giftDone: async () => { g.due = null; },
+    apply: async (_i, _t, _l, _u, e) => { await tick(); if (g.stored && g.stored.observed_at > e.observed_at) return "stale"; g.stored = e; return "applied"; },
+  };
+  return g;
+}
+test("acknowledging changes the etag: the first defer uses the new one", async () => {
+  const g = playStore(), [code, b] = await world(null, [], g.deps).app();
+  assert.equal(code, 200); assert.equal(b.gift, "kept"); assert.equal(g.acked, true);
+  assert.equal(g.defers, 1); assert.equal(g.end, GIFT); assert.equal(g.due, null); assert.equal(g.stored.current_period_end, GIFT);
+});
+test("the app and Google's message at the same moment add the days once", async () => {
+  const g = playStore(), w = world(null, [], g.deps);
+  const [app, push] = await Promise.all([w.app(), w.push(renew)]);
+  assert.equal(app[0], 200); assert.ok([200, 500].includes(push[0]));
+  assert.equal(g.defers, 1); assert.equal(g.end, GIFT); assert.equal(g.stored.current_period_end, GIFT);
+  assert.equal((await w.push(renew))[0], 200);   // sent again: nothing more is added
+  assert.equal(g.defers, 1); assert.equal(g.end, GIFT); assert.equal(g.due, null); assert.equal(g.stored.current_period_end, GIFT);
+});
 test("taken again from the Play Store keeps its owner, and a test purchase is marked", async () => {
   const s = sub({ externalAccountIdentifiers: undefined, outOfAppPurchaseContext: { expiredExternalAccountIdentifiers: { obfuscatedExternalAccountId: ME } }, testPurchase: {} });
   const w = world(s); await w.push(renew); assert.equal(w.log[0][4], ME); assert.equal(w.log[0][3], false);

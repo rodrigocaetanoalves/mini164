@@ -60,20 +60,31 @@ export function read(sub: Json, now: number): Reading | null {
  * The database worked out the date once (private.gift_days), so asking twice is harmless. Never undoes the plan:
  * 'failed' means the plan stands and the days are still owed (Google resends the push, which tries again).
  */
-export async function keepGiftDays(d: Deps, r: Reading, etag: unknown, token: string, userId: string, eventId: string): Promise<null | "kept" | "failed"> {
+export async function keepGiftDays(d: Deps, r: Reading, token: string, userId: string, eventId: string): Promise<null | "kept" | "failed"> {
   // Only a plan that will be charged again has a next payment to move.
   if (r.status !== "active" || r.cancels || !r.end) return null;
   try {
     const at = await d.giftDue(token);
     if (!at) return null;
-    const seconds = Math.floor((Date.parse(at) - Date.parse(r.end)) / 1000);
+    // Read again: acknowledging changes the subscription, and Google refuses an etag that is not the latest.
+    // The new end is also read here, so a call that finds the days already added adds nothing.
+    const seen = d.now();
+    const sub = await d.subscription(token);
+    const cur = sub && read(sub, seen);
+    if (!cur || !cur.end) throw new Error("not readable");
+    if (cur.status !== "active" || cur.cancels) return null;
+    const seconds = Math.floor((Date.parse(at) - Date.parse(cur.end)) / 1000);
+    let until = cur.end, observed = seen;
     if (seconds > 0) {
-      if (typeof etag !== "string" || !etag) throw new Error("no etag");
-      const end = await d.defer(token, etag, seconds);
-      const until = new Date(end && Date.parse(end) ? end : at).toISOString();
-      await d.apply(eventId + ":gift", "google_gift_days", !r.test, userId, {
-        status: r.status, plan_code: r.plan, subscription_id: token, current_period_end: until,
-        cancel_at_period_end: false, observed_at: new Date(d.now()).toISOString(),
+      if (typeof sub.etag !== "string" || !sub.etag) throw new Error("no etag");
+      const end = await d.defer(token, sub.etag, seconds);
+      until = new Date(end && Date.parse(end) ? end : at).toISOString();
+      observed = d.now();
+    }
+    if (until !== r.end) {
+      await d.apply(eventId + ":gift", "google_gift_days", !cur.test, userId, {
+        status: cur.status, plan_code: cur.plan, subscription_id: token, current_period_end: until,
+        cancel_at_period_end: false, observed_at: new Date(observed).toISOString(),
       });
     }
     await d.giftDone(token);
@@ -86,7 +97,7 @@ export async function keepGiftDays(d: Deps, r: Reading, etag: unknown, token: st
 
 type Settled = { blockedBy?: string; end?: string | null; gift?: null | "kept" | "failed" };
 /** Applies one reading to one member. Says what stands in the way (blockedBy), or what became of the free days. */
-async function settle(d: Deps, r: Reading, token: string, userId: string, eventId: string, type: string, etag?: unknown): Promise<Settled> {
+async function settle(d: Deps, r: Reading, token: string, userId: string, eventId: string, type: string, seen: number): Promise<Settled> {
   const now = d.now();
   const rows = await d.entitlements(userId);
   const alive = (e: Entitlement) => ["active", "trialing", "past_due"].includes(e.status) && !!e.current_period_end && Date.parse(e.current_period_end) > now;
@@ -100,11 +111,11 @@ async function settle(d: Deps, r: Reading, token: string, userId: string, eventI
   if (!replaced) {
     await d.apply(eventId, type, !r.test, userId, {
       status: r.status, plan_code: r.plan, subscription_id: token, current_period_end: r.end,
-      cancel_at_period_end: r.cancels, observed_at: new Date(now).toISOString(),
+      cancel_at_period_end: r.cancels, observed_at: new Date(seen).toISOString(),   // when Google was asked, so a slower call cannot undo a newer reading
     });
   }
   if (r.live && r.needsAck) await d.acknowledge(PRODUCT, token);   // only after the plan is stored
-  return { gift: replaced ? null : await keepGiftDays(d, r, etag, token, userId, eventId) };
+  return { gift: replaced ? null : await keepGiftDays(d, r, token, userId, eventId) };
 }
 
 async function verify(req: Request, d: Deps, body: Json): Promise<Response> {
@@ -113,13 +124,14 @@ async function verify(req: Request, d: Deps, body: Json): Promise<Response> {
   if (!userId) return json({ error: "unauthorized" }, 401);
   const token = typeof body?.purchase_token === "string" ? body.purchase_token.trim() : "";
   if (!token || token.length > 2000) return json({ error: "invalid_request" }, 400);
+  const seen = d.now();
   const sub = await d.subscription(token);
   if (!sub) return json({ error: "invalid_purchase" }, 400);
   const r = read(sub, d.now());
   if (!r) return json({ error: "wrong_product" }, 400);
   if (r.owner !== userId.toLowerCase()) return json({ error: "account_mismatch" }, 403);
   if (r.status === "pending") return json({ plan: "free", pending: true, expires_at: null, source: "google" }, 202);
-  const done = await settle(d, r, token, userId, "verify:" + d.uuid(), "google_verify", sub.etag);
+  const done = await settle(d, r, token, userId, "verify:" + d.uuid(), "google_verify", seen);
   if (done.blockedBy) return json({ error: "already_subscribed", existing_provider: done.blockedBy, plan: "collector", expires_at: done.end ?? null }, 409);
   // Free days not added yet do not fail the purchase: Google's own message about it tries again.
   return json({ plan: r.live ? "collector" : "free", expires_at: r.end, source: "google", ...(done.gift ? { gift: done.gift } : {}) });
@@ -135,13 +147,14 @@ async function notification(req: Request, d: Deps, body: Json): Promise<Response
   const voided = note.voidedPurchaseNotification?.productType === 1 ? note.voidedPurchaseNotification : null;
   const token = note.subscriptionNotification?.purchaseToken ?? voided?.purchaseToken;
   if (typeof token !== "string" || !token) return json({ ok: true, outcome: "ignored" });
+  const seen = d.now();
   const sub = await d.subscription(token);
   const r = sub && read(sub, d.now());
   if (!r) return json({ ok: true, outcome: sub ? "other_product" : "gone" });
   if (r.status === "pending") return json({ ok: true, outcome: "pending" });
   if (!r.owner || !await d.memberExists(r.owner)) return json({ ok: true, outcome: "unknown_member" });
   const type = voided ? "google_voided" : "google_" + (note.subscriptionNotification.notificationType ?? "unknown");
-  const done = await settle(d, r, token, r.owner, String(body.message.messageId ?? "push:" + d.uuid()), type, sub.etag);
+  const done = await settle(d, r, token, r.owner, String(body.message.messageId ?? "push:" + d.uuid()), type, seen);
   if (done.gift === "failed") return json({ error: "free_days_not_added_yet" }, 500);   // the plan is stored; Google sends this again
   return json({ ok: true, outcome: done.blockedBy ? "kept_other_provider" : "applied", ...(done.gift ? { gift: done.gift } : {}) });
 }
