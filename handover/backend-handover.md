@@ -15,7 +15,7 @@ Counts at the time of writing:
 - backup schema: 60 tables (copies taken before changes)
 - database functions: 271 (166 in public, 105 in private), of which 34 return trigger
 - edge functions: 14
-- pg_cron jobs: 17, all active
+- pg_cron jobs: 18, of which 17 active (shop-basis added and daily-metrics paused on 28 December 2026)
 - triggers on public, private and auth tables: 47
 - GitHub Actions workflows on main: 4, plus the built-in Pages build
 - accounts: 15 auth users, 15 profiles, 970 user_cars rows
@@ -141,7 +141,7 @@ Views have no RLS of their own. All six are readable by signed-in members and no
 - brand_collectors_public: thresholded summary of brand_collectors. Security definer on purpose (reviewed 8 December 2026, says the view comment).
 - release_ownership_public: thresholded summary of release_ownership. Security definer on purpose (same review).
 - market_daily_metrics_shown: daily metrics rows that meet the figure_shown rule. Security invoker.
-- market_value_shop_basis: shop-basis market value per car from each shop's latest read, with bars and change. Security invoker.
+- market_value_shop_basis: shop-basis market value per car from each shop's latest read, with bars and change. Security invoker. Since 28 December 2026 it reads the table market_value_shop_basis_cache (RLS on, members read only), which private.refresh_shop_basis fills from the view market_value_shop_basis_live (not open to members).
 - market_value_shop_special: special listings (chase, signed, set bundle, opened, damaged) kept apart from the market value. Security invoker.
 - market_value_shop_special_daily: one row per car, tag and day for special listing graphs. Security invoker.
 
@@ -360,7 +360,7 @@ Whether each named secret is actually set could not be checked: the connector us
 
 ## 4. Scheduled jobs and triggers
 
-### 4.1 pg_cron jobs (17, all active, times in GMT)
+### 4.1 pg_cron jobs (18, daily-metrics paused, times in GMT)
 
 | Job | Schedule | What it does | What breaks if it stops |
 | --- | --- | --- | --- |
@@ -372,7 +372,8 @@ Whether each named secret is actually set could not be checked: the connector us
 | mymini164-price-capture-1235 | 12:35 daily | same | same |
 | mymini164-price-capture-2035 | 20:35 daily | same | same |
 | mymini164-retail-metrics | 03:50 daily | private.refresh_retail_metrics | Shop price ranges go stale |
-| mymini164-daily-metrics | 04:10, 13:10 and 21:10 | private.refresh_daily_metrics | Market value graphs go stale |
+| mymini164-daily-metrics | 04:10, 13:10 and 21:10 | private.refresh_daily_metrics. Paused 28 December 2026: it timed out twice a day and nothing reads its table | Nothing today. To start again: select cron.alter_job(13, active := true) |
+| mymini164-shop-basis | 00:05, 02:05, 13:05 and 21:05 | private.refresh_shop_basis (added 28 December 2026) | Shop values stay at the last refill, with no error shown |
 | mymini164-market-freshness | 03:45 daily | private.enforce_market_freshness, marking old observations stale | Old shop prices keep counting |
 | mymini164-fx-refresh | 03:30 daily | private.run_fx_refresh, which calls the fx-refresh edge function | Exchange rates stop updating daily |
 | mymini164-job-reconcile | every 20 minutes | private.job_runs_reconcile | Job log shows HTTP jobs without their result |
