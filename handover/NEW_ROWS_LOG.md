@@ -10925,3 +10925,9 @@ Maker's own article numbers, each row from the maker's own page on wsi-models.co
 ## 28 Dec 2026: batch 33, 760 more WSI lorries (ranges 02- to 92-)
 
 Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch33/batch33_rows.csv). 758 at 1:50; 71-2039 and 71-2043 are 1:87, as the maker's pages say. 721 rows have the maker's studio picture of the model on white, all looked at on contact sheets; the other 39 have no suitable picture on the page and go in without one. 169 are marked Exclusive by the maker (made for a customer or dealer) and count as released, as in batch 32. 02-2775 is announced, not out yet (released 0). Sets of several lorries: 02-1077, 02-1512, 02-1753, 02-3135, 06-1061, 06-1123. Left out: lorries with loader cranes, loose trailers, same-title pairs, titles over 90 characters. Rollback: revert the pull request; the database rows must then be deleted by hand.
+
+## 28 Dec 2026: Inno64 checked against the maker's whole site, 40 rows corrected (no new rows)
+
+Source: www.inno-models.com, the full product list read today (622 products, robots file allows it, no terms page found). 611 are held under the maker's code, 4 more are held though their page shows no code, 7 have no usable code and stay out. Nothing to add.
+
+Corrected, lists in handover/inno_corrections_20261228: 32 makes that were "Other" or "Pandem" (marque_fixes.csv), 5 titles (title_fixes.csv; the EXIV box holds cars 38 and 39, not 36 and 39), 6 box sets marked as sets with builder/apply_set_marks.py (sets.txt; each looked at, no member owns one), 2 pictures added (photos.txt; the Christmas 2026 Miura is cut from the maker's own announcement). Rodrigo gave the go-ahead. Rollback: revert the pull request.
