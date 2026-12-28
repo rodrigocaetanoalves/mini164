@@ -4015,12 +4015,17 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      app is billed by Apple. The website never offers Paddle checkout or Paddle's portal to
      it. Until my_paywall_status returns billing_source, this is never true. */
   let appleBilled = false;
+  /* GOOGLE PLAY (28 Dec 2026): the same for a plan bought in the Android app. */
+  let googleBilled = false;
+  const GOOGLE_NOTE = "You subscribed in the Android app. Manage your subscription in Google Play, Payments and subscriptions.";
+  const isGoogleBilled = st => !!(st && st.billing_source === "google" && st.state === "subscriber");
   const isAppleBilled = st => !!(st && st.billing_source === "apple" && st.state === "subscriber");
   async function paintPlanAndReferral(){
     if(!PAYWALL_UI || !AUTH || !AUTH.me) return;
     let st = null, rs = null;
     try{ st = await rpcCall("my_paywall_status"); }catch(e){}
     appleBilled = isAppleBilled(st);
+    googleBilled = isGoogleBilled(st);
     if(REFERRAL_UI){ try{ rs = await rpcCall("my_referral_summary"); }catch(e){} }   // migration not applied: nothing shown
     const plan = g("acctplan");
     if(plan){
@@ -4030,9 +4035,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         const names = { founding:"Founding Collector, full access for life", subscriber:"Subscribed", free:"Free" };
         g("a-planval").textContent = names[st.state] || "Free";
         g("a-heldval").textContent = st.allowance == null ? (st.held + ", no limit") : (st.held + " of " + st.allowance);
-        g("a-subbtns").hidden = st.state !== "free" || appleBilled;
-        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber" || appleBilled;
-        if(g("a-applenote")) g("a-applenote").hidden = !appleBilled;
+        g("a-subbtns").hidden = st.state !== "free" || appleBilled || googleBilled;
+        if(g("a-manage")) g("a-manage").hidden = st.state !== "subscriber" || appleBilled || googleBilled;
+        if(g("a-applenote")){ g("a-applenote").hidden = !(appleBilled || googleBilled); if(googleBilled) g("a-applenote").textContent = GOOGLE_NOTE; }
       }
     }
     const box = g("acctreferral");
@@ -4046,6 +4051,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   }
   async function subscribeFrom(plan){
     if(appleBilled){ msg("planmsg", "You subscribed in the iPhone or iPad app. Manage your subscription in Apple Settings."); return; }
+    if(googleBilled){ msg("planmsg", GOOGLE_NOTE); return; }
     msg("planmsg", "One moment…", "good");
     const r = await AUTH.checkout(plan);
     if(r.url){ location.href = r.url; return; }
@@ -4053,6 +4059,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   }
   if(g("a-managego")) g("a-managego").onclick = async () => {
     if(appleBilled){ msg("planmsg", "You subscribed in the iPhone or iPad app. Manage your subscription in Apple Settings."); return; }
+    if(googleBilled){ msg("planmsg", GOOGLE_NOTE); return; }
     msg("planmsg", "One moment…", "good");
     const r = await AUTH.portal();
     if(r.url){ location.href = r.url; return; }
@@ -4128,6 +4135,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     }
     const appleNote = st && st.billing_source === "apple"
       ? "You subscribed in the iPhone or iPad app. Deleting your account does not cancel your Apple subscription. Cancel it in Apple Settings > Subscriptions.\n\n"
+      : st && st.billing_source === "google"
+      ? "You subscribed in the Android app. Deleting your account does not cancel your Google Play subscription. Cancel it in Google Play, Payments and subscriptions.\n\n"
       : "";
     const typed = prompt("This deletes your account and your whole collection, permanently.\n\n"
       + appleNote

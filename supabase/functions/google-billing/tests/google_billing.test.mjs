@@ -1,0 +1,108 @@
+// node --test supabase/functions/google-billing/tests/   (no network, no database, no money)
+import test from "node:test";
+import assert from "node:assert/strict";
+import { handle, read } from "../handler.ts";
+import { playApi, pushIsFromGoogle, signJwt } from "../google.ts";
+
+const NOW = Date.parse("2027-01-10T12:00:00Z"), ME = "11111111-2222-4333-8444-555555555555", OTHER = "99999999-2222-4333-8444-555555555555";
+const LATER = "2027-02-10T12:00:00Z", EARLIER = "2027-01-01T12:00:00Z";
+const sub = (o = {}) => ({ subscriptionState: "SUBSCRIPTION_STATE_ACTIVE", acknowledgementState: "ACKNOWLEDGEMENT_STATE_PENDING",
+  externalAccountIdentifiers: { obfuscatedExternalAccountId: ME }, lineItems: [{ productId: "collector", expiryTime: LATER, offerDetails: { basePlanId: "monthly" } }], ...o });
+const line = (o) => [{ ...sub().lineItems[0], ...o }];
+const ent = (o) => ({ kind: "subscription", provider: "google_play", status: "active", current_period_end: LATER, provider_subscription_id: "old", ...o });
+
+function world(s, rows = [], o = {}) {
+  const log = [];
+  const d = { member: async (j) => j === "good" ? ME : null, memberExists: async () => true, subscription: async () => s,
+    acknowledge: async (p, t) => { log.push(["ack", p, t]); }, entitlements: async () => rows,
+    apply: async (id, type, live, user, e) => { log.push(["apply", id, type, live, user, e]); return "applied"; },
+    pushOk: async (j) => j === "google", now: () => NOW, uuid: () => "u", ...o };
+  const post = async (body, auth) => { const r = await handle(new Request("https://x/", { method: "POST", body: JSON.stringify(body), headers: auth ? { authorization: "Bearer " + auth } : {} }), d); return [r.status, await r.json()]; };
+  return { log, app: (auth = "good", body = { purchase_token: "tok" }) => post(body, auth),
+    push: (n, auth = "google") => post({ message: { messageId: "m1", data: btoa(JSON.stringify({ packageName: "com.mymini164.android", ...n })) } }, auth) };
+}
+const renew = { subscriptionNotification: { notificationType: 2, purchaseToken: "tok" } };
+
+test("a new purchase is stored, then acknowledged", async () => {
+  const w = world(sub()); const [code, b] = await w.app();
+  assert.equal(code, 200); assert.equal(b.plan, "collector"); assert.equal(b.source, "google");
+  assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack"]);
+  assert.deepEqual(w.log[0][5], { status: "active", plan_code: "monthly", subscription_id: "tok", current_period_end: "2027-02-10T12:00:00.000Z", cancel_at_period_end: false, observed_at: "2027-01-10T12:00:00.000Z" });
+});
+test("not acknowledged when it could not be stored", async () => {
+  const w = world(sub(), [], { apply: async () => { throw new Error("db"); } });
+  assert.equal((await w.app())[0], 500); assert.equal(w.log.length, 0);
+});
+test("already acknowledged is not acknowledged again", async () => {
+  const w = world(sub({ acknowledgementState: "ACKNOWLEDGEMENT_STATE_ACKNOWLEDGED" })); await w.app();
+  assert.deepEqual(w.log.map((x) => x[0]), ["apply"]);
+});
+test("refusals write nothing", async () => {
+  for (const [s, auth, body, want] of [
+    [sub(), "bad", undefined, 401], [sub(), null, undefined, 401], [sub(), "good", {}, 400], [null, "good", undefined, 400],
+    [sub({ lineItems: line({ productId: "x" }) }), "good", undefined, 400], [sub({ lineItems: line({ offerDetails: { basePlanId: "free" } }) }), "good", undefined, 400],
+    [sub({ externalAccountIdentifiers: { obfuscatedExternalAccountId: OTHER } }), "good", undefined, 403], [sub({ externalAccountIdentifiers: undefined }), "good", undefined, 403],
+  ]) { const w = world(s); assert.equal((await w.app(auth, body))[0], want); assert.equal(w.log.length, 0); }
+});
+test("waiting for payment gives nothing yet", async () => {
+  const w = world(sub({ subscriptionState: "SUBSCRIPTION_STATE_PENDING" })); const [c, b] = await w.app();
+  assert.equal(c, 202); assert.equal(b.pending, true); assert.equal(w.log.length, 0);
+});
+test("founding, website and Apple members are not switched or acknowledged", async () => {
+  for (const row of [{ kind: "founding", provider: "founding", status: "active", current_period_end: null }, ent({ provider: "paddle" }), ent({ provider: "app_store" })]) {
+    const w = world(sub(), [row]); const [c, b] = await w.app();
+    assert.equal(c, 409); assert.equal(b.existing_provider, row.provider); assert.equal(w.log.length, 0);
+    assert.equal((await w.push(renew))[1].outcome, "kept_other_provider"); assert.equal(w.log.length, 0);
+  }
+});
+test("a gifted month, or an old website plan, does not block paying", async () => {
+  for (const row of [ent({ provider: "admin", status: "trialing" }), ent({ provider: "paddle", status: "canceled" }), ent({ provider: "paddle", current_period_end: EARLIER })])
+    assert.equal((await world(sub(), [row]).app())[0], 200);
+});
+test("states", () => {
+  const f = (s, end = LATER) => { const r = read(sub({ subscriptionState: "SUBSCRIPTION_STATE_" + s, lineItems: line({ expiryTime: end }) }), NOW); return [r.status, r.live, r.cancels]; };
+  assert.deepEqual(f("ACTIVE"), ["active", true, false]); assert.deepEqual(f("CANCELED"), ["active", true, true]);
+  assert.deepEqual(f("CANCELED", EARLIER), ["expired", false, true]); assert.deepEqual(f("ACTIVE", EARLIER), ["expired", false, false]);
+  assert.deepEqual(f("IN_GRACE_PERIOD"), ["past_due", true, false]);
+  for (const s of ["ON_HOLD", "PAUSED", "EXPIRED", "SOMETHING_NEW"]) assert.deepEqual(f(s).slice(0, 2), ["expired", false]);
+});
+test("changing plan: the old purchase ending leaves the new one alone", async () => {
+  const w = world(sub({ subscriptionState: "SUBSCRIPTION_STATE_EXPIRED", lineItems: line({ expiryTime: EARLIER }) }), [ent({ provider_subscription_id: "new" })]);
+  await w.push(renew); assert.equal(w.log.length, 0);
+  const own = world(sub({ subscriptionState: "SUBSCRIPTION_STATE_EXPIRED", lineItems: line({ expiryTime: EARLIER }) }), [ent({ provider_subscription_id: "tok" })]);
+  await own.push(renew); assert.equal(own.log[0][5].status, "expired");
+});
+test("pushes", async () => {
+  let w = world(sub()); assert.equal((await w.push(renew, "forged"))[0], 401); assert.equal(w.log.length, 0);
+  await w.push(renew); assert.equal(w.log[0][1], "m1"); assert.equal(w.log[0][4], ME);
+  w = world(sub()); assert.equal((await w.push({ testNotification: { version: "1.0" } }))[1].outcome, "test");
+  assert.equal((await w.push({ ...renew, packageName: "other.app" }))[1].outcome, "other_app");
+  assert.equal((await w.push({ oneTimeProductNotification: {} }))[1].outcome, "ignored"); assert.equal(w.log.length, 0);
+  w = world(sub(), [], { memberExists: async () => false }); assert.equal((await w.push(renew))[1].outcome, "unknown_member"); assert.equal(w.log.length, 0);
+  w = world(null); assert.equal((await w.push(renew))[1].outcome, "gone");
+  w = world(sub({ subscriptionState: "SUBSCRIPTION_STATE_EXPIRED" })); await w.push({ voidedPurchaseNotification: { purchaseToken: "tok", productType: 1 } }); assert.equal(w.log[0][5].status, "expired");
+  w = world(null, [], { subscription: async () => { throw new Error("down"); } }); assert.equal((await w.push(renew))[0], 500);
+});
+test("taken again from the Play Store keeps its owner, and a test purchase is marked", async () => {
+  const s = sub({ externalAccountIdentifiers: undefined, outOfAppPurchaseContext: { expiredExternalAccountIdentifiers: { obfuscatedExternalAccountId: ME } }, testPurchase: {} });
+  const w = world(s); await w.push(renew); assert.equal(w.log[0][4], ME); assert.equal(w.log[0][3], false);
+});
+test("Google's signature and API calls, with a throwaway key", async () => {
+  const k = await crypto.subtle.generateKey({ name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["sign", "verify"]);
+  const pem = "-----BEGIN PRIVATE KEY-----\n" + Buffer.from(await crypto.subtle.exportKey("pkcs8", k.privateKey)).toString("base64") + "\n-----END PRIVATE KEY-----\n";
+  const jwk = await crypto.subtle.exportKey("jwk", k.publicKey), sa = { client_email: "a@b", private_key: pem };
+  const claims = { iss: "https://accounts.google.com", aud: "AUD", email: "push@x", email_verified: true, exp: NOW / 1000 + 60 };
+  const certs = async () => Response.json({ keys: [{ ...jwk, kid: undefined }] });
+  const ok = (c, aud = "AUD", f = certs) => signJwt(sa, c).then((t) => pushIsFromGoogle(t, aud, "push@x", f, NOW));
+  assert.equal(await ok(claims), true);
+  for (const bad of [{ iss: "https://evil" }, { email: "other@x" }, { email_verified: false }, { exp: NOW / 1000 - 3600 }]) assert.equal(await ok({ ...claims, ...bad }), false);
+  assert.equal(await ok(claims, "ELSE"), false); assert.equal(await pushIsFromGoogle("junk", "AUD", "push@x", certs, NOW), false);
+  const t = await signJwt(sa, claims), p = t.split("."); p[1] = Buffer.from(JSON.stringify({ ...claims, x: 1 })).toString("base64url");
+  assert.equal(await pushIsFromGoogle(p.join("."), "AUD", "push@x", certs, NOW), false);
+  const seen = []; let status = 200;
+  const api = playApi(sa, "com.x", async (u) => { seen.push(String(u)); return String(u).includes("oauth2") ? Response.json({ access_token: "t", expires_in: 3600 }) : new Response("{}", { status }); });
+  await api.subscription("a/b"); await api.acknowledge("collector", "a/b");
+  assert.equal(seen.filter((u) => u.includes("oauth2")).length, 1);
+  assert.ok(seen[1].endsWith("/com.x/purchases/subscriptionsv2/tokens/a%2Fb")); assert.ok(seen[2].endsWith("/subscriptions/collector/tokens/a%2Fb:acknowledge"));
+  status = 404; assert.equal(await api.subscription("z"), null); status = 403; await assert.rejects(api.subscription("z"));
+});
