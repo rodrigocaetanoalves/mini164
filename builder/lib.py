@@ -176,8 +176,11 @@ def detail_ver_of(detail_dir):
     nums = numeric_shards(detail_dir)
     if not nums:
         die('no detail shards in ' + detail_dir)
-    last = os.path.join(detail_dir, '%d.json' % nums[-1])
-    return hashlib.sha256(open(last, 'rb').read()).hexdigest()[:12], len(nums)
+    # All blocks count: a correction in an old block must change the version too, or phones keep the old copy.
+    digest = hashlib.sha256()
+    for num in nums:
+        digest.update(open(os.path.join(detail_dir, '%d.json' % num), 'rb').read())
+    return digest.hexdigest()[:12], len(nums)
 
 
 def extra_ver_of(extra_path, versions):
