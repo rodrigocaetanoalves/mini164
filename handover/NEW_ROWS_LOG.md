@@ -10975,3 +10975,9 @@ Shelf 145,502 to 145,682. CMC goes from 84 rows to 263, asked for by Rodrigo. Ea
 - The make of the Talbot-Lago cars is written Talbot, as on the live rows.
 
 Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 41, 69 Hot Wheels rows and 30 Matchbox sets
+
+Shelf 145,682 to 145,781. Hot Wheels: 61 mainline cars of 2027 and one of 2026, each number and car the same in two lists; six five-packs of 2027 and one of 2026 (HW27-JPP87 has one source). The 2027 ones are not released yet. Matchbox: 20 five-packs and 10 sets of eight, numbers from one collectors' site. All packs are sets. No pictures. Two Matchbox pack names are used twice, so JJP27, JBX27, JJP30 and JBX25 name one of their cars in the title. List: handover/batch41/batch41_rows.csv.
+
+Rollback: revert the pull request.
