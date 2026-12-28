@@ -8,6 +8,7 @@ Reads a csv with code, field, old, new. Fields:
   photo  old 1, new empty: takes the picture off a row whose picture is not in the images index
          (put there before the index was kept; for all others use remove_photos.py)
   note   new empty: takes the row out of the detail note (snote); old is a phrase the note must hold
+         new given: replaces the note; old must be the whole note
   jan    new empty: takes a false barcode out of column jan; old is the barcode
 Every row must hold the old value; anything else stops the run and nothing is written.
 Code, title, make and set mark are never touched. Undo: revert the commit.
@@ -85,12 +86,17 @@ def main():
                 if shards[shard]['n0'] != names[shard * 250]:
                     lib.die('detail block %d does not line up' % shard)
             col = shards[shard]['c'].get('snote', {})
-            if new or set(col) != {'x', 'v'} or i % 250 not in col['x']:
+            if set(col) != {'x', 'v'} or i % 250 not in col['x']:
                 lib.die('%s has no note in the expected form' % code)
             at = col['x'].index(i % 250)
             if not old or old not in col['v'][at]:
                 lib.die('%s: the note does not hold %r' % (code, old))
-            del col['x'][at], col['v'][at]
+            if new:
+                if old != col['v'][at]:
+                    lib.die('%s: the whole old note is needed to replace it' % code)
+                col['v'][at] = new
+            else:
+                del col['x'][at], col['v'][at]
         elif field == 'jan':
             col = cols['jan']
             if new or i not in col['x'] or col['v'][col['x'].index(i)] != old:

@@ -10995,3 +10995,11 @@ Rows stay at 145,781. Titles from audit3: 133 cars told apart by colour, series,
 Held: 11 pairs where only the picture's file name says Super Treasure Hunt, and HW26-JJM16, which a member has. Lists: handover/batch43/.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 44, 2,394 clearer titles and 597 notes
+
+Rows stay at 145,781. Titles: colours, series and years added so cars with the same name can be told apart (mostly Hot Wheels and Tomica), Asian titles cleaned, and the Super Treasure Hunt titles Rodrigo agreed, with their partners. 530 notes saying nothing separates a car from another were taken off, 67 were corrected. apply_row_fixes.py can now replace a note.
+
+Held: 12 titles of cars that members have, and the 1,595 titles from audit 2, which wait for Rodrigo's yes. Lists: handover/batch44/.
+
+Rollback: revert the pull request.
