@@ -10939,3 +10939,7 @@ Maker's own article numbers, each row from the maker's own page on wsi-models.co
 ## 28 Dec 2026: batch 35, 312 more WSI lorries (older numbers: four and five digits, Mammoet 410xxx, seven digit customer numbers, letter endings)
 
 Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch35/batch35_rows.csv). All released. 305 rows have the maker's studio picture on white, all looked at on contact sheets; 7 have no suitable picture and go in without one. 410103 and 900035 are 1:87, the rest 1:50. Four pairs share the maker's title; what the picture shows was added so they can be told apart (9200/9200B, 9201/9201B, 9076/9077, 9027A/9027B). Sets of two lorries: 410103 and 410309. Left out: 410047, not settled whether it is one lorry or two. No existing row changed. Rollback: revert the pull request; the database rows must then be deleted by hand.
+
+## 28 Dec 2026: batch 36, 142 rows: IXO motorbikes, Premium X, IST Models, Herpa
+
+Maker's own numbers from the maker's own pages (handover/batch36/batch36_rows.csv): IXO Models motorbikes 96 (RAB, STB, BRB, CLB), Premium X 26, IST Models 12, Herpa Military 7 road vehicles, Herpa 1. 139 have the maker's picture, all looked at. Without a picture: PR0483 (none on its page), STB016 and STB025 (the maker's picture has "discontinued" printed on it). 320955 is announced, the rest released. No existing row changed. Rollback: revert the pull request; the database rows must then be deleted by hand.
