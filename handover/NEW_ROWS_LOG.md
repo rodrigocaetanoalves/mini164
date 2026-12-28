@@ -10964,3 +10964,14 @@ Barcodes for rows that had none, from the shop sweep of pull request 48 as redon
 ## 28 Dec 2026: 6,479 Hot Wheels titles get their series and year
 
 Hot Wheels uses the same name again and again, so thousands of rows could not be told apart. The series and the year the row already holds are added at the end of the title, for example "Hot Wheels Carbonator (Experimotors 2021)". Every old title is kept in full, only added to. Rows that share a title within Hot Wheels: 8,445 before, 1,480 after, none of the changed ones. The note "Nothing on file separates them" came off the 232 changed rows that had it. Rodrigo said yes on 28 Dec 2026. Lists: handover/hotwheels_series_titles/. New tool: builder/apply_row_fixes.py. The version of the detail files now counts all of them, not only the last one, so a correction in an old one reaches every phone. Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 40, 179 CMC models, one Hot Wheels car, and four small corrections
+
+Shelf 145,502 to 145,682. CMC goes from 84 rows to 263, asked for by Rodrigo. Each has two independent sources, none of them CMC's own site; see handover/batch40/batch40_rows.csv. Five are sets (M163, M164, M201, M202, M229) and four are pre-orders (M295, M310, M331, M332). M165CGS is held. HW27-JNX48 Cosmic Shifter is not released yet.
+
+- Pictures: 28 new rows and 9 live ones (M018, M034, M249, M262, M271, M279, M280, M281, M297). None carries a shop's mark. The 147 found at Hansecars are not used, they wait for Rodrigo's decision.
+- Titles: M233 is number 43 at Spa 1964 (number 26 is M232). M207 is the SSK number 14 of 1931, not an SSKL. Three shops agree on each. No member had either.
+- Old-number list: MGT01253-BL finds MGT01253, MGT01255-BL finds MGT01255.
+- The make of the Talbot-Lago cars is written Talbot, as on the live rows.
+
+Rollback: revert the pull request.
