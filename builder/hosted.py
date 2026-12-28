@@ -23,14 +23,14 @@ import lib
 
 
 def js_object_literal(source, name):
-    """The object literal assigned to `var <name> = {...};` in the app source, as text."""
+    """The object or list literal assigned to `var <name> = {...};` in the app source, as text."""
     import re
     found = list(re.finditer(r'\bvar\s+' + re.escape(name) + r'\s*=\s*', source))
     if len(found) != 1:
         lib.die('expected one `var %s =` in the app source, found %d' % (name, len(found)))
     i = found[0].end()
-    if source[i] != '{':
-        lib.die('%s is not an object literal' % name)
+    if source[i] not in '{[':
+        lib.die('%s is not an object or list literal' % name)
     depth = 0
     quote = None
     j = i
@@ -54,18 +54,27 @@ def js_object_literal(source, name):
     lib.die('%s has no closing brace' % name)
 
 
+APP_EXTRAS_FIRST = ('CAT_ALIAS', 'BRAND_GROUP', 'BARCODES', 'RATES')
+# Added 28 Dec 2026, after EXTRA_VER so that everything before it stays as it was: the scale
+# of each range, Hot Wheels segments, classification names and the notes on retail prices.
+APP_EXTRAS_MORE = ('LINE_SCALE', 'SCALE_KIND', 'HW_SEGMENT', 'SEGMENTS', 'TAX_ATTRS', 'RRP')
+
+
 def app_extras_json(prefix, extra_ver):
     """Small catalogue extras for the native app: the lookup tables and rates the web
     bundle carries in its prefix, plus EXTRA_VER, so the app need not download the bundle."""
     import json
-    extras = {}
-    for name in ('CAT_ALIAS', 'BRAND_GROUP', 'BARCODES', 'RATES'):
+
+    def table(name):
         literal = js_object_literal(prefix, name)
         try:
-            extras[name] = json.loads(literal)
+            return json.loads(literal)
         except ValueError:
             lib.die('%s in the app source is not plain JSON' % name)
+
+    extras = {name: table(name) for name in APP_EXTRAS_FIRST}
     extras['EXTRA_VER'] = extra_ver
+    extras.update((name, table(name)) for name in APP_EXTRAS_MORE)
     return json.dumps(extras, separators=(',', ':'), ensure_ascii=True)
 
 
@@ -139,8 +148,8 @@ def main():
     app_version = hashlib.sha256(shelf_json.encode('utf-8')).hexdigest()[:12]
     with open(os.path.join(out, 'p', 'catalogue-app.json'), 'w', encoding='utf-8', newline='') as fh:
         fh.write(shelf_json)
-    # Extras for the native app (18 Dec 2026): CAT_ALIAS, BRAND_GROUP, BARCODES, RATES and
-    # EXTRA_VER, taken from the same prefix the bundle is built from.
+    # Extras for the native app (18 Dec 2026): the tables named in APP_EXTRAS_FIRST and
+    # APP_EXTRAS_MORE and EXTRA_VER, taken from the same prefix the bundle is built from.
     extras_json = app_extras_json(prefix, extra_ver)
     extras_version = hashlib.sha256(extras_json.encode('utf-8')).hexdigest()[:12]
     extras_bytes = len(extras_json.encode('utf-8'))
