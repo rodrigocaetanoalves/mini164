@@ -10943,3 +10943,35 @@ Maker's own article numbers, each row from the maker's own page on wsi-models.co
 ## 28 Dec 2026: batch 36, 142 rows: IXO motorbikes, Premium X, IST Models, Herpa
 
 Maker's own numbers from the maker's own pages (handover/batch36/batch36_rows.csv): IXO Models motorbikes 96 (RAB, STB, BRB, CLB), Premium X 26, IST Models 12, Herpa Military 7 road vehicles, Herpa 1. 139 have the maker's picture, all looked at. Without a picture: PR0483 (none on its page), STB016 and STB025 (the maker's picture has "discontinued" printed on it). 320955 is announced, the rest released. No existing row changed. Rollback: revert the pull request; the database rows must then be deleted by hand.
+
+## 28 Dec 2026: pictures batch 38, 1,163 pictures for rows that had none
+
+Pictures for live rows of Asian and American makers, prepared by the Asia and USA sessions of batch 32 (codes: handover/pictures38/codes.txt; sources: asia_batch32_photos.csv and usa_batch32_photos.csv in the research folder). All looked at on contact sheets against the row's title. Left out: 212053304 (a garage playset, not the lorry) and M83516 (the car in the picture is dark green, the title says Midnight Purple). Nothing else in any row changed. Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 37, 468 rows prepared by the Asia, USA and Europe sessions of batch 32, and 160 more pictures
+
+New rows (handover/batch37/batch37_rows.csv): maker's own page, or two independent shops showing the maker's code; Hot Wheels by the relaxed rule. 328 have a picture, all looked at. 20 are sets. HJ643087PW goes in without a picture (the shop page covers two cars and the picture looks like the other one). LCD18005B-BL has none either (too small). Held, 18 rows: ATS881005 and ATS881006, HJ644081BLW, HJ644081PW, HJ645081BLW, HJ645081PW and LCD64033-BL (colour not certain), HA21DC2RN1101, BBR1217M, BBR1819B, BBR206C, BBRC177V, CARS1806, P18106ORACH, P1832A18, P1832B18, P1832D18, P1832F18.
+Pictures for 160 more live rows that had none (handover/batch37/pictures_codes.txt), all looked at; HW19-GDF82 left out (the colour in the picture does not match its title). Nothing else in an existing row changed. Rollback: revert the pull request; the new database rows must then be deleted by hand.
+
+## 28 Dec 2026: WSI 9077 corrected to Scania
+
+9077 went live in batch 35 as a Volvo FH, following the maker's page title. The maker's picture shows a Scania Topline, and its page address and picture file say Scania. Title and make corrected (handover/fix_9077). 9076 is the Volvo and stays. Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 39, 2,753 barcodes, and one picture replaced
+
+Barcodes for rows that had none, from the shop sweep of pull request 48 as redone in Grok's draft 168. Taken as source data and built with our own builder; 168's own files are not merged (our builder gives the same files from its sources). Every check digit is right, no barcode sits on two rows, none was in use before. 73 shop pages were read (33 at random, 40 picked for an unusual maker prefix): 71 show the same barcode for the same car. Held, 10 rows with the reason: handover/barcodes39/held.csv. The 32 rows 168 calls doubtful stay out too. New tool: builder/add_barcodes.py. Picture of 64B0175 replaced: the one from batch 38 carried another shop's copyright line; it now has the maker's own launch picture. Rollback: revert the pull request.
+
+## 28 Dec 2026: 6,479 Hot Wheels titles get their series and year
+
+Hot Wheels uses the same name again and again, so thousands of rows could not be told apart. The series and the year the row already holds are added at the end of the title, for example "Hot Wheels Carbonator (Experimotors 2021)". Every old title is kept in full, only added to. Rows that share a title within Hot Wheels: 8,445 before, 1,480 after, none of the changed ones. The note "Nothing on file separates them" came off the 232 changed rows that had it. Rodrigo said yes on 28 Dec 2026. Lists: handover/hotwheels_series_titles/. New tool: builder/apply_row_fixes.py. The version of the detail files now counts all of them, not only the last one, so a correction in an old one reaches every phone. Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 40, 179 CMC models, one Hot Wheels car, and four small corrections
+
+Shelf 145,502 to 145,682. CMC goes from 84 rows to 263, asked for by Rodrigo. Each has two independent sources, none of them CMC's own site; see handover/batch40/batch40_rows.csv. Five are sets (M163, M164, M201, M202, M229) and four are pre-orders (M295, M310, M331, M332). M165CGS is held. HW27-JNX48 Cosmic Shifter is not released yet.
+
+- Pictures: 28 new rows and 9 live ones (M018, M034, M249, M262, M271, M279, M280, M281, M297). None carries a shop's mark. The 147 found at Hansecars are not used, they wait for Rodrigo's decision.
+- Titles: M233 is number 43 at Spa 1964 (number 26 is M232). M207 is the SSK number 14 of 1931, not an SSKL. Three shops agree on each. No member had either.
+- Old-number list: MGT01253-BL finds MGT01253, MGT01255-BL finds MGT01255.
+- The make of the Talbot-Lago cars is written Talbot, as on the live rows.
+
+Rollback: revert the pull request.
