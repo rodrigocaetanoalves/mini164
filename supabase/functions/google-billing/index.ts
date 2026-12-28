@@ -36,6 +36,17 @@ Deno.serve(async (req: Request) => {
       if (error) throw new Error("apply " + error.code);
       return String(data);
     },
+    giftDue: async (t) => {
+      const { data, error } = await admin.rpc("gift_days_due", { p_provider: "google_play", p_subscription_id: t });
+      if (error?.code === "PGRST202") return null;   // the gift migration is not applied yet: nothing is owed
+      if (error) throw new Error("gift_days_due " + error.code);
+      return data ?? null;
+    },
+    defer: (t, etag, seconds) => google.defer(t, etag, seconds),
+    giftDone: async (t) => {
+      const { error } = await admin.rpc("gift_days_done", { p_provider: "google_play", p_subscription_id: t });
+      if (error) throw new Error("gift_days_done " + error.code);
+    },
     pushOk: async (jwt) => !!pushEmail && await pushIsFromGoogle(jwt, `${url}/functions/v1/google-billing`, pushEmail),
     now: () => Date.now(),
     uuid: () => crypto.randomUUID(),

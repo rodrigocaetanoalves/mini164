@@ -36,6 +36,14 @@ export function playApi(sa: ServiceAccount, packageName: string, f: FetchLike = 
       if (!r.ok) throw new Error("google subscription " + r.status);
       return await r.json();
     },
+    /** Moves the next payment later by whole seconds. The etag is the one Google sent with the subscription just read. Returns the new end. */
+    async defer(token: string, etag: string, seconds: number): Promise<string | null> {
+      const r = await f(`${base}/subscriptionsv2/tokens/${encodeURIComponent(token)}:defer`, { method: "POST", headers: { authorization: "Bearer " + await bearer(), "content-type": "application/json" },
+        body: JSON.stringify({ deferralContext: { etag, deferDuration: seconds + "s", validateOnly: false } }) });
+      if (!r.ok) { await r.body?.cancel(); throw new Error("google defer " + r.status); }
+      const j = await r.json();
+      return (j?.itemExpiryTimeDetails ?? []).find((i: { productId: string }) => i?.productId === "collector")?.expiryTime ?? null;
+    },
     async acknowledge(productId: string, token: string) {
       const r = await f(`${base}/subscriptions/${encodeURIComponent(productId)}/tokens/${encodeURIComponent(token)}:acknowledge`, { method: "POST", headers: { authorization: "Bearer " + await bearer(), "content-type": "application/json" }, body: "{}" });
       await r.body?.cancel();

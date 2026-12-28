@@ -16,6 +16,7 @@ function world(s, rows = [], o = {}) {
   const d = { member: async (j) => j === "good" ? ME : null, memberExists: async () => true, subscription: async () => s,
     acknowledge: async (p, t) => { log.push(["ack", p, t]); }, entitlements: async () => rows,
     apply: async (id, type, live, user, e) => { log.push(["apply", id, type, live, user, e]); return "applied"; },
+    giftDue: async () => null, defer: async (tok, etag, s) => { log.push(["defer", tok, etag, s]); return null; }, giftDone: async (tok) => { log.push(["done", tok]); },
     pushOk: async (j) => j === "google", now: () => NOW, uuid: () => "u", ...o };
   const post = async (body, auth) => { const r = await handle(new Request("https://x/", { method: "POST", body: JSON.stringify(body), headers: auth ? { authorization: "Bearer " + auth } : {} }), d); return [r.status, await r.json()]; };
   return { log, app: (auth = "good", body = { purchase_token: "tok" }) => post(body, auth),
@@ -83,6 +84,43 @@ test("pushes", async () => {
   w = world(sub({ subscriptionState: "SUBSCRIPTION_STATE_EXPIRED" })); await w.push({ voidedPurchaseNotification: { purchaseToken: "tok", productType: 1 } }); assert.equal(w.log[0][5].status, "expired");
   w = world(null, [], { subscription: async () => { throw new Error("down"); } }); assert.equal((await w.push(renew))[0], 500);
 });
+const GIFT = "2027-02-27T12:00:00.000Z";   // 17 free days after the first paid month ends
+test("paying during a gifted month: the next payment moves later by the free days, once", async () => {
+  const w = world(sub({ etag: "E1" }), [ent({ provider: "admin", status: "trialing" })], { giftDue: async () => GIFT, defer: async (tok, etag, s) => { w.log.push(["defer", tok, etag, s]); return GIFT; } });
+  const [code, b] = await w.app();
+  assert.equal(code, 200); assert.equal(b.gift, "kept");
+  assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack", "defer", "apply", "done"]);
+  assert.deepEqual(w.log[2], ["defer", "tok", "E1", 17 * 86400]);
+  assert.equal(w.log[3][1], "verify:u:gift"); assert.equal(w.log[3][2], "google_gift_days");
+  assert.equal(w.log[3][5].current_period_end, GIFT); assert.equal(w.log[3][5].status, "active");
+});
+test("free days: nothing owed, already long enough, or a plan that will not renew", async () => {
+  let w = world(sub({ etag: "E1" })); assert.equal((await w.app())[1].gift, undefined); assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack"]);
+  w = world(sub({ etag: "E1", lineItems: line({ expiryTime: "2027-03-01T00:00:00Z" }) }), [], { giftDue: async () => GIFT });
+  assert.equal((await w.app())[1].gift, "kept"); assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack", "done"]);
+  for (const s of [sub({ etag: "E1", subscriptionState: "SUBSCRIPTION_STATE_CANCELED" }), sub({ etag: "E1", subscriptionState: "SUBSCRIPTION_STATE_IN_GRACE_PERIOD" }), sub({ etag: "E1", subscriptionState: "SUBSCRIPTION_STATE_EXPIRED" })]) {
+    let asked = 0; w = world(s, [], { giftDue: async () => { asked++; return GIFT; } }); await w.app();
+    assert.equal(asked, 0); assert.ok(!w.log.some((x) => x[0] === "defer" || x[0] === "done"));
+  }
+});
+test("free days that could not be added: the plan stands, it is not marked done, and Google is asked to send again", async () => {
+  for (const o of [{ defer: async () => { throw new Error("google defer 409"); } }, { giftDue: async () => { throw new Error("db"); } }, { giftDone: async () => { throw new Error("db"); } }]) {
+    const w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, ...o });
+    const [code, b] = await w.app();
+    assert.equal(code, 200); assert.equal(b.plan, "collector"); assert.equal(b.gift, "failed");
+    assert.deepEqual(w.log.slice(0, 2).map((x) => x[0]), ["apply", "ack"]); assert.ok(!w.log.some((x) => x[0] === "done"));
+    const p = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, ...o });
+    assert.equal((await p.push(renew))[0], 500); assert.equal(p.log[0][0], "apply");
+  }
+  const w = world(sub(), [], { giftDue: async () => GIFT });   // no etag from Google: nothing sent to it
+  assert.equal((await w.app())[1].gift, "failed"); assert.ok(!w.log.some((x) => x[0] === "defer"));
+});
+test("free days from a push, and not for a purchase that another one replaced", async () => {
+  let w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT });
+  const [code, b] = await w.push(renew); assert.equal(code, 200); assert.equal(b.gift, "kept");
+  assert.deepEqual(w.log.find((x) => x[0] === "defer"), ["defer", "tok", "E1", 17 * 86400]); assert.equal(w.log.find((x) => x[2] === "google_gift_days")[1], "m1:gift");
+  w = world(sub({ etag: "E1" }), [ent({ provider: "paddle" })], { giftDue: async () => GIFT }); await w.app(); assert.equal(w.log.length, 0);
+});
 test("taken again from the Play Store keeps its owner, and a test purchase is marked", async () => {
   const s = sub({ externalAccountIdentifiers: undefined, outOfAppPurchaseContext: { expiredExternalAccountIdentifiers: { obfuscatedExternalAccountId: ME } }, testPurchase: {} });
   const w = world(s); await w.push(renew); assert.equal(w.log[0][4], ME); assert.equal(w.log[0][3], false);
@@ -100,9 +138,13 @@ test("Google's signature and API calls, with a throwaway key", async () => {
   const t = await signJwt(sa, claims), p = t.split("."); p[1] = Buffer.from(JSON.stringify({ ...claims, x: 1 })).toString("base64url");
   assert.equal(await pushIsFromGoogle(p.join("."), "AUD", "push@x", certs, NOW), false);
   const seen = []; let status = 200;
-  const api = playApi(sa, "com.x", async (u) => { seen.push(String(u)); return String(u).includes("oauth2") ? Response.json({ access_token: "t", expires_in: 3600 }) : new Response("{}", { status }); });
+  const bodies = [];
+  const api = playApi(sa, "com.x", async (u, init) => { seen.push(String(u)); if (String(u).endsWith(":defer")) { bodies.push(JSON.parse(init.body)); return Response.json({ itemExpiryTimeDetails: [{ productId: "other", expiryTime: "x" }, { productId: "collector", expiryTime: GIFT }] }, { status }); } return String(u).includes("oauth2") ? Response.json({ access_token: "t", expires_in: 3600 }) : new Response("{}", { status }); });
   await api.subscription("a/b"); await api.acknowledge("collector", "a/b");
   assert.equal(seen.filter((u) => u.includes("oauth2")).length, 1);
   assert.ok(seen[1].endsWith("/com.x/purchases/subscriptionsv2/tokens/a%2Fb")); assert.ok(seen[2].endsWith("/subscriptions/collector/tokens/a%2Fb:acknowledge"));
+  assert.equal(await api.defer("a/b", "E1", 86400), GIFT); assert.ok(seen[3].endsWith("/com.x/purchases/subscriptionsv2/tokens/a%2Fb:defer"));
+  assert.deepEqual(bodies[0], { deferralContext: { etag: "E1", deferDuration: "86400s", validateOnly: false } });
+  status = 409; await assert.rejects(api.defer("a/b", "old", 60));
   status = 404; assert.equal(await api.subscription("z"), null); status = 403; await assert.rejects(api.subscription("z"));
 });
