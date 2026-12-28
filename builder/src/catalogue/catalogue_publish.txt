@@ -145544,3 +145544,183 @@ TSM430827|TSM Model|TSM|McLaren|1:43||1|0|0||||0
 TSM430911|TSM Model|TSM|Lamborghini|1:43||1|0|0||||0
 TSM430926|TSM Model|TSM|Lamborghini|1:43||1|0|0||||0
 Z0832|Milezim|Milezim|Peugeot|1:43||1|0|0||||0
+HW27-JNX48|Mainline|Hot Wheels|Other|1:64|Experimotors|0|0|0||||0
+M017|CMC|CMC|Mercedes-Benz|1:24||1|0|0||||0
+M025|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M026|CMC|CMC|Mercedes-Benz|1:24||1|0|0||||0
+M027|CMC|CMC|Auto Union|1:18||1|0|0||||0
+M030|CMC|CMC|Mercedes-Benz|1:24||1|0|0||||0
+M033|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M036|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M044|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M046|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M047|CMC|CMC|Maserati|1:18||1|0|0||||0
+M048|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M051|CMC|CMC|Maserati|1:18||1|0|0||||0
+M052|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M053|CMC|CMC|Auto Union|1:18||1|0|0||||0
+M054|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M055|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M056|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M057|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M063|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M064|CMC|CMC|Maserati|1:18||1|0|0||||0
+M065|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M066|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M067|CMC|CMC|Porsche|1:18||1|0|0||||0
+M067A|CMC|CMC|Porsche|1:18||1|0|0||||0
+M067B|CMC|CMC|Porsche|1:18||1|0|0||||0
+M067D|CMC|CMC|Porsche|1:18||1|0|0||||0
+M068|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M069|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M070|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M071|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M073|CMC|CMC|Auto Union|1:18||1|0|0||||0
+M074|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M075A|CMC|CMC|Audi|1:18||1|0|0||||0
+M075B|CMC|CMC|Audi|1:18||1|0|0||||0
+M075C|CMC|CMC|Audi|1:18||1|0|0||||0
+M077|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M078|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M079|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M080|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M081|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M082|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M083|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M084|CMC|CMC|Fiat|1:18||1|0|0||||0
+M085|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M086|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M087|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M089|CMC|CMC|Auto Union|1:18||1|0|0||||0
+M090|CMC|CMC|Auto Union|1:18||1|0|0||||0
+M091|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M093|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M094|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M095|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M096|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M098|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M099|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M100B001|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B002|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B004|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B006|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B007|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B008|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B010|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B011|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B012|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B013|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B014|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B015|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B016|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B017|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M100B018|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M101|CMC|CMC|Maserati|1:18||1|0|0||||0
+M102|CMC|CMC|Maserati|1:18||1|0|0||||0
+M105|CMC|CMC|Maserati|1:18||1|0|0||||0
+M106|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M107|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M108|CMC|CMC|Maserati|1:18||1|0|0||||0
+M111|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M113|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M117|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M118|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M119|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M123|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M124|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M127|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M128A|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M128B|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M128C|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M129|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M132|CMC|CMC|Aston Martin|1:18||1|0|0||||0
+M134|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M136|CMC|CMC|Bugatti|1:18||1|0|0||||0
+M137|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M138|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M139|CMC|CMC|Aston Martin|1:18||1|0|0||||0
+M140|CMC|CMC|Aston Martin|1:18||1|0|0||||0
+M141|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M142|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M143|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M144|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M146|CMC|CMC|Aston Martin|1:18||1|0|0||||0
+M147|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M148|CMC|CMC|Maserati|1:18||1|0|0||||0
+M149|CMC|CMC|Maserati|1:18||1|0|0||||0
+M150|CMC|CMC|Aston Martin|1:18||1|0|0||||0
+M151|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M152|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M153|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M154|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M155|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M156|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M157|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M158|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M160|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M162|CMC|CMC|Auto Union|1:18||1|0|0||||0
+M163|CMC|CMC|Mercedes-Benz|1:18||1|1|0||||0
+M164|CMC|CMC|Mercedes-Benz|1:18||1|1|0||||0
+M165|CMC|CMC|Talbot|1:18||1|0|0||||0
+M166|CMC|CMC|Talbot|1:18||1|0|0||||0
+M167|CMC|CMC|Talbot|1:18||1|0|0||||0
+M172|CMC|CMC|Maserati|1:18||1|0|0||||0
+M173|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M174|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M176|CMC|CMC|Lancia|1:18||1|0|0||||0
+M179|CMC|CMC|Talbot|1:18||1|0|0||||0
+M181|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M183|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M186|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M187|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M189|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M190|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M192|CMC|CMC|Jaguar|1:18||1|0|0||||0
+M195|CMC|CMC|Jaguar|1:18||1|0|0||||0
+M196|CMC|CMC|Jaguar|1:18||1|0|0||||0
+M197|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M199|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M200|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M201|CMC|CMC|Ferrari|1:18||1|1|0||||0
+M202|CMC|CMC|Ferrari|1:18||1|1|0||||0
+M203|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M206|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M208|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M209|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M212|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M213|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M215|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M216|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M218|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M225|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M226|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M229|CMC|CMC|Alfa Romeo|1:18||1|1|0||||0
+M238|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M239|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M240|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M241|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M242|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M246|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M247|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M251|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M252|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M255|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M258|CMC|CMC|Alfa Romeo|1:18||1|0|0||||0
+M259|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M270|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M272|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M274|CMC|CMC|Porsche|1:18||1|0|0||||0
+M276|CMC|CMC|Porsche|1:18||1|0|0||||0
+M278|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M282|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M283|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M284|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M285|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M288|CMC|CMC|Ferrari|1:18||1|0|0||||0
+M293|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M294|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M295|CMC|CMC|Mercedes-Benz|1:18||0|0|0||||0
+M296|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
+M310|CMC|CMC|Mercedes-Benz|1:18||0|0|0||||0
+M331|CMC|CMC|Fiat|1:64||0|0|0||||0
+M332|CMC|CMC|Fiat|1:64||0|0|0||||0
