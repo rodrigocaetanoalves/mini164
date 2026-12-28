@@ -10917,3 +10917,7 @@ Shop photographs matched by exact Mattel number and car name, each looked at aga
 ## 27 Dec 2026: batch 31, 800 WSI lorries (01-2584 to 01-3621)
 
 Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch31/batch31_rows.csv). All 1:50, all released. 799 rows have the maker's studio picture of the model on white, all looked at on contact sheets; 01-3519 has no picture on the maker's page. 01-2841 and 01-3529 are sets of two lorries. Left for later: 1,025 more in range 01-, 1,135 in ranges 02- to 07-, and lorries with loader cranes. Rollback: revert the pull request; the database rows must then be deleted by hand.
+
+## 28 Dec 2026: batch 32, 1,034 older WSI lorries (01-1001 to 01-2583)
+
+Maker's own article numbers, each row from the maker's own page on wsi-models.com (handover/batch32/batch32_rows.csv). All 1:50, all released (01-2185 and 01-2119 are marked Exclusive by the maker, made for a customer). 1,010 rows have the maker's studio picture of the model on white, all looked at on contact sheets; 24 pages have no picture. Dutch words and spelling slips in the maker's older titles were put into plain English. Sets: 01-1078, 01-1141, 01-1487. 01-1313: the maker's title also names a Scania 3 Streamline, the picture shows only the R(5), so only that is named. Left out: 67 with titles over 90 characters, 6 with the same title as another lorry, 58 with cranes, concrete pumps or forklifts, and 1,135 in ranges 02- to 07-. Rollback: revert the pull request; the database rows must then be deleted by hand.
