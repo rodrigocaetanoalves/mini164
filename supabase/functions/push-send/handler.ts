@@ -266,7 +266,7 @@ export async function handle(req: Request, d: Deps): Promise<Response> {
   const staleTokens: string[] = [];
 
   // Android first, so that nothing wrong with the Apple key can stop it.
-  const android = phones.length > 0 ? await toAndroid() : null;
+  const running = phones.length > 0 ? toAndroid() : Promise.resolve(null);
   const forget = async () => { if (staleTokens.length > 0) await d.forget(staleTokens); };
   async function toAndroid(): Promise<string> {
     let account: Account;
@@ -286,17 +286,18 @@ export async function handle(req: Request, d: Deps): Promise<Response> {
       at: typeof body.created_at === "string" ? body.created_at : "",
     });
     const send = sender.send;
-    await Promise.all(phones.map(async (token) => {
+    await Promise.race([new Promise((ok) => setTimeout(ok, 4000)), Promise.all(phones.map(async (token) => {
       const got = await send(token, data);
       if (got === "sent") sent++;
       else {
         failed++;
         if (got === "gone") staleTokens.push(token);
       }
-    }));
+    }))]);
     return "ok";
   }
   if (tokens.length === 0) {
+    const android = await running;
     await forget();
     return json({ ok: android === "ok", sent, failed, pruned: staleTokens.length, ...(android === "ok" ? {} : { error: android }) }, android === "ok" ? 200 : 500);
   }
@@ -306,6 +307,7 @@ export async function handle(req: Request, d: Deps): Promise<Response> {
     jwt = await getApnsJwt(apnsP8, apnsKeyId, apnsTeamId);
   } catch (e) {
     console.error("APNs JWT signing failed:", e instanceof Error ? e.message : String(e));
+    await running;
     await forget();
     return json({ ok: false, error: "apns_key_invalid" }, 500);
   }
@@ -346,11 +348,12 @@ export async function handle(req: Request, d: Deps): Promise<Response> {
         }
       } catch (e) {
         failed++;
-        console.error("APNs fetch failed:", e instanceof Error ? e.message : String(e));
+        console.error("APNs fetch failed:", e instanceof Error ? e.name : "failed");
       }
     }),
   );
 
+  await running;
   await forget();
 
   return json({ ok: true, sent, failed, pruned: staleTokens.length }, 200);
