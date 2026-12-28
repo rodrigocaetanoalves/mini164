@@ -84,6 +84,12 @@ export async function keepGiftDays(d: Deps, r: Reading, token: string, userId: s
     if (!cur || !cur.end) throw new Error("not readable");
     if (cur.status !== "active" || cur.cancels) return null;
     const seconds = Math.floor((Date.parse(at) - Date.parse(cur.end)) / 1000);
+    // Paid past the date already: Google renewed before the days could be added. They are owed, not kept.
+    if (seconds < -60) {
+      await d.giftRefused(token, "renewed before the days were added");
+      console.error("gift days owed: renewed first");
+      return "owed";
+    }
     let until = cur.end, observed = seen;
     if (seconds > 0) {
       if (typeof sub.etag !== "string" || !sub.etag) throw new Error("no etag");
@@ -100,8 +106,8 @@ export async function keepGiftDays(d: Deps, r: Reading, token: string, userId: s
       until = new Date(end && Date.parse(end) ? end : at).toISOString();
       observed = d.now();
     }
-    // A message sent again is a duplicate and stored nothing itself, so the end is stored here in case it was missed.
-    if (until !== r.end || outcome === "duplicate") {
+    // A message sent again, or set aside as old, stored nothing itself, so the end is stored here in case it was missed.
+    if (until !== r.end || outcome !== "applied") {
       await d.apply(eventId + ":gift", "google_gift_days", !cur.test, userId, {
         status: cur.status, plan_code: cur.plan, subscription_id: token, current_period_end: until,
         cancel_at_period_end: false, observed_at: new Date(observed).toISOString(),
@@ -137,8 +143,9 @@ async function settle(d: Deps, r: Reading, token: string, userId: string, eventI
     });
   }
   if (r.live && r.needsAck) await d.acknowledge(PRODUCT, token);   // only after the plan is stored
-  // Not for a message the database set aside (an old one, or another provider's plan stands).
-  return { gift: ["applied", "duplicate"].includes(outcome) ? await keepGiftDays(d, r, token, userId, eventId, outcome) : null };
+  // Whatever became of this message, days still due are tried: a message set aside may be the last one before the
+  // renewal. Safe to repeat, because the days are only due once and Google is read again before anything is moved.
+  return { gift: await keepGiftDays(d, r, token, userId, eventId, outcome) };
 }
 
 async function verify(req: Request, d: Deps, body: Json): Promise<Response> {

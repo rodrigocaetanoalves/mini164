@@ -97,7 +97,7 @@ test("paying during a gifted month: the next payment moves later by the free day
 });
 test("free days: nothing owed, already long enough, or a plan that will not renew", async () => {
   let w = world(sub({ etag: "E1" })); assert.equal((await w.app())[1].gift, undefined); assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack"]);
-  w = world(sub({ etag: "E1", lineItems: line({ expiryTime: "2027-03-01T00:00:00Z" }) }), [], { giftDue: async () => GIFT });
+  w = world(sub({ etag: "E1", lineItems: line({ expiryTime: GIFT }) }), [], { giftDue: async () => GIFT });
   assert.equal((await w.app())[1].gift, "kept"); assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack", "done"]);
   for (const s of [sub({ etag: "E1", subscriptionState: "SUBSCRIPTION_STATE_CANCELED" }), sub({ etag: "E1", subscriptionState: "SUBSCRIPTION_STATE_IN_GRACE_PERIOD" }), sub({ etag: "E1", subscriptionState: "SUBSCRIPTION_STATE_EXPIRED" })]) {
     let asked = 0; w = world(s, [], { giftDue: async () => { asked++; return GIFT; } }); await w.app();
@@ -172,12 +172,26 @@ test("a refusal that could not be written down is tried again", async () => {
   const w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, defer: async () => { throw refusal(400); }, giftRefused: async () => { throw new Error("db"); } });
   assert.equal((await w.push(renew))[0], 500);
 });
-test("a message the database set aside moves nothing", async () => {
-  for (const outcome of ["stale", "kept_other_provider"]) {
-    let asked = 0; const w = world(sub({ etag: "E1" }), [], { giftDue: async () => { asked++; return GIFT; }, apply: async () => outcome });
-    const [code, b] = await w.push(renew); assert.equal(code, 200); assert.equal(b.gift, undefined); assert.equal(asked, 0);
-    assert.deepEqual(w.log.map((x) => x[0]), ["ack"]);
-  }
+test("a message the database set aside still adds days that are due, and asks for nothing when none are", async () => {
+  let w = world(sub({ etag: "E1" }), [], { giftDue: async () => GIFT, apply: async (id) => { w.log.push(["apply", id]); return id === "m1" ? "stale" : "applied"; } });
+  const [code, b] = await w.push(renew); assert.equal(code, 200); assert.equal(b.gift, "kept");
+  assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack", "defer", "apply", "done"]);
+  w = world(sub({ etag: "E1" }), [], { apply: async () => "stale" }); assert.equal((await w.push(renew))[1].gift, undefined); assert.deepEqual(w.log.map((x) => x[0]), ["ack"]);
+});
+test("the gap: Google's message set aside while the app's own try fails. The message is sent again and adds the days once", async () => {
+  const g = playStore(), real = g.deps.defer; let down = true;
+  const w = world(null, [], { ...g.deps, defer: async (...a) => { if (down) throw refusal(503); return await real(...a); } });
+  g.stored = { observed_at: new Date(NOW + 50).toISOString(), current_period_end: LATER };   // the app's newer reading is in already
+  assert.equal((await w.app())[1].gift, "failed");
+  assert.equal((await w.push(renew))[0], 500); assert.equal(g.defers, 0);
+  down = false; g.clock = NOW + 100;
+  const [code, b] = await w.push(renew); assert.equal(code, 200); assert.equal(b.gift, "kept");
+  assert.equal(g.defers, 1); assert.equal(g.stored.current_period_end, GIFT); assert.equal(g.due, null);
+});
+test("renewed before the days were added: written down as owed, never called kept", async () => {
+  const w = world(sub({ etag: "E2", lineItems: line({ expiryTime: "2027-03-10T12:00:00Z" }) }), [], { giftDue: async () => GIFT });
+  const [code, b] = await w.push(renew); assert.equal(code, 200); assert.equal(b.gift, "owed");
+  assert.deepEqual(w.log.map((x) => x[0]), ["apply", "ack", "refused"]);
 });
 test("Google moved the date but its answer never came: sent again, stored, and not added twice", async () => {
   const g = playStore(), real = g.deps.defer; let cut = true;
