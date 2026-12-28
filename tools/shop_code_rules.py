@@ -1,0 +1,472 @@
+"""Ties shop listings that the exact match misses, by reading the maker's code the way shops write it (28 Dec 2026).
+
+refresh_prices.py ties a listing when its SKU is exactly a catalogue code; brand_matcher.py adds seven makers.
+Many shops write the same code another way. This module runs after both, looks only at listings they did not
+place, and offers only cars the shop has no row for, so a listing or a car already matched never changes.
+
+The rules (the letter is kept with every car tied):
+  C  hyphens, spaces and letter case      "t64g 047 84roc05"  is T64G-047-84ROC05
+  B  an old number of ours (CAT_ALIAS)
+  D  the shop's letters before the code   "OXF76FE005"        is 76FE005
+  I  the shop's own spelling of a maker   "SPK8454"           is S8454 (table REWRITE below)
+  E  the code is in the title only
+
+A listing is tied only when ALL of these hold, otherwise nothing is written:
+  1. every code read from the listing, by every rule together, leads to one single catalogue car;
+  2. the listing names that car's maker, and its vendor field does not name another maker;
+  3. the scale agrees, when the shop states one;
+  4. the names agree (half of the shorter name's words, or the marque and one more word), not counting the
+     maker's name or the code itself;
+  5. race number, colour, version (GT3, SRT) and year do not contradict the catalogue title;
+  6. it is one car for sale: one variant, no set, pack, case, kit, part or condition wording, and the
+     catalogue row is not a set;
+  7. a barcode on the listing does not belong to another car.
+A code found only in a description, and a match by name alone, are never used.
+
+Which rule tied which car is saved under "rules" in p/shop_titles.json. Those cars are judged again on every
+read, so a tie that stops holding goes away by itself. SHOP_CODE_RULES=off switches the module off: each shop's
+rule-made rows then leave prices.json at that shop's next read. Standard library only, no network.
+"""
+import collections
+import html
+import json
+import os
+import re
+import unicodedata
+
+import brand_matcher as bm
+
+# Not used for these shops. Model Car Planet resells RM Toys' stock at 2.5 times RM Toys' number (28 Dec 2026).
+# House of Diecast Cars shows a flat 3,000 or 100 dollars on many cars, which reads as a placeholder, not a price.
+SKIP_SHOPS = {"Model Car Planet", "House of Diecast Cars"}
+RULES = ("C", "B", "D", "I", "E")
+
+# ---- text --------------------------------------------------------------------------
+STOP = set("the a an and of with in on at to by for from no scale diecast die cast model models car cars series version "
+           "edition limited special new resin rhd lhd lh rh ver de la le du con et und mit scala echelle escala miniature "
+           "modellino auto voiture coche pre order preorder".split())
+
+
+def fold(s):
+    return unicodedata.normalize("NFKD", html.unescape(s or "")).encode("ascii", "ignore").decode().lower()
+
+
+def nk(s):
+    return re.sub(r"[^A-Z0-9]", "", (s or "").upper())
+
+
+def words(s):
+    return {t for t in re.sub(r"[^a-z0-9]+", " ", fold(s)).split()
+            if t not in STOP and len(t) > 1 and not re.fullmatch(r"1\d{1,2}|\d", t)}
+
+
+SCALE = re.compile(r"(?<![\d.])1\s?[:/]\s?(\d{1,3})(?![\d/])")
+
+
+def scales(text):
+    return {int(x) for x in SCALE.findall(html.unescape(text or "")) if 5 <= int(x) <= 220}
+
+
+def same_scale(a, b):
+    # shops round these: a 1:62 or 1:66 car is sold as 1:64, a 1:42 as 1:43
+    return a == b or any(a in g and b in g for g in ((60, 61, 62, 63, 64, 65, 66), (42, 43)))
+
+
+# ---- makers ------------------------------------------------------------------------
+# catalogue maker -> how shops write it (whole words). A maker not here is looked for by its own name.
+MAKER_WORDS = {
+    "Hot Wheels": r"hot ?wheels|mattel", "Tomica": r"tomica|takara|tomytec|tlv", "Mini GT": r"mini ?gt|tsm|true ?scale",
+    "Kaido House": r"kaido", "TSM": r"tsm|true ?scale", "TSM Model": r"tsm|true ?scale", "TopSpeed": r"top ?speed|tsm|true ?scale",
+    "IXO Models": r"ixo", "KK Scale": r"kk ?scale|kkdc|kk ?models", "Inno64": r"inno ?(?:64|models)?", "Oxford Diecast": r"oxford",
+    "Otto Mobile": r"otto(?: ?mobile| ?models)?", "Bburago": r"b?burago", "BBR": r"bbr(?: models)?", "Hobby Japan": r"hobby ?japan|hj64|hjd",
+    "Lionel Racing": r"lionel", "PARA64": r"para ?64|paragon", "Tarmac Works": r"tarmac", "Matrix Scale Models": r"matrix",
+    "Cult Models": r"cult", "Model Car Group": r"mcg|model ?car ?group", "LCD Models": r"lcd", "Ignition Model": r"ignition",
+    "MR Collection": r"mr ?(?:collection|models)", "Diecast Masters": r"diecast ?masters?", "M2 Machines": r"m2 ?machines|castline",
+    "Minichamps": r"mini ?champs|maxi ?champs|pauls? ?model ?art", "Maxichamps": r"mini ?champs|maxi ?champs",
+    "Greenlight": r"green ?light", "Looksmart": r"look ?smart", "GP Replicas": r"gp ?replicas", "Tecnomodel": r"tecno ?model",
+    "Motor Max": r"motor ?max", "Sun Star": r"sun ?star", "GT Spirit": r"gt ?spirit", "Auto World": r"auto ?world",
+    "WSI": r"wsi(?: models)?", "IST Models": r"ist(?: models)?", "IMC Models": r"imc(?: models)?", "ATS Model": r"ats(?: models?)?",
+    "CM Model": r"cm ?models?", "Mattel": r"mattel", "Corgi": r"corgi|vanguards", "Schuco": r"schuco", "ACME": r"acme",
+}
+# too plain a word to prove who made the car
+UNPROVABLE = {"Magazine Model", "Shadow", "Other", "Model 1", "One Model", "Mysterious", "Cool Car", "Works Model", "ModelModel",
+              "D Model", "The Laboratory", "Error 404", "Premium Collectibles", "Mainline", "Decode", "Flame", "Mortal", "RAF",
+              "Star Model", "GT Autos", "Make Up", "Tiny City"}
+# one company, or one box under two names: a vendor naming one does not rule out the other
+FAMILY = [{"Mini GT", "Kaido House", "TSM", "TSM Model", "TopSpeed"}, {"Minichamps", "Maxichamps"}, {"Hot Wheels", "Mattel", "Mattel Creations"},
+          {"IXO Models", "Premium X", "WhiteBox", "IST Models"}, {"Tomica", "Tomica Limited Vintage", "Tomica Limited Vintage NEO"},
+          {"Bburago", "Maisto"}, {"Sun Star", "Vitesse"}]
+
+
+def maker_name(row):
+    b = (row.get("bs") or [None])[0] or row.get("br") or ""
+    return re.sub(r"\s1/\d+.*$", "", b).strip()
+
+
+def maker_pattern(m):
+    if m in UNPROVABLE or not m:
+        return None
+    p = MAKER_WORDS.get(m) or r"[\s\-]?".join(re.escape(w) for w in re.findall(r"[a-z0-9]+", fold(m).replace("'", "")))
+    return re.compile(r"(?<![a-z0-9])(?:%s)(?![a-z0-9])" % p)
+
+
+# ---- rule I: maker, the shop's spelling, our spelling --------------------------------------
+REWRITE = [
+    ("IXO Models", r"(?:IXO)?((?:CLC|GTM|MOC|RAM|RAC|TR|LMM|LM|CAC|SPRC|FER|TRU|BUS|LEGT)\d+[A-Z]*\d*?)(?:22)?", ["{0}22", "{0}"]),
+    ("Otto Mobile", r"(?:OTTO?|OTM|OT)G?(\d{3,4}[A-Z]?)", ["OT{0}", "G{0}"]),
+    ("Solido", r"(?:SOL|SOLIDO|SLD|S)?S?(\d{7})", ["S{0}"]),
+    ("Matrix Scale Models", r"MTX(\d{8})", ["MX{0}"]),
+    ("KK Scale", r"(?:KK|KKS|KKDC|KKSDC|KKSCALE)(\d{6}[A-Z]?)", ["KKDC{0}"]),
+    ("GT Spirit", r"(?:GTS|GT|GTSPIRIT)(\d{3,4}[A-Z]?)", ["GT{0}"]),
+    ("Tecnomodel", r"TEC(\d{5}[A-Z]?)", ["TM{0}", "TMD{0}"]),
+    ("Spark", r"(?:SPK|SPA|SP|SPARK)(\d{4})", ["S{0}"]),
+    ("Spark", r"(?:SPK|SPA|SPARK)(18|12|43|64|87)(\d{3})", ["{0}S{1}"]),
+    ("PARA64", r"(?:PAR|PARA|PARA64|PA|P)(\d{5})", ["PA{0}"]),
+    ("Kyosho", r"(?:KYO|KYS|K|KS|KSR)S?(\d{4,5}[A-Z]{0,3}\d?)", ["KS{0}", "KYO{0}", "{0}"]),
+    ("Minichamps", r"(?:MIN|MC|PMA|MINI|MINICHAMPS)(\d{9})", ["{0}"]),
+    ("Norev", r"(?:NOR|NV|NOREV|NRV)(\d{6})", ["{0}"]),
+    ("GP Replicas", r"GPR?(\d{2,5}[A-Z])", ["GPR{0}"]),
+    ("Looksmart", r"(?:LOO|LOOK|LOOKSMART)?LS(.+)", ["LS{0}"]),
+    ("Oxford Diecast", r"(?:OXF|OXD|OX)(.+)", ["{0}"]),
+    ("Greenlight", r"(?:GL|GRL|GLHB|GREEN|GREENLIGHT)(\d{5}[A-F]?)", ["{0}"]),
+    ("Cult Models", r"(?:CUL|CULT)?CML(\d{3})(\d)", ["CML{0}{1}"]),
+]
+REWRITE = [(m, re.compile(p), f) for m, p, f in REWRITE]
+
+# ---- guards ------------------------------------------------------------------------
+_COL = {"red": "red rosso rouge rot rojo rosu vermelho", "blue": "blue blu bleu blau azul albastru", "green": "green verde vert grun",
+        "yellow": "yellow giallo jaune gelb amarillo amarelo galben", "white": "white bianco blanc weiss blanco branco",
+        "black": "black nero noir schwarz negro preto negru", "silver": "silver argento argent silber plata prata argintiu",
+        "grey": "grey gray grigio gris grau cinza gri", "orange": "orange arancio naranja laranja portocaliu",
+        "purple": "purple viola violet lila morado roxo mov", "pink": "pink rosa", "brown": "brown marrone marron braun maro", "gold": "gold"}
+COLOUR = {w: c for c, ws in _COL.items() for w in ws.split()}
+# two people name the same paint differently within these pairs only
+NEAR = [{"silver", "grey"}, {"orange", "red"}, {"gold", "yellow"}, {"gold", "brown"}, {"pink", "purple"}, {"purple", "blue"},
+        {"white", "silver"}, {"brown", "red"}, {"black", "grey"}]
+NOT_A_CAR = re.compile(r"\b(?:kit|kits|trans ?kit|bausatz|decals?|sticker|poster|key ?(?:ring|chain)|t-?shirt|hoodie|mug|book|magazine|wheel set|"
+                       r"wheels? and tyres?|display|showcase|empty|parts?|figures?|figurines?|diorama|puzzle|slot|scalextric|"
+                       r"photo-?etch|acrylic|protector|x ?\d+ ?(?:pcs|pieces))\b")
+MANY = re.compile(r"\b(?:\d+\s?-?(?:car|piece|pc)s?\b|sets?|packs?|coffret|cofanetto|lot of|job lot|carton|box of|x\s?12|x\s?6|assorted|random)\b")
+
+# wording the older condition list does not know, seen on tied listings: "(Blister Cracked)", "(Wavy Card)"
+WORN = re.compile(r"\b(?:crack(?:ed)?|wavy|warped|bent|torn|tear|crushed|soft corners?|scratch(?:ed|es)?|yellowed|unsealed|unboxed|repack(?:ed)?|"
+                  r"custom ?made|refurb\w*|missing|broken|display model|ex-?display|previously displayed|without box|unpunched ?damage|tatty|b-?ware|card curved|curved card|card marked|marked card|(?:poor|incorrect) box|perspex only|trailer only)\b")
+# a car of one of these versions is not a car of another
+VERSION = re.compile(r"\b(?:gt[1-5]|srt|sxt|svj|svr|sv|sto|rs[2-7]|m[2-8]|f[48]0|lmp[12]|rally[1-5])\b")
+
+
+def colours(s):
+    return {COLOUR[w] for w in re.split(r"[^a-z]+", fold(s)) if w in COLOUR}
+
+
+def race_numbers(s):
+    s = fold((s or "").replace("º", "o").replace("°", "o"))
+    return {a.lstrip("0") or "0" for a in re.findall(r"(?:#\s?|\bno\.?\s?|\bn[o.]\.?\s?)(\d{1,3})\b", s)}
+
+
+def years(s):
+    return {int(y) for y in re.findall(r"\b(19[2-9]\d|20[0-2]\d)\b", s or "")}
+
+
+def clash(shop_title, our_title):
+    a, b = race_numbers(shop_title), race_numbers(our_title)
+    if a and b and not a & b:
+        return "race number"
+    a, b = colours(shop_title), colours(our_title)
+    if a and b and not a & b and not any(n <= a | b and a & n and b & n for n in NEAR):
+        return "colour"
+    a, b = set(VERSION.findall(fold(shop_title))), set(VERSION.findall(fold(our_title)))
+    if a and b and not a & b:
+        return "version"
+    a, b = years(shop_title), years(our_title)
+    if a and b and min(abs(p - q) for p in a for q in b) > 3:
+        return "year"
+    return ""
+
+
+MARQUE_WORDS = {"Volkswagen": ("vw", "volkswagen"), "Mercedes-Benz": ("mercedes", "benz", "amg"),
+                "Chevrolet": ("chevrolet", "chevy", "corvette", "camaro"), "Alfa Romeo": ("alfa",), "Aston Martin": ("aston",),
+                "Land Rover": ("rover",), "Rolls-Royce": ("rolls",), "Nissan": ("nissan", "skyline", "datsun", "fairlady")}
+
+
+def strong(n):
+    """Long enough, and with a digit, to be a maker's code and not a word or a size."""
+    return bool(re.search(r"\d", n)) and (len(n) >= 5 or (len(n) >= 4 and bool(re.search(r"[A-Z]", n))))
+
+
+TOKEN = re.compile(r"[A-Z0-9][A-Z0-9\-./]*[A-Z0-9]")
+NOT_A_CODE = re.compile(r"1[:/\-]?(?:12|18|24|32|43|50|64|72|76|87)|(?:19|20)\d\d")
+
+
+def title_codes(title):
+    t = TOKEN.findall(fold(title).upper())
+    out = []
+    for i, a in enumerate(t):
+        for c in ([a, a + t[i + 1]] if i + 1 < len(t) else [a]):
+            if not NOT_A_CODE.fullmatch(c) and strong(nk(c)):
+                out.append(nk(c))
+    return out
+
+
+def without_prefix(sku):
+    """What is left of a SKU once what the shop put in front is taken off. The part taken off must hold a letter."""
+    p = [a for a in re.split(r"[-_ /.()]+", sku) if a]
+    out = {"".join(p[i:]) for i in range(1, min(len(p), 5)) if re.search(r"[A-Z]", "".join(p[:i]))}
+    m = re.match(r"^[A-Z]{2,6}(\d.*)$", "".join(p))
+    if m:
+        out.add(m.group(1))
+    return out
+
+
+class Rules:
+    def __init__(self, rows, aliases, barcodes, catalogue):
+        self.cat = {}
+        self.pat = {}
+        self.codes = collections.defaultdict(set)      # code without punctuation -> cars
+        self.old = collections.defaultdict(set)        # old number without punctuation -> cars
+        used = collections.Counter()                   # words of the catalogue titles, to know a car's name from a code
+        for r in rows:
+            k = r["n"]
+            if r.get("hid") or k not in catalogue:
+                continue
+            m = maker_name(r)
+            if m not in self.pat:
+                self.pat[m] = maker_pattern(m)
+            t = r.get("t") or ""
+            sc = bm.cat_scale(r.get("sc") or r.get("scr") or "")
+            own = nk(k)
+            self.cat[k] = dict(maker=m, title=t, scale=sc, marque=r.get("m") or "", set=bool(r.get("k")), own=own)
+            self.codes[own].add(k)
+            hw = re.match(r"^HW\d{2}[A-Z]?-(.+)$", k)
+            if hw:
+                self.codes[nk(hw.group(1))].add(k)
+            for z in {nk(z) for z in re.split(r"[\s()\"/,]+", t)}:
+                if len(z) >= 4 and z not in own:
+                    used[z] += 1
+        self.car_names = set(used)
+        for a, k in aliases.items():
+            if k in self.cat and strong(nk(a)):
+                self.old[nk(a)].add(k)
+        self.barcode = {str(b).lstrip("0"): k for b, k in barcodes.items() if k in self.cat}
+        for r in rows:
+            if r.get("jan") and r["n"] in self.cat:
+                self.barcode.setdefault(str(r["jan"]).lstrip("0"), r["n"])
+        self.makers = [(m, p) for m, p in self.pat.items() if p]
+        self._vendor = {}
+
+    # -- which codes does the listing carry -------------------------------------------------
+    def candidates(self, sku, title):
+        """car -> the first rule that finds it."""
+        found = {}
+
+        def take(rule, n, table):
+            if strong(n):
+                for k in table.get(n, ()):
+                    if rule in "BDE" and n in self.car_names:
+                        continue                        # KPGC110, GR010 and F150 are cars' names as well as codes
+                    found.setdefault(k, rule)
+        n = nk(sku)
+        take("C", n, self.codes)
+        take("B", n, self.old)
+        for f in without_prefix(sku):
+            take("D", f, self.codes)
+        tc = title_codes(title)
+        for s in [n] + [nk(w) for w in re.findall(r"[A-Z][A-Z0-9\-.]{4,}", (title or "").upper())]:
+            for m, p, forms in REWRITE:
+                g = p.fullmatch(s)
+                for f in forms if g else ():
+                    ks = [k for k in self.codes.get(f.format(*g.groups()), ()) if self.cat[k]["maker"] == m]
+                    if ks:
+                        for k in ks:
+                            found.setdefault(k, "I")
+                        break
+        for c in tc:
+            take("E", c, self.codes)
+            if len(c) >= 6:
+                take("B", c, self.old)
+        return found
+
+    def _named(self, text):
+        t = fold(text).replace("'", "")
+        return {m for m, p in self.makers if p.search(t)}
+
+    def vendor_makers(self, v):
+        if v not in self._vendor:
+            self._vendor[v] = self._named(v)
+        return self._vendor[v]
+
+    def maker_ok(self, p, k):
+        m = self.cat[k]["maker"]
+        pat = self.pat[m]
+        if pat is None:
+            return False
+        kin = set().union({m}, *[f for f in FAMILY if m in f])
+        vm = self.vendor_makers(p.get("vendor") or "")
+        if vm and not vm & kin:
+            return False
+        here = fold((p.get("vendor") or "") + " | " + (p.get("title") or "") + " | " + (p.get("product_type") or "")).replace("'", "")
+        if pat.search(here):
+            return True
+        tags = " | ".join(bm._tags(p))
+        return bool(pat.search(fold(tags).replace("'", ""))) and not self._named(p.get("title") or "") - kin
+
+    def scale_ok(self, p, k):
+        ours = self.cat[k]["scale"]
+        if not ours:
+            return True
+        for text, many in ((p.get("title"), True), (p.get("product_type"), True), (" | ".join(bm._tags(p)), False), (p.get("body_html"), False)):
+            s = scales(text)
+            if s and (many or len(s) == 1):
+                return any(same_scale(a, ours) for a in s)
+        return True
+
+    def name_ok(self, title, k, codes=()):
+        c = self.cat[k]
+        pat = self.pat[c["maker"]]
+        t = pat.sub(" ", fold(title).replace("'", ""))
+        o = pat.sub(" ", fold(c["marque"] + " " + c["title"]).replace("'", ""))
+        drop = {fold(x) for x in codes} | {c["own"].lower()}
+        a, b = words(t) - drop, words(o) - drop
+        if not a or not b:
+            return False
+        n = len(a & b)
+        mq = MARQUE_WORDS.get(c["marque"]) or tuple(fold(c["marque"]).split(" ")[:1])
+        return n / min(len(a), len(b)) >= 0.5 or (n >= 2 and any(q and q in t for q in mq))
+
+    # -- one listing -----------------------------------------------------------------------
+    def judge(self, p):
+        """-> (car, rule, "") when tied, (None, None, why not) otherwise. why is "" when no code was found."""
+        vs = p.get("variants") or []
+        title = html.unescape(p.get("title") or "")
+        skus = {(v.get("sku") or "").strip().upper() for v in vs} - {""}
+        sku = next(iter(sorted(skus)), "")
+        found = self.candidates(sku, title)
+        if not found:
+            return None, None, ""
+        found = {k: r for k, r in found.items() if self.maker_ok(p, k)}
+        if not found:
+            return None, None, "maker"
+        found = {k: r for k, r in found.items() if self.scale_ok(p, k)}
+        if not found:
+            return None, None, "scale"
+        if len(found) > 1:
+            return None, None, "two cars could match"
+        k, rule = next(iter(found.items()))
+        c = self.cat[k]
+        if len(vs) != 1:
+            return None, None, "several variants"
+        if c["set"]:
+            return None, None, "our row is a set"
+        if not self.name_ok(title, k, (sku,)):
+            return None, None, "name"
+        why = clash(title, c["title"])
+        if why:
+            return None, None, why
+        ft, fo = fold(title), fold(c["title"])
+        # the SKU too: RM Toys writes FAULTY and LOOSE IN BAG there and nowhere else
+        if re.search(r"FAULTY|\bFTY\b|LOOSE|DAMAGE|NO ?BOX|UNBOXED|CHECK CODE|SPARES|\bPOOR|P[ER]+SPEX ONLY|LOOK BOX|INCORRECT BOX|INNER BOX|CHECK BOX", sku) or WORN.search(fold(sku)):
+            return None, None, "set, pack or condition wording"
+        blob = " ".join([title, " ".join(bm._tags(p)), p.get("product_type") or "", vs[0].get("title") or ""])
+        if bm.CONDITION.search(blob) or bm.MULTI.search(title) or MANY.search(ft) or (WORN.search(ft) and not WORN.search(fo)):
+            return None, None, "set, pack or condition wording"
+        if NOT_A_CAR.search(ft + " | " + fold(p.get("product_type"))) and not NOT_A_CAR.search(fo):
+            return None, None, "kit, part or other goods"
+        if rule == "E" and c["maker"] not in ("Tarmac Works", "GCD", "Mini GT") and re.search(re.escape(c["own"]) + r"[A-Z0-9]{1,3}$", nk(sku)):
+            return None, None, "the SKU is a longer code"
+        nums = {d.lstrip("0") for d in re.findall(r"(?<!\d)\d{12,14}(?!\d)", " ".join([sku, title, str(vs[0].get("barcode") or ""), p.get("body_html") or ""]))}
+        if any(self.barcode.get(d, k) != k for d in nums):
+            return None, None, "barcode of another car"
+        return k, rule, ""
+
+
+# ---- the hook called by refresh_prices.py ----------------------------------------------------
+_R = {}
+MADE = {}          # shop -> {car: rule letter}, saved under "rules" in shop_titles.json
+REPORT = []        # (shop, handle, car, rule) for every tie, for the dry run
+WHY = collections.Counter()
+
+
+def enabled():
+    return os.environ.get("SHOP_CODE_RULES", "on").lower() != "off"
+
+
+def _rules(catalogue):
+    if "r" not in _R:
+        _R["r"] = None
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+        try:
+            rows = bm.decode_shelf(os.environ.get("BRAND_MATCHER_SHELF") or os.path.join(root, "builder", "src", "shelf.json"))
+            with open(os.path.join(root, "p", "catalogue-app.extras.json"), encoding="utf-8") as f:
+                e = json.load(f)
+            _R["r"] = Rules(rows, e.get("CAT_ALIAS") or {}, e.get("BARCODES") or {}, catalogue)
+        except Exception as ex:                       # a missing or bad file: the job goes on as before
+            print("shop code rules OFF (%s)" % ex)
+    return _R["r"]
+
+
+def load_made(titles_path):
+    """{shop: {car: rule}} saved by the last run."""
+    try:
+        with open(titles_path, encoding="utf-8") as f:
+            return json.load(f).get("rules") or {}
+    except Exception:
+        return {}
+
+
+def _live_price(rec):
+    if rec[1]:
+        return None
+    live = [v[1] for v in rec[2] if v[2] and v[1] and v[1] > 0]
+    return min(live) if live else None
+
+
+def split_known(shop, known, seed_codes, made):
+    """Takes the cars tied by a rule last time out of known (they are judged again). -> {car: url}."""
+    return {c: known.pop(c) for c in list(made.get(shop) or {}) if c in known and c not in seed_codes}
+
+
+def apply(shop, products, catalogue, by_handle, by_raw, known, tables):
+    """-> {car: (record, SKU as the shop writes it)} for listings nothing else placed.
+    known: the cars this shop already has a row for. tables: the exact matches, SKU and title."""
+    MADE.pop(shop, None)
+    if not enabled() or shop in SKIP_SHOPS:
+        return {}
+    R = _rules(catalogue)
+    if R is None:
+        return {}
+    cars = set(known)
+    handles = set()
+    for t in tables:
+        cars |= set(t)
+        for v in t.values():
+            for r in (v if isinstance(v, list) else [v]):
+                handles.add(r[0])
+    for c, url in known.items():
+        m = re.search(r"/products/([^/?#]+)", url or "")
+        if m:
+            handles.add(m.group(1))
+        hw = re.match(r"^HW\d{2}[A-Z]?-(.+)$", c)
+        if hw and hw.group(1) in by_raw:
+            handles.add(by_raw[hw.group(1)][0])
+    ties = {}
+    for p in products:
+        h = p.get("handle") or ""
+        if h in handles or h not in by_handle:
+            continue
+        k, rule, why = R.judge(p)
+        if why:
+            WHY[why] += 1
+        if k is None or k in cars:
+            continue
+        rec = by_handle[h]
+        ties.setdefault(k, []).append((_live_price(rec) is None, _live_price(rec) or 0, h, rule, rec))
+    out = {}
+    for k, L in ties.items():
+        _, _, h, rule, rec = min(L, key=lambda x: x[:3])      # in stock first, then the cheapest, as for exact matches
+        out[k] = (rec, rec[2][0][0] or None)
+        MADE.setdefault(shop, {})[k] = rule
+        REPORT.append((shop, h, k, rule))
+    n = collections.Counter(MADE.get(shop, {}).values())
+    if out:
+        print("  shop code rules %-22s +%4d cars | %s" % (shop, len(out), " ".join("%s %d" % (r, n[r]) for r in RULES if n[r])))
+    return out
