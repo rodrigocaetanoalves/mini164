@@ -10987,3 +10987,11 @@ Rollback: revert the pull request.
 Rows stay at 145,781. 72 pictures, each looked at against its row, no shop name on any (64B0268 left out: its picture is dark red, our title says orange). 8 titles corrected. Released marks changed only where shops were read again on 28 December: 110 to not released, 12 to released. The other 113 wait for a second reading. No member had any of these cars. apply_row_fixes.py can now change the released mark. Lists: handover/batch42/.
 
 Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 43, 411 clearer titles and 385 untrue notes off
+
+Rows stay at 145,781. Titles from audit3: 133 cars told apart by colour, series, year or the maker's Japanese name, and 139 pairs (278 rows) where one car is the Super Treasure Hunt. Super Treasure Hunt is written only where our own row already has that mark. 385 notes saying that nothing separates a car from another were taken off: 316 of these cars and 69 whose titles were cleared up earlier.
+
+Held: 11 pairs where only the picture's file name says Super Treasure Hunt, and HW26-JJM16, which a member has. Lists: handover/batch43/.
+
+Rollback: revert the pull request.
