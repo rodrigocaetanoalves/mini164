@@ -3017,7 +3017,10 @@ let _numCache = new WeakMap();
 
 
 let _hayWarmed = false;
-function clearSearchCache(){ _hayCache = new WeakMap(); _hayWarmed = false;
+let _words = null, _wordsPart = [], _tails = null;
+let _warmRun = 0, _warmAgain = 0;   // the shop prices arrive after start-up and clear all this: prepare it again, or the first search pays for it
+function clearSearchCache(){ _hayCache = new WeakMap(); _words = null; _wordsPart = []; _tails = null; _qPlan = null; _hayWarmed = false;
+  if(_warmRun){ _warmRun++; clearTimeout(_warmAgain); _warmAgain = setTimeout(() => warmSearchCache(0), 500); }
   
 
   _numCache = new WeakMap();
@@ -3082,6 +3085,122 @@ function _hayFor(d){
 }
 
 
+
+
+/* EVERY-WORD SEARCH (28 Dec 2026). "ford mustang 1967" finds a car when each typed word is found in it,
+   in any order. The rule, the same for the website and both apps:
+   1. Plain text: lower case, accents and apostrophes dropped, "&" becomes "and", everything else that is
+      not a letter or a digit becomes a space. Before that, a scale is made one word ("1:64", "1/64" and
+      "1-64" are 1x64) and a race number is spelt out ("#23" is no 23). The car's text is what search
+      already read, plus its two years.
+   2. A typed word loses its hyphens, dots and slashes ("GT-R" is gtr). Digits only, with a mark between
+      them ("2.5"), stay as neighbours and must be found as those neighbours.
+   3. A typed word is found when it starts a word of the car, or is two or more whole neighbouring words
+      run together ("gtr" finds "GT-R", "landcruiser" finds "Land Cruiser"). A word that starts with a
+      digit may also start straight after a letter ("34" finds "R34"), and so may a word of three or more
+      characters that starts with a letter and ends with a digit ("r34" finds "BNR34"). A word that ends
+      with a digit must not be followed by another digit ("f1" does not find "F12"), and a single digit
+      must be a whole word ("formula 1" does not find every 1:64 Formula E car).
+   4. A maker's name of two or more words, typed among others, must be found as that whole name ("mini gt
+      porsche" does not find a Minichamps Porsche GT3).
+   Number, barcode, retired-number and maker-name searches keep their own rules and never reach this. */
+function plainWords(t){
+  let s = String(t == null ? "" : t).toLowerCase();
+  if(s.includes("&")) s = s.replace(/&/g, " and ");
+  if(s.includes("#")) s = s.replace(/#(?=[0-9])/g, " no ");
+  s = s.replace(/(^|[^0-9a-z])1 ?[:\/-] ?([0-9]{1,3})(?![0-9a-z])/g, "$1 1x$2 ");
+  if(/[^\x00-\x7f]/.test(s)) s = s.replace(/[\u00a0\u00d7\u2010-\u2015\u201c\u201d\u2026\u2605]/g, " ");   // the common marks, quickly
+  if(/[^\x00-\x7f]/.test(s)){
+    s = s.normalize("NFKD").replace(/[\u0300-\u036f\u2018\u2019\u02bc]/g, "").replace(/\u00df/g, "ss").toLowerCase();
+    return s.replace(/'/g, "").replace(/[^\p{L}\p{N}\u3099\u309a]+/gu, " ").trim();
+  }
+  if(s.includes("'")) s = s.replace(/'/g, "");
+  return s.replace(/[^a-z0-9]+/g, " ").trim();
+}
+function _wordsOf(d){ return " " + plainWords(_hayFor(d) + " " + (d.yr || "") + " " + (d.cyr || "")) + " "; }
+// Every car's words in one long text, a line each. Reading one text is several times quicker than 145,000 small ones.
+function _wordsAll(){
+  if(_words && _words.of === DATA && _words.n === DATA.length) return _words;
+  const n = DATA.length, rows = _wordsPart.of === DATA && _wordsPart.length <= n ? _wordsPart : [];
+  for(let i = rows.length; i < n; i++) rows.push(_wordsOf(DATA[i]));
+  const at = new Uint32Array(n + 1);
+  for(let i = 0; i < n; i++) at[i + 1] = at[i] + rows[i].length + 1;
+  _words = {of: DATA, n, at, text: rows.join("\n") + "\n"};
+  _wordsPart = [];
+  return _words;
+}
+let _makerNames = null, _makerNamesFor = null;
+function _longMakerNames(){
+  const B = typeof BRANDS === "object" && Array.isArray(BRANDS) ? BRANDS : [];
+  if(_makerNamesFor !== B || !_makerNames){
+    _makerNamesFor = B;
+    _makerNames = B.map(plainWords).filter(n => n.includes(" ")).sort((a, b) => b.length - a.length);
+  }
+  return _makerNames;
+}
+function typedWords(t){
+  const out = [];
+  let rest = String(t || "");
+  const typed = " " + plainWords(rest) + " ";
+  const maker = _longMakerNames().find(n => typed.includes(" " + n + " "));
+  if(maker){ out.push({w: maker, near: " " + maker + " "}); rest = typed.replace(" " + maker + " ", " "); }
+  for(const raw of rest.split(/\s+/)){
+    const parts = plainWords(raw); if(!parts) continue;
+    if(/^[0-9]+( [0-9]+)+$/.test(parts)){ out.push({w: parts, near: " " + parts + " "}); continue; }
+    const w = parts.replace(/ /g, "");
+    out.push({w, near: null, dig9: /[0-9]$/.test(w), one: /^[0-9]$/.test(w), inner: /^[0-9]./.test(w) || /^[a-z].+[0-9]$/.test(w),
+              run: w.length > 1 && !/^[0-9]+$/.test(w)
+                ? new RegExp(" " + Array.from(w).join(" ?") + " ", "gu") : null});
+  }
+  return out.sort((a, b) => b.w.length - a.w.length);
+}
+function _startsWord(W, i, t){
+  const before = W.charCodeAt(i - 1), after = W.charCodeAt(i + t.w.length);
+  if(t.one) return before === 32 && after === 32;
+  return (before === 32 || (t.inner && before > 57)) && !(t.dig9 && after >= 48 && after <= 57);
+}
+function _wordHit(W, t){
+  if(t.near) return W.includes(t.near);
+  for(let i = W.indexOf(t.w); i > 0; i = W.indexOf(t.w, i + 1)) if(_startsWord(W, i, t)) return true;
+  if(!t.run) return false;
+  t.run.lastIndex = 0;
+  return t.run.test(W);
+}
+// The cars that have every typed word: the longest word is looked for in the one long text, the others
+// only in the cars that have it.
+function carsWithWords(words){
+  const {text, at, n, of} = _wordsAll(), first = words[0], rest = words.slice(1), out = new Set();
+  let row = 0;
+  const take = pos => {
+    let lo = row, hi = n;
+    while(hi - lo > 1){ const mid = (lo + hi) >> 1; if(at[mid] <= pos) lo = mid; else hi = mid; }
+    row = lo;
+    const d = of[row];
+    if(!out.has(d) && (!rest.length || (() => { const W = text.slice(at[row], at[row + 1] - 1); return rest.every(t => _wordHit(W, t)); })())) out.add(d);
+    return at[row + 1];   // on to the next car
+  };
+  const look = first.near || first.w;
+  for(let i = text.indexOf(look); i >= 0; )
+    i = text.indexOf(look, first.near || _startsWord(text, i, first) ? take(i) : i + 1);
+  if(first.run){
+    row = 0; first.run.lastIndex = 0;
+    for(let m; (m = first.run.exec(text)); ) first.run.lastIndex = take(m.index);
+  }
+  return out;
+}
+// What the last checks of matchesQ compare a search with: the hand, the source and the version codes.
+function _tailValues(){
+  if(!_tails || _tails.of !== DATA || _tails.n !== DATA.length){
+    const v = new Set();
+    for(const d of DATA){
+      if(d.hand) v.add(d.hand.toLowerCase());
+      if(d.p) v.add(d.p.toLowerCase());
+      if(d.iss) for(const i of d.iss){ v.add(("-" + i.s).toLowerCase()); v.add((i.s || "").toLowerCase()); }
+    }
+    _tails = {of: DATA, n: DATA.length, v};
+  }
+  return _tails.v;
+}
 
 
 const _CONFUSE = {
@@ -3158,6 +3277,12 @@ function queryPlan(){
   // other makers with those letters inside a word ("Ebbro", "Kessel") stay out (25 Dec 2026).
   if(ql.length >= 2 && Array.isArray(BRANDS) && BRANDS.some(b => String(b).toLowerCase() === ql))
     plan.makerWord = new RegExp("(^|[^0-9a-z])" + ql.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![0-9a-z])", "i");
+  // Every-word search only for ordinary words: a number, barcode, retired number or maker's name keeps its own rule.
+  const retired = typeof CAT_ALIAS === "object" && CAT_ALIAS && (CAT_ALIAS[(q || "").trim()] || CAT_ALIAS[ql.toUpperCase()]);
+  if(!plan.code && !plan.makerWord && !plan.seenAs && !retired && plan.barcode === null
+     && !(typeof byNum === "object" && byNum && (byNum.has(ql.toUpperCase()) || byNum.has((q || "").trim()) || (canon && byNum.has(canon)))))
+    { const tw = typedWords(ql); if(tw.length){ plan.words = tw; plan.cars = carsWithWords(tw); } }
+  plan.tail = /^[0-9]{4}/.test(ql) || _tailValues().has(ql);
   _qPlan = plan;
   return plan;
 }
@@ -3177,6 +3302,7 @@ function _numFor(d){
 function matchesQ(d){
   if(!q) return true;
   const P = queryPlan(), ql = P.ql;
+  if(P.cars && P.cars.has(d)) return true;
   if(_verHostMatch(P, d)) return true;
   if(P.code){
     const want = P.code.want, pre = P.code.pre;
@@ -3219,6 +3345,7 @@ function matchesQ(d){
         if(BARCODES[t] === d.n) return true;
     }
   }
+  if(!P.tail) return false;
   return (d.hand||"").toLowerCase()===ql
       ||(d.p||"").toLowerCase()===ql||(d.fs||"")===q
       ||String(d.yr||"")===q||String(d.cyr||"")===q
@@ -3306,7 +3433,17 @@ function subset(){
     common:(x,y)=>(x.rr==null?101:x.rr)-(y.rr==null?101:y.rr)||x.n.localeCompare(y.n),
     new:(x,y)=>relKey(y)-relKey(x),
     old:(x,y)=>(relKey(x)||1e9)-(relKey(y)||1e9)}[sort];
-  return [...a].sort(s);
+  const out=[...a].sort(s);
+  // A search that is a car's whole number puts that car first, in every sort (28 Dec 2026).
+  if(q){
+    const P=queryPlan();
+    if(P.qa.length>=3 && /[0-9]/.test(P.qa)){
+      const isIt=d=>{ const n=_numFor(d); return n===P.qa || (P.seenAs && n===P.seenAs) || (P.canon && String(d.n).toUpperCase()===P.canon); };
+      const first=out.filter(isIt);
+      if(first.length && first.length<out.length) return first.concat(out.filter(d=>!isIt(d)));
+    }
+  }
+  return out;
 }
 
 
@@ -3327,7 +3464,13 @@ function hl(text){
   const s=(q||"").trim();
   if(s.length<2) return t;
   try{
-    const re=new RegExp("("+s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig");
+    const lit=x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+    let re=new RegExp("("+lit(s)+")","ig");
+    // Several words: mark each one where it stands when the phrase itself is not there.
+    const P=queryPlan();
+    if(P.words && P.words.length>1 && !re.test(t))
+      re=new RegExp("(?<![a-z0-9&#])("+P.words.map(w=>Array.from(w.w.replace(/ /g,"")).map(lit).join("[-. ]?")).join("|")+")","ig");
+    re.lastIndex=0;
     return t.replace(re,"<mark>$1</mark>");
   }catch(_){ return t; }
 }
@@ -5563,10 +5706,12 @@ $("#tabs").onclick=e=>{ const b=e.target.closest("button"); if(!b)return;
 };
 
 
+let _qDraw=0;
 $("#q").oninput=e=>{ q=e.target.value.trim(); document.getElementById("qclear").classList.toggle("on",!!q);
   if(q && (view==="stats"||view==="value")){ setView("all"); return; }
-  render(); paintFilters(); };
-document.getElementById("qclear").onclick=()=>{ q=""; $("#q").value=""; document.getElementById("qclear").classList.remove("on"); $("#q").focus(); render(); };
+  // Draw once the typing pauses, not on every letter: on a slow phone each draw holds the keyboard up.
+  clearTimeout(_qDraw); _qDraw=setTimeout(()=>{ render(); paintFilters(); }, 250); };
+document.getElementById("qclear").onclick=()=>{ clearTimeout(_qDraw); q=""; $("#q").value=""; document.getElementById("qclear").classList.remove("on"); $("#q").focus(); render(); };
 $("#marque").onchange=e=>{ marque=e.target.value; render(); };
 $("#sort").onchange=e=>{ sort=e.target.value; render(); };
 $("#relonly").onclick=e=>{ relOnly=!relOnly; e.currentTarget.classList.toggle("on",relOnly); render(); };
@@ -7020,22 +7165,24 @@ let photosQueued = false;
 
 
 
-function warmSearchCache(from, deadline){
-  if(_hayWarmed) return;
+function warmSearchCache(from, deadline, run){
+  if(_hayWarmed || (from && run !== _warmRun)) return;
+  if(!from) run = ++_warmRun;
   const now = () => (typeof performance === "object" ? performance.now() : Date.now());
   const start = now();
   const budget = deadline && typeof deadline.timeRemaining === "function"
     ? Math.max(10, Math.min(20, deadline.timeRemaining())) : 10;
   let i = from || 0;
+  if(!_words && (_wordsPart.of !== DATA || _wordsPart.length !== i)){ i = from = 0; _wordsPart = []; _wordsPart.of = DATA; }
   for(; i < DATA.length; i++){
-    _hayFor(DATA[i]);
-    if((i & 255) === 0 && i > (from || 0) && now() - start > budget) break;
+    if(!_words) _wordsPart.push(_wordsOf(DATA[i])); else _hayFor(DATA[i]);
+    if((i & 255) === 0 && i > (from || 0) && now() - start > budget){ i++; break; }
   }
-  if(i >= DATA.length){ _hayWarmed = true; return; }
+  if(i >= DATA.length){ _hayWarmed = true; if(!_words) _wordsAll(); return; }
   if(typeof requestIdleCallback === "function")
-    requestIdleCallback(dl => warmSearchCache(i, dl), {timeout:2000});
-  else if(typeof requestAnimationFrame === "function") requestAnimationFrame(() => warmSearchCache(i));
-  else setTimeout(() => warmSearchCache(i), 16);
+    requestIdleCallback(dl => warmSearchCache(i, dl, run), {timeout:2000});
+  else if(typeof requestAnimationFrame === "function") requestAnimationFrame(() => warmSearchCache(i, null, run));
+  else setTimeout(() => warmSearchCache(i, null, run), 16);
 }
 
 function queuePhotos(){
