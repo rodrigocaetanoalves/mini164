@@ -19,6 +19,7 @@ create table if not exists private.gift_days (
   failed_at timestamptz,          -- the payment company refused for good: the days are owed, to be added by hand
   failed_why text,
   restored_at timestamptz,
+  stopped_at timestamptz,         -- when the paid plan was cancelled, by the payment company's clock
   primary key (user_id, provider, subscription_id)
 );
 create index if not exists gift_days_by_subscription on private.gift_days (provider, subscription_id);
@@ -34,8 +35,8 @@ begin
     if old.provider = 'admin' and new.provider in ('paddle','google_play')
        and old.status in ('active','trialing','past_due') and old.current_period_end > now() then
       -- a message no newer than the one that gave the gift back must not bring the stopped plan to life
-      if new.source_observed_at <= old.source_observed_at and exists (select 1 from private.gift_days d
-           where d.user_id = old.user_id and d.provider = new.provider
+      if exists (select 1 from private.gift_days d
+           where new.source_observed_at <= greatest(old.source_observed_at, d.stopped_at) and d.user_id = old.user_id and d.provider = new.provider
              and d.subscription_id = new.provider_subscription_id and d.restored_at is not null) then
         return old;
       end if;
@@ -46,11 +47,17 @@ begin
         on conflict do nothing;
       end if;
     elsif old.provider in ('paddle','google_play') and new.provider = old.provider
+       and new.provider_subscription_id is distinct from old.provider_subscription_id
+       and old.status in ('active','trialing','past_due') and old.current_period_end > now()
+       and not (new.status in ('active','trialing','past_due') and coalesce(new.current_period_end > now(), false)) then
+      -- the end of an earlier plan must not end the plan that is paid now
+      return old;
+    elsif old.provider in ('paddle','google_play') and new.provider = old.provider
        and new.provider_subscription_id is not distinct from old.provider_subscription_id
        and not (new.status in ('active','trialing','past_due') and coalesce(new.current_period_end > now(), false)) then
       select * into g from private.gift_days d
        where d.user_id = old.user_id and d.provider = old.provider
-         and d.subscription_id = old.provider_subscription_id and d.gift_until > now();
+         and d.subscription_id = old.provider_subscription_id and d.gift_until > now() and d.restored_at is null;   -- given back once only
       if found then
         new.provider := 'admin'; new.status := g.gift_status; new.plan_code := g.gift_plan;
         new.current_period_end := g.gift_until; new.cancel_at_period_end := true; new.reason := g.gift_reason;
@@ -86,5 +93,18 @@ language sql security definer set search_path to '' as $$
   update private.gift_days d set failed_at = now(), failed_why = left(p_why, 200)
    where d.provider = p_provider and d.subscription_id = p_subscription_id and d.extended_at is null
 $$;
+-- A cancel can arrive before the delayed "active" message of the same plan. Remembered, so that the older message
+-- cannot start a plan that is already over. Does nothing unless the member is on a live gift.
+create or replace function public.gift_plan_stopped(p_user_id uuid, p_provider text, p_subscription_id text, p_at timestamptz) returns void
+language sql security definer set search_path to '' as $$
+  insert into private.gift_days as d (user_id, provider, subscription_id, gift_until, gift_status, gift_plan, gift_reason, extend_to, restored_at, stopped_at)
+  select e.user_id, p_provider, p_subscription_id, e.current_period_end, e.status, e.plan_code, e.reason, e.current_period_end, now(), p_at
+    from public.entitlements e
+   where e.user_id = p_user_id and e.kind = 'subscription' and e.provider = 'admin'
+     and e.status in ('active','trialing','past_due') and e.current_period_end > now()
+  on conflict (user_id, provider, subscription_id) do update set stopped_at = greatest(d.stopped_at, excluded.stopped_at)
+$$;
+revoke all on function public.gift_plan_stopped(uuid,text,text,timestamptz) from public, anon, authenticated;
+grant execute on function public.gift_plan_stopped(uuid,text,text,timestamptz) to service_role;
 revoke all on function public.gift_days_due(text,text), public.gift_days_done(text,text), public.gift_days_failed(text,text,text) from public, anon, authenticated;
 grant execute on function public.gift_days_due(text,text), public.gift_days_done(text,text), public.gift_days_failed(text,text,text) to service_role;
