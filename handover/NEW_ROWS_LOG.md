@@ -10947,3 +10947,8 @@ Maker's own numbers from the maker's own pages (handover/batch36/batch36_rows.cs
 ## 28 Dec 2026: pictures batch 38, 1,163 pictures for rows that had none
 
 Pictures for live rows of Asian and American makers, prepared by the Asia and USA sessions of batch 32 (codes: handover/pictures38/codes.txt; sources: asia_batch32_photos.csv and usa_batch32_photos.csv in the research folder). All looked at on contact sheets against the row's title. Left out: 212053304 (a garage playset, not the lorry) and M83516 (the car in the picture is dark green, the title says Midnight Purple). Nothing else in any row changed. Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 37, 468 rows prepared by the Asia, USA and Europe sessions of batch 32, and 160 more pictures
+
+New rows (handover/batch37/batch37_rows.csv): maker's own page, or two independent shops showing the maker's code; Hot Wheels by the relaxed rule. 328 have a picture, all looked at. 20 are sets. HJ643087PW goes in without a picture (the shop page covers two cars and the picture looks like the other one). LCD18005B-BL has none either (too small). Held, 18 rows: ATS881005 and ATS881006, HJ644081BLW, HJ644081PW, HJ645081BLW, HJ645081PW and LCD64033-BL (colour not certain), HA21DC2RN1101, BBR1217M, BBR1819B, BBR206C, BBRC177V, CARS1806, P18106ORACH, P1832A18, P1832B18, P1832D18, P1832F18.
+Pictures for 160 more live rows that had none (handover/batch37/pictures_codes.txt), all looked at; HW19-GDF82 left out (the colour in the picture does not match its title). Nothing else in an existing row changed. Rollback: revert the pull request; the new database rows must then be deleted by hand.
