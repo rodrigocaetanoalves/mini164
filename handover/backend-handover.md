@@ -82,7 +82,7 @@ Community
 - conversation_members_state: last read, archived and declined state per member per thread. RLS: owner may read.
 - messages: messages, optionally with an image. RLS: members of the thread may read messages that are not hidden.
 - message_reports: member reports of messages. RLS: no policy; admin RPCs only.
-- push_tokens: device push tokens for the native apps (0 rows today). RLS: owner may read and delete; registering goes through register_push_token. Draft, not live until migration 20261229090000_android_push.sql is applied and push-send is deployed: platform may also be android.
+- push_tokens: device push tokens for the native apps (0 rows today). RLS: owner may read and delete; registering goes through register_push_token. Draft, not live until migration 20261229090000_android_push.sql is applied and push-send is deployed: platform may also be android, and each member keeps the 10 phones seen last (register_push_token drops the older ones).
 - car_reviews: one review per member per car. RLS: signed-in members read reviews that are not hidden (the author and admins also see hidden ones); the author inserts; the author or an admin updates or deletes.
 - review_reports: member reports of reviews. RLS: reporter or admin may read; a reporter inserts an open report on a review they can see; admin updates.
 - user_photos: member photos of cars in the user-photos bucket. RLS: owner may insert, update and delete; read by the owner, or by others when checked, not hidden, and privacy allows (everyone, or friends).
