@@ -4,3 +4,4 @@ drop trigger if exists entitlements_gift on public.entitlements;
 drop function if exists private.entitlements_gift();
 drop function if exists public.gift_days_due(text,text);
 drop function if exists public.gift_days_done(text,text);
+drop function if exists public.gift_days_failed(text,text,text);

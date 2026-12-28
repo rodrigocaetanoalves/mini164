@@ -247,11 +247,12 @@ export type PaddleApi = ReturnType<typeof paddleApi>;
 
 export function paddleApi(key: string) {
   const base = apiBase(key);
-  async function call(method: string, path: string, body?: unknown): Promise<{ data: any; meta?: any }> {
+  async function call(method: string, path: string, body?: unknown, timeoutMs?: number): Promise<{ data: any; meta?: any }> {
     const res = await fetch(base + path, {
       method,
       headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Accept: 'application/json' },
       body: body === undefined ? undefined : JSON.stringify(body),
+      ...(timeoutMs ? { signal: AbortSignal.timeout(timeoutMs) } : {}),
     });
     let j: any = null;
     try { j = await res.json(); } catch { /* no body */ }
@@ -265,7 +266,7 @@ export function paddleApi(key: string) {
     createTransaction: (b: unknown) => call('POST', '/transactions', b),
     // Moves the next payment, with no charge and no credit.
     moveNextPayment: (subscriptionId: string, at: string) =>
-      call('PATCH', `/subscriptions/${encodeURIComponent(subscriptionId)}`, { next_billed_at: at, proration_billing_mode: 'do_not_bill' }),
+      call('PATCH', `/subscriptions/${encodeURIComponent(subscriptionId)}`, { next_billed_at: at, proration_billing_mode: 'do_not_bill' }, 3500),   // Paddle waits 5 s for our answer
     createPortalSession: (customerId: string, subscriptionIds: string[]) =>
       call('POST', `/customers/${encodeURIComponent(customerId)}/portal-sessions`,
         subscriptionIds.length ? { subscription_ids: subscriptionIds } : {}),
