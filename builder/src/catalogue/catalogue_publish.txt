@@ -145724,3 +145724,102 @@ M296|CMC|CMC|Mercedes-Benz|1:18||1|0|0||||0
 M310|CMC|CMC|Mercedes-Benz|1:18||0|0|0||||0
 M331|CMC|CMC|Fiat|1:64||0|0|0||||0
 M332|CMC|CMC|Fiat|1:64||0|0|0||||0
+HW26-JKG08|Multi-packs|Hot Wheels|Other|1:64|Batman 5-Pack|1|1|0||||0
+HW26-JKY38|Mainline|Hot Wheels|Other|1:64|Spring Series|1|0|0||||0
+HW27-JNX36|Mainline|Hot Wheels|Other|1:64|HW Dirt|0|0|0||||0
+HW27-JNX41|Mainline|Hot Wheels|Other|1:64|Screen Time|0|0|0||||0
+HW27-JNX89|Mainline|Hot Wheels|Maserati|1:64|Throwback Cruisers|0|0|0||||0
+HW27-JNY05|Mainline|Hot Wheels|Pagani|1:64|HW Euro|0|0|0||||0
+HW27-JNY10|Mainline|Hot Wheels|Ferrari|1:64|Ferrari|0|0|0||||0
+HW27-JNY17|Mainline|Hot Wheels|Chevrolet|1:64|Rod Squad|0|0|0||||0
+HW27-JNY24|Mainline|Hot Wheels|Nissan|1:64|HW Dirt|0|0|0||||0
+HW27-JNY25|Mainline|Hot Wheels|Other|1:64|HW Dirt|0|0|0||||0
+HW27-JNY26|Mainline|Hot Wheels|Other|1:64|X-Raycers|0|0|0||||0
+HW27-JNY27|Mainline|Hot Wheels|Other|1:64|Circuit Breakers|0|0|0||||0
+HW27-JNY30|Mainline|Hot Wheels|Other|1:64|HW J-Imports|0|0|0||||0
+HW27-JNY31|Mainline|Hot Wheels|Datsun|1:64|HW J-Imports|0|0|0||||0
+HW27-JNY36|Mainline|Hot Wheels|Cadillac|1:64|Best in Class|0|0|0||||0
+HW27-JNY37|Mainline|Hot Wheels|Other|1:64|Then and Now|0|0|0||||0
+HW27-JNY38|Mainline|Hot Wheels|Ford|1:64|Then and Now|0|0|0||||0
+HW27-JNY40|Mainline|Hot Wheels|Other|1:64|Street Beasts|0|0|0||||0
+HW27-JNY41|Mainline|Hot Wheels|Williams|1:64|Formula 1|0|0|0||||0
+HW27-JNY43|Mainline|Hot Wheels|Other|1:64|Drag Racers|0|0|0||||0
+HW27-JNY45|Mainline|Hot Wheels|Dodge|1:64|HW Dirt|0|0|0||||0
+HW27-JNY46|Mainline|Hot Wheels|Chevrolet|1:64|HW Dirt|0|0|0||||0
+HW27-JNY47|Mainline|Hot Wheels|Other|1:64|Screen Time|0|0|0||||0
+HW27-JNY48|Mainline|Hot Wheels|Mazda|1:64|HW Fan Driven|0|0|0||||0
+HW27-JNY49|Mainline|Hot Wheels|Other|1:64|Circuit Breakers|0|0|0||||0
+HW27-JNY50|Mainline|Hot Wheels|Other|1:64|HW Heavyweights|0|0|0||||0
+HW27-JNY51|Mainline|Hot Wheels|Fiat|1:64|Throwback Cruisers|0|0|0||||0
+HW27-JNY52|Mainline|Hot Wheels|Acura|1:64|HW J-Imports|0|0|0||||0
+HW27-JNY54|Mainline|Hot Wheels|Mercedes-AMG|1:64|Nightspeed|0|0|0||||0
+HW27-JNY55|Mainline|Hot Wheels|Ram|1:64|Truckin' Along|0|0|0||||0
+HW27-JNY56|Mainline|Hot Wheels|Ford|1:64|Truckin' Along|0|0|0||||0
+HW27-JNY57|Mainline|Hot Wheels|Ford|1:64|HW Euro|0|0|0||||0
+HW27-JNY58|Mainline|Hot Wheels|Aston Martin|1:64|HW Euro|0|0|0||||0
+HW27-JNY59|Mainline|Hot Wheels|Buick|1:64|Then and Now|0|0|0||||0
+HW27-JNY60|Mainline|Hot Wheels|Honda|1:64|Then and Now|0|0|0||||0
+HW27-JNY61|Mainline|Hot Wheels|Ferrari|1:64|Formula 1|0|0|0||||0
+HW27-JNY63|Mainline|Hot Wheels|Batmobile|1:64|Batman|0|0|0||||0
+HW27-JNY64|Mainline|Hot Wheels|Mitsubishi|1:64|HW Dirt|0|0|0||||0
+HW27-JNY66|Mainline|Hot Wheels|Chevrolet|1:64|HW Fan Driven|0|0|0||||0
+HW27-JNY67|Mainline|Hot Wheels|Porsche|1:64|Throwback Cruisers|0|0|0||||0
+HW27-JNY70|Mainline|Hot Wheels|Honda|1:64|HW J-Imports|0|0|0||||0
+HW27-JNY71|Mainline|Hot Wheels|Other|1:64|Nightspeed|0|0|0||||0
+HW27-JNY72|Mainline|Hot Wheels|Other|1:64|Truckin' Along|0|0|0||||0
+HW27-JNY73|Mainline|Hot Wheels|Other|1:64|Trophy Case|0|0|0||||0
+HW27-JNY74|Mainline|Hot Wheels|Chevrolet|1:64|Trophy Case|0|0|0||||0
+HW27-JNY75|Mainline|Hot Wheels|Other|1:64|Hot Wheels Let's Race|0|0|0||||0
+HW27-JNY77|Mainline|Hot Wheels|Other|1:64|Best in Class|0|0|0||||0
+HW27-JNY78|Mainline|Hot Wheels|Other|1:64|Rod Squad|0|0|0||||0
+HW27-JNY81|Mainline|Hot Wheels|Other|1:64|HW Hall of Famers|0|0|0||||0
+HW27-JNY82|Mainline|Hot Wheels|Audi|1:64|HW Sketch Mode|0|0|0||||0
+HW27-JNY83|Mainline|Hot Wheels|Other|1:64|Street Beasts|0|0|0||||0
+HW27-JNY84|Mainline|Hot Wheels|Other|1:64|HW Future Past|0|0|0||||0
+HW27-JPB70|Mainline|Hot Wheels|Other|1:64|Circuit Breakers|0|0|0||||0
+HW27-JPD13|Mainline|Hot Wheels|Chevrolet|1:64|Circuit Breakers|0|0|0||||0
+HW27-JPD14|Mainline|Hot Wheels|Hiway Hauler|1:64|HW Heavyweights|0|0|0||||0
+HW27-JPD28|Mainline|Hot Wheels|Dodge|1:64|HW Dirt|0|0|0||||0
+HW27-JPD42|Mainline|Hot Wheels|Mazda|1:64|Nightspeed|0|0|0||||0
+HW27-JPD56|Mainline|Hot Wheels|Nissan|1:64|HW Dirt|0|0|0||||0
+HW27-JPD67|Mainline|Hot Wheels|Other|1:64|Red Edition|0|0|0||||0
+HW27-JPD68|Mainline|Hot Wheels|Ford|1:64|Red Edition|0|0|0||||0
+HW27-JPD69|Mainline|Hot Wheels|Other|1:64|Red Edition|0|0|0||||0
+HW27-JPD71|Mainline|Hot Wheels|Chevrolet|1:64|Red Edition|0|0|0||||0
+HW27-JPD72|Mainline|Hot Wheels|Pagani|1:64|Red Edition|0|0|0||||0
+HW27-JPP87|Multi-packs|Hot Wheels|Other|1:64|DC Super Heroes 5-Pack|0|1|0||||0
+HW27-JTH59|Multi-packs|Hot Wheels|Other|1:64|Batman 5-Pack|0|1|0||||0
+HW27-JTH61|Multi-packs|Hot Wheels|Other|1:64|Quarter Mile Heroes 5-Pack|0|1|0||||0
+HW27-JTH62|Multi-packs|Hot Wheels|Other|1:64|Retro Reboot 5-Pack|0|1|0||||0
+HW27-JTH63|Multi-packs|Hot Wheels|Chevrolet|1:64|Camaro 5-Pack|0|1|0||||0
+HW27-JTH65|Multi-packs|Hot Wheels|Other|1:64|Mud Studs 5-Pack|0|1|0||||0
+JBX19|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JBX25|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JBX26|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JBX27|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JHM39|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP26|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP27|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP28|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP29|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP30|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP31|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP32|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP33|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP34|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP42|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP44|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP45|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP46|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP47|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP48|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP49|Matchbox|Matchbox|Jeep|1:64||1|1|0||||0
+JJP51|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP53|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP54|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP55|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP57|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP58|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP59|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP60|Matchbox|Matchbox|Other|1:64||1|1|0||||0
+JJP61|Matchbox|Matchbox|Other|1:64||1|1|0||||0
