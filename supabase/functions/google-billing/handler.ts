@@ -19,6 +19,8 @@ export interface Deps {
   giftDue(token: string): Promise<string | null>;
   defer(token: string, etag: string, seconds: number): Promise<string | null>;
   giftDone(token: string): Promise<void>;
+  /** The purchase ended while the member is on a gift: an older message about it must not start it again. */
+  giftStopped(userId: string, token: string, at: string): Promise<void>;
   /** Google refused for good: written down as owed, to be added by hand. */
   giftRefused(token: string, why: string): Promise<void>;
   pushOk(jwt: string): Promise<boolean>;
@@ -28,7 +30,7 @@ export interface Deps {
 
 export const json = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
 
-export interface Reading { owner: string | null; plan: string; status: "active" | "past_due" | "expired" | "pending"; end: string | null; live: boolean; cancels: boolean; test: boolean; needsAck: boolean }
+export interface Reading { owner: string | null; plan: string; status: "active" | "past_due" | "expired" | "pending"; end: string | null; live: boolean; cancels: boolean; test: boolean; needsAck: boolean; replaced: boolean }
 
 /** What one Google subscription means here. Null when it is not the Collector plan. */
 export function read(sub: Json, now: number): Reading | null {
@@ -54,14 +56,17 @@ export function read(sub: Json, now: number): Reading | null {
     live: status === "active" || status === "past_due",
     cancels: state === "CANCELED", test: sub.testPurchase != null,
     needsAck: sub.acknowledgementState === "ACKNOWLEDGEMENT_STATE_PENDING",
+    replaced: sub.canceledStateContext?.replacementCancellation != null,   // ended because the member changed plan
   };
 }
 
-// A 4xx is Google's final word, except those that pass: timed out, clashed with another change, or too many requests.
+const DAY_S = 86_400;   // Google moves a payment by one day at least, so a last part of a day becomes a whole one
+
+// A 4xx is Google's final word, except those that pass: our sign-in ran out, timed out, clashed with another change, or too many requests.
 function refusedForGood(e: unknown): e is { status: number; code?: string } {
   const { status, etag, code } = (e ?? {}) as { status?: number; etag?: boolean; code?: string };
   // Google also reports "too many requests" as a 403 with a rate limit or quota reason.
-  return typeof status === "number" && status >= 400 && status < 500 && ![408, 409, 412, 429].includes(status) && !etag && !/rateLimit|quota/i.test(code ?? "");
+  return typeof status === "number" && status >= 400 && status < 500 && ![401, 408, 409, 412, 429].includes(status) && !etag && !/rateLimit|quota/i.test(code ?? "");
 }
 
 /**
@@ -84,17 +89,18 @@ export async function keepGiftDays(d: Deps, r: Reading, token: string, userId: s
     if (!cur || !cur.end) throw new Error("not readable");
     if (cur.status !== "active" || cur.cancels) return null;
     const seconds = Math.floor((Date.parse(at) - Date.parse(cur.end)) / 1000);
-    // Paid past the date already: Google renewed before the days could be added. They are owed, not kept.
-    if (seconds < -60) {
+    // Paid well past the date already: Google renewed before the days could be added. They are owed, not kept.
+    // Up to a day past is our own rounding up (below), seen again after an answer that never came.
+    if (seconds < -90_000) {
       await d.giftRefused(token, "renewed before the days were added");
       console.error("gift days owed: renewed first");
       return "owed";
     }
-    let until = cur.end, observed = seen;
-    if (seconds > 0) {
+    let until = cur.end, observed = seen, cancels = false;
+    if (seconds > 60) {
       if (typeof sub.etag !== "string" || !sub.etag) throw new Error("no etag");
       let end: string | null;
-      try { end = await d.defer(token, sub.etag, seconds); } catch (e) {
+      try { end = await d.defer(token, sub.etag, Math.max(seconds, DAY_S)); } catch (e) {
         if (!refusedForGood(e)) throw e;
         // Google does not say which code a stale etag gives, so look: if the subscription has changed since, try again.
         if ((await d.subscription(token))?.etag !== sub.etag) throw e;
@@ -104,16 +110,22 @@ export async function keepGiftDays(d: Deps, r: Reading, token: string, userId: s
         return "owed";
       }
       until = new Date(end && Date.parse(end) ? end : at).toISOString();
+      // A refund can arrive while Google is moving the date. Look once more, so that a plan that is over is not stored as running.
       observed = d.now();
+      const after = await d.subscription(token), last = after && read(after, observed);
+      if (!last || last.status !== "active" || !last.end) return null;
+      if (Date.parse(last.end) > Date.parse(until)) until = last.end;
+      cancels = last.cancels;
     }
     // A message sent again, or set aside as old, stored nothing itself, so the end is stored here in case it was missed.
-    if (until !== r.end || outcome !== "applied") {
+    if (until !== r.end || cancels || outcome !== "applied") {
       await d.apply(eventId + ":gift", "google_gift_days", !cur.test, userId, {
         status: cur.status, plan_code: cur.plan, subscription_id: token, current_period_end: until,
-        cancel_at_period_end: false, observed_at: new Date(observed).toISOString(),
+        cancel_at_period_end: cancels, observed_at: new Date(observed).toISOString(),
       });
     }
     await d.giftDone(token);
+    r.end = until;   // the app is told the new date
     return "kept";
   } catch (e) {
     console.error("gift days:", e instanceof Error ? e.message : "failed");   // never the token or the member
@@ -134,7 +146,9 @@ async function settle(d: Deps, r: Reading, token: string, userId: string, eventI
   // A gifted month (admin) does not stand in the way of a plan the member has paid for.
   if (cur && alive(cur) && !["google_play", "admin"].includes(cur.provider)) return { blockedBy: cur.provider, end: cur.current_period_end };
   // The end of an old purchase must not end the newer one that replaced it.
-  const replaced = cur?.provider === "google_play" && alive(cur) && cur.provider_subscription_id !== token && !r.live;
+  // The same when it ended because of a change of plan: the new purchase brings its own message, and the free days move to it.
+  const replaced = cur?.provider === "google_play" && alive(cur) && !r.live && (cur.provider_subscription_id !== token || r.replaced);
+  if (!r.live && cur?.provider === "admin" && alive(cur)) await d.giftStopped(userId, token, new Date(seen).toISOString());
   let outcome = "replaced";
   if (!replaced) {
     outcome = await d.apply(eventId, type, !r.test, userId, {

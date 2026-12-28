@@ -25,7 +25,7 @@ export function playApi(sa: ServiceAccount, packageName: string, f: FetchLike = 
     const now = Math.floor(Date.now() / 1000);
     if (cached && cached.until > now + 60) return cached.token;
     const assertion = await signJwt(sa, { iss: sa.client_email, scope: "https://www.googleapis.com/auth/androidpublisher", aud: "https://oauth2.googleapis.com/token", iat: now, exp: now + 3600 });
-    const r = await f("https://oauth2.googleapis.com/token", { method: "POST", body: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion }) });
+    const r = await f("https://oauth2.googleapis.com/token", { method: "POST", body: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion }), signal: AbortSignal.timeout(DEFER_MS) });
     if (!r.ok) throw new Error("google token " + r.status);
     const j = await r.json();
     cached = { token: j.access_token, until: now + Number(j.expires_in ?? 0) };
@@ -36,6 +36,7 @@ export function playApi(sa: ServiceAccount, packageName: string, f: FetchLike = 
     async subscription(token: string) {
       const r = await f(`${base}/subscriptionsv2/tokens/${encodeURIComponent(token)}`, { headers: { authorization: "Bearer " + await bearer() } });
       if ([400, 404, 410].includes(r.status)) { await r.body?.cancel(); return null; }
+      if (r.status === 401) cached = null;
       if (!r.ok) throw new Error("google subscription " + r.status);
       return await r.json();
     },
@@ -44,6 +45,7 @@ export function playApi(sa: ServiceAccount, packageName: string, f: FetchLike = 
       const r = await f(`${base}/subscriptionsv2/tokens/${encodeURIComponent(token)}:defer`, { method: "POST", headers: { authorization: "Bearer " + await bearer(), "content-type": "application/json" },
         body: JSON.stringify({ deferralContext: { etag, deferDuration: seconds + "s", validateOnly: false } }), signal: AbortSignal.timeout(DEFER_MS) });
       if (!r.ok) {
+        if (r.status === 401) cached = null;   // sign in afresh next time
         const e = (await r.json().catch(() => null))?.error;
         // Codes only: Google's sentence could hold the token. It is read here just for the word etag.
         const code = String(e?.errors?.[0]?.reason ?? e?.status ?? "").replace(/[^A-Za-z_]/g, "").slice(0, 60);
@@ -55,6 +57,7 @@ export function playApi(sa: ServiceAccount, packageName: string, f: FetchLike = 
     async acknowledge(productId: string, token: string) {
       const r = await f(`${base}/subscriptions/${encodeURIComponent(productId)}/tokens/${encodeURIComponent(token)}:acknowledge`, { method: "POST", headers: { authorization: "Bearer " + await bearer(), "content-type": "application/json" }, body: "{}" });
       await r.body?.cancel();
+      if (r.status === 401) cached = null;
       if (!r.ok) throw new Error("google acknowledge " + r.status);
     },
   };

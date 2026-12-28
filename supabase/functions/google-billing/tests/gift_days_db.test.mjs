@@ -37,7 +37,7 @@ async function start() {
     entitlements: async () => (await db.query("select * from entitlements where user_id=$1", [ME])).rows.map((r) => ({ ...r, current_period_end: r.current_period_end?.toISOString() ?? null })),
     apply: (id, type, live, user, e) => call("billing_apply_event", ["google_play", id, type, live, user, JSON.stringify(e)]),
     giftDue: async (t) => (await call("gift_days_due", ["google_play", t]))?.toISOString() ?? null,
-    giftDone: (t) => call("gift_days_done", ["google_play", t]), giftRefused: (t, why) => call("gift_days_failed", ["google_play", t, why]),
+    giftStopped: (u, t, at) => call("gift_plan_stopped", [u, "google_play", t, at]), giftDone: (t) => call("gift_days_done", ["google_play", t]), giftRefused: (t, why) => call("gift_days_failed", ["google_play", t, why]),
     defer: async (_t, etag, s) => { if (g.fail) throw Object.assign(new Error("google defer " + g.fail), { status: g.fail }); assert.equal(etag, "E" + g.etag); g.etag++; g.defers++; g.end += s * 1000; return iso(g.end); },
   };
   const post = async (body) => { const r = await handle(new Request("https://x/", { method: "POST", headers: { authorization: "Bearer x" }, body: JSON.stringify(body) }), d); return [r.status, await r.json()]; };

@@ -17,7 +17,7 @@ function world(s, rows = [], o = {}) {
     acknowledge: async (p, t) => { log.push(["ack", p, t]); }, entitlements: async () => rows,
     apply: async (id, type, live, user, e) => { log.push(["apply", id, type, live, user, e]); return "applied"; },
     giftDue: async () => null, defer: async (tok, etag, s) => { log.push(["defer", tok, etag, s]); return null; }, giftDone: async (tok) => { log.push(["done", tok]); },
-    giftRefused: async (tok, why) => { log.push(["refused", tok, why]); },
+    giftRefused: async (tok, why) => { log.push(["refused", tok, why]); }, giftStopped: async (_u, tok) => { log.push(["stopped", tok]); },
     pushOk: async (j) => j === "google", now: () => NOW, uuid: () => "u", ...o };
   const post = async (body, auth) => { const r = await handle(new Request("https://x/", { method: "POST", body: JSON.stringify(body), headers: auth ? { authorization: "Bearer " + auth } : {} }), d); return [r.status, await r.json()]; };
   return { log, app: (auth = "good", body = { purchase_token: "tok" }) => post(body, auth),

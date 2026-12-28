@@ -9,7 +9,7 @@ export interface GiftDeps {
 // A 4xx is Paddle's final word, except "too many requests" and "locked", which pass.
 function refusedForGood(e: unknown): boolean {
   const { status, code } = (e ?? {}) as { status?: number; code?: string | null };
-  return typeof status === 'number' && status >= 400 && status < 500 && status !== 408 && status !== 429 && !/lock/.test(code ?? '');
+  return typeof status === 'number' && status >= 400 && status < 500 && status !== 401 && status !== 408 && status !== 429 && !/lock/.test(code ?? '');
 }
 export async function keepGiftDays(
   sub: { id: string; status: string; next_billed_at?: string | null; scheduled_change?: unknown },
