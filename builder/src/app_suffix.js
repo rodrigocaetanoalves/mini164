@@ -3019,11 +3019,15 @@ let _numCache = new WeakMap();
 let _hayWarmed = false;
 let _words = null, _wordsPart = [], _tails = null;
 let _warmRun = 0, _warmAgain = 0;   // the shop prices arrive after start-up and clear all this: prepare it again, or the first search pays for it
-function clearSearchCache(){ _hayCache = new WeakMap(); _words = null; _wordsPart = []; _tails = null; _qPlan = null; _hayWarmed = false;
-  if(_warmRun){ _warmRun++; clearTimeout(_warmAgain); _warmAgain = setTimeout(() => warmSearchCache(0), 500); }
+// With one car given (a tick, a note, a copy), only that car is read again; without, everything is.
+function clearSearchCache(only){
+  _tails = null; _qPlan = null;
+  const one = !!(only && _words && _wordsFit());
+  if(one){ _hayCache.delete(only); _numCache.delete(only); _words.dirty.add(only); }
+  else{ _hayCache = new WeakMap(); _numCache = new WeakMap(); _words = null; _wordsPart = []; _hayWarmed = false; }
+  if(_warmRun && !one){ _warmRun++; clearTimeout(_warmAgain); _warmAgain = setTimeout(() => warmSearchCache(0), 500); }
   
 
-  _numCache = new WeakMap();
   
 
   
@@ -3118,14 +3122,16 @@ function plainWords(t){
   return s.replace(/[^a-z0-9]+/g, " ").trim();
 }
 function _wordsOf(d){ return " " + plainWords(_hayFor(d) + " " + (d.yr || "") + " " + (d.cyr || "")) + " "; }
+// Still the same list of cars, perhaps with cars added at the end?
+function _wordsFit(){ return _words.of === DATA && DATA.length >= _words.n && DATA[_words.n - 1] === _words.last; }
 // Every car's words in one long text, a line each. Reading one text is several times quicker than 145,000 small ones.
 function _wordsAll(){
-  if(_words && _words.of === DATA && _words.n === DATA.length) return _words;
+  if(_words && _wordsFit()) return _words;
   const n = DATA.length, rows = _wordsPart.of === DATA && _wordsPart.length <= n ? _wordsPart : [];
   for(let i = rows.length; i < n; i++) rows.push(_wordsOf(DATA[i]));
   const at = new Uint32Array(n + 1);
   for(let i = 0; i < n; i++) at[i + 1] = at[i] + rows[i].length + 1;
-  _words = {of: DATA, n, at, text: rows.join("\n") + "\n"};
+  _words = {of: DATA, n, last: DATA[n - 1], dirty: new Set(), at, text: rows.join("\n") + "\n"};
   _wordsPart = [];
   return _words;
 }
@@ -3169,7 +3175,7 @@ function _wordHit(W, t){
 // The cars that have every typed word: the longest word is looked for in the one long text, the others
 // only in the cars that have it.
 function carsWithWords(words){
-  const {text, at, n, of} = _wordsAll(), first = words[0], rest = words.slice(1), out = new Set();
+  const {text, at, n, of, dirty} = _wordsAll(), first = words[0], rest = words.slice(1), out = new Set();
   let row = 0;
   const take = pos => {
     let lo = row, hi = n;
@@ -3186,6 +3192,10 @@ function carsWithWords(words){
     row = 0; first.run.lastIndex = 0;
     for(let m; (m = first.run.exec(text)); ) first.run.lastIndex = take(m.index);
   }
+  // Cars changed since the text was made, and cars added after it, are read one by one.
+  const again = d => { out.delete(d); const W = _wordsOf(d); if(words.every(t => _wordHit(W, t))) out.add(d); };
+  dirty.forEach(again);
+  for(let i = n; i < of.length; i++) again(of[i]);
   return out;
 }
 // What the last checks of matchesQ compare a search with: the hand, the source and the version codes.
@@ -3232,7 +3242,7 @@ function deconfuse(t){
 
 let _qPlan = null;
 function queryPlan(){
-  if(_qPlan && _qPlan.raw === q) return _qPlan;
+  if(_qPlan && _qPlan.raw === q && _qPlan.n === DATA.length) return _qPlan;
   // Phone keyboards type a curly apostrophe; the catalogue writes a straight one ("Rai's") (26 Dec 2026).
   const ql = (q || "").trim().toLowerCase().replace(/[\u2018\u2019\u02bc]/g, "'");
    
@@ -3255,7 +3265,7 @@ function queryPlan(){
     return null;
   })();
   const qa = qc.replace(/[^a-z0-9]/g, "");
-  const plan = {raw: q, ql, code: null, canon, qa,
+  const plan = {raw: q, n: DATA.length, ql, code: null, canon, qa,
                  
                 barcode: /^[0-9]{8,14}$/.test(qa) ? qa.replace(/^0+/, "") : null,
                 numSearch: qa.length >= 4};
@@ -6443,7 +6453,7 @@ function patch(n, changes){
   
 
   if(typeof touchedData === "function") touchedData();
-  clearSearchCache();       
+  clearSearchCache(byNum.get(n));
   const d = byNum.get(n); if(!d) return;
   const wasOwned = d.o === 1;
   Object.assign(d, changes);
