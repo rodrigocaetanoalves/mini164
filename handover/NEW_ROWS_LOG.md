@@ -10956,3 +10956,7 @@ Pictures for 160 more live rows that had none (handover/batch37/pictures_codes.t
 ## 28 Dec 2026: WSI 9077 corrected to Scania
 
 9077 went live in batch 35 as a Volvo FH, following the maker's page title. The maker's picture shows a Scania Topline, and its page address and picture file say Scania. Title and make corrected (handover/fix_9077). 9076 is the Volvo and stays. Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 39, 2,753 barcodes, and one picture replaced
+
+Barcodes for rows that had none, from the shop sweep of pull request 48 as redone in Grok's draft 168. Taken as source data and built with our own builder; 168's own files are not merged (our builder gives the same files from its sources). Every check digit is right, no barcode sits on two rows, none was in use before. 73 shop pages were read (33 at random, 40 picked for an unusual maker prefix): 71 show the same barcode for the same car. Held, 10 rows with the reason: handover/barcodes39/held.csv. The 32 rows 168 calls doubtful stay out too. New tool: builder/add_barcodes.py. Picture of 64B0175 replaced: the one from batch 38 carried another shop's copyright line; it now has the maker's own launch picture. Rollback: revert the pull request.
