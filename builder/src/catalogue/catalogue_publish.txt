@@ -144807,7 +144807,7 @@ HW99-89383|Multi-packs|Hot Wheels|Other|1:64|Kool Toys Super Race Rigs Pack|1|1|
 9075A|WSI|WSI|Iveco|1:50||1|0|0||||0
 9075B|WSI|WSI|Iveco|1:50||1|0|0||||0
 9076|WSI|WSI|Volvo|1:50||1|0|0||||0
-9077|WSI|WSI|Volvo|1:50||1|0|0||||0
+9077|WSI|WSI|Scania|1:50||1|0|0||||0
 9078|WSI|WSI|DAF|1:50||1|0|0||||0
 9079|WSI|WSI|Scania|1:50||1|0|0||||0
 9080|WSI|WSI|DAF|1:50||1|0|0||||0
