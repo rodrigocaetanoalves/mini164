@@ -42,7 +42,7 @@ const from = (t) => { const w = [], p = []; const q = { select: () => q, eq: (c,
 const MISSING = () => ({ data: null, error: { code: "PGRST202" } });
 globalThis.__sb = { from, auth: { getUser: async () => ({ data: { user: { id: ME, email: "test@example.invalid" } }, error: null }) },
   rpc: async (f, a) => { if (f.startsWith("referral_")) return { data: null, error: { code: "PGRST202" } };
-    const k = Object.keys(a); try { const r = await db.query(`select public.${f}(${k.map((x, i) => `${x} => $${i + 1}`).join(",")}) v`, k.map((x) => x === "p_ent" && a[x] ? JSON.stringify(a[x]) : a[x])); const v = r.rows[0].v; return { data: v instanceof Date ? v.toISOString() : v, error: null }; } catch (e) { return /does not exist/.test(e.message) && f.startsWith("gift_") ? MISSING() : { data: null, error: e }; } } };
+    const k = Object.keys(a); try { const r = await db.query(`select public.${f}(${k.map((x, i) => `${x} => $${i + 1}`).join(",")}) v`, k.map((x) => x === "p_ent" && a[x] ? JSON.stringify(a[x]) : a[x])); const v = r.rows[0].v; return { data: v instanceof Date ? v.toISOString() : v, error: null }; } catch (e) { return /does not exist/.test(e.message) && /^gift_/.test(f) ? MISSING() : { data: null, error: e }; } } };
 let calls = [], paddleDown = false, refuse = null;
 globalThis.fetch = async (u, o) => { const b = o.body && JSON.parse(o.body); calls.push([o.method, new URL(u).pathname, b]);
   if (refuse && o.method === "PATCH") { assert.ok(o.signal, "has a time limit"); return Response.json({ error: { code: refuse[1] } }, { status: refuse[0] }); }
@@ -131,7 +131,7 @@ test("a message with a wrong signature is refused", async () => {
   const r = await webhook(new Request("https://x/", { method: "POST", body: "{}", headers: { "paddle-signature": "ts=1;h1=" + "0".repeat(64) } })); assert.equal(r.status, 400);
 });
 test("members cannot call the two database helpers", async () => {
-  for (const r of ["anon", "authenticated"]) assert.equal((await db.query("select has_function_privilege($1,'public.gift_days_due(text,text)','execute') or has_function_privilege($1,'public.gift_days_done(text,text)','execute') or has_function_privilege($1,'public.gift_days_failed(text,text,text)','execute') v", [r])).rows[0].v, false);
+  for (const r of ["anon", "authenticated"]) assert.equal((await db.query("select has_function_privilege($1,'public.gift_days_due(text,text)','execute') or has_function_privilege($1,'public.gift_days_done(text,text)','execute') or has_function_privilege($1,'public.gift_days_failed(text,text,text)','execute') or has_function_privilege($1,'public.gift_plan_stopped(uuid,text,text,timestamptz)','execute') v", [r])).rows[0].v, false);
 });
 const gd = async () => (await db.query("select * from private.gift_days")).rows[0];
 test("Paddle refuses for good: 200, no retries, written down as owed, the plan stands", async () => {
@@ -146,6 +146,20 @@ test("a message from the same moment as the cancel does not revive the plan", as
 });
 test("an old message that is set aside moves nothing", async () => {
   await start(); await event("subscription.created", sub()); const [, b] = await event("subscription.updated", sub(), { at: NOW - DAY }); assert.equal(b.outcome, "stale"); assert.equal(patches().length, 0);
+});
+const gone = (o = {}) => sub({ status: "canceled", current_billing_period: null, next_billed_at: null, ...o });
+test("a gift an admin ended does not come back from late messages", async () => {
+  await start(); await buy(); await event("subscription.canceled", gone()); await db.exec("update entitlements set status='canceled', current_period_end=now(), source_observed_at=now()");
+  for (const ms of [2000, 4000]) await event("subscription.updated", gone(), { at: Date.now() + ms }); assert.notEqual((await row()).status, "trialing");
+});
+test("a cancel that arrives before the delayed active message wins", async () => {
+  await start(); await event("subscription.canceled", gone(), { at: Date.now() - 1000 }); assert.equal((await event("subscription.activated", sub(), { at: Date.now() - 60000 }))[0], 200);
+  const r = await row(); assert.equal(r.provider, "admin"); near(r.current_period_end, GIFT); assert.equal(patches().length, 0);
+});
+test("a late message from the refunded plan does not end the new one, and the new one can end", async () => {
+  await start(); await buy(); await event("subscription.canceled", gone()); await event("subscription.activated", sub({ id: "sub_2" }), { at: Date.now() + 1000 });
+  await event("subscription.updated", gone(), { at: Date.now() + 3000 }); let r = await row(); assert.equal(r.provider_subscription_id, "sub_2"); assert.equal(r.status, "active");
+  await event("subscription.canceled", gone({ id: "sub_2" }), { at: Date.now() + 5000 }); r = await row(); assert.equal(r.provider, "admin");
 });
 test("rollback puts the database back, and payments still work", async () => {
   await start(); await db.exec(mig("20261228210000_gift_days_kept_rollback.sql")); assert.equal((await event("subscription.activated", sub()))[0], 200); assert.equal((await row()).provider, "paddle"); await db.exec(mig("20261228210000_gift_days_kept.sql"));

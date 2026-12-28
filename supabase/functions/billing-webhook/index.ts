@@ -95,6 +95,10 @@ export async function handler(req: Request): Promise<Response> {
       if (!sub?.id || !sub.customer_id) return Response.json({ outcome: await apply(null, null), warning: 'no subscription in event' });
       const { userId, warning } = await resolveUser(sub.customer_id, sub.custom_data);
       if (!userId) return Response.json({ outcome: await apply(null, null), warning });
+      if (sub.status === 'canceled') {   // before apply, so a resend after a failure still does it
+        const { error } = await admin.rpc('gift_plan_stopped', { p_user_id: userId, p_provider: 'paddle', p_subscription_id: sub.id, p_at: occurred });
+        if (error && !referralsNotInstalled(error)) throw error;
+      }
       const outcome = await apply(userId, entitlementPayload(sub, await planOf(sub.items), occurred));
       // not for a message the database set aside (an old one, or another provider's plan stands)
       const gift = outcome !== 'applied' && outcome !== 'duplicate' ? null : await keepGiftDays(sub, eventType, {
