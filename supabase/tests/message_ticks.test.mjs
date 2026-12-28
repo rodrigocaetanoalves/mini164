@@ -8,8 +8,10 @@ create table auth.users(id uuid primary key); insert into auth.users values ('${
 create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('t.me', true), '')::uuid $$;
 create table user_blocks(blocker_id uuid, blocked_id uuid);
 create function private.blocked_between(a uuid, b uuid) returns boolean language sql stable as $$ select exists(select 1 from public.user_blocks where (blocker_id=a and blocked_id=b) or (blocker_id=b and blocked_id=a)) $$;
-create table conversations(id uuid primary key, user_a uuid, user_b uuid, status text);
+create table conversations(id uuid primary key, user_a uuid, user_b uuid, status text, last_message_at timestamptz default clock_timestamp());
+create function lm() returns trigger language plpgsql as $$ begin update public.conversations set last_message_at = new.created_at where id = new.conversation_id; return null; end $$;
 create table messages(id serial primary key, conversation_id uuid, sender_id uuid, body text, created_at timestamptz default clock_timestamp());
+create trigger lm after insert on messages for each row execute function lm();
 create table conversation_members_state(conversation_id uuid, user_id uuid, last_read_at timestamptz, archived_at timestamptz, declined_at timestamptz, primary key(conversation_id,user_id));
 create table notif_cleared(n int); create function cl() returns trigger language plpgsql as $$ begin insert into public.notif_cleared values (1); return null; end $$;
 create trigger t after insert or update of last_read_at on conversation_members_state for each row execute function cl();
@@ -39,3 +41,5 @@ test("blocked says nothing", async () => { await db.query("insert into user_bloc
 test("a stranger and a signed-out visitor are refused", async () => { await assert.rejects(ticks(X), /not_found/); await assert.rejects(ticks(null), /not_signed_in/); await assert.rejects(got(null), /not_signed_in/); assert.equal((await as(null, "select my_read_receipts() v"))[0].v, null); });
 test("anon may not call any of them, a member may, nobody reads the private tables", async () => { for (const f of ["my_read_receipts()", "set_read_receipts(boolean)", "mark_messages_delivered()", "conversation_ticks(uuid)"]) { const r = (await db.query("select has_function_privilege('anon',$1,'execute') a, has_function_privilege('authenticated',$1,'execute') m", ["public." + f])).rows[0]; assert.deepEqual([r.a, r.m], [false, true], f); } assert.equal((await db.query("select has_table_privilege('authenticated','private.read_receipts','select') v")).rows[0].v, false); });
 test("the rollback takes it away and can be followed by the change again", async () => { await db.exec(mig("20261228220000_message_ticks_rollback.sql")); await assert.rejects(ticks()); await db.exec(mig("20261228220000_message_ticks.sql")); assert.ok((await ticks()).ticks_from); });
+
+test("the moment the other member switched the setting is not given away", async () => { await as(B, "select set_read_receipts(false)"); await as(B, "select set_read_receipts(true)"); await pause(); assert.equal((await ticks()).viewed_from, null); const at = await send(); await pause(); await read(B); const t = await ticks(); assert.equal(+t.viewed_from, +at); assert.equal(await kind(at), "viewed"); });

@@ -45,6 +45,7 @@ begin
   update public.conversation_members_state s set last_delivered_at = clock_timestamp()
     from public.conversations c
    where s.user_id = me and c.id = s.conversation_id and c.status = 'active' and me in (c.user_a, c.user_b)
+     and c.last_message_at > coalesce(s.last_delivered_at, '-infinity'::timestamptz)   -- quiet chats cost nothing
      and not private.blocked_between(c.user_a, c.user_b)
      and exists (select 1 from public.messages m where m.conversation_id = c.id and m.sender_id <> me
                   and m.created_at > coalesce(s.last_delivered_at, '-infinity'::timestamptz));
@@ -71,7 +72,9 @@ begin
   return query select v_start,
     (select max(m.created_at) from public.messages m where m.conversation_id = c.id and m.sender_id = me
        and m.created_at >= v_start and m.created_at <= greatest(s.last_delivered_at, s.last_read_at)),
-    case when v_on then v_from end,
+    -- my own first viewed message, never the moment the other member switched the setting
+    case when v_on then (select min(m.created_at) from public.messages m where m.conversation_id = c.id and m.sender_id = me
+       and m.created_at >= v_from and m.created_at <= s.last_read_at) end,
     case when v_on then (select max(m.created_at) from public.messages m where m.conversation_id = c.id and m.sender_id = me
        and m.created_at >= v_from and m.created_at <= s.last_read_at) end;
 end $$;
