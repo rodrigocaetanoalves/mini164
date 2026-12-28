@@ -44,7 +44,7 @@ Accounts and settings
 
 - profiles: one row per account (display name, username, role, account state, bio). RLS: the owner or an admin may read and update; there is no insert or delete policy, the sign-up trigger creates the row.
 - user_prefs: per-member app preferences as JSON. RLS: owner only, all four actions.
-- user_privacy: who may see a member's collection, wishlist and activity, ranking opt-ins, message privacy. RLS: owner may insert and update; owner or admin may read.
+- user_privacy: who may see a member's collection, wishlist and activity, ranking opt-ins, message privacy. RLS: owner may insert and update; owner or admin may read. Since 28 December 2026 members cannot update excluded_from_rankings (a moderation flag) or user_id.
 - member_settings: share_prices (leave the member out of anonymous price metrics), country, show_flag. RLS: owner only.
 - notification_prefs: release_alerts switch per member. RLS: owner only.
 - reserved_usernames: names nobody may claim. RLS: no policy.
@@ -75,7 +75,7 @@ Community
 - friendships: one row per pair of friends. RLS: either friend may read or delete; no insert policy (made by accept_friend_request).
 - friend_requests: friend requests and their state. RLS: sender or receiver may read; changes go through RPCs.
 - user_blocks: one-way blocks. RLS: only the blocker may read, insert or delete.
-- notifications: in-app notifications (kinds seen: badge, catalogue, follow, founding, friend_accepted, friend_request, like, message_request, news). RLS: owner may read, update and delete.
+- notifications: in-app notifications (kinds seen: badge, catalogue, follow, founding, friend_accepted, friend_request, like, message_request, news). RLS: owner may read, update and delete. Since 28 December 2026 members can update read_at only.
 - collector_activity: activity feed items. RLS: owner may delete; read by the owner, or by friends when the owner's activity visibility is friends (and the matching public or follow rules).
 - activity_likes, activity_comments: likes and comments on activity. RLS: no policy; reached only through the activity RPCs.
 - conversations: one-to-one message threads. RLS: the two members may read; writes go through RPCs.
