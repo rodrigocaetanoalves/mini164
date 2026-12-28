@@ -1,6 +1,8 @@
 -- Puts back what was live on 28 Dec 2026. Android tokens are removed (phones register again if this goes live once more);
 -- iPhone tokens are not touched.
 begin;
+set local lock_timeout = '5s';
+lock table public.push_tokens in access exclusive mode;      -- no phone can register half way through
 CREATE OR REPLACE FUNCTION private.dispatch_push_notification()
  RETURNS trigger
  LANGUAGE plpgsql

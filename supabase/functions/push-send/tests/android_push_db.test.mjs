@@ -57,20 +57,23 @@ test("a phone passes to the next member who signs in, and only its owner can giv
   await register(T + "and", "android"); await as(YOU); await db.query("select register_push_token(p_token => $1, p_platform => 'android')", [T + "and"]);
   assert.deepEqual(await all("select user_id from push_tokens"), [{ user_id: YOU }]); assert.deepEqual((await context()).android_tokens, []);
 });
-test("a member keeps the 10 phones seen last", { skip }, async () => {
+test("a member keeps the 10 phones of each kind seen last", { skip }, async () => {
   const mine = async (id = ME) => (await all("select token from push_tokens where user_id = $1", [id])).map((r) => r.token).sort();
   const seen = (token, days) => db.query("update push_tokens set last_seen_at = now() - make_interval(days => $2) where token = $1", [token, days]);
-  await db.exec("delete from push_tokens"); await as(YOU); await register(T + "other", "ios"); await seen(T + "other", 900); await as(ME);
-  for (let i = 0; i < 10; i++) { await register(T + "p" + i, i % 2 ? "ios" : "android"); await seen(T + "p" + i, i === 3 ? 90 : 20 - i); }
-  await register(T + "p3", "ios"); await seen(T + "p3", 90); assert.equal((await mine()).length, 10);      // ten fit, and one of them coming back drops nobody
+  await db.exec("delete from push_tokens"); await as(YOU); await register(T + "other", "android"); await seen(T + "other", 900); await as(ME);
+  for (let i = 0; i < 10; i++) { await register(T + "p" + i, "android"); await seen(T + "p" + i, i === 3 ? 90 : 20 - i); }
+  await register(T + "p3", "android"); await seen(T + "p3", 90); assert.equal((await mine()).length, 10);      // ten fit, and one of them coming back drops nobody
   await register(T + "new", "android");
   assert.deepEqual(await mine(), [0, 1, 2, 4, 5, 6, 7, 8, 9].map((i) => T + "p" + i).concat(T + "new").sort());      // p3 was seen longest ago
-  await register(T + "p3", "ios"); assert.ok((await mine()).includes(T + "p3")); assert.ok(!(await mine()).includes(T + "p0"));      // back at its next start; now p0 is the oldest
+  await register(T + "p3", "android"); assert.ok((await mine()).includes(T + "p3")); assert.ok(!(await mine()).includes(T + "p0"));      // back at its next start; now p0 is the oldest
   assert.deepEqual(await mine(YOU), [T + "other"]);      // another member's phone is never touched, however old
   // A phone whose clock row is in the future cannot push out the one registering now.
   await db.query("update push_tokens set last_seen_at = now() + interval '1 day' where user_id = $1", [ME]);
   await register(T + "now", "android"); assert.ok((await mine()).includes(T + "now")); assert.equal((await mine()).length, 10);
   for (let i = 0; i < 200; i++) await register("made-up-token-number-" + i, "android"); assert.equal((await mine()).length, 10);
+  // Android never pushes out an iPhone, however long ago it was opened.
+  await register(T + "iphone", "ios"); await seen(T + "iphone", 400); for (let i = 0; i < 12; i++) await register("made-up-token-number-" + i, "android");
+  assert.ok((await mine()).includes(T + "iphone")); assert.equal((await mine()).length, 11);
 });
 test("the rollback puts everything back and leaves the iPhones", { skip }, async () => {
   await db.exec("delete from push_tokens"); await as(ME); await register(T + "ios", "ios"); await register(T + "and", "android");

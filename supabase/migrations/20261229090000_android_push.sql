@@ -2,7 +2,7 @@
 -- The iPhone side stays as it is: push_user_context still gives the iPhone tokens under 'tokens' and nothing else there;
 -- the Android ones are a list of their own, 'android_tokens', which the push-send live today does not read.
 -- So this and the new push-send can go live in either order. The three functions are the live ones of 28 Dec 2026
--- with only the lines for Android changed, and in register_push_token a limit of 10 phones for each member.
+-- with only the lines for Android changed, and in register_push_token a limit of 10 iPhones and 10 Android phones for each member.
 -- No row changes when this runs. Rollback: 20261229090000_android_push_rollback.sql
 begin;
 alter table public.push_tokens drop constraint push_tokens_platform_check;
@@ -34,6 +34,9 @@ BEGIN
     RAISE EXCEPTION 'invalid environment' USING ERRCODE = '22023';
   END IF;
 
+  -- One phone of a member at a time, so two starting together count each other.
+  PERFORM pg_advisory_xact_lock(hashtextextended('push_tokens:' || v_uid::text, 0));
+
   INSERT INTO public.push_tokens (user_id, token, platform, environment, device_name, last_seen_at)
   VALUES (v_uid, v_token, v_platform, v_env, v_device, now())
   ON CONFLICT (token) DO UPDATE SET
@@ -43,13 +46,14 @@ BEGIN
     device_name = COALESCE(EXCLUDED.device_name, public.push_tokens.device_name),
     last_seen_at = now();
 
-  -- A member keeps the 10 phones seen last, iPhone and Android together; the one registering now always stays.
+  -- A member keeps the 10 iPhones and the 10 Android phones seen last, so neither kind pushes out the other;
+  -- the one registering now always stays.
   -- A phone dropped here that is still in use registers again at its next start.
   DELETE FROM public.push_tokens pt
-  WHERE pt.user_id = v_uid
+  WHERE pt.user_id = v_uid AND pt.platform = v_platform
     AND pt.id NOT IN (
       SELECT k.id FROM public.push_tokens k
-      WHERE k.user_id = v_uid
+      WHERE k.user_id = v_uid AND k.platform = v_platform
       ORDER BY (k.token = v_token) DESC, k.last_seen_at DESC, k.created_at DESC, k.id
       LIMIT 10
     );

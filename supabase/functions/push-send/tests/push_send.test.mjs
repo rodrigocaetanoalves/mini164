@@ -35,7 +35,7 @@ test("a message reaches both phones; Android gets who wrote, never the words", a
   const r = await run();
   assert.deepEqual([r.status, r.body], [200, { ok: true, sent: 2, failed: 0, pruned: 0 }]);
   assert.deepEqual(r.google[0].body, { message: { token: "and-1", android: { priority: "HIGH", ttl: "86400s" }, data: { user: "u1", title: "New message from Alex", body: "Tap to read it.", open: "chat:c1", badge: "4", nid: "n1", at: message.created_at } } });
-  assert.equal(r.google[0].url, "https://fcm.googleapis.com/v1/projects/proj/messages:send");
+  assert.equal(r.google[0].url, "https://fcm.googleapis.com/v1/projects/mymini164-89f71/messages:send");
   assert.equal(r.google[0].init.headers.authorization, "Bearer PASS");
 });
 test("the iPhone gets exactly what it got before", async () => {
@@ -47,6 +47,34 @@ test("the iPhone gets exactly what it got before", async () => {
 test("missing secrets skip only their own side", async () => {
   const none = await run({ env: {} }); assert.deepEqual([none.status, none.body], [200, { ok: true, skipped: "apns_not_configured" }]); assert.equal(none.calls.length, 0);
   const a = await run({ env: account() }); assert.equal(a.google.length, 1); assert.equal(a.apple.length, 0); assert.equal(a.body.sent, 1);
+});
+const key = (who, more) => JSON.stringify({ client_email: who + ++made + "@x", private_key: pem(rsa), project_id: "mymini164", ...more });
+const signedBy = (r) => JSON.parse(Buffer.from(r.signIns[0].body.get("assertion").split(".")[1], "base64url")).iss;
+test("which Google key: the Firebase one if it is there, else the payments one", async () => {
+  const own = key("firebase"), pay = key("payments"), me = (k) => JSON.parse(k).client_email;
+  assert.equal(signedBy(await run({ env: { FCM_SERVICE_ACCOUNT: own, GOOGLE_PLAY_SERVICE_ACCOUNT: pay } })), me(own));
+  for (const env of [{ GOOGLE_PLAY_SERVICE_ACCOUNT: pay }, { FCM_SERVICE_ACCOUNT: "  ", GOOGLE_PLAY_SERVICE_ACCOUNT: key("payments") }]) {
+    const r = await run({ env }); assert.equal(signedBy(r), me(env.GOOGLE_PLAY_SERVICE_ACCOUNT)); assert.equal(r.body.sent, 1);
+  }
+  // A Firebase key that is there but damaged is reported by name, not quietly passed over.
+  const bad = await run({ env: { ...APNS, FCM_SERVICE_ACCOUNT: "{", GOOGLE_PLAY_SERVICE_ACCOUNT: pay } });
+  assert.deepEqual([bad.google.length, bad.apple.length, bad.logs], [0, 1, ["FCM key could not be read: FCM_SERVICE_ACCOUNT"]]);
+});
+test("the project in the address is the setting, or the app's own, never the key's", async () => {
+  const at = async (env) => (await run({ env })).google[0].url.split("/")[5], pay = key("payments");
+  assert.equal(await at({ GOOGLE_PLAY_SERVICE_ACCOUNT: pay }), "mymini164-89f71");
+  assert.equal(await at({ GOOGLE_PLAY_SERVICE_ACCOUNT: pay, FCM_PROJECT_ID: " other-1 " }), "other-1");      // the same key again: the sender is not the one kept from before
+  assert.equal(await at({ GOOGLE_PLAY_SERVICE_ACCOUNT: pay, FCM_PROJECT_ID: "" }), "mymini164-89f71");
+  assert.equal(await at({ FCM_SERVICE_ACCOUNT: key("firebase", { project_id: undefined }) }), "mymini164-89f71");
+});
+test("Google refuses permission: no phone is forgotten, the log says why and nothing secret, the iPhone still gets it", async () => {
+  const no = (reason) => () => json({ error: { code: 403, status: "PERMISSION_DENIED", message: "and-1 PASS " + WORDS, details: [{ "@type": "type.googleapis.com/google.rpc.ErrorInfo", reason, metadata: { consumer: "projects/1" } }] } }, 403);
+  for (const reason of ["IAM_PERMISSION_DENIED", "SERVICE_DISABLED"]) {
+    const r = await run({ env: { ...APNS, GOOGLE_PLAY_SERVICE_ACCOUNT: key("payments") }, google: no(reason) });
+    assert.deepEqual([r.status, r.body, r.forgot, r.logs], [200, { ok: true, sent: 1, failed: 1, pruned: 0 }, [], ["FCM error: 403 PERMISSION_DENIED " + reason]]);
+  }
+  const s = await run({ env: { ...APNS, GOOGLE_PLAY_SERVICE_ACCOUNT: key("payments") }, signIn: () => json({ error: "invalid_grant", error_description: WORDS }, 400) });
+  assert.deepEqual([s.body.sent, s.forgot, s.google.length, s.logs], [1, [], 0, ["FCM sign-in refused: 400"]]);
 });
 test("a wrong Apple key does not stop Android, and a wrong Google key does not stop the iPhone", async () => {
   const a = await run({ env: { ...APNS, APNS_KEY_P8: "AAAA", APNS_KEY_ID: "BAD", ...account() } });

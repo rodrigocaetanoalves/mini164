@@ -3,7 +3,9 @@
 // or by x-job-secret checked via public.verify_job_secret('push_send', secret).
 // Secrets:
 //   APNS_KEY_P8   (.p8 private key PEM contents), APNS_KEY_ID, APNS_TEAM_ID: without all three the iPhones are skipped
-//   FCM_SERVICE_ACCOUNT  (the Firebase service account, JSON): without it the Android phones are skipped
+//   FCM_SERVICE_ACCOUNT  (a service account's key file, JSON), or when that is not there GOOGLE_PLAY_SERVICE_ACCOUNT, the
+//   payments account, which has the role Firebase Cloud Messaging API Admin on the Firebase project: without either the Android phones are skipped
+//   FCM_PROJECT_ID  (optional): the Firebase project the app belongs to, mymini164-89f71 when not set. Never the key's own project_id.
 // With neither, returns 200 { ok: true, skipped: "apns_not_configured" }, as it always has.
 // Never logged: a token, or anything a member wrote.
 import { type Account, type FetchLike, fcm, phoneNote, readAccount } from "./fcm.ts";
@@ -17,6 +19,7 @@ export interface Deps {
 }
 
 const APNS_TOPIC = "com.mymini164.native";
+const FCM_PROJECT = "mymini164-89f71";      // the one in the Android app's google-services.json
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -170,7 +173,7 @@ export function formatAlert(
   }
 }
 
-// One FCM sender for each service account, so its sign-in is reused between calls.
+// One FCM sender for each service account and project, so its sign-in is reused between calls.
 let sender: { account: string; send: ReturnType<typeof fcm> } | null = null;
 
 export async function handle(req: Request, d: Deps): Promise<Response> {
@@ -205,7 +208,8 @@ export async function handle(req: Request, d: Deps): Promise<Response> {
   const apnsKeyId = (d.env("APNS_KEY_ID") || "").trim();
   const apnsTeamId = (d.env("APNS_TEAM_ID") || "").trim();
   const apnsReady = Boolean(apnsP8 && apnsKeyId && apnsTeamId);
-  const fcmSecret = (d.env("FCM_SERVICE_ACCOUNT") || "").trim();
+  const fcmFrom = ["FCM_SERVICE_ACCOUNT", "GOOGLE_PLAY_SERVICE_ACCOUNT"].find((name) => (d.env(name) || "").trim());
+  const fcmSecret = fcmFrom ? d.env(fcmFrom)!.trim() : "";
   if (!apnsReady && !fcmSecret) {
     return json({ ok: true, skipped: "apns_not_configured" }, 200);
   }
@@ -273,12 +277,14 @@ export async function handle(req: Request, d: Deps): Promise<Response> {
     try {
       account = readAccount(fcmSecret);
     } catch {
-      console.error("FCM_SERVICE_ACCOUNT could not be read");      // never what is in it
+      console.error("FCM key could not be read:", fcmFrom);      // never what is in it
       failed += phones.length;
       return "fcm_key_invalid";
     }
-    if (sender?.account !== account.client_email + account.private_key) {
-      sender = { account: account.client_email + account.private_key, send: fcm(account, d.fetch) };
+    const project = (d.env("FCM_PROJECT_ID") || "").trim() || FCM_PROJECT;
+    const as = account.client_email + account.private_key + project;
+    if (sender?.account !== as) {
+      sender = { account: as, send: fcm(account, project, d.fetch) };
     }
     const data = phoneNote({
       user: userId!, kind, payload, alert, actorName, badge,
