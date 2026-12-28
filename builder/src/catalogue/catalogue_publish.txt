@@ -2425,7 +2425,7 @@ PRDC013|Pop Race Dark Chrome|Pop Race|Mitsubishi|1:64||1|0|0|||23.95|0
 PR640453|Pop Race|Pop Race|Nissan|1:64||1|0|0|||23.95|0
 PR640536|Pop Race|Pop Race|BMW|1:64||1|0|0|||23.95|0
 PR640582|Pop Race|Pop Race|Pagani|1:64||1|0|0|||23.95|0
-PR640529|Pop Race|Pop Race|Nissan|1:64||1|0|0|||23.95|0
+PR640529|Pop Race|Pop Race|Nissan|1:64||0|0|0|||23.95|0
 PR640262|Pop Race|Pop Race|Other|1:64||1|0|0|30|1|23.95|0
 PR640274|Pop Race|Pop Race|Toyota|1:64||1|0|0|||23.95|0
 PRDC015|Pop Race Dark Chrome|Pop Race|Honda|1:64||1|0|0|||22.95|0
@@ -3239,16 +3239,16 @@ T64R-TL022-WH|ROAD64|Tarmac Works|Honda|1:64||1|0|0||||0
 T64G-023-EVA02|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-023-GDY|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-023-MK|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
-T64MC-023-BR|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64MC-023-BR|COLLAB64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64MC-023-RE|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64MC-023-WG|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
-T64MC-023-WR|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64MC-023-WR|COLLAB64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64S-023-73LM45|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
 T64S-023-WR|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
 T64-024-91MGP11|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64-024-92DTM06|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64-024-95SEA99|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
-T64MC-024-YB|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64MC-024-YB|COLLAB64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64R-024-BK|ROAD64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64R-024-BK2|ROAD64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64R-024-SL|ROAD64|Tarmac Works|Mercedes-Benz|1:64||0|0|1||||0
@@ -3268,7 +3268,7 @@ T64-029-18BTCC25|HOBBY64|Tarmac Works|Honda|1:64||0|0|1||||0
 T64-029-18ST97|HOBBY64|Tarmac Works|Honda|1:64||0|0|1||||0
 T64-029-18WTCR09|HOBBY64|Tarmac Works|Honda|1:64||1|0|0||||0
 T64-030-20BA07|HOBBY64|Tarmac Works|Bentley|1:64||1|0|0||||0
-T64-030-PRE|HOBBY64|Tarmac Works|Bentley|1:64||1|0|0||||0
+T64-030-PRE|HOBBY64|Tarmac Works|Bentley|1:64||0|0|0||||0
 T64-031-18WTCR30|HOBBY64|Tarmac Works|Hyundai|1:64||1|0|0||||0
 T64-031-18WTCR48|HOBBY64|Tarmac Works|Hyundai|1:64||1|0|0||||0
 T64-031-19TCRM08|HOBBY64|Tarmac Works|Hyundai|1:64||1|0|0||||0
@@ -3357,7 +3357,7 @@ T64-046-WH|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-046-YL|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64G-048-SL|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64-049-93ACR03|HOBBY64|Tarmac Works|Lancia|1:64||1|0|0||||0
-T64G-049-BL|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
+T64G-049-BL|GLOBAL64|Tarmac Works|Mitsubishi|1:64||0|0|0||||0
 T64G-049-SL|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64R-TL049-CIT|ROAD64|Tarmac Works|Lancia|1:64||1|0|0||||0
 T64R-TL049-MA6|ROAD64|Tarmac Works|Lancia|1:64||1|0|0||||0
@@ -3369,7 +3369,7 @@ T64G-050-RE|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64R-050-GRN|ROAD64|Tarmac Works|Volvo|1:64||1|0|0||||0
 T64-052-71BRE46|HOBBY64|Tarmac Works|Datsun|1:64||1|0|0||||0
 T64-052-BRE46|HOBBY64|Tarmac Works|Datsun|1:64||1|0|0||||0
-T64-052-FO|HOBBY64|Tarmac Works|Datsun|1:64||1|0|0||||0
+T64-052-FO|HOBBY64|Tarmac Works|Datsun|1:64||0|0|0||||0
 T64R-052-BB|ROAD64|Tarmac Works|Datsun|1:64||1|0|0||||0
 T64-TL053-BKG|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-TL053-BLM|ROAD64|Tarmac Works|Porsche|1:64||1|0|0||||0
@@ -3386,7 +3386,7 @@ T64G-061-MJ|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0|30|2||0
 T64G-061-SEAN|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64-062-21DTM08|COLLAB64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64-062-21MGP95A|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
-T64-062-22SPA88|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
+T64-062-22SPA88|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||0|0|0||||0
 T64-062-24BH77|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64-062-25CHN77|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
 T64-062-26BH77|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
@@ -3410,11 +3410,11 @@ T64-072-18GTN12|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-073-11GTT39|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-074-15PWC30|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64G-074-MP|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
-T64G-074-WH|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
+T64G-074-WH|GLOBAL64|Tarmac Works|Nissan|1:64||0|0|0||||0
 T64-076-931GT07|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64G-076-97RAC02|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64R-076-BK|ROAD64|Tarmac Works|Ferrari|1:64||1|0|0||||0
-T64-077-96BTC45|HOBBY64|Tarmac Works|Audi|1:64||1|0|0||||0
+T64-077-96BTC45|HOBBY64|Tarmac Works|Audi|1:64||0|0|0||||0
 T64-080-TS2|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64G-081-WH|GLOBAL64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64G-082-WH|GLOBAL64|Tarmac Works|Lexus|1:64||1|0|0||||0
@@ -3422,13 +3422,13 @@ T64-083-94MGP01|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T64-084-24NUR44|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-084-24NUR911|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-084-25DTM90|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
-T64-084-25LM92|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64-084-25LM92|HOBBY64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64-084-25SUZ18|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64G-084-BL|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-085-23CER69|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64-085-24FR05|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64-085-24SAF69|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
-T64-085-25RSA17|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
+T64-085-25RSA17|HOBBY64|Tarmac Works|Toyota|1:64||0|0|0||||0
 T64G-085-GY|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64G-085-PM|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-087-13MGP36|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
@@ -3444,18 +3444,18 @@ T64-091-AF|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64-091-DR|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-091-GY|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64G-091-WH|GLOBAL64|Tarmac Works|Porsche|1:64||1|0|0||||0
-T64-092-24BRC03|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
-T64-093-25CCA95|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64-092-24BRC03|HOBBY64|Tarmac Works|Toyota|1:64||0|0|0||||0
+T64-093-25CCA95|HOBBY64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64-097-25TAS|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64-097-26HEC|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64-097-BLK|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64-097-BUZZ|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
-T64-098-KDS|HOBBY64|Tarmac Works|Lamborghini|1:64||1|0|0||||0
+T64-098-KDS|HOBBY64|Tarmac Works|Lamborghini|1:64||0|0|0||||0
 T64-104-MG|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0|30|2||0
-T64-104-WH|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
-T64-105-EG|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
-T64-109-BK|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
-T64-109-RD|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
+T64-104-WH|HOBBY64|Tarmac Works|Nissan|1:64||0|0|0||||0
+T64-105-EG|HOBBY64|Tarmac Works|Nissan|1:64||0|0|0||||0
+T64-109-BK|HOBBY64|Tarmac Works|Toyota|1:64||0|0|0||||0
+T64-109-RD|HOBBY64|Tarmac Works|Toyota|1:64||0|0|0||||0
 T64-109-WH|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 PR640002|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
 PR640008|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
@@ -3630,19 +3630,19 @@ PRE033|Pop Race Enigma|Pop Race|Toyota|1:64||1|0|0||||0
 PRE034|Pop Race Enigma|Pop Race|Toyota|1:64||1|0|0||||0
 PRE035|Pop Race Enigma|Pop Race|Porsche|1:64||1|0|0||||0
 PRE036|Pop Race Enigma|Pop Race|Mazda|1:64||1|0|0||||0
-PRE037|Pop Race Enigma|Pop Race|Porsche|1:64||1|0|0||||0
-PRE038|Pop Race Enigma|Pop Race|BMW|1:64||1|0|0||||0
-PRE039|Pop Race Enigma|Pop Race|Nissan|1:64||1|0|0||||0
+PRE037|Pop Race Enigma|Pop Race|Porsche|1:64||0|0|0||||0
+PRE038|Pop Race Enigma|Pop Race|BMW|1:64||0|0|0||||0
+PRE039|Pop Race Enigma|Pop Race|Nissan|1:64||0|0|0||||0
 PRT001|Pop Race|Pop Race|Other|1:64||1|0|0||||0
 PRT002|Pop Race|Pop Race|Ford|1:64||1|0|0||||0
 PRT003|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
 PRT004|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
-PRT005|Pop Race|Pop Race|Other|1:64||1|0|0||||0
+PRT005|Pop Race|Pop Race|Other|1:64||0|0|0||||0
 PRT006|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
-PRT007|Pop Race|Pop Race|Lamborghini|1:64||1|0|0||||0
-PRT008|Pop Race|Pop Race|Porsche|1:64||1|0|0||||0
-PRT009|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
-PRT010|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
+PRT007|Pop Race|Pop Race|Lamborghini|1:64||0|0|0||||0
+PRT008|Pop Race|Pop Race|Porsche|1:64||0|0|0||||0
+PRT009|Pop Race|Pop Race|Mazda|1:64||0|0|0||||0
+PRT010|Pop Race|Pop Race|Toyota|1:64||0|0|0||||0
 XCT-35|XCarToys|XCarToys|Wuling|1:64||1|0|0||||0
 XCT-39|XCarToys|XCarToys|Wuling|1:64||1|0|0||||0
 XCT-74|XCarToys|XCarToys|Military|1:64||1|0|0||||0
@@ -16074,11 +16074,11 @@ HW26-JKD86|Formula 1|Hot Wheels|Ferrari|1:64|Formula One Collection Mix 3|1|0|0|
 IN64-DSTANDS-LB-FD3S|Inno64|Inno64|Mazda|1:64||1|0|0|||43.0|0
 IN64-ST165R-91MCW|Inno64|Inno64|Toyota|1:64||1|0|0|||28.99|0
 IN64-E30P-WHI|Inno64|Inno64|BMW|1:64||1|0|0|||21.99|0
-IN64-FL5JSMAOU|Inno64|Inno64|Honda|1:64||1|0|0|||23.99|0
+IN64-FL5JSMAOU|Inno64|Inno64|Honda|1:64||0|0|0|||23.99|0
 IN64-A90DP-GBLACK|Inno64|Inno64|Toyota|1:64||1|0|0|||29.99|0
-IN64-RX7MM-02|Inno64|Inno64|Mazda|1:64||1|0|0|||29.99|0
-IN64-LBWK720S-01|Inno64|Inno64|McLaren|1:64||1|0|0|||24.99|0
-IN64-LBWKRX7-10|Inno64|Inno64|Mazda|1:64||1|0|0|||24.99|0
+IN64-RX7MM-02|Inno64|Inno64|Mazda|1:64||0|0|0|||29.99|0
+IN64-LBWK720S-01|Inno64|Inno64|McLaren|1:64||0|0|0|||24.99|0
+IN64-LBWKRX7-10|Inno64|Inno64|Mazda|1:64||0|0|0|||24.99|0
 IN64-RS500-PT|Inno64|Inno64|Ford|1:64||1|0|0||||0
 IN64-190EP-ECHO|Inno64|Inno64|Mercedes-Benz|1:64||1|0|0|||48.99|0
 IN64-FL5JS-WHI|Inno64|Inno64|Honda|1:64||1|0|0|||24.99|0
@@ -41319,12 +41319,12 @@ M65623|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 M67004|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M67103|MotorHelix|MotorHelix|Subaru|1:64||1|0|0||||0
 M67104|MotorHelix|MotorHelix|Subaru|1:64||1|0|0||||0
-M67109|MotorHelix|MotorHelix|Subaru|1:64||1|0|0||||0
-M67110|MotorHelix|MotorHelix|Subaru|1:64||1|0|0||||0
+M67109|MotorHelix|MotorHelix|Subaru|1:64||0|0|0||||0
+M67110|MotorHelix|MotorHelix|Subaru|1:64||0|0|0||||0
 M68203|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 M68208|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 M68217DZ-CY|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
-M68303|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
+M68303|MotorHelix|MotorHelix|Audi|1:64||0|0|0||||0
 M68307|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 M68308|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 M68311|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
@@ -75043,7 +75043,7 @@ KS-087-642|GCD|GCD|Toyota|1:64||1|0|0||||0
 KS-087-643|GCD|GCD|Toyota|1:64||1|0|0||||0
 KS-093-738|GCD|GCD|Hino|1:64||1|0|0||||0
 KS-099-790|GCD|GCD|Other|1:64||1|0|0||||0
-KS-099-855|GCD|GCD|UD Trucks|1:64||1|0|0||||0
+KS-099-855|GCD|GCD|UD Trucks|1:64||0|0|0||||0
 KS-102-649|GCD|GCD|Jeep|1:64||1|0|0||||0
 KS-106-801|GCD|GCD|Isuzu|1:64||1|0|0||||0
 KS-106-802|GCD|GCD|Isuzu|1:64||1|0|0||||0
@@ -75675,7 +75675,7 @@ HJDM002-5|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDM002-6|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDM002-7|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDM002-8|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
-HJDM005-22V|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
+HJDM005-22V|Hobby Japan|Hobby Japan|Honda|1:64||0|0|0||||0
 HJDM005B-29|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDM005B-30|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDM006-20|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
@@ -75703,7 +75703,7 @@ HJDMD009|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJDMD010|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJDMD011|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJDMD012|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
-HJDMD013|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
+HJDMD013|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
 HJ-IMPREZA-COOL-GRAY|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJ-IMPREZA-SONIC-BLUE|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJR641072B|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
@@ -75730,7 +75730,7 @@ CM64-35RR-08|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-35RR-10|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-35RR-12|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-35RR-16|CM Model|CM Model|Nissan|1:64||1|0|0||||0
-CM64-720Se2GTR-03|CM Model|CM Model|McLaren|1:64||1|0|0||||0
+CM64-720Se2GTR-03|CM Model|CM Model|McLaren|1:64||0|0|0||||0
 CM64-720SeGTR-01|CM Model|CM Model|Other|1:64||1|0|0||||0
 CM64-720SGT3X-01|CM Model|CM Model|McLaren|1:64||1|0|0||||0
 CM64-720SGT3X-02|CM Model|CM Model|McLaren|1:64||1|0|0||||0
@@ -75782,7 +75782,7 @@ CM64-F3ROSSO-01|CM Model|CM Model|MV Agusta|1:64||1|0|0||||0
 CM64-F3Rosso-02|CM Model|CM Model|MV Agusta|1:64||1|0|0||||0
 CM64-GTD-01|CM Model|CM Model|Ford|1:64||1|0|0||||0
 CM64-GTD-02|CM Model|CM Model|Ford|1:64||1|0|0||||0
-CM64-GTD-03|CM Model|CM Model|Ford|1:64||1|0|0||||0
+CM64-GTD-03|CM Model|CM Model|Ford|1:64||0|0|0||||0
 CM64-GTD-PD02|CM Model|CM Model|Ford|1:64||1|0|0||||0
 CM64-HUAYRATRICOLORE-01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-IMOLA-01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
@@ -75797,7 +75797,7 @@ CM64-LB488-03|CM Model|CM Model|Ferrari|1:64||1|0|0||||0
 CM64-LB488-INA|CM Model|CM Model|Ferrari|1:64||1|0|0||||0
 CM64-LFA-01|CM Model|CM Model|Lexus|1:64||1|0|0||||0
 CM64-MKIV-04|CM Model|CM Model|Ford|1:64||1|0|0||||0
-CM64-P1GTR-N01|CM Model|CM Model|McLaren|1:64||1|0|0||||0
+CM64-P1GTR-N01|CM Model|CM Model|McLaren|1:64||0|0|0||||0
 CM64-REDEYEWB-03|CM Model|CM Model|Dodge|1:64||1|0|0||||0
 CM64-REVOLUCION-04|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-REVOLUCION-05|CM Model|CM Model|Pagani|1:64||1|0|0||||0
@@ -75807,7 +75807,7 @@ CM64-REVOLUCION-10|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-REVOLUCION-12|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-REVOLUCION-BL|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64REVOLUTION11|CM Model|CM Model|Pagani|1:64||1|0|0||||0
-CM64-SE2NWB-01|CM Model|CM Model|McLaren|1:64||1|0|0||||0
+CM64-SE2NWB-01|CM Model|CM Model|McLaren|1:64||0|0|0||||0
 CM64-SENNA-01|CM Model|CM Model|McLaren|1:64||1|0|0||||0
 CM64-Senna-02|CM Model|CM Model|McLaren|1:64||1|0|0||||0
 CM64-SENNAGTR-01|CM Model|CM Model|McLaren|1:64||1|0|0||||0
@@ -75832,7 +75832,7 @@ CM64-STI-04|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-STI-05|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-STI-06|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64SUPRA02|CM Model|CM Model|Toyota|1:64||1|0|0||||0
-CM64-Supra-03|CM Model|CM Model|Toyota|1:64||1|0|0||||0
+CM64-Supra-03|CM Model|CM Model|Toyota|1:64||0|0|0||||0
 CM64-SV800-01|CM Model|CM Model|MV Agusta|1:64||1|0|0||||0
 CM64-SV800-02|CM Model|CM Model|MV Agusta|1:64||1|0|0||||0
 CM64-Tundra-01|CM Model|CM Model|Toyota|1:64||1|0|0||||0
@@ -75846,7 +75846,7 @@ CM64-Utopia-08|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-UTOPIA-12|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-UTOPIA-ICHEMO|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-VIPERZBI-01|CM Model|CM Model|Dodge|1:64||1|0|0||||0
-CM64-ViperZBII-02A|CM Model|CM Model|Dodge|1:64||1|0|0||||0
+CM64-ViperZBII-02A|CM Model|CM Model|Dodge|1:64||0|0|0||||0
 CM64-WRX-05|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-WRX-06|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-ZONDAF-01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
@@ -87449,8 +87449,8 @@ ATS880501|ATS Model|ATS Model|Honda|1:64||0|0|0||||0
 ATS880502|ATS Model|ATS Model|Honda|1:64||0|0|0||||0
 MC640004Q|Modelcollect|Modelcollect|Nissan|1:64||1|0|0||||0
 ATS880108|ATS Model|ATS Model|Mazda|1:64||0|0|0||||0
-ATS882103|ATS Model|ATS Model|Toyota|1:64||0|0|0||||0
-ATS882104|ATS Model|ATS Model|Toyota|1:64||0|0|0||||0
+ATS882103|ATS Model|ATS Model|Toyota|1:64||1|0|0||||0
+ATS882104|ATS Model|ATS Model|Toyota|1:64||1|0|0||||0
 CC646815|Cool Car|Cool Car|BMW|1:64||1|0|0||||0
 CC647240|Cool Car|Cool Car|Hino|1:64||1|0|0||||0
 CC643833|Cool Car|Cool Car|Lamborghini|1:64||1|0|0||||0
@@ -87519,7 +87519,7 @@ SC64044|Supcar|Supcar|McLaren|1:64||1|0|0||||0
 SC64045|Supcar|Supcar|McLaren|1:64||1|0|0||||0
 ATS881402|ATS Model|ATS Model|Audi|1:64||0|0|0||||0
 ATS881403|ATS Model|ATS Model|Audi|1:64||0|0|0||||0
-CC647252|Cool Car|Cool Car|Hino|1:64||0|0|0||||0
+CC647252|Cool Car|Cool Car|Hino|1:64||1|0|0||||0
 SC644650|Supcar|Supcar|Porsche|1:64||0|0|0||||0
 MC640004U|Modelcollect|Modelcollect|Nissan|1:64||0|0|0||||0
 ATS882001|ATS Model|ATS Model|Scania|1:64||0|0|0||||0
@@ -88075,7 +88075,7 @@ T64-074-13SPA52|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
 T43-021-SIL|HOBBY43|Tarmac Works|Nissan|1:43||1|0|0||||0
 T64-058-89RAC27|HOBBY64|Tarmac Works|Ford|1:64||1|0|0||||0
 T64G-TL015-NUR|GLOBAL64|Tarmac Works|Pagani|1:64||1|0|0||||0
-T64G-TL016-BL|GLOBAL64|Tarmac Works|Pagani|1:64||0|0|0||||0
+T64G-TL016-BL|GLOBAL64|Tarmac Works|Pagani|1:64||1|0|0||||0
 T64G-007-SL|GLOBAL64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64-051-TEST|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64R-055-WHT|ROAD64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
@@ -88608,8 +88608,8 @@ IN64-STANS-GR86P-NFS26|Inno64|Inno64|Toyota|1:64||1|0|0||||0
 IN64-ZL86-TASMY26|Inno64|Inno64|Toyota|1:64||1|0|0||||0
 M60210L|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60210R|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
-M61112|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
-M61252|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
+M61112|MotorHelix|MotorHelix|Mazda|1:64||0|0|0||||0
+M61252|MotorHelix|MotorHelix|UD Trucks|1:64||0|0|0||||0
 M62244|MotorHelix|MotorHelix|Porsche|1:64||1|0|0||||0
 M63460|MotorHelix|MotorHelix|Nissan|1:64||1|0|0||||0
 M65214|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
@@ -94727,10 +94727,10 @@ IG4214|Ignition Model|Ignition Model|Other|1:18||1|0|0||||0
 IG4277|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
 IG4278|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
 IM041A|Make Up|Make Up|Nissan|1:18||1|0|0||||0
-IN64-LBWK-R32-02|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-R34PB-BLUE|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-R35DP-WBK|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-R35LB-FF|Inno64|Inno64|Nissan|1:64||1|0|0||||0
+IN64-LBWK-R32-02|Inno64|Inno64|Nissan|1:64||0|0|0||||0
+IN64-R34PB-BLUE|Inno64|Inno64|Nissan|1:64||0|0|0||||0
+IN64-R35DP-WBK|Inno64|Inno64|Nissan|1:64||0|0|0||||0
+IN64-R35LB-FF|Inno64|Inno64|Nissan|1:64||0|0|0||||0
 IXC911FKW|IXO Models|IXO Models|Porsche|1:8||1|0|0||||0
 JBG40|Matchbox|Matchbox|Fiat|1:64||1|0|0||||0
 JBP99|Matchbox|Matchbox|Ram|1:64||1|0|0||||0
@@ -94948,7 +94948,7 @@ KS-082-487|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-082-488|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-082-489|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-099-853|GCD|GCD|UD Trucks|1:64||1|0|0||||0
-KS-110-860|GCD|GCD|UD Trucks|1:64||1|0|0||||0
+KS-110-860|GCD|GCD|UD Trucks|1:64||0|0|0||||0
 KS-118-687|GCD|GCD|Hino|1:64||1|0|0||||0
 KS-118-688|GCD|GCD|Hino|1:64||1|0|0||||0
 KS-118-814|GCD|GCD|Hino|1:64||1|0|0||||0
@@ -94999,12 +94999,12 @@ LV-N389A|Tomica Limited Vintage NEO|Tomica|Alfa Romeo|1:64||1|0|0||||0
 LV-N395A|Tomica Limited Vintage NEO|Tomica|Nissan|1:64||1|0|0||||0
 LV-N397A|Tomica Limited Vintage NEO|Tomica|Toyota|1:64||1|0|0||||0
 M60202R|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
-M60401|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
-M60804|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
-M61103|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
-M61207|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
+M60401|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
+M60804|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
+M61103|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
+M61207|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
 M61212DZ-JZ|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
-M61214|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
+M61214|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
 M62101DZ-JZ|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
 M62102|MotorHelix|MotorHelix|Other|1:64||0|0|0||||0
 M62206|MotorHelix|MotorHelix|Other|1:64||1|0|0||||0
@@ -95081,7 +95081,7 @@ MPC-MPC950|MPC|MPC|Other|1:100||1|0|0||||0
 MPC-MPC953|MPC|MPC|Other|1:72||1|0|0||||0
 MPC-MPC989|MPC|MPC|Other|1:48||1|0|0||||0
 MT6402C1|Micro Turbo|Micro Turbo|Other|1:64||1|0|0||||0
-MT6405A16|Micro Turbo|Micro Turbo|Other|1:64||1|0|0||||0
+MT6405A16|Micro Turbo|Micro Turbo|Other|1:64||0|0|0||||0
 MT6412A3|Micro Turbo|Micro Turbo|Other|1:64||1|0|0||||0
 MT6416A1|Micro Turbo|Micro Turbo|Other|1:64||1|0|0||||0
 MX03|Premium Collectibles|Premium Collectibles|Mercedes-Benz|1:24||1|0|0||||0
@@ -95151,7 +95151,7 @@ T64-057-AD|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-057-N0|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-062-24DTM130|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||0|0|0||||0
 T64-078-CN|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
-T64-082-93CHA14|HOBBY64|Tarmac Works|Ferrari|1:64||1|0|0||||0
+T64-082-93CHA14|HOBBY64|Tarmac Works|Ferrari|1:64||0|0|0||||0
 T64-087-13NUR09|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||0|0|0||||0
 T64-088-96LM59|HOBBY64|Tarmac Works|Ferrari|1:64||0|0|0||||0
 T64-089-23CER11|HOBBY64|Tarmac Works|Hyundai|1:64||1|0|0||||0
@@ -95174,12 +95174,12 @@ T64G-074-SD|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-076-WH|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64G-077-YL|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64G-078-PU|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
-T64G-102-GM|GLOBAL64|Tarmac Works|Citroën|1:64||1|0|0||||0
+T64G-102-GM|GLOBAL64|Tarmac Works|Citroën|1:64||0|0|0||||0
 T64G-TL021-OR|GLOBAL64|Tarmac Works|Pagani|1:64||1|0|0||||0
 T64G-TL052-GR|GLOBAL64|Tarmac Works|Koenigsegg|1:64||1|0|0||||0
 T64G-TL052-OR|GLOBAL64|Tarmac Works|Koenigsegg|1:64||1|0|0||||0
-T64G-TL104-BL|GLOBAL64|Tarmac Works|Apollo|1:64||1|0|0||||0
-T64MC-026-FB|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64G-TL104-BL|GLOBAL64|Tarmac Works|Apollo|1:64||0|0|0||||0
+T64MC-026-FB|COLLAB64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64MC-027-SY|COLLAB64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64MC-028-AG|COLLAB64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64R-088-YL|ROAD64|Tarmac Works|Ferrari|1:64||0|0|0||||0
@@ -95749,8 +95749,8 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 241082F|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
 241087A|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
 241087C|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
-241098A|Trends Hobby|Trends Hobby|Bugatti|1:64||1|0|0||||0
-241098B|Trends Hobby|Trends Hobby|Bugatti|1:64||1|0|0||||0
+241098A|Trends Hobby|Trends Hobby|Bugatti|1:64||0|0|0||||0
+241098B|Trends Hobby|Trends Hobby|Bugatti|1:64||0|0|0||||0
 24191COR|Maisto|Maisto|Other|1:43||1|0|0||||0
 24191CWH|Maisto|Maisto|Other|1:43||1|0|0||||0
 24191F|Maisto|Maisto|Other|1:43||1|0|0||||0
@@ -97033,7 +97033,7 @@ CC56901|Corgi 1/43|Corgi|Bentley|1:43||1|0|0||||0
 CC57002|Corgi 1/43|Corgi|Bentley|1:43||1|0|0||||0
 CC642948|Cool Car|Cool Car|Volkswagen|1:64||1|0|0||||0
 CC642949|Cool Car|Cool Car|Volkswagen|1:64||1|0|0||||0
-CC642964|Cool Car|Cool Car|Volkswagen|1:64||1|0|0||||0
+CC642964|Cool Car|Cool Car|Volkswagen|1:64||0|0|0||||0
 CC643835|Cool Car|Cool Car|Lamborghini|1:64||1|0|0||||0
 CC644026|Cool Car|Cool Car|Scania|1:64||1|0|0||||0
 CC644028|Cool Car|Cool Car|Scania|1:64||1|0|0||||0
@@ -97111,7 +97111,7 @@ CM64-35RR-01|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-35RR-02|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-35RR-06|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-720SEGTR-02|CM Model|CM Model|McLaren|1:64||1|0|0||||0
-CM64-720SEGTR-04|CM Model|CM Model|Other|1:64||1|0|0||||0
+CM64-720SEGTR-04|CM Model|CM Model|Other|1:64||0|0|0||||0
 CM64-756LT-42|CM Model|CM Model|McLaren|1:64||1|0|0||||0
 CM64-765LT-09|CM Model|CM Model|McLaren|1:64||1|0|0||||0
 CM64-765LT-18|CM Model|CM Model|McLaren|1:64||1|0|0||||0
@@ -97122,11 +97122,11 @@ CM64-BRZ-01|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-BRZ-03|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-BRZ-05|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-BRZ-11|CM Model|CM Model|Subaru|1:64||1|0|0||||0
-CM64-CINQUE-01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
+CM64-CINQUE-01|CM Model|CM Model|Pagani|1:64||0|0|0||||0
 CM64-CODALUNGA-01|CM Model|CM Model|Pagani|1:64||1|0|0||||0
-CM64-DARKHORSE-04|CM Model|CM Model|Shadow|1:64||1|0|0||||0
-CM64-DEMON170-03A|CM Model|CM Model|Dodge|1:64||1|0|0||||0
-CM64-E30-06|CM Model|CM Model|Pandem|1:64||1|0|0||||0
+CM64-DARKHORSE-04|CM Model|CM Model|Shadow|1:64||0|0|0||||0
+CM64-DEMON170-03A|CM Model|CM Model|Dodge|1:64||0|0|0||||0
+CM64-E30-06|CM Model|CM Model|Pandem|1:64||0|0|0||||0
 CM64-ER34-01|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-ER34-06|CM Model|CM Model|Nissan|1:64||1|0|0||||0
 CM64-ER34-07|CM Model|CM Model|Nissan|1:64||1|0|0||||0
@@ -97152,30 +97152,30 @@ CM64-EVOX-05|CM Model|CM Model|Other|1:64||1|0|0||||0
 CM64-EVOX-08|CM Model|CM Model|Other|1:64||1|0|0||||0
 CM64-EVOX-09|CM Model|CM Model|Mitsubishi|1:64||1|0|0||||0
 CM64-F3ROSSO-03|CM Model|CM Model|MV Agusta|1:64||1|0|0||||0
-CM64-GTD-05|CM Model|CM Model|Ford|1:64||1|0|0||||0
-CM64-HIACE-01|CM Model|CM Model|Toyota|1:64||1|0|0||||0
+CM64-GTD-05|CM Model|CM Model|Ford|1:64||0|0|0||||0
+CM64-HIACE-01|CM Model|CM Model|Toyota|1:64||0|0|0||||0
 CM64-IMOLA-08|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-IMOLA-09|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-JESKO-01|CM Model|CM Model|Koenigsegg|1:64||1|0|0||||0
 CM64-LB488-01|CM Model|CM Model|Ferrari|1:64||1|0|0||||0
 CM64-LB488-02|CM Model|CM Model|Ferrari|1:64||1|0|0||||0
-CM64-P1GTR-N02|CM Model|CM Model|McLaren|1:64||1|0|0||||0
-CM64-RB86-01|CM Model|CM Model|Toyota|1:64||1|0|0||||0
+CM64-P1GTR-N02|CM Model|CM Model|McLaren|1:64||0|0|0||||0
+CM64-RB86-01|CM Model|CM Model|Toyota|1:64||0|0|0||||0
 CM64-RB86-05|CM Model|CM Model|Toyota|1:64||1|0|0||||0
 CM64-REVOLUCION-06|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-REVOLUTION-01|CM Model|CM Model|Koenigsegg|1:64||1|0|0||||0
 CM64-REVOLUTION-02|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-REVOLUTION-09|CM Model|CM Model|Pagani|1:64||1|0|0||||0
 CM64-SENNAGTR-03|CM Model|CM Model|McLaren|1:64||1|0|0||||0
-CM64-SENWB-02|CM Model|CM Model|Other|1:64||1|0|0||||0
+CM64-SENWB-02|CM Model|CM Model|Other|1:64||0|0|0||||0
 CM64-SEQUOIA-04|CM Model|CM Model|Toyota|1:64||1|0|0||||0
 CM64-SEQUOIA-07|CM Model|CM Model|Toyota|1:64||1|0|0||||0
 CM64-STI-01|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-STI-02|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-STI-03|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-TUNDRA-CAMERA|CM Model|CM Model|Toyota|1:64||1|0|0||||0
-CM64-VIPERZBII-01A|CM Model|CM Model|Dodge|1:64||1|0|0||||0
-CM64-VIPERZVXI-SP02|CM Model|CM Model|Dodge|1:64||1|0|0||||0
+CM64-VIPERZBII-01A|CM Model|CM Model|Dodge|1:64||0|0|0||||0
+CM64-VIPERZVXI-SP02|CM Model|CM Model|Dodge|1:64||0|0|0||||0
 CM64-WRX-01|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-WRX-02|CM Model|CM Model|Subaru|1:64||1|0|0||||0
 CM64-WRX-03|CM Model|CM Model|Subaru|1:64||1|0|0||||0
@@ -97564,7 +97564,7 @@ HJ641079JDB|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJ641079JGM|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJ641083AY|Hobby Japan|Hobby Japan|Suzuki|1:64||1|0|0||||0
 HJ641084AW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
-HJ641088MFG|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
+HJ641088MFG|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
 HJ641090ABE|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ642009CBK|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ642009CW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
@@ -97574,7 +97574,7 @@ HJ642054AW|Hobby Japan|Hobby Japan|Mitsubishi|1:64||1|0|0||||0
 HJ642063BK|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ642063BL|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ642063Y|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
-HJ642088MFG|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
+HJ642088MFG|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
 HJ643008WB|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ643012AMBK|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ643012AW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
@@ -97606,7 +97606,7 @@ HJDM005B-33|Hobby Japan|Hobby Japan|Other|1:64||1|0|0||||0
 HJDM007A-14|Hobby Japan|Hobby Japan|Other|1:64||1|0|0||||0
 HJDM007B-14|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
 HJDM010-18|Hobby Japan|Hobby Japan|Other|1:64||1|0|0||||0
-HJS644092Y|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
+HJS644092Y|Hobby Japan|Hobby Japan|Subaru|1:64||0|0|0||||0
 HYP00003|Tiny City 1/50|Tiny|Other|1:50||1|0|0||||0
 HYP00004|Tiny City 1/50|Tiny|MINI|1:50||1|0|0||||0
 IG2061|Ignition Model|Ignition Model|Mazda|1:64||1|0|0||||0
@@ -97670,14 +97670,14 @@ IG4084|Ignition Model|Ignition Model|Toyota|1:18||1|0|0||||0
 IG4088|Ignition Model|Ignition Model|Mazda|1:18||1|0|0||||0
 IG4090|Ignition Model|Ignition Model|Mazda|1:18||1|0|0||||0
 IG4091|Ignition Model|Ignition Model|Mazda|1:18||1|0|0||||0
-IG4092|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4093|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4094|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4095|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4099|Ignition Model|Ignition Model|Porsche|1:64||1|0|0||||0
-IG4100|Ignition Model|Ignition Model|Other|1:64||1|0|0||||0
-IG4104|Ignition Model|Ignition Model|Porsche|1:64||1|0|0||||0
-IG4106|Ignition Model|Ignition Model|Porsche|1:64||1|0|0||||0
+IG4092|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4093|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4094|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4095|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4099|Ignition Model|Ignition Model|Porsche|1:64||0|0|0||||0
+IG4100|Ignition Model|Ignition Model|Other|1:64||0|0|0||||0
+IG4104|Ignition Model|Ignition Model|Porsche|1:64||0|0|0||||0
+IG4106|Ignition Model|Ignition Model|Porsche|1:64||0|0|0||||0
 IG4108|Ignition Model|Ignition Model|Toyota|1:18||1|0|0||||0
 IG4110|Ignition Model|Ignition Model|Toyota|1:18||1|0|0||||0
 IG4128|Ignition Model|Ignition Model|Mazda|1:18||1|0|0||||0
@@ -97702,16 +97702,16 @@ IG4176|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
 IG4200|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
 IG4203|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
 IG4205|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
-IG4213|Ignition Model|Ignition Model|Porsche|1:64||1|0|0||||0
+IG4213|Ignition Model|Ignition Model|Porsche|1:64||0|0|0||||0
 IG4241|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
 IG4243|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
 IG4249|Ignition Model|Ignition Model|Nissan|1:18||1|0|0||||0
-IG4271|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4272|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4273|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4274|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4275|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
-IG4276|Ignition Model|Ignition Model|Nissan|1:64||1|0|0||||0
+IG4271|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4272|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4273|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4274|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4275|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
+IG4276|Ignition Model|Ignition Model|Nissan|1:64||0|0|0||||0
 IG4300|Ignition Model|Ignition Model|Porsche|1:18||1|0|0||||0
 IG4354|Ignition Model|Ignition Model|Nissan|1:43||1|0|0||||0
 IG4355|Ignition Model|Ignition Model|Nissan|1:43||1|0|0||||0
@@ -98041,9 +98041,9 @@ KS-082-633|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-082-634|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
 KS-094-504|GCD|GCD|Lamborghini|1:64||1|0|0||||0
 KS-099-797|GCD|GCD|UD Trucks|1:64||1|0|0||||0
-KS-102-650|GCD|GCD|Jeep|1:64||1|0|0||||0
+KS-102-650|GCD|GCD|Jeep|1:64||0|0|0||||0
 KS-103-631|GCD|GCD|Dodge|1:64||1|0|0||||0
-KS-107-597|GCD|GCD|Mitsubishi Fuso|1:64||1|0|0||||0
+KS-107-597|GCD|GCD|Mitsubishi Fuso|1:64||0|0|0||||0
 KS-120-587|GCD|GCD|Other|1:64||1|0|0||||0
 KS07040A4|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
 KS07042A3|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
@@ -98161,12 +98161,12 @@ LCD64042-AG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-BC|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-BG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-BU|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
-LCD64042-IB|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
+LCD64042-IB|LCD Models|LCD Models|Lamborghini|1:64||0|0|0||||0
 LCD64042-MG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-OR|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-OY|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-PU|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
-LCD64042-RE|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
+LCD64042-RE|LCD Models|LCD Models|Lamborghini|1:64||0|0|0||||0
 LCD64042-VB|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042-YE|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64043-BG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
@@ -99681,15 +99681,15 @@ HJ643065BCG|Hobby Japan|Hobby Japan|Mitsubishi|1:64||1|0|0||||0
 HS006-08|Hung Hing|Hung Hing|Lamborghini|1:64||1|0|0||||0
 HS006-05|Hung Hing|Hung Hing|Lamborghini|1:64||1|0|0||||0
 IN64-DPLS-TASHK|Inno64|Inno64|Honda|1:64||1|0|0||||0
-IN64-LB-512TR-RED|Inno64|Inno64|Ferrari|1:64||1|0|0||||0
-IN64-KPGC110LB-BLUE|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-RWB930-GREY|Inno64|Inno64|Porsche|1:64||1|0|0||||0
+IN64-LB-512TR-RED|Inno64|Inno64|Ferrari|1:64||0|0|0||||0
+IN64-KPGC110LB-BLUE|Inno64|Inno64|Nissan|1:64||0|0|0||||0
+IN64-RWB930-GREY|Inno64|Inno64|Porsche|1:64||0|0|0||||0
 IN64-GR86-UNDXQDT|Inno64|Inno64|Toyota|1:64||1|0|0||||0
 IXC.FSD.FE.013-E|IXO Collections|IXO Models|Ferrari|1:64||1|0|0||||0
 IXC.FSD.FE.011-E|IXO Collections|IXO Models|Ferrari|1:64||1|0|0||||0
 IXC.FSD.FE.012-E|IXO Collections|IXO Models|Ferrari|1:64||1|0|0||||0
 JIC0001|Jicar|Jicar|Ferrari|1:64||1|0|0||||0
-07134LFFA|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
+07134LFFA|Kyosho|Kyosho|Nissan|1:64||0|0|0||||0
 LCD64028-CBI|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LCD64045-CB|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LI64-TS020-001|Liomio|Liomio|Toyota|1:64||1|0|0||||0
@@ -99783,14 +99783,14 @@ S1805821|Solido 1/18|Solido|Nissan|1:18||1|0|0||||0
 S1807517|Solido 1/18|Solido|Porsche|1:18||1|0|0||||0
 T64S-025-82RAC01|COLLAB64|Tarmac Works;Schuco|Audi|1:64||1|0|0||||0
 T64S-024-75LM58|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
-T64-065-84SAF01|HOBBY64|Tarmac Works|Audi|1:64||1|0|0||||0
-T64-093-22PSC911|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
-T64MC-009-24LM46|COLLAB64|Tarmac Works|BMW|1:64||1|0|0||||0
-T64-062-26GTA08|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
-T64R-083-SL|ROAD64|Tarmac Works|Ferrari|1:64||1|0|0||||0
+T64-065-84SAF01|HOBBY64|Tarmac Works|Audi|1:64||0|0|0||||0
+T64-093-22PSC911|HOBBY64|Tarmac Works|Porsche|1:64||0|0|0||||0
+T64MC-009-24LM46|COLLAB64|Tarmac Works|BMW|1:64||0|0|0||||0
+T64-062-26GTA08|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||0|0|0||||0
+T64R-083-SL|ROAD64|Tarmac Works|Ferrari|1:64||0|0|0||||0
 T64G-048-25HKBR31|GLOBAL64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64G-087-RE|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0||||0
-T64-084-26DTM29|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64-084-26DTM29|HOBBY64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64-084-26DTM90|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-084-26DTM91|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64S-020-89LM10|COLLAB64|Tarmac Works;Schuco|Porsche|1:64||1|0|0||||0
@@ -101653,7 +101653,7 @@ TM007A|Make Up|Make Up|Lamborghini|1:64||1|0|0||||0
 M65158DZ-HM|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 M65159DZ-HM|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 M65302|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
-M65350DZ-HM|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M65350DZ-HM|MotorHelix|MotorHelix|Honda|1:64||0|0|0||||0
 M65351DZ-HM|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 MH033RA|MotorHelix|MotorHelix|Alfa Romeo|1:18||1|0|0||||0
 SP109|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
@@ -108180,10 +108180,10 @@ HJ641090ABK|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
 HJ641090AW|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
 HJ642020AS|Hobby Japan|Hobby Japan|Honda|1:64||0|0|0||||0
 HJ642020AW|Hobby Japan|Hobby Japan|Honda|1:64||0|0|0||||0
-HJ642090BE|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
-HJ642090BK|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
+HJ642090BE|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
+HJ642090BK|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ642090MBK|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
-HJ642090W|Hobby Japan|Hobby Japan|Toyota|1:64||0|0|0||||0
+HJ642090W|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ643020BW|Hobby Japan|Hobby Japan|Honda|1:64||0|0|0||||0
 HJ643020BY|Hobby Japan|Hobby Japan|Honda|1:64||0|0|0||||0
 HJ645020ABL|Hobby Japan|Hobby Japan|Honda|1:64||0|0|0||||0
@@ -108777,7 +108777,7 @@ IN64-LBWKRX7-15-SDCC26|Inno64|Inno64|Mazda|1:64||0|0|0||||0
 IN64-MGP19-R3202|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R32-TS91|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R34GTT-HKIMX22|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-R35N-APAXPO-TASHK25|Inno64|Inno64|Nissan|1:64||0|0|0||||0
+IN64-R35N-APAXPO-TASHK25|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R35SL-HEC25|Inno64|Inno64|Nissan|1:64||0|0|0||||0
 IN64-S13PV3-TASMY26|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-S14B-RBS15|Inno64|Inno64|Nissan|1:64||1|0|0||||0
@@ -109362,7 +109362,7 @@ PR640282|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
 PR640363|Pop Race|Pop Race|Subaru|1:64||1|0|0||||0
 PR640447|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
 PR640517|Pop Race|Pop Race|Shelby|1:64||1|0|0||||0
-PR640556|Pop Race|Pop Race|Mercedes-AMG|1:64||1|0|0||||0
+PR640556|Pop Race|Pop Race|Mercedes-AMG|1:64||0|0|0||||0
 PR640596|Pop Race|Pop Race|Toyota|1:64||0|0|0||||0
 PR640600|Pop Race|Pop Race|Mercedes-AMG|1:64||0|0|0||||0
 RAC262|IXO Modern Rally Cars|IXO Models|BMW|1:43||1|0|0||||0
@@ -109431,7 +109431,7 @@ SG407|Spark|Spark|Porsche|1:43||1|0|0||||0
 SG501|Spark|Spark|Porsche|1:43||1|0|0||||0
 SP470|Spark|Spark|Mercedes-AMG|1:43||1|0|0||||0
 T43-023-21MGP95|HOBBY43|Tarmac Works|Mercedes-AMG|1:43||0|0|0||||0
-T64-032-18NUR912|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64-032-18NUR912|HOBBY64|Tarmac Works|Porsche|1:64||0|0|0||||0
 T64-032-911|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64-055-87JGTC05|HOBBY64|Tarmac Works|Mitsubishi|1:64||1|0|0||||0
 T64-059-22GTM22|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
@@ -112180,7 +112180,7 @@ IG4199|Ignition Model|Ignition Model|Nissan|1:18||0|0|0||||0
 IN64-EF9-JDM06|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-NSXR-WHI|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-R34VS-TASKL24|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-R35N-APAEXPO-TASHK25|Inno64|Inno64|Nissan|1:64||0|0|0||||0
+IN64-R35N-APAEXPO-TASHK25|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 JLBT020|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLCP7216|Johnny Lightning|Johnny Lightning|Mitsubishi|1:64||1|0|0||||0
 JV9110|Atlas Editions|Atlas Editions|Scania|1:76||1|0|0||||0
