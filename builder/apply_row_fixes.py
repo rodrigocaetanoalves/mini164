@@ -4,6 +4,7 @@
 Reads a csv with code, field, old, new. Fields:
   maker  the one-name maker list (column bs, publish field 3)
   scale  column sc and publish field 5
+  released  1 or 0: column s and publish field 7
   photo  old 1, new empty: takes the picture off a row whose picture is not in the images index
          (put there before the index was kept; for all others use remove_photos.py)
   note   new empty: takes the row out of the detail note (snote); old is a phrase the note must hold
@@ -21,7 +22,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
 
-PUB = {'maker': 2, 'scale': 4}
+PUB = {'maker': 2, 'scale': 4, 'released': 6}
 
 
 def main():
@@ -52,12 +53,19 @@ def main():
         i = index[code]
         if field in PUB:
             parts = lines[line_of[code]].split('|')
-            if len(parts) != 13 or parts[PUB[field]] != old:
+            # the publish file may already hold the right released value: the shelf is then brought in line
+            fine = (old, new) if field == 'released' else (old,)
+            if len(parts) != 13 or parts[PUB[field]] not in fine:
                 lib.die('%s: publish line %s is not %r' % (code, field, old))
             if field == 'maker':
                 if cols['bs']['v'][i] != [old] or new not in makers:
                     lib.die('%s: maker is %r, or %r is not a known maker' % (code, cols['bs']['v'][i], new))
                 cols['bs']['v'][i] = [new]
+            elif field == 'released':
+                dic, vals = cols['s']['d'], cols['s']['v']
+                if sorted([old, new]) != ['0', '1'] or dic[vals[i]] != int(old):
+                    lib.die('%s: released is not %r' % (code, old))
+                vals[i] = dic.index(int(new))
             else:
                 dic, vals = cols['sc']['d'], cols['sc']['v']
                 if i in scale_gaps or dic[vals[i]] != old or new not in dic:

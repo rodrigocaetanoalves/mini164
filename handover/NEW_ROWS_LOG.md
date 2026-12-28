@@ -10981,3 +10981,9 @@ Rollback: revert the pull request.
 Shelf 145,682 to 145,781. Hot Wheels: 61 mainline cars of 2027 and one of 2026, each number and car the same in two lists; six five-packs of 2027 and one of 2026 (HW27-JPP87 has one source). The 2027 ones are not released yet. Matchbox: 20 five-packs and 10 sets of eight, numbers from one collectors' site. All packs are sets. No pictures. Two Matchbox pack names are used twice, so JJP27, JBX27, JJP30 and JBX25 name one of their cars in the title. List: handover/batch41/batch41_rows.csv.
 
 Rollback: revert the pull request.
+
+## 28 Dec 2026: batch 42, Asia: 72 pictures, 8 titles, 122 released marks
+
+Rows stay at 145,781. 72 pictures, each looked at against its row, no shop name on any (64B0268 left out: its picture is dark red, our title says orange). 8 titles corrected. Released marks changed only where shops were read again on 28 December: 110 to not released, 12 to released. The other 113 wait for a second reading. No member had any of these cars. apply_row_fixes.py can now change the released mark. Lists: handover/batch42/.
+
+Rollback: revert the pull request.
