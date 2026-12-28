@@ -10943,3 +10943,7 @@ Maker's own article numbers, each row from the maker's own page on wsi-models.co
 ## 28 Dec 2026: batch 36, 142 rows: IXO motorbikes, Premium X, IST Models, Herpa
 
 Maker's own numbers from the maker's own pages (handover/batch36/batch36_rows.csv): IXO Models motorbikes 96 (RAB, STB, BRB, CLB), Premium X 26, IST Models 12, Herpa Military 7 road vehicles, Herpa 1. 139 have the maker's picture, all looked at. Without a picture: PR0483 (none on its page), STB016 and STB025 (the maker's picture has "discontinued" printed on it). 320955 is announced, the rest released. No existing row changed. Rollback: revert the pull request; the database rows must then be deleted by hand.
+
+## 28 Dec 2026: pictures batch 38, 1,163 pictures for rows that had none
+
+Pictures for live rows of Asian and American makers, prepared by the Asia and USA sessions of batch 32 (codes: handover/pictures38/codes.txt; sources: asia_batch32_photos.csv and usa_batch32_photos.csv in the research folder). All looked at on contact sheets against the row's title. Left out: 212053304 (a garage playset, not the lorry) and M83516 (the car in the picture is dark green, the title says Midnight Purple). Nothing else in any row changed. Rollback: revert the pull request.
