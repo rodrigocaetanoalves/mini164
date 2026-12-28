@@ -39,11 +39,13 @@ await db.exec(mig("20261228210000_gift_days_kept.sql"));
 
 const from = (t) => { const w = [], p = []; const q = { select: () => q, eq: (c, v) => { p.push(v); w.push(`${c}=$${p.length}`); return q; }, insert: async () => ({ error: null }),
   maybeSingle: async () => { const r = (await db.query(`select * from ${t} where ${w.join(" and ")}`, p)).rows[0] ?? null; if (r?.current_period_end) r.current_period_end = r.current_period_end.toISOString(); return { data: r, error: null }; } }; return q; };
+const MISSING = () => ({ data: null, error: { code: "PGRST202" } });
 globalThis.__sb = { from, auth: { getUser: async () => ({ data: { user: { id: ME, email: "test@example.invalid" } }, error: null }) },
   rpc: async (f, a) => { if (f.startsWith("referral_")) return { data: null, error: { code: "PGRST202" } };
-    const k = Object.keys(a); try { const r = await db.query(`select public.${f}(${k.map((x, i) => `${x} => $${i + 1}`).join(",")}) v`, k.map((x) => x === "p_ent" && a[x] ? JSON.stringify(a[x]) : a[x])); const v = r.rows[0].v; return { data: v instanceof Date ? v.toISOString() : v, error: null }; } catch (e) { return { data: null, error: e }; } } };
-let calls = [], paddleDown = false;
+    const k = Object.keys(a); try { const r = await db.query(`select public.${f}(${k.map((x, i) => `${x} => $${i + 1}`).join(",")}) v`, k.map((x) => x === "p_ent" && a[x] ? JSON.stringify(a[x]) : a[x])); const v = r.rows[0].v; return { data: v instanceof Date ? v.toISOString() : v, error: null }; } catch (e) { return /does not exist/.test(e.message) && f.startsWith("gift_") ? MISSING() : { data: null, error: e }; } } };
+let calls = [], paddleDown = false, refuse = null;
 globalThis.fetch = async (u, o) => { const b = o.body && JSON.parse(o.body); calls.push([o.method, new URL(u).pathname, b]);
+  if (refuse && o.method === "PATCH") { assert.ok(o.signal, "has a time limit"); return Response.json({ error: { code: refuse[1] } }, { status: refuse[0] }); }
   if (paddleDown) return new Response('{"error":{"code":"x"}}', { status: 503 });
   if (u.endsWith("/transactions")) return Response.json({ data: { id: "txn_1", checkout: { url: "https://mymini164.com/pay?_ptxn=txn_1" } } });
   return Response.json({ data: {} }); };
@@ -61,7 +63,7 @@ const row = async (u = ME) => (await db.query("select * from entitlements where 
 const near = (a, b, ms = 5000) => assert.ok(Math.abs(+new Date(a) - +new Date(b)) < ms, `${a} is not near ${b}`);
 const GIFT = NOW + 20 * DAY;
 async function start(gift = true) {
-  calls = []; paddleDown = false; await db.exec("delete from entitlements; delete from billing_events; delete from private.gift_days");
+  calls = []; paddleDown = false; refuse = null; await db.exec("delete from entitlements; delete from billing_events; delete from private.gift_days");
   if (gift) await db.query("insert into entitlements(user_id,kind,provider,status,plan_code,current_period_end,cancel_at_period_end,reason,source_observed_at) values ($1,'subscription','admin','trialing','monthly',$2,true,'promo',$3)", [ME, iso(GIFT), iso(NOW - 10 * DAY)]);
 }
 const buy = async () => { await event("subscription.created", sub()); return event("subscription.activated", sub()); };
@@ -129,8 +131,22 @@ test("a message with a wrong signature is refused", async () => {
   const r = await webhook(new Request("https://x/", { method: "POST", body: "{}", headers: { "paddle-signature": "ts=1;h1=" + "0".repeat(64) } })); assert.equal(r.status, 400);
 });
 test("members cannot call the two database helpers", async () => {
-  for (const r of ["anon", "authenticated"]) assert.equal((await db.query("select has_function_privilege($1,'public.gift_days_due(text,text)','execute') or has_function_privilege($1,'public.gift_days_done(text,text)','execute') v", [r])).rows[0].v, false);
+  for (const r of ["anon", "authenticated"]) assert.equal((await db.query("select has_function_privilege($1,'public.gift_days_due(text,text)','execute') or has_function_privilege($1,'public.gift_days_done(text,text)','execute') or has_function_privilege($1,'public.gift_days_failed(text,text,text)','execute') v", [r])).rows[0].v, false);
+});
+const gd = async () => (await db.query("select * from private.gift_days")).rows[0];
+test("Paddle refuses for good: 200, no retries, written down as owed, the plan stands", async () => {
+  await start(); refuse = [403, "forbidden"]; const [c, b] = await event("subscription.activated", sub()); assert.equal(c, 200); assert.equal(b.gift, "owed");
+  assert.equal((await gd()).failed_why, "403 forbidden"); assert.equal((await row()).provider, "paddle"); refuse = null; await event("subscription.updated", sub()); assert.equal(patches().length, 1);
+});
+test("Paddle is busy or the plan is locked for a moment: tried again", async () => {
+  for (const r of [[429, "too_many_requests"], [400, "subscription_locked_processing"], [500, "x"]]) { await start(); refuse = r; const m = { id: "evt_l" + r[0] }; assert.equal((await event("subscription.activated", sub(), m))[0], 500); refuse = null; assert.equal((await event("subscription.activated", sub(), m))[1].gift, "kept"); }
+});
+test("a message from the same moment as the cancel does not revive the plan", async () => {
+  await start(); await buy(); const at = Date.now() + 1000; await event("subscription.canceled", sub({ status: "canceled", current_billing_period: null }), { at }); await event("subscription.updated", sub(), { at }); assert.equal((await row()).provider, "admin");
+});
+test("an old message that is set aside moves nothing", async () => {
+  await start(); await event("subscription.created", sub()); const [, b] = await event("subscription.updated", sub(), { at: NOW - DAY }); assert.equal(b.outcome, "stale"); assert.equal(patches().length, 0);
 });
 test("rollback puts the database back, and payments still work", async () => {
-  await start(); await db.exec(mig("20261228210000_gift_days_kept_rollback.sql")); await event("subscription.created", sub()); assert.equal((await row()).provider, "paddle"); await db.exec(mig("20261228210000_gift_days_kept.sql"));
+  await start(); await db.exec(mig("20261228210000_gift_days_kept_rollback.sql")); assert.equal((await event("subscription.activated", sub()))[0], 200); assert.equal((await row()).provider, "paddle"); await db.exec(mig("20261228210000_gift_days_kept.sql"));
 });

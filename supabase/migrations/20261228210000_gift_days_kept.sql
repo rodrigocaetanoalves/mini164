@@ -16,9 +16,12 @@ create table if not exists private.gift_days (
   extend_to timestamptz not null,
   created_at timestamptz not null default now(),
   extended_at timestamptz,
+  failed_at timestamptz,          -- the payment company refused for good: the days are owed, to be added by hand
+  failed_why text,
   restored_at timestamptz,
   primary key (user_id, provider, subscription_id)
 );
+create index if not exists gift_days_by_subscription on private.gift_days (provider, subscription_id);
 alter table private.gift_days enable row level security;
 revoke all on private.gift_days from public;
 
@@ -30,8 +33,8 @@ begin
   begin
     if old.provider = 'admin' and new.provider in ('paddle','google_play')
        and old.status in ('active','trialing','past_due') and old.current_period_end > now() then
-      -- a message older than the one that gave the gift back must not bring the stopped plan to life
-      if new.source_observed_at < old.source_observed_at and exists (select 1 from private.gift_days d
+      -- a message no newer than the one that gave the gift back must not bring the stopped plan to life
+      if new.source_observed_at <= old.source_observed_at and exists (select 1 from private.gift_days d
            where d.user_id = old.user_id and d.provider = new.provider
              and d.subscription_id = new.provider_subscription_id and d.restored_at is not null) then
         return old;
@@ -70,7 +73,7 @@ create or replace function public.gift_days_due(p_provider text, p_subscription_
 language sql stable security definer set search_path to '' as $$
   select d.extend_to from private.gift_days d
    where d.provider = p_provider and d.subscription_id = p_subscription_id
-     and d.extended_at is null and d.restored_at is null and d.extend_to > now()
+     and d.extended_at is null and d.failed_at is null and d.restored_at is null and d.extend_to > now()
    order by d.created_at limit 1
 $$;
 create or replace function public.gift_days_done(p_provider text, p_subscription_id text) returns void
@@ -78,5 +81,10 @@ language sql security definer set search_path to '' as $$
   update private.gift_days d set extended_at = now()
    where d.provider = p_provider and d.subscription_id = p_subscription_id and d.extended_at is null
 $$;
-revoke all on function public.gift_days_due(text,text), public.gift_days_done(text,text) from public, anon, authenticated;
-grant execute on function public.gift_days_due(text,text), public.gift_days_done(text,text) to service_role;
+create or replace function public.gift_days_failed(p_provider text, p_subscription_id text, p_why text) returns void
+language sql security definer set search_path to '' as $$
+  update private.gift_days d set failed_at = now(), failed_why = left(p_why, 200)
+   where d.provider = p_provider and d.subscription_id = p_subscription_id and d.extended_at is null
+$$;
+revoke all on function public.gift_days_due(text,text), public.gift_days_done(text,text), public.gift_days_failed(text,text,text) from public, anon, authenticated;
+grant execute on function public.gift_days_due(text,text), public.gift_days_done(text,text), public.gift_days_failed(text,text,text) to service_role;

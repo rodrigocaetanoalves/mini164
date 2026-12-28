@@ -96,9 +96,11 @@ export async function handler(req: Request): Promise<Response> {
       const { userId, warning } = await resolveUser(sub.customer_id, sub.custom_data);
       if (!userId) return Response.json({ outcome: await apply(null, null), warning });
       const outcome = await apply(userId, entitlementPayload(sub, await planOf(sub.items), occurred));
-      const gift = await keepGiftDays(sub, eventType, {
-        due: async (id) => { const { data: at, error } = await admin.rpc('gift_days_due', { p_provider: 'paddle', p_subscription_id: id }); if (error) throw error; return at; },
+      // not for a message the database set aside (an old one, or another provider's plan stands)
+      const gift = outcome !== 'applied' && outcome !== 'duplicate' ? null : await keepGiftDays(sub, eventType, {
+        due: async (id) => { const { data: at, error } = await admin.rpc('gift_days_due', { p_provider: 'paddle', p_subscription_id: id }); if (error && referralsNotInstalled(error)) return null; if (error) throw error; return at; },
         move: async (id, at) => { await paddleApi(key!).moveNextPayment(id, at); },
+        refused: async (id, why) => { const { error } = await admin.rpc('gift_days_failed', { p_provider: 'paddle', p_subscription_id: id, p_why: why }); if (error) throw error; },
         done: async (id) => { const { error } = await admin.rpc('gift_days_done', { p_provider: 'paddle', p_subscription_id: id }); if (error) throw error; },
       });
       if (gift === 'failed') return new Response('free days not added yet', { status: 500 });   // the plan is stored; Paddle sends this again
