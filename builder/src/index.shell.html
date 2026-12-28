@@ -2446,13 +2446,11 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
     
     <p class="gatenote" id="gateabout">Catalogue your diecast collection, at any scale.
       Tens of thousands of releases on file, with photographs, product codes, what a release is worth and how scarce it is, and a
-      private record of what you own, what you paid and what you are still looking for.</p>
+      record of what you own, what you paid and what you are still looking for.</p>
     
-    <p class="gatenote" id="gatenote">Your collection starts private, and stays private until you
-      choose otherwise: what you own, what you paid and your notes are yours alone. Other collectors
-      can find your profile and follow you; what they can see of your collection is your setting to
-      make. What you paid is never shown to anybody. No advertising, no analytics of our own, nothing sold to
-      anyone.</p>
+    <p class="gatenote" id="gatenote">Your collection starts public to signed-in collectors. You can
+      make it private at any time in Community, Privacy. What you paid and your notes are never shown
+      to another collector. No advertising, no analytics of our own, nothing sold to anyone.</p>
     
     <p class="gatelegal"><a href="./pricing/">Pricing</a> &middot;
       <a href="./privacy.html">Privacy notice</a> &middot;
@@ -3464,18 +3462,17 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       b.classList.toggle("on", b.dataset.tab === mode);
     /* THE SAME PROMISE THE MARKUP MAKES, because this line overwrites it on every mode
        change and a sentence corrected in one place and not the other is not corrected.
-       What it says has to be what the database does: a new collection is private and
-       shows nobody anything, and that stays true; "nobody else can ever see it" stopped
-       being true when the community arrived. See the privacy notice. */
+       What it says has to be what the database does: since 16 December 2026 a new
+       collection starts public to signed-in members (user_privacy.collection_visibility),
+       and what was paid and the notes are never sent to anybody else. See the privacy
+       notice. */
     txt(g("gatenote"), up
-      ? "Your collection is private from the moment you make it, and stays private until "
-        + "you choose otherwise. Other collectors can find your profile and follow you; "
-        + "what they can see of your collection is your setting to make. What you paid is "
-        + "never shown to anybody."
-      : "Your collection starts private, and stays private until you choose otherwise: "
-        + "what you own, what you paid and your notes are yours alone. Other collectors "
-        + "can find your profile and follow you; what they can see of your collection is "
-        + "your setting to make. What you paid is never shown to anybody.");
+      ? "Your collection starts public: other signed-in collectors can see what you own. "
+        + "You can make it private at any time in Community, Privacy. What you paid and your "
+        + "notes are never shown to another collector."
+      : "Your collection starts public to signed-in collectors. You can make it private at "
+        + "any time in Community, Privacy. What you paid and your notes are never shown to "
+        + "another collector.");
     say("");
     /* PUT THE CURSOR SOMEWHERE USEFUL, BUT NOT ON TOP OF SOMEBODY ALREADY TYPING.
        Switching between Sign in and Create account swaps the fields over, and the
