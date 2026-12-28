@@ -3018,7 +3018,9 @@ let _numCache = new WeakMap();
 
 let _hayWarmed = false;
 let _words = null, _wordsPart = [], _tails = null;
+let _warmRun = 0, _warmAgain = 0;   // the shop prices arrive after start-up and clear all this: prepare it again, or the first search pays for it
 function clearSearchCache(){ _hayCache = new WeakMap(); _words = null; _wordsPart = []; _tails = null; _qPlan = null; _hayWarmed = false;
+  if(_warmRun){ _warmRun++; clearTimeout(_warmAgain); _warmAgain = setTimeout(() => warmSearchCache(0), 500); }
   
 
   _numCache = new WeakMap();
@@ -3088,20 +3090,25 @@ function _hayFor(d){
 /* EVERY-WORD SEARCH (28 Dec 2026). "ford mustang 1967" finds a car when each typed word is found in it,
    in any order. The rule, the same for the website and both apps:
    1. Plain text: lower case, accents and apostrophes dropped, "&" becomes "and", everything else that is
-      not a letter or a digit becomes a space. The car's text is what search already read, plus its two years.
+      not a letter or a digit becomes a space. Before that, a scale is made one word ("1:64", "1/64" and
+      "1-64" are 1x64) and a race number is spelt out ("#23" is no 23). The car's text is what search
+      already read, plus its two years.
    2. A typed word loses its hyphens, dots and slashes ("GT-R" is gtr). Digits only, with a mark between
-      them ("1:64", "2.5"), stay as neighbours and must be found as those neighbours.
+      them ("2.5"), stay as neighbours and must be found as those neighbours.
    3. A typed word is found when it starts a word of the car, or is two or more whole neighbouring words
       run together ("gtr" finds "GT-R", "landcruiser" finds "Land Cruiser"). A word that starts with a
       digit may also start straight after a letter ("34" finds "R34"), and so may a word of three or more
       characters that starts with a letter and ends with a digit ("r34" finds "BNR34"). A word that ends
-      with a digit must not be followed by another digit ("f1" does not find "F12").
+      with a digit must not be followed by another digit ("f1" does not find "F12"), and a single digit
+      must be a whole word ("formula 1" does not find every 1:64 Formula E car).
    4. A maker's name of two or more words, typed among others, must be found as that whole name ("mini gt
       porsche" does not find a Minichamps Porsche GT3).
    Number, barcode, retired-number and maker-name searches keep their own rules and never reach this. */
 function plainWords(t){
   let s = String(t == null ? "" : t).toLowerCase();
   if(s.includes("&")) s = s.replace(/&/g, " and ");
+  if(s.includes("#")) s = s.replace(/#(?=[0-9])/g, " no ");
+  s = s.replace(/(^|[^0-9a-z])1 ?[:\/-] ?([0-9]{1,3})(?![0-9a-z])/g, "$1 1x$2 ");
   if(/[^\x00-\x7f]/.test(s)) s = s.replace(/[\u00a0\u00d7\u2010-\u2015\u201c\u201d\u2026\u2605]/g, " ");   // the common marks, quickly
   if(/[^\x00-\x7f]/.test(s)){
     s = s.normalize("NFKD").replace(/[\u0300-\u036f\u2018\u2019\u02bc]/g, "").replace(/\u00df/g, "ss").toLowerCase();
@@ -3141,7 +3148,7 @@ function typedWords(t){
     const parts = plainWords(raw); if(!parts) continue;
     if(/^[0-9]+( [0-9]+)+$/.test(parts)){ out.push({w: parts, near: " " + parts + " "}); continue; }
     const w = parts.replace(/ /g, "");
-    out.push({w, near: null, dig9: /[0-9]$/.test(w), inner: /^[0-9]/.test(w) || /^[a-z].+[0-9]$/.test(w),
+    out.push({w, near: null, dig9: /[0-9]$/.test(w), one: /^[0-9]$/.test(w), inner: /^[0-9]./.test(w) || /^[a-z].+[0-9]$/.test(w),
               run: w.length > 1 && !/^[0-9]+$/.test(w)
                 ? new RegExp(" " + Array.from(w).join(" ?") + " ", "gu") : null});
   }
@@ -3149,6 +3156,7 @@ function typedWords(t){
 }
 function _startsWord(W, i, t){
   const before = W.charCodeAt(i - 1), after = W.charCodeAt(i + t.w.length);
+  if(t.one) return before === 32 && after === 32;
   return (before === 32 || (t.inner && before > 57)) && !(t.dig9 && after >= 48 && after <= 57);
 }
 function _wordHit(W, t){
@@ -5702,7 +5710,7 @@ let _qDraw=0;
 $("#q").oninput=e=>{ q=e.target.value.trim(); document.getElementById("qclear").classList.toggle("on",!!q);
   if(q && (view==="stats"||view==="value")){ setView("all"); return; }
   // Draw once the typing pauses, not on every letter: on a slow phone each draw holds the keyboard up.
-  clearTimeout(_qDraw); _qDraw=setTimeout(()=>{ render(); paintFilters(); }, 120); };
+  clearTimeout(_qDraw); _qDraw=setTimeout(()=>{ render(); paintFilters(); }, 250); };
 document.getElementById("qclear").onclick=()=>{ clearTimeout(_qDraw); q=""; $("#q").value=""; document.getElementById("qclear").classList.remove("on"); $("#q").focus(); render(); };
 $("#marque").onchange=e=>{ marque=e.target.value; render(); };
 $("#sort").onchange=e=>{ sort=e.target.value; render(); };
@@ -7157,23 +7165,24 @@ let photosQueued = false;
 
 
 
-function warmSearchCache(from, deadline){
-  if(_hayWarmed) return;
+function warmSearchCache(from, deadline, run){
+  if(_hayWarmed || (from && run !== _warmRun)) return;
+  if(!from) run = ++_warmRun;
   const now = () => (typeof performance === "object" ? performance.now() : Date.now());
   const start = now();
   const budget = deadline && typeof deadline.timeRemaining === "function"
     ? Math.max(10, Math.min(20, deadline.timeRemaining())) : 10;
   let i = from || 0;
-  if(!_words && (_wordsPart.of !== DATA || _wordsPart.length !== i)){ i = 0; _wordsPart = []; _wordsPart.of = DATA; }
+  if(!_words && (_wordsPart.of !== DATA || _wordsPart.length !== i)){ i = from = 0; _wordsPart = []; _wordsPart.of = DATA; }
   for(; i < DATA.length; i++){
     if(!_words) _wordsPart.push(_wordsOf(DATA[i])); else _hayFor(DATA[i]);
-    if((i & 255) === 0 && i > (from || 0) && now() - start > budget) break;
+    if((i & 255) === 0 && i > (from || 0) && now() - start > budget){ i++; break; }
   }
   if(i >= DATA.length){ _hayWarmed = true; if(!_words) _wordsAll(); return; }
   if(typeof requestIdleCallback === "function")
-    requestIdleCallback(dl => warmSearchCache(i, dl), {timeout:2000});
-  else if(typeof requestAnimationFrame === "function") requestAnimationFrame(() => warmSearchCache(i));
-  else setTimeout(() => warmSearchCache(i), 16);
+    requestIdleCallback(dl => warmSearchCache(i, dl, run), {timeout:2000});
+  else if(typeof requestAnimationFrame === "function") requestAnimationFrame(() => warmSearchCache(i, null, run));
+  else setTimeout(() => warmSearchCache(i, null, run), 16);
 }
 
 function queuePhotos(){
