@@ -13983,11 +13983,17 @@ function loadPrices(){
     if(!applyPrices(j)){ _pricesReady(); return; }
     PRICES_READY=true;
     try{
-      if(typeof clearSearchCache==="function") clearSearchCache();
+      /* Not clearSearchCache(): what search reads and what the maker, range and marque lists count do not
+         depend on a price, so making them all again only froze the page, a second or more on a phone
+         (measured 29 Dec 2026). Only the scale counts do, and only while the list is "in stock".
+         builder/test_price_freeze.mjs fails if one of the others starts to read a price. */
+      if(typeof clearBadgeCache==="function") clearBadgeCache();
+      if(typeof scheduleBadgeCheck==="function") scheduleBadgeCheck();
       const m=document.getElementById("mask");
       const openD=(m&&m.classList.contains("on")&&typeof OPEN_AT!=="undefined"&&OPEN_AT>-1)?current[OPEN_AT]:null;
       const deep=(typeof shownN!=="undefined"&&shownN>pageStep())||(window.scrollY||0)>600;
       recount();
+      if(view==="buy"&&typeof fillScales==="function") fillScales();
       if(!deep&&!openD) render();
       else{
         let ch=0;
