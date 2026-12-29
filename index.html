@@ -2224,7 +2224,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-b0a5314b2e72.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=669,DETAIL_VER="eaef0254c9e8",EXTRA_VER="eaedfdddb5f9";var CORE_URL="p/core-2f9912559238.js",CAT_VER="cd43267d4a04";</script>
+<script>var APP_URL="p/app-54876fef7511.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=669,DETAIL_VER="eaef0254c9e8",EXTRA_VER="eaedfdddb5f9";var CORE_URL="p/core-f293eaea17e7.js",CAT_VER="faab92e501b0";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
@@ -3130,7 +3130,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   const KEEP = "m164-app", NOKEEP = "m164-nokeep";
   try{ if(typeof CORE_URL !== "string" && window.caches) caches.delete(KEEP).catch(() => {}); }catch(e){}
   const keepOn = () => { try{
-    return typeof CORE_URL === "string" && typeof CAT_VER === "string" && !!window.caches && !!crypto.subtle && !sessionStorage.getItem(NOKEEP);
+    return typeof CORE_URL === "string" && typeof CAT_VER === "string" && !!window.caches && !!crypto.subtle && !sessionStorage.getItem(NOKEEP) && window.name !== NOKEEP;
   }catch(e){ return false; } };
   const printOf = async raw => [...new Uint8Array(await crypto.subtle.digest("SHA-256", raw))].slice(0, 6)
     .map(x => x.toString(16).padStart(2, "0")).join("");
@@ -3175,7 +3175,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         new Promise(r => setTimeout(() => { late = true; r(null); }, 6000))]);
       if(!cat) return "";
       let code = await Promise.race([            // the browser's store can stop answering at this read too
-        (async () => checked(await cat[0].match(CORE_URL), coreVer()))(),
+        (async () => { const hit = await cat[0].match(CORE_URL), text = await checked(hit, coreVer());
+          if(hit && !text) await cat[0].delete(CORE_URL);       // damaged: a new one is kept after this visit
+          return text; })(),
         new Promise(r => setTimeout(() => r(null), 4000))]);
       if(code === null) return "";
       if(!code){
@@ -3202,7 +3204,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     }catch(e){}
   }
   async function dropKept(){                    // the kept copy did not run: load this page again without it
-    try{ sessionStorage.setItem(NOKEEP, "1"); }catch(e){ return; }
+    /* If the browser refuses that note, the tab's own name carries it: it outlasts a reload too. Without
+       a note the page must still not go on, because the kept copy has already run part-way in it and
+       the whole file would stop on names it has used (Grok's review, 29 Dec 2026). */
+    try{ sessionStorage.setItem(NOKEEP, "1"); }catch(e){ window.name = NOKEEP; }
     try{ await Promise.race([caches.delete(KEEP), new Promise(r => setTimeout(r, 2000))]); }catch(e){}
     location.reload();
     await new Promise(() => {});
@@ -3253,16 +3258,27 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      connection, a lift, a tunnel, a server closing a connection under load: all of
      them are a retry away. Three attempts, backing off, and only then the message. */
   let attempt = 0;
+  /* Once an early download has failed or stopped moving, every later try has the same eight second
+     limit. A script tag has none, so on a line that stalls again the page would wait for ever: this
+     way the three tries end and the person gets the message with its button. */
+  let watched = false;
+  async function fetchAgain(){
+    const res = await fetchMoving(APP_URL + (attempt ? "?try=" + attempt : ""));
+    const code = res && await res.text();
+    if(!code) throw new Error("could not load the application");
+    return code;
+  }
   function loadApp(){
     if(appReady) return appReady;
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
       let last = null, code = await (early || keptApp());
-      early = null;
       if(code && code.text) code = await code.text().catch(() => "");
+      if(early && !code) watched = true;
+      early = null;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
-        try{ const c = code; code = ""; await fetchAppOnce(c); setTimeout(keepApp, 8000); return; }
+        try{ const c = code || (watched ? await fetchAgain() : ""); code = ""; await fetchAppOnce(c); setTimeout(keepApp, 8000); return; }
         catch(e){ last = e; if(window.__M164_CAT) await dropKept(); }
       }
       appReady = null;                        // so a later sign-in may try again
