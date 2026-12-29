@@ -3289,7 +3289,10 @@ function deconfuse(t){
 
 /* OLD NUMBERS (29 Dec 2026). When a car's number changes, CAT_ALIAS keeps the old one, and a member may
    well type it from the box or an old list. Typed whole, with or without its marks ("64442-A-01",
-   "64442a01"), it finds the car under its number of today. Old number without marks -> numbers of today. */
+   "64442a01"), it finds the car under its number of today. Old number without marks -> numbers of today.
+   The start of an old number finds it too, once five characters with a digit among them are typed
+   ("64442-A", "AD701"), so the car does not vanish while the last characters are still to come. Words
+   ("porsche") and short numbers never reach this. */
 let _oldNums = null;
 function oldNumberCars(typed){
   if(typeof CAT_ALIAS !== "object" || !CAT_ALIAS) return null;
@@ -3299,9 +3302,17 @@ function oldNumberCars(typed){
       const a = deconfuse(k.toLowerCase()).replace(/[^a-z0-9]/g, ""); if(!a) continue;
       const have = m.get(a); have ? have.add(CAT_ALIAS[k]) : m.set(a, new Set([CAT_ALIAS[k]]));
     }
-    _oldNums = {of: CAT_ALIAS, m};
+    _oldNums = {of: CAT_ALIAS, m, keys: [...m.keys()].sort()};
   }
-  return _oldNums.m.get(typed) || null;
+  const {m, keys} = _oldNums;
+  if(typed.length < 5 || !/[0-9]/.test(typed)) return m.get(typed) || null;
+  let lo = 0, hi = keys.length, out = null;
+  while(lo < hi){ const mid = (lo + hi) >> 1; if(keys[mid] < typed) lo = mid + 1; else hi = mid; }
+  for(let i = lo; i < keys.length && keys[i].startsWith(typed); i++){
+    out = out || new Set();
+    for(const n of m.get(keys[i])) out.add(n);
+  }
+  return out;
 }
 let _qPlan = null;
 function queryPlan(){
