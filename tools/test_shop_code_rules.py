@@ -24,9 +24,28 @@ ROWS = [
     row("PR640004", "Pop Race", "Honda NSX White", "1:64", "Honda"),
     row("437142408", "Minichamps", "BMW M235i No.308", "1:43", "BMW"),
     row("28190-A", "Greenlight", "2017 Dodge Challenger SXT Plus", "1:64", "Dodge"),
+    # rows with our letters in front, and other makers' rows with the same bare number (29 Dec 2026)
+    row("HER-020190", "Herpa", "BMW 3er Touring E46 silver", "1:87", "BMW"),
+    row("ERT-45900", "ERTL", "John Deere 561R Round Baler with Bale", "1:16", "John Deere"),
+    row("45900", "Ebbro", "Honda S800 Coupe 1966 Yellow", "1:43", "Honda"),
+    row("MOTORMAX-73601", "Motor Max", "Chrysler Howler Yellow", "1:64", "Chrysler"),
+    row("73601", "AUTOart", "Jaguar E-Type Roadster Series I 3.8 (Red)", "1:18", "Jaguar"),
+    row("JADA-36755", "Jada", "Fast & Furious 2011 Bugatti Veyron White (36755)", "1:32", "Bugatti"),
+    row("36755", "Brekina", 'Mercedes Benz O 309 "DB Rufbus", Green/white', "1:87", "Mercedes-Benz"),
+    row("JADA-38362", "Jada", "F&F Twin Pack - Johnny's Honda S2000 & Jesse's VW Jetta", "1:32", "Volkswagen"),
+    row("38362", "American Diorama", '"Race Day" Two Diecast Figures Set 4 for 1/43 Scale Models', "1:43", "Other"),
+    row("JADA-38363", "Jada", "F&F Twin Pack - Suki's Honda S2000 & Orange JLS Mazda RX-7", "1:32", "Honda"),
+    row("38363", "American Diorama", '"Race Day" Two Diecast Figures Set 5 for 1/43 Scale Models', "1:43", "Other"),
+    row("MAJORETTE-8504103000-ISUZU-NPR-WITH-MAZDA-RX-7-FD3S", "Majorette", "Isuzu NPR with Mazda RX-7 FD3S", None, "Isuzu"),
+    row("4715F", "Sun Star", "Lincoln Continental Mk3 Open Convertible Elvis Presley Red 1958", "1:18", "Lincoln"),
+    row("SS-4715F", "Sun Star", "1958 Lincoln Continental Mk3 Open Convertible Elvis Presley", "1:18", "Lincoln"),
+    row("MAJORETTE-212051031-HONDA-CIVIC-TYPE-R-EK9-WHITE", "Majorette", "Honda Civic TYPE R EK9", None, "Honda"),
+    row("MAJORETTE-212051031-NISSAN-SKYLINE-GT-R-R34-BLUE", "Majorette", "Nissan Skyline GT-R (R34)", None, "Nissan"),
+    row("MAJORETTE-212051031-NISSAN-CEFIRO-A31-GREEN", "Majorette", "Nissan Cefiro A31", None, "Nissan"),
 ]
+LETTERS = {"Herpa": ["HER"], "ERTL": ["ERT"], "Motor Max": ["MOTORMAX", "MMX"], "Jada": ["JADA", "JAD"], "Majorette": ["MAJORETTE", "MAJ"], "Sun Star": ["SS"]}
 CAT = {r["n"] for r in ROWS}
-R = sr.Rules(ROWS, {"AW-64512-B-05": "AWSP196B"}, {"4895183667449": "PR640001"}, CAT)
+R = sr.Rules(ROWS, {"AW-64512-B-05": "AWSP196B"}, {"4895183667449": "PR640001"}, CAT, LETTERS)
 
 
 def prod(title, sku="", vendor="", variants=None, **k):
@@ -83,6 +102,112 @@ class Judge(unittest.TestCase):
 
     def test_description_is_never_used(self):
         self.no(prod("Honda NSX White", "", "Pop Race", body_html="Code PR640004"), "")
+
+
+class BareNumber(unittest.TestCase):
+    """A row with our letters in front, and the maker's bare number in the shop."""
+    def test_the_number_inside_our_code(self):
+        self.assertEqual(sr.bare_number("HER-020190", ["HER"]), "020190")
+        self.assertEqual(sr.bare_number("MOTORMAX-73601", ["MOTORMAX", "MMX"]), "73601")
+        self.assertEqual(sr.bare_number("MAJORETTE-212051031-HONDA-CIVIC-TYPE-R-EK9-WHITE", ["MAJORETTE"]), "212051031")
+        self.assertEqual(sr.bare_number("BB-18-26032YL", ["BB"]), "1826032YL")
+        self.assertEqual(sr.bare_number("HERALD-1", ["HER"]), "")         # letters, then neither hyphen nor digit
+        self.assertEqual(sr.bare_number("S8454", ["HER"]), "")
+
+    def test_reaches_the_row_only_when_the_maker_is_named(self):
+        self.assertEqual(R.judge(prod("Herpa BMW 3er Touring E46 silver 1:87", "020190")), ("HER-020190", "P", ""))
+        self.assertEqual(R.judge(prod("BMW 3er Touring E46 silver 1:87", "HERPA 020190", "Herpa")), ("HER-020190", "P", ""))
+        self.assertEqual(R.judge(prod("John Deere 561R Round Baler w/ Bale Diecast 1:16 Scale Model - ERTL 45900", "X1")),
+                         ("ERT-45900", "P", ""))
+        self.assertEqual(R.judge(prod("BMW 3er Touring E46 silver 1:87", "020190"))[2], "maker")     # nobody named
+        self.assertEqual(R.judge(prod("Wiking BMW 3er Touring E46 silver 1:87", "020190", "Wiking"))[0], None)
+        self.assertEqual(R.judge(prod("Herpa Audi A4 Avant blue 1:87", "020190"))[2], "name")
+
+    def test_the_other_makers_car_with_the_number_is_not_ours(self):
+        # an Ebbro Honda sold under 45900 (written EB45900) is not the ERTL baler ERT-45900
+        k, rule, why = R.judge(prod("Ebbro Honda S800 Coupe 1966 Yellow 1:43", "EB45900", "Ebbro"))
+        self.assertEqual((k, rule), ("45900", "D"))
+
+    def test_a_car_held_twice_stays_with_the_rule_that_found_it_before(self):
+        p = prod("Lincoln Continental Mk3 Open Convertible Elvis Presley Red 1958 1:18 Scale Diecast Car - Sun Star", "SUN-4715F")
+        self.assertEqual(R.judge(p), ("4715F", "D", ""))
+
+    def test_a_shared_number_needs_the_name(self):
+        self.assertEqual(R.judge(prod("Majorette Honda Civic Type R EK9 white", "212051031")),
+                         ("MAJORETTE-212051031-HONDA-CIVIC-TYPE-R-EK9-WHITE", "P", ""))
+        self.assertEqual(R.judge(prod("Majorette Premium Cars", "212051031"))[2], "shared number, the name does not pick one")
+        self.assertEqual(R.judge(prod("Majorette Nissan 1:64", "212051031"))[0], None)                 # two Nissans
+        # an assortment number with one row only: the name must still fit in full (ours has a Mazda on the lorry)
+        self.assertEqual(R.judge(prod("Majorette JDM Legends Tuning Transporter Isuzu NPR + Honda S2000 1:64", "8504103000"))[2],
+                         "name")
+        self.assertEqual(R.judge(prod("Majorette Isuzu NPR with Mazda RX-7 FD3S 1:64", "8504103000"))[1], "P")
+
+
+class GiveWay(unittest.TestCase):
+    """The four rows AGR Models had on other makers' cars on 28 Dec 2026, and what must not move."""
+    def setUp(self):
+        sr._R["r"] = R
+        sr.MADE.clear()
+        del sr.GAVE_WAY[:]
+        rp.RULES_MADE.clear()
+        rp.FX_SHOPS["T"] = ("t.test", "GBP")
+        fill = [prod("Filler %d" % i, "Z%d" % i, handle="f%d" % i) for i in range(40)]
+        self.products = fill + [
+            prod("MotorMax Chrysler Howler Yellow (1/64)", "73601", "MotorMax", handle="howler"),
+            prod("Jada Fast & Furious 2011 Bugatti Veyron White (1:32 Scale) (36755)", "36755", "Jada", handle="veyron"),
+            prod("Jada F&F Twin Pack - Johnny's Honda S2000 & Jesse's VW Jetta (1:32)", "38362", "Jada", handle="twin1"),
+            prod("Jada F&F Twin Pack - Suki's Honda S2000 & Orange JLS Mazda RX-7 (1:32)", "38363", "Jada", handle="twin2"),
+            prod("Ebbro Honda S800 Coupe 1966 Yellow 1:43", "45900", "Ebbro", handle="honda")]
+        self.prev = {"products": 45, "in": {c: [9.99, "https://t.test/products/" + h, 9.99] for c, h in
+                                            (("73601", "howler"), ("36755", "veyron"), ("38362", "twin1"), ("38363", "twin2"))}}
+        self.old = rp.crawl, rp.brand_matcher
+        rp.crawl = lambda *a: self.products
+        rp.brand_matcher = None
+
+    def tearDown(self):
+        rp.crawl, rp.brand_matcher = self.old
+        del rp.FX_SHOPS["T"]
+        os.environ.pop("SHOP_CODE_RULES", None)
+
+    def read(self, prev=None):
+        e, _ = rp.read_shop("T", "t.test", "GBP", CAT, {}, {"shops": {"T": self.prev if prev is None else prev}}, "2026-12-29", None,
+                            lambda p, u: [p, u, p])
+        return e
+
+    def test_the_named_maker_wins_and_the_saved_price_is_let_go(self):
+        e = self.read()
+        for wrong in ("73601", "36755", "38362", "38363"):
+            self.assertNotIn(wrong, e["in"])
+            self.assertNotIn(wrong, e["out"])
+        self.assertTrue(e["in"]["MOTORMAX-73601"][1].endswith("/howler"))
+        self.assertTrue(e["in"]["JADA-36755"][1].endswith("/veyron"))
+        # the twin packs leave the figure sets, but a pack is not tied to a row by this module
+        self.assertNotIn("JADA-38362", e["in"])
+        self.assertEqual(sr.MADE["T"], {"MOTORMAX-73601": "P", "JADA-36755": "P"})
+
+    def test_the_same_on_a_first_read(self):
+        e = self.read({})
+        self.assertNotIn("73601", e["in"])
+        self.assertIn("MOTORMAX-73601", e["in"])
+
+    def test_the_right_maker_on_the_exact_number_stays(self):
+        self.assertTrue(self.read()["in"]["45900"][1].endswith("/honda"))
+        self.products.append(prod("AUTOart Jaguar E-Type Roadster Series I 3.8 Red 1:18", "73601", "AUTOart", handle="jaguar"))
+        e = self.read()
+        self.assertTrue(e["in"]["73601"][1].endswith("/jaguar"))
+        self.assertTrue(e["in"]["MOTORMAX-73601"][1].endswith("/howler"))
+
+    def test_no_maker_named_changes_nothing(self):
+        self.products[40] = prod("Chrysler Howler Yellow (1/64)", "73601", "", handle="howler")
+        e = self.read()
+        self.assertTrue(e["in"]["73601"][1].endswith("/howler"))
+        self.assertNotIn("MOTORMAX-73601", e["in"])
+
+    def test_switched_off_nothing_gives_way(self):
+        os.environ["SHOP_CODE_RULES"] = "off"
+        e = self.read()
+        self.assertIn("73601", e["in"])
+        self.assertNotIn("MOTORMAX-73601", e["in"])
 
 
 class Job(unittest.TestCase):

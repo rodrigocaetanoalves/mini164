@@ -53,6 +53,35 @@ Prices were also compared with other shops' for the same car. The spread is like
 - Lists of 25 Dec. Only shops with a Shopify product list. Page, WooCommerce and sitemap shops are unchanged.
 - The GitHub runner's own time and memory were not measured. On a Mac the whole dry run took about 3.5 minutes and 5 GB, most of it the saved lists.
 
+## Added 29 Dec 2026: rows with maker letters, and numbers two makers share
+
+New rows get two or three maker letters in front of a maker's own number (HER-020190, KES-43024020, NOV-121540), and 2,449 live rows already have letters we added (ERT-, RIE-, EBBRO-, MOTORMAX- and others). Shops print the bare number, so these rows got almost no prices: 47 of 2,449.
+
+Three changes in tools/shop_code_rules.py, with tools/maker_letters.json (maker to letters, 113 makers):
+
+1. Rule P. A bare number reaches a row with letters only when the listing names that row's maker. All the other checks stay (scale, name, colour, race number, year, one car for sale, barcode). "Herpa 020190" is HER-020190; "020190" with no maker named is nothing. A bare number never takes a listing from a car another rule found.
+2. Give way. When the exact match puts a listing on another maker's row with the same number, and the listing names the maker of the row with letters and not the maker of the row it landed on, the exact match gives way and the price saved on the wrong row is let go. A listing that names neither maker stays where it was.
+3. Shared numbers. Several rows of one maker with the same bare number (Majorette assortments) are tied only when every word of our title is in the listing and that holds for exactly one row.
+
+Dry run on the lists of 25 Dec, previous prices of 28 Dec 21:43 UTC, catalogue of main 08ed86380, network shut:
+
+| | price rows | cars with a price |
+|---|---|---|
+| rules off (same as main) | 99,073 | 41,385 |
+| this branch before the change | 132,369 | 52,845 |
+| this branch with the change | 133,608 | 53,481 |
+
+- 1,244 rows added, 637 cars get their first price. 1,746 ties by rule P, on 1,454 cars.
+- 5 rows gone, all wanted: AGR Models 73601, 36755, 38362 and 38363 (Motor Max and Jada toys that sat on an AUTOart, a Brekina and two American Diorama rows), and Phillips Hobbies 4654121 (an Atlas model on the Oxford row; it moves to ATL4654121). 73601 is the only car left without a price, and that price was wrong.
+- No other row changed, no tie of the earlier rules was lost, nothing moved to "not listed".
+- About 110 of the new ties read against our titles: no wrong car in the final run. An earlier run tied a Majorette lorry carrying a Honda to our row with a Mazda; change 3's full-name check came from that. Doubtful on colour, as with the earlier rules: orange against red (GT Spirit US058), "candy blue with white top" against blue (Motor Max 79021).
+
+Limits of this part:
+- The bare number is worked out from the code with the letters table, only for the maker the letters belong to. A row whose code is not letters, then a hyphen or a digit, is not covered.
+- Four-digit numbers (Eligor 1077, One Model 1006) are too short for any rule here and stay unmatched.
+- Give way only acts where a row with letters exists. Ten other wrong prices of the same kind found on 29 Dec (AGR Models 188704, 33201, 10110, BUS001, JKF08; Hobby Shoppy 1953, 1920; Scale Arts 76924; modelcarshop.ch 1920, 2569; Premium Modelcars 30490) are not touched by it.
+- Makers too plain to prove by name (One Model, Tiny City, Model 1) never get a rule P tie.
+
 ## Undo
 
 A plain revert is not enough: the rows would stay in prices.json as known cars. Set SHOP_CODE_RULES to off for the refresh step in refresh-prices.yml, let every shop be read once (about two days), then revert.

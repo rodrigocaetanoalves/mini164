@@ -2,7 +2,8 @@
 
 refresh_prices.py ties a listing when its SKU is exactly a catalogue code; brand_matcher.py adds seven makers.
 Many shops write the same code another way. This module runs after both, looks only at listings they did not
-place, and offers only cars the shop has no row for, so a listing or a car already matched never changes.
+place, and offers only cars the shop has no row for, so a listing or a car already matched never changes
+(one exception, the numbers two makers share, below).
 
 The rules (the letter is kept with every car tied):
   C  hyphens, spaces and letter case      "t64g 047 84roc05"  is T64G-047-84ROC05
@@ -10,6 +11,14 @@ The rules (the letter is kept with every car tied):
   D  the shop's letters before the code   "OXF76FE005"        is 76FE005
   I  the shop's own spelling of a maker   "SPK8454"           is S8454 (table REWRITE below)
   E  the code is in the title only
+  P  the maker's bare number, for a row that carries our letters   "Herpa 020190"   is HER-020190
+     (tools/maker_letters.json says which letters belong to which maker; the number alone never decides, see 2)
+
+Numbers that two makers share (29 Dec 2026). 73601 is an AUTOart Jaguar and MOTORMAX-73601 a Motor Max car. When
+the exact match puts a listing on the first and the listing names the maker of the second and not of the first,
+the exact match gives way (give_way below) and the price saved on the wrong row is let go. A listing that names
+neither maker stays where the exact match put it. Several rows of one maker with the same bare number (Majorette
+assortments) are tied only when the name fits exactly one of them.
 
 A listing is tied only when ALL of these hold, otherwise nothing is written:
   1. every code read from the listing, by every rule together, leads to one single catalogue car;
@@ -39,7 +48,7 @@ import brand_matcher as bm
 # Not used for these shops. Model Car Planet resells RM Toys' stock at 2.5 times RM Toys' number (28 Dec 2026).
 # House of Diecast Cars shows a flat 3,000 or 100 dollars on many cars, which reads as a placeholder, not a price.
 SKIP_SHOPS = {"Model Car Planet", "House of Diecast Cars"}
-RULES = ("C", "B", "D", "I", "E")
+RULES = ("C", "B", "D", "I", "E", "P")
 
 # ---- text --------------------------------------------------------------------------
 STOP = set("the a an and of with in on at to by for from no scale diecast die cast model models car cars series version "
@@ -218,9 +227,24 @@ def without_prefix(sku):
     return out
 
 
+def bare_number(code, letters):
+    """The maker's own number inside one of our codes, without punctuation: HER-020190 -> 020190. "" when the code
+    does not start with one of the maker's letters followed by a hyphen or a digit."""
+    up = (code or "").upper()
+    for a in letters:
+        g = re.match(re.escape(a) + r"(-?)(.+)$", up)
+        if g and (g.group(1) or g.group(2)[0].isdigit()):
+            rest = g.group(2)
+            m = re.match(r"(\d{6,})-[A-Z]", rest)          # MAJORETTE-212051031-HONDA-CIVIC: the number, then a name
+            b = nk(m.group(1) if m else rest)
+            return b if re.search(r"\d", b) else ""
+    return ""
+
+
 class Rules:
-    def __init__(self, rows, aliases, barcodes, catalogue):
+    def __init__(self, rows, aliases, barcodes, catalogue, letters=None):
         self.cat = {}
+        self.bare = collections.defaultdict(set)       # maker's own number, without our letters -> cars
         self.pat = {}
         self.codes = collections.defaultdict(set)      # code without punctuation -> cars
         self.old = collections.defaultdict(set)        # old number without punctuation -> cars
@@ -237,6 +261,10 @@ class Rules:
             own = nk(k)
             self.cat[k] = dict(maker=m, title=t, scale=sc, marque=r.get("m") or "", set=bool(r.get("k")), own=own)
             self.codes[own].add(k)
+            b = bare_number(k, (letters or {}).get(m) or ())
+            if b and b != own:
+                self.cat[k]["bare"] = b
+                self.bare[b].add(k)
             hw = re.match(r"^HW\d{2}[A-Z]?-(.+)$", k)
             if hw:
                 self.codes[nk(hw.group(1))].add(k)
@@ -262,7 +290,7 @@ class Rules:
         def take(rule, n, table):
             if strong(n):
                 for k in table.get(n, ()):
-                    if rule in "BDE" and n in self.car_names:
+                    if rule in "BDEP" and n in self.car_names:
                         continue                        # KPGC110, GR010 and F150 are cars' names as well as codes
                     found.setdefault(k, rule)
         n = nk(sku)
@@ -284,6 +312,9 @@ class Rules:
             take("E", c, self.codes)
             if len(c) >= 6:
                 take("B", c, self.old)
+        # rule P last: the maker's bare number, for rows that carry our letters. judge() then asks for the maker.
+        for f in [n] + sorted(without_prefix(sku)) + tc:
+            take("P", f, self.bare)
         return found
 
     def _named(self, text):
@@ -325,7 +356,7 @@ class Rules:
         pat = self.pat[c["maker"]]
         t = pat.sub(" ", fold(title).replace("'", ""))
         o = pat.sub(" ", fold(c["marque"] + " " + c["title"]).replace("'", ""))
-        drop = {fold(x) for x in codes} | {c["own"].lower()}
+        drop = {fold(x) for x in codes} | {c["own"].lower(), c.get("bare", "").lower()}
         a, b = words(t) - drop, words(o) - drop
         if not a or not b:
             return False
@@ -349,6 +380,19 @@ class Rules:
         found = {k: r for k, r in found.items() if self.scale_ok(p, k)}
         if not found:
             return None, None, "scale"
+        if len(found) > 1 and set(found.values()) != {"P"}:
+            # a bare number is the last resort: it never takes a listing away from a car another rule found
+            # (the catalogue holds some cars twice, 4715F and SS-4715F)
+            found = {k: r for k, r in found.items() if r != "P"}
+        if len(found) > 1 and set(found.values()) == {"P"} and len({self.cat[k]["bare"] for k in found}) == 1:
+            # several rows of one maker share the number (an assortment): only the name may pick one
+            # ... and here every word of our title must be in the listing: "Isuzu NPR + Honda S2000" is not our
+            # "Isuzu NPR with Mazda RX-7 FD3S", though no other row of the assortment fits better
+            named = [k for k in found if self.name_ok(title, k, (sku,)) and not clash(title, self.cat[k]["title"])
+                     and words(self.cat[k]["title"]) <= words(title)]
+            if len(named) != 1:
+                return None, None, "shared number, the name does not pick one"
+            found = {named[0]: "P"}
         if len(found) > 1:
             return None, None, "two cars could match"
         k, rule = next(iter(found.items()))
@@ -373,6 +417,12 @@ class Rules:
             return None, None, "kit, part or other goods"
         if rule == "E" and c["maker"] not in ("Tarmac Works", "GCD", "Mini GT") and re.search(re.escape(c["own"]) + r"[A-Z0-9]{1,3}$", nk(sku)):
             return None, None, "the SKU is a longer code"
+        if rule == "P" and re.search(r"\d{6,}-[A-Z]", k) and not words(c["title"]) <= words(title):
+            # MAJORETTE-8504103000-ISUZU-NPR-WITH-MAZDA-RX-7-FD3S: an assortment number, the car is in the name only,
+            # so every word of our title must be in the listing ("Isuzu NPR + Honda S2000" is another car)
+            return None, None, "name"
+        if rule == "P" and re.search(re.escape(c["bare"]) + r"[A-Z0-9]{1,3}$", nk(sku)):
+            return None, None, "the SKU is a longer code"
         nums = {d.lstrip("0") for d in re.findall(r"(?<!\d)\d{12,14}(?!\d)", " ".join([sku, title, str(vs[0].get("barcode") or ""), p.get("body_html") or ""]))}
         if any(self.barcode.get(d, k) != k for d in nums):
             return None, None, "barcode of another car"
@@ -381,6 +431,7 @@ class Rules:
 
 # ---- the hook called by refresh_prices.py ----------------------------------------------------
 _R = {}
+GAVE_WAY = []      # (shop, car, handle, had a saved row): exact matches that gave way to the maker named, for the dry run
 MADE = {}          # shop -> {car: rule letter}, saved under "rules" in shop_titles.json
 REPORT = []        # (shop, handle, car, rule) for every tie, for the dry run
 WHY = collections.Counter()
@@ -398,7 +449,13 @@ def _rules(catalogue):
             rows = bm.decode_shelf(os.environ.get("BRAND_MATCHER_SHELF") or os.path.join(root, "builder", "src", "shelf.json"))
             with open(os.path.join(root, "p", "catalogue-app.extras.json"), encoding="utf-8") as f:
                 e = json.load(f)
-            _R["r"] = Rules(rows, e.get("CAT_ALIAS") or {}, e.get("BARCODES") or {}, catalogue)
+            try:
+                with open(os.path.join(root, "tools", "maker_letters.json"), encoding="utf-8") as f:
+                    letters = json.load(f).get("makers") or {}
+            except Exception as ex:                   # without the table the bare numbers are simply not tried
+                print("shop code rules: no maker letters (%s)" % ex)
+                letters = {}
+            _R["r"] = Rules(rows, e.get("CAT_ALIAS") or {}, e.get("BARCODES") or {}, catalogue, letters)
         except Exception as ex:                       # a missing or bad file: the job goes on as before
             print("shop code rules OFF (%s)" % ex)
     return _R["r"]
@@ -425,6 +482,47 @@ def split_known(shop, known, seed_codes, made):
     return {c: known.pop(c) for c in list(made.get(shop) or {}) if c in known and c not in seed_codes}
 
 
+def give_way(R, shop, products, known, tables):
+    """An exact match on a number that a row with our letters also has: the maker the listing names decides.
+
+    AGR Models lists "MotorMax Chrysler Howler", SKU 73601. 73601 is an AUTOart Jaguar in the catalogue and
+    MOTORMAX-73601 is the Motor Max car. When the listing names the maker of the row with letters and does not
+    name the maker of the row it landed on, the listing is taken off that row here, in the tables and in known
+    (a saved price is found again by its page address, so it has to be let go as well). When the listing names
+    neither maker, or both fit, nothing changes. -> how many were taken off."""
+    where = {p.get("handle") or "": p for p in products}
+    seen = {}
+
+    def away(code, handle):
+        if (code, handle) not in seen:
+            p = where.get(handle)
+            others = R.bare.get(nk(code), set()) - {code} if p and code in R.cat else ()
+            seen[(code, handle)] = bool(others) and not R.maker_ok(p, code) and any(R.maker_ok(p, k) for k in others)
+        return seen[(code, handle)]
+    n = 0
+    for t in tables:
+        for code in list(t):
+            v = t[code]
+            recs = v if isinstance(v, list) else [v]
+            keep = [r for r in recs if not away(code, r[0])]
+            for r in recs:
+                if away(code, r[0]):
+                    GAVE_WAY.append((shop, code, r[0], False))
+                    n += 1
+            if not keep:
+                del t[code]
+            elif isinstance(v, list):
+                t[code] = keep
+    for code, url in list(known.items()):
+        m = re.search(r"/products/([^/?#]+)", url or "")
+        if m and away(code, m.group(1)):
+            del known[code]
+            GAVE_WAY.append((shop, code, m.group(1), True))
+            n += 1
+            print("  %s: %s let go, the listing names another maker: %s" % (shop, code, (where[m.group(1)].get("title") or "")[:70]))
+    return n
+
+
 def apply(shop, products, catalogue, by_handle, by_raw, known, tables):
     """-> {car: (record, SKU as the shop writes it)} for listings nothing else placed.
     known: the cars this shop already has a row for. tables: the exact matches, SKU and title."""
@@ -434,6 +532,8 @@ def apply(shop, products, catalogue, by_handle, by_raw, known, tables):
     R = _rules(catalogue)
     if R is None:
         return {}
+    if R.bare:
+        give_way(R, shop, products, known, tables)
     cars = set(known)
     handles = set()
     for t in tables:
