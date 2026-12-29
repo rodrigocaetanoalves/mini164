@@ -11075,3 +11075,9 @@ Rollback: revert the pull request.
 Shop words taken out of titles ("Pre-Order", "New Tooling", "Sold out", the shop's own name), rally winners marked, two names put right. SJ105 (a Peugeot 9X8) loses its picture, which showed a white Corvette. List: handover/corrections_1.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 52, 4,716 rows from Japan
+
+Shelf 155,461 to 160,177. The publish desk's publish_K.csv (1,087), publish_L.csv (1,666) and publish_M.csv (1,963), as committed in 6bda978. Make Up 2,247, Hi-Story 1,361, Ebbro 608, Kyosho 476, One Model 24. No pictures. 44 are not released, 8 are sets. EBBRO- in front of a number (17 rows) means that another car uses the bare number; the maker's own number is in the note of handover/batch52/rows.csv and is not an old number.
+
+Rollback: revert the pull request.
