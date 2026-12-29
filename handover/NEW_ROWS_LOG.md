@@ -11086,3 +11086,13 @@ Shelf 155,461 to 162,215. No pictures. 116 are not released, 19 are sets.
 - 23 titles: nineteen winners marked, "Jim Gainer" put right to "Jim Center" three times, KPH to KRH once. List with sources: handover/corrections_2.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 54, 4,136 rows
+
+Shelf 162,215 to 166,351. The publish desk's publish_Q.csv to publish_W.csv, whole, as committed in 6892788. No pictures. 100 are not released, 18 are sets.
+
+- Q 417: Art Model 390, Trofeu 25, Brooklin 1, Brumm 1. R 492 and T 495: second sources for 1:18, 1:24 and 1:12, eighteen and sixteen makers. S 1,694: Herpa, 1:87. U 103: Drake Collectibles 83, Highway Replicas 18, Trax 2. V 346: Make Up 245, Hi-Story 50, One Model 41, Mark43 9, Premium X 1. W 589: Kyosho 361, J-Collection 228.
+- New makers: Art Model, Highway Replicas, Trax, J-Collection.
+- A maker's name in front of a number means that another car uses the bare number. The bare number is in the note of the rows file and is not an old number.
+
+Rollback: revert the pull request.
