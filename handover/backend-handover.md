@@ -279,7 +279,7 @@ Not seen in the live files, but public and callable by signed-in members: ensure
 Called by edge functions or the service role only (service_role grant, not authenticated):
 
 - billing_apply_event: writes entitlements from Paddle webhook events, idempotent on provider and event id. Called by billing-webhook.
-- capture_shop_prices: stores shop prices from p/prices.json. Called by price-capture. Its statement timeout was raised to 120 seconds on 16 December 2026.
+- capture_shop_prices: stores shop prices from p/prices.json. Called by price-capture. Its statement timeout was raised to 120 seconds on 16 December 2026. It ends with private.apply_edition_exclusions, which marks special editions found by words in the shop links (private.edition_targets). Since 29 December 2026 that step uses the indexes mo_edition_words, mo_edition_long and mo_edition_marked; the word list in the function and in the first index must stay the same.
 - store_fx_rates: stores daily exchange rates. Called by fx-refresh and price-capture.
 - verify_job_secret: checks the job secret an edge function was given against private.job_secret. Called by daily-news, price-capture, fx-refresh, purge-user-photos and push-send.
 - publish_catalogue and publish_catalogue_chunk: upsert catalogue rows from catalogue_publish.txt. Called by the GitHub workflow Publish catalogue to Supabase. Upsert only, never deletes.
