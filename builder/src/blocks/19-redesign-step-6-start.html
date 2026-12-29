@@ -135,7 +135,7 @@
     im.src = url;
   }
 
-  var cache = {}, pending = {}, failed = {}, nudged = "";
+  var cache = {}, pending = {}, failed = {}, nudged = "", saves = 0;
   function loadFace(id, mine){
     if(cache[id] && (Date.now() - cache[id].at) < 20000) return Promise.resolve(cache[id]);
     if(pending[id]) return pending[id];
@@ -145,14 +145,14 @@
       rpc("view_badges", { owner: id, limit_n: 300 }).then(many, function(){ return []; }),
       rpc("collector_card", { owner: id }).then(one, function(){ return null; })
     ];
+    var asked = saves;
     if(mine) jobs.push(rpc("my_rank", { metric: "score", brand_filter: null }).then(one, function(){ return null; }));
     pending[id] = Promise.all(jobs).then(function(rs){
       var face = rs[0] || { show_score: true, show_badge_count: true, show_honour: true, collector_score: null, rankings_on: false };
       if(mine && rs[3] && rs[3].value != null && face.collector_score == null) face.collector_score = Math.round(Number(rs[3].value));
       if(mine && rs[3] && rs[3].participating) face.rankings_on = true;
       var pack = { face: face, badges: rs[1] || [], card: rs[2], at: Date.now() };
-      cache[id] = pack;
-      delete pending[id];
+      if(asked === saves){ cache[id] = pack; delete pending[id]; }   // read before a switch was saved: not kept
       return pack;
     }, function(){
       delete pending[id];
@@ -237,7 +237,7 @@
       if(el("cp-head") !== head) return;
       var face = pack.face || {};
       /* As others: the server always sends the owner their own score, a visitor only by the rule. */
-      if(window.CP_SEEN && !window.CP_SEEN.score) face = Object.assign({}, face, { collector_score: null });
+      if(window.CP_SEEN) face = Object.assign({}, face, window.CP_SEEN.face, window.CP_SEEN.score ? {} : { collector_score: null });
       var honour = honourOf(pack.badges);
       var feats = featuredOf(pack.badges);
       var showScore = mine || face.show_score !== false;
@@ -336,17 +336,8 @@
   }
 
   function saveFlag(key, on){
-    var id = AUTH.me.id;
-    var body = {};
-    body[key] = on;
-    var patch = function(){
-      return AUTH.restJSON("/user_privacy?user_id=eq." + encodeURIComponent(id), {
-        method: "PATCH",
-        headers: { "Prefer": "return=minimal" },
-        body: JSON.stringify(body)
-      });
-    };
-    return rpc("ensure_privacy_row", {}).catch(function(){}).then(patch);
+    var change = {}; change[key] = on;
+    return PRIVACY.save(AUTH.me.id, change);   // waits its turn and reads the server again
   }
 
   var picks = [];
@@ -523,12 +514,13 @@
       var key = flag.getAttribute("data-m164flag");
       var next = flag.getAttribute("aria-pressed") !== "true";
       flag.disabled = true;
-      saveFlag(key, next).then(function(){
-        delete cache[window.CP_OWNER];
+      saveFlag(key, next).then(function(r){
+        saves++; delete cache[AUTH.me.id]; delete pending[AUTH.me.id];
         flag.disabled = false;
-        say(next ? "Shown to other collectors." : "Hidden from other collectors.", "good");
+        if(r.ok) say(next ? "Shown to other collectors." : "Hidden from other collectors.", "good");
+        else say(PRIVACY.words(r), "bad");
         paintFace();
-      }, function(){ flag.disabled = false; say("That did not save.", "bad"); });
+      });
       return;
     }
     var count = t.closest("[data-m164count]");

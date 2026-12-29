@@ -9586,6 +9586,71 @@ function paintProfileEditor(){
 
 
 
+/* PRIVACY SAVES, ONE AT A TIME (29 Dec 2026). set_privacy writes five settings together, so two
+   quick changes could put back what the other had just changed. Every screen that changes a
+   privacy setting saves through here: a save waits for the one before it, starts from what the
+   server holds, and ends by reading the server again. What a screen shows after a save is `row`,
+   what the server holds, never what was asked for. */
+const PRIVACY = {
+  tail: Promise.resolve(), busy: 0,
+  wait: ms => new Promise(done => setTimeout(done, ms)),
+  /* A request without an answer for 20 seconds counts as lost: it must not hold up the next one. */
+  async ask(path, opts){
+    const stop = new AbortController(), t = setTimeout(() => stop.abort(), 20000);
+    try{ return await AUTH.restJSON(path, Object.assign({ signal: stop.signal }, opts)); }
+    finally{ clearTimeout(t); }
+  },
+  /* Always by the member's own id: an admin may read every member's row. */
+  async read(id){
+    const r = await this.ask("/user_privacy?select=*&user_id=eq." + encodeURIComponent(id) + "&limit=1", { method:"GET" });
+    const row = Array.isArray(r) ? r[0] : r;
+    if(!row || row.user_id !== id) throw new Error("Your settings could not be read. Check the connection and try again.");
+    return row;
+  },
+  async idle(){ while(this.busy) await this.tail; },
+  /* Gives { ok, sent, row }. No row after a save that was sent: nobody can say whether it was kept. */
+  save(id, change){
+    this.busy++;
+    const turn = this.tail.then(() => this.one(id, change)).finally(() => { this.busy--; });
+    this.tail = turn.catch(() => {});
+    return turn;
+  },
+  async one(id, change){
+    const told = () => { if(typeof window.NOTIFY_PRIVACY_CHANGED === "function") window.NOTIFY_PRIVACY_CHANGED(); };
+    let now;
+    try{ now = await this.read(id); }catch(e){ return { ok: false, sent: false, row: null }; }
+    const next = Object.assign({}, now, change), keys = Object.keys(change);
+    const kept = row => keys.every(k => row[k] === next[k]);
+    let ok = false, row = null;
+    told();
+    try{
+      if(keys.every(k => /^show_/.test(k))){
+        await this.ask("/user_privacy?user_id=eq." + encodeURIComponent(id),
+          { method:"PATCH", headers:{ "Prefer":"return=minimal" }, body: JSON.stringify(change) });
+        ok = true;
+      }else{
+        const r = await this.ask("/rpc/set_privacy", { method:"POST", body: JSON.stringify({
+          collection: next.collection_visibility, wishlist: next.wishlist_visibility, activity: next.activity_visibility,
+          rankings: !!next.rankings_opt_in, value_rank: !!next.value_ranking_opt_in }) });
+        ok = (Array.isArray(r) ? r[0] : r) === "ok";
+      }
+    }catch(e){ await this.wait(1000); }
+    try{ row = await this.read(id); }catch(e){}
+    if(!ok && !(row && kept(row))){       // the answer was lost: the save itself may still be on its way
+      await this.wait(3000);
+      try{ row = await this.read(id); }catch(e){ row = null; }
+    }
+    if(!row && ok) row = next;
+    told();
+    return { ok: ok || !!(row && kept(row)), sent: true, row: row };
+  },
+  words(r){
+    return r.ok ? "Saved." : r.sent && !r.row
+      ? "The connection dropped, so it is not certain that this was saved. Open this page again to check."
+      : "Not saved. The setting is as it was.";
+  }
+};
+
 (function(){
   if(!(typeof AUTH === "object" && AUTH)) return;
 
@@ -10380,8 +10445,8 @@ function paintProfileEditor(){
 
   let PRIV_LAST = null;
   async function myPrivacy(){
-    const rows = await AUTH.restJSON("/user_privacy?select=*&user_id=eq." + encodeURIComponent(AUTH.me.id) + "&limit=1", { method:"GET" });
-    PRIV_LAST = (Array.isArray(rows) ? rows[0] : rows) || {};
+    await PRIVACY.idle();
+    PRIV_LAST = await PRIVACY.read(AUTH.me.id);
     return PRIV_LAST;
   }
 
@@ -10416,28 +10481,18 @@ function paintProfileEditor(){
 
     setTimeout(() => {
       const host = g("clubbody"); if(!host) return;
+      const change = async (what, good) => {
+        host.querySelectorAll("[data-flip],[data-set]").forEach(x => { x.disabled = true; });
+        const r = await PRIVACY.save(AUTH.me.id, what);
+        say(r.ok ? good : PRIVACY.words(r), r.ok ? undefined : "bad");
+        if(clubTab === "privacy") paintClub();
+      };
       host.querySelectorAll("[data-flip]").forEach(b => {
-        b.onclick = async () => {
-          b.disabled = true;
-          try{
-            const cur = await myPrivacy();
-            const next = Object.assign({}, cur); next[b.dataset.flip] = !cur[b.dataset.flip];
-            await savePrivacy(next);
-            say(next[b.dataset.flip] ? "Turned on." : "Turned off.");
-          }catch(e){ say(e.message || String(e), "bad"); }
-          paintClub();
-        };
+        b.onclick = () => { const on = b.getAttribute("aria-pressed") !== "true";
+          change({ [b.dataset.flip]: on }, on ? "Turned on." : "Turned off."); };
       });
       host.querySelectorAll("[data-set]").forEach(sel => {
-        sel.onchange = async () => {
-          try{
-            const cur = await myPrivacy();
-            const next = Object.assign({}, cur); next[sel.dataset.set] = sel.value;
-            await savePrivacy(next);
-            say("Saved.");
-          }catch(e){ say(e.message || String(e), "bad"); }
-          paintClub();
-        };
+        sel.onchange = () => change({ [sel.dataset.set]: sel.value }, "Saved.");
       });
     }, 0);
     return h;
@@ -10445,16 +10500,6 @@ function paintProfileEditor(){
 
   
 
-  function savePrivacy(p){
-    if(typeof window.NOTIFY_PRIVACY_CHANGED === "function") window.NOTIFY_PRIVACY_CHANGED();
-    return rpc("set_privacy", {
-      collection: p.collection_visibility || "private",
-      wishlist:   p.wishlist_visibility   || "private",
-      activity:   p.activity_visibility   || "private",
-      rankings:   p.rankings_opt_in !== false,
-      value_rank: !!p.value_ranking_opt_in
-    });
-  }
 
   
 
@@ -11085,6 +11130,7 @@ function paintProfileEditor(){
     return {
       open: friend || kind === "collector",
       score: p.show_score !== false && !!p.rankings_opt_in && !p.excluded_from_rankings,
+      face: { show_score: p.show_score !== false, show_badge_count: p.show_badge_count !== false, show_honour: p.show_honour !== false },
       totals: totals,
       card: Object.assign({}, card, {
         is_self: false, is_friend: friend, friend_state: friend ? "friends" : "none", i_follow: follows, follows_me: false,
@@ -11122,6 +11168,7 @@ function paintProfileEditor(){
     ["activity_visibility", "Activity", [["private","Only me"],["friends","Friends"],["followers","People who follow me"]]]
   ];
   let CPSEE = "";          // "" is As me
+  let CPTURN = 0, LOOKTURN = 0;   // an answer for a page, or a press, that is no longer the latest one is dropped
 
   let CP = null;           
   let CPTAB = "overview";
@@ -11150,6 +11197,8 @@ function paintProfileEditor(){
   }
 
   function cpClear(){
+    ++CPTURN; ++TABSEQ; ++LOOKTURN;
+    const hid = g("cp-hid"); if(hid) hid.innerHTML = "";
     window.CP_THEIRS = new Set();
     window.CP_ROW = new Map();
     window.CP_OWNER = null;
@@ -11204,6 +11253,7 @@ function paintProfileEditor(){
     CPSEE = ""; window.CP_SEEN = null;
     cpClear();
     CP = null;
+    const turn = CPTURN, gone = () => turn !== CPTURN;
     g("cp-head").innerHTML = `<p class="cp-none">Loading.</p>`;
     g("cp-tabs").innerHTML = "";
     g("cp-body").innerHTML = "";
@@ -11215,6 +11265,7 @@ function paintProfileEditor(){
 
       if(id.charAt(0) === "@"){
         const hits = many(await rpc("find_collectors", { q: id.slice(1), limit_n: 8, offset_n: 0 }));
+        if(gone()) return;
         const want = id.slice(1).toLowerCase();
         const hit = hits.find(h => String(h.username || "").toLowerCase() === want);
         if(!hit){
@@ -11225,6 +11276,7 @@ function paintProfileEditor(){
         id = hit.user_id;
       }
       const card = one(await rpc("collector_card", { owner: id }));
+      if(gone()) return;
       if(!card){
         
 
@@ -11236,24 +11288,29 @@ function paintProfileEditor(){
       CP = { id: card.user_id, card: card, coll: null, wish: null, show: null,
              badges: null, acts: null, cmp: null, wants: null,
              own: card, priv: undefined, kind: "", x: {} };
+      const cp = CP;
       window.CP_OWNER = card.user_id;
-      if(card.is_self) cpOwnRules(CP);
+      if(card.is_self) cpOwnRules(cp);
       cpName(card);
       markHash(card);
       paintHead();
       
 
-      try{ CP.show = many(await rpc("view_showcase", { owner: card.user_id })); }
-      catch(e){ CP.show = null; }
+      try{ cp.show = many(await rpc("view_showcase", { owner: card.user_id })); }
+      catch(e){ cp.show = null; }
+      if(gone()) return;
       
 
       if(!card.is_self && Number(card.badges || 0) > 0){
-        try{ CP.badges = many(await rpc("view_badges", { owner: card.user_id, limit_n: 300 })); paintHead(); }
-        catch(e){ CP.badges = null; }
+        try{ cp.badges = many(await rpc("view_badges", { owner: card.user_id, limit_n: 300 })); }
+        catch(e){ cp.badges = null; }
+        if(gone()) return;
+        if(cp.badges) paintHead();
       }
       paintTabs();
       await paintTab();
     }catch(e){
+      if(gone()) return;
       g("cp-head").innerHTML = `<div class="cp-card"><b>That did not load.</b>
         <p class="cp-note">${E(e.message || String(e))}</p></div>` + backBtn();
     }
@@ -11261,25 +11318,29 @@ function paintProfileEditor(){
 
   
 
-  /* The owner's own settings, always asked for by their id: an admin may read every member's row. */
-  async function cpReadPriv(id){
-    const r = await AUTH.restJSON("/user_privacy?select=*&user_id=eq." + encodeURIComponent(id) + "&limit=1", { method:"GET" });
-    const row = one(r);
-    if(!row || row.user_id !== id) throw new Error("no settings row");
-    return row;
-  }
-  async function cpOwnRules(cp){
+  /* The owner's own settings, after any save still on its way. Null when they could not be read. */
+  async function cpReadRules(cp){
     const id = encodeURIComponent(cp.id), soft = p => p.catch(() => undefined);
     const get = path => AUTH.restJSON(path, { method:"GET" });
     try{
+      await PRIVACY.idle();
       const [priv, prof, flag, country, photos] = await Promise.all([
-        cpReadPriv(cp.id), get("/profiles?select=kind&id=eq." + id).then(one),
+        PRIVACY.read(cp.id), get("/profiles?select=kind&id=eq." + id).then(one),
         soft(rpc("my_show_flag", {})), soft(rpc("my_country", {}).then(v => v || "")),
         soft(get("/user_photos?select=privacy,hidden_at,checked_at&user_id=eq." + id).then(many)) ]);
       if(!prof || !prof.kind) throw new Error("no profile row");
-      cp.priv = priv; cp.kind = prof.kind; cp.x = { flag: one(flag), country: one(country), photos: photos };
-    }catch(e){ cp.priv = null; }
-    if(CP === cp) paintHead();
+      return { priv: priv, kind: prof.kind, x: { flag: one(flag), country: one(country), photos: photos } };
+    }catch(e){ return null; }
+  }
+  function cpTakeRules(cp, got){
+    if(!got){ cp.priv = null; return; }
+    cp.priv = got.priv; cp.kind = got.kind; cp.x = got.x; cp.own.collection_privacy = got.priv.collection_visibility;
+  }
+  async function cpOwnRules(cp){
+    const got = await cpReadRules(cp);
+    if(CP !== cp || CPSEE) return;
+    cpTakeRules(cp, got);
+    paintHead();
   }
   function cpSwitchHTML(){
     if(!CP.own.is_self) return "";
@@ -11296,7 +11357,7 @@ function paintProfileEditor(){
     if(!CP.own.is_self || CPSEE) return "";
     const p = CP.priv;
     return `<section class="cp-who"><h3>Who can see it</h3>${
-      p ? CP_LEVELS.map(([k, l, opts]) => `<label><span>${l}</span><select data-cplevel="${k}">${opts.map(([v, t]) =>
+      p ? CP_LEVELS.map(([k, l, opts]) => `<label><span>${l}</span><select data-cplevel="${k}"${PRIVACY.busy ? " disabled" : ""}>${opts.map(([v, t]) =>
             `<option value="${v}"${(p[k] || "private") === v ? " selected" : ""}>${t}</option>`).join("")}</select></label>`).join("")
         : `<p class="cp-note">${p === null ? "Your settings could not be read. Check the connection and open this page again." : "Loading."}</p>`
       }</section>`;
@@ -11313,29 +11374,41 @@ function paintProfileEditor(){
       ${miss.length ? `<p class="cp-note">Could not check ${miss.join(" and ")}.</p>` : ""}
       <p class="cp-note">Only you see this box. What you paid, your notes and where you bought are never shown to anybody.</p></section>`;
   }
+  /* A page that is not open to this person stays shut, whatever is still loading behind it. */
+  const cpShut = () => !!(CPSEE && window.CP_SEEN && !window.CP_SEEN.open);
+  function cpPaintShut(){
+    ++TABSEQ; g("cp-tabs").innerHTML = "";
+    g("cp-head").innerHTML = `<div class="cp-top"><button type="button" class="cp-btn" data-cpback="1">Back</button>
+      <span class="cp-seen">My profile</span>${cpSwitchHTML()}</div>`;
+    g("cp-body").innerHTML = `<div class="cp-card"><b>This collector's page is not open to you.</b>
+      <p class="cp-note">A collector is findable and readable only where they chose to be.</p></div>`;
+    cpPaintHidden();
+  }
+  /* Each press reads the settings again: they may have changed since the page opened. */
   async function cpLookAs(see){
-    if(!CP || !CP.own.is_self || (see && !CP.priv)) return;
-    CPSEE = see;
-    window.CP_SEEN = see ? cpSeenAs(CP.own, CP.priv, CP.kind, see) : null;
-    CP.card = see ? window.CP_SEEN.card : CP.own;
-    const cp = CP;
+    const cp = CP, turn = ++LOOKTURN;
+    if(!cp || !cp.own.is_self || (see && !cp.priv)) return;
+    if(see){
+      const got = await cpReadRules(cp);
+      if(CP !== cp || turn !== LOOKTURN) return;
+      cpTakeRules(cp, got);
+      if(!got){ see = ""; say("Your settings could not be read, so this cannot be shown. Check the connection.", "bad"); }
+    }
+    CPSEE = see; ++TABSEQ;
+    window.CP_SEEN = see ? cpSeenAs(cp.own, cp.priv, cp.kind, see) : null;
+    cp.card = see ? window.CP_SEEN.card : cp.own;
     if(typeof view !== "undefined" && view === "theirs") gotoView("who");
-    cpName(CP.card);
-    if(see && CP.badges === null){
-      try{ CP.badges = many(await rpc("view_badges", { owner: CP.id, limit_n: 300 })); }catch(e){}
-      if(CP !== cp || CPSEE !== see) return;
-    }
+    cpName(cp.card);
     paintHead();
-    if(see && !window.CP_SEEN.open){
-      ++TABSEQ; g("cp-tabs").innerHTML = "";
-      g("cp-head").innerHTML = `<div class="cp-top"><button type="button" class="cp-btn" data-cpback="1">Back</button>
-        <span class="cp-seen">My profile</span>${cpSwitchHTML()}</div>`;
-      g("cp-body").innerHTML = `<div class="cp-card"><b>This collector's page is not open to you.</b>
-        <p class="cp-note">A collector is findable and readable only where they chose to be.</p></div>`;
-      return;
-    }
+    if(cpShut()) return;
     paintTabs();
-    await paintTab();
+    const tab = paintTab();
+    if(see && cp.badges === null){
+      try{ cp.badges = many(await rpc("view_badges", { owner: cp.id, limit_n: 300 })); }catch(e){}
+      if(CP !== cp || turn !== LOOKTURN) return;
+      if(cp.badges) paintHead();
+    }
+    await tab;
   }
   async function cpSetLevel(sel){
     const cp = CP, k = sel.dataset.cplevel, v = sel.value, was = cp.priv[k] || "private";
@@ -11344,20 +11417,18 @@ function paintProfileEditor(){
        && !confirm("Turning your activity to \"Only me\" also deletes the activity already recorded, rather than merely hiding it. Carry on?")){
       sel.value = was; return;
     }
-    sel.disabled = true;
-    try{
-      const now = await cpReadPriv(cp.id), next = Object.assign({}, now, { [k]: v });
-      if(typeof window.NOTIFY_PRIVACY_CHANGED === "function") window.NOTIFY_PRIVACY_CHANGED();
-      const r = one(await rpc("set_privacy", {
-        collection: next.collection_visibility, wishlist: next.wishlist_visibility, activity: next.activity_visibility,
-        rankings: !!next.rankings_opt_in, value_rank: !!next.value_ranking_opt_in }));
-      if(r !== "ok") throw new Error(String(r));
-      cp.priv = next; cp.own.collection_privacy = next.collection_visibility;
-      if(k === "activity_visibility") cp.acts = null;
-      say("Saved.");
-    }catch(e){ say("Not saved. The setting is as it was.", "bad"); }
-    sel.disabled = false;
-    if(CP === cp && !CPSEE) sel.value = cp.priv[k] || "private";
+    const all = () => g("cp-head").querySelectorAll("[data-cplevel]");
+    all().forEach(s => { s.disabled = true; });
+    const r = await PRIVACY.save(cp.id, { [k]: v });
+    say(PRIVACY.words(r), r.ok ? undefined : "bad");
+    if(r.row){ cp.priv = r.row; cp.own.collection_privacy = r.row.collection_visibility; }
+    else if(r.sent) cp.priv = null;                  // not known, so not shown
+    if(k === "activity_visibility") cp.acts = null;
+    if(CP !== cp || CPSEE || PRIVACY.busy) return;   // a page opened since then reads for itself
+    if(!cp.priv) return paintHead();
+    all().forEach(s => { s.value = cp.priv[s.dataset.cplevel] || "private"; s.disabled = false; });
+    const same = [...all()].find(s => s.dataset.cplevel === k);
+    if(same && document.activeElement === document.body) same.focus({ preventScroll: true });
   }
   document.addEventListener("change", e => {
     const s = e.target;
@@ -11402,6 +11473,7 @@ function paintProfileEditor(){
   
 
   function paintHead(){
+    if(cpShut()) return cpPaintShut();
     const c = CP.card;
     const mine = !!c.is_self;
     const since = c.collector_since ? String(c.collector_since).slice(0, 4) : "";
@@ -11526,6 +11598,7 @@ function paintProfileEditor(){
   
 
   function paintTabs(refocus){
+    if(cpShut()) return;
     const list = tabList();
     if(!list.some(([k]) => k === CPTAB)) CPTAB = "overview";
     g("cp-tabs").innerHTML = list.map(([k, l]) =>
@@ -11540,6 +11613,7 @@ function paintProfileEditor(){
 
   let TABSEQ = 0;
   async function paintTab(){
+    if(cpShut()) return;
     const c = CP.card, body = g("cp-body");
     const seq = ++TABSEQ;
     const mine = () => seq === TABSEQ;
@@ -12112,11 +12186,13 @@ function paintProfileEditor(){
   async function openPeople(kind, c){
     const body = g("cp-body");
     CPTAB = "";
+    const seq = ++TABSEQ;
     paintTabs();
     body.innerHTML = `<p class="cp-none">Loading.</p>`;
     try{
       const rows = many(await rpc(kind === "followers" ? "followers_of" : "following_of",
                                  { owner: c.user_id, limit_n: 100, offset_n: 0 }));
+      if(seq !== TABSEQ) return;
       body.innerHTML = `<p class="cp-h">${kind === "followers" ? "Followers" : "Following"}
           <span class="cp-count">${nnum(rows.length)}</span></p>`
         + (rows.length
@@ -12126,6 +12202,7 @@ function paintProfileEditor(){
             : `<p class="cp-none">${kind === "followers" ? "Nobody yet." : "Not following anybody yet."}</p>`)
         + `<p style="margin-top:14px"><button type="button" class="cp-btn" data-cptab="overview">Back to the profile</button></p>`;
     }catch(e){
+      if(seq !== TABSEQ) return;
       body.innerHTML = `<div class="cp-card"><b>That did not load.</b>
         <p class="cp-note">${E(e.message || String(e))}</p></div>`;
     }
