@@ -1554,7 +1554,7 @@ T64-052-73SCCA38|HOBBY64|Tarmac Works|Datsun|1:64||1|0|0|||19.99|0
 T64G-072-BO-CHASE|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0|||29.99|0
 T64G-065-RE-CHASE|GLOBAL64|Tarmac Works|Opel|1:64||1|0|0|||34.99|0
 T64G-025-BL-CHASE|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0|||39.99|0
-T64T-TL002-HK|TRUCKS64|Tarmac Works|Mitsubishi|1:64||1|0|0|||24.99|0
+T64T-TL002-HK|TRUCKS64|Tarmac Works|Mitsubishi|1:64||1|0|0|||24.99|1
 T64R-TL053-REM|ROAD64|Tarmac Works|Porsche|1:64||1|0|0|||19.99|0
 T64R-040-BR|ROAD64|Tarmac Works|Mercedes-Benz|1:64||1|0|0|||19.99|0
 T64G-072-SL|GLOBAL64|Tarmac Works|Mercedes-Benz|1:64||1|0|0|||12.99|0
@@ -1628,7 +1628,7 @@ T64G-F041-LN3|GLOBAL64|Tarmac Works|McLaren|1:64||1|0|0|||16.99|0
 T64G-023-WH|GLOBAL64|Tarmac Works|Nissan|1:64||1|0|0|||12.99|0
 T64-TL061-85TDC27|HOBBY64|Tarmac Works|Renault|1:64||1|0|0|||19.99|0
 T64-TL054-BO|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0|||22.99|0
-T64-057-NO|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0|||21.99|0
+T64-057-NO|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0|||21.99|1
 T64P-001-86RAC02|HOBBY64+|Tarmac Works|Ford|1:64||1|0|0|||28.99|0
 T64G-TL015-RE|GLOBAL64|Tarmac Works|Pagani|1:64||1|0|0|||13.99|0
 T64G-F041-DR3|GLOBAL64|Tarmac Works|McLaren|1:64||1|0|0|||17.99|0
@@ -2922,7 +2922,7 @@ T64G-005-RD|GLOBAL64|Tarmac Works|Koenigsegg|1:64||1|0|0||||0
 T64G-005-RS1|GLOBAL64|Tarmac Works|Koenigsegg|1:64||1|0|0||||0
 T64G-005-RSR|GLOBAL64|Tarmac Works|Koenigsegg|1:64||1|0|0||||0
 T64G-005-TG|GLOBAL64|Tarmac Works|Koenigsegg|1:64||1|0|0||||0
-T64MC-005-SL|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64MC-005-SL|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||1
 T64S-005-FAT|COLLAB64|Tarmac Works;Schuco|Volkswagen|1:64||1|0|0||||0
 T64S-005-JAG|COLLAB64|Tarmac Works;Schuco|Volkswagen|1:64||1|0|0||||0
 T64S-005-LS|COLLAB64|Tarmac Works;Schuco|Volkswagen|1:64||1|0|0||||0
@@ -4640,7 +4640,7 @@ MGT01445|Mini GT|Mini GT|Lamborghini|1:64||0|0|0||||0
 MGT01446|Mini GT|Mini GT|Chevrolet|1:64||0|0|0||||0
 MGT01447|Mini GT|Mini GT|Land Rover|1:64||0|0|0||||0
 MGTS0025|Mini GT|Mini GT|Nissan|1:64||0|1|0||||0
-KHMG107|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0||||0
+KHMG107|Kaido House|Kaido House;Mini GT|Datsun|1:64||1|0|0||||1
 KHMG307|Kaido House Accessories|Kaido House|Other|1:64||0|0|0||||0
 MGT00024|Mini GT|Mini GT|Honda|1:64||1|0|0||||0
 MGT00024-MJ|Mini GT|Mini GT|Honda|1:64||1|0|0||||0
@@ -16074,7 +16074,7 @@ HW26-JKD86|Formula 1|Hot Wheels|Ferrari|1:64|Formula One Collection Mix 3|1|0|0|
 IN64-DSTANDS-LB-FD3S|Inno64|Inno64|Mazda|1:64||1|0|0|||43.0|0
 IN64-ST165R-91MCW|Inno64|Inno64|Toyota|1:64||1|0|0|||28.99|0
 IN64-E30P-WHI|Inno64|Inno64|BMW|1:64||1|0|0|||21.99|0
-IN64-FL5JSMAOU|Inno64|Inno64|Honda|1:64||0|0|0|||23.99|0
+IN64-FL5JSMAOU|Inno64|Inno64|Honda|1:64||0|0|0|||23.99|1
 IN64-A90DP-GBLACK|Inno64|Inno64|Toyota|1:64||1|0|0|||29.99|0
 IN64-RX7MM-02|Inno64|Inno64|Mazda|1:64||0|0|0|||29.99|0
 IN64-LBWK720S-01|Inno64|Inno64|McLaren|1:64||0|0|0|||24.99|0
@@ -16135,7 +16135,7 @@ IN64-R32TS-650R|Inno64|Inno64|Nissan|1:64||1|0|0|||36.99|0
 IN64-S15TS-SIL|Inno64|Inno64|Nissan|1:64||1|0|0|||28.0|0
 IN64-S2000JS-MAOU|Inno64|Inno64|Honda|1:64||1|0|0|||31.99|0
 IN64-R89C-89LM23|Inno64|Inno64|Nissan|1:64||1|0|0|||34.99|0
-IN64-GR86P-YL|Inno64|Inno64|Toyota|1:64||1|0|0||||0
+IN64-GR86P-YL|Inno64|Inno64|Toyota|1:64||1|0|0||||1
 IN64-FD2-TEIN|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-CITYII-IFB|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-R35TS-HKT24|Inno64|Inno64|Nissan|1:64||1|0|0|30|1||0
@@ -16198,7 +16198,7 @@ IN64-P10-CA12|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-RS500-DIWH|Inno64|Inno64|Ford|1:64||1|0|0||||0
 IN64-AE86T-DC|Inno64|Inno64|Toyota|1:64||1|0|0||||0
 IN64-CL7-PWP|Inno64|Inno64|Honda|1:64||1|0|0||||0
-IN64-EVO9W-OHL|Inno64|Inno64|Mitsubishi|1:64||1|0|0||||0
+IN64-EVO9W-OHL|Inno64|Inno64|Mitsubishi|1:64||1|0|0||||1
 IN64-HKT-09R|Inno64|Inno64|Datsun|1:64||1|0|0||||0
 IN64-R32TS-TMCS25|Inno64|Inno64|Nissan|1:64||1|0|0|||65.0|0
 IN64-HKT-09RAD-1|Inno64|Inno64|Nissan|1:64||1|0|0||||0
@@ -16247,7 +16247,7 @@ IN64-R34VS-MJADE|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R34RT-SIL|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R32-CA12|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R32-BLU|Inno64|Inno64|Nissan|1:64||1|0|0||||0
-IN64-R32-JPPC|Inno64|Inno64|Nissan|1:64||1|0|0||||0
+IN64-R32-JPPC|Inno64|Inno64|Nissan|1:64||1|0|0||||1
 IN64-R32P-JPDC|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-EG9-CA95|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-EG9-AD95|Inno64|Inno64|Honda|1:64||1|0|0||||0
@@ -16268,7 +16268,7 @@ IN64-R32-MPII|Inno64|Inno64|Nissan|1:64||1|0|0|||33.99|0
 IN64-KPCG10-WHI|Inno64|Inno64|Nissan|1:64||1|0|0|||26.99|0
 IN64-R50-XMAS24-WH|Inno64|Inno64|Nissan|1:64||1|0|0|||29.99|0
 IN64-R50-BLK-WH|Inno64|Inno64|Nissan|1:64||1|0|0|||28.99|0
-IN64-S200JS-MAOU|Inno64|Inno64|Honda|1:64||1|0|0||||0
+IN64-S200JS-MAOU|Inno64|Inno64|Honda|1:64||1|0|0||||1
 IN64-KPGC10-SILV|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R34-STS02W-WH|Inno64|Inno64|Nissan|1:64||1|0|0||||0
 IN64-R33-MINES-S-WH|Inno64|Inno64|Nissan|1:64||1|0|0||||0
@@ -22600,7 +22600,7 @@ HA20DC2RF11|Era Car|Era Car|Honda|1:64||1|0|0||||0
 HA20DC2RF27|Era Car|Era Car|Honda|1:64||1|0|0||||0
 HA20DC2RF28|Era Car|Era Car|Honda|1:64||1|0|0||||0
 HA20DC2RN22|Era Car|Era Car|Honda|1:64||1|0|0||||0
-HA20DC2RN27|Era Car|Era Car|Honda|1:64||1|0|0||||0
+HA20DC2RN27|Era Car|Era Car|Honda|1:64||1|0|0||||1
 HA20DC2RN28|Era Car|Era Car|Honda|1:64||1|0|0||||0
 HA22DC21401|Era Car|Era Car|Honda|1:64||1|0|0||||0
 HA2ODC2RN27|Era Car|Era Car|Honda|1:64||1|0|0||||0
@@ -39956,8 +39956,8 @@ Z50c|Tomica|Tomica|Renault|1:64||1|0|0||||0
 T-IG4315|Tomica|Ignition Model;Tomica|Nissan|1:43||1|0|0||||0
 864TH000001|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
 864TH000002|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
-864TH000007|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
-864TH000008|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
+864TH000007|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||1
+864TH000008|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||1
 864TH000009|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
 864TH000010|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
 864TH000011|Trends Hobby|Trends Hobby|Lamborghini|1:64||1|0|0||||0
@@ -55152,8 +55152,8 @@ DM18-02-02|Sun Star 1/18|Sun Star|Audi|1:18||1|0|0||||0
 29161|Sun Star 1/43|Sun Star|MG|1:43||1|0|0||||0
 29162|Sun Star 1/43|Sun Star|MG|1:43||1|0|0||||0
 29163|Sun Star 1/43|Sun Star|MG|1:43||1|0|0||||0
-29503|Sun Star 1/43|Sun Star|Messerschmitt|1:43||1|0|0||||0
-29504|Sun Star 1/43|Sun Star|Messerschmitt|1:43||1|0|0||||0
+29503|Sun Star 1/43|Sun Star|Messerschmitt|1:43||1|0|0||||1
+29504|Sun Star 1/43|Sun Star|Messerschmitt|1:43||1|0|0||||1
 35604|Sun Star 1/43|Sun Star|Triumph|1:43||1|0|0||||0
 35605|Sun Star 1/43|Sun Star|Triumph|1:43||1|0|0||||0
 36220|Sun Star 1/43|Sun Star|Chrysler|1:43||1|0|0||||0
@@ -56243,7 +56243,7 @@ NXF008|Oxford Diecast 1/148|Oxford Diecast|Jaguar|1:148||1|0|0||||0
 4649104|Oxford Diecast 1/76|Oxford Diecast|AEC|1:76||1|0|0||||0
 4649105|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
 4649115|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
-4649116|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
+4649116|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||1
 4649118|Oxford Diecast 1/76|Oxford Diecast|MAN|1:76||1|0|0||||0
 4649119|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 4654101|Oxford Diecast 1/76|Oxford Diecast|Foden|1:76||1|0|0||||0
@@ -58993,7 +58993,7 @@ OR76WW011|Oxford Diecast 1/76|Oxford Diecast|Other|1:76||1|0|0||||0
 4649102|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
 4649109|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
 4649110|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
-4649114|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||0
+4649114|Oxford Diecast|Oxford Diecast|Scania|1:76||1|0|0||||1
 4649117|Oxford Diecast|Oxford Diecast|Volvo|||1|0|0||||0
 4649123|Oxford Diecast|Oxford Diecast|ERF|1:76||1|0|0||||0
 4649127|Oxford Diecast|Oxford Diecast|DAF|1:76||1|0|0||||0
@@ -75047,10 +75047,10 @@ KS-099-855|GCD|GCD|UD Trucks|1:64||0|0|0||||0
 KS-102-649|GCD|GCD|Jeep|1:64||1|0|0||||0
 KS-106-801|GCD|GCD|Isuzu|1:64||1|0|0||||0
 KS-106-802|GCD|GCD|Isuzu|1:64||1|0|0||||0
-LCD-002-CD64042-BG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
+LCD-002-CD64042-BG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||1
 LCD-002-CD64042-GR|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD-002-CD64042-MG|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
-LCD-002-CD64042-WH|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
+LCD-002-CD64042-WH|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||1
 LCD43003blu|LCD Models|LCD Models|Pagani|1:43||1|0|0||||0
 LCD43004r|LCD Models|LCD Models|Range Rover|1:43||1|0|0||||0
 LCD64001bk|LCD Models|LCD Models|Range Rover|1:64||1|0|0||||0
@@ -75133,7 +75133,7 @@ LCD64041-CH|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LCD64041-GR|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LCD64041-RE|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
 LCD64041-SI|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
-LCD64042BLU|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
+LCD64042BLU|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||1
 LCD64042META|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64042SILV|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
 LCD64043-GR|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
@@ -76738,7 +76738,7 @@ MAI32198|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
 MAI32199|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
 MAI32273|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
 MAI32322|Maisto|Maisto|Harley-Davidson|1:12||1|0|0||||0
-MAI32346|Maisto|Maisto|Harley-Davidson|1:12||1|0|0||||0
+MAI32346|Maisto|Maisto|Harley-Davidson|1:12||1|0|0||||1
 MAI34392|Maisto|Maisto|KTM|1:18||1|1|0||||0
 MAI373014|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 MAI373015|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
@@ -77470,7 +77470,7 @@ AD2435|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD-2436|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD-2437|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD24601|American Diorama|American Diorama|Other|1:24||1|0|0||||0
-AD24602|American Diorama|American Diorama|Other|1:24||1|0|0||||0
+AD24602|American Diorama|American Diorama|Other|1:24||1|0|0||||1
 AD24603|American Diorama|American Diorama|Other|1:24||1|0|0||||0
 AD24604|American Diorama|American Diorama|Other|1:24||1|0|0||||0
 AD24605|American Diorama|American Diorama|Other|1:24||1|0|0||||0
@@ -77481,7 +77481,7 @@ AD43002|American Diorama|American Diorama|Other|1:43||1|1|0||||0
 AD43003|American Diorama|American Diorama|Other|1:43||1|1|0||||0
 AD43004|American Diorama|American Diorama|Other|1:43||1|1|0||||0
 AD70100MJ|American Diorama|American Diorama|Other|1:64||1|0|0||||0
-AD70101MJ|American Diorama|American Diorama|Other|1:64||1|0|0||||0
+AD70101MJ|American Diorama|American Diorama|Other|1:64||1|0|0||||1
 AD70102|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD70103|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 AD70201|American Diorama|American Diorama|Other|1:64||1|0|0||||0
@@ -79492,7 +79492,7 @@ U43RDC002|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 TR247-22|IXO Models|IXO Models|Peterbilt|1:43||1|0|0||||0
 IXMOC341|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
 IXRAC438|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-IXTR179|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
+IXTR179|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
 IXW83431002|IXO Models|IXO Models|Kenworth|1:43||1|0|0||||0
 11228-S07-B|M2 Machines|M2 Machines|Ford|1:64||1|0|0||||0
 31500-HS16|M2 Machines|M2 Machines|Ford|1:64||1|0|0||||0
@@ -85505,11 +85505,11 @@ HCC07|Matchbox|Matchbox|Other|1:64||1|0|0||||0
 64442-B-02|Auto World|Auto World|Toyota|1:64||1|0|0||||0
 64442-B-01|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
 64442-A-02|Auto World|Auto World|Toyota|1:64||1|0|0||||0
-64442-A-01|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
+64442-A-01|Auto World|Auto World|Chevrolet|1:64||1|0|0||||1
 JLCT014-B-01|Johnny Lightning|Johnny Lightning|Datsun|1:64||1|0|0||||0
 JLPC016-06|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
 JLPC016-04|Johnny Lightning|Johnny Lightning|Toyota|1:64||1|0|0||||0
-JLPC015-02|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLPC015-02|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||1
 JLCT016-B-03|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLCT016-B-02|Johnny Lightning|Johnny Lightning|GMC|1:64||1|0|0||||0
 JLCT016-B-01|Johnny Lightning|Johnny Lightning|Oldsmobile|1:64||1|0|0||||0
@@ -85617,8 +85617,8 @@ JLCG030A-04|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
 JLCG030A-01|Johnny Lightning|Johnny Lightning|Toyota|1:64||1|0|0||||0
 JLPC013-06|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLPC013-05|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
-JLPC013-02|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
-JLPC013-01|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+JLPC013-02|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||1
+JLPC013-01|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||1
 JLPC012-06|Johnny Lightning|Johnny Lightning|Studebaker|1:64||1|0|0||||0
 JLPC012-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
 JLPC012-04|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
@@ -85652,7 +85652,7 @@ JLPC011-06|Johnny Lightning|Johnny Lightning|Jeep|1:64||1|0|0||||0
 JLPC011-05|Johnny Lightning|Johnny Lightning|AMC|1:64||1|0|0||||0
 JLPC011-04|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
 JLPC011-03|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
-JLPC011-02|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
+JLPC011-02|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||1
 JLPC011-01|Johnny Lightning|Johnny Lightning|Mercury|1:64||1|0|0||||0
 JLSF025-B-06|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
 JLSF025-B-05|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
@@ -85664,7 +85664,7 @@ JLSF025-A-05|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLSF025-A-04|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLSF025-A-03|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLSF025-A-01|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
-JLSF024-B-06|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+JLSF024-B-06|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||1
 JLSF024-B-05|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
 JLSF024-B-04|Johnny Lightning|Johnny Lightning|Pontiac|1:64||1|0|0||||0
 JLSF024-B-02|Johnny Lightning|Johnny Lightning|Plymouth|1:64||1|0|0||||0
@@ -85700,7 +85700,7 @@ JLCG029A-05|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLCG029A-04|Johnny Lightning|Johnny Lightning|Mercury|1:64||1|0|0||||0
 JLCG029A-03|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
 JLCG029A-02|Johnny Lightning|Johnny Lightning|Mazda|1:64||1|0|0||||0
-JLCG029A-01|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||0
+JLCG029A-01|Johnny Lightning|Johnny Lightning|Nissan|1:64||1|0|0||||1
 JLSF023-B-06|Johnny Lightning|Johnny Lightning|Plymouth|1:64||1|0|0||||0
 JLSF023-B-05|Johnny Lightning|Johnny Lightning|Honda|1:64||1|0|0||||0
 JLSF023-B-04|Johnny Lightning|Johnny Lightning|Shelby|1:64||1|0|0||||0
@@ -85744,7 +85744,7 @@ JLPC006-06|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLPC006-04|Johnny Lightning|Johnny Lightning|Chrysler|1:64||1|0|0||||0
 JLPC006-03|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLPC006-01|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
-JLPC005-05|Johnny Lightning|Johnny Lightning|Tucker|1:64||1|0|0||||0
+JLPC005-05|Johnny Lightning|Johnny Lightning|Tucker|1:64||1|0|0||||1
 JLPC005-02|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLPC005-01|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 64372-B-06|Auto World|Auto World|Ford|1:64||1|0|0||||0
@@ -85891,7 +85891,7 @@ JLPC005-06|Johnny Lightning|Johnny Lightning|Sunbeam|1:64||1|0|0||||0
 64332-A-02|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
 64332-A-01|Auto World|Auto World|Lincoln|1:64||1|0|0||||0
 JLCG026B-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
-JLCG026A-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLCG026A-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||1
 JLCG025B-06|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
 JLCG025B-05|Johnny Lightning|Johnny Lightning|Mazda|1:64||1|0|0||||0
 JLCG025B-04|Johnny Lightning|Johnny Lightning|Jeep|1:64||1|0|0||||0
@@ -85916,7 +85916,7 @@ JLMC026B-04|Johnny Lightning|Johnny Lightning|Plymouth|1:64||1|0|0||||0
 JLMC026B-03|Johnny Lightning|Johnny Lightning|AMC|1:64||1|0|0||||0
 JLMC026B-02|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLMC026B-01|Johnny Lightning|Johnny Lightning|Buick|1:64||1|0|0||||0
-JLPC004-06|Johnny Lightning|Johnny Lightning|Aston Martin|1:64||1|0|0||||0
+JLPC004-06|Johnny Lightning|Johnny Lightning|Aston Martin|1:64||1|0|0||||1
 JLPC004-05|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
 JLPC004-04|Johnny Lightning|Johnny Lightning|Acura|1:64||1|0|0||||0
 JLPC004-03|Johnny Lightning|Johnny Lightning|Pontiac|1:64||1|0|0||||0
@@ -86078,7 +86078,7 @@ JLSF018-A-01|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
 64272-A-03|Auto World|Auto World|Dodge|1:64||1|0|0||||0
 64272-A-02|Auto World|Auto World|Chevrolet|1:64||1|0|0||||0
 64272-A-01|Auto World|Auto World|Cadillac|1:64||1|0|0||||0
-JLPC002-06|Johnny Lightning|Johnny Lightning|Lotus|1:64||1|0|0||||0
+JLPC002-06|Johnny Lightning|Johnny Lightning|Lotus|1:64||1|0|0||||1
 JLPC002-05|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
 JLPC002-04|Johnny Lightning|Johnny Lightning|Toyota|1:64||1|0|0||||0
 JLPC002-03|Johnny Lightning|Johnny Lightning|Lincoln|1:64||1|0|0||||0
@@ -88280,10 +88280,10 @@ RC014-06|Racing Champions|Racing Champions|Chevrolet|1:64||1|0|0||||0
 643061005|Minichamps 1/64|Minichamps|Porsche|1:64||1|0|0||||0
 643061004|Minichamps 1/64|Minichamps|Porsche|1:64||1|0|0||||0
 643061003|Minichamps 1/64|Minichamps|Porsche|1:64||1|0|0||||0
-T64MC-008-RY|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64MC-008-RY|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||1
 T64MC-005-GR|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64MC-005-YL|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
-T64MC-005-WG|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64MC-005-WG|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||1
 T64MC-005-WR|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64MC-005-AG|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
 T64MC-004-GR|COLLAB64|Tarmac Works|Porsche|1:64||1|0|0||||0
@@ -90461,7 +90461,7 @@ STOB008|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 STOB010|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 STOB011|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 STOB012|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
-STOB013|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
+STOB013|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||1
 STOB014|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 STOB015|Oxford Diecast 1/76|Oxford Diecast|Scania|1:76||1|0|0||||0
 STOB016|Oxford Diecast 1/76|Oxford Diecast|Ford|1:76||1|0|0||||0
@@ -91256,7 +91256,7 @@ CC04604|Corgi 1/36|Corgi|Other|1:36||1|0|0||||0
 CC08402|Corgi|Corgi|Triumph|1:12||1|0|0||||0
 CC08403|Corgi|Corgi|Triumph|1:12||1|0|0||||0
 CC08501|Corgi|Corgi|Triumph|1:12||1|0|0||||0
-CC91992|Corgi 1/43|Corgi|Jaguar|1:43||1|0|0||||0
+CC91992|Corgi 1/43|Corgi|Jaguar|1:43||1|0|0||||1
 CD54321012|Corgi 1/43|Corgi|Jaguar|1:43||1|0|0||||0
 CD54321043|Corgi 1/43|Corgi|Hillman|1:43||1|0|0||||0
 CD54321063|Corgi|Corgi|MINI|1:41||1|0|0||||0
@@ -91340,7 +91340,7 @@ GKB39|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 GRR63|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 GRR71|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 GRR83|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
-GTM173|IXO Modern GT Cars|IXO Models|Porsche|1:43||1|0|0||||0
+GTM173|IXO Modern GT Cars|IXO Models|Porsche|1:43||1|0|0||||1
 HFB53|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 HFB69|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
 HKY29|Disney Pixar Cars|Mattel|Other|1:55||1|0|0||||0
@@ -92089,7 +92089,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 08130F|Kyosho Original|Kyosho|Lancia|1:18||1|0|0||||0
 08130G|Kyosho Original|Kyosho|Lancia|1:18||1|0|0||||0
 08141G|Maisto|Maisto|Kawasaki|1:12||1|0|0||||0
-08320DBL|Kyosho Original|Kyosho|Lamborghini|1:18||1|0|0||||0
+08320DBL|Kyosho Original|Kyosho|Lamborghini|1:18||1|0|0||||1
 08348K|Kyosho Original|Kyosho|Lancia|1:18||1|0|0||||0
 08348L|Kyosho Original|Kyosho|Lancia|1:18||1|0|0||||0
 08438D|Kyosho Original|Kyosho|Ferrari|1:18||1|0|0||||0
@@ -92105,7 +92105,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 08964R|Kyosho Original|Kyosho|Morris|1:18||1|0|0||||0
 08964W|Kyosho Original|Kyosho|Morris|1:18||1|0|0||||0
 08966|Maisto|Maisto|Kawasaki|1:18||1|0|0||||0
-08975FF|Kyosho Original|Kyosho|Toyota|1:18||1|0|0||||0
+08975FF|Kyosho Original|Kyosho|Toyota|1:18||1|0|0||||1
 09266K|Maisto|Maisto|KTM|1:18||1|0|0||||0
 09267K|Maisto|Maisto|KTM|1:18||1|0|0||||0
 10021R|Maisto|Maisto|Honda|1:18||1|0|0||||0
@@ -92213,23 +92213,23 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 188695|Norev|Norev|Volkswagen|1:18||1|0|0||||0
 18898W|Maisto|Maisto|Vespa|1:18||1|0|0||||0
 18RMC149A|IXO Racing Cars|IXO Models|Škoda|1:18||1|0|0||||0
-18RMC149B|IXO Racing Cars|IXO Models|Škoda|1:18||1|0|0||||0
-18RMC152A|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC152B|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC153A|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||0
-18RMC153B|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||0
-18RMC154A|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||0
-18RMC154B|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||0
-18RMC173A|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
+18RMC149B|IXO Racing Cars|IXO Models|Škoda|1:18||1|0|0||||1
+18RMC152A|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC152B|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC153A|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||1
+18RMC153B|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||1
+18RMC154A|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||1
+18RMC154B|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||1
+18RMC173A|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
 18RMC173B|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC208|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||0
-18RMC215|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||0
-18RMC217|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC230A|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||0
+18RMC208|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||1
+18RMC215|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||1
+18RMC217|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC230A|IXO Racing Cars|IXO Models|Hyundai|1:18||1|0|0||||1
 18RMC231A|IXO Racing Cars|IXO Models|Ford|1:18||1|0|0||||0
-18RMC241|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
+18RMC241|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
 18RMC242|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC245|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
+18RMC245|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
 18RMC246|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
 18RMC249B|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
 18RMC250A|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
@@ -92250,47 +92250,47 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 19050S|Maisto|Maisto|Vespa|1:18||1|0|0||||0
 19106R|Maisto|Maisto|Audi|1:64||1|0|0||||0
 19133|Maisto|Maisto|Suzuki|1:18||1|0|0||||0
-1939|Sun Star 1/18|Sun Star|Horch|1:18||1|0|0||||0
-1946|Norev|Norev|Renault|1:64||1|0|0||||0
-1951|Norev|Norev|Renault|1:64||1|0|0||||0
-1955|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
-1956|Sun Star 1/18|Sun Star|Lincoln|1:18||1|0|0||||0
+1939|Sun Star 1/18|Sun Star|Horch|1:18||1|0|0||||1
+1946|Norev|Norev|Renault|1:64||1|0|0||||1
+1951|Norev|Norev|Renault|1:64||1|0|0||||1
+1955|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||1
+1956|Sun Star 1/18|Sun Star|Lincoln|1:18||1|0|0||||1
 19578|Brekina|Brekina|Ford|1:87||1|0|0||||0
 1958|Norev|Norev|Citroën|1:64||1|0|0||||0
-1959|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
-1960|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
-1961|Sun Star 1/18|Sun Star|Chevrolet|1:18||1|0|0||||0
-1962|Norev|Norev|Renault|1:64||1|0|0||||0
-1963|Norev|Norev|Renault|1:64||1|0|0||||0
-1964|Norev|Norev|Citroën|1:64||1|0|0||||0
-1966|Norev|Norev|Citroën|1:64||1|0|0||||0
-1967|Norev|Norev|Renault|1:64||1|0|0||||0
-1968|Norev|Norev|Renault|1:54||1|0|0||||0
-1969|Norev|Norev|Citroën|1:18||1|0|0||||0
+1959|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||1
+1960|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||1
+1961|Sun Star 1/18|Sun Star|Chevrolet|1:18||1|0|0||||1
+1962|Norev|Norev|Renault|1:64||1|0|0||||1
+1963|Norev|Norev|Renault|1:64||1|0|0||||1
+1964|Norev|Norev|Citroën|1:64||1|0|0||||1
+1966|Norev|Norev|Citroën|1:64||1|0|0||||1
+1967|Norev|Norev|Renault|1:64||1|0|0||||1
+1968|Norev|Norev|Renault|1:54||1|0|0||||1
+1969|Norev|Norev|Citroën|1:18||1|0|0||||1
 1972|Norev|Norev|Citroën|1:64||1|0|0||||0
-1974|Norev|Norev|Citroën|1:64||1|0|0||||0
-1975|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
-1976|Norev|Norev|Citroën|1:64||1|0|0||||0
-1977|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
-1978|Norev|Norev|Citroën|1:64||1|0|0||||0
+1974|Norev|Norev|Citroën|1:64||1|0|0||||1
+1975|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||1
+1976|Norev|Norev|Citroën|1:64||1|0|0||||1
+1977|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||1
+1978|Norev|Norev|Citroën|1:64||1|0|0||||1
 1979|Sun Star 1/64|Sun Star|Lincoln|1:64||1|0|0||||0
 19868CW|Welly|Welly|Ford|1:18||1|0|0||||0
-1988|Sun Star 1/18|Sun Star|Lancia|1:18||1|0|0||||0
+1988|Sun Star 1/18|Sun Star|Lancia|1:18||1|0|0||||1
 1994|Norev|Norev|Other|1:18||1|0|0||||0
-1998|Sun Star 1/18|Sun Star|Other|1:18||1|0|0||||0
+1998|Sun Star 1/18|Sun Star|Other|1:18||1|0|0||||1
 20033BK|Maisto|Maisto|BMW|1:64||1|0|0||||0
 20053|Tamiya|Tamiya|Tyrrell|1:20||1|0|0||||0
 2006|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
 20101|Maisto|Maisto|Ducati|1:12||1|0|0||||0
-2011|Norev|Norev|Renault|1:64||1|0|0||||0
+2011|Norev|Norev|Renault|1:64||1|0|0||||1
 20110|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 20117|Maisto|Maisto|BMW|1:18||1|0|0||||0
 2015|Tiny City 1/64|Tiny|Mitsubishi|1:64||1|0|0||||0
 2018|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
-2022|Norev|Norev|Renault|1:64||1|0|0||||0
+2022|Norev|Norev|Renault|1:64||1|0|0||||1
 2023|Norev|Norev|Renault|1:64||1|0|0||||0
-2025|Norev|Norev|Renault|1:64||1|0|0||||0
-2026|Norev|Norev|Mercury|1:64||1|0|0||||0
+2025|Norev|Norev|Renault|1:64||1|0|0||||1
+2026|Norev|Norev|Mercury|1:64||1|0|0||||1
 212051029A31|Majorette Collection|Majorette|Nissan|1:64||1|0|0||||0
 212051029R34|Majorette Collection|Majorette|Nissan|1:64||1|0|0||||0
 21904|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
@@ -92432,7 +92432,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 24137R|Welly|Welly|Ford|1:24||1|0|0||||0
 24137W|Welly|Welly|Ford|1:24||1|0|0||||0
 24907|Maisto|Maisto|Suzuki|1:18||1|0|0||||0
-24RAL032B|IXO Rally Cars|IXO Models|Ford|1:24||1|0|0||||0
+24RAL032B|IXO Rally Cars|IXO Models|Ford|1:24||1|0|0||||1
 2546|Siku|Siku|Other|1:55||1|0|0||||0
 25907|Maisto|Maisto|Kawasaki|1:12||1|0|0||||0
 25908|Maisto|Maisto|KTM|1:12||1|0|0||||0
@@ -92441,10 +92441,10 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 25925|Maisto|Maisto|Kawasaki|1:18||1|0|0||||0
 25926|Maisto|Maisto|KTM|1:18||1|0|0||||0
 25927|Maisto|Maisto|Ducati|1:18||1|0|0||||0
-28502|Maisto|Maisto|Red Bull|1:24||1|0|0||||0
+28502|Maisto|Maisto|Red Bull|1:24||1|0|0||||1
 28503|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
-28504|Maisto|Maisto|McLaren|1:24||1|0|0||||0
-28505|Maisto|Maisto|McLaren|1:24||1|0|0||||0
+28504|Maisto|Maisto|McLaren|1:24||1|0|0||||1
+28505|Maisto|Maisto|McLaren|1:24||1|0|0||||1
 2896|Siku|Siku|Other|1:32||1|0|0||||0
 29397BE|Welly|Welly|Chevrolet|1:24||1|0|0||||0
 3061|Siku|Siku|Other|1:32||1|0|0||||0
@@ -92616,7 +92616,7 @@ MB-TRUCKS-2021-11|Matchbox|Matchbox|Ford|1:64||1|0|0||||0
 643064007|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
 64372-A-01|Auto World|Auto World|Ford|1:64||1|0|0||||0
 64442-A-03|Auto World|Auto World|Nissan|1:64||1|0|0||||0
-64442-B-03|Auto World|Auto World|Nissan|1:64||1|0|0||||0
+64442-B-03|Auto World|Auto World|Nissan|1:64||1|0|0||||1
 64452-A-03|Auto World|Auto World|Ford|1:64||1|0|0||||0
 64530|American Diorama|American Diorama|Other|1:64||1|0|0||||0
 64B0422|BM Creations|BM Creations|Isuzu|1:64||1|0|0||||0
@@ -92707,35 +92707,35 @@ C55032W|CaDa|CaDa|Sauber|1:24||1|0|0||||0
 CC850|GT Spirit|GT Spirit|Koenigsegg|1:18||1|0|0||||0
 CC91991|Corgi 1/43|Corgi|Ford|1:43||1|1|0||||0
 CLC311|IXO Classic Road Cars|IXO Models|Other|1:43||1|0|0||||0
-CLC326|IXO Classic Road Cars|IXO Models|Citroën|1:43||1|0|0||||0
+CLC326|IXO Classic Road Cars|IXO Models|Citroën|1:43||1|0|0||||1
 CLC347|IXO Classic Road Cars|IXO Models|NSU|1:43||1|0|0||||0
-CLC370|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC388|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
+CLC370|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC388|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
 CLC389|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC407|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC434|IXO Classic Road Cars|IXO Models|Other|1:43||1|0|0||||0
-CLC468|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||0
-CLC469|IXO Classic Road Cars|IXO Models|Citroën|1:43||1|0|0||||0
-CLC470|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC472|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC497|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC511|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||0
-CLC512|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||0
-CLC527|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC548|IXO Classic Road Cars|IXO Models|Saab|1:43||1|0|0||||0
+CLC407|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC434|IXO Classic Road Cars|IXO Models|Other|1:43||1|0|0||||1
+CLC468|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||1
+CLC469|IXO Classic Road Cars|IXO Models|Citroën|1:43||1|0|0||||1
+CLC470|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC472|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC497|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC511|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||1
+CLC512|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||1
+CLC527|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC548|IXO Classic Road Cars|IXO Models|Saab|1:43||1|0|0||||1
 CLC551|IXO Classic Road Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
-CLC553|IXO Classic Road Cars|IXO Models|Subaru|1:43||1|0|0||||0
+CLC553|IXO Classic Road Cars|IXO Models|Subaru|1:43||1|0|0||||1
 CLC576|IXO Classic Road Cars|IXO Models|Buick|1:43||1|0|0||||0
-CLC580|IXO Classic Road Cars|IXO Models|Mercedes-Benz|1:43||1|0|0||||0
-CLC582|IXO Classic Road Cars|IXO Models|Pontiac|1:43||1|0|0||||0
-CLC585|IXO Classic Road Cars|IXO Models|Dodge|1:43||1|0|0||||0
-CLC589|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||0
-CLC593|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||0
-CLC604|IXO Classic Road Cars|IXO Models|BMW|1:43||1|0|0||||0
+CLC580|IXO Classic Road Cars|IXO Models|Mercedes-Benz|1:43||1|0|0||||1
+CLC582|IXO Classic Road Cars|IXO Models|Pontiac|1:43||1|0|0||||1
+CLC585|IXO Classic Road Cars|IXO Models|Dodge|1:43||1|0|0||||1
+CLC589|IXO Classic Road Cars|IXO Models|Škoda|1:43||1|0|0||||1
+CLC593|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||1
+CLC604|IXO Classic Road Cars|IXO Models|BMW|1:43||1|0|0||||1
 CLC605|IXO Classic Road Cars|IXO Models|Dodge|1:43||1|0|0||||0
-CLC609|IXO Classic Road Cars|IXO Models|Citroën|1:43||1|0|0||||0
-CLC611|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||0
-CLC616|IXO Classic Road Cars|IXO Models|Land Rover|1:43||1|0|0||||0
+CLC609|IXO Classic Road Cars|IXO Models|Citroën|1:43||1|0|0||||1
+CLC611|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||1
+CLC616|IXO Classic Road Cars|IXO Models|Land Rover|1:43||1|0|0||||1
 CLC618|IXO Classic Road Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
 CLC623|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||0
 CLC624|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||0
@@ -92749,9 +92749,9 @@ CLC658|IXO Classic Road Cars|IXO Models|Volvo|1:43||1|0|0||||0
 CLC660|IXO Classic Road Cars|IXO Models|Suzuki|1:43||1|0|0||||0
 CLC662|IXO Classic Road Cars|IXO Models|Mercedes-Benz|1:43||1|0|0||||0
 CLC663|IXO Classic Road Cars|IXO Models|Jaguar|1:43||1|0|0||||0
-CLC679|IXO Classic Road Cars|IXO Models|Lancia|1:43||1|0|0||||0
+CLC679|IXO Classic Road Cars|IXO Models|Lancia|1:43||1|0|0||||1
 CLC680|IXO Classic Road Cars|IXO Models|Lancia|1:43||1|0|0||||0
-CLC692|IXO Classic Road Cars|IXO Models|Lancia|1:43||1|0|0||||0
+CLC692|IXO Classic Road Cars|IXO Models|Lancia|1:43||1|0|0||||1
 CLC696|IXO Classic Road Cars|IXO Models|BMW|1:43||1|0|0||||0
 CLC697|IXO Classic Road Cars|IXO Models|BMW|1:43||1|0|0||||0
 CLC698|IXO Classic Road Cars|IXO Models|BMW|1:43||1|0|0||||0
@@ -92768,7 +92768,7 @@ DC180271|KK Scale|KK Scale|Ford|1:18||1|0|0||||0
 DC180273|KK Scale|KK Scale|Ford|1:18||1|0|0||||0
 DC180291|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
 DC180332|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
-DC180334|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
+DC180334|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||1
 DC180396|KK Scale|KK Scale|Lamborghini|1:18||1|0|0||||0
 DC180426|KK Scale|KK Scale|Ferrari|1:18||1|0|0||||0
 DC180653|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
@@ -92844,7 +92844,7 @@ GT913|GT Spirit|GT Spirit|Koenigsegg|1:18||1|0|0||||0
 GT918|GT Spirit|GT Spirit|Porsche|1:18||1|0|0||||0
 GT925|GT Spirit|GT Spirit|Mercedes-Benz|1:18||1|0|0||||0
 GT993|GT Spirit|GT Spirit|BMW|1:18||1|0|0||||0
-GTM162|IXO Modern GT Cars|IXO Models|Lancia|1:43||1|0|0||||0
+GTM162|IXO Modern GT Cars|IXO Models|Lancia|1:43||1|0|0||||1
 GTM175|IXO Modern GT Cars|IXO Models|Porsche|1:43||1|0|0||||0
 H-003B|Whelart 1/64|Whelart|Other|1:64||1|0|0||||0
 H-004A|Whelart 1/64|Whelart|Toyota|1:64||1|0|0||||0
@@ -92878,10 +92878,10 @@ JC64-004-RD|COLLAB64|Tarmac Works|Datsun|1:64||1|0|0||||0
 JC64-005-RD|COLLAB64|Tarmac Works|Mazda|1:64||1|0|0||||0
 JC64-008-RD|COLLAB64|Tarmac Works|Nissan|1:64||1|0|0||||0
 JJ02|Altaya|Altaya|Other|1:144||1|0|0||||0
-JLCG027B-06|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
-JLCG028A-06|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
-JLCG030B-01|Johnny Lightning|Johnny Lightning|Toyota|1:64||1|0|0||||0
-JLCG030B-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLCG027B-06|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||1
+JLCG028A-06|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||1
+JLCG030B-01|Johnny Lightning|Johnny Lightning|Toyota|1:64||1|0|0||||1
+JLCG030B-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||1
 JLMC027B-02|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
 JLPC005-03|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
 JLPC005-04|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
@@ -92925,9 +92925,9 @@ LE43060|IXO Modern Rally Cars|IXO Models|Porsche|1:43||1|0|0||||0
 LE43063|IXO Modern Rally Cars|IXO Models|Porsche|1:43||1|0|0||||0
 LG13|DeAgostini|DeAgostini|Other|1:72||1|0|0||||0
 LI64-ROADSTER-001|Liomio|Liomio|Mazda|1:64||1|0|0||||0
-LMM252|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||0
-LMM253|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||0
-LMM255|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||0
+LMM252|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||1
+LMM253|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||1
+LMM255|IXO Le Mans Modern|IXO Models|Toyota|1:43||1|0|0||||1
 M60204|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M60204R|MotorHelix|MotorHelix|Mazda|1:64||1|0|0||||0
 M61205|MotorHelix|MotorHelix|UD Trucks|1:64||1|0|0||||0
@@ -93004,17 +93004,17 @@ MAGRAFIESTA2012|Altaya|Altaya|Ford|1:43||1|0|0||||0
 MAGSCAM77|Altaya|Altaya|Aston Martin|1:43||1|0|0||||0
 MAI39280|Maisto|Maisto|Dodge|1:24||1|0|0||||0
 MAI39512|Maisto|Maisto|Chevrolet|1:24||1|0|0||||0
-MAI39964|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
+MAI39964|Maisto|Maisto|Ferrari|1:24||1|0|0||||1
 MDCS024|IXO Modern Road Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-MOC329|IXO Modern Road Cars|IXO Models|Toyota|1:43||1|0|0||||0
+MOC329|IXO Modern Road Cars|IXO Models|Toyota|1:43||1|0|0||||1
 MOC331|IXO Modern Road Cars|IXO Models|Audi|1:43||1|0|0||||0
-MOC336|IXO Modern Road Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-MOC337|IXO Modern Road Cars|IXO Models|Porsche|1:43||1|0|0||||0
+MOC336|IXO Modern Road Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+MOC337|IXO Modern Road Cars|IXO Models|Porsche|1:43||1|0|0||||1
 MOC338|IXO Modern Road Cars|IXO Models|Porsche|1:43||1|0|0||||0
-MOC339|IXO Modern Road Cars|IXO Models|Porsche|1:43||1|0|0||||0
-MOC340|IXO Modern Road Cars|IXO Models|Toyota|1:43||1|0|0||||0
+MOC339|IXO Modern Road Cars|IXO Models|Porsche|1:43||1|0|0||||1
+MOC340|IXO Modern Road Cars|IXO Models|Toyota|1:43||1|0|0||||1
 MOC342|IXO Modern Road Cars|IXO Models|Porsche|1:43||1|0|0||||0
-MOC344|IXO Modern Road Cars|IXO Models|Ford|1:43||1|0|0||||0
+MOC344|IXO Modern Road Cars|IXO Models|Ford|1:43||1|0|0||||1
 MPC-MPC948|MPC|MPC|Other|1:63||1|0|0||||0
 MPC-MPC951|MPC|MPC|Other|1:72||1|0|0||||0
 MPC-MPC966|MPC|MPC|Other|1:100||1|0|0||||0
@@ -93035,18 +93035,18 @@ PR985361|Pop Race|Pop Race|Other|1:64||1|0|0||||0
 PR985370|Pop Race|Pop Race|Audi|1:64||1|0|0||||0
 PR985534|Pop Race|Pop Race|Mitsubishi|1:64||1|0|0||||0
 PU07|Altaya|Altaya|Other|1:200||1|0|0||||0
-R18061GR|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||0
-R18066W|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||0
-R18066Y|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||0
-R18069BL|Kyosho Original|Kyosho|Subaru|1:18||1|0|0||||0
-RAC408A|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAC408B|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAC408C|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAC413B|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAC417A|IXO Classic Rally Cars|IXO Models|Peugeot|1:43||1|0|0||||0
-RAC417B|IXO Classic Rally Cars|IXO Models|Peugeot|1:43||1|0|0||||0
-RAC417C|IXO Classic Rally Cars|IXO Models|Peugeot|1:43||1|0|0||||0
-RAC440|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
+R18061GR|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||1
+R18066W|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||1
+R18066Y|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||1
+R18069BL|Kyosho Original|Kyosho|Subaru|1:18||1|0|0||||1
+RAC408A|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAC408B|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAC408C|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAC413B|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAC417A|IXO Classic Rally Cars|IXO Models|Peugeot|1:43||1|0|0||||1
+RAC417B|IXO Classic Rally Cars|IXO Models|Peugeot|1:43||1|0|0||||1
+RAC417C|IXO Classic Rally Cars|IXO Models|Peugeot|1:43||1|0|0||||1
+RAC440|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
 RAC450A|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
 RAC450B|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
 RAC451A|IXO Classic Rally Cars|IXO Models|Opel|1:43||1|0|0||||0
@@ -93055,105 +93055,105 @@ RAM741|IXO Modern Rally Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
 RAM742|IXO Modern Rally Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
 RAM757|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
 RAM760|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM762|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM764|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+RAM762|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM764|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
 RAM765|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM766|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
+RAM766|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
 RAM768|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM776|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM778|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM779|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM780|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+RAM776|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM778|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM779|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM780|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
 RAM788|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM789|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM790|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM791|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM792|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
+RAM789|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM790|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM791|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM792|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
 RAM793|IXO Modern Rally Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
 RAM794|IXO Modern Rally Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
 RAM795|IXO Modern Rally Cars|IXO Models|Volkswagen|1:43||1|0|0||||0
-RAM798|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM807|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM815|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM816|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM817|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM818|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
+RAM798|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM807|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM815|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
+RAM816|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
+RAM817|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM818|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
 RAM823|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
 RAM824|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
 RAM827|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM836|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM838|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM839|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM840|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM841|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM843|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM844|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM845|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM853|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM854|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM857|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM858|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM860|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM862|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM863A|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM863B|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
+RAM836|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM838|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM839|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM840|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM841|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM843|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM844|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM845|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM853|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM854|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
+RAM857|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM858|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM860|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM862|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM863A|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM863B|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
 RAM865B|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
 RAM866B|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM867B|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
+RAM867B|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
 RAM873|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM874|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM876|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM877|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM883|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM884|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM887|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM888|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM890|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM891|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM892|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM896|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM897|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM898|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM905|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM907|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM908|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM909|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM916|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM917|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
+RAM874|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM876|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM877|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM883|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM884|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM887|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM888|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM890|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM891|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM892|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM896|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM897|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM898|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM905|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
+RAM907|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM908|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM909|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM916|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM917|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
 RAM920|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM921|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
+RAM921|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
 RAM923|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM933A|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM934|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM935|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM936|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM939|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM942|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM944|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM946|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM949|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM950|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
+RAM933A|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM934|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM935|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM936|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM939|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM942|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM944|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
+RAM946|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM949|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM950|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
 RAM961|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM969|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM973A|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM974A|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
+RAM969|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM973A|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM974A|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
 RAM974B|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM975A|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM976|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||0
-RAM977|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAM978|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+RAM975A|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM976|IXO Modern Rally Cars|IXO Models|Citroën|1:43||1|0|0||||1
+RAM977|IXO Modern Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAM978|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
 RAM980|IXO Modern Rally Cars|IXO Models|Alpine|1:43||1|0|0||||0
-RAM985|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
+RAM985|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
 RAM989|IXO Modern Rally Cars|IXO Models|BMW|1:43||1|0|0||||0
-RAM990|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
+RAM990|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
 RAM991|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
 RAM993|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM996A|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
+RAM996A|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||1
 RAM996B|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
 RAM997A|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
 RAM997B|IXO Modern Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM999A|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM999B|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
+RAM999A|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM999B|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
 RS18|Spark|Spark|Renault|1:64||1|0|0||||0
 RV-05653|Revell|Revell|Aston Martin|1:24||1|0|0||||0
 S4314402|Solido 1/43|Solido|Hyundai|1:43||1|0|0||||0
@@ -93268,13 +93268,13 @@ TOM-toyota-gr-supra-gt4-evo-orange-no-22-scale-takara-tomy|Tomica|Tomica|Toyota|
 TOM-toyota-hilux-pickup-black|Tomica|Tomica|Toyota|1:70||1|0|0||||0
 TOM-toys-kingdom-toyota-noah-scale|Tomica|Tomica|Toyota|1:64||1|0|0||||0
 TOM-unlimited-delorean-time-machine-back-to-the-future-iii|Tomica|Tomica|DeLorean|1:64||1|0|0||||0
-TR147|IXO Truck Cabs 1/43|IXO Models|Fiat|1:43||1|0|0||||0
-TR188|IXO Truck Cabs 1/43|IXO Models|Other|1:43||1|0|0||||0
-TR218|IXO Truck Cabs 1/43|IXO Models|Freightliner|1:43||1|0|0||||0
-TR230|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-TR231|IXO Models|IXO Models|Volvo|1:43||1|0|0||||0
-TR232|IXO Models|IXO Models|Peterbilt|1:43||1|0|0||||0
-TR243|IXO Models|IXO Models|Mercedes-Benz|1:43||1|0|0||||0
+TR147|IXO Truck Cabs 1/43|IXO Models|Fiat|1:43||1|0|0||||1
+TR188|IXO Truck Cabs 1/43|IXO Models|Other|1:43||1|0|0||||1
+TR218|IXO Truck Cabs 1/43|IXO Models|Freightliner|1:43||1|0|0||||1
+TR230|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
+TR231|IXO Models|IXO Models|Volvo|1:43||1|0|0||||1
+TR232|IXO Models|IXO Models|Peterbilt|1:43||1|0|0||||1
+TR243|IXO Models|IXO Models|Mercedes-Benz|1:43||1|0|0||||1
 TR257|IXO Modern Rally Cars|IXO Models|MAN|1:43||1|0|0||||0
 TR272|IXO Modern Rally Cars|IXO Models|Volvo|1:43||1|0|0||||0
 TRUD006|IXO Dumper Trucks|IXO Models|Other|1:43||1|0|0||||0
@@ -93300,7 +93300,7 @@ W202565DWLCD7|Lionel Racing|Lionel Racing|Toyota|1:64||1|0|0||||0
 W202565DWLCDD|Lionel Racing|Lionel Racing|Toyota|1:64||1|0|0||||0
 WX92265BPSNGL|Lionel Racing|Lionel Racing|Chevrolet|1:64||1|0|0||||0
 Y31-03|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
-Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
+Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||1
 00332|Maisto|Maisto|Kawasaki|1:18||1|0|0||||0
 01921SL|Maisto|Maisto|Nissan|1:18||1|0|0||||0
 03141R|Maisto|Maisto|Honda|1:18||1|0|0||||0
@@ -93402,10 +93402,10 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 16808SV|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
 16809CL|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
 16809CS|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
-16815L|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
-16815S|Maisto|Maisto|Ferrari|1:18||1|1|0||||0
+16815L|Maisto|Maisto|Ferrari|1:18||1|0|0||||1
+16815S|Maisto|Maisto|Ferrari|1:18||1|1|0||||1
 16821|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
-16901BK|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
+16901BK|Maisto|Maisto|Ferrari|1:18||1|0|0||||1
 16901R|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
 16905|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
 16907BK|Maisto|Maisto|Ferrari|1:18||1|0|0||||0
@@ -93462,32 +93462,32 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 18867K|Maisto|Maisto|Harley-Davidson|1:18||1|0|0||||0
 18990K|Maisto|Maisto|Kawasaki|1:12||1|0|0||||0
 18RMC200|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC202|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC206|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC226|IXO Racing Cars|IXO Models|Porsche|1:18||1|0|0||||0
+18RMC202|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC206|IXO Racing Cars|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC226|IXO Racing Cars|IXO Models|Porsche|1:18||1|0|0||||1
 1908|Sun Star 1/18|Sun Star|Buick|1:18||1|0|0||||0
 19120BL|Maisto|Maisto|Subaru|1:64||1|0|0||||0
 19131|Maisto|Maisto|KTM|1:18||1|0|0||||0
 1933|Norev|Norev|Citroën|1:64||1|0|0||||0
-1957|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
-1965|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
-1973|Sun Star 1/18|Sun Star|Mercedes-Benz|1:18||1|0|0||||0
-1995|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
+1957|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||1
+1965|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||1
+1973|Sun Star 1/18|Sun Star|Mercedes-Benz|1:18||1|0|0||||1
+1995|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||1
 1996|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
-2002|Sun Star 1/18|Sun Star|Citroën|1:18||1|0|0||||0
-2007|Sun Star 1/18|Sun Star|International|1:18||1|0|0||||0
+2002|Sun Star 1/18|Sun Star|Citroën|1:18||1|0|0||||1
+2007|Sun Star 1/18|Sun Star|International|1:18||1|0|0||||1
 20075|Maisto|Maisto|Ducati|1:18||1|0|0||||0
-2008|Sun Star 1/18|Sun Star|Atkinson|1:18||1|0|0||||0
-2009|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
+2008|Sun Star 1/18|Sun Star|Atkinson|1:18||1|0|0||||1
+2009|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||1
 2010|Sun Star 1/18|Sun Star|International|1:18||1|0|0||||0
 20116|Maisto|Maisto|Honda|1:18||1|0|0||||0
 2012|Sun Star 1/18|Sun Star|Mercury|1:18||1|0|0||||0
 20131|Maisto|Maisto|Ducati|1:18||1|0|0||||0
 2014|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
 2016|Sun Star 1/18|Sun Star|Citroën|1:18||1|0|0||||0
-2019|Sun Star 1/18|Sun Star|MG|1:18||1|0|0||||0
+2019|Sun Star 1/18|Sun Star|MG|1:18||1|0|0||||1
 2020|Welly|Welly|Jeep|1:27||1|0|0||||0
-2024|Norev|Norev|Renault|1:64||1|0|0||||0
+2024|Norev|Norev|Renault|1:64||1|0|0||||1
 210240223|Minichamps|Minichamps|Other|1:1||1|0|0||||0
 212054021|Majorette Collection|Majorette|Other|1:64||1|1|0||||0
 21237|Maisto|Maisto|Volkswagen|1:40||1|0|0||||0
@@ -93724,13 +93724,13 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 25946OG|Maisto|Maisto|Lamborghini|1:64||1|0|0||||0
 25947RD|Maisto|Maisto|Ferrari|1:64||1|0|0||||0
 25948RD|Maisto|Maisto|Ferrari|1:64||1|0|0||||0
-26302|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
+26302|Maisto|Maisto|Ferrari|1:24||1|0|0||||1
 26307|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
 26821L|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
 26856|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
 26857|Maisto|Maisto|Ferrari|1:24||1|0|0||||0
 28056V|Maisto|Maisto|Other|1:24||1|0|0||||0
-28063H|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
+28063H|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||1
 28063R|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
 28069H|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
 28513|Maisto|Maisto|Mercedes-Benz|1:24||1|0|0||||0
@@ -93852,21 +93852,21 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 38058VB|Maisto|Maisto|Mercedes-Benz|1:43||1|0|0||||0
 38060MV|Maisto|Maisto|Red Bull|1:43||1|0|0||||0
 38097V|Maisto|Maisto|Red Bull|1:43||1|0|0||||0
-38098P|Maisto|Maisto|Red Bull|1:43||1|0|0||||0
-38098V|Maisto|Maisto|Red Bull|1:43||1|0|0||||0
-38109|Maisto|Maisto|McLaren|1:43||1|1|0||||0
+38098P|Maisto|Maisto|Red Bull|1:43||1|0|0||||1
+38098V|Maisto|Maisto|Red Bull|1:43||1|0|0||||1
+38109|Maisto|Maisto|McLaren|1:43||1|1|0||||1
 38115|Maisto|Maisto|Mercedes-Benz|1:43||1|1|0||||0
 38208H|Maisto|Maisto|Mercedes-Benz|1:43||1|0|0||||0
 38208R|Maisto|Maisto|Mercedes-Benz|1:43||1|0|0||||0
 38209H|Maisto|Maisto|Mercedes-Benz|1:43||1|0|0||||0
 38209R|Maisto|Maisto|Mercedes-Benz|1:43||1|0|0||||0
-38215N|Maisto|Maisto|McLaren|1:43||1|0|0||||0
-38215NS|Maisto|Maisto|McLaren|1:43||1|0|0||||0
+38215N|Maisto|Maisto|McLaren|1:43||1|0|0||||1
+38215NS|Maisto|Maisto|McLaren|1:43||1|0|0||||1
 38215P|Maisto|Maisto|McLaren|1:43||1|0|0||||0
-38215PS|Maisto|Maisto|McLaren|1:43||1|0|0||||0
-38220G|Maisto|Maisto|Alpine|1:43||1|0|0||||0
-38220O|Maisto|Maisto|Alpine|1:43||1|0|0||||0
-38315|Maisto|Maisto|Lamborghini|1:43||1|0|0||||0
+38215PS|Maisto|Maisto|McLaren|1:43||1|0|0||||1
+38220G|Maisto|Maisto|Alpine|1:43||1|0|0||||1
+38220O|Maisto|Maisto|Alpine|1:43||1|0|0||||1
+38315|Maisto|Maisto|Lamborghini|1:43||1|0|0||||1
 38316|Maisto|Maisto|Toyota|1:43||1|0|0||||0
 38375|American Diorama|American Diorama|Other|1:64||1|1|0||||0
 38376|American Diorama|American Diorama|Other|1:64||1|1|0||||0
@@ -94192,7 +94192,7 @@ Y44-02|XCarToys|XCarToys|JMC|1:64||1|0|0||||0
 97835|Jada|Jada|Chevrolet|1:24||1|0|0||||0
 98009|Maisto|Maisto|Porsche|1:24||1|0|0||||0
 98013|Maisto|Maisto|Porsche|1:24||1|0|0||||0
-98016|Maisto|Maisto|Porsche|1:24||1|0|0||||0
+98016|Maisto|Maisto|Porsche|1:24||1|0|0||||1
 98017|Maisto|Maisto|Lamborghini|1:24||1|0|0||||0
 98023|Maisto|Maisto|Lamborghini|1:24||1|0|0||||0
 98029|Maisto|Maisto|Porsche|1:24||1|0|0||||0
@@ -94247,12 +94247,12 @@ C33130|Model 1|Model 1|Toyota|1:64||1|0|0||||0
 C33211|Model 1|Model 1|Lexus|1:64||1|0|0||||0
 CA021|Oxford Diecast 1/43|Oxford Diecast|Bedford|1:43||1|0|0||||0
 CD3020|Universal Hobbies|Universal Hobbies|Other|1:32||1|0|0||||0
-CLC534|IXO Classic Road Cars|IXO Models|Dodge|1:43||1|0|0||||0
-CLC547|IXO Classic Road Cars|IXO Models|Saab|1:43||1|0|0||||0
-CLC581|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||0
-CLC592|IXO Classic Road Cars|IXO Models|Plymouth|1:43||1|0|0||||0
+CLC534|IXO Classic Road Cars|IXO Models|Dodge|1:43||1|0|0||||1
+CLC547|IXO Classic Road Cars|IXO Models|Saab|1:43||1|0|0||||1
+CLC581|IXO Classic Road Cars|IXO Models|Opel|1:43||1|0|0||||1
+CLC592|IXO Classic Road Cars|IXO Models|Plymouth|1:43||1|0|0||||1
 CLC603|IXO Classic Road Cars|IXO Models|Ford|1:43||1|0|0||||0
-CLC613|IXO Classic Road Cars|IXO Models|Shelby|1:43||1|0|0||||0
+CLC613|IXO Classic Road Cars|IXO Models|Shelby|1:43||1|0|0||||1
 CLC665|IXO Classic Road Cars|IXO Models|Suzuki|1:43||1|0|0||||0
 CM64-750S-02|CM Model|CM Model|McLaren|1:64||1|0|0||||0
 CM64-765LT-13|CM Model|CM Model|McLaren|1:64||1|0|0||||0
@@ -94915,7 +94915,7 @@ JKK51|Matchbox|Matchbox|Mercedes-Benz|1:64||1|0|0||||0
 JKK56|Matchbox|Matchbox|Land Rover|1:64||1|0|0||||0
 JKK57|Matchbox|Matchbox|Chevrolet|1:64||1|0|0||||0
 JKK65|Matchbox|Matchbox|Volkswagen|1:64||1|0|0||||0
-JLCG030A-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLCG030A-05|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||1
 JLDR008|Johnny Lightning|Johnny Lightning|Willys|1:64||1|0|0||||0
 JLH57|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
 JLM48|Matchbox|Matchbox|Land Rover|1:64||1|0|0||||0
@@ -95059,8 +95059,8 @@ MAGRAVWPOLO2016|Altaya|Altaya|Volkswagen|1:43||1|0|0||||0
 MD647808-2|ModernArt|ModernArt|BMW|1:64||1|0|0||||0
 MD647808|ModernArt|ModernArt|BMW|1:64||1|0|0||||0
 MGC18845|Model Car Group|Model Car Group|Vauxhall|1:18||1|0|0||||0
-MGTS004|Mini GT|Mini GT|MINI|1:64||1|1|0||||0
-MGTS005|Mini GT|Mini GT|Shelby|1:64||1|1|0||||0
+MGTS004|Mini GT|Mini GT|MINI|1:64||1|1|0||||1
+MGTS005|Mini GT|Mini GT|Shelby|1:64||1|1|0||||1
 MH64005BB|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 MH64005CN|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
 MH64005MG|MotorHelix|MotorHelix|Audi|1:64||1|0|0||||0
@@ -95076,7 +95076,7 @@ MM64-RWB993-002|ModelModel|ModelModel|Other|1:64||1|0|0||||0
 MM64-RWB993-016|ModelModel|ModelModel|Other|1:64||1|0|0||||0
 MM64-SG9-001|ModelModel|ModelModel|Subaru|1:64||1|0|0||||0
 MM64-SG9-002|ModelModel|ModelModel|Subaru|1:64||1|0|0||||0
-MOC330|IXO Modern Road Cars|IXO Models|Nissan|1:43||1|0|0||||0
+MOC330|IXO Modern Road Cars|IXO Models|Nissan|1:43||1|0|0||||1
 MPC-MPC950|MPC|MPC|Other|1:100||1|0|0||||0
 MPC-MPC953|MPC|MPC|Other|1:72||1|0|0||||0
 MPC-MPC989|MPC|MPC|Other|1:48||1|0|0||||0
@@ -95093,7 +95093,7 @@ P18214B2|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P18252A|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P18252B|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P18252C|BBR|BBR|Ferrari|1:18||1|0|0||||0
-P400|GT Spirit|GT Spirit|Land Rover|1:18||1|0|0||||0
+P400|GT Spirit|GT Spirit|Land Rover|1:18||1|0|0||||1
 P530|GT Spirit|GT Spirit|Range Rover|1:18||1|0|0||||0
 PO08977GRW|Kyosho Original|Kyosho|Morris|1:18||0|0|0||||0
 PO08977RBK|Kyosho Original|Kyosho|Morris|1:18||0|0|0||||0
@@ -95110,23 +95110,23 @@ PR640599|Pop Race|Pop Race|Pandem|1:64||0|0|0||||0
 PR640617|Pop Race|Pop Race|Other|1:64||0|0|0||||0
 PRT014|Pop Race|Pop Race|Other|1:64||1|0|0||||0
 PU11|Altaya|Altaya|Other|1:144||1|0|0||||0
-R18068BL|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||0
-R18068MG|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||0
+R18068BL|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||1
+R18068MG|Kyosho Original|Kyosho|Nissan|1:18||1|0|0||||1
 RAC395|IXO Classic Rally Cars|IXO Models|Other|1:43||1|0|0||||0
-RAC413A|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
+RAC413A|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
 RAC418|IXO Classic Rally Cars|IXO Models|Opel|1:43||1|0|0||||0
 RAC419|IXO Classic Rally Cars|IXO Models|Bedford|1:43||1|0|0||||0
-RAC423A|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||0
-RAC444X|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||0
-RAM856|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM932|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM937A|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
+RAC423A|IXO Classic Rally Cars|IXO Models|Škoda|1:43||1|0|0||||1
+RAC444X|IXO Classic Rally Cars|IXO Models|Ford|1:43||1|0|0||||1
+RAM856|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM932|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
+RAM937A|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
 RAM937B|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
 RAM937C|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
-RAM945|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
+RAM945|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
 RAM947|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
 RAM953|IXO Modern Rally Cars|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM992|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||0
+RAM992|IXO Modern Rally Cars|IXO Models|Toyota|1:43||1|0|0||||1
 RB12|Altaya|Altaya|Red Bull|1:43||1|0|0||||0
 RS00002|Corgi 1/43|Corgi|Ford|1:43||1|1|0||||0
 S1804107|Solido 1/18|Solido|McLaren|1:18||1|0|0||||0
@@ -95143,7 +95143,7 @@ T64-003-ADV|HOBBY64|Tarmac Works|Honda|1:64||1|0|0||||0
 T64-003-BTCC|HOBBY64|Tarmac Works|Honda|1:64||1|0|0||||0
 T64-011-SS22|HOBBY64|Tarmac Works|Toyota|1:64||1|0|0||||0
 T64-024-BK|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
-T64-024-BK2|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||0
+T64-024-BK2|HOBBY64|Tarmac Works|Mercedes-Benz|1:64||1|0|0||||1
 T64-030-19SPA107|HOBBY64|Tarmac Works|Bentley|1:64||0|0|0||||0
 T64-030-19SPA110|HOBBY64|Tarmac Works|Bentley|1:64||0|0|0||||0
 T64-043-SOUZA|HOBBY64|Tarmac Works|Audi|1:64||1|0|0||||0
@@ -95400,7 +95400,7 @@ TP-946793|Tomica|Tomica|Mazda|1:64||1|0|0||||0
 TP-959700|Tomica|Tomica|Nissan|1:64||1|0|0||||0
 TP-959717|Tomica|Tomica|Other|1:64||1|0|0||||0
 TR239|IXO Models|IXO Models|Other|1:43||1|0|0||||0
-TTR035|IXO Trucks and Trailers|IXO Models|Scania|1:43||1|0|0||||0
+TTR035|IXO Trucks and Trailers|IXO Models|Scania|1:43||1|0|0||||1
 V20E|Tomica|Tomica|Nissan|1:64||1|0|0||||0
 W1801005|Werk83|Werk83|Alfa Romeo|1:18||1|0|0||||0
 W18016002|Werk83|Werk83|Porsche|1:18||1|0|0||||0
@@ -95714,7 +95714,7 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 18RMC070C|IXO Racing Cars|IXO Models|Volkswagen|1:18||1|0|0||||0
 18RMC082A|IXO Racing Cars|IXO Models|BMW|1:18||1|0|0||||0
 18RMC082B|IXO Racing Cars|IXO Models|BMW|1:18||1|0|0||||0
-18RMC087.20|IXO Racing Cars|IXO Models|Volvo|1:18||1|0|0||||0
+18RMC087.20|IXO Racing Cars|IXO Models|Volvo|1:18||1|0|0||||1
 18RMC279.22|IXO Racing Cars|IXO Models|Lancia|1:18||1|0|0||||0
 18S716|Spark|Spark|Oreca|1:18||1|0|0||||0
 18SP164|Spark|Spark|Porsche|1:18||1|0|0||||0
@@ -95776,18 +95776,18 @@ MGT01399-BL|Mini GT|Mini GT|Porsche|1:64||0|0|0||||0
 27701|Vitesse|Vitesse|Lotus|1:43||1|0|0||||0
 27754|Vitesse|Vitesse|Lotus|1:43||1|0|0||||0
 27775|Vitesse|Vitesse|Lotus|1:43||1|0|0||||0
-28-24936BK|Bburago 1/64|Bburago|Lamborghini|1:64||1|0|0||||0
-28-24938BL|Bburago 1/64|Bburago|Porsche|1:64||1|0|0||||0
+28-24936BK|Bburago 1/64|Bburago|Lamborghini|1:64||1|0|0||||1
+28-24938BL|Bburago 1/64|Bburago|Porsche|1:64||1|0|0||||1
 28-56012|Bburago 1/64|Bburago|Ferrari|1:64||1|0|0||||0
 28-58007N|Bburago 1/64|Bburago|McLaren|1:64||1|0|0||||0
 28-58008R|Bburago 1/64|Bburago|Mercedes-Benz|1:64||1|0|0||||0
 28-58009M|Bburago 1/64|Bburago|Red Bull|1:64||1|0|0||||0
 28-59072S|Bburago 1/64|Bburago|Volkswagen|1:64||1|0|0||||0
-28-59075GN|Bburago 1/64|Bburago|Lamborghini|1:64||1|0|0||||0
-28-59078BL|Bburago 1/64|Bburago|Bugatti|1:64||1|0|0||||0
+28-59075GN|Bburago 1/64|Bburago|Lamborghini|1:64||1|0|0||||1
+28-59078BL|Bburago 1/64|Bburago|Bugatti|1:64||1|0|0||||1
 28-59086W|Bburago 1/64|Bburago|Porsche|1:64||1|0|0||||0
-28-59130OG|Bburago 1/64|Bburago|Lamborghini|1:64||1|0|0||||0
-28-59131RD|Bburago 1/64|Bburago|Bugatti|1:64||1|0|0||||0
+28-59130OG|Bburago 1/64|Bburago|Lamborghini|1:64||1|0|0||||1
+28-59131RD|Bburago 1/64|Bburago|Bugatti|1:64||1|0|0||||1
 28000|Vitesse|Vitesse|Land Rover|1:43||1|0|0||||0
 28001|Vitesse|Vitesse|Land Rover|1:43||1|0|0||||0
 28004|Vitesse|Vitesse|Land Rover|1:43||1|0|0||||0
@@ -97816,7 +97816,7 @@ JAGV12005|Oxford Diecast 1/43|Oxford Diecast|Jaguar|1:43||1|0|0||||0
 JLCF009CHERRY|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
 JLCF014|Johnny Lightning|Johnny Lightning|Pontiac|1:64||1|0|0||||0
 JLCF017B|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
-JLCG020-A6|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
+JLCG020-A6|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||1
 JLCT012BLUE|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
 JLCT013|Johnny Lightning|Johnny Lightning|Other|1:64||1|0|0||||0
 JLCT013GOLD|Johnny Lightning|Johnny Lightning|Ford|1:64||1|0|0||||0
@@ -98458,7 +98458,7 @@ M89002|MotorHelix|MotorHelix|Alfa Romeo|1:18||1|0|0||||0
 M89003|MotorHelix|MotorHelix|Alfa Romeo|1:18||1|0|0||||0
 M89013|MotorHelix|MotorHelix|Alfa Romeo|1:18||1|0|0||||0
 MAI15704|Maisto|Maisto|Ferrari|1:64||1|0|0||||0
-MAI15707Z|Maisto|Maisto|Porsche|1:64||1|0|0||||0
+MAI15707Z|Maisto|Maisto|Porsche|1:64||1|0|0||||1
 MAI31246|Maisto|Maisto|BMW|1:24||1|0|0||||0
 MAI31386G|Maisto|Maisto|Lamborghini|1:18||1|0|0||||0
 MAI32272|Maisto|Maisto|Harley-Davidson|1:24||1|0|0||||0
@@ -98860,10 +98860,10 @@ OM46209B|Corgi 1/76|Corgi|Scania|1:76||1|0|0||||0
 OM46309A|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
 OM46309B|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
 OM46615A|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
-OX43MIN018|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||0
-OXFBCF003|Oxford Diecast 1/43|Oxford Diecast|Bentley|1:43||1|0|0||||0
+OX43MIN018|Oxford Diecast 1/43|Oxford Diecast|Other|1:43||1|0|0||||1
+OXFBCF003|Oxford Diecast 1/43|Oxford Diecast|Bentley|1:43||1|0|0||||1
 OXFF88001|Oxford Diecast 1/76|Oxford Diecast|Volvo|1:76||1|0|0||||0
-OXFVA003|Oxford Diecast 1/43|Oxford Diecast|Volvo|1:43||1|0|0||||0
+OXFVA003|Oxford Diecast 1/43|Oxford Diecast|Volvo|1:43||1|0|0||||1
 P18102E|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P18103|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P18121HP|BBR|BBR|Ferrari|1:18||1|0|0||||0
@@ -99284,7 +99284,7 @@ T64-TL017-HA|HOBBY64|Tarmac Works|Other|1:64||1|0|0||||0
 T64-TL017-KA|HOBBY64|Tarmac Works|Other|1:64||1|0|0||||0
 T64-TL017-MP|HOBBY64|Tarmac Works|Other|1:64||1|0|0||||0
 T64-TL037-SY|HOBBY64|Tarmac Works|Other|1:64||1|0|0||||0
-T64-TL054-GR|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||0
+T64-TL054-GR|HOBBY64|Tarmac Works|Porsche|1:64||1|0|0||||1
 T64-TL057-GR|HOBBY64|Tarmac Works|Other|1:64||1|0|0||||0
 T64G-018-DUDU|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
 T64G-023-HK2|HOBBY64|Tarmac Works|Nissan|1:64||1|0|0||||0
@@ -100590,10 +100590,10 @@ YMC05|Matchbox|Matchbox|Ford|1:43||1|0|0||||0
 18-51050|Bburago 1/18|Bburago|KTM|1:18||1|0|0||||0
 18-51056|Bburago 1/18|Bburago|MV Agusta|1:18||1|0|0||||0
 18-51091|Bburago 1/18|Bburago|GasGas|1:18||1|0|0||||0
-28-91014|Bburago 1/18|Bburago|Kawasaki|1:18||1|0|0||||0
-28-91063|Bburago 1/18|Bburago|Ducati|1:18||1|0|0||||0
-28-91085|Bburago 1/18|Bburago|Yamaha|1:18||1|0|0||||0
-28-91088|Bburago 1/18|Bburago|Suzuki|1:18||1|0|0||||0
+28-91014|Bburago 1/18|Bburago|Kawasaki|1:18||1|0|0||||1
+28-91063|Bburago 1/18|Bburago|Ducati|1:18||1|0|0||||1
+28-91085|Bburago 1/18|Bburago|Yamaha|1:18||1|0|0||||1
+28-91088|Bburago 1/18|Bburago|Suzuki|1:18||1|0|0||||1
 28-91089|Bburago 1/18|Bburago|Ducati|1:18||1|0|0||||0
 13504|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
 13506|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
@@ -100833,13 +100833,13 @@ YMC05|Matchbox|Matchbox|Ford|1:43||1|0|0||||0
 20814|Brekina|Brekina|Opel|1:87||1|0|0||||0
 20815|Brekina|Brekina|Opel|1:87||1|0|0||||0
 20817|Brekina|Brekina|Opel|1:87||1|0|0||||0
-208521|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
-208522|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
-208523|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
-208527|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
-208528|Brekina|Brekina|Tyrrell|1:87||1|0|0||||0
-208536|Brekina|Brekina|Ford|1:87||1|0|0||||0
-208537|Brekina|Brekina|Ford|1:87||1|0|0||||0
+208521|Brekina|Brekina|Ferrari|1:87||1|0|0||||1
+208522|Brekina|Brekina|Ferrari|1:87||1|0|0||||1
+208523|Brekina|Brekina|Ferrari|1:87||1|0|0||||1
+208527|Brekina|Brekina|Ferrari|1:87||1|0|0||||1
+208528|Brekina|Brekina|Tyrrell|1:87||1|0|0||||1
+208536|Brekina|Brekina|Ford|1:87||1|0|0||||1
+208537|Brekina|Brekina|Ford|1:87||1|0|0||||1
 20885|Brekina|Brekina|Opel|1:87||1|0|0||||0
 20886|Brekina|Brekina|Opel|1:87||1|0|0||||0
 20889|Brekina|Brekina|Opel|1:87||1|0|0||||0
@@ -101601,7 +101601,7 @@ G1803106|ACME|ACME|Plymouth|1:18||1|0|0||||0
 91428|Jada|Jada|Volkswagen|1:24||1|0|0||||0
 91541|Jada|Jada|Cadillac|1:64||1|0|0||||0
 91994|Jada|Jada|Porsche|1:24||1|0|0||||0
-93545|Jada|Jada|Chevrolet|1:32||1|0|0||||0
+93545|Jada|Jada|Chevrolet|1:32||1|0|0||||1
 96235|Jada|Jada|Chevrolet|1:24||1|0|0||||0
 96301|Jada|Jada|Cadillac|1:24||1|0|0||||0
 97036|Jada|Jada|Nissan|1:24||1|0|0||||0
@@ -101655,7 +101655,7 @@ M65159DZ-HM|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 M65302|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 M65350DZ-HM|MotorHelix|MotorHelix|Honda|1:64||0|0|0||||0
 M65351DZ-HM|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
-MH033RA|MotorHelix|MotorHelix|Alfa Romeo|1:18||1|0|0||||0
+MH033RA|MotorHelix|MotorHelix|Alfa Romeo|1:18||1|0|0||||1
 SP109|Oxford Diecast 1/43|Oxford Diecast|MINI|1:43||1|0|0||||0
 SP110|Oxford Diecast 1/76|Oxford Diecast|Austin|1:76||1|0|0||||0
 SP140|Oxford Diecast 1/87|Oxford Diecast|Other|1:87||1|0|0||||0
@@ -101789,26 +101789,26 @@ LFMT1SPOON|Tarmac Works|Tarmac Works|Volkswagen|1:64||1|0|0||||0
 241084G|Trends Hobby|Trends Hobby|Porsche|1:64||1|0|0||||0
 WA64-02-01|Whelart 1/64|Whelart|Land Rover|1:64||1|0|0||||0
 XCT-X32-02|XCarToys|XCarToys|Ford|1:64||1|0|0||||0
-18CMC129|IXO Models|IXO Models|Fiat|1:18||1|0|0||||0
-18RMC071A|IXO Models|IXO Models|Ford|1:18||1|0|0||||0
-18RMC087|IXO Models|IXO Models|Volvo|1:18||1|0|0||||0
-18RMC088|IXO Models|IXO Models|Volvo|1:18||1|0|0||||0
-18RMC105A|IXO Models|IXO Models|Volvo|1:18||1|0|0||||0
-18RMC106|IXO Models|IXO Models|Volvo|1:18||1|0|0||||0
+18CMC129|IXO Models|IXO Models|Fiat|1:18||1|0|0||||1
+18RMC071A|IXO Models|IXO Models|Ford|1:18||1|0|0||||1
+18RMC087|IXO Models|IXO Models|Volvo|1:18||1|0|0||||1
+18RMC088|IXO Models|IXO Models|Volvo|1:18||1|0|0||||1
+18RMC105A|IXO Models|IXO Models|Volvo|1:18||1|0|0||||1
+18RMC106|IXO Models|IXO Models|Volvo|1:18||1|0|0||||1
 18RMC114|IXO Models|IXO Models|BMW|1:18||1|0|0||||0
-18RMC138|IXO Models|IXO Models|Ford|1:18||1|0|0||||0
-18RMC157B|IXO Models|IXO Models|Škoda|1:18||1|0|0||||0
-18RMC160B|IXO Models|IXO Models|Hyundai|1:18||1|0|0||||0
-18RMC165|IXO Models|IXO Models|BMW|1:18||1|0|0||||0
-18RMC174A|IXO Models|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC181A|IXO Models|IXO Models|Lada|1:18||1|0|0||||0
-18RMC181B|IXO Models|IXO Models|Lada|1:18||1|0|0||||0
-18RMC182B|IXO Models|IXO Models|BMW|1:18||1|0|0||||0
-18RMC183A|IXO Models|IXO Models|BMW|1:18||1|0|0||||0
-18RMC183B|IXO Models|IXO Models|BMW|1:18||1|0|0||||0
-18RMC218|IXO Models|IXO Models|Toyota|1:18||1|0|0||||0
-18RMC233X|IXO Models|IXO Models|Porsche|1:18||1|0|0||||0
-18RMC235|IXO Models|IXO Models|Porsche|1:18||1|0|0||||0
+18RMC138|IXO Models|IXO Models|Ford|1:18||1|0|0||||1
+18RMC157B|IXO Models|IXO Models|Škoda|1:18||1|0|0||||1
+18RMC160B|IXO Models|IXO Models|Hyundai|1:18||1|0|0||||1
+18RMC165|IXO Models|IXO Models|BMW|1:18||1|0|0||||1
+18RMC174A|IXO Models|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC181A|IXO Models|IXO Models|Lada|1:18||1|0|0||||1
+18RMC181B|IXO Models|IXO Models|Lada|1:18||1|0|0||||1
+18RMC182B|IXO Models|IXO Models|BMW|1:18||1|0|0||||1
+18RMC183A|IXO Models|IXO Models|BMW|1:18||1|0|0||||1
+18RMC183B|IXO Models|IXO Models|BMW|1:18||1|0|0||||1
+18RMC218|IXO Models|IXO Models|Toyota|1:18||1|0|0||||1
+18RMC233X|IXO Models|IXO Models|Porsche|1:18||1|0|0||||1
+18RMC235|IXO Models|IXO Models|Porsche|1:18||1|0|0||||1
 LEGT18010|IXO Models|IXO Models|Porsche|1:18||1|0|0||||0
 LEGT18011|IXO Models|IXO Models|Porsche|1:18||1|0|0||||0
 LEGT18062|IXO Models|IXO Models|Porsche|1:18||1|0|0||||0
@@ -101884,12 +101884,12 @@ DC181035|KK Scale|KK Scale|Jaguar|1:18||1|0|0||||0
 DC181045|KK Scale|KK Scale|Ferrari|1:18||1|0|0||||0
 DC181047|KK Scale|KK Scale|Ferrari|1:18||1|0|0||||0
 DC181073|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
-DC181075|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
+DC181075|KK Scale|KK Scale|BMW|1:18||1|0|0||||1
 DC181076|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
 DC181143|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
-DC181146|KK Scale|KK Scale|BMW|1:18||1|0|0||||0
+DC181146|KK Scale|KK Scale|BMW|1:18||1|0|0||||1
 DC181161|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
-DC181162|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
+DC181162|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||1
 DC181163|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
 DC181184|KK Scale|KK Scale|Mercedes-Benz|1:18||1|0|0||||0
 DC181201|KK Scale|KK Scale|Ferrari|1:18||1|0|0||||0
@@ -102180,80 +102180,80 @@ S1818102|Solido 1/18|Solido 1/18|BMW|1:18||1|0|0||||0
 S1818803|Solido 1/18|Solido 1/18|Williams|1:18||1|0|0||||0
 S1819101|Solido 1/18|Solido 1/18|BMW|1:18||1|0|0||||0
 S1819102|Solido 1/18|Solido 1/18|BMW|1:18||1|0|0||||0
-H1128|Sun Star 1/18|Sun Star 1/18|Other|1:18||1|0|0||||0
+H1128|Sun Star 1/18|Sun Star 1/18|Other|1:18||1|0|0||||1
 H1457|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H1476|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H1477|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H1847|Sun Star 1/18|Sun Star 1/18|Pontiac|1:18||1|0|0||||0
-H2409|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H2410|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H2411|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
+H2409|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H2410|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H2411|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
 H2714|Sun Star 1/18|Sun Star 1/18|DeLorean|1:18||1|0|0||||0
 H3515|Sun Star 1/18|Sun Star 1/18|Nissan|1:18||1|0|0||||0
-H3517|Sun Star 1/18|Sun Star 1/18|Datsun|1:18||1|0|0||||0
+H3517|Sun Star 1/18|Sun Star 1/18|Datsun|1:18||1|0|0||||1
 H3518|Sun Star 1/18|Sun Star 1/18|Datsun|1:18||1|0|0||||0
-H3591|Sun Star 1/18|Sun Star 1/18|Mercedes-Benz|1:18||1|0|0||||0
-H3592|Sun Star 1/18|Sun Star 1/18|Mercedes-Benz|1:18||1|0|0||||0
+H3591|Sun Star 1/18|Sun Star 1/18|Mercedes-Benz|1:18||1|0|0||||1
+H3592|Sun Star 1/18|Sun Star 1/18|Mercedes-Benz|1:18||1|0|0||||1
 H3863|Sun Star 1/18|Sun Star 1/18|Peugeot|1:18||1|0|0||||0
 H3864|Sun Star 1/18|Sun Star 1/18|Peugeot|1:18||1|0|0||||0
 H3881|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H3913|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H3982|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H4116|Sun Star 1/18|Sun Star 1/18|Mercedes-Benz|1:18||1|0|0||||0
-H4163|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H4251|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H4252|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H4253|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H4254|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
-H4255|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
+H3913|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
+H3982|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
+H4116|Sun Star 1/18|Sun Star 1/18|Mercedes-Benz|1:18||1|0|0||||1
+H4163|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H4251|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H4252|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H4253|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H4254|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
+H4255|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||1
 H4256|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
 H4258|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
 H4259|Sun Star 1/18|Sun Star 1/18|Audi|1:18||1|0|0||||0
 H4289|Sun Star 1/18|Sun Star 1/18|Trabant|1:18||1|0|0||||0
-H4318|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H4618|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H4318|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
+H4618|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 H4620|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H4634R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H4634R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 H4635R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H4721|Sun Star 1/18|Sun Star 1/18|Lincoln|1:18||1|0|0||||0
-H4852|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H4853|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H4721|Sun Star 1/18|Sun Star 1/18|Lincoln|1:18||1|0|0||||1
+H4852|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
+H4853|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 H4855|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H4978R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H4979R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H4979R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 H4998R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H4999R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H5000R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H5000R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 H5031L|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H5031R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H5032L|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H5032R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H5032R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 H5033L|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
 H5033R|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H5137|Sun Star 1/18|Sun Star 1/18|Mercury|1:18||1|0|0||||0
-H5370|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
-H5378|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
-H5379|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
-H5398|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
-H5399|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
-H5442|Sun Star 1/18|Sun Star 1/18|Peugeot|1:18||1|0|0||||0
-H5451|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
-H5453|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||0
+H5137|Sun Star 1/18|Sun Star 1/18|Mercury|1:18||1|0|0||||1
+H5370|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
+H5378|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
+H5379|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
+H5398|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
+H5399|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
+H5442|Sun Star 1/18|Sun Star 1/18|Peugeot|1:18||1|0|0||||1
+H5451|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
+H5453|Sun Star 1/18|Sun Star 1/18|Opel|1:18||1|0|0||||1
 H5514|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||0
-H5519|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||0
+H5519|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||1
 H5557|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||0
 H5602|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||0
-H5742|Sun Star 1/18|Sun Star 1/18|Buick|1:18||1|0|0||||0
-H5753|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||0
+H5742|Sun Star 1/18|Sun Star 1/18|Buick|1:18||1|0|0||||1
+H5753|Sun Star 1/18|Sun Star 1/18|Subaru|1:18||1|0|0||||1
 H5831|Sun Star 1/18|Sun Star 1/18|Mitsubishi|1:18||1|0|0||||0
 H5832|Sun Star 1/18|Sun Star 1/18|Mitsubishi|1:18||1|0|0||||0
 H5833|Sun Star 1/18|Sun Star 1/18|Mitsubishi|1:18||1|0|0||||0
-H5881|Sun Star 1/18|Sun Star 1/18|Mazda|1:18||1|0|0||||0
-H5882|Sun Star 1/18|Sun Star 1/18|Mazda|1:18||1|0|0||||0
+H5881|Sun Star 1/18|Sun Star 1/18|Mazda|1:18||1|0|0||||1
+H5882|Sun Star 1/18|Sun Star 1/18|Mazda|1:18||1|0|0||||1
 H5883|Sun Star 1/18|Sun Star 1/18|Mazda|1:18||1|0|0||||0
 H6016|Sun Star 1/18|Sun Star 1/18|Lancia|1:18||1|0|0||||0
-H6169|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
-H6221|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||0
+H6169|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
+H6221|Sun Star 1/18|Sun Star 1/18|Ford|1:18||1|0|0||||1
 GL-ACME-51139|ACME|ACME|Ford|1:18||1|0|0||||0
 GL-ACME-51247|ACME|ACME|Chevrolet|1:18||1|0|0||||0
 GL-ACME-51267|ACME|ACME|Chevrolet|1:18||1|0|0||||0
@@ -102276,7 +102276,7 @@ GL-ACME-51369|ACME|ACME|Chevrolet|1:18||1|0|0||||0
 18006-BA12|Bburago 1/18|Bburago 1/18|Mercedes-Benz|1:18||1|0|0||||0
 1802011|Bburago 1/18|Bburago 1/18|Ferrari|1:18||1|0|0||||0
 1802012|Bburago 1/18|Bburago 1/18|Ferrari|1:18||1|0|0||||0
-B18-16021|Bburago 1/18|Bburago 1/18|Ferrari|1:18||1|0|0||||0
+B18-16021|Bburago 1/18|Bburago 1/18|Ferrari|1:18||1|0|0||||1
 16816-44-MIAMI|Bburago 1/18 Race|Bburago 1/18 Race|Ferrari|1:18||1|0|0||||0
 16816MON-16|Bburago 1/18 Race|Bburago 1/18 Race|Ferrari|1:18||1|0|0||||0
 18-16020L|Bburago 1/18 Race|Bburago 1/18 Race|Ferrari|1:18||1|0|0||||0
@@ -102367,19 +102367,19 @@ GT990|GT Spirit|GT Spirit|Koenigsegg|1:18||1|0|0||||0
 GTS-505|GT Spirit|GT Spirit|BMW|1:18||1|0|0||||0
 GTS-513|GT Spirit|GT Spirit|Mercedes-Benz|1:18||1|0|0||||0
 GTS-926|GT Spirit|GT Spirit|Porsche|1:18||1|0|0||||0
-GL-118-13574|Greenlight|Greenlight|Ford|1:18||1|0|0||||0
-GL-118-13622|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||0
+GL-118-13574|Greenlight|Greenlight|Ford|1:18||1|0|0||||1
+GL-118-13622|Greenlight|Greenlight|Chevrolet|1:18||1|0|0||||1
 GL-118-19053|Greenlight|Greenlight|Plymouth|1:18||1|0|0||||0
 08320BKCR|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
-08320RBKG|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
+08320RBKG|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||1
 08960D|Kyosho|Kyosho|Lancia|1:18||1|0|0||||0
 08960E|Kyosho|Kyosho|Lancia|1:18||1|0|0||||0
 08962A|Kyosho|Kyosho|Subaru|1:18||1|0|0||||0
 K08320DBL|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
 K08320RBKG|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
-R08903TR|Kyosho|Kyosho|Land Rover|1:18||1|0|0||||0
+R08903TR|Kyosho|Kyosho|Land Rover|1:18||1|0|0||||1
 18019B|LCD Models|LCD Models|Honda|1:18||1|0|0||||0
-18019K|LCD Models|LCD Models|Honda|1:18||1|0|0||||0
+18019K|LCD Models|LCD Models|Honda|1:18||1|0|0||||1
 18019R|LCD Models|LCD Models|Honda|1:18||1|0|0||||0
 18019W|LCD Models|LCD Models|Honda|1:18||1|0|0||||0
 LCD18016-RW|LCD Models|LCD Models|McLaren|1:18||1|0|0||||0
@@ -102436,9 +102436,9 @@ L1705-012|Matrix Scale Models|Matrix Scale Models|Rolls-Royce|1:18||1|0|0||||0
 187110|Norev|Norev|Porsche|1:18||1|0|0||||0
 187445|Norev|Norev|Porsche|1:18||1|0|0||||0
 187676|Norev|Norev|Porsche|1:18||1|0|0||||0
-N181741|Norev|Norev|Citroën|1:18||1|0|0||||0
-N181746|Norev|Norev|Citroën|1:18||1|0|0||||0
-NOV-182764|Norev|Norev|Ford|1:18||1|0|0||||0
+N181741|Norev|Norev|Citroën|1:18||1|0|0||||1
+N181746|Norev|Norev|Citroën|1:18||1|0|0||||1
+NOV-182764|Norev|Norev|Ford|1:18||1|0|0||||1
 NOV185206|Norev|Norev|Renault|1:18||1|0|0||||0
 SHU-00679|Schuco 1/18|Schuco 1/18|Honda|1:18||1|0|0||||0
 18231D|Tecnomodel|Tecnomodel|Ferrari|1:18||1|0|0||||0
@@ -102479,7 +102479,7 @@ W1802501|Werk83|Werk83|Other|1:18||1|0|0||||0
 W1802501C|Werk83|Werk83|Other|1:18||1|0|0||||0
 W1802701C|Werk83|Werk83|Mazda|1:18||1|0|0||||0
 W18038002C|Werk83|Werk83|BMW|1:18||1|0|0||||0
-W1804002|Werk83|Werk83|Ford|1:18||1|0|0||||0
+W1804002|Werk83|Werk83|Ford|1:18||1|0|0||||1
 W18043001C|Werk83|Werk83|Porsche|1:18||1|0|0||||0
 W18043004C|Werk83|Werk83|Porsche|1:18||1|0|0||||0
 W18063005|Werk83|Werk83|Porsche|1:18||1|0|0||||0
@@ -102488,7 +102488,7 @@ W18073001C|Werk83|Werk83|Jaguar|1:18||1|0|0||||0
 43SGT26006|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1047|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1048|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-F1055|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+F1055|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 F1056|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1059|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1060|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
@@ -102499,46 +102499,46 @@ F1069|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1070|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1071|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 F1072|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-F1080|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-F1085|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-F1087|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-F1091|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-F1095|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+F1080|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+F1085|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+F1087|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+F1091|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+F1095|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 LM134|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM135|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LM135|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 LM136|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM139|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM140|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM141|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM142|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM143|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM144|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM145|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM146|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM147|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM148|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM149|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM150|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM151|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM162|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM163|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LM139|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM140|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM141|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM142|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM143|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM144|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM145|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM146|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM147|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM148|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM149|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM150|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM151|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM162|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM163|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 LM165|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM166|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LM166|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 LM168|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM169|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LM169|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 LM171|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 LM174|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 LM176|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 LM178|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 LM179|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM183|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LM183|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 LM186|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM188|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-LM194|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC031|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC095|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC096|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC097|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LM188|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+LM194|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+RC031|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+RC095|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+RC096|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+RC097|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC098|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC099|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC100|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
@@ -102547,36 +102547,36 @@ RC102|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC117|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC121|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC123|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC127|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC148|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC149|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC127|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+RC148|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
+RC149|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC150|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC151|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC153|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC155|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC155|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC158|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC163|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC163|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC171|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC172|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC175|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC176|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC177|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC177|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC178|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC184|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC185|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC186|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC187|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC187|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC189|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC190|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC191|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC192|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC193|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC193|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC198|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC199|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC201|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC202|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 RC203|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
-RC218|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+RC218|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||1
 RC224|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 SET01|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
 SET02|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
@@ -103315,37 +103315,37 @@ TR269B|IXO Models|IXO Models|DAF|1:43||1|0|0||||0
 43058003|Kess|Kess|Ferrari|1:43||1|0|0||||0
 43056231|Kess|Kess|Ferrari|1:43||1|0|0||||0
 43056230|Kess|Kess|Ferrari|1:43||1|0|0||||0
-RAC446B|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
-RAC446A|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
+RAC446B|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
+RAC446A|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
 4-15850C|Cararama|Cararama|Fiat|1:43||1|0|0||||0
-MOC345|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
-RAM846|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
-RAM847|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
-RAC445B|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
-RAC445A|IXO Models|IXO Models|Fiat|1:43||1|0|0||||0
+MOC345|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
+RAM846|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
+RAM847|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
+RAC445B|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
+RAC445A|IXO Models|IXO Models|Fiat|1:43||1|0|0||||1
 4-17260C|Cararama|Cararama|Ford|1:43||1|0|0||||0
 CR040|Cararama|Cararama|Ford|1:43||1|0|0||||0
-RAC441|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-RAC447|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
+RAC441|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
+RAC447|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
 RAC452A|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-RAC452B|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-CLC538|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
+RAC452B|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
+CLC538|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
 CLC686|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-CLC584|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
+CLC584|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
 CLC636|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 FGT43106|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-RAC435|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
+RAC435|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
 LEGT43MUSLM24044|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 LEGT43MUSLM24077|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-CLC543|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
-CLC535|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
+CLC543|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
+CLC535|IXO Models|IXO Models|Ford|1:43||1|0|0||||1
 CLC630|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 RAC459A|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 RAC455|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 CLC666|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
 4-60560C|Cararama|Cararama|Ford|1:43||1|0|0||||0
-RAM784|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||0
-RAM943|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||0
+RAM784|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||1
+RAM943|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||1
 RAM1035A|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||0
 RAM1035B|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||0
 RAM1003A|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||0
@@ -103361,7 +103361,7 @@ RAM1021|IXO Models|IXO Models|Hyundai|1:43||1|0|0||||0
 43039000|Kess|Kess|Isotta Fraschini|1:43||1|0|0||||0
 43039002|Kess|Kess|Isotta Fraschini|1:43||1|0|0||||0
 TR268B|IXO Models|IXO Models|Iveco|1:43||1|0|0||||0
-TTR040|IXO Models|IXO Models|Ferrari|1:43||1|0|0||||0
+TTR040|IXO Models|IXO Models|Ferrari|1:43||1|0|0||||1
 4-16741C|Cararama|Cararama|Jaguar|1:43||1|0|0||||0
 CLC668|IXO Models|IXO Models|Jaguar|1:43||1|0|0||||0
 CLC614|IXO Models|IXO Models|Jaguar|1:43||1|0|0||||0
@@ -103369,17 +103369,17 @@ CLC614|IXO Models|IXO Models|Jaguar|1:43||1|0|0||||0
 4-91860C|Cararama|Cararama|Jeep|1:43||1|0|0||||0
 4-91850C|Cararama|Cararama|Jeep|1:43||1|0|0||||0
 147-001C|Cararama|Cararama|Jeep|1:43||1|0|0||||0
-CLC567|IXO Models|IXO Models|Jeep|1:43||1|0|0||||0
-RAC411|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
-RAC410|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
-RAC428|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
-RAC421|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
-RAC422|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
-RAC430|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
-RAC429|IXO Models|IXO Models|Lada|1:43||1|0|0||||0
+CLC567|IXO Models|IXO Models|Jeep|1:43||1|0|0||||1
+RAC411|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
+RAC410|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
+RAC428|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
+RAC421|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
+RAC422|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
+RAC430|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
+RAC429|IXO Models|IXO Models|Lada|1:43||1|0|0||||1
 43019000|Kess|Kess|Lancia|1:43||1|0|0||||0
-GTM163|IXO Models|IXO Models|Lancia|1:43||1|0|0||||0
-RAC437|IXO Models|IXO Models|Lancia|1:43||1|0|0||||0
+GTM163|IXO Models|IXO Models|Lancia|1:43||1|0|0||||1
+RAC437|IXO Models|IXO Models|Lancia|1:43||1|0|0||||1
 RAM1037|IXO Models|IXO Models|Lancia|1:43||1|0|0||||0
 RAM1036|IXO Models|IXO Models|Lancia|1:43||1|0|0||||0
 4-53243C|Cararama|Cararama|Land Rover|1:43||1|0|0||||0
@@ -103406,8 +103406,8 @@ CLC659|IXO Models|IXO Models|Maserati|1:43||1|0|0||||0
 NECAF04|Cararama|Cararama|Other|1:43||1|0|0||||0
 4-90148|Cararama|Cararama|Other|1:43||1|0|0||||0
 SP919-4320|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
-CLC621|IXO Models|IXO Models|Oldsmobile|1:43||1|0|0||||0
-CLC521|IXO Models|IXO Models|Opel|1:43||1|0|0||||0
+CLC621|IXO Models|IXO Models|Oldsmobile|1:43||1|0|0||||1
+CLC521|IXO Models|IXO Models|Opel|1:43||1|0|0||||1
 43062011|Kess|Kess|Packard|1:43||1|0|0||||0
 43062010|Kess|Kess|Packard|1:43||1|0|0||||0
 43062000|Kess|Kess|Packard|1:43||1|0|0||||0
@@ -103421,11 +103421,11 @@ SPRM002-85|IXO Models|IXO Models|Peugeot|1:43||1|0|0||||0
 43059002|Kess|Kess|Other|1:43||1|0|0||||0
 43059000|Kess|Kess|Other|1:43||1|0|0||||0
 43059001|Kess|Kess|Other|1:43||1|0|0||||0
-CLC622|IXO Models|IXO Models|Plymouth|1:43||1|0|0||||0
+CLC622|IXO Models|IXO Models|Plymouth|1:43||1|0|0||||1
 4-10280C|Cararama|Cararama|Porsche|1:43||1|0|0||||0
 4-30140C|Cararama|Cararama|Porsche|1:43||1|0|0||||0
 4-32540C|Cararama|Cararama|Porsche|1:43||1|0|0||||0
-GTM176|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
+GTM176|IXO Models|IXO Models|Porsche|1:43||1|0|0||||1
 LEGT43024|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
 LEGT43045|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
 LEGT43026|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
@@ -103468,10 +103468,10 @@ SP919-4302|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
 SP919-4310|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
 SP919-4319|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
 SP919-SET2|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
-GTM165|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
-GTM171|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
+GTM165|IXO Models|IXO Models|Porsche|1:43||1|0|0||||1
+GTM171|IXO Models|IXO Models|Porsche|1:43||1|0|0||||1
 RAM1004|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
-RAM1005|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
+RAM1005|IXO Models|IXO Models|Porsche|1:43||1|0|0||||1
 TRUD007|IXO Models|IXO Models|Other|1:43||1|0|0||||0
 4-52942|Cararama|Cararama|Renault|1:43||1|0|0||||0
 4-52943|Cararama|Cararama|Renault|1:43||1|0|0||||0
@@ -103489,8 +103489,8 @@ TRUD007|IXO Models|IXO Models|Other|1:43||1|0|0||||0
 RAC464SB-001SP|IXO Models|IXO Models|Saab|1:43||1|0|0||||0
 RAC472SB-009SP|IXO Models|IXO Models|Saab|1:43||1|0|0||||0
 TR241|IXO Models|IXO Models|Scania|1:43||1|0|0||||0
-CLC496|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
-CLC371|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
+CLC496|IXO Models|IXO Models|Škoda|1:43||1|0|0||||1
+CLC371|IXO Models|IXO Models|Škoda|1:43||1|0|0||||1
 143SX718XO|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S711RF|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S711CP|Abrex|Abrex|Škoda|1:43||1|0|0||||0
@@ -103541,10 +103541,10 @@ CLC371|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
 143X607E|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143X607E2G|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143X607EG|Abrex|Abrex|Škoda|1:43||1|0|0||||0
-RAM1001|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
+RAM1001|IXO Models|IXO Models|Škoda|1:43||1|0|0||||1
 RAC407B|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
 RAC407A|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
-RAC432|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
+RAC432|IXO Models|IXO Models|Škoda|1:43||1|0|0||||1
 143S708RD|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S708YG|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143SX708XO3|Abrex|Abrex|Škoda|1:43||1|0|0||||0
@@ -103559,7 +103559,7 @@ RAC432|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
 143S730HU1|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S730BW1|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S730GA|Abrex|Abrex|Škoda|1:43||1|0|0||||0
-RAC423B|IXO Models|IXO Models|Škoda|1:43||1|0|0||||0
+RAC423B|IXO Models|IXO Models|Škoda|1:43||1|0|0||||1
 143S722EB|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S722YQ|Abrex|Abrex|Škoda|1:43||1|0|0||||0
 143S722BD|Abrex|Abrex|Škoda|1:43||1|0|0||||0
@@ -103609,10 +103609,10 @@ RAM1007|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
 RAM1002B|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
 RAM1010|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
 RAM1019|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
-RAM994|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
+RAM994|IXO Models|IXO Models|Toyota|1:43||1|0|0||||1
 RAM1011|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
-RAM982|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
-RAM983|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
+RAM982|IXO Models|IXO Models|Toyota|1:43||1|0|0||||1
+RAM983|IXO Models|IXO Models|Toyota|1:43||1|0|0||||1
 4-46942C|Cararama|Cararama|Toyota|1:43||1|0|0||||0
 4-46940C|Cararama|Cararama|Toyota|1:43||1|0|0||||0
 43057001|Kess|Kess|Triumph|1:43||1|0|0||||0
@@ -103640,12 +103640,12 @@ RAM983|IXO Models|IXO Models|Toyota|1:43||1|0|0||||0
 143S42005|Abrex|Abrex|Other|1:43||1|0|0||||0
 143S42006|Abrex|Abrex|Other|1:43||1|0|0||||0
 143S42013|Abrex|Abrex|Other|1:43||1|0|0||||0
-CLC546|IXO Models|IXO Models|Volkswagen|1:43||1|0|0||||0
+CLC546|IXO Models|IXO Models|Volkswagen|1:43||1|0|0||||1
 4-47040|Cararama|Cararama|Volkswagen|1:43||1|0|0||||0
 4-18240|Cararama|Cararama|Volkswagen|1:43||1|0|0||||0
 4-18241|Cararama|Cararama|Volkswagen|1:43||1|0|0||||0
 4-62040|Cararama|Cararama|Volkswagen|1:43||1|0|0||||0
-CLC595|IXO Models|IXO Models|Volkswagen|1:43||1|0|0||||0
+CLC595|IXO Models|IXO Models|Volkswagen|1:43||1|0|0||||1
 CLC631|IXO Models|IXO Models|Volvo|1:43||1|0|0||||0
 4-32670C|Cararama|Cararama|Volvo|1:43||1|0|0||||0
 4-48441C|Cararama|Cararama|Volvo|1:43||1|0|0||||0
@@ -103683,8 +103683,8 @@ MAGNW01|Altaya|Altaya|Ford|1:24||1|0|0||||0
 18-21077W|Bburago 1/24|Bburago 1/24|Porsche|1:24||1|0|0||||0
 18-21059R|Bburago 1/24|Bburago 1/24|Volkswagen|1:24||1|0|0||||0
 18-21117G|Bburago 1/24|Bburago 1/24|Volvo|1:24||1|0|0||||0
-B18-26033|Bburago 1/24|Bburago 1/24|Ferrari|1:24||1|0|0||||0
-B18-21116B|Bburago 1/24|Bburago 1/24|Lamborghini|1:24||1|0|0||||0
+B18-26033|Bburago 1/24|Bburago 1/24|Ferrari|1:24||1|0|0||||1
+B18-21116B|Bburago 1/24|Bburago 1/24|Lamborghini|1:24||1|0|0||||1
 18-26321|Bburago 1/24 Race|Bburago 1/24 Race|Ferrari|1:24||1|0|0||||0
 18-26322|Bburago 1/24 Race|Bburago 1/24 Race|Ferrari|1:24||1|0|0||||0
 18-26318|Bburago 1/24 Race|Bburago 1/24 Race|Ferrari|1:24||1|0|0||||0
@@ -103696,10 +103696,10 @@ B18-21116B|Bburago 1/24|Bburago 1/24|Lamborghini|1:24||1|0|0||||0
 MAG24RACELICA|DeAgostini|DeAgostini|Toyota|1:24||1|0|0||||0
 GL84222|Greenlight|Greenlight|Plymouth|1:24||1|0|0||||0
 GL84223|Greenlight|Greenlight|Chevrolet|1:24||1|0|0||||0
-GL-124-84036|Greenlight|Greenlight|Pontiac|1:24||1|0|0||||0
-GL-124-84037|Greenlight|Greenlight|Pontiac|1:24||1|0|0||||0
-GL-124-84091|Greenlight|Greenlight|Cadillac|1:24||1|0|0||||0
-24RAL033A|IXO Models|IXO Models|Ford|1:24||1|0|0||||0
+GL-124-84036|Greenlight|Greenlight|Pontiac|1:24||1|0|0||||1
+GL-124-84037|Greenlight|Greenlight|Pontiac|1:24||1|0|0||||1
+GL-124-84091|Greenlight|Greenlight|Cadillac|1:24||1|0|0||||1
+24RAL033A|IXO Models|IXO Models|Ford|1:24||1|0|0||||1
 98291|Jada|Jada|Dodge|1:24||1|0|0||||0
 124-40300-125B|M2 Machines|M2 Machines|Volkswagen|1:24||1|0|0||||0
 124-40300-S43-A|M2 Machines|M2 Machines|Volkswagen|1:24||1|0|0||||0
@@ -103895,7 +103895,7 @@ MAGF1FW11B|Altaya|Altaya|Other|1:43||1|0|0||||0
 18-31403|Bburago 1/43|Bburago 1/43|Volkswagen|1:43||1|0|0||||0
 18-30455|Bburago 1/43|Bburago 1/43|Volkswagen|1:43||1|0|0||||0
 30434GD|Bburago 1/43|Bburago 1/43|Volkswagen|1:43||1|0|0||||0
-B18-30428|Bburago 1/43|Bburago 1/43|Lamborghini|1:43||1|0|0||||0
+B18-30428|Bburago 1/43|Bburago 1/43|Lamborghini|1:43||1|0|0||||1
 18-38072-31|Bburago 1/43 Race|Bburago 1/43 Race|Alpine|1:43||1|0|0||||0
 18-36319-02127|Bburago 1/43 Race|Bburago 1/43 Race|Ferrari|1:43||1|0|0||||0
 36320-02125|Bburago 1/43 Race|Bburago 1/43 Race|Ferrari|1:43||1|0|0||||0
@@ -103927,22 +103927,22 @@ VA15421|Corgi 1/43|Corgi 1/43|Ford|1:43||1|0|0||||0
 GRE-51096|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
 GL-143-86598|Greenlight|Greenlight|Porsche|1:43||1|0|0||||0
 GL-143-86597|Greenlight|Greenlight|Porsche|1:43||1|0|0||||0
-GL-143-86575|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||0
-GL-143-86636|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
-GL-143-86522|Greenlight|Greenlight|Ford|1:43||1|0|0||||0
-GL-143-86618|Greenlight|Greenlight|Buick|1:43||1|0|0||||0
-GL-143-86616|Greenlight|Greenlight|Pontiac|1:43||1|0|0||||0
+GL-143-86575|Greenlight|Greenlight|Plymouth|1:43||1|0|0||||1
+GL-143-86636|Greenlight|Greenlight|Ford|1:43||1|0|0||||1
+GL-143-86522|Greenlight|Greenlight|Ford|1:43||1|0|0||||1
+GL-143-86618|Greenlight|Greenlight|Buick|1:43||1|0|0||||1
+GL-143-86616|Greenlight|Greenlight|Pontiac|1:43||1|0|0||||1
 JKL02-979D-JLJ47|Mainline|Mainline|Honda|1:43||1|0|0||||0
 JKL02-979D-JLJ48|Mainline|Mainline|Ford|1:43||1|0|0||||0
 JKL02-979D-JLJ50|Mainline|Mainline|Other|1:43||1|0|0||||0
 JKL02-979D-JLJ51|Mainline|Mainline|Other|1:43||1|0|0||||0
 RS2000|Maxichamps|Maxichamps|Ford|1:43||1|0|0||||0
 517871|Norev|Norev|Alpine|1:43||1|0|0||||0
-NV750080|Norev|Norev|Porsche|1:43||1|0|0||||0
-NV750078|Norev|Norev|Porsche|1:43||1|0|0||||0
-09274|Schuco 1/43|Schuco 1/43|Autobianchi|1:43||1|0|0||||0
-09265|Schuco 1/43|Schuco 1/43|Chevrolet|1:43||1|0|0||||0
-09340|Schuco 1/43|Schuco 1/43|Donkervoort|1:43||1|0|0||||0
+NV750080|Norev|Norev|Porsche|1:43||1|0|0||||1
+NV750078|Norev|Norev|Porsche|1:43||1|0|0||||1
+09274|Schuco 1/43|Schuco 1/43|Autobianchi|1:43||1|0|0||||1
+09265|Schuco 1/43|Schuco 1/43|Chevrolet|1:43||1|0|0||||1
+09340|Schuco 1/43|Schuco 1/43|Donkervoort|1:43||1|0|0||||1
 S0093|Schuco 1/43|Schuco 1/43|Ford|1:43||1|0|0||||0
 S0095|Schuco 1/43|Schuco 1/43|Ford|1:43||1|0|0||||0
 SCH-S0100|Schuco 1/43|Schuco 1/43|Ford|1:43||1|0|0||||0
@@ -103955,7 +103955,7 @@ TSM-430811|TSM Model|TSM Model|McLaren|1:43||1|0|0||||0
 MER-B66960471|iScale|iScale|Mercedes-Benz|1:43||1|0|0||||0
 26101SRT|Corgi 1/46|Corgi 1/46|Aston Martin|1:46||1|0|0||||0
 26701RT|Corgi 1/46|Corgi 1/46|Other|1:46||1|0|0||||0
-B18-32025|Bburago 1/50|Bburago 1/50|Other|1:50||1|0|0||||0
+B18-32025|Bburago 1/50|Bburago 1/50|Other|1:50||1|0|0||||1
 60112CC|Corgi 1/50|Corgi 1/50|Other|1:50||1|0|0||||0
 ERT-45904|ERTL|ERTL|John Deere|1:50||1|0|0||||0
 SIKU-1940|Siku|Siku|Mercedes-Benz|1:50||1|0|0||||0
@@ -103966,7 +103966,7 @@ S166504|Siku|Siku|MINI|1:55||1|0|0||||0
 S166506|Siku|Siku|Fiat|1:55||1|0|0||||0
 S166507|Siku|Siku|MINI|1:55||1|0|0||||0
 TO048|Tomica|Tomica|Nissan|1:59||1|0|0||||0
-B18-32089|Bburago 1/43|Bburago 1/43|Volvo|1:60||1|0|0||||0
+B18-32089|Bburago 1/43|Bburago 1/43|Volvo|1:60||1|0|0||||1
 LM52020W|Welly|Welly|Lamborghini|1:60||1|0|0||||0
 MC52020W|Welly|Welly|MINI|1:60||1|0|0||||0
 RE52020W|Welly|Welly|Renault|1:60||1|0|0||||0
@@ -104874,7 +104874,7 @@ JHV41|Matchbox|Matchbox|Lotus|1:64||1|0|0||||0
 JHV50|Matchbox|Matchbox|BMW|1:64||1|0|0||||0
 JJV98|Matchbox|Matchbox|Datsun|1:64||1|0|0||||0
 JJV99|Matchbox|Matchbox|Bugatti|1:64||1|0|0||||0
-JLCG026-B5|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||0
+JLCG026-B5|Johnny Lightning|Johnny Lightning|Dodge|1:64||1|0|0||||1
 JLSP131|Johnny Lightning|Johnny Lightning|Chevrolet|1:64||1|0|0||||0
 JLSP235|Johnny Lightning|Johnny Lightning|Lotus|1:64||1|0|0||||0
 JLSP339A|Johnny Lightning|Johnny Lightning|Oldsmobile|1:64||1|0|0||||0
@@ -108763,7 +108763,7 @@ IN64-EK9-IFTLA25|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-EVO3-95NZ10|Inno64|Inno64|Mitsubishi|1:64||1|0|0||||0
 IN64-EVO3-MR96|Inno64|Inno64|Mitsubishi|1:64||1|0|0||||0
 IN64-EVO3-MR96ME|Inno64|Inno64|Mitsubishi|1:64||1|0|0||||0
-IN64-F40LBWK-XMAS23|Inno64|Inno64|Ferrari|1:64||1|0|0||||0
+IN64-F40LBWK-XMAS23|Inno64|Inno64|Ferrari|1:64||1|0|0||||1
 IN64-FD2-MCSMS|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-FD2-YA67|Inno64|Inno64|Honda|1:64||1|0|0||||0
 IN64-FERS-WHILHD|Inno64|Inno64|Ford|1:64||1|0|0||||0
@@ -109346,7 +109346,7 @@ PR64-PRE009|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
 PR64-PRE013|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
 PR64-PRE016|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
 PR64-PRE017|Pop Race|Pop Race|Pandem|1:64||1|0|0||||0
-PR64-PRE018|Pop Race|Pop Race|Honda|1:64||1|0|0||||0
+PR64-PRE018|Pop Race|Pop Race|Honda|1:64||1|0|0||||1
 PR64-PRE019|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
 PR64-PRE021|Pop Race|Pop Race|Mazda|1:64||1|0|0||||0
 PR64-PRE022|Pop Race|Pop Race|Mitsubishi|1:64||1|0|0||||0
@@ -111955,7 +111955,7 @@ P18248A|BBR|BBR|Ferrari|1:18||1|0|0||||0
 P1830B|BBR|BBR|Porsche|1:18||0|0|0||||0
 PA-97101|Paragon 1/18|PARA64|BMW|1:18||1|0|0||||0
 PA-97111|Paragon 1/18|PARA64|BMW|1:18||1|0|0||||0
-PR64-BRZ-BK01|Pop Race|Pop Race|Subaru|1:64||1|0|0||||0
+PR64-BRZ-BK01|Pop Race|Pop Race|Subaru|1:64||1|0|0||||1
 PR64-GRYA-PWH1|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
 PR64-HKSA90-EVA01|Pop Race|Pop Race|Toyota|1:64||1|0|0||||0
 RAC466SB-003SP|IXO Classic Rally Cars|IXO Models|Saab|1:43||1|0|0||||0
@@ -119760,7 +119760,7 @@ SS-1827|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
 SS-1837|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
 SS-1841|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
 SS-1844|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
-SS-1847|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||0
+SS-1847|Sun Star 1/18|Sun Star|Pontiac|1:18||1|0|0||||1
 SS-1886|Sun Star 1/24|Sun Star|Ford|1:24||1|0|0||||0
 SS-1920|Sun Star 1/18|Sun Star|Chevrolet|1:18||1|0|0||||0
 SS-1926|Sun Star 1/18|Sun Star|Chevrolet|1:18||1|0|0||||0
@@ -119783,7 +119783,7 @@ SS-5412|Sun Star 1/18|Sun Star|Plymouth|1:18||1|0|0||||0
 SS-5503|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
 SS-5504|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
 SS-5510|Sun Star 1/18|Sun Star|Subaru|1:18||1|0|0||||0
-SS-5602|Sun Star 1/18|Sun Star|Subaru|1:18||0|0|0||||0
+SS-5602|Sun Star 1/18|Sun Star|Subaru|1:18||0|0|0||||1
 SS-60003|Sun Star 1/64|Sun Star|Lincoln|1:64||1|0|0||||0
 SS-60103|Sun Star 1/64|Sun Star|Cadillac|1:64||1|0|0||||0
 T-OR4301|Tomica Limited Vintage 43|Tomica|Nissan|1:43||1|0|0||||0
@@ -125000,11 +125000,11 @@ SC-426|Shelby Collectibles 1/18|Shelby Collectibles|Ford|1:18||1|0|0||||0
 SC-430-60|Shelby Collectibles 1/18|Shelby Collectibles|Ford|1:18||0|0|0||||0
 SC-431-60|Shelby Collectibles 1/18|Shelby Collectibles|Ford|1:18||0|0|0||||0
 SS-1352|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0
-SS-1457|Sun Star 1/18|Sun Star|Ford|1:18||0|0|0||||0
+SS-1457|Sun Star 1/18|Sun Star|Ford|1:18||0|0|0||||1
 SS-4257|Sun Star 1/18|Sun Star|Audi|1:18||0|0|0||||0
 SS-4258|Sun Star 1/18|Sun Star|Audi|1:18||0|0|0||||0
 SS-4259|Sun Star 1/18|Sun Star|Audi|1:18||0|0|0||||0
-SS-4318|Sun Star 1/18|Sun Star|Ford|1:18||0|0|0||||0
+SS-4318|Sun Star 1/18|Sun Star|Ford|1:18||0|0|0||||1
 SS-4715F|Sun Star 1/18|Sun Star|Lincoln|1:18||0|0|0||||0
 SS-5265|Sun Star 1/18|Sun Star|Ford|1:18||0|0|0||||0
 SS-5275|Sun Star 1/18|Sun Star|Ford|1:18||1|0|0||||0

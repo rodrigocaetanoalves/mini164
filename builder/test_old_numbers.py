@@ -1,6 +1,7 @@
 """An old number may never be the number of another shown car. Run: python3 builder/test_old_numbers.py"""
 import json
 import os
+import re
 import unittest
 
 import hosted
@@ -36,6 +37,12 @@ class OldNumbers(unittest.TestCase):
         self.assertEqual(hosted.old_numbers_in_use(alias, rows), [])
         for number in ('57091', '57093', '57143'):
             self.assertNotIn(number, alias)
+
+    def test_no_bare_year_is_an_old_number(self):
+        """A search, invoice line or import with 1969 in it must not lead to one certain car."""
+        prefix = open(os.path.join(lib.SRC, 'app_prefix.js'), encoding='utf-8', newline='').read()
+        alias = json.loads(hosted.js_object_literal(prefix, 'CAT_ALIAS'))
+        self.assertEqual([k for k in alias if re.fullmatch(r'(19|20)\d\d', k.strip())], [])
 
 
 if __name__ == '__main__':
