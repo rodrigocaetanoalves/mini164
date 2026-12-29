@@ -12,7 +12,7 @@ const full = k => new URL(k, "https://x.test/").href;
 function rig(o = {}) {
   const kept = new Map(Object.entries(o.kept || {}).map(([k, v]) => [full(k), v])), asked = [], win = {};
   const box = {
-    match: async k => { if (o.hang) await new Promise(() => {}); return kept.has(full(k)) ? new Response(kept.get(full(k))) : undefined; },
+    match: async k => { if (o.hang || (o.hangCore && k.includes("p/core-"))) await new Promise(() => {}); return kept.has(full(k)) ? new Response(kept.get(full(k))) : undefined; },
     keys: async () => [...kept.keys()].map(url => ({ url })), delete: async k => kept.delete(k.url || full(k)),
     put: async (k, r) => { if (o.fullDisk) throw new Error("quota"); kept.set(full(k), Buffer.from(await r.arrayBuffer()).toString()); } };
   const caches = { open: async () => { if (o.refused) throw new Error("no"); return box; }, delete: async () => { kept.clear(); return true; } };
@@ -32,7 +32,7 @@ function rig(o = {}) {
           n < bytes.length ? c.enqueue(bytes.subarray(n, ++n)) : c.close(); } }, { highWaterMark: 0 }));
       }
       if (o.offline) throw new Error("offline"); return new Response(o.served ?? CODE, { status: o.status || 200 }); },
-    "p/core-" + print(CODE) + ".js", print(CAT), o.src ?? CAT, (fn, ms) => setTimeout(fn, ms / 100), clearTimeout);
+    o.off ? undefined : "p/core-" + print(CODE) + ".js", o.off ? undefined : print(CAT), o.src ?? CAT, (fn, ms) => setTimeout(fn, ms / 100), clearTimeout);
   return { ...f, kept, asked, win, session, reloads: () => reloads, stopped: () => stopped };
 }
 const ck = "p/kept-catalogue?v=" + print(CAT), pk = "p/core-" + print(CODE) + ".js";
@@ -62,6 +62,17 @@ test("today's way when the small app file hangs, before or after it starts, and 
   }
   const slow = rig({ kept: { [ck]: CAT }, stall: "slow" }), from = Date.now();
   assert.equal(await slow.keptApp(), CODE); assert.ok(Date.now() - from > 80); assert.equal(slow.stopped(), 0);
+});
+test("today's way when the browser's store answers for the catalogue and then stops", { timeout: 5000 }, async () => {
+  for (const kept of [{ [ck]: CAT, [pk]: CODE }, { [ck]: CAT }]) {
+    const r = await nothing({ kept, hangCore: true }); assert.equal(r.asked.length, 0); assert.ok(r.kept.has(full(ck)));
+  }
+});
+test("switched off in the builder: nothing kept is used or made, and what was kept is deleted", async () => {
+  const r = rig({ kept: { [ck]: CAT, [pk]: CODE }, off: true }); await new Promise(f => setTimeout(f, 10));
+  assert.equal(r.kept.size, 0); assert.equal(await r.keptApp(), ""); await r.keepApp();
+  assert.deepEqual([r.kept.size, r.asked.length], [0, 0]); rig({ off: true, noCaches: true });
+  const on = rig({ kept: { [ck]: CAT, [pk]: CODE } }); await new Promise(f => setTimeout(f, 10)); assert.equal(on.kept.size, 2);
 });
 test("one catalogue at a time, never the wrong one, and a full disk is harmless", async () => {
   const r = rig({ kept: { "p/kept-catalogue?v=000000000000": "old", "p/core-000000000000.js": "old" } }); await r.keepApp(); assert.equal(r.kept.size, 2);

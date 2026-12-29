@@ -3124,8 +3124,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      application without it. The next visit runs those two, but only if both are exactly the ones
      this page was built with (their fingerprints are in the page). Anything else, a missing,
      older, damaged or slow copy, and the whole app file loads as before.
-     Nothing about the member is kept here, so signing out has nothing to clear. */
+     Nothing about the member is kept here, so signing out has nothing to clear.
+     Switch: KEEP_CATALOGUE in builder/lib.py. Built with False, the page has no CORE_URL and no CAT_VER,
+     so it loads the whole app file, and it deletes what earlier visits kept. */
   const KEEP = "m164-app", NOKEEP = "m164-nokeep";
+  try{ if(typeof CORE_URL !== "string" && window.caches) caches.delete(KEEP).catch(() => {}); }catch(e){}
   const keepOn = () => { try{
     return typeof CORE_URL === "string" && typeof CAT_VER === "string" && !!window.caches && !!crypto.subtle && !sessionStorage.getItem(NOKEEP);
   }catch(e){ return false; } };
@@ -3172,7 +3175,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
           return !late && text ? [box, text] : null; })(),
         new Promise(r => setTimeout(() => { late = true; r(null); }, 6000))]);
       if(!cat) return "";
-      let code = await checked(await cat[0].match(CORE_URL), coreVer());
+      let code = await Promise.race([            // the browser's store can stop answering at this read too
+        (async () => checked(await cat[0].match(CORE_URL), coreVer()))(),
+        new Promise(r => setTimeout(() => r(null), 4000))]);
+      if(code === null) return "";
       if(!code){
         code = await checked(await fetchCore(), coreVer());
         if(code) putKept(cat[0], "/p/core-", CORE_URL, code).catch(() => {});

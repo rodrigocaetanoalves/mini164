@@ -156,12 +156,18 @@ def assemble_index(shell_text, blocks, script_line):
     return page
 
 
+# The catalogue kept in the browser between visits (keptApp in index.shell.html). False switches it
+# off at the next build: every visit loads the whole app file, and the page deletes the kept copies.
+KEEP_CATALOGUE = True
+
+
 def script_line(bundle_name, detail_blocks, detail_ver, extra_ver, core_name, cat_ver):
+    kept = 'var CORE_URL="p/%s",CAT_VER="%s";' % (core_name, cat_ver) if KEEP_CATALOGUE else ''
     return (
         '<script>var APP_URL="p/%s";var DETAIL_DIR="p/d/",DETAIL_BLOCK=%d,'
         'DETAIL_BLOCKS=%d,DETAIL_VER="%s",EXTRA_VER="%s";'
-        'var CORE_URL="p/%s",CAT_VER="%s";</script>'
-        % (bundle_name, DETAIL_BLOCK, detail_blocks, detail_ver, extra_ver, core_name, cat_ver)
+        '%s</script>'
+        % (bundle_name, DETAIL_BLOCK, detail_blocks, detail_ver, extra_ver, kept)
     )
 
 

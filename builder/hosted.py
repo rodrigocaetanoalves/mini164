@@ -147,8 +147,9 @@ def main():
 
     core = lib.build_core(prefix, suffix)
     core_name = lib.core_name(core)
-    with open(os.path.join(out, 'p', core_name), 'w', encoding='utf-8', newline='') as fh:
-        fh.write(core)
+    if lib.KEEP_CATALOGUE:
+        with open(os.path.join(out, 'p', core_name), 'w', encoding='utf-8', newline='') as fh:
+            fh.write(core)
 
     cat = os.path.join(src, 'catalogue')
     detail_src = os.path.join(cat, 'd')
