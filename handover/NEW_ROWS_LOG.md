@@ -11087,3 +11087,9 @@ Rollback: revert the pull request.
 Shelf 160,177 to 162,218. The publish desk's publish_N.csv (504), publish_O.csv (1,226 of 1,228) and publish_P.csv (311), as committed in 6892788. New makers: Best Model, Rio, Iconic Replicas, Authentic Collectables, Classic Carlectables, DDA, Biante, Dinky, Brooklin, Franklin Mint, Onyx, Guiloy, Esval, Anson. No pictures. 72 are not released, 11 are sets, 259 have make Other because many bus makes are not in our list. Left out: DY033/A and DY035/A, because no live number has a slash. A maker's name in front of a number means that another car uses the bare number, which stays in the note of handover/batch53/rows.csv and is not an old number.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: 23 titles
+
+Nineteen winners marked as winners, "Jim Gainer" put right to "Jim Center" three times, and KPH to KRH once. List with sources: handover/corrections_2.
+
+Rollback: revert the pull request.
