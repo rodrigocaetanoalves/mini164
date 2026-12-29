@@ -160219,3 +160219,2044 @@ VM320|Make Up|Make Up|Porsche|1:43|Vision|1|0|0||||0
 VM322|Make Up|Make Up|Porsche|1:43|Vision|1|0|0||||0
 VM323|Make Up|Make Up|Porsche|1:43|Vision|0|0|0||||0
 VM327|Make Up|Make Up|Nissan|1:43|Vision|1|0|0||||0
+1035|Classic Carlectables|Classic Carlectables|Holden|1:43||1|0|0||||0
+18005|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18059|Classic Carlectables|Classic Carlectables|Chrysler|1:18||1|0|0||||0
+18071|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18105|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18136|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18142|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18153|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18171|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18247|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18344|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18374|Classic Carlectables|Classic Carlectables|Chevrolet|1:18||1|0|0||||0
+18513|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18630|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18667|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18682|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18734|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18735|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18739|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18740|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18750|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18752|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18759|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18762|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18766|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18768|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18770|Classic Carlectables|Classic Carlectables|Chevrolet|1:18||1|0|0||||0
+18771|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18772|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18777|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18778|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18779|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18780|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18781|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18782|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18783|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18784|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18786|Classic Carlectables|Classic Carlectables|Chevrolet|1:18||1|0|0||||0
+18789|Classic Carlectables|Classic Carlectables|Chrysler|1:18||1|0|0||||0
+18790|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18791|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18792|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18793|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18794|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18795|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18797|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18799|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18800|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18801|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18803|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18804|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18808|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18812|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18813|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18816|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18817|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18818|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18823|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18825|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18826|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18827|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18828|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18830|Classic Carlectables|Classic Carlectables|Lola|1:18||1|0|0||||0
+18831|Classic Carlectables|Classic Carlectables|Lola|1:18||1|0|0||||0
+18832|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18834|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18835|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18836|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18837|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18838|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18843|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18845|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18847|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18849|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18850|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18851|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18852|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18856|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18857|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18859|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18862|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18866|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18868|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18869|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18870|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18871|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18872|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18873|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+18874|Classic Carlectables|Classic Carlectables|Chrysler|1:18||1|0|0||||0
+18878|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18881|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+18883|Classic Carlectables|Classic Carlectables|Ford|1:18||0|0|0||||0
+18884|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+18886|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+18887|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+18888|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+18889|Classic Carlectables|Classic Carlectables|Ford|1:18||0|0|0||||0
+18898|Classic Carlectables|Classic Carlectables|Ford|1:18||0|0|0||||0
+18899|Classic Carlectables|Classic Carlectables|Ford|1:18||0|0|0||||0
+24006|Classic Carlectables|Classic Carlectables|Chevrolet|1:24||1|0|0||||0
+30329-W|Anson|Anson|Porsche|1:18||1|0|0||||0
+43-0190|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0248|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0293|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0351|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0352|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0353|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0363|Iconic Replicas|Iconic Replicas|Peterbilt|1:43||1|0|0||||0
+43-0364|Iconic Replicas|Iconic Replicas|Ford|1:43||1|0|0||||0
+43-0376|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0432|Iconic Replicas|Iconic Replicas|Ford|1:43||1|0|0||||0
+43-0469|Iconic Replicas|Iconic Replicas|Ferrari|1:43||1|0|0||||0
+43-0486|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0487|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0488|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0493|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0494|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0495|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0496|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0497|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0505|Iconic Replicas|Iconic Replicas|Peterbilt|1:43||1|0|0||||0
+43-0510|Iconic Replicas|Iconic Replicas|Kenworth|1:43||1|0|0||||0
+43-0517|Iconic Replicas|Iconic Replicas|Peterbilt|1:43||1|0|0||||0
+43-0548|Iconic Replicas|Iconic Replicas|Ford|1:43||1|0|0||||0
+43-0589|Iconic Replicas|Iconic Replicas|AMC|1:43||1|0|0||||0
+43-0590|Iconic Replicas|Iconic Replicas|AMC|1:43||1|0|0||||0
+43-0591|Iconic Replicas|Iconic Replicas|Kenworth|1:43||1|0|0||||0
+43-0602|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0604|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0605|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0606|Iconic Replicas|Iconic Replicas|Other|1:43||1|0|0||||0
+43-0632|Iconic Replicas|Iconic Replicas|Peterbilt|1:43||0|0|0||||0
+43-0637|Iconic Replicas|Iconic Replicas|International|1:43||1|0|0||||0
+43-0639|Iconic Replicas|Iconic Replicas|GMC|1:43||1|1|0||||0
+43-0656|Iconic Replicas|Iconic Replicas|Ford|1:43||1|0|0||||0
+43-0660|Iconic Replicas|Iconic Replicas|Chevrolet|1:43||1|0|0||||0
+43-0662|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0665|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0666|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0667|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+43-0668|Iconic Replicas|Iconic Replicas|GMC|1:43||1|0|0||||0
+50-0093|Iconic Replicas|Iconic Replicas|Other|1:50||0|0|0||||0
+50-0393|Iconic Replicas|Iconic Replicas|Other|1:50||0|0|0||||0
+50-0491|Iconic Replicas|Iconic Replicas|Mack|1:50||1|0|0||||0
+50-0538|Iconic Replicas|Iconic Replicas|Other|1:50||1|0|0||||0
+50-0539|Iconic Replicas|Iconic Replicas|Other|1:50||1|0|0||||0
+50-0540|Iconic Replicas|Iconic Replicas|Other|1:50||1|0|0||||0
+50-0541|Iconic Replicas|Iconic Replicas|Other|1:50||1|0|0||||0
+50-0542|Iconic Replicas|Iconic Replicas|Other|1:50||1|0|0||||0
+50-0544|Iconic Replicas|Iconic Replicas|Other|1:50||1|0|0||||0
+50-0549|Iconic Replicas|Iconic Replicas|Chevrolet|1:50||1|0|0||||0
+50-0550|Iconic Replicas|Iconic Replicas|Chevrolet|1:50||1|0|0||||0
+50-0586|Iconic Replicas|Iconic Replicas|Chevrolet|1:50||1|0|0||||0
+64-0222|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0425|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0427|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0455|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0456|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0457|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0458|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0459|Iconic Replicas|Iconic Replicas|Peterbilt|1:64||1|0|0||||0
+64-0489|Iconic Replicas|Iconic Replicas|Peterbilt|1:64||1|0|0||||0
+64-0527|Iconic Replicas|Iconic Replicas|Peterbilt|1:64||1|0|0||||0
+64-0615|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0616|Iconic Replicas|Iconic Replicas|Other|1:64||1|0|0||||0
+64-0670|Iconic Replicas|Iconic Replicas|Kenworth|1:64||0|0|0||||0
+64-0671|Iconic Replicas|Iconic Replicas|Kenworth|1:64||0|0|0||||0
+64-0682|Iconic Replicas|Iconic Replicas|Peterbilt|1:64||0|0|0||||0
+67501|Guiloy|Guiloy|Seat|1:18||1|0|0||||0
+67503|Guiloy|Guiloy|McLaren|1:18||1|0|0||||0
+67504|Guiloy|Guiloy|McLaren|1:18||1|0|0||||0
+67537|Guiloy|Guiloy|Aston Martin|1:18||1|0|0||||0
+68540|Guiloy|Guiloy|Mercedes-Benz|1:18||1|0|0||||0
+68560|Guiloy|Guiloy|BMW|1:18||1|0|0||||0
+70181|AUTOart 1/18|AUTOart|Holden|1:18||1|0|0||||0
+70182|AUTOart 1/18|AUTOart|Holden|1:18||1|0|0||||0
+86962|AUTOart 1/18|AUTOart|Holden|1:18||1|0|0||||0
+87-0230|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0234|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0242|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0243|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0244|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0245|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0270|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0272|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0280|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0281|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0282|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0285|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0286|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0287|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0288|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0289|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0290|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0291|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0292|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0295|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0300|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0302|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0303|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0304|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0308|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0309|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0310|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0311|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0312|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0316|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0317|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0318|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0319|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0320|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0323|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0326|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0328|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0329|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0330|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0331|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0335|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0336|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0337|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0341|Iconic Replicas|Iconic Replicas|Other|1:87||1|1|0||||0
+87-0343|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0344|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0356|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0357|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0358|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0359|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0360|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0361|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0362|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0367|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0368|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0369|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0370|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0371|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0372|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0373|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0374|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0378|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0382|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0388|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0389|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0390|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0391|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0392|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0393|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0394|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0396|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0397|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0399|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0401|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0402|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0404|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0405|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0406|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0407|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0408|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0409|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0410|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0412|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0416|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0419|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0420|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0421|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0422|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0423|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0428|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0429|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0432|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0438|Iconic Replicas|Iconic Replicas|BYD|1:87||1|0|0||||0
+87-0440|Iconic Replicas|Iconic Replicas|BYD|1:87||1|0|0||||0
+87-0444|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0447|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0449|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0462|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0463|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0464|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0465|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0466|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0467|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0468|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0471|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0472|Iconic Replicas|Iconic Replicas|Scania|1:87||1|0|0||||0
+87-0475|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0476|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0477|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0479|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0480|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0481|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0482|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0483|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0484|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0485|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0490|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0498|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0499|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0501|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0502|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0503|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0509|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0511|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0512|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0514|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0515|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0516|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0519|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0520|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0529|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0530|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0534|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0535|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0536|Iconic Replicas|Iconic Replicas|Other|1:87||0|0|0||||0
+87-0537|Iconic Replicas|Iconic Replicas|Dodge|1:87||0|0|0||||0
+87-0545|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0546|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0547|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0548|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0551|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0553|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0554|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0560|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0561|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0562|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0563|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0564|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0565|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0566|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0567|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0579|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0584|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0585|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0596|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0601|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0607|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0608|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0609|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0611|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0612|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0614|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0617|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0618|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0619|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0620|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0621|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0622|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0623|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0624|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0625|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0626|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0627|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0628|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0629|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0630|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0631|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0634|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0635|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0638|Iconic Replicas|Iconic Replicas|Volvo|1:87||1|0|0||||0
+87-0642|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0643|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0644|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0645|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0646|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0647|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0648|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0649|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0650|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0651|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0652|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0654|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0655|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0657|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0658|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0659|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0661|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0663|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0664|Iconic Replicas|Iconic Replicas|GMC|1:87||1|0|0||||0
+87-0673|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0674|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0675|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0676|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0678|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0679|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0684|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0685|Iconic Replicas|Iconic Replicas|Other|1:87||0|0|0||||0
+87-0688|Iconic Replicas|Iconic Replicas|Other|1:87||0|0|0||||0
+87-0689|Iconic Replicas|Iconic Replicas|Other|1:87||0|0|0||||0
+87-0690|Iconic Replicas|Iconic Replicas|Other|1:87||0|0|0||||0
+87-0691|Iconic Replicas|Iconic Replicas|Other|1:87||0|0|0||||0
+87-0694|Iconic Replicas|Iconic Replicas|BYD|1:87||1|0|0||||0
+87-0695|Iconic Replicas|Iconic Replicas|BYD|1:87||1|0|0||||0
+87-0699|Iconic Replicas|Iconic Replicas|Mercedes-Benz|1:87||1|0|0||||0
+87-0700|Iconic Replicas|Iconic Replicas|Mercedes-Benz|1:87||1|0|0||||0
+87-0701|Iconic Replicas|Iconic Replicas|Mercedes-Benz|1:87||1|0|0||||0
+87-0715|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0716|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0717|Iconic Replicas|Iconic Replicas|Scania|1:87||1|0|0||||0
+87-0718|Iconic Replicas|Iconic Replicas|Scania|1:87||1|0|0||||0
+87-0719|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0721|Iconic Replicas|Iconic Replicas|Mercedes-Benz|1:87||1|0|0||||0
+87-0722|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0723|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0724|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0725|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87-0726|Iconic Replicas|Iconic Replicas|Mercedes-Benz|1:87||1|0|0||||0
+87-0730|Iconic Replicas|Iconic Replicas|Other|1:87||1|0|0||||0
+87210|AUTOart 1/18|AUTOart|Ford|1:18||1|0|0||||0
+87461|AUTOart 1/18|AUTOart|Holden|1:18||1|0|0||||0
+87661|AUTOart 1/18|AUTOart|Holden|1:18||1|0|0||||0
+87911|AUTOart 1/18|AUTOart|Ford|1:18||1|0|0||||0
+95581|Onyx|Onyx|Porsche|1:43||1|0|0||||0
+95583|Onyx|Onyx|Porsche|1:43||1|0|0||||0
+ACD18C21A|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C23P|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C23Q|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C23R|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C23SE1|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C23U|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C24BW|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C24J|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C24P|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C24Q|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C24U|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C24X|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C25M|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||1|0|0||||0
+ACD18C25S|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||0|0|0||||0
+ACD18C25T|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||0|0|0||||0
+ACD18C25U|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||0|0|0||||0
+ACD18C25V|Authentic Collectables|Authentic Collectables|Chevrolet|1:18||0|0|0||||0
+ACD18F15F|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18F19H|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F20B|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F20C|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F20E|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F20G|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F22O|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F22P|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F22S|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F22SE2|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F22W|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F22Y|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F23G|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F23P|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F23SE3|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F23ZF|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F24F|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F24L|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F24S|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F24SE1|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F24U|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25B|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25BW|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25D|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25L|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25RB|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25SE1|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25SE4|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25W|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18F25X|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18F26H|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18F26M|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18F26Q|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18FIP08|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACD18FIP11|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18FXD1A|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18FXE1A|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACD18H13G|Authentic Collectables|Authentic Collectables|Holden|1:18||0|0|0||||0
+ACD18H16C|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HIP04|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HIP06|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HIP09|Authentic Collectables|Authentic Collectables|Holden|1:18||0|0|0||||0
+ACD18HIP10|Authentic Collectables|Authentic Collectables|Holden|1:18||0|0|0||||0
+ACD18HVE1B|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1C|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1F|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1G|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1J|Authentic Collectables|Authentic Collectables|Holden|1:18||0|0|0||||0
+ACD18HVE1M|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1PC|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1SB|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVE1SC|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACD18HVN1A|Authentic Collectables|Authentic Collectables|Holden|1:18||0|0|0||||0
+ACD18SC24ADV|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC24PB|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC25BDV|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC25C|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC25E|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC25F|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC25G|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SC25H|Authentic Collectables|Authentic Collectables|Other|1:18||1|0|0||||0
+ACD18SMINDY7|Authentic Collectables|Authentic Collectables|Dallara|1:18||1|0|0||||0
+ACD43C21A|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C23D|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C23J|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C23K|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C23Q|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C23SE1|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C23TC|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|1|0||||0
+ACD43C24C|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C24D|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C25S|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C25U|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||1|0|0||||0
+ACD43C26P|Authentic Collectables|Authentic Collectables|Chevrolet|1:43||0|0|0||||0
+ACD43F17Q|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F18P|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19A|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19B|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19BTB|Authentic Collectables|Authentic Collectables|Ford|1:43||1|1|0||||0
+ACD43F19BW|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19CW|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19DJ|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19L|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F19TC|Authentic Collectables|Authentic Collectables|Ford|1:43||1|1|0||||0
+ACD43F20A|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F20C|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F20CW|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F20F|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F20G|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F22M|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F22N|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F22S|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F22W|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F22X|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F23F|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F23K|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F23M|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F23R|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F23SE3|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F23ZG|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24J|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24L|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24M|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24N|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24O|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24P|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24Q|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24S|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F24U|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F25A|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F25B|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F25BW|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F25SE4|Authentic Collectables|Authentic Collectables|Ford|1:43||1|0|0||||0
+ACD43F26G|Authentic Collectables|Authentic Collectables|Ford|1:43||0|0|0||||0
+ACD43F26H|Authentic Collectables|Authentic Collectables|Ford|1:43||0|0|0||||0
+ACD43F26L|Authentic Collectables|Authentic Collectables|Ford|1:43||0|0|0||||0
+ACD43F26M|Authentic Collectables|Authentic Collectables|Ford|1:43||0|0|0||||0
+ACD43F26Q|Authentic Collectables|Authentic Collectables|Ford|1:43||0|0|0||||0
+ACD43F26R|Authentic Collectables|Authentic Collectables|Ford|1:43||0|0|0||||0
+ACD43H18D|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H21K|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H22Q|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H22R|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H22W|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H22X|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H22Y|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H22Z|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H84A|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H84B|Authentic Collectables|Authentic Collectables|Holden|1:43||0|0|0||||0
+ACD43H84BW|Authentic Collectables|Authentic Collectables|Holden|1:43||1|0|0||||0
+ACD43H84C|Authentic Collectables|Authentic Collectables|Holden|1:43||0|0|0||||0
+ACD43N84A|Authentic Collectables|Authentic Collectables|Nissan|1:43||0|0|0||||0
+ACD43N85A|Authentic Collectables|Authentic Collectables|Nissan|1:43||0|0|0||||0
+ACD64C24L|Authentic Collectables|Authentic Collectables|Chevrolet|1:64||1|0|0||||0
+ACD64C25B|Authentic Collectables|Authentic Collectables|Chevrolet|1:64||1|0|0||||0
+ACD64F18C|Authentic Collectables|Authentic Collectables|Ford|1:64||1|0|0||||0
+ACD64F20CW|Authentic Collectables|Authentic Collectables|Ford|1:64||1|0|0||||0
+ACEDDA8|DDA|DDA|Holden|1:43||1|0|0||||0
+ACR12C21A|Authentic Collectables|Authentic Collectables|Chevrolet|1:12||1|0|0||||0
+ACR12H84A|Authentic Collectables|Authentic Collectables|Holden|1:12||1|0|0||||0
+ACR12H84BW|Authentic Collectables|Authentic Collectables|Holden|1:12||1|0|0||||0
+ACR18F21M|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18FP4LA|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18FP4LB|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18FP4LC|Authentic Collectables|Authentic Collectables|Ford|1:18||0|0|0||||0
+ACR18FP4LH|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18FRR21F|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18FSV1A|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18H19G|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H19K|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H20D|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H21C|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H21D|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H21K|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H22M|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H22X|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H22Y|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H22Z|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H23A|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H24PB1|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H24PB2|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18H24PB3|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18HKBA|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18HKBB|Authentic Collectables|Authentic Collectables|Holden|1:18||1|0|0||||0
+ACR18HKBC|Authentic Collectables|Authentic Collectables|Holden|1:18||0|0|0||||0
+ACR18HTCR22B|Authentic Collectables|Authentic Collectables|Honda|1:18||1|0|0||||0
+ACR18HTCR22CW|Authentic Collectables|Authentic Collectables|Honda|1:18||1|0|0||||0
+ACR18M20J|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18MRSC|Authentic Collectables|Authentic Collectables|Ford|1:18||1|0|0||||0
+ACR18N83A|Authentic Collectables|Authentic Collectables|Nissan|1:18||1|0|0||||0
+ACR18P76E|Authentic Collectables|Authentic Collectables|Leyland|1:18||1|0|0||||0
+ACR18P76F|Authentic Collectables|Authentic Collectables|Leyland|1:18||0|0|0||||0
+B11JJ56|Franklin Mint|Franklin Mint|Jaguar|1:24||1|0|0||||0
+B11KC32|Franklin Mint|Franklin Mint|Ford|1:43||1|0|0||||0
+B11KC72|Franklin Mint|Franklin Mint|Other|1:43||1|0|0||||0
+B11KE16|Franklin Mint|Franklin Mint|Mercury|1:43||1|0|0||||0
+B11KE19|Franklin Mint|Franklin Mint|Packard|1:43||1|0|0||||0
+B11RD27|Franklin Mint|Franklin Mint|Chevrolet|1:24||1|0|0||||0
+B11RP48|Franklin Mint|Franklin Mint|Bugatti|1:24||1|0|0||||0
+B11RU76|Franklin Mint|Franklin Mint|Lincoln|1:24||1|0|0||||0
+B11WN72|Franklin Mint|Franklin Mint|Chevrolet|1:24||1|0|0||||0
+B12H22E|Biante|Biante|Holden|1:12||1|0|0||||0
+B180301B|Biante|Biante|Ford|1:18||1|0|0||||0
+B180402J|Biante|Biante|Holden|1:18||0|0|0||||0
+B180501A|Biante|Biante|Ford|1:18||0|0|0||||0
+B180501B|Biante|Biante|Ford|1:18||0|0|0||||0
+B182601C|Biante|Biante|Holden|1:18||0|0|0||||0
+B182617B|Biante|Biante|Holden|1:18||0|0|0||||0
+B182617M|Biante|Biante|Holden|1:18||0|0|0||||0
+B182703G|Biante|Biante|Holden|1:18||1|0|0||||0
+B182704F|Biante|Biante|Holden|1:18||1|0|0||||0
+B182706J|Biante|Biante|Holden|1:18||1|0|0||||0
+B182715A|Biante|Biante|Holden|1:18||0|0|0||||0
+B182717P|Biante|Biante|Holden|1:18||1|0|0||||0
+B182817E|Biante|Biante|Holden|1:18||1|0|0||||0
+B182817F|Biante|Biante|Holden|1:18||0|0|0||||0
+B182817K|Biante|Biante|Holden|1:18||0|0|0||||0
+B182917D|Biante|Biante|Holden|1:18||1|0|0||||0
+B182971A|Biante|Biante|Holden|1:18||0|0|0||||0
+B18C23A|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23E|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23K|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23L|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23P|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23T|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23V|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23Y|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C23Z|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C24E|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C24F|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C24G|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18C24H|Biante|Biante|Chevrolet|1:18||1|0|0||||0
+B18F19G|Biante|Biante|Ford|1:18||1|0|0||||0
+B18F20A|Biante|Biante|Ford|1:18||1|0|0||||0
+B18F20C|Biante|Biante|Ford|1:18||1|0|0||||0
+B18H14K|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H14L|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H15L|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H20B|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H20D|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H20K|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H21H|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H21L|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H21M|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H21Q|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H21U|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H21Z|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22L|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22M|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22Q|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22R|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22S|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22U|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H22V|Biante|Biante|Holden|1:18||1|0|0||||0
+B18H60A|Biante|Biante|Holden|1:18||1|0|0||||0
+B18VL87A|Biante|Biante|Holden|1:18||0|0|0||||0
+B18VN92A|Biante|Biante|Holden|1:18||0|0|0||||0
+B18VS04S|Biante|Biante|Holden|1:18||0|0|0||||0
+B43C23C|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43C23D|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43C23E|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43C23L|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43C23M|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43C23T|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43C23V|Biante|Biante|Chevrolet|1:43||1|0|0||||0
+B43F20B|Biante|Biante|Ford|1:43||1|0|0||||0
+B43F21G|Biante|Biante|Ford|1:43||1|0|0||||0
+B43H13G|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H14K|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H14L|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H15L|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H18T|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H20B|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H20L|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H21B|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H21E|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H21M|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H21U|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22L|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22N|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22Q|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22R|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22S|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22T|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22U|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22W|Biante|Biante|Holden|1:43||1|0|0||||0
+B43H22Y|Biante|Biante|Holden|1:43||1|0|0||||0
+B641501C|Biante|Biante|Holden|1:64||1|0|0||||0
+B64H20L|Biante|Biante|Holden|1:64||1|0|0||||0
+BB43H21A|Biante|Biante|Holden|1:43||1|1|0||||0
+BC005|Brooklin|Brooklin|Buick|1:43||1|0|0||||0
+BEST9003-G|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9003-R|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9005-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9008-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9010-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9015|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9023-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9023|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9025-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9031|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9032-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9033|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9034|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9040|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9041-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9041|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9042-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9043|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9045|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9046|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9047|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9048|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9049|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9050-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9050|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9051|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9052|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9054-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9057|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9059-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9059|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9060|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9061|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9063|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9067-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9068|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9071|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9072|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9074-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9075-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9076|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9077|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9079|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9080|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9081-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9083|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9084-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9087|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9096|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9098|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9100|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9103-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9104|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9105|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9106|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9107|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9114|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9123|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9125-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9127-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9127|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9129-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9131|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9132-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9134|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9137-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9142-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9143-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9147-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9150|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9151-2|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9152-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9156|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9158|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9161-2|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9162-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9164|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9166|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9168|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9172|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9173-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9175|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9176|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9177|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9178|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9182-2|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9184|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9185|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9186|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9187|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9189|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9190|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9191|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9194|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9196-2|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9197|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9203-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9205-2|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9207|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9211|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9212|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9214|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9215|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9217|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9218|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9219-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9223|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9224-2|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9226|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9228|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9229|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9230|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9231|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9233|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9234|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9236-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9237|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9239|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9241|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9243|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9245|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9246|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9247-2|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9248|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9251|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9255|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9256|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9257-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9260|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9261|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9262|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9266|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9267|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9270|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9272|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9274|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9275|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9276-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9280|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9281|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9283|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9285|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9286|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9287|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9288|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9290-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9292|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9295|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9296|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9297|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9299|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9300|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9301|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9302|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9304|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9305|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9306|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9307|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9308|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9309|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9310|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9312|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9314|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9315|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9316|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9318|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9319|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9321|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9322|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9323|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9324|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9325-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9328|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9329|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9331|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9332-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9333|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9334|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9336|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9337|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9339|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9340|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9342|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9343|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9344|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9345|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9347|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9348|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9349|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9350|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9353|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9354|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9356|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9357|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9358|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9359|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9360|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9362|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9364|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9365-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9366|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9368|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9372|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9373|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9374|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9375|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9376|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9379|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9380|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9381|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9382|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9383|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9384|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9387|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9390|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9391|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9392|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9393|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9394|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9397|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9398|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9400|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9401|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9402-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9403|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9404|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9405|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9406|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9408-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9410|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9411|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9412|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9417|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9418|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9421|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9422-2|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9424|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9425|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9426|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9427|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9428-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9429|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9430|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9431|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9432-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9432|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9433|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9434|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9435|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9437|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9438-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9439|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9440|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9442|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9444|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9445|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9446|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9447|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9449|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9450|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9451|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9452|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9455|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9456|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9457|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9458|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9459|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9460|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9461|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9465|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9468|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9469|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9475|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9477|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9478-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9482|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9483|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9484|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9485|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9487|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9488|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9490|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9492|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9499-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9499|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9502|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9503|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9505|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9506|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9508|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9509|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9510|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9511|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9512|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9513|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9514|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9515|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9516|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9517|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9518|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9519|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9520|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9521|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9523|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9526|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9527|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9535|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9536|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9537|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9538|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9539|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9541|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9542|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9543|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9544|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9545|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9546|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9547|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9548|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9550|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9551|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9553|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9555|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9556|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9558|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9559|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9560|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9563|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9564|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9565|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9567|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9568|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9571|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9574|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9575|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9579|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9580|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9581|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9582|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9583|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9584|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9585|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9586|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9587|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9588|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9589|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9591|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9592|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9596|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9597|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9598|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9599|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9600|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9609|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9610|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9611|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9612|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9613|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9614|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9615|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9617|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9618|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9619-2|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9621|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9622|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9624|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9625|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9626|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9627|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9628|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9629|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9630-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9632|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9633|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9635-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9636-2|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9637|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9638|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9639|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9641|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9647|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9649|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9651|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9652|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9655|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9657|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9658|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9660|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9662|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9664|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9665|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9666|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9667|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9668|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9670|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9673|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9675|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9676|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9677|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9678|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9679|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9680|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9682|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9683|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9684|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9685|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9686|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9688|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9689|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9691|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9692|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9693|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9694|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9695|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9696|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9697|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9698|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9699|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9700|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9701|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9702|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9703|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9704|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9705|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9706|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9708|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9709|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9710|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9711-2|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9712|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9713|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9714|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9715|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9717|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9718|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9720|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9721|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9722|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9723|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9724|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9725|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9727|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9728|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9729|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9730|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9731|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9732|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9733|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9734|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9735|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9736|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9737|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9738|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9739|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9740|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9742|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9744|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9746|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9748|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9749|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9750|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9751|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9752|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9753|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9754|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9755|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9756|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9757|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9758|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9759|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9760|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9761|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9762|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9764|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9765|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9766|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9767|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9768|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9769|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9770|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9771|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9772|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9774|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9777|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9779|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9780|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9781|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9782|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9783|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9784|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9785|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9786|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9787|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9789|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9790|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9791|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9793|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9794-D|Best Model|Best Model|Alfa Romeo|1:43||1|1|0||||0
+BEST9795|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9796|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9797|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9798|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9799|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9800|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9801|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9802|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9803|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9804|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9805|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9806|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9807|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9808|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9809|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9810|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9811|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9812|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9813|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9814|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9815|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9816|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9817|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9818|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9819|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9820-D|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9821|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9822|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9823|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9824|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9825|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9826-D|Best Model|Best Model|Ferrari|1:43||1|1|0||||0
+BEST9827|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9828|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9829|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9830|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9831|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9832|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9833|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9834|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9835|Best Model|Best Model|Autobianchi|1:43||1|0|0||||0
+BEST9836|Best Model|Best Model|Autobianchi|1:43||1|0|0||||0
+BEST9837|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9838|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9839|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9840|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9841|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9842|Best Model|Best Model|Lancia|1:43||1|0|0||||0
+BEST9843-P|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9844|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9845|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9846|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9847|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9848-P|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9849|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9850|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9851|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9852|Best Model|Best Model|Jaguar|1:43||1|0|0||||0
+BEST9853|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9854|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9855|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9856|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9857|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9858-D|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9862|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9863|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9864|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BEST9865-D|Best Model|Best Model|Porsche|1:43||1|0|0||||0
+BEST9866|Best Model|Best Model|Ferrari|1:43||1|0|0||||0
+BEST9867|Best Model|Best Model|Abarth|1:43||1|0|0||||0
+BEST9869|Best Model|Best Model|Lola|1:43||1|0|0||||0
+BEST9872-D|Best Model|Best Model|Alfa Romeo|1:43||1|0|0||||0
+BRK124X|Brooklin|Brooklin|Ford|1:43||1|0|0||||0
+BRK127|Brooklin|Brooklin|Studebaker|1:43||1|0|0||||0
+BRK144|Brooklin|Brooklin|Studebaker|1:43||1|0|0||||0
+BRK148|Brooklin|Brooklin|Nash|1:43||1|0|0||||0
+BRK17|Brooklin|Brooklin|Studebaker|1:43||1|0|0||||0
+CARLECTABLES-18029|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18030|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18052|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18076|Classic Carlectables|Classic Carlectables|Chevrolet|1:18||1|0|0||||0
+CARLECTABLES-18104|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18119|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18154|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18814|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18822|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18824|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18829|Classic Carlectables|Classic Carlectables|Lola|1:18||1|0|0||||0
+CARLECTABLES-18844|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18846|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18853|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18855|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18858|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18860|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18861|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18863|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18864|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18865|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18867|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18879|Classic Carlectables|Classic Carlectables|Ford|1:18||1|0|0||||0
+CARLECTABLES-18880|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18882|Classic Carlectables|Classic Carlectables|Holden|1:18||1|0|0||||0
+CARLECTABLES-18885|Classic Carlectables|Classic Carlectables|Ford|1:18||0|0|0||||0
+CARLECTABLES-18891|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+CARLECTABLES-18897|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+CARLECTABLES-18900|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+CARLECTABLES-18901|Classic Carlectables|Classic Carlectables|Holden|1:18||0|0|0||||0
+CARLECTABLES-24001|Classic Carlectables|Classic Carlectables|Chevrolet|1:24||1|0|0||||0
+CARLECTABLES-24007|Classic Carlectables|Classic Carlectables|Chevrolet|1:24||1|0|0||||0
+CMR007|CMR|CMR|BMW|1:18||1|0|0||||0
+CMR009|CMR|CMR|BMW|1:18||1|0|0||||0
+CMR013|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR015|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR016|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR018|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR025|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR027|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR028|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR029|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR031|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR034|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR037|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR038|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR040|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR041|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR042|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR050|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR062|CMR|CMR|Mercedes-Benz|1:18||1|0|0||||0
+CMR070|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR072|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR073|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR077|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR078|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR080|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR096|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR112|CMR|CMR|Shelby|1:18||1|0|0||||0
+CMR115|CMR|CMR|Shelby|1:18||1|0|0||||0
+CMR12001|CMR|CMR|BMW|1:12||1|0|0||||0
+CMR12002|CMR|CMR|Ford|1:12||1|0|0||||0
+CMR12003|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12004|CMR|CMR|BMW|1:12||1|0|0||||0
+CMR12006|CMR|CMR|Ferrari|1:12||1|0|0||||0
+CMR12007|CMR|CMR|Ferrari|1:12||1|0|0||||0
+CMR12008|CMR|CMR|Ferrari|1:12||1|0|0||||0
+CMR12009|CMR|CMR|Ferrari|1:12||1|0|0||||0
+CMR12010|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12011|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12012|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12013|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12014|CMR|CMR|Ferrari|1:12||1|0|0||||0
+CMR12015|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12016|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12017|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12019|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12020|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12021|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12022|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12023|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12024|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12025|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12026|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12027|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12028|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12030|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12031|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12032|CMR|CMR|Porsche|1:12||1|0|0||||0
+CMR12034|CMR|CMR|Ford|1:12||1|0|0||||0
+CMR12036|CMR|CMR|Ford|1:12||1|0|0||||0
+CMR12037|CMR|CMR|Ford|1:12||1|0|0||||0
+CMR128|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR129|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR130|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR133|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR134|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR136|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR138|CMR|CMR|Citroën|1:18||1|0|0||||0
+CMR140|CMR|CMR|Fiat|1:18||1|0|0||||0
+CMR141|CMR|CMR|Fiat|1:18||1|0|0||||0
+CMR142|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR146|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR147|CMR|CMR|Porsche|1:18||1|0|0||||0
+CMR154|CMR|CMR|Mercedes-Benz|1:18||1|0|0||||0
+CMR156|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR157|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR158|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR159|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR160|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR161|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR162|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR163|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR164|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR165|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR166|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR167|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR168|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR169|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR170|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR171|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR172|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR173|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR174|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR180|CMR|CMR|Maserati|1:18||1|0|0||||0
+CMR181|CMR|CMR|Maserati|1:18||1|0|0||||0
+CMR182|CMR|CMR|Maserati|1:18||1|0|0||||0
+CMR184|CMR|CMR|Maserati|1:18||1|0|0||||0
+CMR185|CMR|CMR|Maserati|1:18||1|0|0||||0
+CMR188yellow|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR190|CMR|CMR|Audi|1:18||1|0|0||||0
+CMR191|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR192|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR193|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR194|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR195|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR196|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR197|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR199|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR200|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR201|CMR|CMR|Ferrari|1:18||1|0|0||||0
+CMR202|CMR|CMR|Jaguar|1:18||1|0|0||||0
+CMR206|CMR|CMR|Commer|1:18||1|0|0||||0
+CMR215|CMR|CMR|Jaguar|1:18||1|0|0||||0
+DDA019|DDA|DDA|Chrysler|1:18||1|0|0||||0
+DDA164005|DDA|DDA|Holden|1:64||1|0|0||||0
+DDA201|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA203|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA207|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA24825|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA24828|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA24829|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA24832|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2487|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2488|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2489|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2490|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2491|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2492|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2497|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2498|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA2499|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA320|DDA|DDA|Holden|1:24||0|0|0||||0
+DDA321|DDA|DDA|Holden|1:24||0|0|0||||0
+DDA32377-3|DDA|DDA|Ford|1:32||1|0|0||||0
+DDA32377DW|DDA|DDA|Ford|1:32||1|0|0||||0
+DDA32379-3|DDA|DDA|Ford|1:32||1|0|0||||0
+DDA324|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA325|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA326|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA32816|DDA|DDA|Chrysler|1:32||1|0|0||||0
+DDA32817|DDA|DDA|Chrysler|1:32||1|0|0||||0
+DDA32818|DDA|DDA|Chrysler|1:32||1|0|0||||0
+DDA32843-3|DDA|DDA|Holden|1:32||1|0|0||||0
+DDA32851-1|DDA|DDA|Ford|1:32||1|0|0||||0
+DDA32852-1|DDA|DDA|Ford|1:32||1|0|0||||0
+DDA32853-1|DDA|DDA|Ford|1:32||1|0|0||||0
+DDA402|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA403|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA407|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA408|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA409|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA410|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA500|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA502|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA511|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA512|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA513|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA521|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA522|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA603|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA604|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA605|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA606|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA607|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA608|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA619|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA620|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA623|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA624|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA625|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA627|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA67-2|DDA|DDA|Ford|1:43||1|0|0||||0
+DDA701|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA702|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA703|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA704|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA705|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA706|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA709|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA801|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA802|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA803|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA806|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA807|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA808|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA809|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA817|DDA|DDA|Holden|1:24||1|0|0||||0
+DDA902|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA903|DDA|DDA|Ford|1:24||1|0|0||||0
+DDA910|DDA|DDA|Ford|1:24||1|0|0||||0
+DDALU12|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU14|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU15|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU16|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU17|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU18|DDA|DDA|Ford|1:24||1|0|0||||0
+DDALU19|DDA|DDA|Chrysler|1:24||1|0|0||||0
+DDALU20|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU21|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU22|DDA|DDA|Ford|1:24||1|0|0||||0
+DDALU23|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU24|DDA|DDA|Holden|1:24||1|0|0||||0
+DDALU25|DDA|DDA|Ford|1:24||1|0|0||||0
+DY-1|Dinky|Dinky|Jaguar|1:43||1|0|0||||0
+DY-11|Dinky|Dinky|Tucker|1:43||1|0|0||||0
+DY-12|Dinky|Dinky|Mercedes-Benz|1:43||1|0|0||||0
+DY-12B|Dinky|Dinky|Mercedes-Benz|1:43||1|0|0||||0
+DY-13|Dinky|Dinky|Bentley|1:43||1|0|0||||0
+DY-15|Dinky|Dinky|Austin|1:43||1|0|0||||0
+DY-15B|Dinky|Dinky|Austin|1:43||1|0|0||||0
+DY-18|Dinky|Dinky|Jaguar|1:43||1|0|0||||0
+DY-19|Dinky|Dinky|MG|1:43||1|0|0||||0
+DY-1B|Dinky|Dinky|Jaguar|1:43||1|0|0||||0
+DY-2|Dinky|Dinky|Chevrolet|1:43||1|0|0||||0
+DY-21|Dinky|Dinky|Mini|1:43||1|0|0||||0
+DY-22|Dinky|Dinky|Citroën|1:43||1|0|0||||0
+DY-23|Dinky|Dinky|Chevrolet|1:43||1|0|0||||0
+DY-24|Dinky|Dinky|Ferrari|1:43||1|0|0||||0
+DY-25|Dinky|Dinky|Porsche|1:43||1|0|0||||0
+DY-26|Dinky|Dinky|Studebaker|1:43||1|0|0||||0
+DY-27|Dinky|Dinky|Chevrolet|1:43||1|0|0||||0
+DY-3|Dinky|Dinky|MG|1:43||1|0|0||||0
+DY-30|Dinky|Dinky|Austin|1:43||1|0|0||||0
+DY-31|Dinky|Dinky|Ford|1:43||1|0|0||||0
+DY-32|Dinky|Dinky|Citroën|1:43||1|0|0||||0
+DY-5|Dinky|Dinky|Ford|1:43||1|0|0||||0
+DY-6B|Dinky|Dinky|Volkswagen|1:43||1|0|0||||0
+DY-7|Dinky|Dinky|Cadillac|1:43||1|0|0||||0
+DY-7B|Dinky|Dinky|Cadillac|1:43||1|0|0||||0
+DY-9|Dinky|Dinky|Land Rover|1:43||1|0|0||||0
+DY-902|Dinky|Dinky|Other|1:43||1|1|0||||0
+DY-S17|Dinky|Dinky|Triumph|1:43||1|0|0||||0
+E12117|EFE|EFE|Other|1:76||1|0|0||||0
+E12120|EFE|EFE|Other|1:76||1|0|0||||0
+E14012|EFE|EFE|Bristol|1:76||1|0|0||||0
+E14601|EFE|EFE|Leyland|1:76||1|0|0||||0
+E16505|EFE|EFE|Leyland|1:76||1|0|0||||0
+E16701|EFE|EFE|Leyland|1:76||1|0|0||||0
+E17801|EFE|EFE|AEC|1:76||1|0|0||||0
+E18206|EFE|EFE|Daimler|1:76||1|0|0||||0
+E18707|EFE|EFE|Bedford|1:76||1|0|0||||0
+E19303|EFE|EFE|Atkinson|1:76||1|0|0||||0
+E20001|EFE|EFE|Leyland|1:76||1|0|0||||0
+E20203|EFE|EFE|Leyland|1:76||1|0|0||||0
+E20903|EFE|EFE|Leyland|1:76||1|0|0||||0
+E23206|EFE|EFE|AEC|1:76||1|0|0||||0
+E23207|EFE|EFE|AEC|1:76||1|0|0||||0
+E24306|EFE|EFE|AEC|1:76||1|0|0||||0
+E25605|EFE|EFE|AEC|1:76||1|0|0||||0
+E25702|EFE|EFE|Daimler|1:76||1|0|0||||0
+E25704|EFE|EFE|Daimler|1:76||1|0|0||||0
+E26204A|EFE|EFE|Guy|1:76||1|0|0||||0
+E26314AS|EFE|EFE|Guy|1:76||1|0|0||||0
+E26330|EFE|EFE|Guy|1:76||1|0|0||||0
+E26410A|EFE|EFE|Daimler|1:76||1|0|0||||0
+E27201A|EFE|EFE|Leyland|1:76||1|0|0||||0
+E27210|EFE|EFE|Leyland|1:76||1|0|0||||0
+E28501SB|EFE|EFE|Leyland|1:76||1|0|0||||0
+E31902|EFE|EFE|AEC|1:76||1|0|0||||0
+E36101|EFE|EFE|Other|1:76||1|0|0||||0
+E99638|EFE|EFE|Leyland|1:76||1|0|0||||0
+E99640|EFE|EFE|Leyland|1:76||1|0|0||||0
+ELI-1003|Eligor|Eligor|Citroën|1:43||1|0|0||||0
+ELI-1007|Eligor|Eligor|Citroën|1:43||1|0|0||||0
+ELI-1011|Eligor|Eligor|Citroën|1:43||1|0|0||||0
+ELI-1014|Eligor|Eligor|Renault|1:43||1|0|0||||0
+ELI-1026|Eligor|Eligor|Citroën|1:43||1|0|0||||0
+ELI-1030|Eligor|Eligor|Rolls-Royce|1:43||1|0|0||||0
+ELI-1034|Eligor|Eligor|Citroën|1:43||1|0|0||||0
+ELI-1043|Eligor|Eligor|Mercedes-Benz|1:43||1|0|0||||0
+ELI-1054|Eligor|Eligor|Citroën|1:43||1|0|0||||0
+ELI-1062|Eligor|Eligor|Opel|1:43||1|0|0||||0
+ELI-1063|Eligor|Eligor|Opel|1:43||1|0|0||||0
+ELI-1064|Eligor|Eligor|Opel|1:43||1|0|0||||0
+ELI-1075|Eligor|Eligor|Ford|1:43||1|0|0||||0
+ELI-1077|Eligor|Eligor|Ford|1:43||1|0|0||||0
+ELI-1079|Eligor|Eligor|Ford|1:43||1|0|0||||0
+ELI-1132|Eligor|Eligor|Lancia|1:43||1|0|0||||0
+ELI-1133|Eligor|Eligor|Triumph|1:43||1|0|0||||0
+ELI-1134|Eligor|Eligor|Triumph|1:43||1|0|0||||0
+ELI-1224|Eligor|Eligor|Ford|1:43||1|0|0||||0
+EMEU43001A|Esval|Esval|Hispano-Suiza|1:43||1|0|0||||0
+EMEU43004B|Esval|Esval|Other|1:43||1|0|0||||0
+EMUS43006A|Esval|Esval|Other|1:43||1|0|0||||0
+EMUS43043B|Esval|Esval|Other|1:43||1|0|0||||0
+EMUS43081A|Esval|Esval|Duesenberg|1:43||1|0|0||||0
+HW27-JNY02|Mainline|Hot Wheels|Audi|1:64|HW Dirt|1|0|0||||0
+HW27-JNY42|Mainline|Hot Wheels|Other|1:64|Street Beasts|1|0|0||||0
+HW27-JNY53|Mainline|Hot Wheels|Porsche|1:64|Nightspeed|1|0|0||||0
+HW27-JNY62|Mainline|Hot Wheels|Other|1:64|HW Hall of Famers|1|0|0||||0
+IPV33|Brooklin|Brooklin|Ford|1:43||1|0|0||||0
+LDM10|Brooklin|Brooklin|Hillman|1:43||1|0|0||||0
+LDM31A|Brooklin|Brooklin|Bristol|1:43||1|0|0||||0
+LDM5|Brooklin|Brooklin|Rover|1:43||1|0|0||||0
+LDM63A|Brooklin|Brooklin|Other|1:43||1|0|0||||0
+LDM71|Brooklin|Brooklin|Wolseley|1:43||1|0|0||||0
+PCL-11258|Premium ClassiXXs|Premium ClassiXXs|Volkswagen|1:43||1|0|0||||0
+RIO0150-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO1915-1-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO1915-2-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO1915-3-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO1964-1|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO1964-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO200-1-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO200-2-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO200-3-D|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4001|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4090-1|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4100-2P|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4113|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4114-2P|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4118-1|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4118|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4135|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO414102|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO414107|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO414111|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4150|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4153|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4155|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4156|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4157|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4158|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4160|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4161-1|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4161-2|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4161|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4162|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4163|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4164|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4166|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4167-2|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4169|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4170|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4172|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4178-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4180|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4181|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4182|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4185|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4186|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4195|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4196|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4197|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4201|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4203|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4207|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4209|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4210|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4212-2P|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4218|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4229-2P|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4232|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4235|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4246|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4249|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4251|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4252-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4254|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4255|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4256-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4262-2|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4263|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4270|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4271|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4272-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4273|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4274|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4277|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4280-2|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4282-2P|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4284-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4285|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4286|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4287|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4289|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4291|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4294|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4295|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4297|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4304|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4310|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4315|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4317|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4319|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4323|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4324|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4328|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4329|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4330|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4333|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4334|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4338-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4339|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4343|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4348|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4350-2|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4353|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4354|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4358|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4359|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4360-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4362|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4364-P|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4366-2|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4367-P|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4370|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4371|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4374|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4375|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4377|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4379|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4381|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4382|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4383|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4385|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4386|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4387|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4391|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4393|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4394|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4396|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4403|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4409|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4410|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4411|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4414|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4415|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4418|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4419-2|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4420|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4421|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4424|Rio|Rio|Renault|1:43||1|0|0||||0
+RIO4425|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4426|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4427|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4428|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4430|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4432|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4433|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4435|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4437|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4439|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4440|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4443|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4444|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4445|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4446|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4448|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4449|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4450|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4453|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4454|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4457|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4459|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4460|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4462|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4463|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4464|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4466|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4468|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4469|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4470|Rio|Rio|Renault|1:43||1|0|0||||0
+RIO4473-D|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4474|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4477|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4480-P|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4481|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4482|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4484|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4485|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4486|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4488|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4489|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4491|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4492|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4494|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4495|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4496|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4497|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4498|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4499-P|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4504|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4505|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4507|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4508|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4510-2P|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4512|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4514|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4516|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4517|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4518|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4519|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4520|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4521|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4522|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4523|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4526|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4527|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4530-P|Rio|Rio|Isotta Fraschini|1:43||1|0|0||||0
+RIO4531|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4533|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4534-2|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4535|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4536|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4537|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4538|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4539|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4541|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4542-2|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4542|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4543|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4544|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4546|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4547|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4548|Rio|Rio|Renault|1:43||1|0|0||||0
+RIO4549|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4552|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4555|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4556|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4558|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4559|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4562|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4563|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4564|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4565|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4566|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4571|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4572|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4573|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4574|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4576|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4577|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4578|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4579|Rio|Rio|Lamborghini|1:43||1|0|0||||0
+RIO4581|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4583|Rio|Rio|Lamborghini|1:43||1|0|0||||0
+RIO4584|Rio|Rio|Lamborghini|1:43||1|0|0||||0
+RIO4585|Rio|Rio|Lamborghini|1:43||1|0|0||||0
+RIO4586|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4587|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4589|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4590|Rio|Rio|Lamborghini|1:43||1|0|0||||0
+RIO4591|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4592|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4594|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4595|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4596-P|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4597|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4598|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4600|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4601|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4602|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4603|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4604|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4605|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4607|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4608-P|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4609|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4610|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4611|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4612-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4612|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4613|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4617|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4618|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4619|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4620|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4621|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4623|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4624|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4625|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4626|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4627|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4628-2|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4628|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4629|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4631|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4632|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4633|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4634|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4635|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4636|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4638|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4639-P|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4640|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4641|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4642|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4643|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4644|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4645-P|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4646|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4647|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4648|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4649|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4651|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4652|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4653|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4654|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4655|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4657|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4658|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4660-P|Rio|Rio|Alfa Romeo|1:43||1|1|0||||0
+RIO4662|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4663|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4664|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4665|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4666-P|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4667|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4668|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4669|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4670|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4671|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4672|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4673|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4674|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4675|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4678-P|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4679|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4680|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4681|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4682|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4683|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4684|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4686|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4687|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4688|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4690|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4691|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4692|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4694|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4695|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4696|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4697|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4698|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4699|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4700|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4701|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4702|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4703|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4704|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4705|Rio|Rio|Renault|1:43||1|0|0||||0
+RIO4706|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4707|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4708|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4709|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4710-P|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4711|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4713|Rio|Rio|Lamborghini|1:43||1|0|0||||0
+RIO4714|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4715|Rio|Rio|Bugatti|1:43||1|0|0||||0
+RIO4716|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4717|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4718|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4719|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4720|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4721|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4723|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4724|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4725|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4726|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4727|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4730|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4731|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4732|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4733|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4734|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4736|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4737|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4738|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4739|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4740|Rio|Rio|Renault|1:43||1|0|0||||0
+RIO4741|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4742|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4744|Rio|Rio|Fiat|1:43||1|1|0||||0
+RIO4745|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4746|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4747|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4748|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4749|Rio|Rio|Mercedes-Benz|1:43||1|0|0||||0
+RIO4750|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4751|Rio|Rio|Citroën|1:43||1|0|0||||0
+RIO4752-P|Rio|Rio|Ford|1:43||1|0|0||||0
+RIO4753|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4754|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4755|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+RIO4756|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+RIO4757|Rio|Rio|Other|1:43||1|0|0||||0
+RIO4758|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4759|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4760|Rio|Rio|Fiat|1:43||1|0|0||||0
+RIO4761|Rio|Rio|Fiat|1:43||1|0|0||||0
+SBC001|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC003|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC004|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC005|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC006|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC012|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC015|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC025|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC026|CMR|CMR|Porsche|1:43||1|0|0||||0
+SBC027|CMR|CMR|Porsche|1:43||1|0|0||||0
+SL005|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+SL018|Rio|Rio|Alfa Romeo|1:43||1|0|0||||0
+SL054|Rio|Rio|Citroën|1:43||1|0|0||||0
+SL086|Rio|Rio|Volkswagen|1:43||1|0|0||||0
+SP43001CMR|CMR|CMR|Mercedes-Benz|1:43||1|0|0||||0
+SP43003CMR|CMR|CMR|Mercedes-Benz|1:43||1|0|0||||0
+WRC001|CMR|CMR|Audi|1:43||1|0|0||||0
+WRC003|CMR|CMR|Audi|1:43||1|0|0||||0
+WRC003B|CMR|CMR|Audi|1:43||1|0|0||||0
+WRC006|CMR|CMR|Porsche|1:43||1|0|0||||0
+WRC008|CMR|CMR|Opel|1:43||1|0|0||||0
+WRC009|CMR|CMR|Lancia|1:43||1|0|0||||0
+WRC010|CMR|CMR|Fiat|1:43||1|0|0||||0
+WRC012|CMR|CMR|Ford|1:43||1|0|0||||0
+WRC013|CMR|CMR|Fiat|1:43||1|0|0||||0
+WRC014|CMR|CMR|Porsche|1:43||1|0|0||||0
+WRC015|CMR|CMR|Porsche|1:43||1|0|0||||0
+WRC016|CMR|CMR|Lancia|1:43||1|0|0||||0
+WRC017|CMR|CMR|Audi|1:43||1|0|0||||0
+WRC018|CMR|CMR|Audi|1:43||1|0|0||||0
+WRC019|CMR|CMR|Fiat|1:43||1|0|0||||0
+WRC020|CMR|CMR|Fiat|1:43||1|0|0||||0
+WRC021|CMR|CMR|Porsche|1:43||1|0|0||||0
+WRC023|CMR|CMR|Opel|1:43||1|0|0||||0
+WRC024|CMR|CMR|Opel|1:43||1|0|0||||0
+WRC025|CMR|CMR|Audi|1:43||1|0|0||||0
+WRC026|CMR|CMR|Opel|1:43||1|0|0||||0
+WRC027|CMR|CMR|Opel|1:43||1|0|0||||0
+X311|Onyx|Onyx|Williams|1:43||1|0|0||||0
+XGT005|Onyx|Onyx|BMW|1:43||1|0|0||||0
+XGT99003|Onyx|Onyx|Nissan|1:43||1|0|0||||0
+XGT99004|Onyx|Onyx|BMW|1:43||1|0|0||||0
+XLM037|Onyx|Onyx|Panoz|1:43||1|0|0||||0
+XM053|Onyx|Onyx|Honda|1:24||1|0|0||||0

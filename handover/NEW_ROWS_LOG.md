@@ -11081,3 +11081,9 @@ Rollback: revert the pull request.
 Shelf 155,461 to 160,177. The publish desk's publish_K.csv (1,087), publish_L.csv (1,666) and publish_M.csv (1,963), as committed in 6bda978. Make Up 2,247, Hi-Story 1,361, Ebbro 608, Kyosho 476, One Model 24. No pictures. 44 are not released, 8 are sets. EBBRO- in front of a number (17 rows) means that another car uses the bare number; the maker's own number is in the note of handover/batch52/rows.csv and is not an old number.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 53, 2,041 rows
+
+Shelf 160,177 to 162,218. The publish desk's publish_N.csv (504), publish_O.csv (1,226 of 1,228) and publish_P.csv (311), as committed in 6892788. New makers: Best Model, Rio, Iconic Replicas, Authentic Collectables, Classic Carlectables, DDA, Biante, Dinky, Brooklin, Franklin Mint, Onyx, Guiloy, Esval, Anson. No pictures. 72 are not released, 11 are sets, 259 have make Other because many bus makes are not in our list. Left out: DY033/A and DY035/A, because no live number has a slash. A maker's name in front of a number means that another car uses the bare number, which stays in the note of handover/batch53/rows.csv and is not an old number.
+
+Rollback: revert the pull request.
