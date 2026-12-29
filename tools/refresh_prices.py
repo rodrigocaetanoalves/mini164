@@ -54,6 +54,16 @@ try:   # links and prices of retired catalogue numbers go to the kept number
 except Exception as _e:
     retired_codes = None
     print("RETIRED NUMBERS: not moved, tools/retired_codes.py cannot be read (%s)" % _e)
+
+
+def with_old_numbers(table):
+    """Adds the numbers our cars had before we renamed them, which shops still print. Never stops the job."""
+    try:
+        retired_codes.add_old(table)
+    except Exception as _e:
+        print("RETIRED NUMBERS: old numbers not looked for (%s)" % _e)
+
+
 import shop_robots
 import listing_tags
 import deposit_guard   # 22 Dec 2026: deposits, bookings and pre-order reservations are never a price
@@ -672,6 +682,7 @@ def drop_brand_conflicts(shop, products, catalogue, by_sku, by_token):
             parts = ln.rstrip(chr(10)).split("|")
             if parts[0]:
                 BRAND_OF[parts[0]] = (parts + [""] * 4)[2]
+        with_old_numbers(BRAND_OF)
     brands = set()
     for b in BRAND_OF.values():
         for part in (b or "").split(";"):
@@ -1553,6 +1564,8 @@ def main():
     # <<< 20 Dec 2026
     catalogue = {ln.split("|", 1)[0] for ln in open(a.catalogue, encoding="utf-8") if ln.strip()}
     marques = {ln.split("|", 1)[0]: (ln.rstrip("\n").split("|") + [""] * 4)[3] for ln in open(a.catalogue, encoding="utf-8") if ln.strip()}
+    with_old_numbers(catalogue)                          # a shop's number for a car we renamed
+    with_old_numbers(marques)
     seed = json.load(open(a.seed))                       # shop -> {code: url}
     prev = json.load(open(a.prev)) if a.prev and os.path.exists(a.prev) else {"shops": {}}
     now = datetime.datetime.now(datetime.timezone.utc)
