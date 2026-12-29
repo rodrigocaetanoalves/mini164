@@ -11075,3 +11075,14 @@ Rollback: revert the pull request.
 Shop words taken out of titles ("Pre-Order", "New Tooling", "Sold out", the shop's own name), rally winners marked, two names put right. SJ105 (a Peugeot 9X8) loses its picture, which showed a white Corvette. List: handover/corrections_1.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batches 52 and 53, 6,754 rows, and 23 titles
+
+Shelf 155,461 to 162,215. No pictures. 116 are not released, 19 are sets.
+
+- Batch 52, 4,716 rows from Japan: the publish desk's publish_K.csv (1,087), publish_L.csv (1,666) and publish_M.csv (1,963), as committed in 6bda978. Make Up 2,247, Hi-Story 1,361, Ebbro 608, Kyosho 476, One Model 24.
+- Batch 53, 2,038 rows: publish_N.csv (501 of 504), publish_O.csv (1,226 of 1,228) and publish_P.csv (311), as committed in 6892788. New makers: Best Model, Rio, Iconic Replicas, Authentic Collectables, Classic Carlectables, DDA, Biante, Dinky, Brooklin, Franklin Mint, Onyx, Guiloy, Esval, Anson. Left out: DY033/A and DY035/A, because no live number has a slash, and HW27-JNY42, HW27-JNY53 and HW27-JNY62, because another shop prints another number for each. 257 rows have make Other, mostly buses.
+- A maker's name in front of a number means that another car uses the bare number. The bare number is in the note of the rows file and is not an old number.
+- 23 titles: nineteen winners marked, "Jim Gainer" put right to "Jim Center" three times, KPH to KRH once. List with sources: handover/corrections_2.
+
+Rollback: revert the pull request.
