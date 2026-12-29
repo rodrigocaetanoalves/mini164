@@ -3314,6 +3314,27 @@ function oldNumberCars(typed){
   }
   return out;
 }
+/* THE MAKER'S OWN NUMBER (29 Dec 2026). Where a maker's number is short or plain, the catalogue puts the
+   maker's letters in front ("TRO-0024", "HER-020190"). A collector types what is printed on the box, so
+   the part after the letters, typed whole with or without its marks, finds the row, and that row comes
+   first. Only rows whose letters are in PRINTED_LETTERS and whose maker is the one those letters stand
+   for. The model-number rule ("545" finds MGT00545) goes on working beside this one. */
+let _printed = null;
+function printedNumberCars(typed){
+  if(typeof PRINTED_LETTERS !== "object" || !PRINTED_LETTERS || !typed) return null;
+  if(!_printed || _printed.of !== DATA || _printed.n !== DATA.length){
+    const m = new Map();
+    for(const d of DATA){
+      const n = String(d.n || ""), i = n.indexOf("-"); if(i < 1) continue;
+      const maker = PRINTED_LETTERS[n.slice(0, i)];
+      if(!maker || !String(d.br || "").startsWith(maker)) continue;
+      const a = deconfuse(n.slice(i + 1).toLowerCase()).replace(/[^a-z0-9]/g, ""); if(!a) continue;
+      const have = m.get(a); have ? have.add(d.n) : m.set(a, new Set([d.n]));
+    }
+    _printed = {of: DATA, n: DATA.length, m};
+  }
+  return _printed.m.get(typed) || null;
+}
 let _qPlan = null;
 function queryPlan(){
   if(_qPlan && _qPlan.raw === q && _qPlan.n === DATA.length) return _qPlan;
@@ -3343,7 +3364,8 @@ function queryPlan(){
                  
                 barcode: /^[0-9]{8,14}$/.test(qa) ? qa.replace(/^0+/, "") : null,
                 numSearch: qa.length >= 4,
-                kept: oldNumberCars(qa)};
+                kept: oldNumberCars(qa),
+                printed: printedNumberCars(qa)};
   if(code){
     const want = +code[2];
     plan.code = {want, pre: code[1] || null,
@@ -3389,6 +3411,7 @@ function matchesQ(d){
   const P = queryPlan(), ql = P.ql;
   if(P.cars && P.cars.has(d)) return true;
   if(P.kept && P.kept.has(d.n)) return true;
+  if(P.printed && P.printed.has(d.n)) return true;
   if(_verHostMatch(P, d)) return true;
   if(P.code){
     const want = P.code.want, pre = P.code.pre;
@@ -3523,8 +3546,8 @@ function subset(){
   // A search that is a car's whole number puts that car first, in every sort (28 Dec 2026).
   if(q){
     const P=queryPlan();
-    if(P.qa.length>=3 && /[0-9]/.test(P.qa)){
-      const isIt=d=>{ const n=_numFor(d); return n===P.qa || (P.seenAs && n===P.seenAs) || (P.canon && String(d.n).toUpperCase()===P.canon); };
+    if(P.printed || (P.qa.length>=3 && /[0-9]/.test(P.qa))){
+      const isIt=d=>{ const n=_numFor(d); return n===P.qa || (P.seenAs && n===P.seenAs) || (P.canon && String(d.n).toUpperCase()===P.canon) || (P.printed && P.printed.has(d.n)); };
       const first=out.filter(isIt);
       if(first.length && first.length<out.length) return first.concat(out.filter(d=>!isIt(d)));
     }
