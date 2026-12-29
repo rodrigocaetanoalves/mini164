@@ -37,3 +37,10 @@ test("failed: the loading line goes and the reason is said", async () => {
   const p = page(false, () => wait(900).then(() => { throw new Error("x"); })); assert.equal(await p.needApp(), false);
   assert.equal(p.root.firstChild, null); assert.match(p.said.at(-1), /did not load/);
 });
+
+test("first page on a phone: 24 different photos, one short note, and signing out or an error shows the form", () => {
+  const block = read("./src/blocks/26-redesign-step-8-start.html");
+  const cars = new Function("return " + cut(block, "[\"LSRC152", ";"))(); assert.equal(new Set(cars).size, 24);
+  assert.equal(shell.split('id="gatenoteshort"').length, 2); assert.match(shell, /You can make it private at any time\.<\/span><\/p>/);
+  assert.match(cut(shell, "function showGate(which){", "gatetabs"), /classList\.remove\("m164choose"\)/);
+});

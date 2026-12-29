@@ -2119,6 +2119,8 @@ html{background:var(--bg)}
   border:1px solid var(--glassline);
   box-shadow:inset 0 1px 0 var(--glasstop2),0 40px 90px -30px rgba(0,0,0,.85);
 }
+/* Light mode: the plain page colour. The dimmed page showed through and turned it grey (Rodrigo, 28 Dec 2026). */
+:root[data-theme="light"] .modal{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
 
 .modal .big{border-radius:calc(var(--r-card) - 1px) calc(var(--r-card) - 1px) 0 0}
 
@@ -2251,6 +2253,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
 .gatemsg.good{background:color-mix(in srgb,var(--ok,#30a46c) 13%,transparent);
   border:1px solid color-mix(in srgb,var(--ok,#30a46c) 45%,transparent);color:var(--tx)}
 #apploading{margin:0;padding:38vh 24px 0;text-align:center;font:500 14px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)}
+.gatephotos,.gatechoose,#gatenoteshort{display:none}
 .gatenote{margin:18px 2px 0;font-size:11.5px;line-height:1.55;color:var(--tx3)}
 
 .m164b[hidden],.m164g[hidden],[data-m164-row][hidden]{display:none}
@@ -2406,6 +2409,10 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
     
     <p class="gatesub" id="gatesub"></p>
     <div class="gatecard">
+      <div class="gatechoose">
+        <button type="button" class="gobtn" id="gatenew">Create a free account</button>
+        <button type="button" id="gateold">I have an account, sign in</button>
+      </div>
       <div class="gatetabs" id="gatetabs" role="group" aria-label="Sign in or create an account">
         <button type="button" data-tab="in" class="on">Sign in</button>
         <button type="button" data-tab="up">Create account</button>
@@ -2448,10 +2455,12 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
     <p class="gatenote" id="gateabout">Catalogue your diecast collection, at any scale.
       Tens of thousands of releases on file, with photographs, product codes, what a release is worth and how scarce it is, and a
       record of what you own, what you paid and what you are still looking for.</p>
+    <div class="gatephotos" id="gatephotos" aria-hidden="true"></div>
     
-    <p class="gatenote" id="gatenote">Your collection starts public to signed-in collectors. You can
+    <!-- A phone shows the short one, in full: the long one was cut after its first words (Rodrigo, 28 Dec 2026). -->
+    <p class="gatenote" id="gatenote"><span id="gatenotelong">Your collection starts public to signed-in collectors. You can
       make it private at any time in Community, Privacy. What you paid and your notes are never shown
-      to another collector. No advertising, no analytics of our own, nothing sold to anyone.</p>
+      to another collector. No advertising, no analytics of our own, nothing sold to anyone.</span><span id="gatenoteshort">Your collection starts public to signed-in collectors. You can make it private at any time.</span></p>
     
     <p class="gatelegal"><a href="./pricing/">Pricing</a> &middot;
       <a href="./privacy.html">Privacy notice</a> &middot;
@@ -3173,7 +3182,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     }
 
     sess = loadSession();
-    if(!sess){ showGate("in"); return; }
+    if(!sess){
+      showGate("in");
+      g("gate").classList.add("m164choose");   // on a phone: photos and two buttons before the form
+      return;
+    }
     scheduleRefresh();
     app.setSync("connecting");
     try{
@@ -3451,7 +3464,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   function showGate(which){
     mode = which || "in";
     const gate = g("gate");
-    gate.classList.add("on");
+    gate.classList.add("on"); gate.classList.remove("m164choose");
     document.body.style.overflow = "hidden";
     const up = mode === "up", rs = mode === "reset", fg = mode === "forgot";
     g("gatetabs").hidden = rs || fg;
@@ -3481,7 +3494,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
        collection starts public to signed-in members (user_privacy.collection_visibility),
        and what was paid and the notes are never sent to anybody else. See the privacy
        notice. */
-    txt(g("gatenote"), up
+    txt(g("gatenotelong"), up
       ? "Your collection starts public: other signed-in collectors can see what you own. "
         + "You can make it private at any time in Community, Privacy. What you paid and your "
         + "notes are never shown to another collector."
@@ -3519,6 +3532,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     g("gatetabs").onclick = e => {
       const b = e.target.closest("button[data-tab]"); if(b) showGate(b.dataset.tab);
     };
+    g("gatenew").onclick = () => showGate("up");
+    g("gateold").onclick = () => showGate("in");
     g("gateforgot").onclick = () => showGate("forgot");
     g("gateback").onclick  = () => showGate("in");
     g("gateresend").onclick = async () => {
