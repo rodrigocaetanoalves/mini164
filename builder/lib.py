@@ -133,7 +133,7 @@ def split_index(text):
     script = re.search(
         r'<script>var APP_URL="p/app-[0-9a-f]+\.js";var DETAIL_DIR="p/d/",'
         r'DETAIL_BLOCK=\d+,DETAIL_BLOCKS=\d+,DETAIL_VER="[0-9a-f]+",'
-        r'EXTRA_VER="[0-9a-f]+";</script>',
+        r'EXTRA_VER="[0-9a-f]+";(?:var CORE_URL="p/core-[0-9a-f]+\.js",CAT_VER="[0-9a-f]+";)?</script>',
         shell_text)
     if not script:
         die('the bundle script line was not found in index.html')
@@ -156,11 +156,12 @@ def assemble_index(shell_text, blocks, script_line):
     return page
 
 
-def script_line(bundle_name, detail_blocks, detail_ver, extra_ver):
+def script_line(bundle_name, detail_blocks, detail_ver, extra_ver, core_name, cat_ver):
     return (
         '<script>var APP_URL="p/%s";var DETAIL_DIR="p/d/",DETAIL_BLOCK=%d,'
-        'DETAIL_BLOCKS=%d,DETAIL_VER="%s",EXTRA_VER="%s";</script>'
-        % (bundle_name, DETAIL_BLOCK, detail_blocks, detail_ver, extra_ver)
+        'DETAIL_BLOCKS=%d,DETAIL_VER="%s",EXTRA_VER="%s";'
+        'var CORE_URL="p/%s",CAT_VER="%s";</script>'
+        % (bundle_name, DETAIL_BLOCK, detail_blocks, detail_ver, extra_ver, core_name, cat_ver)
     )
 
 
@@ -224,6 +225,17 @@ def build_bundle(prefix, suffix, shelf_json):
     """prefix and suffix are the app source. shelf_json is the compact JSON text."""
     line = "const CAT_SRC='" + js_escape(shelf_json) + "';"
     return prefix + line + suffix
+
+
+def build_core(prefix, suffix):
+    """The same application without the catalogue, for a browser that has kept the catalogue
+    from an earlier visit. The page puts it in window.__M164_CAT first (see keptApp there).
+    The whole bundle is still written and is what the page falls back to."""
+    return prefix + 'const CAT_SRC=window.__M164_CAT;' + suffix
+
+
+def core_name(source):
+    return 'core-' + hashlib.sha256(source.encode('utf-8')).hexdigest()[:12] + '.js'
 
 
 def bundle_name(source):

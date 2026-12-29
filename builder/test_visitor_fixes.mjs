@@ -47,8 +47,8 @@ test("first page on a phone: 24 different photos, one short note, and signing ou
 
 test("early download: once only, never for people who save data, and a failure is harmless", async () => {
   const src = cut(shell, "  let early = null;", "  let appReady = null;");
-  const run = (nav, fail) => { let n = 0; const f = new Function("navigator", "fetch", "APP_URL", "appReady", src + "; return () => { fetchEarly(); return early; };")
-    (nav, async () => { n++; if (fail) throw new Error("offline"); return { ok: true, text: async () => "app" }; }, "p/app.js", null); return [f, () => n]; };
+  const run = (nav, fail) => { let n = 0; const f = new Function("keptApp", "navigator", "fetch", "APP_URL", "appReady", src + "; return () => { fetchEarly(); return early; };")
+    (async () => "", nav, async () => { n++; if (fail) throw new Error("offline"); return { ok: true, text: async () => "app" }; }, "p/app.js", null); return [f, () => n]; };
   let [f, n] = run({}); f(); assert.equal(await f(), "app"); assert.equal(n(), 1);
   [f, n] = run({ connection: { saveData: true } }); assert.equal(f(), null); assert.equal(n(), 0);
   [f, n] = run({}, true); assert.equal(await f(), "");
