@@ -82,7 +82,7 @@ Community
 - conversation_members_state: last read, archived and declined state per member per thread. RLS: owner may read.
 - messages: messages, optionally with an image. RLS: members of the thread may read messages that are not hidden.
 - message_reports: member reports of messages. RLS: no policy; admin RPCs only.
-- push_tokens: device push tokens for the native apps (0 rows today). RLS: owner may read and delete; registering goes through register_push_token.
+- push_tokens: device push tokens for the native apps. RLS: owner may read and delete; registering goes through register_push_token. Live since 29 Dec 2026 (migration recorded as 20261229000356 android_push, file 20261229090000_android_push.sql): platform is ios or android, and each member keeps the 10 iPhones and the 10 Android phones seen last (register_push_token drops the older ones).
 - car_reviews: one review per member per car. RLS: signed-in members read reviews that are not hidden (the author and admins also see hidden ones); the author inserts; the author or an admin updates or deletes.
 - review_reports: member reports of reviews. RLS: reporter or admin may read; a reporter inserts an open report on a review they can see; admin updates.
 - user_photos: member photos of cars in the user-photos bucket. RLS: owner may insert, update and delete; read by the owner, or by others when checked, not hidden, and privacy allows (everyone, or friends).
@@ -286,7 +286,7 @@ Called by edge functions or the service role only (service_role grant, not authe
 - apply_catalogue_alias: moves collections from an old car number to a new one.
 - ingest_news, ingest_events, news_run_start, news_run_finish, news_run_is_due, news_sources_due, news_source_result, news_source_robots, news_health, news_dedupe_key, refresh_event_status: the news ingest steps. Called by daily-news.
 - photo_purge_pending, photo_purge_mark, message_image_purge_pending, message_image_purge_mark: the photo purge queues. Called by purge-user-photos.
-- push_user_context: the recipient's tokens and the text for a push. Called by push-send.
+- push_user_context: the recipient's tokens and the text for a push. Called by push-send. Live since 29 Dec 2026: the Android tokens come in a list of their own, android_tokens; tokens stays iPhone only.
 - invoice_inbound_secrets: returns the Resend secrets from Vault. Called by invoice-inbound.
 - recompute_rankings, recompute_rankings_forced: ranking recompute. The nightly rankings job calls recompute_rankings.
 - refresh_scarcity: scarcity refresh with a mapping.
@@ -334,7 +334,7 @@ Storage bucket: user-photos.
 
 Edge functions: check-user-photo, identify-car.
 
-Not wired yet, waiting on Apple enrolment: apple-verify, register_push_token, unregister_push_token.
+Not wired yet on the iPhone, waiting on Apple enrolment: apple-verify, register_push_token, unregister_push_token. The Android app calls the two push functions in builds from version 1.4 on that have the Firebase settings.
 
 ## 3. Edge functions
 
@@ -354,9 +354,9 @@ Not wired yet, waiting on Apple enrolment: apple-verify, register_push_token, un
 - fx-refresh: reads ECB rates from frankfurter.dev and stores them through store_fx_rates. JWT check off; checks the job secret (name prices). Secrets: platform secrets.
 - price-capture: reads the site's p/prices.json and p/shop_titles.json and the frankfurter.dev rates, and stores them through capture_shop_prices and store_fx_rates. JWT check off; checks the job secret (name prices). Secrets: platform secrets.
 - purge-user-photos: deletes stored photos of deleted accounts and message images hidden by an admin. JWT check off; checks the job secret (name photo_purge). Secrets: platform secrets.
-- push-send: sends Apple push notifications (APNs) for new notifications. JWT check off; accepts the service role key or the job secret (name push_send). If the APNs secrets are missing it answers ok with skipped apns_not_configured. Secrets: APNS_KEY_P8, APNS_KEY_ID, APNS_TEAM_ID, optional APNS_TOPIC, plus the platform secrets.
+- push-send: sends Apple push notifications (APNs) for new notifications. JWT check off; accepts the service role key or the job secret (name push_send). If the APNs secrets are missing it answers ok with skipped apns_not_configured. Secrets: APNS_KEY_P8, APNS_KEY_ID, APNS_TEAM_ID, optional APNS_TOPIC, plus the platform secrets. Version 6, live since 29 Dec 2026: it also sends to Android phones through Firebase Cloud Messaging (project mymini164-89f71) with the key in FCM_SERVICE_ACCOUNT, or when that is not set the payments account in GOOGLE_PLAY_SERVICE_ACCOUNT (play-billing in project mymini164, which has the role Firebase Cloud Messaging API Admin on mymini164-89f71 since 28 Dec 2026; the Firebase Cloud Messaging API has to be on in both projects, and is). The Firebase project comes from the optional FCM_PROJECT_ID, else mymini164-89f71, never from the key. Without either key the Android phones are skipped, and missing APNs secrets no longer stop them. An Android notification never holds the text of a message or comment, only who wrote. The source is now in supabase/functions/push-send (index.ts is the wiring, handler.ts and fcm.ts the work), with tests.
 
-Whether each named secret is actually set could not be checked: the connector used here cannot list edge function secrets. push_tokens has 0 rows, so push has not been used by any device yet.
+Whether each named secret is actually set could not be checked: the connector used here cannot list edge function secrets. Android push works with the payments account (tried 29 Dec 2026 with two test accounts on an emulator: 6 notifications, 6 sent, 0 failed; block, sign out and two accounts on one phone behave). No iPhone has registered yet.
 
 ## 4. Scheduled jobs and triggers
 
@@ -421,7 +421,7 @@ Notifications
 - notify_on_follow on follows; notify_on_badge on user_badges; messages_notify on messages (private.notify_new_message).
 - notify_catalogue_outcome on catalogue_submissions and catalogue_reports when the status becomes accepted, rejected or duplicate.
 - notifications_guard before insert on notifications.
-- notifications_push_dispatch after insert or update of created_at on notifications: private.dispatch_push_notification calls push-send when the member has an iOS push token. Errors are swallowed, so a push failure never blocks the notification.
+- notifications_push_dispatch after insert or update of created_at on notifications: private.dispatch_push_notification calls push-send when the member has an iPhone or Android push token. Errors are swallowed, so a push failure never blocks the notification. Android tokens count, and created_at is sent along, since 29 Dec 2026.
 - conv_state_read_clears_notif on conversation_members_state.
 - friendships_activate_conversation on friendships (private.msg_on_friendship).
 - Not attached: private.notify_on_friend_request and private.notify_on_friendship exist but no trigger uses them. Friend request notifications are presumably written inside the friend request RPCs; not verified.
@@ -507,7 +507,7 @@ Names only. No values were read or written.
 - Supabase security advisor, 23 December 2026: 2 security definer views (the two documented as on purpose), leaked password protection disabled, 1 security definer function executable by the public (log_client_error, by design), 102 executable by signed-in users, and 69 tables with RLS on and no policy (including the backup tables).
 - Referral code left over: billing-webhook and create-checkout-session call referral functions that do not exist, and the bundle calls my_referral_summary, which does not exist. Harmless while referrals are off.
 - Collector value tables unfinished: crowd_value_config, crowd_value_latest, crowd_value_points and portfolio_value_snapshots are named by the iPhone app and the live website bundle, but none exists in the Mini164 database. The app treats a missing table as nothing to show, so nothing breaks. They look like a collector value feature whose server part was never built. No action is needed now.
-- Push: push_tokens is empty. Whether the APNs secrets are set was not checked.
+- Push: Android is live since 29 Dec 2026. No iPhone has registered yet. Whether the APNs secrets are set was not checked.
 - Two Pages deployers run on each push, and pages.yml has failed twice recently while GitHub's own build succeeded.
 - News: the latest news_runs show sources_checked 0, and run 114 on 22 December 2026 was not ok. Not diagnosed.
 - market_sources.terms_status is unknown for all 27 shops.
