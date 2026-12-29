@@ -818,7 +818,11 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     # <<< world shops
     drop_qube_mini_gt(products, by_sku, by_token)
     qube = qube_handles(products)
-    tied = shop_code_rules.apply(shop, products, catalogue, by_handle, by_raw, known, (by_sku, by_token)) if shop in FX_SHOPS else {}
+    if shop in FX_SHOPS:
+        tied = shop_code_rules.apply(shop, products, catalogue, by_handle, by_raw, known, (by_sku, by_token))
+    else:       # the shops read from pages: only the check that a listing naming another maker is not our car
+        tied = {}
+        shop_code_rules.check_makers(shop, products, catalogue, known, (by_sku, by_token))
     col = Collector(shop, host, catalogue, orig_of)
     for code, url in known.items():
         m = re.search(r"/products/([^/?#]+)", url or "")

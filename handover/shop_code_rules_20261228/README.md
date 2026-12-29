@@ -80,6 +80,18 @@ tools/printed_numbers.csv (printed_number,our_number,maker), when it is there, g
 
 Run again on 29 Dec after the rebase on main 6a410144f, previous prices the saved file of 13:17 UTC (35aad3931), lists of 25 Dec: rules off 99,347 rows and 41,677 cars, this branch 133,882 rows and 53,756 cars. 99,342 rows kept, 34,540 added, 5 released (the same five as above).
 
+### After the review of 29 Dec (evening)
+
+The reviewer proposed a stricter rule: take an exact match on a number-only code only when the listing names that row's maker. Measured on the lists of 25 Dec, among 18,243 priced rows with a number-only code and a saved listing: 17,748 name our maker, 411 name no maker we can read, 84 name another maker. Of the 411, a sample of 60 read were all the right car (New Ray written with a space, Miniaturas.pt never printing the maker, Diecast Masters sold as BRP Models). Of the 84, 74 are the right car filed under another maker here (AR Box and Almost Real, Atlas and Oxford, Kilo Works and NZG). The strict rule would take away about 485 good prices to remove about 10 wrong ones, and it cannot be judged at all for the 8,969 rows with no saved listing. So it was not built.
+
+Built instead, in give_way: a number-only code is let go when the listing names another maker, does not name ours, and the name or scale does not fit our row. The saved price is let go with it, because a saved price is found again by its page address (a rebuild alone would bring it back). The shops read from pages get this check too (check_makers in read_shop), and no new ties. manual_prices.py reads a stock list with no names in it, so there is nothing to check there.
+
+Dry run, same inputs as above: rules off 99,347 rows and 41,677 cars; this branch 133,896 rows and 53,755 cars. 99,337 kept, 34,559 added, 10 released: the five above and AGR Models 188704 and 33201, Canadian Die Cast 51269, ModelCars.com 51269, modelcarshop.ch 2569. Letting go of wrong number hits also freed 47 listings that the rules then tied to the right car (all 47 read).
+
+tools/compare_price_makers.py compares two price files, every shop, and fails when a page lands on another maker's car. With wanted_moves.csv (the three moves read and wanted) it passes: 0 others.
+
+Still not caught: codes with letters (AGR Models BUS001, JKF08), and listings whose maker we do not know by name (Hobby Shoppy 1953 and 1920, Scale Arts 76924, AGR Models 10110), and modelcarshop.ch 1920 where the name half fits. A shop whose read fails keeps its old entry, wrong price included, until its next good read. The price history table keeps the wrong prices already captured for the released rows.
+
 Limits of this part:
 - The bare number is worked out from the code with the letters table, only for the maker the letters belong to. A row whose code is not letters, then a hyphen or a digit, is not covered.
 - Four-digit numbers (Eligor 1077, One Model 1006) are too short for any rule here and stay unmatched.

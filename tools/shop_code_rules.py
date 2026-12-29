@@ -386,6 +386,18 @@ class Rules:
         mq = MARQUE_WORDS.get(c["marque"]) or tuple(fold(c["marque"]).split(" ")[:1])
         return n / min(len(a), len(b)) >= 0.5 or (n >= 2 and any(q and q in t for q in mq))
 
+    def another_car(self, p, k):
+        """A number-only code whose listing names another maker and not ours, and is not our car by name or scale."""
+        if not re.fullmatch(r"[\d\-. /]+", k):
+            return False
+        c = self.cat[k]
+        kin = set().union({c["maker"]}, *[f for f in FAMILY if c["maker"] in f])
+        title = p.get("title") or ""
+        if not (self._named(title) | self.vendor_makers(p.get("vendor") or "")) - kin:
+            return False
+        fits = self.pat[c["maker"]] is None or self.name_ok(title, k)
+        return not (fits and not clash(title, c["title"]) and self.scale_ok(p, k))
+
     # -- one listing -----------------------------------------------------------------------
     def judge(self, p):
         """-> (car, rule, "") when tied, (None, None, why not) otherwise. why is "" when no code was found."""
@@ -512,15 +524,22 @@ def give_way(R, shop, products, known, tables):
     MOTORMAX-73601 is the Motor Max car. When the listing names the maker of the row with letters and does not
     name the maker of the row it landed on, the listing is taken off that row here, in the tables and in known
     (a saved price is found again by its page address, so it has to be let go as well). When the listing names
-    neither maker, or both fit, nothing changes. -> how many were taken off."""
+    neither maker, or both fit, nothing changes.
+
+    The same for a number-only code with no row with letters behind it (29 Dec 2026): AGR Models SKU 188704 is a
+    Tomica, our 188704 is a Norev Volvo. The listing is taken off when it names another maker, does not name ours,
+    and the name or the scale does not fit our row either. A listing that names no maker we know stays (New Ray
+    written with a space, a shop that never prints the maker), and so does the right car filed under another
+    maker here (AR Box and Almost Real, Atlas and Oxford): on the lists of 25 Dec those were 411 and 74 good prices.
+    -> how many were taken off."""
     where = {p.get("handle") or "": p for p in products}
     seen = {}
 
     def away(code, handle):
         if (code, handle) not in seen:
             p = where.get(handle)
-            others = R.bare.get(nk(code), set()) - {code} if p and code in R.cat else ()
-            seen[(code, handle)] = bool(others) and not R.maker_ok(p, code) and any(R.maker_ok(p, k) for k in others)
+            seen[(code, handle)] = bool(p) and code in R.cat and not R.maker_ok(p, code) and (
+                any(R.maker_ok(p, k) for k in R.bare.get(nk(code), set()) - {code}) or R.another_car(p, code))
         return seen[(code, handle)]
     n = 0
     for t in tables:
@@ -546,6 +565,14 @@ def give_way(R, shop, products, known, tables):
     return n
 
 
+def check_makers(shop, products, catalogue, known, tables):
+    """give_way alone, for the shops read from pages, where apply() is not used. -> how many were taken off."""
+    if not enabled() or shop in SKIP_SHOPS:
+        return 0
+    R = _rules(catalogue)
+    return give_way(R, shop, products, known, tables) if R else 0
+
+
 def apply(shop, products, catalogue, by_handle, by_raw, known, tables):
     """-> {car: (record, SKU as the shop writes it)} for listings nothing else placed.
     known: the cars this shop already has a row for. tables: the exact matches, SKU and title."""
@@ -555,8 +582,7 @@ def apply(shop, products, catalogue, by_handle, by_raw, known, tables):
     R = _rules(catalogue)
     if R is None:
         return {}
-    if R.bare:
-        give_way(R, shop, products, known, tables)
+    give_way(R, shop, products, known, tables)
     cars = set(known)
     handles = set()
     for t in tables:

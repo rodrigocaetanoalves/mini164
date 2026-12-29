@@ -42,8 +42,17 @@ ROWS = [
     row("MAJORETTE-212051031-HONDA-CIVIC-TYPE-R-EK9-WHITE", "Majorette", "Honda Civic TYPE R EK9", None, "Honda"),
     row("MAJORETTE-212051031-NISSAN-SKYLINE-GT-R-R34-BLUE", "Majorette", "Nissan Skyline GT-R (R34)", None, "Nissan"),
     row("MAJORETTE-212051031-NISSAN-CEFIRO-A31-GREEN", "Majorette", "Nissan Cefiro A31", None, "Nissan"),
+    # the review of 29 Dec 2026: leading zeros, two rows of one maker with one number, a number-only code
+    row("HER-012911", "Herpa", "Audi A4 Avant blue metallic", "1:87", "Audi"),
+    row("PG-02001", "Paragon", "BMW X5 E53 Sterling Grey LHD", "1:18", "BMW"),
+    row("PA-55381", "Paragon", "Nissan Skyline GT-R R34 Bayside Blue LHD", "1:64", "Nissan"),
+    row("PB-55381", "Paragon", "Nissan Skyline GT-R R34 Midnight Purple RHD", "1:64", "Nissan"),
+    row("TOMICA-13", "Tomica", "Nissan Fairlady Z Nismo GT500", "1:65", "Nissan"),
+    row("188704", "Norev", "Volvo 1800 S 1969 Gris avec interieur rouge", "1:18", "Volvo"),
+    row("610202001", "Almost Real", "Land Rover Defender 90 2015 RHD Silver", "1:64", "Land Rover"),
 ]
-LETTERS = {"Herpa": ["HER"], "ERTL": ["ERT"], "Motor Max": ["MOTORMAX", "MMX"], "Jada": ["JADA", "JAD"], "Majorette": ["MAJORETTE", "MAJ"], "Sun Star": ["SS"]}
+LETTERS = {"Herpa": ["HER"], "ERTL": ["ERT"], "Motor Max": ["MOTORMAX", "MMX"], "Jada": ["JADA", "JAD"], "Majorette": ["MAJORETTE", "MAJ"], "Sun Star": ["SS"],
+           "Paragon": ["PG", "PA", "PB"]}
 CAT = {r["n"] for r in ROWS}
 R = sr.Rules(ROWS, {"AW-64512-B-05": "AWSP196B"}, {"4895183667449": "PR640001"}, CAT, LETTERS)
 
@@ -143,6 +152,29 @@ class BareNumber(unittest.TestCase):
         self.assertEqual(R.judge(prod("Majorette Isuzu NPR with Mazda RX-7 FD3S 1:64", "8504103000"))[1], "P")
 
 
+class Review(unittest.TestCase):
+    """Cases the review of 29 Dec 2026 asked for, on rule P."""
+
+    def test_no_readable_maker_stays_unmatched(self):
+        self.assertIsNone(R.judge(prod("BMW 3er Touring E46 silver 1:87", "020190"))[0])
+
+    def test_a_vendor_naming_another_maker_is_refused(self):
+        self.assertIsNone(R.judge(prod("Herpa BMW 3er Touring E46 silver 1:87", "020190", "Norev"))[0])
+        self.assertEqual(R.judge(prod("BMW 3er Touring E46 silver 1:87", "020190", "Herpa"))[:2], ("HER-020190", "P"))
+
+    def test_leading_zeros_are_part_of_the_number(self):
+        self.assertEqual(R.judge(prod("Herpa Audi A4 Avant blue metallic 1:87", "012911"))[:2], ("HER-012911", "P"))
+        self.assertIsNone(R.judge(prod("Herpa Audi A4 Avant blue metallic 1:87", "12911"))[0])
+        self.assertEqual(R.judge(prod("Paragon BMW X5 E53 Sterling Grey LHD 1:18", "02001"))[:2], ("PG-02001", "P"))
+        self.assertIsNone(R.judge(prod("Paragon BMW X5 E53 Sterling Grey LHD 1:18", "2001"))[0])
+
+    def test_two_rows_with_one_number_and_no_deciding_name_stay_unmatched(self):
+        k, _, why = R.judge(prod("Paragon Nissan Skyline GT-R R34 1:64", "55381"))
+        self.assertIsNone(k)
+        self.assertEqual(why, "shared number, the name does not pick one")
+        self.assertEqual(R.judge(prod("Paragon Nissan Skyline GT-R R34 Midnight Purple 1:64", "55381"))[:2], ("PB-55381", "P"))
+
+
 class GiveWay(unittest.TestCase):
     """The four rows AGR Models had on other makers' cars on 28 Dec 2026, and what must not move."""
     def setUp(self):
@@ -196,6 +228,55 @@ class GiveWay(unittest.TestCase):
         e = self.read()
         self.assertTrue(e["in"]["73601"][1].endswith("/jaguar"))
         self.assertTrue(e["in"]["MOTORMAX-73601"][1].endswith("/howler"))
+
+    def test_the_good_prices_on_the_same_numbers_stay(self):
+        # FMB and Schaal sell the Brekina bus 36755, ModelCars.com and Canadian Die Cast the figure sets 38362 and 38363
+        self.products[41:44] = [
+            prod('Brekina 36755 Mercedes Benz O 309 "DB Rufbus" 1:87', "36755", "Brekina", handle="veyron"),
+            prod('"Race Day" Two Diecast Figures Set 4 for 1/43 Scale Models by American Diorama', "38362", "American Diorama", handle="twin1"),
+            prod('"Race Day" Two Diecast Figures Set 5 for 1/43 Scale Models by American Diorama', "38363", "American Diorama", handle="twin2")]
+        e = self.read()
+        for k, h in (("36755", "veyron"), ("38362", "twin1"), ("38363", "twin2")):
+            self.assertTrue(e["in"][k][1].endswith("/" + h))
+        self.assertNotIn("JADA-36755", e["in"])
+
+    def test_a_price_let_go_does_not_come_back_by_the_saved_link_or_the_seed(self):
+        seed = {"T": {"73601": "https://t.test/products/howler"}}
+        e, _ = rp.read_shop("T", "t.test", "GBP", CAT, seed, {"shops": {"T": self.prev}}, "2026-12-29", None, lambda p, u: [p, u, p])
+        self.assertNotIn("73601", {**e["in"], **e["out"]})
+        rp.RULES_MADE["T"] = dict(sr.MADE["T"])
+        e2, _ = rp.read_shop("T", "t.test", "GBP", CAT, seed, {"shops": {"T": e}}, "2026-12-30", None, lambda p, u: [p, u, p])
+        self.assertNotIn("73601", {**e2["in"], **e2["out"]})
+        self.assertEqual(e2["in"], e["in"])
+
+    def test_a_failed_or_short_read_changes_nothing(self):
+        def fail(*a):
+            raise RuntimeError("refused")
+        rp.crawl = fail
+        self.assertIsNone(self.read())                    # the job then keeps the shop's old entry as it is
+        rp.crawl = lambda *a: self.products[:10]
+        self.assertIsNone(self.read())
+        self.assertEqual(sr.GAVE_WAY, [])
+        self.assertIn("73601", self.prev["in"])
+
+    def test_a_number_only_code_naming_another_maker_and_another_car_is_let_go(self):
+        self.products += [prod("Tomica Nissan Fairlady Z Nismo GT500 (No 13) (1:65 Scale) Takara Tomy", "188704", "Tomica", handle="tomica"),
+                          prod("1/64 Land Rover Defender 90 2015 RHD Silver - AR Box - 610202001", "610202001", "AR Box", handle="arbox")]
+        self.prev["in"]["188704"] = [5.0, "https://t.test/products/tomica", 5.0]
+        e = self.read()
+        self.assertNotIn("188704", {**e["in"], **e["out"]})
+        self.assertTrue(e["in"]["610202001"][1].endswith("/arbox"))      # the same car, filed under another maker here: stays
+        self.products[-2] = prod("Nissan Fairlady Z Nismo GT500 1:65", "188704", "", handle="tomica")
+        self.assertIn("188704", self.read()["in"])                        # no maker we know is named: stays
+
+    def test_a_page_shop_gets_the_maker_check_and_no_new_ties(self):
+        del rp.FX_SHOPS["T"]
+        try:
+            e = self.read()
+        finally:
+            rp.FX_SHOPS["T"] = ("t.test", "GBP")
+        self.assertNotIn("73601", {**e["in"], **e["out"]})
+        self.assertNotIn("MOTORMAX-73601", e["in"])
 
     def test_no_maker_named_changes_nothing(self):
         self.products[40] = prod("Chrysler Howler Yellow (1/64)", "73601", "", handle="howler")
@@ -306,6 +387,19 @@ class PrintedNumbers(unittest.TestCase):
 
     def test_no_file_is_no_error(self):
         self.assertEqual(sr.printed_numbers(self.f.name + ".none"), {})
+
+
+class CompareMakers(unittest.TestCase):
+    """tools/compare_price_makers.py: a page that lands on another maker's car is found, unless the move is allowed."""
+
+    def test_moves(self):
+        import compare_price_makers as cm
+        maker = {"73601": "AUTOart", "MOTORMAX-73601": "Motor Max", "S8454": "Spark", "S8454B": "Spark"}.get
+        b = {"shops": {"T": {"in": {"73601": [1, "https://t.test/products/howler"], "S8454": [2, "https://t.test/products/p"]}}}}
+        a = {"shops": {"T": {"in": {"MOTORMAX-73601": [1, "https://www.t.test/products/howler?x=1"], "S8454B": [2, "https://t.test/products/p"]}}}}
+        self.assertEqual(cm.moves(b, a, maker), [("T", "t.test/products/howler", "73601", "MOTORMAX-73601")])
+        self.assertEqual(cm.moves(b, a, maker, {("T", "73601", "MOTORMAX-73601")}), [])
+        self.assertEqual(cm.moves(b, b, maker), [])
 
 
 if __name__ == "__main__":
