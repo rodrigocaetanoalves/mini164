@@ -1,4 +1,4 @@
--- Puts back what was live on 28 Dec 2026. Android tokens are removed (phones register again if this goes live once more);
+-- Not run. Undoes the live migration 20261229000356 (android_push). Puts back what was live on 28 Dec 2026. Android tokens are removed (phones register again if this goes live once more);
 -- iPhone tokens are not touched.
 begin;
 set local lock_timeout = '5s';

@@ -3,7 +3,8 @@
 -- the Android ones are a list of their own, 'android_tokens', which the push-send live today does not read.
 -- So this and the new push-send can go live in either order. The three functions are the live ones of 28 Dec 2026
 -- with only the lines for Android changed, and in register_push_token a limit of 10 iPhones and 10 Android phones for each member.
--- No row changes when this runs. Rollback: 20261229090000_android_push_rollback.sql
+-- LIVE since 29 Dec 2026, 00:03 UTC. Its version in the live database is 20261229000356 (name android_push), not the number in this file name.
+-- Do not apply it again. No row changes when this runs. Rollback: 20261229090000_android_push_rollback.sql
 begin;
 alter table public.push_tokens drop constraint push_tokens_platform_check;
 alter table public.push_tokens add constraint push_tokens_platform_check check (platform in ('ios', 'android'));
