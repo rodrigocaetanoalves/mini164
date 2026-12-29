@@ -83,3 +83,6 @@ function unpackCat(e){
 
 var EXTRA_URL="p/extra.json";
 var RARWHY_URL="p/rarity.json";
+// Maker letters we put in front of a maker's own number ("TRO-0024" is Trofeu's 0024), and the maker they stand for.
+// One entry for each set of letters in tools/printed_numbers.csv; builder/test_printed_numbers.py checks the two agree.
+var PRINTED_LETTERS={"ALR":"Almost Real","ARB":"AR Box","AUT":"AUTOart","BB":"Bburago","CCA":"CCA","DMS":"Diecast Masters","ERT":"ERTL","GL":"Greenlight","GMP":"GMP","HER":"Herpa","HWR":"Highway Replicas","HWY":"Highway 61","JAD":"Jada","KES":"Kess","KYO":"Kyosho","MAI":"Maisto","MAS":"Masdi","MIC":"Model Icons","MIR":"Mira","MIT":"Mitica","MMX":"Motor Max","NOV":"Norev","NR":"NewRay","NZG":"NZG","OM":"One Model","POL":"Polistil","RDS":"Road Signature","RV":"Revell","SS":"Sun Star","TOU":"Touring Modelcars","TRO":"Trofeu","TWA":"12-Art","UT":"UT Models","WB":"WhiteBox","WE":"Welly"};
