@@ -3123,6 +3123,25 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     for(const k of await box.keys()) if(k.url.includes(start)) await box.delete(k);
     await box.put(key, new Response(body));
   }
+  /* The small app file, 0.45 MB. If nothing arrives for eight seconds the download is stopped and the
+     whole file loads instead. A slow line that keeps moving is left alone: the whole file is ten
+     times the size. */
+  async function fetchCore(){
+    const stop = new AbortController(); let t;
+    const wait = () => { clearTimeout(t); t = setTimeout(() => stop.abort(), 8000); };
+    try{
+      wait();
+      const res = await fetch(CORE_URL, {signal: stop.signal});
+      if(!res.ok) return null;
+      const from = res.body.getReader(), parts = [];
+      for(;;){
+        wait();
+        const { done, value } = await from.read();
+        if(done) return new Response(new Blob(parts));
+        parts.push(value);
+      }
+    }finally{ clearTimeout(t); }
+  }
   async function keptApp(){                     // the application's code with the catalogue in place, or ""
     if(!keepOn()) return "";
     try{
@@ -3136,7 +3155,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       if(!cat) return "";
       let code = await checked(await cat[0].match(CORE_URL), coreVer());
       if(!code){
-        code = await checked(await fetch(CORE_URL), coreVer());
+        code = await checked(await fetchCore(), coreVer());
         if(code) putKept(cat[0], "/p/core-", CORE_URL, code).catch(() => {});
       }
       if(code) window.__M164_CAT = cat[1];

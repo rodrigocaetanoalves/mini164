@@ -17,13 +17,23 @@ function rig(o = {}) {
     put: async (k, r) => { if (o.fullDisk) throw new Error("quota"); kept.set(full(k), Buffer.from(await r.arrayBuffer()).toString()); } };
   const caches = { open: async () => { if (o.refused) throw new Error("no"); return box; }, delete: async () => { kept.clear(); return true; } };
   if (!o.noCaches) win.caches = caches;
-  const session = new Map(Object.entries(o.session || {})); let reloads = 0;
-  const f = new Function("window", "caches", "sessionStorage", "location", "navigator", "fetch", "CORE_URL", "CAT_VER", "CAT_SRC", "setTimeout",
+  const session = new Map(Object.entries(o.session || {})); let reloads = 0, stopped = 0;
+  const f = new Function("window", "caches", "sessionStorage", "location", "navigator", "fetch", "CORE_URL", "CAT_VER", "CAT_SRC", "setTimeout", "clearTimeout",
     src + "; return { keptApp, keepApp, dropKept };")(win, caches, { getItem: k => session.get(k) || null, setItem: (k, v) => session.set(k, v) },
     { reload: () => reloads++ }, { connection: { saveData: !!o.saveData } },
-    async u => { asked.push(u); if (o.offline) throw new Error("offline"); return new Response(o.served ?? CODE, { status: o.status || 200 }); },
-    "p/core-" + print(CODE) + ".js", print(CAT), o.src ?? CAT, (fn, ms) => setTimeout(fn, ms / 100));
-  return { ...f, kept, asked, win, session, reloads: () => reloads };
+    async (u, how = {}) => { asked.push(u);
+      if (o.stall) {        // "answer": none comes; "body": it starts and hangs; "slow": it keeps moving, longer than the limit in all
+        const bytes = Buffer.from(CODE); let n = 0;
+        const end = new Promise((_, no) => how.signal?.addEventListener("abort", () => { stopped++; no(new Error("stopped")); })); end.catch(() => {});
+        if (o.stall === "answer") await end;
+        return new Response(new ReadableStream({ pull: async c => {
+          if (o.stall === "body" && n) return end;
+          if (n) await new Promise(f => setTimeout(f, 12));
+          n < bytes.length ? c.enqueue(bytes.subarray(n, ++n)) : c.close(); } }, { highWaterMark: 0 }));
+      }
+      if (o.offline) throw new Error("offline"); return new Response(o.served ?? CODE, { status: o.status || 200 }); },
+    "p/core-" + print(CODE) + ".js", print(CAT), o.src ?? CAT, (fn, ms) => setTimeout(fn, ms / 100), clearTimeout);
+  return { ...f, kept, asked, win, session, reloads: () => reloads, stopped: () => stopped };
 }
 const ck = "p/kept-catalogue?v=" + print(CAT), pk = "p/core-" + print(CODE) + ".js";
 const nothing = async o => { const r = rig(o); assert.equal(await r.keptApp(), ""); assert.equal(r.win.__M164_CAT, undefined); return r; };
@@ -44,6 +54,14 @@ test("today's way when the small app file is missing, wrong or cannot be reached
   await nothing({ kept: { [ck]: CAT }, status: 404 }); await nothing({ kept: { [ck]: CAT }, offline: true });
   await nothing({ kept: { [ck]: CAT }, served: "<html>sign in to the wifi" });
   assert.equal(await rig({ kept: { [ck]: CAT, [pk]: "damaged" } }).keptApp(), CODE);
+});
+test("today's way when the small app file hangs, before or after it starts, and a slow one is left to finish", { timeout: 5000 }, async () => {
+  for (const stall of ["answer", "body"]) {
+    const r = await nothing({ kept: { [ck]: CAT }, stall });
+    assert.equal(r.stopped(), 1); assert.ok(r.kept.has(full(ck)));      // stopped, and the good catalogue stays
+  }
+  const slow = rig({ kept: { [ck]: CAT }, stall: "slow" }), from = Date.now();
+  assert.equal(await slow.keptApp(), CODE); assert.ok(Date.now() - from > 80); assert.equal(slow.stopped(), 0);
 });
 test("one catalogue at a time, never the wrong one, and a full disk is harmless", async () => {
   const r = rig({ kept: { "p/kept-catalogue?v=000000000000": "old", "p/core-000000000000.js": "old" } }); await r.keepApp(); assert.equal(r.kept.size, 2);
