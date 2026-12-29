@@ -11011,3 +11011,11 @@ Shelf 145,781 to 146,807. New rows, from the publish desk's batches 1 and 2: Bru
 147 CMC pictures from Hansecars, agreed by Rodrigo, each looked at. If anyone objects: run remove_photos.py with handover/batch45/hansecars_photos.csv. S5841 now has its right barcode.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 46, 1,009 rows and 1,217 pictures
+
+Shelf 146,807 to 147,816. New rows, from the publish desk's batches 3 to 5: Trofeu 975 (a new maker, 1:43), Hobby Japan 11, ATS Model 9, DCT 6 and 5 other makers. 34 are not released, none is a set. 195 have a picture.
+
+1,022 live rows that had no picture now have one (handover/batch46/live_pictures.csv). Every picture was looked at. Two were left out: MCG18551 (words printed across the car) and IN64-R35N-APAEXPO-TASHK25 (a shop's badge).
+
+Rollback: revert the pull request.
