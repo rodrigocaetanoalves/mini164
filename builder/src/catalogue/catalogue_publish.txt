@@ -27821,21 +27821,21 @@ KS07042A16|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
 KS07043A11|Kyosho|Kyosho|Other|1:64||1|0|0||||0
 KS07047A5|Kyosho|Kyosho|Nissan|1:64||1|0|0||||0
 KS07110W|Kyosho Original|Kyosho|Toyota|1:64||1|0|0||||0
-KS03203BKG|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
-KS03203R|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
+KS03203BKG|Kyosho|Kyosho|Lamborghini|1:43||1|0|0||||0
+KS03203R|Kyosho|Kyosho|Lamborghini|1:43||1|0|0||||0
 KS03656GR2|Kyosho 1/43|Kyosho|Lexus|1:43||1|0|0||||0
 KS03658RM|Kyosho|Kyosho|Lexus|1:64||1|0|0||||0
 KS03694BK|Kyosho|Kyosho|Toyota|1:64||1|0|0||||0
 KS08048DBL|Kyosho 1/18|Kyosho|Shelby|1:18||1|0|0||||0
-KS08317RG|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
-KS08317Y|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
-KS08319BKG|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
+KS08317RG|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
+KS08317Y|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
+KS08319BKG|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
 KS08319RBK|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
 KS08376F|Kyosho Original|Kyosho|Fiat|1:18||1|0|0||||0
 KS08376G|Kyosho|Kyosho|Fiat|1:64||1|0|0||||0
 KS08376H|Kyosho|Kyosho|Fiat|1:64||1|0|0||||0
-KS08445P|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
-KS08446R|Kyosho|Kyosho|Lamborghini|1:64||1|0|0||||0
+KS08445P|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
+KS08446R|Kyosho|Kyosho|Lamborghini|1:18||1|0|0||||0
 KS08543GF|Kyosho 1/18|Kyosho|BMW|1:18||1|0|0||||0
 KS08543ML|Kyosho 1/18|Kyosho|BMW|1:18||1|0|0||||0
 KS08853BL|Kyosho|Kyosho|De Tomaso|1:64||1|0|0||||0
@@ -98087,9 +98087,9 @@ LCD18020-GR|LCD Models|LCD Models|Toyota|1:64||1|0|0||||0
 LCD18020-YE|LCD Models|LCD Models|Toyota|1:64||1|0|0||||0
 LCD18022-BL|LCD Models|LCD Models|Other|1:64||1|0|0||||0
 LCD18024-GO|LCD Models|LCD Models|Pagani|1:64||1|0|0||||0
-LCD43021BU|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
-LCD43021GB|LCD Models|LCD Models|Lamborghini|1:64||1|0|0||||0
-LCD43023-MB|LCD Models|LCD Models|Land Rover|1:64||1|0|0||||0
+LCD43021BU|LCD Models|LCD Models|Lamborghini|1:43||1|0|0||||0
+LCD43021GB|LCD Models|LCD Models|Lamborghini|1:43||1|0|0||||0
+LCD43023-MB|LCD Models|LCD Models|Land Rover|1:43||1|0|0||||0
 LCD64001-BW|LCD Models|LCD Models|Other|1:64||1|0|0||||0
 LCD64003BU|LCD Models|LCD Models|Honda|1:64||1|0|0||||0
 LCD64003RE|LCD Models|LCD Models|Honda|1:64||1|0|0||||0
