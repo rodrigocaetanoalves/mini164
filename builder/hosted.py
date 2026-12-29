@@ -13,6 +13,7 @@ Refuses to write into the checkout. Old bundles are not deleted, because this
 build writes a new folder and leaves p/ in the checkout alone.
 """
 import argparse
+import hashlib
 import json
 import os
 import shutil
@@ -144,6 +145,12 @@ def main():
     if check.returncode != 0:
         lib.die('the bundle does not parse: ' + (check.stderr or '').splitlines()[:2].__repr__())
 
+    core = lib.build_core(prefix, suffix)
+    core_name = lib.core_name(core)
+    if lib.KEEP_CATALOGUE:
+        with open(os.path.join(out, 'p', core_name), 'w', encoding='utf-8', newline='') as fh:
+            fh.write(core)
+
     cat = os.path.join(src, 'catalogue')
     detail_src = os.path.join(cat, 'd')
     detail_out = os.path.join(out, 'p', 'd')
@@ -162,6 +169,7 @@ def main():
             if os.path.isfile(src_file):
                 shutil.copyfile(src_file, os.path.join(photo_out, filename))
 
+    app_version = hashlib.sha256(shelf_json.encode('utf-8')).hexdigest()[:12]
     versions = json.load(open(os.path.join(src, 'versions.json'), encoding='utf-8'))
     detail_ver, detail_blocks = lib.detail_ver_of(detail_out)
     extra_ver = lib.extra_ver_of(os.path.join(out, 'p', 'extra.json'), versions)
@@ -170,14 +178,12 @@ def main():
                              os.path.join(src, 'blocks', 'order.txt'))
     page = lib.assemble_index(
         shell, blocks,
-        lib.script_line(name, detail_blocks, detail_ver, extra_ver))
+        lib.script_line(name, detail_blocks, detail_ver, extra_ver, core_name, app_version))
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='') as fh:
         fh.write(page)
 
     # Catalogue for the native iPhone and iPad app (17 Dec 2026): the same packed shelf the
     # bundle carries in CAT_SRC, as plain JSON, plus a small meta file the app checks first.
-    import hashlib
-    app_version = hashlib.sha256(shelf_json.encode('utf-8')).hexdigest()[:12]
     with open(os.path.join(out, 'p', 'catalogue-app.json'), 'w', encoding='utf-8', newline='') as fh:
         fh.write(shelf_json)
     # Extras for the native app (18 Dec 2026): the tables named in APP_EXTRAS_FIRST and

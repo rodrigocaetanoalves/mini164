@@ -3118,10 +3118,100 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      press the button: on a slow phone that is most of the wait (measured
      29 Dec 2026). It is only fetched here: loadApp() runs this very copy, because Safari's private
      windows keep no copy of a file this size and would download it a second time. Low priority, not for people who save data, and a failure changes nothing. */
+  /* THE CATALOGUE KEPT FROM THE LAST VISIT (29 Dec 2026). Nine tenths of the app file is the
+     catalogue, and every publish made a returning member download all of it again, even when no
+     car had changed. After a visit the browser now keeps two public files: the catalogue, and the
+     application without it. The next visit runs those two, but only if both are exactly the ones
+     this page was built with (their fingerprints are in the page). Anything else, a missing,
+     older, damaged or slow copy, and the whole app file loads as before.
+     Nothing about the member is kept here, so signing out has nothing to clear.
+     Switch: KEEP_CATALOGUE in builder/lib.py. Built with False, the page has no CORE_URL and no CAT_VER,
+     so it loads the whole app file, and it deletes what earlier visits kept. */
+  const KEEP = "m164-app", NOKEEP = "m164-nokeep";
+  try{ if(typeof CORE_URL !== "string" && window.caches) caches.delete(KEEP).catch(() => {}); }catch(e){}
+  const keepOn = () => { try{
+    return typeof CORE_URL === "string" && typeof CAT_VER === "string" && !!window.caches && !!crypto.subtle && !sessionStorage.getItem(NOKEEP);
+  }catch(e){ return false; } };
+  const printOf = async raw => [...new Uint8Array(await crypto.subtle.digest("SHA-256", raw))].slice(0, 6)
+    .map(x => x.toString(16).padStart(2, "0")).join("");
+  const catKey = () => "p/kept-catalogue?v=" + CAT_VER;
+  const coreVer = () => (/core-([0-9a-f]+)\.js/.exec(CORE_URL) || [])[1];
+  async function checked(res, ver){             // the text, or "" if it is not exactly the right file
+    if(!res || !res.ok) return "";
+    const raw = await res.arrayBuffer();
+    return await printOf(raw) === ver ? new TextDecoder().decode(raw) : "";
+  }
+  async function putKept(box, start, key, body){   // one catalogue and one application, never a pile
+    for(const k of await box.keys()) if(k.url.includes(start)) await box.delete(k);
+    await box.put(key, new Response(body));
+  }
+  /* The small app file, 0.45 MB. If nothing arrives for eight seconds the download is stopped and the
+     whole file loads instead. A slow line that keeps moving is left alone: the whole file is ten
+     times the size. */
+  async function fetchCore(){
+    const stop = new AbortController(); let t;
+    const wait = () => { clearTimeout(t); t = setTimeout(() => stop.abort(), 8000); };
+    try{
+      wait();
+      const res = await fetch(CORE_URL, {signal: stop.signal});
+      if(!res.ok) return null;
+      const from = res.body.getReader(), parts = [];
+      for(;;){
+        wait();
+        const { done, value } = await from.read();
+        if(done) return new Response(new Blob(parts));
+        parts.push(value);
+      }
+    }finally{ clearTimeout(t); }
+  }
+  async function keptApp(){                     // the application's code with the catalogue in place, or ""
+    if(!keepOn()) return "";
+    try{
+      let late = false;
+      const cat = await Promise.race([
+        (async () => { const box = await caches.open(KEEP);
+          const hit = await box.match(catKey()), text = await checked(hit, CAT_VER);
+          if(hit && !text) await box.delete(catKey());          // damaged: this visit keeps a new one
+          return !late && text ? [box, text] : null; })(),
+        new Promise(r => setTimeout(() => { late = true; r(null); }, 6000))]);
+      if(!cat) return "";
+      let code = await Promise.race([            // the browser's store can stop answering at this read too
+        (async () => checked(await cat[0].match(CORE_URL), coreVer()))(),
+        new Promise(r => setTimeout(() => r(null), 4000))]);
+      if(code === null) return "";
+      if(!code){
+        code = await checked(await fetchCore(), coreVer());
+        if(code) putKept(cat[0], "/p/core-", CORE_URL, code).catch(() => {});
+      }
+      if(code) window.__M164_CAT = cat[1];
+      return code;
+    }catch(e){ return ""; }
+  }
+  async function keepApp(){                     // after the first cars are up; a failure costs nothing
+    if(!keepOn()) return;
+    try{
+      const box = await caches.open(KEEP);
+      if(!await box.match(catKey())){
+        const raw = new TextEncoder().encode(CAT_SRC);
+        if(await printOf(raw) !== CAT_VER) return;
+        await putKept(box, "/p/kept-catalogue", catKey(), raw);
+      }
+      if(!await box.match(CORE_URL) && !(navigator.connection || {}).saveData){
+        const code = await checked(await fetch(CORE_URL, {priority:"low"}), coreVer());
+        if(code) await putKept(box, "/p/core-", CORE_URL, code);
+      }
+    }catch(e){}
+  }
+  async function dropKept(){                    // the kept copy did not run: load this page again without it
+    try{ sessionStorage.setItem(NOKEEP, "1"); }catch(e){ return; }
+    try{ await Promise.race([caches.delete(KEEP), new Promise(r => setTimeout(r, 2000))]); }catch(e){}
+    location.reload();
+    await new Promise(() => {});
+  }
   let early = null;
   function fetchEarly(){
     if(early || appReady || typeof APP_URL !== "string" || !APP_URL || (navigator.connection || {}).saveData) return;
-    early = fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.text() : "").catch(() => "");
+    early = keptApp().then(k => k || fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.text() : "")).catch(() => "");
   }
   let appReady = null;
   function fetchAppOnce(code){
@@ -3168,12 +3258,12 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(appReady) return appReady;
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
-      let last = null, code = early ? await early : "";
+      let last = null, code = await (early || keptApp());
       early = null;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
-        try{ const c = code; code = ""; await fetchAppOnce(c); return; }
-        catch(e){ last = e; }
+        try{ const c = code; code = ""; await fetchAppOnce(c); setTimeout(keepApp, 8000); return; }
+        catch(e){ last = e; if(window.__M164_CAT) await dropKept(); }
       }
       appReady = null;                        // so a later sign-in may try again
       throw last || new Error("could not load the application");
