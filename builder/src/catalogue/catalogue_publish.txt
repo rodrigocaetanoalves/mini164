@@ -171330,8 +171330,6 @@ PM4396MW|Mark43|Mark43|Honda|1:43||1|0|0||||0
 PM4397MBL|Mark43|Mark43|Honda|1:43||1|0|0||||0
 PM4397MS|Mark43|Mark43|Honda|1:43||1|0|0||||0
 PM4397MW|Mark43|Mark43|Honda|1:43||1|0|0||||0
-PR64-PRE005|Pop Race|Pop Race|Nissan|1:64||0|0|0||||0
-PR64-PRE006|Pop Race|Pop Race|Nissan|1:64||1|0|0||||0
 PRM11125|Exoto|Exoto|Ford|1:18||1|0|0||||0
 R036-CH|Brumm|Brumm|Alfa Romeo|1:43||1|0|0||||0
 R039|Brumm|Brumm|Bugatti|1:43||1|0|0||||0
