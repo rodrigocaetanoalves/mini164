@@ -93,10 +93,18 @@ def old_numbers_in_use(alias, shelf):
     """Old numbers that are also the number of a shown row. At sign-in the website moves a
     member's car from an old number to the new one, so such a number would turn one car into
     another (57093, a NewRay Honda, became a Hot Wheels: found 29 Dec 2026)."""
-    columns = shelf['c']
-    hidden = columns['hid']['v']
-    return sorted(number for number, hid in zip(columns['n']['v'], hidden)
-                  if number in alias and not hid and number not in SAME_CAR_TWICE)
+    hid = shelf['c']['hid']
+    unset = set(hid.get('m', ()))      # a row without the field is stored as 0 and listed here
+    words = hid.get('d')               # with a word list, the stored value is a place in it
+
+    def hidden(index):
+        if index in unset:
+            return False
+        value = hid['v'][index]
+        return bool(words[value] if words else value)
+
+    return sorted(number for index, number in enumerate(shelf['c']['n']['v'])
+                  if number in alias and number not in SAME_CAR_TWICE and not hidden(index))
 
 
 def main():

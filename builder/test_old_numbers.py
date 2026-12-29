@@ -8,7 +8,10 @@ import lib
 
 
 def shelf(*rows):
-    return {'c': {'n': {'v': [r[0] for r in rows]}, 'hid': {'v': [r[1] for r in rows]}}}
+    """The way shelf.json stores it: every value is a place in the word list, and a row that is
+    not hidden has a 0 too but is named in the list of gaps."""
+    return {'c': {'n': {'v': [r[0] for r in rows]},
+                  'hid': {'v': [0 for r in rows], 'd': [1], 'm': [i for i, r in enumerate(rows) if not r[1]]}}}
 
 
 class OldNumbers(unittest.TestCase):
@@ -17,6 +20,14 @@ class OldNumbers(unittest.TestCase):
 
     def test_a_hidden_row_is_allowed(self):
         self.assertEqual(hosted.old_numbers_in_use({'57093': 'HW03-57093'}, shelf(('57093', 1))), [])
+
+    def test_the_hidden_rows_of_the_catalogue_are_seen(self):
+        rows, _ = lib.load_shelf(os.path.join(lib.SRC, 'shelf.json'))
+        numbers, hid = rows['c']['n']['v'], rows['c']['hid']
+        gaps = set(hid['m'])
+        one = next(i for i in range(len(numbers)) if i not in gaps)
+        self.assertEqual(hosted.old_numbers_in_use({numbers[one]: 'X'}, rows), [])
+        self.assertEqual(hosted.old_numbers_in_use({numbers[0]: 'X'}, rows), [numbers[0]])
 
     def test_the_catalogue_as_it_is(self):
         prefix = open(os.path.join(lib.SRC, 'app_prefix.js'), encoding='utf-8', newline='').read()
