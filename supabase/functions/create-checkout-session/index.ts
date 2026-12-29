@@ -13,7 +13,7 @@
 // /?billing=cancelled, which the app already handles. Response shape is unchanged: { url }.
 import { createClient } from 'jsr:@supabase/supabase-js@2';
 import {
-  corsHeaders, env, PaddleApiError, paddleApi, paddleKeyAllowed, parsePlan, parseReferralCode,
+  corsHeaders, env, type PaddleApi, PaddleApiError, paddleApi, paddleKeyAllowed, parsePlan, parseReferralCode,
   referralsNotInstalled,
 } from './paddle.ts';
 
@@ -60,9 +60,10 @@ export async function handler(req: Request): Promise<Response> {
 
   // 5. do not sell a second subscription to somebody already paying (any provider). A gifted month
   //    (admin) is not paying: they may subscribe early, and the webhook adds the free days they have left.
-  const { data: ent } = await admin
+  const { data: ent, error: entErr } = await admin
     .from('entitlements').select('provider, status, current_period_end')
     .eq('user_id', user.id).eq('kind', 'subscription').maybeSingle();
+  if (entErr) return reply(503, { error: 'lookup_failed' });   // never sell blind
   if (ent && ent.provider !== 'admin' && ['active', 'trialing', 'past_due'].includes(ent.status) &&
       ent.current_period_end && new Date(ent.current_period_end) > new Date()) {
     return reply(409, { error: 'already_subscribed' });
@@ -73,9 +74,10 @@ export async function handler(req: Request): Promise<Response> {
 
   // 6. one Paddle customer per account, remembered server side
   let customerId: string | undefined;
-  const { data: bc } = await admin
+  const { data: bc, error: bcErr } = await admin
     .from('billing_customers').select('provider_customer_id')
     .eq('user_id', user.id).eq('provider', 'paddle').maybeSingle();
+  if (bcErr) return reply(503, { error: 'lookup_failed' });
   customerId = bc?.provider_customer_id;
   if (!customerId) {
     let created: string | null = null;
@@ -85,6 +87,11 @@ export async function handler(req: Request): Promise<Response> {
       // Paddle keeps one customer per email. If one already exists, its id is in the error detail.
       if (e instanceof PaddleApiError && e.status === 409 && e.code === 'customer_already_exists') {
         created = /ctm_[a-z0-9]{26}/.exec(e.detail ?? '')?.[0] ?? null;
+        // It was not made just now for this member, so prove it is theirs before linking it.
+        if (created) {
+          const no = await mayLink(admin, paddle, created, user);
+          if (no) return reply(no.status, { error: no.error });
+        }
       }
       if (!created) return reply(502, { error: 'customer_create_failed' });
     }
@@ -93,8 +100,11 @@ export async function handler(req: Request): Promise<Response> {
       .insert({ user_id: user.id, provider: 'paddle', provider_customer_id: created });
     if (insErr) {
       // lost a race with a parallel call: use the row that won
-      const { data: again } = await admin.from('billing_customers').select('provider_customer_id')
+      const { data: again, error: againErr } = await admin.from('billing_customers').select('provider_customer_id')
         .eq('user_id', user.id).eq('provider', 'paddle').maybeSingle();
+      if (againErr) return reply(503, { error: 'lookup_failed' });
+      // no row of our own, and the customer is taken: another member linked it a moment ago
+      if (!again && insErr.code === '23505') return reply(403, { error: 'customer_not_linked' });
       if (!again) return reply(500, { error: 'customer_record_failed' });
       customerId = again.provider_customer_id;
     } else {
@@ -148,6 +158,29 @@ export async function handler(req: Request): Promise<Response> {
   try { const u = new URL(url ?? ''); ok = ORIGINS().includes(u.origin) && u.searchParams.get('_ptxn') === txn?.id; } catch { /* not a URL */ }
   if (!ok) return reply(502, { error: 'checkout_url_unexpected' });
   return reply(200, { url });
+}
+
+// May this member be linked to a Paddle customer that existed already? null = yes. Whoever is linked
+// receives that customer's subscription, so every doubt is a refusal. 403 and not 409: the website
+// reads any 409 as "You already have a subscription".
+async function mayLink(
+  // deno-lint-ignore no-explicit-any
+  admin: any, paddle: PaddleApi, customerId: string, user: { id: string; email?: string; email_confirmed_at?: string | null },
+): Promise<{ status: number; error: string } | null> {
+  const lookupFailed = { status: 503, error: 'lookup_failed' }, refused = { status: 403, error: 'customer_not_linked' };
+  const { data: owner, error } = await admin.from('billing_customers').select('user_id')
+    .eq('provider', 'paddle').eq('provider_customer_id', customerId).maybeSingle();
+  if (error) return lookupFailed;
+  if (owner) return owner.user_id === user.id ? null : refused;
+  if (!user.email_confirmed_at) return { status: 403, error: 'email_not_confirmed' };
+  // deno-lint-ignore no-explicit-any
+  let c: any;
+  try { c = (await paddle.getCustomer(customerId)).data; } catch { return lookupFailed; }
+  if (!c || c.id !== customerId || typeof c.email !== 'string') return lookupFailed;
+  const plain = (s: string | undefined) => (s ?? '').trim().toLowerCase();   // Paddle ignores letter case too
+  if (!plain(c.email) || plain(c.email) !== plain(user.email)) return refused;
+  const named = c.custom_data?.user_id;
+  return named === undefined || named === null || named === user.id ? null : refused;
 }
 
 if (import.meta.main) Deno.serve(handler);

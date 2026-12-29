@@ -263,6 +263,7 @@ export function paddleApi(key: string) {
     base,
     createCustomer: (email: string, userId: string) =>
       call('POST', '/customers', { email, custom_data: { user_id: userId } }),
+    getCustomer: (customerId: string) => call('GET', `/customers/${encodeURIComponent(customerId)}`),
     createTransaction: (b: unknown) => call('POST', '/transactions', b),
     // Moves the next payment, with no charge and no credit.
     moveNextPayment: (subscriptionId: string, at: string) =>
