@@ -21,13 +21,15 @@ globalThis.Deno = { env: { get: (k) => ENV[k] } };
 const ME = "11111111-2222-4333-8444-555555555555", OTHER = "99999999-2222-4333-8444-555555555555";
 const OLD = "ctm_" + "a".repeat(26), NEW = "ctm_" + "b".repeat(26), MAIL = "me@example.invalid";
 
-let db, ledger, down, user, calls, warned, customer, exists, getStatus, onGet;
+let db, ledger, down, user, calls, warned, customer, exists, getStatus, onGet, accounts, asked;
 const reset = () => {
   db = { billing_customers: [], entitlements: [], paywall_plans: [{ code: "monthly", paddle_price_id: "pri_m", active: true }] };
   ledger = new Map(); down = null; calls = []; warned = []; onGet = null; exists = true; getStatus = 200;
+  asked = []; accounts = async (id) => id === OTHER ? { data: { user: { id } }, error: null } : GONE;
   user = { id: ME, email: MAIL, email_confirmed_at: "2026-12-01T00:00:00Z" };
   customer = { id: OLD, email: MAIL, status: "active", custom_data: null };
 };
+const GONE = { data: { user: null }, error: { status: 404, code: "user_not_found" } };   // as the sign-in service answers
 const DOWN = { code: "57014", message: "pretend database error" };
 const from = (t) => { const w = []; const q = { select: () => q, eq: (c, v) => (w.push([c, v]), q),
   maybeSingle: async () => {
@@ -38,7 +40,7 @@ const from = (t) => { const w = []; const q = { select: () => q, eq: (c, v) => (
     if (db[t].some((x) => x.provider_customer_id === r.provider_customer_id || x.user_id === r.user_id)) return { error: { code: "23505" } };
     db[t].push(r); return { error: null };
   } }; return q; };
-globalThis.__sb = { from, auth: { getUser: async () => ({ data: { user }, error: null }) }, rpc: async (f, a) => {
+globalThis.__sb = { from, auth: { getUser: async () => ({ data: { user }, error: null }), admin: { getUserById: async (id) => { asked.push(id); return accounts(id); } } }, rpc: async (f, a) => {
   if (f !== "billing_apply_event") return { data: null, error: { code: "PGRST202" } };
   if (ledger.has(a.p_event_id)) return { data: "duplicate", error: null };
   const outcome = a.p_user_id && a.p_ent ? "applied" : "ignored";
@@ -117,6 +119,28 @@ T("checkout: a customer that names this same member is linked", async () => { cu
 T("checkout: an address not confirmed is refused", async () => { user.email_confirmed_at = null; await refusedWith(403, "email_not_confirmed"); assert.equal(db.billing_customers.length, 0); });
 T("checkout: a different address is refused", async () => { customer.email = "someone@example.invalid"; await refusedWith(403, "customer_not_linked"); assert.equal(db.billing_customers.length, 0); });
 T("checkout: a customer that names another account is refused", async () => { customer.custom_data = { user_id: OTHER }; await refusedWith(403, "customer_not_linked"); assert.equal(db.billing_customers.length, 0); });
+const DELETED = "77777777-2222-4333-8444-555555555555";
+T("checkout: names a deleted account, same confirmed address: linked and sold to", async () => {
+  customer.custom_data = { user_id: DELETED }; assert.equal((await buy())[0], 200); assert.deepEqual(asked, [DELETED]); assert.deepEqual(db.billing_customers, [{ user_id: ME, provider: "paddle", provider_customer_id: OLD }]);
+});
+T("checkout: names a deleted account, other address or address not confirmed: refused", async () => {
+  customer.custom_data = { user_id: DELETED }; customer.email = "someone@example.invalid"; await refusedWith(403, "customer_not_linked");
+  customer.email = MAIL; user.email_confirmed_at = null; await refusedWith(403, "email_not_confirmed"); assert.equal(db.billing_customers.length, 0); assert.deepEqual(asked, []);
+});
+T("checkout: names a deleted account, but another member owns the customer: refused", async () => {
+  customer.custom_data = { user_id: DELETED }; own(OTHER); await refusedWith(403, "customer_not_linked");
+});
+T("checkout: the account lookup fails: 503, never read as deleted", async () => {
+  customer.custom_data = { user_id: DELETED }; const no = (error) => async () => ({ data: { user: null }, error });
+  for (const a of [no({ status: 0 }), no({ status: 500, code: "unexpected_failure" }), no({ status: 503 }), no({ status: 401, code: "no_authorization" }), no({ status: 404 }), no({ status: 404, code: "validation_failed" }), no(null), async () => { throw new Error("no connection"); }]) { accounts = a; await refusedWith(503, "lookup_failed"); }
+  assert.equal(db.billing_customers.length, 0);
+});
+T("checkout: a name that is not an account id is refused", async () => { for (const v of ["", "me", 7, {}]) { customer.custom_data = { user_id: v }; await refusedWith(403, "customer_not_linked"); } assert.deepEqual(asked, []); });
+T("after coming back: the new plan counts, a late message of the old one touches nothing", async () => {
+  customer.custom_data = { user_id: DELETED }; await buy(); assert.equal(calls.at(-1)[2].custom_data.user_id, ME);
+  assert.equal((await event("subscription.activated", sub({ id: "sub_2" }), "evt_new"))[1].outcome, "applied");
+  assert.deepEqual(await event("subscription.canceled", sub({ status: "canceled", custom_data: { user_id: DELETED } }), "evt_old"), [200, { outcome: "ignored", warning: "user mismatch, not applied" }]);
+});
 T("checkout: Paddle's lookup fails: 503, nothing linked", async () => {
   for (const s of [0, 403, 404, 429, 500]) { getStatus = s; await refusedWith(503, "lookup_failed"); }
   getStatus = 200; for (const c of [null, { ...customer, id: NEW }, { ...customer, email: null }]) { customer = c; await refusedWith(503, "lookup_failed"); }

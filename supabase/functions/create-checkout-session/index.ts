@@ -180,7 +180,16 @@ async function mayLink(
   const plain = (s: string | undefined) => (s ?? '').trim().toLowerCase();   // Paddle ignores letter case too
   if (!plain(c.email) || plain(c.email) !== plain(user.email)) return refused;
   const named = c.custom_data?.user_id;
-  return named === undefined || named === null || named === user.id ? null : refused;
+  if (named === undefined || named === null || named === user.id) return null;
+  // It names another account. If that account was deleted (which also removes its billing_customers
+  // row), this is the same person coming back: the confirmed address matches. "Deleted" must be the
+  // sign-in service's own answer, user_not_found; anything else that is not a user is a failed lookup.
+  if (typeof named !== 'string' || !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(named)) return refused;
+  try {
+    const { data: other, error: otherErr } = await admin.auth.admin.getUserById(named);
+    if (!otherErr && other?.user) return refused;
+    return otherErr?.status === 404 && otherErr.code === 'user_not_found' ? null : lookupFailed;
+  } catch { return lookupFailed; }
 }
 
 if (import.meta.main) Deno.serve(handler);
