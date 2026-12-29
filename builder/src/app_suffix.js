@@ -340,6 +340,7 @@ var scalePick = new Set();
 
 
 var scaleShowAll = false;
+var scalesFor = "", scalesWait = 0;      // the view the scale counts were last made for
 
 
 let noPreowned=false, noBoxes=false;
@@ -2633,7 +2634,7 @@ document.getElementById("brandlist").onclick=e=>{
   const b=e.target.closest(".brandpick"); if(!b) return;
   pickBrand(b.dataset.b);
 };
-document.getElementById("filterbtn").onclick=()=>{ fillCollectionSheet(); fillRarity(); fillSegments(); fillAttrs(); openSheet("filter"); };
+document.getElementById("filterbtn").onclick=()=>{ fillCollectionSheet(); fillRarity(); fillSegments(); fillAttrs(); fillScales(true); openSheet("filter"); };
 document.getElementById("filterx").onclick=()=>closeSheet("filter");
 document.getElementById("filtermask").onclick=e=>{ if(e.target.id==="filtermask") closeSheet("filter"); };
 document.getElementById("filterclear").onclick=()=>{
@@ -2930,7 +2931,18 @@ function fillMarques(){
 }
 
 
-function fillScales(){
+/* The scale counts belong to the list on screen, so they follow it when the view changes (29 Dec 2026).
+   After the cars are drawn, and only if the filter panel is in sight: opening it makes them again anyway. */
+function scalesFollow(){
+  if(scalesFor === view || scalesWait) return;
+  const row = document.getElementById("scalerow");
+  if(!row || !row.parentElement.getClientRects().length) return;
+  scalesWait = setTimeout(() => { scalesWait = 0; if(scalesFor !== view) fillScales(true); }, 60);
+}
+/* keep: a chosen scale stays chosen when this list has only one scale, or none. Passing through an
+   empty want list must not take the member's filter away. */
+function fillScales(keep){
+  scalesFor = view;
   
 
   const { c, none } = countsWithout(scalePick, d => {
@@ -2969,7 +2981,7 @@ function fillScales(){
 
   const useful = entries.length + (none ? 1 : 0) > 1;
   if(!useful){
-    scalePick.clear();
+    if(!keep) scalePick.clear();
     const r = document.getElementById("scalerow"), l = document.getElementById("scalelab");
     if(r){ r.innerHTML = ""; r.hidden = true; }
     if(l) l.hidden = true;
@@ -4385,6 +4397,7 @@ function render(){
     if(typeof destKpis==="function"){ const h=destKpis(); $("#kpis").innerHTML = h || KPI_DEFAULT || ""; }
     return; }
   if(view==="exc") drawExcBar();
+  scalesFollow();
   
 
   if(view==="dupe"){

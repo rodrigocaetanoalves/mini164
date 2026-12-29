@@ -49,6 +49,11 @@ try:
 except ImportError:
     brand_matcher = None
 # <<< LD-109
+try:   # links and prices of retired catalogue numbers go to the kept number
+    import retired_codes
+except Exception as _e:
+    retired_codes = None
+    print("RETIRED NUMBERS: not moved, tools/retired_codes.py cannot be read (%s)" % _e)
 import shop_robots
 import listing_tags
 import deposit_guard   # 22 Dec 2026: deposits, bookings and pre-order reservations are never a price
@@ -1702,6 +1707,11 @@ def main():
     for _s, _v in result["shops"].items():
         if SHOP_COUNTRY.get(_s):
             _v["cc"] = SHOP_COUNTRY[_s]
+    if retired_codes:
+        try:
+            result = retired_codes.move_all(result, a.titles_out)   # works on a copy
+        except Exception as _e:   # a damaged script must never stop the prices
+            print("RETIRED NUMBERS: not moved, today's prices are written as they are (%s)" % _e)
     drop_keys_not_live(result, a.titles_out, catalogue)   # LD-119
     tmp = a.out + ".tmp"
     with open(tmp, "w") as f:
