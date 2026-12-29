@@ -129,15 +129,23 @@ jobs:
         run: |
           git config user.name "myMINI164 price refresh"
           git config user.email "support@mymini164.com"
-          git add p/prices.json p/shop_titles.json tools/kidbx_refs.json   # LD-113: KidBX reference codes learnt today
-          if git diff --cached --quiet; then
-            echo "changed=no" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          git commit -m "Refresh shop prices"
-          git pull --rebase origin main
-          git push origin HEAD:main
-          echo "changed=yes" >> "$GITHUB_OUTPUT"
+          # 29 Dec 2026: keep the files as read first, for the step below, then save them on the newest
+          # main, also when main changed the same files meanwhile. The rules are in tools/save_prices.py.
+          mkdir -p "$RUNNER_TEMP/read/p" "$RUNNER_TEMP/read/tools"
+          git rev-parse HEAD > "$RUNNER_TEMP/read/started_from.txt"
+          cp p/prices.json p/shop_titles.json "$RUNNER_TEMP/read/p/"
+          cp tools/kidbx_refs.json "$RUNNER_TEMP/read/tools/"   # LD-113: KidBX reference codes learnt today
+          python3 tools/save_prices.py --read "$RUNNER_TEMP/read"
+
+      # A read of four hours is never lost: when it could not be saved it stays with the run for 30 days.
+      - name: Keep the read files when they could not be saved
+        if: failure() && steps.commit.outcome == 'failure'
+        uses: actions/upload-artifact@v4
+        with:
+          name: shop-read-not-saved
+          path: ${{ runner.temp }}/read
+          if-no-files-found: error
+          retention-days: 30
 
       # A push made with the workflow token does not start other workflows, so ask for
       # the site deploy by name.
