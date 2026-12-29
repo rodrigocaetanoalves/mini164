@@ -11328,6 +11328,8 @@ function paintProfileEditor(){
     paintHead();
     if(see && !window.CP_SEEN.open){
       ++TABSEQ; g("cp-tabs").innerHTML = "";
+      g("cp-head").innerHTML = `<div class="cp-top"><button type="button" class="cp-btn" data-cpback="1">Back</button>
+        <span class="cp-seen">My profile</span>${cpSwitchHTML()}</div>`;
       g("cp-body").innerHTML = `<div class="cp-card"><b>This collector's page is not open to you.</b>
         <p class="cp-note">A collector is findable and readable only where they chose to be.</p></div>`;
       return;
@@ -11964,7 +11966,7 @@ function paintProfileEditor(){
     if(d.cpnumbers){
       try{ if(location.hash) history.replaceState(null, "", location.pathname + location.search); }catch(_){}
       cpClear(); CP = null;
-      return void setView("me");
+      return void gotoView("me");   // setView("me") leads back to this page (oneMeScreen)
     }
     if(d.cptab){
       
