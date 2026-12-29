@@ -10,8 +10,11 @@ workflow can keep them when this fails.
 
   1. Main has not touched the files: today's commit is put on the newest main and pushed, as before.
   2. Main has touched them: three versions are compared shop by shop and car by car: the one the job
-     started from, main's and today's. Today's read wins, except where main was edited by hand: a shop,
-     a link or a price taken out there stays out, and one put in or corrected there stays. Retired
+     started from, main's and today's. Today's read wins, also for a price somebody changed by hand,
+     except: a shop, car or version taken out on main stays out, one put in stays in, and a link put
+     right stays, with main's price, while today read the old link. A shop switched off stays off. A shop
+     that could not be read today keeps main's rows, marked stale. A shop renamed on main keeps the
+     new name with today's read. Retired
      numbers are moved in all three first, so a car that moved to its kept number is not taken for one
      removed by hand. Then "drop keys not live" runs. Both steps are the newest main's own.
   3. Main moved between the fetch and the push: all of it again on the newer main, up to TRIES times.
@@ -22,6 +25,7 @@ It ends with an error when the read could not be saved. Test: python3 tools/test
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -63,24 +67,62 @@ def pick_dict(base, main, today, value=pick):
     return out
 
 
-def pick_row(key, base, main, today):
-    """[price, link, ...]: a link corrected on main stays while today still found the old one."""
-    try:
-        if main[1] != base[1] and today[1] == base[1]:
-            return main
-    except (TypeError, IndexError, KeyError):
-        pass
-    return pick(key, base, main, today)
+KINDS = ('in', 'out', 'sp')     # a car is priced, sold out, or has chase and other versions
+READ = ('ok', 'why', 'stale', 'checked', 'asof', 'products', 'fx', 'currency', 'rate', 'rate_date', 'rate_source')
+# how refresh_prices.py explains a shop it could not read; any other reason was written by a person
+NOT_READ = re.compile(r"the (crawl failed|product list came back short|exchange rate could not|shop's pages did not"
+                      r"|product list did not)")
 
 
-def pick_variants(key, base, main, today):
+def failed(shop):
+    """The job could not read it. A shop in pounds then has no rows left, the others keep them, marked stale."""
+    return shop.get('ok') is False and bool(shop.get('stale') or NOT_READ.match(shop.get('why') or ''))
+
+
+def off(shop):
+    return shop.get('ok') is False and not failed(shop)
+
+
+def cars(shop):
+    return {c for k in KINDS for c in (shop.get(k) or {})}
+
+
+def pick_cars(base, main, today, link):
+    """Row by row. Today's read wins, with two exceptions: what main took out or put in by hand, and a row
+    whose link main put right while today read the old link or nothing. Its price stays too: today's
+    price was read on the wrong page."""
+    out = {}
+    for c in list(today) + [c for c in main if c not in today]:
+        b, m, t = base.get(c), main.get(c), today.get(c)
+        if m is None and b is not None:
+            continue                                       # taken out on main
+        if m is not None and (t is None if b is None else link(m) != link(b) and (t is None or link(t) == link(b))):
+            t = m                                          # put in, or its link put right, on main
+        if t is not None:
+            out[c] = t
+    return out
+
+
+def pick_stock(base, main, today):
+    """in and out together, so that a car is in one of them: the one today's read says."""
+    def rows(shop):
+        d = {c: ('out', url) for c, url in (shop.get('out') or {}).items()}
+        d.update((c, ('in', row)) for c, row in (shop.get('in') or {}).items())
+        return d
+    got = pick_cars(rows(base), rows(main), rows(today), lambda x: x[1][1] if x[0] == 'in' else x[1])
+    return [{c: row for c, (kind, row) in sorted(got.items()) if kind == k} for k in ('in', 'out')]
+
+
+def pick_variants(base, main, today):
     """sp: the list of a car's chase and other versions, told apart by link, tag and name."""
-    def keyed(rows):
-        return {json.dumps([r[1]] + r[3:5]): r for r in rows}
-    try:
-        return list(pick_dict(keyed(base), keyed(main), keyed(today), pick_row).values())
-    except (TypeError, IndexError):
-        return pick(key, base, main, today)
+    def keyed(shop, c):
+        return {json.dumps([r[1]] + r[3:5]): r for r in (shop.get('sp') or {}).get(c) or []}
+    out, gone = {}, set(base.get('sp') or {}) - set(main.get('sp') or {})
+    for c in sorted((set(main.get('sp') or {}) | set(today.get('sp') or {})) - gone):
+        rows = pick_cars(keyed(base, c), keyed(main, c), keyed(today, c), lambda r: r[1])
+        if rows:
+            out[c] = list(rows.values())
+    return out
 
 
 def pick_list(base, main, today):
@@ -88,41 +130,54 @@ def pick_list(base, main, today):
     return [x for x in today if x not in gone] + [x for x in new if x not in today]
 
 
-CARS = {'in': pick_row, 'out': pick, 'sp': pick_variants}
-
-
-def cars(shop):
-    return {c for s in CARS for c in (shop.get(s) or {})}
-
-
 def pick_shop(name, base, main, today):
-    if today == base or (main.get('ok') is False and base.get('ok') is not False):
-        return main                                    # not read today, or switched off on main
+    if today == base or off(main):
+        return main                                        # not read today, or switched off on main
+    if failed(main) and not cars(main):
+        return today                                       # main has nothing but a read that failed
     if today.get('ok') is False:
-        return main if base.get('ok') is False else today
+        if main.get('ok') is False or (main.get('checked') or '') > (base.get('checked') or '') or not cars(main):
+            return main
+        # today's rows are the old ones, so main's are better: kept, and marked as the job marks them
+        return dict(main, ok=False, stale=True, why=today.get('why'))
 
     def field(k, b, m, t):
-        if k in CARS and all(isinstance(x, dict) for x in (b, m, t)):
-            return pick_dict(b, m, t, CARS[k])
         if k == 'lowconf' and all(isinstance(x, list) for x in (b, m, t)):
             return pick_list(b, m, t)
         return pick(k, b, m, t)
     out = pick_dict(base, main, today, field)
+    for k in READ:                                         # what today's read says of itself
+        out.pop(k, None)
+        if k in today:
+            out[k] = today[k]
+    out['in'], out['out'] = pick_stock(base, main, today)
+    out['sp'] = pick_variants(base, main, today)
     # a car main took out of the shop altogether does not come back in another list
     gone = cars(base) - cars(main)
-    for s in CARS:
-        if isinstance(out.get(s), dict):
-            out[s] = {c: v for c, v in sorted(out[s].items()) if c not in gone}
-    # priced and sold out at once: what today's read says counts
-    for c in set(out.get('in') or {}) & set(out.get('out') or {}):
-        del out['in' if c in (today.get('out') or {}) else 'out'][c]
-    return out
+    out['sp'] = {c: v for c, v in out['sp'].items() if c not in gone}
+    for k in KINDS:
+        if not out[k] and k not in main and k not in today:
+            del out[k]
+    return {k: out[k] for k in list(today) + sorted(out) if k in out}
+
+
+def renamed(base, main):
+    """{old name: new name} of the shops main gave another name: most links are the same, and no other shop fits."""
+    def links(shop):
+        return {r[1] for r in (shop.get('in') or {}).values()} | set((shop.get('out') or {}).values())
+    fits = [(a, b) for a in base if a not in main for b in main if b not in base
+            if 2 * len(links(base[a]) & links(main[b])) >= max(1, len(links(base[a])), len(links(main[b])))]
+    return {a: b for a, b in fits if sum(a == x or b == y for x, y in fits) == 1}
 
 
 def merge(base, main, today):
     """Each is {file: data}. Returns the same, and the lines that say what of main was kept."""
-    said = []
-    bs, ms, ts = (d[PRICES].get('shops') or {} for d in (base, main, today))
+    names = renamed(*(d[PRICES].get('shops') or {} for d in (base, main)))
+    said = ['%s: renamed %s on main' % x for x in sorted(names.items())]
+
+    def part(data, name, key):
+        return {names.get(s, s) if data is not main else s: v for s, v in (data[name].get(key) or {}).items()}
+    bs, ms, ts = (part(d, PRICES, 'shops') for d in (base, main, today))
     shops = pick_dict(bs, ms, ts, pick_shop)
     for s in sorted(set(bs) | set(ms)):
         b, m = bs.get(s), ms.get(s)
@@ -132,26 +187,35 @@ def merge(base, main, today):
             said.append('%s: taken out on main, stays out' % s)
         elif b is None:
             said.append('%s: put in on main, kept' % s)
-        elif m.get('ok') is False and b.get('ok') is not False:
+        elif off(m):
             said.append('%s: switched off on main, stays off' % s)
         else:
-            n = sum(1 for k in CARS for c in set(b.get(k) or {}) | set(m.get(k) or {})
+            n = sum(1 for k in KINDS for c in set(b.get(k) or {}) | set(m.get(k) or {})
                     if (b.get(k) or {}).get(c) != (m.get(k) or {}).get(c))
-            said.append('%s: edited on main (%d cars), compared car by car' % (s, n))
+            said.append('%s: changed on main (%d cars), compared car by car' % (s, n))
     prices = dict(today[PRICES], shops=shops)
 
-    bt, mt, tt = (d[TITLES] for d in (base, main, today))
-    titles = dict(tt)
-    titles['shops'] = pick_dict(bt.get('shops') or {}, mt.get('shops') or {}, tt.get('shops') or {},
-                                lambda s, b, m, t: pick_dict(b, m, t))
-    titles['stats'] = pick_dict(bt.get('stats') or {}, mt.get('stats') or {}, tt.get('stats') or {})
-    for s in list(titles['shops']):
-        if s not in shops or shops[s].get('ok') is False:
-            del titles['shops'][s]
-            titles['stats'].pop(s, None)
+    # titles follow the shop: none for a shop without a good read, and only for cars that are there
+    bt, mt, tt = (part(d, TITLES, 'shops') for d in (base, main, today))
+    be, me, te = (part(d, TITLES, 'stats') for d in (base, main, today))
+    titles = dict(today[TITLES], shops={}, stats={})
+    for s, shop in shops.items():
+        if shop.get('ok') is False:
             continue
-        gone = cars(bs.get(s) or {}) - cars(ms.get(s) or {})
-        titles['shops'][s] = {c: v for c, v in titles['shops'][s].items() if c not in gone}
+        m = ms.get(s) or {}
+        lost = failed(m)                                   # main's failed read took the titles away, not a person
+        if shop is m and s in mt:
+            t, e = mt[s], me.get(s)
+        elif lost or s not in mt:
+            t, e = tt.get(s) if lost or s not in bt else None, te.get(s)
+        else:
+            t, e = pick_dict(bt.get(s) or {}, mt[s], tt.get(s) or {}), pick(s, be.get(s), me.get(s), te.get(s))
+        if t is None:
+            continue
+        gone = set() if lost and not cars(m) else cars(bs.get(s) or {}) - cars(m)
+        titles['shops'][s] = {c: v for c, v in t.items() if c not in gone and (shop is m or c in cars(shop) or c in (tt.get(s) or {}))}
+        if e is not None:
+            titles['stats'][s] = e
     return {PRICES: prices, TITLES: titles, REFS: pick_dict(base[REFS], main[REFS], today[REFS])}, said
 
 
