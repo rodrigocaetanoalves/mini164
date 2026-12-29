@@ -13,6 +13,7 @@ Refuses to write into the checkout. Old bundles are not deleted, because this
 build writes a new folder and leaves p/ in the checkout alone.
 """
 import argparse
+import gzip
 import hashlib
 import json
 import os
@@ -106,6 +107,19 @@ def old_numbers_in_use(alias, shelf):
 
     return sorted(number for index, number in enumerate(shelf['c']['n']['v'])
                   if number in alias and number not in SAME_CAR_TWICE and not hidden(index))
+
+
+# The catalogue file every member downloads again after each catalogue publish (rule of 29 Dec 2026).
+CAT_MAX_RAW = 32_000_000    # bytes as stored
+CAT_MAX_GZIP = 6_000_000    # bytes as sent (gzip, level 6)
+CAT_WARN_GZIP = 5_500_000
+
+
+def catalogue_size(path):
+    """(raw bytes, gzip bytes) of the catalogue file at path."""
+    with open(path, 'rb') as fh:
+        data = fh.read()
+    return len(data), len(gzip.compress(data, 6, mtime=0))
 
 
 def main():
@@ -218,6 +232,12 @@ def main():
           % (name, os.path.getsize(bundle_path) / 1048576, shelf['n'],
              detail_blocks, detail_ver, extra_ver))
     print('node --check passed')
+    raw, sent = catalogue_size(os.path.join(out, 'p', 'catalogue-app.json'))
+    print('catalogue file %d bytes, %d with gzip (limits %d and %d)' % (raw, sent, CAT_MAX_RAW, CAT_MAX_GZIP))
+    if raw > CAT_MAX_RAW or sent > CAT_MAX_GZIP:
+        print('WARNING: the catalogue file is over its limit; builder/test_catalogue_size.py fails')
+    elif sent > CAT_WARN_GZIP:
+        print('WARNING: the catalogue file is within %d bytes of its gzip limit' % (CAT_MAX_GZIP - sent))
 
 
 def pending_incoming():
