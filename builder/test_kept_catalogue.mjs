@@ -10,7 +10,7 @@ const print = s => createHash("sha256").update(s).digest("hex").slice(0, 12);
 const CAT = '{"n":1,"c":"caf\\u00e9"}', CODE = "const x='\u00e9';";
 const full = k => new URL(k, "https://x.test/").href;
 function rig(o = {}) {
-  const kept = new Map(Object.entries(o.kept || {}).map(([k, v]) => [full(k), v])), asked = [], win = {};
+  const kept = new Map(Object.entries(o.kept || {}).map(([k, v]) => [full(k), v])), asked = [], win = { name: o.name || "" };
   const box = {
     match: async k => { if (o.hang || (o.hangCore && k.includes("p/core-"))) await new Promise(() => {}); return kept.has(full(k)) ? new Response(kept.get(full(k))) : undefined; },
     keys: async () => [...kept.keys()].map(url => ({ url })), delete: async k => kept.delete(k.url || full(k)),
@@ -19,7 +19,7 @@ function rig(o = {}) {
   if (!o.noCaches) win.caches = caches;
   const session = new Map(Object.entries(o.session || {})); let reloads = 0, stopped = 0;
   const f = new Function("window", "caches", "sessionStorage", "location", "navigator", "fetch", "CORE_URL", "CAT_VER", "CAT_SRC", "setTimeout", "clearTimeout",
-    src + "; return { keptApp, keepApp, dropKept };")(win, caches, { getItem: k => session.get(k) || null, setItem: (k, v) => session.set(k, v) },
+    src + "; return { keptApp, keepApp, dropKept };")(win, caches, { getItem: k => session.get(k) || null, setItem: (k, v) => { if (o.noNotes) throw new Error("quota"); session.set(k, v); } },
     { reload: () => reloads++ }, { connection: { saveData: !!o.saveData } },
     async (u, how = {}) => { asked.push(u);
       if (o.stall) {        // "answer": none comes; "body": it starts and hangs; "slow": it keeps moving, longer than the limit in all
@@ -54,6 +54,7 @@ test("today's way when the small app file is missing, wrong or cannot be reached
   await nothing({ kept: { [ck]: CAT }, status: 404 }); await nothing({ kept: { [ck]: CAT }, offline: true });
   await nothing({ kept: { [ck]: CAT }, served: "<html>sign in to the wifi" });
   assert.equal(await rig({ kept: { [ck]: CAT, [pk]: "damaged" } }).keptApp(), CODE);
+  const r = await nothing({ kept: { [ck]: CAT, [pk]: "damaged" }, offline: true }); assert.deepEqual([...r.kept.keys()], [full(ck)]);      // so keepApp fetches a good one
 });
 test("today's way when the small app file hangs, before or after it starts, and a slow one is left to finish", { timeout: 5000 }, async () => {
   for (const stall of ["answer", "body"]) {
@@ -84,4 +85,10 @@ test("one catalogue at a time, never the wrong one, and a full disk is harmless"
 test("a kept copy that does not run is thrown away and the page loads again, once", async () => {
   const r = rig({ kept: { [ck]: CAT } }); r.dropKept(); await new Promise(f => setTimeout(f, 60));
   assert.equal(r.kept.size, 0); assert.equal(r.reloads(), 1); assert.equal(r.session.get("m164-nokeep"), "1"); assert.equal(await r.keptApp(), "");
+});
+test("the same when the browser refuses the note: thrown away, loaded again once, and never run again in this tab", async () => {
+  const r = rig({ kept: { [ck]: CAT, [pk]: CODE }, noNotes: true }); r.dropKept(); await new Promise(f => setTimeout(f, 60));
+  assert.deepEqual([r.kept.size, r.reloads(), r.win.name], [0, 1, "m164-nokeep"]);
+  const next = await nothing({ kept: { [ck]: CAT, [pk]: CODE }, noNotes: true, name: r.win.name });      // even if the copies could not be deleted
+  await next.keepApp(); assert.equal(next.asked.length, 0);
 });
