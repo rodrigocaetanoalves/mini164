@@ -13,6 +13,8 @@ Refuses to write into the checkout. Old bundles are not deleted, because this
 build writes a new folder and leaves p/ in the checkout alone.
 """
 import argparse
+import hashlib
+import json
 import os
 import shutil
 import subprocess
@@ -78,6 +80,34 @@ def app_extras_json(prefix, extra_ver):
     return json.dumps(extras, separators=(',', ':'), ensure_ascii=True)
 
 
+# Sixteen Hot Wheels that have two shown rows, one for each number. Both are the same car, so the
+# old number leads to the right place. They leave this list when their old row is hidden.
+SAME_CAR_TWICE = frozenset((
+    'HW-CC2025-OFFROAD-03', 'HW-FAST2025-MIX03-04', 'HW-POP2023-SPEEDSHOP-02',
+    'HW-POP2023-SPEEDSHOP-03', 'HW-POP2023-VINTAGE-05', 'HW-POP2024-MIX1-02',
+    'HW-POP2024-MIX3-02', 'HW-POP2025-MIX1-01', 'HW-POP2025-MIX1-03', 'HW-POP2025-MIX1-04',
+    'HW-POP2026-MIX2-01', 'HW-POP2026-MIX2-02', 'HW-POP2026-MIX3-01', 'HW-POP2026-MIX4-01',
+    'HW-POP2026-MIX4-03', 'HW-POP2026-MIX5-01'))
+
+
+def old_numbers_in_use(alias, shelf):
+    """Old numbers that are also the number of a shown row. At sign-in the website moves a
+    member's car from an old number to the new one, so such a number would turn one car into
+    another (57093, a NewRay Honda, became a Hot Wheels: found 29 Dec 2026)."""
+    hid = shelf['c']['hid']
+    unset = set(hid.get('m', ()))      # a row without the field is stored as 0 and listed here
+    words = hid.get('d')               # with a word list, the stored value is a place in it
+
+    def hidden(index):
+        if index in unset:
+            return False
+        value = hid['v'][index]
+        return bool(words[value] if words else value)
+
+    return sorted(number for index, number in enumerate(shelf['c']['n']['v'])
+                  if number in alias and number not in SAME_CAR_TWICE and not hidden(index))
+
+
 def main():
     parser = argparse.ArgumentParser(description='Build myMINI164 from builder/src')
     parser.add_argument('--out', required=True, help='scratch directory to write')
@@ -102,6 +132,10 @@ def main():
     prefix = open(os.path.join(src, 'app_prefix.js'), encoding='utf-8', newline='').read()
     suffix = open(os.path.join(src, 'app_suffix.js'), encoding='utf-8', newline='').read()
     shelf, shelf_json = lib.load_shelf(os.path.join(src, 'shelf.json'))
+    clash = old_numbers_in_use(json.loads(js_object_literal(prefix, 'CAT_ALIAS')), shelf)
+    if clash:
+        lib.die('old numbers in CAT_ALIAS that are also the number of a shown car: %s'
+                % ', '.join(clash[:20]))
     bundle = lib.build_bundle(prefix, suffix, shelf_json)
     name = lib.bundle_name(bundle)
     bundle_path = os.path.join(out, 'p', name)
@@ -134,8 +168,6 @@ def main():
             if os.path.isfile(src_file):
                 shutil.copyfile(src_file, os.path.join(photo_out, filename))
 
-    import hashlib
-    import json
     app_version = hashlib.sha256(shelf_json.encode('utf-8')).hexdigest()[:12]
     versions = json.load(open(os.path.join(src, 'versions.json'), encoding='utf-8'))
     detail_ver, detail_blocks = lib.detail_ver_of(detail_out)

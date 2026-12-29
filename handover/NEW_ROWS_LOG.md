@@ -10995,3 +10995,71 @@ Rows stay at 145,781. Titles from audit3: 133 cars told apart by colour, series,
 Held: 11 pairs where only the picture's file name says Super Treasure Hunt, and HW26-JJM16, which a member has. Lists: handover/batch43/.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 44, 2,394 clearer titles and 597 notes
+
+Rows stay at 145,781. Titles: colours, series and years added so cars with the same name can be told apart (mostly Hot Wheels and Tomica), Asian titles cleaned, and the Super Treasure Hunt titles Rodrigo agreed, with their partners. 530 notes saying nothing separates a car from another were taken off, 67 were corrected. apply_row_fixes.py can now replace a note.
+
+Held: 12 titles of cars that members have, and the 1,595 titles from audit 2, which wait for Rodrigo's yes. Lists: handover/batch44/.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 45, 1,026 rows and 511 pictures
+
+Shelf 145,781 to 146,807. New rows, from the publish desk's batches 1 and 2: Brumm 397, ERTL 127, Tecnomodel 74, NewRay 54, Greenlight 49, WhiteBox 42 and 35 other makers. 364 have a picture, each looked at. ERTL has none, because the maker's terms forbid copying. 25 are not released, 6 are sets.
+
+147 CMC pictures from Hansecars, agreed by Rodrigo, each looked at. If anyone objects: run remove_photos.py with handover/batch45/hansecars_photos.csv. S5841 now has its right barcode.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 46, 1,009 rows and 1,217 pictures
+
+Shelf 146,807 to 147,816. New rows, from the publish desk's batches 3 to 5: Trofeu 975 (a new maker, 1:43), Hobby Japan 11, ATS Model 9, DCT 6 and 5 other makers. 34 are not released, none is a set. 195 have a picture.
+
+1,022 live rows that had no picture now have one (handover/batch46/live_pictures.csv). Every picture was looked at. Two were left out: MCG18551 (words printed across the car) and IN64-R35N-APAEXPO-TASHK25 (a shop's badge).
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 47, 1,541 rows and 145 pictures, with pull request 182
+
+Shelf 147,816 to 149,357. New rows, from the publish desk's publish_E.csv: Brekina 351, Minichamps 282, Rietze 146, Spark 145, BBR 142, Norev 98, Busch 98, Schuco 79, Vitesse 64, WSI 34 and others. 145 have a picture (Brumm and BBR), each looked at. 42 are not released, 27 are sets. 32 WSI lorries are known only from WSI's own page. Drake Collectibles is a new name in the maker list.
+
+BRU-, TRO-, BRE-, RIE- and BUSCH- in front of a number mean that another maker uses the bare number. The maker's own number is in the note of handover/batch47/rows.csv.
+
+Pull request 182 is in the same build: first page on a phone with changing photos and two buttons, the short privacy note, the light car page, search letters such as in Søren, and a loading message.
+
+Rollback: revert the pull request. It takes back both parts.
+
+## 29 Dec 2026: batch 48, 1,131 rows, 6 pictures and pull request 183 (barcodes)
+
+Shelf 149,357 to 150,488. New rows, from the publish desk's publish_F.csv: Cult Models 209, GP Replicas 131, Triple9 98, IXO 94, Top Marques 88, GT Spirit 70, Motor Max 63, WhiteBox 60 and others, nearly all 1:18. New makers: LS Collectibles, DNA Collectibles, Laudoracing, Goldvarg. 174 are not released, 3 are sets. Six DCT rows have a picture, each looked at.
+
+Barcodes, pull request 183: 14,315 to 18,324. 4,021 are new and 32 live ones are put right. The S5841 line was taken out of fixes.csv because batch 45 had already corrected it; its old barcode now goes to LS18RC027, as that line asked (handover/batch48/barcode_moved.csv).
+
+SET03 (Looksmart, batch 47) is a second row for LSSET03. Nothing was removed; Rodrigo decides.
+
+Rollback: revert the pull request. It takes back both parts.
+
+## 29 Dec 2026: batch 49, 1,371 Ebbro rows
+
+Shelf 150,488 to 151,859. Ebbro is a new maker: 1:43 mostly (1,317), from the maker's own old site and a second source each. No pictures. All count as released, 7 are sets. EBBRO- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch49/rows.csv.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 50, 1,279 Herpa rows
+
+Shelf 151,859 to 153,138. From the publish desk's publish_H.csv: 1,258 are 1:87, from Herpa's own archive and a second source each. No pictures. All count as released, 18 are sets. HER- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch50/rows.csv.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: website build, pull requests 186 and 192
+
+No catalogue change: version 31cd91728b0c, 153,138 rows. Saving a car keeps every field of the stored row (192), and the app file downloads while the form is filled in (186).
+
+Rollback: revert the pull request, or one of its two merge commits, and build again.
+
+## 29 Dec 2026: website build, pull request 189 and three old numbers
+
+No catalogue change. 57091, 57093 and 57143 are no longer old numbers of Hot Wheels cars, because Greenlight and NewRay cars have those numbers. The build stops on such a number from now on (old_numbers_in_use in builder/hosted.py).
+
+Rollback: revert the pull request, or one of its commits, and build again.
