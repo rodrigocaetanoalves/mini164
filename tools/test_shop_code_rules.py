@@ -275,5 +275,38 @@ class Job(unittest.TestCase):
             sr.SKIP_SHOPS.discard("T")
 
 
+class PrintedNumbers(unittest.TestCase):
+    """tools/printed_numbers.csv: the printed number of a row with our letters, as the catalogue session writes it."""
+
+    def setUp(self):
+        import tempfile
+        self.f = tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False, encoding="utf-8")
+        self.f.write("printed_number,our_number,maker\n18-26032YL,BBU-1826032YL,Bburago\n020190,HER-020190,Norev\n"
+                     "0024,TRO-0024,Trofeu\n99999,NOT-THERE,Herpa\n")
+        self.f.close()
+        rows = ROWS + [row("BBU-1826032YL", "Bburago", "Ferrari SF90 Stradale", "1/18", "Ferrari"),
+                       row("TRO-0024", "Trofeu", "Ford Escort RS 1600", "1/43", "Ford")]
+        self.P = sr.printed_numbers(self.f.name)
+        self.R = sr.Rules(rows, {}, {}, CAT | {"BBU-1826032YL", "TRO-0024"}, {}, self.P)
+
+    def tearDown(self):
+        os.unlink(self.f.name)
+
+    def test_the_file_gives_the_number_without_the_letters_table(self):
+        self.assertEqual(self.R.cat["BBU-1826032YL"]["bare"], "1826032YL")
+        self.assertEqual(self.R.judge(prod("Bburago 1:18 Ferrari SF90 Stradale yellow", "18-26032YL"))[:2], ("BBU-1826032YL", "P"))
+        self.assertIsNone(self.R.judge(prod("Ferrari SF90 Stradale yellow 1:18", "18-26032YL"))[0])   # maker not named
+
+    def test_a_line_for_another_maker_or_a_row_not_held_is_ignored(self):
+        self.assertNotIn("bare", self.R.cat["HER-020190"])       # the file says Norev, the row is Herpa: not used
+        self.assertNotIn("99999", self.R.bare)
+
+    def test_a_short_number_is_kept_but_never_trusted(self):
+        self.assertIsNone(self.R.judge(prod("Trofeu Ford Escort RS 1600 1:43", "0024"))[0])
+
+    def test_no_file_is_no_error(self):
+        self.assertEqual(sr.printed_numbers(self.f.name + ".none"), {})
+
+
 if __name__ == "__main__":
     unittest.main()

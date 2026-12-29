@@ -13,6 +13,7 @@ The rules (the letter is kept with every car tied):
   E  the code is in the title only
   P  the maker's bare number, for a row that carries our letters   "Herpa 020190"   is HER-020190
      (tools/maker_letters.json says which letters belong to which maker; the number alone never decides, see 2)
+     (tools/printed_numbers.csv, when it is there, gives the printed number of a row and wins over the worked-out one)
 
 Numbers that two makers share (29 Dec 2026). 73601 is an AUTOart Jaguar and MOTORMAX-73601 a Motor Max car. When
 the exact match puts a listing on the first and the listing names the maker of the second and not of the first,
@@ -37,6 +38,7 @@ read, so a tie that stops holding goes away by itself. SHOP_CODE_RULES=off switc
 rule-made rows then leave prices.json at that shop's next read. Standard library only, no network.
 """
 import collections
+import csv
 import html
 import json
 import os
@@ -241,8 +243,25 @@ def bare_number(code, letters):
     return ""
 
 
+def printed_numbers(path):
+    """tools/printed_numbers.csv (printed_number,our_number,maker) as our number -> (printed number, maker).
+    The number as the maker prints it, for rows that carry our letters. No file, or a bad one: nothing."""
+    out = {}
+    try:
+        with open(path, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if (r.get("our_number") or "").strip() and (r.get("printed_number") or "").strip():
+                    out[r["our_number"].strip()] = (r["printed_number"].strip(), (r.get("maker") or "").strip())
+    except FileNotFoundError:
+        pass
+    except Exception as ex:
+        print("shop code rules: printed numbers not read (%s)" % ex)
+        return {}
+    return out
+
+
 class Rules:
-    def __init__(self, rows, aliases, barcodes, catalogue, letters=None):
+    def __init__(self, rows, aliases, barcodes, catalogue, letters=None, printed=None):
         self.cat = {}
         self.bare = collections.defaultdict(set)       # maker's own number, without our letters -> cars
         self.pat = {}
@@ -262,6 +281,9 @@ class Rules:
             self.cat[k] = dict(maker=m, title=t, scale=sc, marque=r.get("m") or "", set=bool(r.get("k")), own=own)
             self.codes[own].add(k)
             b = bare_number(k, (letters or {}).get(m) or ())
+            pn = (printed or {}).get(k)                # tools/printed_numbers.csv wins over the worked-out number,
+            if pn and fold(pn[1]) == fold(m) and re.search(r"\d", nk(pn[0])):     # for the maker the file names only
+                b = nk(pn[0])
             if b and b != own:
                 self.cat[k]["bare"] = b
                 self.bare[b].add(k)
@@ -455,7 +477,8 @@ def _rules(catalogue):
             except Exception as ex:                   # without the table the bare numbers are simply not tried
                 print("shop code rules: no maker letters (%s)" % ex)
                 letters = {}
-            _R["r"] = Rules(rows, e.get("CAT_ALIAS") or {}, e.get("BARCODES") or {}, catalogue, letters)
+            _R["r"] = Rules(rows, e.get("CAT_ALIAS") or {}, e.get("BARCODES") or {}, catalogue, letters,
+                            printed_numbers(os.path.join(root, "tools", "printed_numbers.csv")))
         except Exception as ex:                       # a missing or bad file: the job goes on as before
             print("shop code rules OFF (%s)" % ex)
     return _R["r"]

@@ -76,6 +76,10 @@ Dry run on the lists of 25 Dec, previous prices of 28 Dec 21:43 UTC, catalogue o
 - No other row changed, no tie of the earlier rules was lost, nothing moved to "not listed".
 - About 110 of the new ties read against our titles: no wrong car in the final run. An earlier run tied a Majorette lorry carrying a Honda to our row with a Mazda; change 3's full-name check came from that. Doubtful on colour, as with the earlier rules: orange against red (GT Spirit US058), "candy blue with white top" against blue (Motor Max 79021).
 
+tools/printed_numbers.csv (printed_number,our_number,maker), when it is there, gives the printed number of a row and wins over the worked-out one. A line is used only when our_number is a live row and maker is that row's maker. No file is no error. Checked against the 2,300 lines of draft 219 with its catalogue: all 2,300 are read as written, and each equals the worked-out number.
+
+Run again on 29 Dec after the rebase on main 6a410144f, previous prices the saved file of 13:17 UTC (35aad3931), lists of 25 Dec: rules off 99,347 rows and 41,677 cars, this branch 133,882 rows and 53,756 cars. 99,342 rows kept, 34,540 added, 5 released (the same five as above).
+
 Limits of this part:
 - The bare number is worked out from the code with the letters table, only for the maker the letters belong to. A row whose code is not letters, then a hyphen or a digit, is not covered.
 - Four-digit numbers (Eligor 1077, One Model 1006) are too short for any rule here and stay unmatched.
