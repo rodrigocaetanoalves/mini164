@@ -21,7 +21,7 @@ const OTHERS = [{ n: "MGT00024", br: "MINI GT", b: 24 }, { n: "MGT00545", br: "M
 const ALL = LINES.map(l => ({ n: l.ours, br: l.maker })).concat(OTHERS);
 
 test("the file and the letters in the app agree", () => {
-  assert.equal(LINES.length, 2300);
+  assert.equal(LINES.length, 5752);
   const fromFile = {}; for (const l of LINES) { const i = l.ours.indexOf("-"); assert.equal(l.ours.slice(i + 1), l.printed, l.ours); fromFile[l.ours.slice(0, i)] = l.maker; }
   assert.deepEqual(LETTERS, Object.fromEntries(Object.entries(fromFile).sort()));
 });
