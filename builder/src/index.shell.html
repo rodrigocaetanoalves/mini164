@@ -3145,15 +3145,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     for(const k of await box.keys()) if(k.url.includes(start)) await box.delete(k);
     await box.put(key, new Response(body));
   }
-  /* The small app file, 0.45 MB. If nothing arrives for eight seconds the download is stopped and the
-     whole file loads instead. A slow line that keeps moving is left alone: the whole file is ten
-     times the size. */
-  async function fetchCore(){
+  /* A file fetched ahead. If nothing arrives for eight seconds the download is stopped, and the whole
+     file is asked for again in the usual way. A slow line that keeps moving is left alone. */
+  async function fetchMoving(url, how){
     const stop = new AbortController(); let t;
     const wait = () => { clearTimeout(t); t = setTimeout(() => stop.abort(), 8000); };
     try{
       wait();
-      const res = await fetch(CORE_URL, {signal: stop.signal});
+      const res = await fetch(url, {...how, signal: stop.signal});
       if(!res.ok) return null;
       const from = res.body.getReader(), parts = [];
       for(;;){
@@ -3180,7 +3179,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         new Promise(r => setTimeout(() => r(null), 4000))]);
       if(code === null) return "";
       if(!code){
-        code = await checked(await fetchCore(), coreVer());
+        code = await checked(await fetchMoving(CORE_URL), coreVer());
         if(code) putKept(cat[0], "/p/core-", CORE_URL, code).catch(() => {});
       }
       if(code) window.__M164_CAT = cat[1];
@@ -3211,7 +3210,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   let early = null;
   function fetchEarly(){
     if(early || appReady || typeof APP_URL !== "string" || !APP_URL || (navigator.connection || {}).saveData) return;
-    early = keptApp().then(k => k || fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.text() : "")).catch(() => "");
+    early = keptApp().then(k => k || fetchMoving(APP_URL, {priority:"low"})).catch(() => "");   // turned into text only when it runs
   }
   let appReady = null;
   function fetchAppOnce(code){
@@ -3260,6 +3259,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     appReady = (async () => {
       let last = null, code = await (early || keptApp());
       early = null;
+      if(code && code.text) code = await code.text().catch(() => "");
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
         try{ const c = code; code = ""; await fetchAppOnce(c); setTimeout(keepApp, 8000); return; }

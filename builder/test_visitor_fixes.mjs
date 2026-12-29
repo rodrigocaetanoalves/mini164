@@ -45,11 +45,35 @@ test("first page on a phone: 24 different photos, one short note, and signing ou
   assert.match(cut(shell, "function showGate(which){", "gatetabs"), /classList\.remove\("m164choose"\)/);
 });
 
+/* o.stall: "answer" none comes, "body" it starts and hangs, "slow" it keeps moving for longer than the limit in all. Clock 100 times faster. */
+const early = (o = {}) => {
+  const seen = { asked: [], stopped: 0, ran: [] };
+  const src = cut(shell, "  async function fetchMoving(", "  async function keptApp(") + cut(shell, "  let early = null;", "  let appReady = null;")
+    + "let appReady = null, attempt = 0; const fetchAppOnce = async c => { ran.push(c || \"asked again\"); };"
+    + cut(shell, "  function loadApp(){", "  /* If it cannot be fetched at all");
+  const get = async (u, how) => { seen.asked.push([u, how.priority]);
+    if (o.offline) throw new Error("offline");
+    const end = new Promise((_, no) => how.signal.addEventListener("abort", () => { seen.stopped++; no(new Error("stopped")); })); end.catch(() => {});
+    if (o.stall === "answer") await end;
+    let n = 0; const text = "application";
+    return new Response(new ReadableStream({ pull: async c => { if (o.stall === "body" && n) return end; if (o.stall === "slow") await new Promise(f => setTimeout(f, 12));
+      n < text.length ? c.enqueue(Buffer.from(text[n++])) : c.close(); } }, { highWaterMark: 0 }), { status: o.status || 200 }); };
+  const f = new Function("keptApp", "navigator", "fetch", "APP_URL", "ran", "keepApp", "window", "dropKept", "setTimeout", src + "; return { fetchEarly, loadApp };")
+    (async () => o.kept || "", { connection: { saveData: !!o.saveData } }, get, "p/app.js", seen.ran, () => {}, {}, () => {}, (fn, ms) => setTimeout(fn, ms / 100));
+  return { ...f, ...{ seen } };
+};
 test("early download: once only, never for people who save data, and a failure is harmless", async () => {
-  const src = cut(shell, "  let early = null;", "  let appReady = null;");
-  const run = (nav, fail) => { let n = 0; const f = new Function("keptApp", "navigator", "fetch", "APP_URL", "appReady", src + "; return () => { fetchEarly(); return early; };")
-    (async () => "", nav, async () => { n++; if (fail) throw new Error("offline"); return { ok: true, text: async () => "app" }; }, "p/app.js", null); return [f, () => n]; };
-  let [f, n] = run({}); f(); assert.equal(await f(), "app"); assert.equal(n(), 1);
-  [f, n] = run({ connection: { saveData: true } }); assert.equal(f(), null); assert.equal(n(), 0);
-  [f, n] = run({}, true); assert.equal(await f(), "");
+  let e = early(); e.fetchEarly(); e.fetchEarly(); await e.loadApp();
+  assert.deepEqual(e.seen, { asked: [["p/app.js", "low"]], stopped: 0, ran: ["application"] });
+  e = early({ kept: "kept copy" }); e.fetchEarly(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [0, ["kept copy"]]);
+  e = early({ saveData: true }); e.fetchEarly(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [0, ["asked again"]]);
+  for (const o of [{ offline: true }, { status: 404 }]) { e = early(o); e.fetchEarly(); await e.loadApp(); assert.deepEqual(e.seen.ran, ["asked again"]); }
+});
+test("early download that stalls: stopped, and signing in asks for the file again; a slow one is left to finish", { timeout: 5000 }, async () => {
+  for (const stall of ["answer", "body"]) {
+    const e = early({ stall }); e.fetchEarly(); await e.loadApp();
+    assert.deepEqual([e.seen.stopped, e.seen.ran], [1, ["asked again"]]);
+  }
+  const from = Date.now(), e = early({ stall: "slow" }); e.fetchEarly(); await e.loadApp();
+  assert.ok(Date.now() - from > 100); assert.deepEqual([e.seen.stopped, e.seen.ran], [0, ["application"]]);
 });
