@@ -5983,6 +5983,17 @@ const STORE_KEY = "minigt-garage-v1";
 
 const EDIT_FIELDS = ["o","q","c","pd","pa","pc","v","va","vc","x","xn","cp","bcs","w","mx","src","note","t","br","m","b","user","bs","cb"];
 
+/* WHAT A STORED ROW HOLDS THAT THIS PAGE DOES NOT EDIT (order details, a date, a field a newer app wrote).
+   A save sends the whole row, so these are kept here and go back with it. A field in EDIT_FIELDS is never
+   kept: when a member clears it, it goes. On a catalogue car the car's own facts are not the member's. */
+const KEPT = new Map(), CAR_FACTS = ["s","sh","e","i","k","xc"];
+function keepRest(n, body){
+  const x = {};
+  for(const k of Object.keys(body || {}))
+    if(k !== "n" && !EDIT_FIELDS.includes(k) && (body.user || !CAR_FACTS.includes(k))) x[k] = body[k];
+  if(Object.keys(x).length) KEPT.set(n, Object.assign(KEPT.get(n) || {}, x));
+}
+
 let EDITS = {patches:{}, added:[], removed:[]};
 let dirty = false, editMode = false;
 let DB = null, syncState = "local";      
@@ -6228,6 +6239,9 @@ function applyEdits(){
   reindex();
   
 
+  for(const row of EDITS.added) if(row && row.n) keepRest(row.n, row);
+  for(const [n,p] of Object.entries(EDITS.patches)) keepRest(n, p);
+  for(const [n,x] of KEPT){ const d=byNum.get(n); if(d) Object.assign(d,x); }
   for(const row of EDITS.added){ if(row && row.n) ensureRow(row.n, row); }
   for(const [n,p] of Object.entries(EDITS.patches)){ const d=byNum.get(n)||(typeof variantRowFor==="function"?variantRowFor(n):null); if(d) Object.assign(d,p); }
   for(const n of EDITS.removed){
@@ -6240,7 +6254,7 @@ function applyEdits(){
 
  
 function bodyOf(d){
-  const b={};
+  const b=Object.assign({}, KEPT.get(d.n));
   for(const k of EDIT_FIELDS) if(d[k]!==undefined && d[k]!==null && d[k]!=="") b[k]=d[k];
   if(d.o===0) b.o=0;
   return b;
@@ -6766,6 +6780,7 @@ function openForm(d){
 }
 
 function removeUserRow(n){
+  KEPT.delete(n);
   const i=DATA.findIndex(r=>r.n===n); if(i>-1) DATA.splice(i,1);
   byNum.delete(n);
   EDITS.added = EDITS.added.filter(r=>r.n!==n);
@@ -6955,6 +6970,7 @@ async function saveChanges(){
       if(k==="q" && now === (d.o?1:0) && blank(was)) continue;
       if(JSON.stringify(now===undefined?null:now) !== JSON.stringify(was===undefined?null:was)) diff[k]=now;
     }
+    Object.assign(diff, KEPT.get(d.n));
     if(Object.keys(diff).length) ledger.patches[d.n]=diff;
   }
   const out = {
