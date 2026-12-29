@@ -4054,7 +4054,7 @@ function card(d,idx){
   ovl.push(scalePill(d));
   
 
-  if(d.cyr) ovl.push(`<span class="pill p-note" title="The year of the car itself, as the maker names it. Not the year this model was sold.">car ${d.cyr}</span>`);
+  if(d.cyr) ovl.push(`<span class="pill p-note" title="The year of the real car, not the year this model was sold.">car ${d.cyr}</span>`);
   if(d.fs) ovl.push(`<span class="pill p-pre" title="not a release date: the month a UK shop first listed it">~${String(d.fs).slice(0,4)}</span>`);
   const foot=[...ovl,...pills];
 
@@ -5144,7 +5144,7 @@ function openCard(i){
   const MON=["","January","February","March","April","May","June","July",
              "August","September","October","November","December"];
   if(d.yr) rows.push(["Released",(d.mo?MON[d.mo]+" ":"")+d.yr]);
-  if(d.cyr) rows.push(["The car",`${d.cyr} <span class='est'>the year of the car itself, as the maker names it, not the year this model was sold</span>`]);
+  if(d.cyr) rows.push(["The car",`${d.cyr} <span class='est'>the year of the real car, not the year this model was sold</span>`]);
   if(d.eta && !d.s){
     const QN={Q1:"January to March",Q2:"April to June",Q3:"July to September",Q4:"October to December"};
     const m=String(d.eta).match(/^(Q[1-4])\s+(\d\d)$/);
