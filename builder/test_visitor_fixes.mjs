@@ -44,3 +44,12 @@ test("first page on a phone: 24 different photos, one short note, and signing ou
   assert.equal(shell.split('id="gatenoteshort"').length, 2); assert.match(shell, /You can make it private at any time\.<\/span><\/p>/);
   assert.match(cut(shell, "function showGate(which){", "gatetabs"), /classList\.remove\("m164choose"\)/);
 });
+
+test("early download: once only, never for people who save data, and a failure is harmless", async () => {
+  const src = cut(shell, "  let early = null;", "  let appReady = null;");
+  const run = (nav, fail) => { let n = 0; const f = new Function("navigator", "fetch", "APP_URL", "appReady", src + "; return () => { fetchEarly(); return early; };")
+    (nav, async () => { n++; if (fail) throw new Error("offline"); return { ok: true, arrayBuffer: async () => 1 }; }, "p/app.js", null); return [f, () => n]; };
+  let [f, n] = run({}); f(); await f(); assert.equal(n(), 1);
+  [f, n] = run({ connection: { saveData: true } }); assert.equal(f(), null); assert.equal(n(), 0);
+  [f, n] = run({}, true); assert.equal(await f(), undefined);
+});

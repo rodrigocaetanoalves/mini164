@@ -3047,6 +3047,15 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     return typeof f === "function" ? f(...args) : undefined;
   }});
 
+  /* The app file (4.4 MB) starts downloading while somebody fills in the form, not after they
+     press the button: on a slow phone that is most of the wait (measured
+     29 Dec 2026). It is only fetched here, never run. loadApp() then finds it in the browser's
+     own store. Low priority, not for people who save data, and a failure changes nothing. */
+  let early = null;
+  function fetchEarly(){
+    if(early || appReady || typeof APP_URL !== "string" || !APP_URL || (navigator.connection || {}).saveData) return;
+    early = fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.arrayBuffer() : null).catch(() => {});
+  }
   let appReady = null;
   function fetchAppOnce(){
     return new Promise((done, fail) => {
@@ -3089,6 +3098,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
       let last = null;
+      if(early) await early;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
         try{ await fetchAppOnce(); return; }
@@ -3532,8 +3542,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     g("gatetabs").onclick = e => {
       const b = e.target.closest("button[data-tab]"); if(b) showGate(b.dataset.tab);
     };
-    g("gatenew").onclick = () => showGate("up");
-    g("gateold").onclick = () => showGate("in");
+    g("gatenew").onclick = () => { fetchEarly(); showGate("up"); };
+    g("gateold").onclick = () => { fetchEarly(); showGate("in"); };
+    g("gateform").addEventListener("input", fetchEarly);
+    g("gatetabs").addEventListener("click", fetchEarly);
     g("gateforgot").onclick = () => showGate("forgot");
     g("gateback").onclick  = () => showGate("in");
     g("gateresend").onclick = async () => {
