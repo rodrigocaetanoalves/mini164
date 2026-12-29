@@ -20,6 +20,14 @@ workflow can keep them when this fails.
   3. Main moved between the fetch and the push: all of it again on the newer main, up to TRIES times.
      Never forced.
 
+Two stated limits (tests report_8 and report_9):
+  - A link put right on main while today read the old link: main's row stays whole, its stock too. Today
+    may have found the old page sold out, or back in stock; that is the page main has just said is not
+    the car's. The next read uses the right link and settles it.
+  - A shop read again on the same day with exactly the same result looks like a shop that was not read
+    (same rows, same "checked" date), so a price changed by hand on main in between stays until a read
+    finds anything different in that shop. Then today's read wins as usual.
+
 It ends with an error when the read could not be saved. Test: python3 tools/test_save_prices.py
 """
 import argparse
