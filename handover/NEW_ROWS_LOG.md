@@ -11003,3 +11003,11 @@ Rows stay at 145,781. Titles: colours, series and years added so cars with the s
 Held: 12 titles of cars that members have, and the 1,595 titles from audit 2, which wait for Rodrigo's yes. Lists: handover/batch44/.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 45, 1,026 rows and 511 pictures
+
+Shelf 145,781 to 146,807. New rows, from the publish desk's batches 1 and 2: Brumm 397, ERTL 127, Tecnomodel 74, NewRay 54, Greenlight 49, WhiteBox 42 and 35 other makers. 364 have a picture, each looked at. ERTL has none, because the maker's terms forbid copying. 25 are not released, 6 are sets.
+
+147 CMC pictures from Hansecars, agreed by Rodrigo, each looked at. If anyone objects: run remove_photos.py with handover/batch45/hansecars_photos.csv. S5841 now has its right barcode.
+
+Rollback: revert the pull request.
