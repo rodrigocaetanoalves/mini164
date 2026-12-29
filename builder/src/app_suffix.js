@@ -6249,6 +6249,28 @@ function ensureRow(n, body){
   }
   return d;
 }
+/* WHICH CAR A WRITTEN NUMBER MEANS (29 Dec 2026), for the spreadsheet import and the emailed orders.
+   A car this member already has stays the answer, on its own row, also when that row is hidden now.
+   After that: a car on show, then the car a retired number leads to, then a version inside an entry.
+   A hidden row nobody here holds is never the answer. null means that the member has to pick. */
+function carForNumber(n){
+  let k = String(n == null ? "" : n);
+  for(let step = 0; step < 5; step++){
+    const d = byNum.get(k);
+    if(d && !heldBack(d)) return d;
+    const to = typeof CAT_ALIAS === "object" && CAT_ALIAS && CAT_ALIAS[k];
+    if(to && typeof to === "string"){ k = to; continue; }
+    return d && d.vof ? d : null;
+  }
+  return null;
+}
+/* "1969" in a line is far more often a year than a catalogue number. A few makers do number that way
+   (Siku 1941), so it counts only when the same line also names that car's maker. */
+function onlyAYear(n, d, line){
+  if(!/^(19|20)[0-9][0-9]$/.test(String(n).trim())) return false;
+  const text = " " + plainWords(line) + " ";
+  return !brandsOf(d).concat(d.br || []).map(plainWords).some(b => b && text.includes(" " + b + " "));
+}
 let BASE_BY = null, _appliedOnce = false;
 function applyEdits(){
   
@@ -13626,6 +13648,7 @@ function variantFocus(d, quiet){
   const toGBP = (v, c) => { if(v == null) return undefined; if(!c || c === "GBP") return +(+v).toFixed(2);
     const r = (typeof RATES === "object" && RATES.rates && RATES.rates[c]) || null; return r ? +(v / r).toFixed(2) : +(+v).toFixed(2); };
   const LANG_RE = /\b(german|swedish|hungarian|chinese|japanese|french|italian|spanish|english|korean|thai|dutch|polish|czech|danish|finnish|norwegian|portuguese|arabic|turkish|greek|russian)\b[^\]]*\b(?:blister|packaging|card|box)/i;
+  const carFor = n => carForNumber(n) || (byNum.has(n) ? null : variantRowFor(n));   // the last: a version not opened yet
   const rowFor = n => (typeof byNum !== "undefined" && byNum.get(n)) || (typeof variantRowFor === "function" ? variantRowFor(n) : null);
 
   /* ---------- fuzzy name match against the catalogue the page already holds ---------- */
@@ -13634,12 +13657,13 @@ function variantFocus(d, quiet){
   let IDX = null;
   function index(){
     if(IDX) return IDX;
-    IDX = [];
+    IDX = []; const own = [];       // a hidden row this member holds goes first: on equal names it is the one meant
     for(const d of (typeof DATA !== "undefined" ? DATA : [])){
-      if(!d || !d.n || d.user) continue;
+      if(!d || !d.n || d.user || (d.hid && !d.vof && heldBack(d))) continue;
       const brand = toks((d.bs && d.bs.join(" ")) || d.br || "");
-      IDX.push({ n: d.n, t: new Set(toks((d.t || "") + " " + (d.m || ""))), b: new Set(brand) });
+      (d.hid && !d.vof ? own : IDX).push({ n: d.n, t: new Set(toks((d.t || "") + " " + (d.m || ""))), b: new Set(brand) });
     }
+    if(own.length) IDX = own.concat(IDX);
     return IDX;
   }
   function fuzzy(name, limit){
@@ -13709,7 +13733,13 @@ function variantFocus(d, quiet){
     for(const im of imps){
       im.lines = (lines || []).filter(l => l.import_id === im.id);
       for(const l of im.lines){
-        if(l.matched_car_number && !rowFor(l.matched_car_number)) { l.matched_car_number = null; l.confidence = null; l.match_method = null; }
+        if(l.matched_car_number){
+          const was = l.matched_car_number, chosen = l.match_method === "user" || l.match_method === "order";
+          let d = carFor(was);
+          if(d && !chosen && onlyAYear(was, d, l.raw_name)) d = null;
+          if(!d){ l.matched_car_number = null; l.confidence = null; l.match_method = null; }
+          else if(d.n !== was){ l.matched_car_number = d.n; l._dirty = true; }
+        }
         if(!l.matched_car_number){
           const f = fuzzy(l.raw_name, 1)[0];
           if(f && f.conf >= 0.5 && f.hits >= 2){ l.matched_car_number = f.n; l.confidence = f.conf; l.match_method = "name"; l._dirty = true; }
@@ -13802,7 +13832,7 @@ function variantFocus(d, quiet){
       if(!e.target.closest(".invsearch")) return;
       const q = e.target.value.trim(), res = e.target.parentNode.querySelector(".invres");
       if(q.length < 2){ res.innerHTML = ""; return; }
-      const exact = rowFor(q.toUpperCase()) || rowFor(q);
+      const exact = carFor(q.toUpperCase()) || carFor(q);
       const hits = (exact ? [{ n: exact.n }] : []).concat(fuzzy(q, 8).filter(h => !exact || h.n !== exact.n)).slice(0, 8);
       res.innerHTML = hits.map(h => { const d = rowFor(h.n); return d ? `<button type="button" class="iconbtn invhit" data-n="${esc(d.n)}">${esc(d.n)}, ${esc(d.t || "")}</button>` : ""; }).join("") || `<p class="hint">Nothing found.</p>`;
     };
