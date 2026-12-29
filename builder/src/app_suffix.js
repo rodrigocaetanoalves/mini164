@@ -3287,6 +3287,22 @@ function deconfuse(t){
   return s ? s.replace(_CONFUSE_RE, c => _CONFUSE[c]) : s;
 }
 
+/* OLD NUMBERS (29 Dec 2026). When a car's number changes, CAT_ALIAS keeps the old one, and a member may
+   well type it from the box or an old list. Typed whole, with or without its marks ("64442-A-01",
+   "64442a01"), it finds the car under its number of today. Old number without marks -> numbers of today. */
+let _oldNums = null;
+function oldNumberCars(typed){
+  if(typeof CAT_ALIAS !== "object" || !CAT_ALIAS) return null;
+  if(!_oldNums || _oldNums.of !== CAT_ALIAS){
+    const m = new Map();
+    for(const k in CAT_ALIAS){
+      const a = deconfuse(k.toLowerCase()).replace(/[^a-z0-9]/g, ""); if(!a) continue;
+      const have = m.get(a); have ? have.add(CAT_ALIAS[k]) : m.set(a, new Set([CAT_ALIAS[k]]));
+    }
+    _oldNums = {of: CAT_ALIAS, m};
+  }
+  return _oldNums.m.get(typed) || null;
+}
 let _qPlan = null;
 function queryPlan(){
   if(_qPlan && _qPlan.raw === q && _qPlan.n === DATA.length) return _qPlan;
@@ -3315,7 +3331,8 @@ function queryPlan(){
   const plan = {raw: q, n: DATA.length, ql, code: null, canon, qa,
                  
                 barcode: /^[0-9]{8,14}$/.test(qa) ? qa.replace(/^0+/, "") : null,
-                numSearch: qa.length >= 4};
+                numSearch: qa.length >= 4,
+                kept: oldNumberCars(qa)};
   if(code){
     const want = +code[2];
     plan.code = {want, pre: code[1] || null,
@@ -3360,6 +3377,7 @@ function matchesQ(d){
   if(!q) return true;
   const P = queryPlan(), ql = P.ql;
   if(P.cars && P.cars.has(d)) return true;
+  if(P.kept && P.kept.has(d.n)) return true;
   if(_verHostMatch(P, d)) return true;
   if(P.code){
     const want = P.code.want, pre = P.code.pre;
