@@ -11,7 +11,7 @@ const APP = cut(app, "const EDIT_FIELDS", "const byNum") + cut(app, "const byNum
 const SHELL = cut(shell, "  function loadSession(){", "  function saveSession(s){") + cut(shell, "  function saveSession(s){", "  /* ---------- account actions") + cut(shell, "  async function signOutNow(){", "  async function sendReset") + cut(shell, "  async function getUser(){", "  /* PAYWALL (draft). Calls one")
   + cut(shell, "  const adapter = {", "  /* ---------- preferences") + cut(shell, "  async function healAliases(rows){", "  /* An order is a purchase");
 const LOAD = cut(shell, "    EDITS = {patches:{}, added:[], removed:[]};\n", "    if(_notInThisBuild.length){");
-const BOOT = cut(shell, "    sess = loadSession();\n    if(!sess){", "  /* WHOSE NAME AND FACE");
+const BOOT = '    let welcome = "";\n' + cut(shell, "    sess = loadSession();\n    if(!sess){", "  /* WHOSE NAME AND FACE");
 
 /* The account: rows by number. `net` can be told to fail. */
 async function page(rows, { alias = {}, ask = () => true, net = {} } = {}) {

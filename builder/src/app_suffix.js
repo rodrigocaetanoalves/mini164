@@ -21,9 +21,39 @@ function moneyBox(v){
   if(!Number.isFinite(n)) return "";
   return (n * rateFor(CUR)).toFixed(2);
 }
+/* WHAT A TYPED AMOUNT MEANS (29 Dec 2026). The money boxes were type="number", which in most
+   browsers drops a comma as it is typed: 6,99 was saved as 699. They are text boxes now and every
+   one is read here. 6,99 and 6.99 are both 6.99; 1,234.56 and 1.234,56 are both 1234.56.
+   undefined is an empty box. NaN is anything that could be read two ways (1,234) or is not a
+   price: moneyRefused() says so and nothing is saved. A number already stored passes unchanged. */
+function moneyTyped(v){
+  if(v==null) return undefined;
+  if(typeof v === "number") return v;
+  const s = String(v).normalize("NFKC").replace(/\p{Sc}/gu, "").replace(/[\u2019']/g, " ").trim().replace(/\s+/g, " ");
+  if(s==="") return String(v).trim()==="" ? undefined : NaN;
+  if(/^\d+$/.test(s)) return +s;
+  let m = /^(\d*)[.,](\d*)$/.exec(s);
+  if(m && (m[1] || m[2]))                                    // one mark: pence, unless it could be thousands
+    return (m[2].length===3 && !/^0*$/.test(m[1])) ? NaN : +((m[1]||"0") + "." + (m[2]||"0"));
+  m = /^(\d{1,3}(?:([., ])\d{3})(?:\2\d{3})*|\d{1,2}(?:,\d{2})*,\d{3})(?:([.,])(\d{1,2}))?$/.exec(s);
+  if(!m || (m[3] && m[1].includes(m[3]))) return NaN;        // thousands, and pence after the other mark
+  return +(m[1].replace(/[., ]/g, "") + "." + (m[4] || "0"));
+}
+const MONEY_UNCLEAR = "That price is not clear, so it was not saved. Type it like 6.99 or 1234.56";
+function moneyRefused(el){                                   // true, with a message, when a box cannot be read
+  if(!el) return false;
+  const bad = el.value !== el.defaultValue && Number.isNaN(moneyTyped(el.value));
+  if(bad){ el.setAttribute("aria-invalid", "true"); if(typeof toast === "function") toast(MONEY_UNCLEAR, "bad", 6000); }
+  else el.removeAttribute("aria-invalid");
+  return bad;
+}
+function moneyAllClear(root){                                // before a Save button saves anything
+  const bad = [...root.querySelectorAll("input[data-money]")].filter(moneyRefused);
+  if(bad.length) bad[0].focus();
+  return !bad.length;
+}
 function moneyFromBox(v){
-  if(v==null || String(v).trim()==="") return undefined;
-  const n = +v;
+  const n = moneyTyped(v);
   if(!Number.isFinite(n)) return undefined;
   return +(n / rateFor(CUR)).toFixed(2);
 }
@@ -59,7 +89,8 @@ function clearWorthTyped(rec){
 function setPaidTyped(rec, typed){
   if(!rec) return;
   if(typed==null || String(typed).trim()===""){ clearPaidTyped(rec); return; }
-  const n = +typed;
+  const n = moneyTyped(typed);
+  if(Number.isNaN(n)) return;                                // unclear: what was there stays
   if(!Number.isFinite(n) || n<0){ clearPaidTyped(rec); return; }
   rec.pa = n;
   rec.pc = CUR;
@@ -68,7 +99,8 @@ function setPaidTyped(rec, typed){
 function setWorthTyped(rec, typed){
   if(!rec) return;
   if(typed==null || String(typed).trim()===""){ clearWorthTyped(rec); return; }
-  const n = +typed;
+  const n = moneyTyped(typed);
+  if(Number.isNaN(n)) return;
   if(!Number.isFinite(n) || n<0){ clearWorthTyped(rec); return; }
   rec.va = n;
   rec.vc = CUR;
@@ -2207,6 +2239,7 @@ function emptyState(){
     icon='<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>';
     head=`No car called \u201c${esc(q.trim())}\u201d`;
     body=`Nothing in ${esc(where)} matches that name or number.`;
+    if(v==="own"||v==="order"||v==="want"||v==="dupe") acts.push(act("Search the catalogue","dir"));
     acts.push(act("Clear the search","q"));
     if(fs.filter(f=>f.k!=="q").length) acts.push(act("Clear the filters too","all"));
     if(brand!=="__all") acts.push(act("Look in every catalogue","brand"));
@@ -5459,8 +5492,8 @@ function copyRow(cp, i){
       <select class="c_cond">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>opt(c,c||"condition?",cp.c===c)).join("")}
       </select>
-      <input class="c_paid" type="number" min="0" step="0.01" placeholder="paid in ${CUR}" title="in ${CUR}" value="${moneyPaidBox(cp)}">
-      <input class="c_val" type="number" min="0" step="0.01" placeholder="worth in ${CUR}" title="in ${CUR}" value="${moneyWorthBox(cp)}">
+      <input class="c_paid" type="text" inputmode="decimal" autocomplete="off" data-money placeholder="paid in ${CUR}" title="in ${CUR}" value="${moneyPaidBox(cp)}">
+      <input class="c_val" type="text" inputmode="decimal" autocomplete="off" data-money placeholder="worth in ${CUR}" title="in ${CUR}" value="${moneyWorthBox(cp)}">
       <button class="rm" title="Remove this copy">×</button>
     </div>
     <div class="datepaid"><label>Date paid <input class="c_date" type="date" min="2015-01-01" max="${new Date().toISOString().slice(0,10)}" value="${esc(cp.pdt||"")}"></label><span>optional, and it helps collector values</span></div>
@@ -5490,7 +5523,7 @@ function collectionPanel(d){
       </div>
       <div class="fields" style="margin-top:10px">
         <div><label>Most you would pay</label>
-          <input id="p_max" type="number" step="0.01" min="0" value="${d.mx!=null?(d.mx*rateFor(CUR)).toFixed(2):""}" placeholder="leave blank for market value"><span class="sub" style="font-size:11px;color:var(--tx3)">in ${CUR}</span></div>
+          <input id="p_max" type="text" inputmode="decimal" autocomplete="off" data-money value="${d.mx!=null?(d.mx*rateFor(CUR)).toFixed(2):""}" placeholder="leave blank for market value"><span class="sub" style="font-size:11px;color:var(--tx3)">in ${CUR}</span></div>
       </div>
     </div>
     <div id="detail" style="${d.o?"":"display:none"}">
@@ -5592,6 +5625,7 @@ function wirePanel(d){
   g("copies").addEventListener("change", e=>{
     const row=e.target.closest(".copy"); if(!row) return;
     const i=+row.dataset.i;
+    if(e.target.matches("[data-money]") && moneyRefused(e.target)) return;
     if(e.target.classList.contains("c_cond")) cps[i].c=e.target.value;
     if(e.target.classList.contains("c_paid")) setPaidTyped(cps[i], e.target.value);
     if(e.target.classList.contains("c_val"))  setWorthTyped(cps[i], e.target.value);
@@ -5599,6 +5633,7 @@ function wirePanel(d){
   });
 
   g("p_save").onclick=()=>{
+    if(!moneyAllClear(document.getElementById("cpanel") || document)) return;
     const clean=cps.map(c=>{
       const r=keepCopy(c);
       r.c=c.c||"";
@@ -5617,7 +5652,7 @@ function wirePanel(d){
       src: g("p_src").value.trim()||undefined,
       note: g("p_note").value.trim()||undefined,
       w: o?0:w,                                   
-      mx: (o||!g("p_max")||g("p_max").value==="")?undefined
+      mx: (o||!g("p_max")||g("p_max").value.trim()==="")?undefined
            : (!mxEdited && d.mx!=null ? d.mx : moneyFromBox(g("p_max").value))   
     });
     if(d.k && (d.parts||[]).length){
@@ -6653,8 +6688,8 @@ function formHTML(d){
       <label>Condition</label><select id="f_c">
         ${["","SEALED","MINT","GOOD","FAIR"].map(c=>`<option ${d&&d.c===c?"selected":""} value="${c}">${c||"not recorded"}</option>`).join("")}
       </select>
-      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="number" min="0" step="0.01" value="${d?moneyPaidBox(paidSource(d)):""}" placeholder="0.00">
-      <label>Market value, each (in ${CUR})</label><input id="f_v" type="number" min="0" step="0.01" value="${d&&(worthSource(d).va!=null||(d.user&&d.v)|| (cpList(d)&&worthSource(d)!==d))?moneyWorthBox(worthSource(d)):""}" placeholder="0.00">
+      <label>Price paid, this purchase (in ${CUR})</label><input id="f_pd" type="text" inputmode="decimal" autocomplete="off" data-money value="${d?moneyPaidBox(paidSource(d)):""}" placeholder="0.00">
+      <label>Market value, each (in ${CUR})</label><input id="f_v" type="text" inputmode="decimal" autocomplete="off" data-money value="${d&&(worthSource(d).va!=null||(d.user&&d.v)|| (cpList(d)&&worthSource(d)!==d))?moneyWorthBox(worthSource(d)):""}" placeholder="0.00">
       <label>Variant</label><input id="f_x" value="${v("x")}" placeholder="chase, blister, error…">
     </div>
     <div class="formrow">
@@ -6710,10 +6745,10 @@ function openForm(d){
             ? d.pd
             : (g("f_pd").value===""?null:moneyFromBox(g("f_pd").value))),
     pa: !d
-        ? (g("f_pd").value===""?undefined:+g("f_pd").value)
+        ? (g("f_pd").value===""?undefined:moneyTyped(g("f_pd").value))
         : (!pdEdited || (paidSource(d) && paidSource(d)!==d)
             ? d.pa
-            : (g("f_pd").value===""?undefined:+g("f_pd").value)),
+            : (g("f_pd").value===""?undefined:moneyTyped(g("f_pd").value))),
     pc: !d
         ? (g("f_pd").value===""?undefined:CUR)
         : (!pdEdited || (paidSource(d) && paidSource(d)!==d)
@@ -6725,10 +6760,10 @@ function openForm(d){
             ? d.v
             : (g("f_v").value===""?(d.user?0:d.v):moneyFromBox(g("f_v").value))),
     va: !d
-        ? (g("f_v").value===""?undefined:+g("f_v").value)
+        ? (g("f_v").value===""?undefined:moneyTyped(g("f_v").value))
         : (!vEdited || (worthSource(d) && worthSource(d)!==d)
             ? d.va
-            : (g("f_v").value===""?undefined:+g("f_v").value)),
+            : (g("f_v").value===""?undefined:moneyTyped(g("f_v").value))),
     vc: !d
         ? (g("f_v").value===""?undefined:CUR)
         : (!vEdited || (worthSource(d) && worthSource(d)!==d)
@@ -6750,6 +6785,8 @@ function openForm(d){
     cb: g("f_cb").value.trim()||undefined
   });
   g("f_save").onclick = () => {
+    if(!moneyAllClear($("#modal"))) return;
+    g("f_pd").value = g("f_pd").value.trim(); g("f_v").value = g("f_v").value.trim();
     const f = readForm();
     if(!f.t){ alert("Give the car a name."); return; }
     if(!d){
@@ -13112,7 +13149,7 @@ function _bvPaidBoxes(r, key){
     else if(!usedRow && rowPd){ val = moneyPaidBox(r); usedRow = true; }
     const lab = cps.length > 1 ? "Copy " + (i + 1) : "Paid";
     return '<label style="display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--tx3)">' + lab +
-      ' <input class="vpd" type="number" min="0" step="0.01" inputmode="decimal" placeholder="paid in ' + esc(CUR) + '" value="' + esc(val) + '" data-vk="' + esc(key) + '" data-i="' + i +
+      ' <input class="vpd" type="text" inputmode="decimal" autocomplete="off" data-money placeholder="paid in ' + esc(CUR) + '" value="' + esc(val) + '" data-vk="' + esc(key) + '" data-i="' + i +
       '" aria-label="Price paid in ' + esc(CUR) + (cps.length > 1 ? ", copy " + (i + 1) : "") + '" title="in ' + esc(CUR) + '" style="width:84px"></label>';
   }).join("");
 }
@@ -13164,7 +13201,8 @@ function variantPrice(key, i, val){
     ch.pd = undefined; ch.pa = undefined; ch.pc = undefined;
   }
   const s = String(val == null ? "" : val).trim();
-  if(s === "" || !isFinite(+s) || +s < 0) clearPaidTyped(cps[i]); else setPaidTyped(cps[i], s);
+  if(Number.isNaN(moneyTyped(s))) return;
+  setPaidTyped(cps[i], s);
   ch.cp = cps; ch.q = cps.length;
   patch(d.n, ch);
   recount(); render();
@@ -13183,7 +13221,7 @@ function variantStatus(key, o){
 document.addEventListener("change", e => {
   const t = e.target;
   if(!t || !t.closest || !t.closest("#vpanel")) return;
-  if(t.classList.contains("vpd")) variantPrice(t.getAttribute("data-vk"), +t.getAttribute("data-i"), t.value);
+  if(t.classList.contains("vpd")){ if(!moneyRefused(t)) variantPrice(t.getAttribute("data-vk"), +t.getAttribute("data-i"), t.value); }
   else if(t.classList.contains("vstat")) variantStatus(t.getAttribute("data-vk"), +t.value);
 }, true);
 function variantRepaint(){
