@@ -10380,7 +10380,7 @@ function paintProfileEditor(){
 
   let PRIV_LAST = null;
   async function myPrivacy(){
-    const rows = await AUTH.restJSON("/user_privacy?select=*&limit=1", { method:"GET" });
+    const rows = await AUTH.restJSON("/user_privacy?select=*&user_id=eq." + encodeURIComponent(AUTH.me.id) + "&limit=1", { method:"GET" });
     PRIV_LAST = (Array.isArray(rows) ? rows[0] : rows) || {};
     return PRIV_LAST;
   }
@@ -11069,6 +11069,60 @@ function paintProfileEditor(){
 
   const CP_EDITORS = true;
 
+  /* MY PROFILE: AS ME AND AS OTHERS (29 Dec 2026, Rodrigo approved the mock-up). The owner can
+     look at the page as another collector gets it. The owner's own rows are loaded once and then
+     hidden by the server's rules, written out in MY_PROFILE_SPEC.md in the app's repository:
+     can_view_collection, can_view_wishlist, view_activity, totals_visible, in_open_rankings,
+     can_view_profile and profile_face. If one of those changes, change this too.
+     see: "any" is neither friend nor follower, "follower" is not a friend, "friend" does not follow. */
+  function cpSeenAs(card, priv, kind, see){
+    const p = priv || {}, friend = see === "friend", follows = see === "follower";
+    const open = v => v === "public" || (v === "friends" && friend);
+    const coll = open(p.collection_visibility), want = open(p.wishlist_visibility);
+    const act = (p.activity_visibility === "friends" && friend) || (p.activity_visibility === "followers" && follows);
+    const boards = !!p.rankings_opt_in && !p.excluded_from_rankings && kind === "collector";
+    const totals = coll || boards, t = v => totals ? v : null;
+    return {
+      open: friend || kind === "collector",
+      score: p.show_score !== false && !!p.rankings_opt_in && !p.excluded_from_rankings,
+      totals: totals,
+      card: Object.assign({}, card, {
+        is_self: false, is_friend: friend, friend_state: friend ? "friends" : "none", i_follow: follows, follows_me: false,
+        collection_visible: coll, wishlist_visible: want, activity_visible: act,
+        collection_privacy: p.collection_visibility || "private",
+        unique_releases: t(card.unique_releases), physical_pieces: t(card.physical_pieces),
+        brands_collected: t(card.brands_collected), marques_collected: t(card.marques_collected),
+        badges: t(card.badges), on_the_way: coll ? card.on_the_way : null
+      })
+    };
+  }
+  /* What that person does not get, in words. x: { flag, country, photos } where they could be read. */
+  function cpHidden(seen, priv, see, x){
+    const p = priv || {}, c = seen.card, out = [], friend = see === "friend";
+    if(!c.collection_visible) out.push("Collection");
+    if(!c.wishlist_visible) out.push("Want list");
+    if(!c.activity_visible) out.push("Activity");
+    else if(!c.collection_visible) out.push("Activity about cars, because the collection is hidden");
+    if(!seen.totals) out.push("Totals: releases, pieces, catalogues and badges");
+    if(!seen.score) out.push("Collector score");
+    if(p.show_badge_count === false) out.push("Badge count on phones");
+    if(p.show_honour === false) out.push("Honour banner on phones");
+    if(x && (x.flag === false || x.country === "")) out.push("Country flag");
+    if(x && x.photos){
+      const n = x.photos.filter(f => f.hidden_at || !f.checked_at || !(f.privacy === "everyone" || (f.privacy === "friends" && friend))).length;
+      if(n) out.push(n === 1 ? "1 photo of your own" : n + " photos of your own");
+    }
+    if(!friend && p.message_privacy === "friends") out.push("The Message button");
+    return out;
+  }
+  const CP_SEES = [["any", "Any collector"], ["follower", "A follower"], ["friend", "A friend"]];
+  const CP_LEVELS = [
+    ["collection_visibility", "Collection", [["private","Only me"],["friends","Friends"],["public","Any signed-in collector"]]],
+    ["wishlist_visibility", "Want list", [["private","Only me"],["friends","Friends"],["public","Any signed-in collector"]]],
+    ["activity_visibility", "Activity", [["private","Only me"],["friends","Friends"],["followers","People who follow me"]]]
+  ];
+  let CPSEE = "";          // "" is As me
+
   let CP = null;           
   let CPTAB = "overview";
   let CPBACK = "club";     
@@ -11133,6 +11187,7 @@ function paintProfileEditor(){
         <div id="cp-head"></div>
         <div class="cp-tabs" id="cp-tabs" role="tablist" aria-label="This collector"></div>
         <div id="cp-body"></div>
+        <div id="cp-hid"></div>
       </div>`;
     const grid = g("grid");
     if(grid && grid.parentNode) grid.parentNode.insertBefore(el, grid);
@@ -11146,6 +11201,7 @@ function paintProfileEditor(){
     const from = (typeof curView === "function") ? curView() : "club";
     if(from !== "who" && from !== "theirs") CPBACK = from;
     CPTAB = tab || "overview";
+    CPSEE = ""; window.CP_SEEN = null;
     cpClear();
     CP = null;
     g("cp-head").innerHTML = `<p class="cp-none">Loading.</p>`;
@@ -11178,8 +11234,10 @@ function paintProfileEditor(){
         return;
       }
       CP = { id: card.user_id, card: card, coll: null, wish: null, show: null,
-             badges: null, acts: null, cmp: null, wants: null };
+             badges: null, acts: null, cmp: null, wants: null,
+             own: card, priv: undefined, kind: "", x: {} };
       window.CP_OWNER = card.user_id;
+      if(card.is_self) cpOwnRules(CP);
       cpName(card);
       markHash(card);
       paintHead();
@@ -11202,6 +11260,116 @@ function paintProfileEditor(){
   }
 
   
+
+  /* The owner's own settings, always asked for by their id: an admin may read every member's row. */
+  async function cpReadPriv(id){
+    const r = await AUTH.restJSON("/user_privacy?select=*&user_id=eq." + encodeURIComponent(id) + "&limit=1", { method:"GET" });
+    const row = one(r);
+    if(!row || row.user_id !== id) throw new Error("no settings row");
+    return row;
+  }
+  async function cpOwnRules(cp){
+    const id = encodeURIComponent(cp.id), soft = p => p.catch(() => undefined);
+    const get = path => AUTH.restJSON(path, { method:"GET" });
+    try{
+      const [priv, prof, flag, country, photos] = await Promise.all([
+        cpReadPriv(cp.id), get("/profiles?select=kind&id=eq." + id).then(one),
+        soft(rpc("my_show_flag", {})), soft(rpc("my_country", {}).then(v => v || "")),
+        soft(get("/user_photos?select=privacy,hidden_at,checked_at&user_id=eq." + id).then(many)) ]);
+      if(!prof || !prof.kind) throw new Error("no profile row");
+      cp.priv = priv; cp.kind = prof.kind; cp.x = { flag: one(flag), country: one(country), photos: photos };
+    }catch(e){ cp.priv = null; }
+    if(CP === cp) paintHead();
+  }
+  function cpSwitchHTML(){
+    if(!CP.own.is_self) return "";
+    const ready = !!CP.priv;
+    return `<div class="cp-see" role="group" aria-label="Look at my profile">
+        <button type="button" data-cpsee="" aria-pressed="${!CPSEE}">As me</button>
+        <button type="button" data-cpsee="any" aria-pressed="${!!CPSEE}"${ready ? "" : " disabled"}>As others</button></div>`
+      + (CPSEE ? `<div class="cp-see cp-see-w" role="group" aria-label="Seen by">${CP_SEES.map(([k, l]) =>
+          `<button type="button" data-cpsee="${k}" aria-pressed="${CPSEE === k}">${l}</button>`).join("")}</div>`
+        + (CPSEE === "friend" && CP.priv.activity_visibility === "followers"
+          ? `<p class="cp-note cp-see-n">This is a friend who does not follow you. Your activity is for people who follow you.</p>` : "") : "");
+  }
+  function cpLevelsHTML(){
+    if(!CP.own.is_self || CPSEE) return "";
+    const p = CP.priv;
+    return `<section class="cp-who"><h3>Who can see it</h3>${
+      p ? CP_LEVELS.map(([k, l, opts]) => `<label><span>${l}</span><select data-cplevel="${k}">${opts.map(([v, t]) =>
+            `<option value="${v}"${(p[k] || "private") === v ? " selected" : ""}>${t}</option>`).join("")}</select></label>`).join("")
+        : `<p class="cp-note">${p === null ? "Your settings could not be read. Check the connection and open this page again." : "Loading."}</p>`
+      }</section>`;
+  }
+  function cpPaintHidden(){
+    const host = g("cp-hid"); if(!host) return;
+    if(!CP || !CPSEE){ host.innerHTML = ""; return; }
+    const seen = window.CP_SEEN, list = seen.open ? cpHidden(seen, CP.priv, CPSEE, CP.x) : ["The whole page"], miss = [];
+    if(CP.x.flag === undefined || CP.x.country === undefined) miss.push("your flag");
+    if(CP.x.photos === undefined) miss.push("your photos");
+    host.innerHTML = `<section class="cp-card cp-hid"><b>${list.length ? "Hidden from this person" : "Nothing is hidden from this person"}</b>
+      ${list.length ? `<ul>${list.map(t => `<li>${E(t)}</li>`).join("")}</ul>` : ""}
+      ${CPSEE !== "friend" && CP.priv.message_privacy === "fof" ? `<p class="cp-note">Friends of your friends can also send you a message request.</p>` : ""}
+      ${miss.length ? `<p class="cp-note">Could not check ${miss.join(" and ")}.</p>` : ""}
+      <p class="cp-note">Only you see this box. What you paid, your notes and where you bought are never shown to anybody.</p></section>`;
+  }
+  async function cpLookAs(see){
+    if(!CP || !CP.own.is_self || (see && !CP.priv)) return;
+    CPSEE = see;
+    window.CP_SEEN = see ? cpSeenAs(CP.own, CP.priv, CP.kind, see) : null;
+    CP.card = see ? window.CP_SEEN.card : CP.own;
+    const cp = CP;
+    if(typeof view !== "undefined" && view === "theirs") gotoView("who");
+    cpName(CP.card);
+    if(see && CP.badges === null){
+      try{ CP.badges = many(await rpc("view_badges", { owner: CP.id, limit_n: 300 })); }catch(e){}
+      if(CP !== cp || CPSEE !== see) return;
+    }
+    paintHead();
+    if(see && !window.CP_SEEN.open){
+      ++TABSEQ; g("cp-tabs").innerHTML = "";
+      g("cp-body").innerHTML = `<div class="cp-card"><b>This collector's page is not open to you.</b>
+        <p class="cp-note">A collector is findable and readable only where they chose to be.</p></div>`;
+      return;
+    }
+    paintTabs();
+    await paintTab();
+  }
+  async function cpSetLevel(sel){
+    const cp = CP, k = sel.dataset.cplevel, v = sel.value, was = cp.priv[k] || "private";
+    if(v === was) return;
+    if(k === "activity_visibility" && v === "private"
+       && !confirm("Turning your activity to \"Only me\" also deletes the activity already recorded, rather than merely hiding it. Carry on?")){
+      sel.value = was; return;
+    }
+    sel.disabled = true;
+    try{
+      const now = await cpReadPriv(cp.id), next = Object.assign({}, now, { [k]: v });
+      if(typeof window.NOTIFY_PRIVACY_CHANGED === "function") window.NOTIFY_PRIVACY_CHANGED();
+      const r = one(await rpc("set_privacy", {
+        collection: next.collection_visibility, wishlist: next.wishlist_visibility, activity: next.activity_visibility,
+        rankings: !!next.rankings_opt_in, value_rank: !!next.value_ranking_opt_in }));
+      if(r !== "ok") throw new Error(String(r));
+      cp.priv = next; cp.own.collection_privacy = next.collection_visibility;
+      if(k === "activity_visibility") cp.acts = null;
+      say("Saved.");
+    }catch(e){ say("Not saved. The setting is as it was.", "bad"); }
+    sel.disabled = false;
+    if(CP === cp && !CPSEE) sel.value = cp.priv[k] || "private";
+  }
+  document.addEventListener("change", e => {
+    const s = e.target;
+    if(s && s.dataset && s.dataset.cplevel && CP && CP.priv) cpSetLevel(s);
+  });
+  /* AS OTHERS SENDS NOTHING. First in line, before every other listener on the page: only the tabs,
+     Back and the two switches work. Everything else on the page is there to be looked at. */
+  window.addEventListener("click", e => {
+    if(!CPSEE || !g("who") || g("who").style.display === "none") return;
+    const b = e.target.closest && e.target.closest("#who button, #who a, #who [role=button]");
+    if(!b || "cpsee" in b.dataset || b.dataset.cptab || b.dataset.cpback) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    say("This only shows how your page looks. Nothing was sent.");
+  }, true);
 
   function gotoView(v){
     if(typeof view !== "undefined") view = v;
@@ -11252,7 +11420,8 @@ function paintProfileEditor(){
       <div class="cp-top">
         <button type="button" class="cp-back" data-cpback="1" aria-label="Back">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        ${mine ? `<span class="cp-mine">Your profile</span>` : ""}
+        ${mine ? `<span class="cp-mine">My profile</span>` : CPSEE ? `<span class="cp-seen">My profile</span>` : ""}
+        ${cpSwitchHTML()}
       </div>
       <div class="cp-id">
         ${avatar(c, 72)}
@@ -11276,7 +11445,9 @@ function paintProfileEditor(){
       <p class="cp-people">
         <button type="button" class="cp-link" data-cppeople="followers"><b>${nnum(c.followers)}</b> followers</button>
         <button type="button" class="cp-link" data-cppeople="following"><b>${nnum(c.following)}</b> following</button>
-      </p>`;
+      </p>
+      ${cpLevelsHTML()}`;
+    cpPaintHidden();
   }
 
   
@@ -11285,13 +11456,15 @@ function paintProfileEditor(){
 
   function badgeFigure(c){
     try{
+      if(c.badges == null) return null;
       if(c.is_self && typeof badgeCount === "function") return badgeCount();
       if(CP && CP.badges && typeof badgeFamRows === "function") return badgeFamRows(CP.badges).length;
     }catch(e){}
     return c.badges;
   }
   function figuresHTML(c){
-    const fig = (v, l) => `<span class="cp-fig"><b>${nnum(v)}</b><i>${E(l)}</i></span>`;
+    // Withheld is not nought: the server sends null for a total this person may not have.
+    const fig = (v, l) => `<span class="cp-fig"><b>${v == null ? "\u2013" : nnum(v)}</b><i>${E(l)}</i></span>`;
     return fig(c.unique_releases, "releases")
          + fig(c.physical_pieces, "pieces")
          + fig(c.brands_collected, "catalogues")
@@ -11305,6 +11478,7 @@ function paintProfileEditor(){
       return `<div class="cp-acts">
         ${CP_EDITORS ? `<button type="button" class="cp-btn cp-btn-p" data-cpedit="1">Edit profile</button>
         <button type="button" class="cp-btn" data-cpshowcase="1">Showcase</button>` : ""}
+        <button type="button" class="cp-btn" data-cpnumbers="1">My numbers</button>
         <button type="button" class="cp-btn" data-cpprivacy="1">Privacy</button>
         <button type="button" class="cp-btn" data-cpshare="1">Share profile</button>
       </div>`;
@@ -11318,7 +11492,8 @@ function paintProfileEditor(){
     const follow = c.i_follow
       ? `<button type="button" class="cp-btn" data-cpunfollow="1" aria-pressed="true">Following</button>`
       : `<button type="button" class="cp-btn" data-cpfollow="1" aria-pressed="false">Follow</button>`;
-    return `<div class="cp-acts">${friend}${follow}
+    const m = CPSEE && CP.priv ? (c.is_friend ? "Message" : (CP.priv.message_privacy || "everyone") === "everyone" ? "Send a message request" : "") : "";
+    return `<div class="cp-acts">${friend}${follow}${m ? `<button type="button" class="cp-btn">${m}</button>` : ""}
       <button type="button" class="cp-btn cp-more" data-cpmore="1"
         aria-haspopup="true" aria-expanded="false" aria-label="More about this collector">&#8943;</button>
       <div class="cp-menu" id="cp-menu" hidden role="menu">
@@ -11368,7 +11543,7 @@ function paintProfileEditor(){
     const mine = () => seq === TABSEQ;
     
 
-    if(CPTAB !== "collection" && typeof view !== "undefined" && view === "theirs") gotoView("who");
+    if((CPTAB !== "collection" || CPSEE) && typeof view !== "undefined" && view === "theirs") gotoView("who");
     body.innerHTML = `<p class="cp-none">Loading.</p>`;
     
 
@@ -11531,6 +11706,14 @@ function paintProfileEditor(){
           : who(c) + " has not registered any cars."}</p></div>`;
       return;
     }
+    if(CPSEE){
+      /* Not the catalogue grid: on the owner's own shelf that would show the owner's own ticks and prices. */
+      body.innerHTML = `<p class="cp-note">${nnum(CP.coll.length)} ${CP.coll.length === 1 ? "release" : "releases"}.
+        They can search, filter and sort these.${CP.coll.length > 60 ? " The first 60 are here." : ""}</p>
+        <div class="cp-grid">${CP.coll.slice(0, 60).map(r => miniCard(r.car_number,
+          [r.condition, Number(r.qty) > 1 ? r.qty + " pieces" : "", r.spare ? "spare" : ""].filter(Boolean).join(" \u00b7 "))).join("")}</div>`;
+      return;
+    }
     indexTheirs();
     body.innerHTML = `<div class="cp-browse">
       <p class="cp-note">${nnum(CP.coll.length)} ${CP.coll.length === 1 ? "release" : "releases"}
@@ -11568,6 +11751,11 @@ function paintProfileEditor(){
   
 
   async function tabCompare(c, body){
+    if(CPSEE && c.collection_visible){
+      body.innerHTML = `<div class="cp-shut"><b>Their cars next to yours.</b>
+        <p class="cp-note">This part depends on what the other person owns, so it cannot be shown here.</p></div>`;
+      return;
+    }
     if(!c.collection_visible){
       body.innerHTML = `<div class="cp-shut"><b>Nothing to compare yet.</b>
         <p class="cp-note">A comparison reads both collections, and ${who(c)}&rsquo;s is not open
@@ -11687,14 +11875,16 @@ function paintProfileEditor(){
   };
   async function tabActivity(c, body){
     if(CP.acts === null) CP.acts = many(await rpc("view_activity", { owner: c.user_id, limit_n: 40, offset_n: 0 }));
-    if(!CP.acts.length){
+    /* A line about a car goes only to somebody who may see the collection (view_activity). */
+    const acts = CPSEE && !c.collection_visible ? CP.acts.filter(a => !a.car_number) : CP.acts;
+    if(!acts.length){
       body.innerHTML = `<div class="cp-shut"><b>Nothing to show.</b>
         <p class="cp-note">${c.is_self
           ? "Your activity appears here as you register cars and earn badges."
           : "Either nothing has happened lately, or the parts that did are not open to you."}</p></div>`;
       return;
     }
-    body.innerHTML = `<ul class="cp-acts-l">${CP.acts.map(a => {
+    body.innerHTML = `<ul class="cp-acts-l">${acts.map(a => {
       let word = ACT_WORDS[a.kind] || String(a.kind || "did something").replace(/_/g, " ");
       const bm = a.meta || {};
       if(a.kind === "earned_badge" && (bm.name || bm.badge)){
@@ -11766,8 +11956,15 @@ function paintProfileEditor(){
 
     if(d.cpback){
       try{ if(location.hash) history.replaceState(null, "", location.pathname + location.search); }catch(_){}
-      cpClear(); CP = null;
+      cpClear(); CP = null; CPSEE = ""; window.CP_SEEN = null;
       return void gotoView(CPBACK || "club");
+    }
+    if("cpsee" in d){ const on = d.cpsee; if(on === CPSEE) return; await cpLookAs(on);
+      const n = g("who").querySelector(`[data-cpsee="${on}"]`); if(n) n.focus({ preventScroll: true }); return; }
+    if(d.cpnumbers){
+      try{ if(location.hash) history.replaceState(null, "", location.pathname + location.search); }catch(_){}
+      cpClear(); CP = null;
+      return void setView("me");
     }
     if(d.cptab){
       

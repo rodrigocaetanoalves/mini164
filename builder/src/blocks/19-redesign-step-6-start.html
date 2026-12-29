@@ -236,6 +236,8 @@
       }
       if(el("cp-head") !== head) return;
       var face = pack.face || {};
+      /* As others: the server always sends the owner their own score, a visitor only by the rule. */
+      if(window.CP_SEEN && !window.CP_SEEN.score) face = Object.assign({}, face, { collector_score: null });
       var honour = honourOf(pack.badges);
       var feats = featuredOf(pack.badges);
       var showScore = mine || face.show_score !== false;
@@ -244,8 +246,9 @@
       var cars = fig("releases") || num(pack.card && pack.card.unique_releases) || "0";
       var followers = textOf(document.querySelector("#cp-head [data-cppeople='followers'] b")) || num(pack.card && pack.card.followers) || "0";
       var following = textOf(document.querySelector("#cp-head [data-cppeople='following'] b")) || num(pack.card && pack.card.following) || "0";
-      var pieces = fig("pieces");
-      var cats = fig("catalogues");
+      var known = function(v){ return v === "\u2013" ? "" : v; };   // a total this person may not have
+      var pieces = known(fig("pieces"));
+      var cats = known(fig("catalogues"));
       var nm = nameOf() || (pack.card && (pack.card.display_name || pack.card.username)) || "Collector";
       var url = (pack.card && pack.card.avatar_url) || (mine ? ownPic : "");
       var score = face.collector_score == null ? "" : num(face.collector_score);
@@ -270,7 +273,7 @@
         if(mine && face.show_score === false) scoreTxt += ", hidden from other collectors";
         lines += "<div class=\"line\"><span>" + esc(scoreTxt) + "</span>" + (mine ? sw("show_score", face.show_score !== false, "Show collector score to other collectors") : "") + "</div>";
       }
-      if(showBadges){
+      if(showBadges && known(badgeN)){
         var bn = badgeN === "1" ? "1 badge" : (badgeN + " badges");
         if(mine && face.show_badge_count === false) bn += ", hidden from other collectors";
         lines += "<div class=\"line\"><span>" + esc(bn) + "</span>" + (mine ? sw("show_badge_count", face.show_badge_count !== false, "Show the badge count to other collectors") : "") + "</div>";
@@ -504,7 +507,7 @@
     var t = e.target;
     if(!t || !t.closest) return;
     var prof = t.closest("#mebtn, #drme");
-    if(prof && phone() && signed() && typeof window.openCollectorProfile === "function"){
+    if(prof && signed() && typeof window.openCollectorProfile === "function"){
       e.preventDefault();
       e.stopPropagation();
       window.openCollectorProfile(AUTH.me.id);
