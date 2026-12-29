@@ -888,7 +888,8 @@ input[type=password]:focus-visible{outline:2px solid var(--acc);outline-offset:2
 .copy .lbl{font:700 11px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--tx3);min-width:52px}
 .copy select,.copy input{padding:7px 9px;border:1px solid var(--bd);border-radius:8px;
   background:var(--bg2);color:var(--tx);font:inherit;font-size:13.5px}
-.copy input[type=number]{width:104px}
+.copy input[data-money]{width:104px}
+input[data-money][aria-invalid]{border-color:var(--danger)!important;outline-color:var(--danger)}
 .copy .rm{margin-left:auto;border:0;background:none;color:var(--tx3);cursor:pointer;min-width:28px;min-height:28px;border-radius:8px;
   font-size:17px;line-height:1;padding:2px 6px;border-radius:6px}
 .copy .rm:hover{color:var(--danger,#ef4444);background:var(--card2)}
@@ -3210,6 +3211,22 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       showGate("reset");
       return;
     }
+    /* THE CONFIRMATION LINK (29 Dec 2026). The server has already confirmed the address and sends
+       the person back with a session in the address. It used to be ignored: they saw the plain
+       sign-in form, with the session still readable in the address bar. Every such address is
+       cleared; a confirmed sign-up is signed in. A browser already signed in stays as it is. */
+    let welcome = "";
+    if(hash.get("access_token")){
+      history.replaceState(null, "", location.pathname + location.search);
+      if(hash.get("type") === "signup" && hash.get("refresh_token")){
+        if(loadSession()) welcome = "Your email address is confirmed. This browser stays signed in to the account it was using.";
+        else {
+          saveSession({ access_token: hash.get("access_token"), refresh_token: hash.get("refresh_token"),
+                        expires_at: Math.floor(Date.now()/1000) + (+hash.get("expires_in") || 3600) });
+          welcome = "Welcome to MYMINI164. Your email address is confirmed and you are signed in.";
+        }
+      }
+    }
     /* THE LINK THAT CANNOT BE USED UP BY A SCANNER. Some email apps and security filters open
        every link in a message before the person does, and a reset link that spends itself on
        the first visit is dead by the time a human taps it. A link built from the token hash
@@ -3230,16 +3247,20 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       const errCode = hash.get("error_code") || qs.get("error_code") || "";
       history.replaceState(null, "", location.pathname + location.search);
       cleanUrl(["error", "error_code", "error_description"]);
-      if(/otp_expired|expired|invalid/i.test(errCode + " " + errDesc)){
-        /* Straight to the form that fixes it, with the reason, instead of a bare error on the
-           sign-in tab. */
-        showGate("forgot");
-        say("That email link has expired or has already been used. Some email apps open links "
-          + "before you do, which uses them up. If you were resetting your password, ask for a new "
-          + "link here. If you were confirming a new account, go back and try signing in: it may "
-          + "already have worked.", "bad");
-      } else { showGate("in"); say(errDesc, "bad"); }
-      return;
+      const spent = /otp_expired|expired|invalid/i.test(errCode + " " + errDesc);
+      if(spent && loadSession()) welcome = "That email link has already been used or has expired. You are still signed in.";
+      else {
+        showGate("in");
+        /* Only the confirmation email uses a link that can come back like this. The reset email
+           carries a one-time code instead (above), so this is the form for a new account, with
+           the button that sends the email again. Forgotten your password? is on it too. */
+        if(spent){
+          g("gateresend").hidden = false;
+          say("That link has expired or has already been used. Try signing in first: your account may "
+            + "already be confirmed. If not, enter your email address and send the confirmation email again.", "bad");
+        } else say(errDesc, "bad");
+        return;
+      }
     }
 
     sess = loadSession();
@@ -3254,7 +3275,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       me = await getUser();
       if(!me || !me.id) throw Object.assign(new Error("no user"), { refused:true });
     }catch(e){
-      if(e.refused){ saveSession(null); showGate("in"); return; }
+      if(e.refused){
+        saveSession(null); showGate("in");
+        if(welcome) say("Sign in to carry on.", "good");
+        return;
+      }
       /* No connection is not a sign-out: the session stays, and the button tries again. */
       showGate("in");
       say("Could not reach myMINI164. You are still signed in. Check your connection and try again.", "bad");
@@ -3263,6 +3288,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       return;
     }
     await start();
+    if(welcome) app.toast(welcome, "good", 7000);
   }
 
   /* WHOSE NAME AND FACE ARE THESE.

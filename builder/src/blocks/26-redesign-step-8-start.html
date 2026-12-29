@@ -35,10 +35,9 @@
     z-index:70;
     bottom:max(76px, calc(50px + env(safe-area-inset-bottom, 0px)))
   }
-  body:has(#gate.on) #m164banner{
-    z-index:260;
-    bottom:calc(12px + env(safe-area-inset-bottom, 0px))
-  }
+  /* not over the form: it covered Create account and the password box on small phones, and this
+     screen has its own install line */
+  body:has(#gate.on) #m164banner{display:none}
   #m164banner{background:var(--card);color:var(--tx);border-color:var(--line)}
   #m164banner .m164bt{color:var(--tx)}
 }

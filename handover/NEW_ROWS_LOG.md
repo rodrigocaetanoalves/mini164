@@ -11057,3 +11057,9 @@ Rollback: revert the pull request.
 No catalogue change: version 31cd91728b0c, 153,138 rows. Saving a car keeps every field of the stored row (192), and the app file downloads while the form is filled in (186).
 
 Rollback: revert the pull request, or one of its two merge commits, and build again.
+
+## 29 Dec 2026: website build, pull request 189 and three old numbers
+
+No catalogue change. 57091, 57093 and 57143 are no longer old numbers of Hot Wheels cars, because Greenlight and NewRay cars have those numbers. The build stops on such a number from now on (old_numbers_in_use in builder/hosted.py).
+
+Rollback: revert the pull request, or one of its commits, and build again.
