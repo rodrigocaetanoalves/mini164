@@ -11063,3 +11063,15 @@ Rollback: revert the pull request, or one of its two merge commits, and build ag
 No catalogue change. 57091, 57093 and 57143 are no longer old numbers of Hot Wheels cars, because Greenlight and NewRay cars have those numbers. The build stops on such a number from now on (old_numbers_in_use in builder/hosted.py).
 
 Rollback: revert the pull request, or one of its commits, and build again.
+
+## 29 Dec 2026: batch 51, 2,323 rows and 149 pictures
+
+Shelf 153,138 to 155,461. The publish desk's publish_I.csv (1,089) and publish_J.csv (1,234), as committed in 67f4afe. New makers: Mark43, Premium ClassiXXs, CMR. The 53 TOM-J rows have no scale on purpose: a gap in the shelf and an empty scale in catalogue_publish.txt. MX30110-052 and MX41905-011 have no picture, because the picture found shows another colour.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: 96 titles and one wrong picture
+
+Shop words taken out of titles ("Pre-Order", "New Tooling", "Sold out", the shop's own name), rally winners marked, two names put right. SJ105 (a Peugeot 9X8) loses its picture, which showed a white Corvette. List: handover/corrections_1.
+
+Rollback: revert the pull request.
