@@ -153300,6 +153300,41 @@ HER-431125|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
 47218|Premium ClassiXXs|Premium ClassiXXs|Ikarus|1:43||1|0|0||||0
 47219|Premium ClassiXXs|Premium ClassiXXs|Ikarus|1:43||1|0|0||||0
 47220|Premium ClassiXXs|Premium ClassiXXs|Ikarus|1:43||1|0|0||||0
+50-3126|First Gear|First Gear|Other|1:50||1|0|0||||0
+51399-A|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+51584-A|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51584-B|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51584-C|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51584-D|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51585-B|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51585-C|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51585-D|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51586-A|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51586-B|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51586-D|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51587-A|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51587-B|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51588-A|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51661-A|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51661-B|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51662-A|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51662-B|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51664-A|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51664-B|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51666-A|Greenlight|Greenlight|Dodge|1:64||1|0|0||||0
+51669-A|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
+51669-B|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
+51687-A|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51687-B|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51742-A|Greenlight|Greenlight|Chevrolet|1:64||1|0|0||||0
+51742-B|Greenlight|Greenlight|GMC|1:64||1|0|0||||0
+51742-C|Greenlight|Greenlight|Ram|1:64||1|0|0||||0
+51742-D|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+51743-A|Greenlight|Greenlight|Ram|1:64||1|0|0||||0
+51743-B|Greenlight|Greenlight|Ford|1:64||1|0|0||||0
+60-2146|First Gear|First Gear|Peterbilt|1:64||1|0|0||||0
+60-2314|First Gear|First Gear|Peterbilt|1:64||0|0|0||||0
+60-2324|First Gear|First Gear|Peterbilt|1:64||0|0|0||||0
 73273BK|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
 79625|Motor Max|Motor Max|Dodge|1:24||1|0|0||||0
 79626|Motor Max|Motor Max|Dodge|1:24||1|0|0||||0
@@ -153308,6 +153343,12 @@ HER-431125|Herpa|Herpa|Volkswagen|1:87||1|0|0||||0
 79884|Motor Max|Motor Max|Ford|1:24||1|0|0||||0
 820806|Almost Real|Almost Real|Mercedes-Benz|1:18||1|0|0||||0
 A1805010|ACME Muscle Cars|ACME|Ford|1:18||1|0|0||||0
+ATS880211|ATS Model|ATS Model|Mazda|1:64||0|0|0||||0
+ATS880212|ATS Model|ATS Model|Mazda|1:64||0|0|0||||0
+ATS881005|ATS Model|ATS Model|Mitsubishi|1:64||0|0|0||||0
+ATS881006|ATS Model|ATS Model|Mitsubishi|1:64||0|0|0||||0
+ATS883410|ATS Model|ATS Model|Scania|1:64||0|0|0||||0
+ATS883411|ATS Model|ATS Model|Scania|1:64||0|0|0||||0
 CIXJ000008|IXO Models|IXO Models|Saab|1:43||1|0|0||||0
 CIXJ000044|IXO Models|IXO Models|Citroën|1:43||1|0|0||||0
 CIXJ000053|IXO Models|IXO Models|Ford|1:43||1|0|0||||0
@@ -153645,6 +153686,7 @@ HJ641017AY|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ641018ABL|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ641018AR|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ641018AS|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
+HJ641018AW|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ641018BBK|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ641018BS|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ641019BL|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
@@ -153879,6 +153921,8 @@ HJ644076ABK|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
 HJ644076AR|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
 HJ644076AS|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
 HJ644076AW|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
+HJ644081BLW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
+HJ644081PW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ644087W|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ644094AD|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
 HJ644094WT|Hobby Japan|Hobby Japan|Honda|1:64||1|0|0||||0
@@ -153893,13 +153937,15 @@ HJ645076BBK|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
 HJ645076BR|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
 HJ645076BS|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
 HJ645076BW|Hobby Japan|Hobby Japan|Lexus|1:64||1|0|0||||0
+HJ645081BLW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
+HJ645081PW|Hobby Japan|Hobby Japan|Toyota|1:64||1|0|0||||0
 HJ646007BL|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
 HJ646007GM|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
 HJ646007W|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
-HJ646013AGM|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
-HJ646013AS|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
-HJ646013AW|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
-HJ646013BBL|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
+HJ646013AGM|Hobby Japan|Hobby Japan|Subaru|1:64||0|0|0||||0
+HJ646013AS|Hobby Japan|Hobby Japan|Subaru|1:64||0|0|0||||0
+HJ646013AW|Hobby Japan|Hobby Japan|Subaru|1:64||0|0|0||||0
+HJ646013BBL|Hobby Japan|Hobby Japan|Subaru|1:64||0|0|0||||0
 HJ646041BL|Hobby Japan|Hobby Japan|Subaru|1:64||1|0|0||||0
 HJ647007AY|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
 HJ647007BBL|Hobby Japan|Hobby Japan|Mazda|1:64||1|0|0||||0
@@ -153967,9 +154013,40 @@ LEGT43029|IXO Models|IXO Models|Porsche|1:43||0|0|0||||0
 LEGT43031|IXO Models|IXO Models|Porsche|1:43||0|0|0||||0
 LEGT43038|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
 LEGT43039|IXO Models|IXO Models|Porsche|1:43||1|0|0||||0
+LL-005-041|DCT|DCT|Mercedes-Benz|1:64||1|0|0||||0
+LL-009-024|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-009-025|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-009-144|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-009-146|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-015-057|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-017-115|DCT|DCT|Volvo|1:64||1|0|0||||0
+LL-020-079|DCT|DCT|Lexus|1:64||1|0|0||||0
+LL-020-098|DCT|DCT|Lexus|1:64||1|0|0||||0
+LL-021-083|DCT|DCT|Honda|1:64||1|0|0||||0
+LL-021-084|DCT|DCT|Honda|1:64||1|0|0||||0
+LL-021-085|DCT|DCT|Honda|1:64||1|0|0||||0
+LL-021-090|DCT|DCT|Honda|1:64||1|0|0||||0
+LL-021-091|DCT|DCT|Honda|1:64||1|0|0||||0
+LL-022-104|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-022-105|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-027-135|DCT|DCT|Lexus|1:64||1|0|0||||0
+LL-029-121|DCT|DCT|Peugeot|1:64||1|0|0||||0
+LL-029-122|DCT|DCT|Peugeot|1:64||1|0|0||||0
+LL-029-123|DCT|DCT|Peugeot|1:64||1|0|0||||0
+LL-029-124|DCT|DCT|Peugeot|1:64||1|0|0||||0
+LL-029-126|DCT|DCT|Peugeot|1:64||1|0|0||||0
+LL-033-250|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-033-255|DCT|DCT|Toyota|1:64||1|0|0||||0
+LL-045-196|DCT|DCT|Mazda|1:64||1|0|0||||0
+LL-045-197|DCT|DCT|Mazda|1:64||1|0|0||||0
+LL-077-355|DCT|DCT|Toyota|1:64||0|0|0||||0
+LL-078-360|DCT|DCT|Volkswagen|1:64||0|0|0||||0
+LL-078-364|DCT|DCT|Volkswagen|1:64||0|0|0||||0
 LM1989|IXO Models|IXO Models|Mercedes-Benz|1:43||1|0|0||||0
 LMC098|IXO Models|IXO Models|Mercedes-Benz|1:43||1|0|0||||0
 LMM073|IXO Models|IXO Models|Chrysler|1:43||1|0|0||||0
+M65020|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
+M65021|MotorHelix|MotorHelix|Honda|1:64||1|0|0||||0
 MAI11553|Maisto|Maisto|Datsun|1:64||1|0|0||||0
 MAI11556|Maisto|Maisto|Ford|1:64||1|0|0||||0
 MCG18089|Model Car Group|Model Car Group|Volkswagen|1:18||1|0|0||||0
@@ -153996,7 +154073,7 @@ MX11302-223|Matrix Scale Models|Matrix Scale Models|Mercedes-Benz|1:43||1|0|0|||
 MX11302-281|Matrix Scale Models|Matrix Scale Models|Mercedes-Benz|1:43||0|0|0||||0
 MX11302-282|Matrix Scale Models|Matrix Scale Models|Mercedes-Benz|1:43||0|0|0||||0
 MX11302-283|Matrix Scale Models|Matrix Scale Models|Mercedes-Benz|1:43||0|0|0||||0
-MX11305-021|Matrix Scale Models|Matrix Scale Models|MG|1:43||1|0|0||||0
+MX11305-021|Matrix Scale Models|Matrix Scale Models|MG|1:43||0|0|0||||0
 MX20301-214|Matrix Scale Models|Matrix Scale Models|Cadillac|1:43||0|0|0||||0
 MX20301-401|Matrix Scale Models|Matrix Scale Models|Cadillac|1:43||0|0|0||||0
 MX20301-402|Matrix Scale Models|Matrix Scale Models|Cadillac|1:43||0|0|0||||0
@@ -154039,7 +154116,7 @@ MX40102-141|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
 MX40102-142|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
 MX40102-151|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
 MX40102-153|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
-MX40102-162|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
+MX40102-162|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||0|0|0||||0
 MX40102-163|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
 MX40102-174|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
 MX40102-191|Matrix Scale Models|Matrix Scale Models|Alfa Romeo|1:43||1|0|0||||0
@@ -154072,7 +154149,7 @@ MX40201-171|Matrix Scale Models|Matrix Scale Models|Bentley|1:43||0|0|0||||0
 MX40201-172|Matrix Scale Models|Matrix Scale Models|Bentley|1:43||0|0|0||||0
 MX40201-173|Matrix Scale Models|Matrix Scale Models|Bentley|1:43||0|0|0||||0
 MX40205-021|Matrix Scale Models|Matrix Scale Models|Bugatti|1:43||1|0|0||||0
-MX40205-023|Matrix Scale Models|Matrix Scale Models|Bugatti|1:43||1|0|0||||0
+MX40205-023|Matrix Scale Models|Matrix Scale Models|Bugatti|1:43||0|0|0||||0
 MX40205-092|Matrix Scale Models|Matrix Scale Models|Bugatti|1:43||1|0|0||||0
 MX40205-103|Matrix Scale Models|Matrix Scale Models|Bugatti|1:43||1|0|0||||0
 MX40205-104|Matrix Scale Models|Matrix Scale Models|Bugatti|1:43||1|0|0||||0
@@ -154116,7 +154193,7 @@ MX41001-201|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
 MX41001-203|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
 MX41001-242|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
 MX41001-243|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
-MX41001-252|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
+MX41001-252|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||0|0|0||||0
 MX41001-261|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
 MX41001-272|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
 MX41001-273|Matrix Scale Models|Matrix Scale Models|Jaguar|1:43||1|0|0||||0
@@ -154321,6 +154398,7 @@ NEO49600|Neo Scale Models|Neo Scale Models|Cadillac|1:43||1|0|0||||0
 NEO49601|Neo Scale Models|Neo Scale Models|Cadillac|1:43||1|0|0||||0
 NEO49602|Neo Scale Models|Neo Scale Models|Maserati|1:43||1|0|0||||0
 NEO49603|Neo Scale Models|Neo Scale Models|Jaguar|1:43||1|0|0||||0
+PB65728|PARA64|PARA64|Toyota|1:64||1|0|0||||0
 PM4301MP|Mark43|Mark43|Nissan|1:43||1|0|0||||0
 PM4301NBL|Mark43|Mark43|Nissan|1:43||1|0|0||||0
 PM4301NW|Mark43|Mark43|Nissan|1:43||1|0|0||||0
@@ -155081,13 +155159,13 @@ S4312001|Solido 1/43|Solido|BMW|1:43||1|0|0||||0
 S4312002|Solido 1/43|Solido|BMW|1:43||1|0|0||||0
 S4315004|Solido 1/43|Solido|MINI|1:43||1|0|0||||0
 S4315704|Solido 1/43|Solido|Aston Martin|1:43||1|0|0||||0
-S4317302|Solido 1/43|Solido|Mercedes-Benz|1:43||1|0|0||||0
+S4317302|Solido 1/43|Solido|Mercedes-Benz|1:43||0|0|0||||0
 S4318402|Solido 1/43|Solido|Porsche|1:43||0|0|0||||0
 S4319201|Solido 1/43|Solido|Mercedes-Benz|1:43||1|0|0||||0
 S4319202|Solido 1/43|Solido|Mercedes-Benz|1:43||1|0|0||||0
 S4319301|Solido 1/43|Solido|BMW|1:43||1|0|0||||0
-S4319801|Solido 1/43|Solido|Nissan|1:43||1|0|0||||0
-S4319802|Solido 1/43|Solido|Nissan|1:43||1|0|0||||0
+S4319801|Solido 1/43|Solido|Nissan|1:43||0|0|0||||0
+S4319802|Solido 1/43|Solido|Nissan|1:43||0|0|0||||0
 SCR004|IXO Models|IXO Models|Lancia|1:43||1|0|0||||0
 T9-1800230|Triple9|Triple9|Lada|1:18||1|0|0||||0
 T9-1800251|Triple9|Triple9|GAZ|1:18||1|0|0||||0
