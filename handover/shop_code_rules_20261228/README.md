@@ -92,6 +92,8 @@ tools/compare_price_makers.py compares two price files, every shop, and fails wh
 
 Still not caught: codes with letters (AGR Models BUS001, JKF08), and listings whose maker we do not know by name (Hobby Shoppy 1953 and 1920, Scale Arts 76924, AGR Models 10110), and modelcarshop.ch 1920 where the name half fits. A shop whose read fails keeps its old entry, wrong price included, until its next good read. The price history table keeps the wrong prices already captured for the released rows.
 
+Run again after merging main 015d305df (4,843 new rows, tools/printed_numbers.csv with 2,300 lines), same lists and price file: rules off 99,772 rows and 41,965 cars; this branch 134,637 rows and 54,267 cars. 99,762 kept, 34,875 added, 10 released (the same ten). compare_price_makers.py passes. 314 of the added prices are on rows that went live that day, for 238 cars: 220 by rule P, 52 C, 23 E, 19 D.
+
 Limits of this part:
 - The bare number is worked out from the code with the letters table, only for the maker the letters belong to. A row whose code is not letters, then a hyphen or a digit, is not covered.
 - Four-digit numbers (Eligor 1077, One Model 1006) are too short for any rule here and stay unmatched.
