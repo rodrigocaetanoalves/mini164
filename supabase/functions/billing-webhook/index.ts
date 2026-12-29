@@ -71,21 +71,25 @@ export async function handler(req: Request): Promise<Response> {
   };
 
   try {
-    // Who: the server-side customer mapping first; custom_data (set only by our own
-    // create-checkout-session) as a fallback; refuse if they disagree.
+    // Who: only the server-side customer mapping, which create-checkout-session writes before any
+    // payment can start. custom_data never chooses the member; it can only refuse, when it disagrees.
+    // A failed lookup throws (500), so Paddle sends the event again instead of it being set aside.
     const resolveUser = async (customerId: string | null, custom: Json): Promise<{ userId: string | null; warning?: string }> => {
-      const { data: bc } = customerId
+      const { data: bc, error } = customerId
         ? await admin.from('billing_customers').select('user_id').eq('provider', 'paddle').eq('provider_customer_id', customerId).maybeSingle()
-        : { data: null };
+        : { data: null, error: null };
+      if (error) throw error;
       const metaUser = typeof custom?.user_id === 'string' ? custom.user_id as string : null;
-      if (bc && metaUser && bc.user_id !== metaUser) return { userId: null, warning: 'user mismatch, not applied' };
-      const userId = bc?.user_id ?? metaUser;
-      return userId ? { userId } : { userId: null, warning: 'no user for customer' };
+      const warning = !bc ? 'no user for customer' : metaUser && bc.user_id !== metaUser ? 'user mismatch, not applied' : undefined;
+      if (!warning) return { userId: bc.user_id };
+      console.warn('billing-webhook:', warning, eventType, eventId);   // the event's own id, never the member or customer
+      return { userId: null, warning };
     };
     const planOf = async (items: Json): Promise<string | null> => {
       const pid = priceIdOf(items);
       if (!pid) return null;
-      const { data: pl } = await admin.from('paywall_plans').select('code').eq('paddle_price_id', pid).maybeSingle();
+      const { data: pl, error } = await admin.from('paywall_plans').select('code').eq('paddle_price_id', pid).maybeSingle();
+      if (error) throw error;
       return pl?.code ?? (pid === env('PADDLE_PRICE_ID_MONTHLY') ? 'monthly' : pid === env('PADDLE_PRICE_ID_YEARLY') ? 'yearly' : null);
     };
 
@@ -113,10 +117,10 @@ export async function handler(req: Request): Promise<Response> {
 
     // ---- a completed payment: referral bookkeeping (the entitlement comes from subscription events)
     if (eventType === 'transaction.completed') {
-      const { userId } = await resolveUser(data.customer_id ?? null, data.custom_data);
+      const { userId, warning } = await resolveUser(data.customer_id ?? null, data.custom_data);
       const outcome = await apply(userId, null);
       const referral = userId ? await referralForTransaction(admin, data, eventId, userId, livemode, planOf) : null;
-      return Response.json({ outcome, ...(referral ? { referral } : {}) });
+      return Response.json({ outcome, ...(referral ? { referral } : {}), ...(warning ? { warning } : {}) });
     }
 
     // ---- an approved refund or chargeback: referral clawback
