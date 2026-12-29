@@ -11019,3 +11019,23 @@ Shelf 146,807 to 147,816. New rows, from the publish desk's batches 3 to 5: Trof
 1,022 live rows that had no picture now have one (handover/batch46/live_pictures.csv). Every picture was looked at. Two were left out: MCG18551 (words printed across the car) and IN64-R35N-APAEXPO-TASHK25 (a shop's badge).
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 47, 1,541 rows and 145 pictures, with pull request 182
+
+Shelf 147,816 to 149,357. New rows, from the publish desk's publish_E.csv: Brekina 351, Minichamps 282, Rietze 146, Spark 145, BBR 142, Norev 98, Busch 98, Schuco 79, Vitesse 64, WSI 34 and others. 145 have a picture (Brumm and BBR), each looked at. 42 are not released, 27 are sets. 32 WSI lorries are known only from WSI's own page. Drake Collectibles is a new name in the maker list.
+
+BRU-, TRO-, BRE-, RIE- and BUSCH- in front of a number mean that another maker uses the bare number. The maker's own number is in the note of handover/batch47/rows.csv.
+
+Pull request 182 is in the same build: first page on a phone with changing photos and two buttons, the short privacy note, the light car page, search letters such as in Søren, and a loading message.
+
+Rollback: revert the pull request. It takes back both parts.
+
+## 29 Dec 2026: batch 48, 1,131 rows, 6 pictures and pull request 183 (barcodes)
+
+Shelf 149,357 to 150,488. New rows, from the publish desk's publish_F.csv: Cult Models 209, GP Replicas 131, Triple9 98, IXO 94, Top Marques 88, GT Spirit 70, Motor Max 63, WhiteBox 60 and others, nearly all 1:18. New makers: LS Collectibles, DNA Collectibles, Laudoracing, Goldvarg. 174 are not released, 3 are sets. Six DCT rows have a picture, each looked at.
+
+Barcodes, pull request 183: 14,315 to 18,324. 4,021 are new and 32 live ones are put right. The S5841 line was taken out of fixes.csv because batch 45 had already corrected it; its old barcode now goes to LS18RC027, as that line asked (handover/batch48/barcode_moved.csv).
+
+SET03 (Looksmart, batch 47) is a second row for LSSET03. Nothing was removed; Rodrigo decides.
+
+Rollback: revert the pull request. It takes back both parts.

@@ -888,7 +888,8 @@ input[type=password]:focus-visible{outline:2px solid var(--acc);outline-offset:2
 .copy .lbl{font:700 11px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--tx3);min-width:52px}
 .copy select,.copy input{padding:7px 9px;border:1px solid var(--bd);border-radius:8px;
   background:var(--bg2);color:var(--tx);font:inherit;font-size:13.5px}
-.copy input[type=number]{width:104px}
+.copy input[data-money]{width:104px}
+input[data-money][aria-invalid]{border-color:var(--danger)!important;outline-color:var(--danger)}
 .copy .rm{margin-left:auto;border:0;background:none;color:var(--tx3);cursor:pointer;min-width:28px;min-height:28px;border-radius:8px;
   font-size:17px;line-height:1;padding:2px 6px;border-radius:6px}
 .copy .rm:hover{color:var(--danger,#ef4444);background:var(--card2)}
@@ -2138,6 +2139,8 @@ html{background:var(--bg)}
   border:1px solid var(--glassline);
   box-shadow:inset 0 1px 0 var(--glasstop2),0 40px 90px -30px rgba(0,0,0,.85);
 }
+/* Light mode: the plain page colour. The dimmed page showed through and turned it grey (Rodrigo, 28 Dec 2026). */
+:root[data-theme="light"] .modal{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
 
 .modal .big{border-radius:calc(var(--r-card) - 1px) calc(var(--r-card) - 1px) 0 0}
 
@@ -2269,6 +2272,8 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   border:1px solid color-mix(in srgb,var(--bad,#e5484d) 45%,transparent);color:var(--tx)}
 .gatemsg.good{background:color-mix(in srgb,var(--ok,#30a46c) 13%,transparent);
   border:1px solid color-mix(in srgb,var(--ok,#30a46c) 45%,transparent);color:var(--tx)}
+#apploading{margin:0;padding:38vh 24px 0;text-align:center;font:500 14px/1.5 Inter,system-ui,sans-serif;color:var(--tx2)}
+.gatephotos,.gatechoose,#gatenoteshort{display:none}
 .gatenote{margin:18px 2px 0;font-size:11.5px;line-height:1.55;color:var(--tx3)}
 
 .m164b[hidden],.m164g[hidden],[data-m164-row][hidden]{display:none}
@@ -2424,6 +2429,10 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
     
     <p class="gatesub" id="gatesub"></p>
     <div class="gatecard">
+      <div class="gatechoose">
+        <button type="button" class="gobtn" id="gatenew">Create a free account</button>
+        <button type="button" id="gateold">I have an account, sign in</button>
+      </div>
       <div class="gatetabs" id="gatetabs" role="group" aria-label="Sign in or create an account">
         <button type="button" data-tab="in" class="on">Sign in</button>
         <button type="button" data-tab="up">Create account</button>
@@ -2466,10 +2475,12 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
     <p class="gatenote" id="gateabout">Catalogue your diecast collection, at any scale.
       Tens of thousands of releases on file, with photographs, product codes, what a release is worth and how scarce it is, and a
       record of what you own, what you paid and what you are still looking for.</p>
+    <div class="gatephotos" id="gatephotos" aria-hidden="true"></div>
     
-    <p class="gatenote" id="gatenote">Your collection starts public to signed-in collectors. You can
+    <!-- A phone shows the short one, in full: the long one was cut after its first words (Rodrigo, 28 Dec 2026). -->
+    <p class="gatenote" id="gatenote"><span id="gatenotelong">Your collection starts public to signed-in collectors. You can
       make it private at any time in Community, Privacy. What you paid and your notes are never shown
-      to another collector. No advertising, no analytics of our own, nothing sold to anyone.</p>
+      to another collector. No advertising, no analytics of our own, nothing sold to anyone.</span><span id="gatenoteshort">Your collection starts public to signed-in collectors. You can make it private at any time.</span></p>
     
     <p class="gatelegal"><a href="./pricing/">Pricing</a> &middot;
       <a href="./privacy.html">Privacy notice</a> &middot;
@@ -2552,7 +2563,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     const r = await fetch(A + "/token?grant_type=refresh_token", {
       method:"POST", headers:{ "apikey":SUPA.key, "Content-Type":"application/json" },
       body: JSON.stringify({ refresh_token: sess.refresh_token }) });
-    if(!r.ok){ saveSession(null); throw new Error("session expired"); }
+    if(!r.ok){
+      /* Only the server saying no ends a session. A dropped connection (fetch throws), a busy
+         server or a rate limit does not: the session is kept and tried again. */
+      const e = new Error("session expired");
+      e.refused = [400, 401, 403].includes(r.status);
+      if(e.refused) saveSession(null); else e.message = "Could not reach the server. Try again in a moment.";
+      throw e;
+    }
     saveSession(await r.json());
     return sess;
   }
@@ -2569,7 +2587,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(sess && sess.access_token) h["Authorization"] = "Bearer " + sess.access_token;
     const r = await fetch(url, Object.assign({}, opts, { headers: h }));
     if(r.status === 401 && sess && !retry){
-      try{ await refresh(); }catch(e){ signedOut(); throw e; }
+      try{ await refresh(); }catch(e){ if(e.refused) signedOut(); throw e; }
       return req(url, opts, true);
     }
     return r;
@@ -2641,10 +2659,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     saveSession(await r.json());
   }
   async function signOutNow(){
+    const n = typeof unsavedCount === "function" ? unsavedCount() : 0;
+    if(n && !confirm((n === 1 ? "One change has" : n + " changes have") + " not been saved yet. "
+      + "If you sign out now, " + (n === 1 ? "it is" : "they are") + " lost.\n\nSign out anyway?")) return;
     try{ await req(A + "/logout", { method:"POST" }); }catch(e){}
     signedOut();
   }
   function signedOut(){
+    if(typeof unsavedCount === "function"){ unsaved.clear(); saving.clear(); }      // asked already: not again on leaving
     saveSession(null); me = null; prof = null;
     try{ localStorage.removeItem(STORE_KEY); }catch(e){}
     /* Badges belong to the account, not the browser. Dropping them here as well as
@@ -2758,7 +2780,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   }
   async function getUser(){
     const r = await req(A + "/user");
-    if(!r.ok) throw new Error(await errText(r));
+    if(!r.ok){ const e = new Error(await errText(r)); e.refused = r.status < 500 && r.status !== 429; throw e; }
     return r.json();
   }
 
@@ -2766,6 +2788,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   /* One row per car, the body in exactly the shape the page already writes, so nothing
      is translated on the way in or out and a field added to the application tomorrow
      needs no migration today. */
+  /* The rows as the server holds them: read at sign-in, kept up by every write and delete below. */
+  const stored = new Map();
   async function pullCars(){
     const out = [];
     const PAGE = 1000;
@@ -2781,6 +2805,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       out.push(...rows);
       if(rows.length < PAGE) break;
     }
+    stored.clear(); for(const row of out) stored.set(row.car_number, row.data || {});
     return out;
   }
   /* What belongs in a person's row, and nothing else.
@@ -2792,12 +2817,12 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      catalogue car keeps only what is genuinely the person's.
      A car somebody added themselves is the exception: there is no catalogue entry
      behind it, so their row has to carry the car as well as their ownership of it. */
-  const MINE = ["o","q","c","pd","pa","pc","va","vc","x","xn","cp","bcs","w","mx","src","note","ord","user"];
-  const CUSTOM = MINE.concat(["t","br","m","b","bs","cb","v","s","sh","e","i","k","xc"]);
+  /* What is left out is named, not what is kept: a field this page has never heard of is the
+     person's too, and a list of the known ones threw it away at the next save (29 Dec 2026). */
+  const FACTS = ["t","br","m","b","bs","cb","v","s","sh","e","i","k","xc"];
   function bodyForUser(body){
-    const keep = body && body.user ? CUSTOM : MINE;
-    const out = {};
-    for(const k of keep) if(body[k] !== undefined) out[k] = body[k];
+    const out = Object.assign({}, body);
+    if(!out.user) for(const k of FACTS) delete out[k];
     /* Catalogue v is the catalogue market value. Write a pound worth onto a
        catalogue car only when the member typed their own worth. */
     if(body && !body.user && body.va != null && body.vc && body.v !== undefined) out.v = body.v;
@@ -2852,10 +2877,42 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
                          + "&car_number=eq." + encodeURIComponent(n),
                          { method:"DELETE", headers:{ "Prefer":"return=minimal" } });
     if(!r.ok) throw new Error(await errText(r));
+    stored.delete(n);
   }
 
-  async function pushCar(n, body){
-    body = bodyForUser(body || {});
+  /* TWO ROWS FOR ONE CAR, AS ONE. Everything the old row says is put where the current row says
+     nothing. Null when both say something and it differs, or when one row would mean fewer pieces
+     or losing "owned": then neither may go. */
+  const blank = x => x === undefined || x === null || x === "" || (typeof x === "object" && !Object.keys(x).length);
+  const flat = x => Array.isArray(x) ? "[" + x.map(flat) + "]"
+    : x && typeof x === "object" ? "{" + Object.keys(x).sort().map(k => k + ":" + flat(x[k])) + "}" : JSON.stringify(x);
+  const pieces = b => !b.o ? 0 : blank(b.cp) ? Math.max(1, +b.q || 1) : b.cp.length;
+  function joinRows(now, old){
+    if((old.o && !now.o) || (old.w && !now.o && !now.w) || pieces(old) > pieces(now)) return null;
+    /* Copies and the price on the row are one statement of what was paid: taken together or not at all. */
+    if(blank(now.cp) && blank(now.pd)){ if(!blank(old.cp) && pieces(old) !== pieces(now)) return null; }
+    else if(["cp","pd"].some(k => !blank(old[k]) && flat(old[k]) !== flat(now[k]))) return null;
+    const out = Object.assign({}, now);
+    for(const k of Object.keys(old)){
+      if(FACTS.includes(k) || ["o","q","w","user"].includes(k) || blank(old[k])) continue;
+      if(blank(now[k])) out[k] = old[k];
+      else if(flat(now[k]) !== flat(old[k])) return null;
+    }
+    if(blank(now.va) && !blank(old.va) && old.v !== undefined) out.v = old.v;      // the member's own worth
+    return out;
+  }
+
+  /* `from` is the old number this very body was read from, when healAliases moves a row. */
+  async function pushCar(n, body, from){
+    body = bodyForUser(body);
+    /* Which old numbers may be cleared afterwards: only a row read at sign-in that holds nothing
+       the car would lose. Any other stays, for healAliases to look at next time. */
+    const now = stored.get(n), olds = (aliasFrom()[n] || []).filter(old => stored.has(old));
+    const gone = olds.filter(old => {
+      if(!now) return old === from || olds.length === 1;
+      const j = joinRows(now, stored.get(old));
+      return j && flat(j) === flat(now);
+    });
     const r = await rest("/user_cars?on_conflict=user_id,car_number", {
       method:"POST",
       headers:{ "Prefer":"resolution=merge-duplicates,return=minimal" },
@@ -2863,7 +2920,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(!r.ok) throw new Error(await errText(r));
     /* Only once the new row is safely written. A failure here leaves a duplicate,
        which the next sign-in tidies; a failure the other way round would lose the car. */
-    for(const old of (aliasFrom()[n] || [])){
+    stored.set(n, body);
+    for(const old of gone){
       try{ await dropOne(old); }catch(e){}
     }
   }
@@ -3056,10 +3114,23 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     return typeof f === "function" ? f(...args) : undefined;
   }});
 
+  /* The app file (4.4 MB) starts downloading while somebody fills in the form, not after they
+     press the button: on a slow phone that is most of the wait (measured
+     29 Dec 2026). It is only fetched here: loadApp() runs this very copy, because Safari's private
+     windows keep no copy of a file this size and would download it a second time. Low priority, not for people who save data, and a failure changes nothing. */
+  let early = null;
+  function fetchEarly(){
+    if(early || appReady || typeof APP_URL !== "string" || !APP_URL || (navigator.connection || {}).saveData) return;
+    early = fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.text() : "").catch(() => "");
+  }
   let appReady = null;
-  function fetchAppOnce(){
+  function fetchAppOnce(code){
     return new Promise((done, fail) => {
       const s = document.createElement("script");
+      if(code){                                 // fetched while the form was filled in: runs at once
+        s.textContent = code; document.head.appendChild(s);
+        return window.__M164_APP_COMPLETE ? done() : fail(new Error("the application stopped part-way through loading"));
+      }
       /* A retry has to be a new request, not the one the browser has already filed
          away as failed, so each attempt carries its own query. The file's own name
          carries the build's hash, so this changes what is asked for without ever
@@ -3097,10 +3168,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(appReady) return appReady;
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
-      let last = null;
+      let last = null, code = early ? await early : "";
+      early = null;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
-        try{ await fetchAppOnce(); return; }
+        try{ const c = code; code = ""; await fetchAppOnce(c); return; }
         catch(e){ last = e; }
       }
       appReady = null;                        // so a later sign-in may try again
@@ -3112,8 +3184,22 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      page, so the gate stays up, says so, and offers the retry rather than leaving
      them to work out that reloading is what they are meant to do. */
   async function needApp(){
+    /* SAY THAT IT IS LOADING (28 Dec 2026). The application is over 4 MB to fetch. On a slow
+       phone that was half a minute of an empty page, or of a greyed-out Sign in button, with
+       not a word. The application replaces everything in #approot, this line included. */
+    const slow = setTimeout(() => {
+      const words = "Loading the catalogue\u2026 On a slow connection this can take up to a minute.";
+      const root = g("approot");
+      if(g("gate").classList.contains("on")) say("Signed in. " + words, "good");
+      else if(root && !root.firstChild){
+        const p = document.createElement("p");
+        p.id = "apploading"; p.setAttribute("role", "status"); p.textContent = words;
+        root.appendChild(p);
+      }
+    }, 600);
     try{ await loadApp(); return true; }
     catch(e){
+      const p = g("apploading"); if(p) p.remove();
       showGate("in");
       say("Signed in, but the application did not load. Check your connection and try again.", "bad");
       const rt = g("gateretry");
@@ -3126,7 +3212,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         };
       }
       return false;
-    }
+    }finally{ clearTimeout(slow); }
   }
 
   /* ---------- boot ---------- */
@@ -3143,6 +3229,22 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       history.replaceState(null, "", location.pathname + location.search);
       showGate("reset");
       return;
+    }
+    /* THE CONFIRMATION LINK (29 Dec 2026). The server has already confirmed the address and sends
+       the person back with a session in the address. It used to be ignored: they saw the plain
+       sign-in form, with the session still readable in the address bar. Every such address is
+       cleared; a confirmed sign-up is signed in. A browser already signed in stays as it is. */
+    let welcome = "";
+    if(hash.get("access_token")){
+      history.replaceState(null, "", location.pathname + location.search);
+      if(hash.get("type") === "signup" && hash.get("refresh_token")){
+        if(loadSession()) welcome = "Your email address is confirmed. This browser stays signed in to the account it was using.";
+        else {
+          saveSession({ access_token: hash.get("access_token"), refresh_token: hash.get("refresh_token"),
+                        expires_at: Math.floor(Date.now()/1000) + (+hash.get("expires_in") || 3600) });
+          welcome = "Welcome to MYMINI164. Your email address is confirmed and you are signed in.";
+        }
+      }
     }
     /* THE LINK THAT CANNOT BE USED UP BY A SCANNER. Some email apps and security filters open
        every link in a message before the person does, and a reset link that spends itself on
@@ -3164,27 +3266,48 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       const errCode = hash.get("error_code") || qs.get("error_code") || "";
       history.replaceState(null, "", location.pathname + location.search);
       cleanUrl(["error", "error_code", "error_description"]);
-      if(/otp_expired|expired|invalid/i.test(errCode + " " + errDesc)){
-        /* Straight to the form that fixes it, with the reason, instead of a bare error on the
-           sign-in tab. */
-        showGate("forgot");
-        say("That email link has expired or has already been used. Some email apps open links "
-          + "before you do, which uses them up. If you were resetting your password, ask for a new "
-          + "link here. If you were confirming a new account, go back and try signing in: it may "
-          + "already have worked.", "bad");
-      } else { showGate("in"); say(errDesc, "bad"); }
-      return;
+      const spent = /otp_expired|expired|invalid/i.test(errCode + " " + errDesc);
+      if(spent && loadSession()) welcome = "That email link has already been used or has expired. You are still signed in.";
+      else {
+        showGate("in");
+        /* Only the confirmation email uses a link that can come back like this. The reset email
+           carries a one-time code instead (above), so this is the form for a new account, with
+           the button that sends the email again. Forgotten your password? is on it too. */
+        if(spent){
+          g("gateresend").hidden = false;
+          say("That link has expired or has already been used. Try signing in first: your account may "
+            + "already be confirmed. If not, enter your email address and send the confirmation email again.", "bad");
+        } else say(errDesc, "bad");
+        return;
+      }
     }
 
     sess = loadSession();
-    if(!sess){ showGate("in"); return; }
+    if(!sess){
+      showGate("in");
+      g("gate").classList.add("m164choose");   // on a phone: photos and two buttons before the form
+      return;
+    }
     scheduleRefresh();
     app.setSync("connecting");
     try{
       me = await getUser();
-      if(!me || !me.id) throw new Error("no user");
-    }catch(e){ saveSession(null); showGate("in"); return; }
+      if(!me || !me.id) throw Object.assign(new Error("no user"), { refused:true });
+    }catch(e){
+      if(e.refused){
+        saveSession(null); showGate("in");
+        if(welcome) say("Sign in to carry on.", "good");
+        return;
+      }
+      /* No connection is not a sign-out: the session stays, and the button tries again. */
+      showGate("in");
+      say("Could not reach myMINI164. You are still signed in. Check your connection and try again.", "bad");
+      const rt = g("gateretry");
+      if(rt){ rt.hidden = false; rt.onclick = () => location.reload(); }
+      return;
+    }
     await start();
+    if(welcome) app.toast(welcome, "good", 7000);
   }
 
   /* WHOSE NAME AND FACE ARE THESE.
@@ -3283,6 +3406,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
        theirs. Anything edited before sign-in belongs to whoever was here before and is
        deliberately dropped rather than quietly adopted into this account. */
     EDITS = {patches:{}, added:[], removed:[]};
+    if(typeof KEPT === "object") KEPT.clear();
     DATA.length = 0;
     baseRows().forEach(d => DATA.push(JSON.parse(JSON.stringify(d))));
     DATA.forEach(d => { if(d.q == null) d.q = d.o ? 1 : 0; });
@@ -3329,6 +3453,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         _notInThisBuild.push(_n);
         continue;
       }
+      if(typeof keepRest === "function") keepRest(_n, body);
       const d = ensureRow(_n, body);
       Object.assign(d, body);
       if(d.q == null) d.q = d.o ? 1 : 0;
@@ -3376,7 +3501,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      only after that write has come back, because the order that loses data is the other
      one. Where both numbers already hold a row, the one on the current number wins:
      it is the more recent of the two, because every write since the catalogue moved
-     has gone there.
+     has gone there. What only the old row knew (a note, the price, copies, the order) is
+     put on the current one first. Where the two disagree both stay in the account, and the
+     page shows the current one.
 
      A failure here is not fatal. The read below still works off whatever came back, and
      the write path follows the alias itself, so the worst case is that it is tried
@@ -3387,14 +3514,21 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(!stale.length) return rows;
     const at = new Map(rows.map(r => [r.car_number, r]));
     let moved = 0, kept = 0;
+    const both = [];
     for(const r of stale){
       const to = CAT_ALIAS[r.car_number];
       const current = at.get(to);
       try{
         if(current){
-          /* Already on the new number. The old row is a leftover, not a second car. */
-          await dropOne(r.car_number);
-          kept++;
+          /* Already on the new number. The old row is a leftover, not a second car, but it
+             may hold what the current one does not. */
+          const now = current.data || {}, j = joinRows(now, r.data || {});
+          if(!j) both.push(r.car_number);
+          else {
+            if(flat(j) !== flat(now)){ await pushCar(to, j); at.set(to, {car_number: to, data: bodyForUser(j)}); }
+            await dropOne(r.car_number);
+            kept++;
+          }
         } else {
           /* A CAR YOU ADDED YOURSELF THAT THE CATALOGUE HAS NOW CAUGHT UP WITH IS NOT YOURS
              TO MAINTAIN ANY MORE.
@@ -3410,16 +3544,19 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
              BBR-AR-F80 in September, and BBR's own BBR64001H arrived in the catalogue after. */
           const body = Object.assign({}, r.data || {});
           if(body.user) delete body.user;
-          await pushCar(to, body);              // pushCar clears the old numbers itself
-          at.set(to, {car_number: to, data: body});
+          await pushCar(to, body, r.car_number);      // pushCar clears the old number itself
+          at.set(to, {car_number: to, data: bodyForUser(body)});
           moved++;
         }
         at.delete(r.car_number);
       }catch(e){
-        /* leave it where it is and carry on: the car is still shown, via the alias */
-        at.set(r.car_number, r);
+        /* leave it where it is and carry on: the car is still shown, via the alias, or by the
+           row on its current number if there is one */
+        if(current) at.delete(r.car_number); else at.set(r.car_number, r);
       }
     }
+    if(both.length) console.info("%d car(s) have a second row under an old number that says something else. "
+                                 + "Both are kept: %s", both.length, both.join(", "));
     if(moved || kept)
       app.toast("Tidied " + (moved + kept) + " car" + (moved + kept === 1 ? "" : "s")
             + " onto the catalogue's current numbers");
@@ -3455,14 +3592,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   function showGate(which){
     mode = which || "in";
     const gate = g("gate");
-    gate.classList.add("on");
+    gate.classList.add("on"); gate.classList.remove("m164choose");
     document.body.style.overflow = "hidden";
     const up = mode === "up", rs = mode === "reset", fg = mode === "forgot";
     g("gatetabs").hidden = rs || fg;
     g("fld-name").hidden = !up;
     g("fld-pass").hidden = fg;
     g("passhint").hidden = !(up || rs);
-    g("gateforgot").hidden = rs || fg;
+    g("gateforgot").hidden = rs || fg || up;
     g("gateback").hidden = !(rs || fg);
     g("gateresend").hidden = true;
     g("gateretry").hidden = true;
@@ -3485,7 +3622,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
        collection starts public to signed-in members (user_privacy.collection_visibility),
        and what was paid and the notes are never sent to anybody else. See the privacy
        notice. */
-    txt(g("gatenote"), up
+    txt(g("gatenotelong"), up
       ? "Your collection starts public: other signed-in collectors can see what you own. "
         + "You can make it private at any time in Community, Privacy. What you paid and your "
         + "notes are never shown to another collector."
@@ -3523,6 +3660,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     g("gatetabs").onclick = e => {
       const b = e.target.closest("button[data-tab]"); if(b) showGate(b.dataset.tab);
     };
+    g("gatenew").onclick = () => { fetchEarly(); showGate("up"); };
+    g("gateold").onclick = () => { fetchEarly(); showGate("in"); };
+    g("gateform").addEventListener("input", fetchEarly);
+    g("gatetabs").addEventListener("click", fetchEarly);
     g("gateforgot").onclick = () => showGate("forgot");
     g("gateback").onclick  = () => showGate("in");
     g("gateresend").onclick = async () => {
