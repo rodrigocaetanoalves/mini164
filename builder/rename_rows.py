@@ -46,7 +46,7 @@ TABLES = (('PHOTOSRC', 'key'), ('PHOTOSHARED', 'both'), ('RRP', 'key'), ('CODE_S
           ('RELATED', 'value'), ('BARCODES', 'value'), ('LOCAL_IMAGES', 'value'))
 # Written by the price job.
 PRICE_FILES = ('p/prices.json', 'p/shop_titles.json', 'tools/kidbx_refs.json')
-GOOD = re.compile(r'[A-Za-z0-9][A-Za-z0-9.\-_]*')
+GOOD = re.compile(r'[A-Za-z0-9][A-Za-z0-9.\-_()]*')       # a number is also a file name and part of a publish line
 
 
 class Rename:
@@ -391,7 +391,10 @@ class Rename:
                 missing.append(old)
         if missing:
             lib.die('in the images index but no file: ' + ', '.join(missing[:10]))
-        same = [n for n in self.to if n + '.webp' in self.new_images()]
+        extra = self.new_images()
+        same = [n for n in self.to if n + '.webp' in extra]
+        for old in same:
+            self.places.append((CAT + 'new_images/%s.webp' % old, '', 'picture file', old, self.to[old]))
         if same:
             self.notes.append('%d pictures also lie in new_images and move there' % len(same))
 
