@@ -11086,3 +11086,9 @@ Shelf 155,461 to 162,215. No pictures. 116 are not released, 19 are sets.
 - 23 titles: nineteen winners marked, "Jim Gainer" put right to "Jim Center" three times, KPH to KRH once. List with sources: handover/corrections_2.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: 265 corrections to batches 52 and 53 and older Make Up rows
+
+The lines marked sure in the check of the two batches: 76 titles, 11 makes (7 Kyosho Shelby Cobra 427 from Ford to Shelby, 4 from Mini to MINI), 176 older Make Up rows that had no series (Eidolon 153, Vision 21, Titan64 2) and two lorries with a second car marked as sets (KS67391WL, KS67391WN). No row added or removed, no number changed. Lists with reasons: handover/corrections_3. New tool: builder/apply_family_fixes.py.
+
+Rollback: revert the pull request.
