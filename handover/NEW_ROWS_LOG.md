@@ -11045,3 +11045,9 @@ Rollback: revert the pull request. It takes back both parts.
 Shelf 150,488 to 151,859. Ebbro is a new maker: 1:43 mostly (1,317), from the maker's own old site and a second source each. No pictures. All count as released, 7 are sets. EBBRO- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch49/rows.csv.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 50, 1,279 Herpa rows
+
+Shelf 151,859 to 153,138. From the publish desk's publish_H.csv: 1,258 are 1:87, from Herpa's own archive and a second source each. No pictures. All count as released, 18 are sets. HER- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch50/rows.csv.
+
+Rollback: revert the pull request.
