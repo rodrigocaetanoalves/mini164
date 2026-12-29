@@ -600,7 +600,7 @@
     if(!isFinite(want) || want<0 || want>3){ say(PLAIN.bad_want, "bad"); return; }
     var paidN = null;
     if(paid){
-      paidN = Number(paid);
+      paidN = moneyTyped(paid);
       if(!isFinite(paidN) || paidN<0 || paidN>1000000){ say(PLAIN.bad_paid, "bad"); return; }
     }
     var label = S.pick.t + " (" + S.pick.n + ")";
