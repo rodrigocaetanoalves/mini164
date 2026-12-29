@@ -3253,16 +3253,27 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      connection, a lift, a tunnel, a server closing a connection under load: all of
      them are a retry away. Three attempts, backing off, and only then the message. */
   let attempt = 0;
+  /* Once an early download has failed or stopped moving, every later try has the same eight second
+     limit. A script tag has none, so on a line that stalls again the page would wait for ever: this
+     way the three tries end and the person gets the message with its button. */
+  let watched = false;
+  async function fetchAgain(){
+    const res = await fetchMoving(APP_URL + (attempt ? "?try=" + attempt : ""));
+    const code = res && await res.text();
+    if(!code) throw new Error("could not load the application");
+    return code;
+  }
   function loadApp(){
     if(appReady) return appReady;
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
       let last = null, code = await (early || keptApp());
-      early = null;
       if(code && code.text) code = await code.text().catch(() => "");
+      if(early && !code) watched = true;
+      early = null;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
-        try{ const c = code; code = ""; await fetchAppOnce(c); setTimeout(keepApp, 8000); return; }
+        try{ const c = code || (watched ? await fetchAgain() : ""); code = ""; await fetchAppOnce(c); setTimeout(keepApp, 8000); return; }
         catch(e){ last = e; if(window.__M164_CAT) await dropKept(); }
       }
       appReady = null;                        // so a later sign-in may try again
