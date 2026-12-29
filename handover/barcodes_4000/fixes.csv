@@ -1,0 +1,32 @@
+code,old_barcode,new_barcode,move_old_to,reason
+208521,4026538229436,,22943,second copy of 22943; the barcode contains 22943. Move it there. No member has either row (checked 28 Dec 2026)
+208522,4026538229429,,22942,second copy of 22942; the barcode contains 22942. Move it there. No member has either row (checked 28 Dec 2026)
+208523,4026538229085,,22908,second copy of 22908; the barcode contains 22908. Move it there. No member has either row (checked 28 Dec 2026)
+208527,4026538229030,,22903,second copy of 22903; the barcode contains 22903. Move it there. No member has either row (checked 28 Dec 2026)
+208528,4026538228668,,22866,second copy of 22866; the barcode contains 22866. Move it there. No member has either row (checked 28 Dec 2026)
+208536,4026538197353,,19735,second copy of 19735; the barcode contains 19735. Move it there. No member has either row (checked 28 Dec 2026)
+208537,4026538185572,,18557,second copy of 18557; the barcode contains 18557. Move it there. No member has either row (checked 28 Dec 2026)
+86551,8197250246004,0819725024600,,"a digit too many was added: 0819725 is Greenlight's own range and the check digit works. Worked out, not seen on a page"
+HW23-HKF32,6947731037568,0194735102112,,two shops show the new one; the old one is on another car at Hobby Shoppy and is not a Mattel barcode
+HW25-JBL68,5906168332128,0194735263127,,three shops show the new one; the old one is not a Mattel barcode
+HW26-JHW61,0194735336937,0194735336975,HW26-JHW63,"three shops show the new one on this car, and the old one belongs to JHW63 (four shops)"
+19600,4052176659236,,,"another maker's range (Model Car Group), one shop only"
+19606,4020978196037,,,"one shop only, not a Brekina range, and it contains 19603, not 19606"
+19988,9060532149883,,,"one shop only, not a Brekina range"
+4618,7427264834579,,,the shop's own label (Dazsmodels)
+86263,8026331860733,,,"one shop only, not a Brekina range, and it contains 86073"
+GTM120,0715235272640,,,"not an IXO range, one shop only"
+HW25-JBY59,5905143277980,,,"not a Mattel barcode. The one on the card, 0887961911077, is shared by 35 of our cars, so there is nothing to put in its place"
+MOC315,4895102335169,,,"the shop's car is silver and blue, ours is yellow"
+T64G-TL028-RE,9581015726839,,,three shops show three different barcodes
+TOP122B,7427265195129,,,the shop's own label (Dazsmodels)
+TS0560,8719247003638,,,"not a TopSpeed range, one shop only"
+W1802604,0715235272268,,,"not a Werk83 range, one shop only"
+HW24-HRT67,0887961817669,0194735185528,,two shops show the new one; the old one is on several different Hot Wheels
+MGT00101,0840456305294,,MGT01011,digits swapped: two shops show it on the Mazda RX-7 MGT01011
+MGT00117,0840456387061,,MGT01107,digits swapped: four shops show it on the Toyota Supra MGT01107
+MGT00884,0840456300329,0840456300282,MGT00885,four shops show the new one on this Jaguar; the old one is on the Toyota GR86 MGT00885 (one source)
+MGT01315,0840456393529,,MGT01316,"three shops show it on the Nissan Z MGT01316. This McLaren keeps its other barcode, 0840456393482"
+63020-F,0810027494245,,,"shared by the six cars 63020-A to F, so a scan opens the wrong car. Better: let one barcode offer several cars"
+73601,0661732736010,,,"shared by at least four Motor Max cars, so a scan opens the wrong car. Better: let one barcode offer several cars"
+HMV14,0194735132614,,,"shared by the five cars HMV13 to HMV17, so a scan opens the wrong car. Better: let one barcode offer several cars"
