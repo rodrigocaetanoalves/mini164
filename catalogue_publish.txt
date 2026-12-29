@@ -147858,3 +147858,1544 @@ RRUK96|Trofeu|Trofeu|Ford|1:43||1|0|0||||0
 RRUK97|Trofeu|Trofeu|Lotus|1:43||1|0|0||||0
 RRUK98|Trofeu|Trofeu|Vauxhall|1:43||1|0|0||||0
 RRUK99|Trofeu|Trofeu|Audi|1:43||1|0|0||||0
+01-1084|WSI|WSI|MAN|1:50||1|0|0||||0
+01-1126|WSI|WSI|Iveco|1:50||1|0|0||||0
+01-3826|WSI|WSI|Scania|1:50||1|0|0||||0
+01-3887|WSI|WSI|Scania|1:50||1|0|0||||0
+01-3929|WSI|WSI|Scania|1:50||1|0|0||||0
+01-3987|WSI|WSI|Renault|1:50||1|0|0||||0
+01-4001|WSI|WSI|DAF|1:50||1|0|0||||0
+01-4195|WSI|WSI|DAF|1:50||1|0|0||||0
+01-4196|WSI|WSI|DAF|1:50||1|0|0||||0
+01-4197|WSI|WSI|DAF|1:50||1|0|0||||0
+01-4198|WSI|WSI|Iveco|1:50||1|0|0||||0
+01-4199|WSI|WSI|Volvo|1:50||1|0|0||||0
+02-1511|WSI|WSI|Scania|1:50||1|0|0||||0
+02-2818|WSI|WSI|Volvo|1:50||1|0|0||||0
+02-3084|WSI|WSI|Volvo|1:50||1|0|0||||0
+03-1030|WSI|WSI|DAF|1:50||1|0|0||||0
+03-1031|WSI|WSI|DAF|1:50||1|0|0||||0
+03-1115|WSI|WSI|Scania|1:50||1|0|0||||0
+030B|Vitesse|Vitesse|Lancia|1:43||1|0|0||||0
+04-2067|WSI|WSI|DAF|1:50||1|0|0||||0
+04-2078|WSI|WSI|Mack|1:50||1|0|0||||0
+042A|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+042B|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+049C|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+057C|Vitesse|Vitesse|Opel|1:43||1|0|0||||0
+070A|Vitesse|Vitesse|Renault|1:43||1|0|0||||0
+08-1002|WSI|WSI|DAF|1:87||1|0|0||||0
+08-1065|WSI|WSI|Mercedes-Benz|1:87||1|0|0||||0
+08-1067|WSI|WSI|Iveco|1:87||1|0|0||||0
+08-1069|WSI|WSI|DAF|1:87||1|0|0||||0
+08-1087|WSI|WSI|Volvo|1:87||1|0|0||||0
+08-1109|WSI|WSI|Scania|1:87||1|0|0||||0
+086C|Vitesse|Vitesse|Honda|1:43||1|0|0||||0
+086D|Vitesse|Vitesse|Honda|1:43||1|0|0||||0
+095900030|NZG|NZG|Liebherr|1:50||1|0|0||||0
+09901|Corgi|Corgi|ERF|1:50||1|0|0||||0
+100940005|Minichamps 1/18|Minichamps|Benetton|1:18||1|0|0||||0
+110230863|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||0|0|0||||0
+110239947|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||0|0|0||||0
+110250422|Minichamps 1/18|Minichamps|Red Bull|1:18||0|0|0||||0
+110252031|Minichamps 1/18|Minichamps|BMW|1:18||0|0|0||||0
+113062027|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113062028|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113062029|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113062030|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113069078|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113140544|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113150544|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113190644|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113191144|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113191944|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113200244|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113201144|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113202444|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113210107|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||1|0|0||||0
+113210111|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113210147|Minichamps 1/18|Minichamps|Haas|1:18||1|0|0||||0
+113211544|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113211611|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113212044|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113212055|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113220001|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113220011|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113220044|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113220063|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113220501|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113220511|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113220544|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113220744|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113220763|Minichamps 1/18|Minichamps|Mercedes-Benz|1:18||1|0|0||||0
+113222011|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222020|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222021|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222025|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222031|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222050|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222072|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222098|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222099|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222102|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222301|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113222331|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113222401|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113222901|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113230101|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113230111|Minichamps 1/18|Minichamps|Red Bull|1:18||1|0|0||||0
+113232033|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113232044|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113232072|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113232198|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113236491|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113236996|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113237096|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+113242072|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113252231|Minichamps 1/18|Minichamps|BMW|1:18||1|0|0||||0
+113931405|Minichamps 1/18|Minichamps|Benetton|1:18||1|0|0||||0
+11664|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+117231410|Minichamps 1/18|Minichamps|Alpine|1:18||0|0|0||||0
+117231414|Minichamps 1/18|Minichamps|Aston Martin|1:18||0|0|0||||0
+117232203|Minichamps 1/18|Minichamps|AlphaTauri|1:18||0|0|0||||0
+117232222|Minichamps 1/18|Minichamps|AlphaTauri|1:18||0|0|0||||0
+117232224|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||0|0|0||||0
+117232277|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||0|0|0||||0
+117240102|Minichamps 1/18|Minichamps|Williams|1:18||0|0|0||||0
+117240110|Minichamps 1/18|Minichamps|Alpine|1:18||0|0|0||||0
+117240114|Minichamps 1/18|Minichamps|Aston Martin|1:18||0|0|0||||0
+117240118|Minichamps 1/18|Minichamps|Aston Martin|1:18||0|0|0||||0
+117240123|Minichamps 1/18|Minichamps|Williams|1:18||0|0|0||||0
+117240131|Minichamps 1/18|Minichamps|Alpine|1:18||0|0|0||||0
+117260105|Minichamps 1/18|Minichamps|Audi|1:18||0|0|0||||0
+117260127|Minichamps 1/18|Minichamps|Audi|1:18||0|0|0||||0
+12601|Corgi|Corgi|Foden|1:50||1|0|0||||0
+14232|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+14253|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+14254|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+14275|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+14276|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+14283|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+143069005|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+143069006|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+143069027|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+143069028|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+14516|Brekina|Brekina|Dacia|1:87||1|0|0||||0
+14679|Brekina|Brekina|Renault|1:87||1|0|0||||0
+147060801|Minichamps 1/18|Minichamps|Renault|1:18||1|0|0||||0
+147060901|Minichamps 1/18|Minichamps|Renault|1:18||1|0|0||||0
+147061101|Minichamps 1/18|Minichamps|Renault|1:18||1|0|0||||0
+147212263|Minichamps 1/18|Minichamps|Williams|1:18||1|0|0||||0
+147220110|Minichamps 1/18|Minichamps|AlphaTauri|1:18||1|0|0||||0
+147220114|Minichamps 1/18|Minichamps|Alpine|1:18||1|0|0||||0
+147220120|Minichamps 1/18|Minichamps|Haas|1:18||1|0|0||||0
+147220122|Minichamps 1/18|Minichamps|AlphaTauri|1:18||1|0|0||||0
+147220123|Minichamps 1/18|Minichamps|Williams|1:18||1|0|0||||0
+147220124|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||1|0|0||||0
+147220147|Minichamps 1/18|Minichamps|Haas|1:18||1|0|0||||0
+147220177|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||1|0|0||||0
+147220314|Minichamps 1/18|Minichamps|Alpine|1:18||1|0|0||||0
+147220523|Minichamps 1/18|Minichamps|Williams|1:18||1|0|0||||0
+147221047|Minichamps 1/18|Minichamps|Haas|1:18||1|0|0||||0
+147229924|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||1|0|0||||0
+147230110|Minichamps 1/18|Minichamps|Alpine|1:18||1|0|0||||0
+147230114|Minichamps 1/18|Minichamps|Aston Martin|1:18||1|0|0||||0
+147230120|Minichamps 1/18|Minichamps|Haas|1:18||1|0|0||||0
+147230121|Minichamps 1/18|Minichamps|AlphaTauri|1:18||1|0|0||||0
+147230123|Minichamps 1/18|Minichamps|Williams|1:18||1|0|0||||0
+147230124|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||1|0|0||||0
+147230127|Minichamps 1/18|Minichamps|Haas|1:18||1|0|0||||0
+147230177|Minichamps 1/18|Minichamps|Alfa Romeo|1:18||1|0|0||||0
+147230214|Minichamps 1/18|Minichamps|Aston Martin|1:18||1|0|0||||0
+147230310|Minichamps 1/18|Minichamps|Alpine|1:18||1|0|0||||0
+147230331|Minichamps 1/18|Minichamps|Alpine|1:18||1|0|0||||0
+147231203|Minichamps 1/18|Minichamps|AlphaTauri|1:18||1|0|0||||0
+147231623|Minichamps 1/18|Minichamps|Williams|1:18||1|0|0||||0
+150013|Norev|Norev|Citroën|1:43||1|0|0||||0
+15150|Brekina|Brekina|Rover|1:87||1|0|0||||0
+15152|Brekina|Brekina|Rover|1:87||1|0|0||||0
+15179|Brekina|Brekina|Triumph|1:87||1|0|0||||0
+15180|Brekina|Brekina|Triumph|1:87||1|0|0||||0
+15233|Brekina|Brekina|Aston Martin|1:87||1|0|0||||0
+153061064|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153061173|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153062238|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153062239|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153062242|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153062243|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153067330|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153067331|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153068306|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153068320|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153069173|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153069175|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153206017|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153206044|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+153226024|Minichamps 1/18|Minichamps|Porsche|1:18||1|0|0||||0
+155026|Norev|Norev|Citroën|1:43||1|0|0||||0
+155279|Norev|Norev|Citroën|1:43||1|0|0||||0
+155328|Norev|Norev|Citroën|1:43||1|0|0||||0
+155419|Norev|Norev|Citroën|1:43||1|0|0||||0
+155422|Norev|Norev|Citroën|1:43||1|0|0||||0
+155502|Norev|Norev|Citroën|1:43||1|0|0||||0
+155599|Norev|Norev|Citroën|1:43||1|0|0||||0
+155603|Norev|Norev|Citroën|1:43||1|0|0||||0
+155650|Norev|Norev|Citroën|1:43||1|0|0||||0
+155802|Norev|Norev|Citroën|1:43||1|0|0||||0
+157036|Norev|Norev|Citroën|1:43||1|0|0||||0
+157066|Norev|Norev|Citroën|1:43||1|0|0||||0
+159010|Norev|Norev|Citroën|1:43||1|0|0||||0
+159987|Norev|Norev|Citroën|1:43||1|0|0||||0
+16501|Corgi|Corgi|Scammell|1:50||1|0|0||||0
+16502|Corgi|Corgi|Scammell|1:50||1|0|0||||0
+170001|Norev|Norev|Other|1:43||1|0|0||||0
+170013|Norev|Norev|Other|1:43||1|0|0||||0
+170021|Norev|Norev|Other|1:43||1|0|0||||0
+172R|Vitesse|Vitesse|Austin|1:43||1|0|0||||0
+18003|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+18004|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+18006|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+18051|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+180930027|Minichamps 1/18|Minichamps|Ferrari|1:18||1|0|0||||0
+180930028|Minichamps 1/18|Minichamps|Ferrari|1:18||1|0|0||||0
+18150|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+18151|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+181530|Norev|Norev|Citroën|1:18||1|0|0||||0
+181540|Norev|Norev|Citroën|1:18||1|0|0||||0
+181542|Norev|Norev|Citroën|1:18||1|0|0||||0
+18158|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+18162|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+18165|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+181686|Norev|Norev|Citroën|1:18||1|0|0||||0
+181750012|Minichamps 1/18|Minichamps|Ferrari|1:18||1|0|0||||0
+18177|Brekina|Brekina|Buick|1:87||1|0|0||||0
+18178|Brekina|Brekina|Buick|1:87||1|0|0||||0
+18179|Brekina|Brekina|Buick|1:87||1|0|0||||0
+18180|Brekina|Brekina|Buick|1:87||1|0|0||||0
+18181|Brekina|Brekina|Buick|1:87||1|0|0||||0
+182035|Norev|Norev|BMW|1:18||1|0|0||||0
+18205|Brekina|Brekina|Ford|1:87||1|0|0||||0
+18206|Brekina|Brekina|Ford|1:87||1|0|0||||0
+18253|Brekina|Brekina|GMC|1:87||1|0|0||||0
+18260|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+18263|Brekina|Brekina|GMC|1:87||1|0|0||||0
+182742|Norev|Norev|Ford|1:18||1|0|0||||0
+183090022|Minichamps 1/18|Minichamps|Other|1:18||1|0|0||||0
+183101|Norev|Norev|MINI|1:18||1|0|0||||0
+183111|Norev|Norev|MINI|1:18||1|0|0||||0
+183264|Norev|Norev|BMW|1:18||1|0|0||||0
+183266|Norev|Norev|BMW|1:18||1|0|0||||0
+1834|Siku|Siku|MAN|1:87||1|0|0||||0
+183465|Norev|Norev|Mercedes-Benz|1:18||1|0|0||||0
+18351|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+18353|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+18356|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+183630|Norev|Norev|Opel|1:18||1|0|0||||0
+18377|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+18378|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+184744|Norev|Norev|Peugeot|1:18||1|0|0||||0
+184755|Norev|Norev|Peugeot|1:18||1|0|0||||0
+18508|Brekina|Brekina|Hudson|1:87||0|0|0||||0
+185140|Norev|Norev|Renault|1:18||1|0|0||||0
+185185|Norev|Norev|Renault|1:18||1|0|0||||0
+185193|Norev|Norev|Renault|1:18||1|0|0||||0
+185270|Norev|Norev|Renault|1:18||1|0|0||||0
+185710|Norev|Norev|Simca|1:18||1|0|0||||0
+187576|Norev|Norev|Porsche|1:18||1|0|0||||0
+187641|Norev|Norev|Porsche|1:18||1|0|0||||0
+187646|Norev|Norev|Porsche|1:18||1|0|0||||0
+187728|Norev|Norev|Fiat|1:18||1|0|0||||0
+187954|Norev|Norev|Lamborghini|1:18||1|0|0||||0
+187982|Norev|Norev|Lancia|1:18||1|0|0||||0
+188318|Norev|Norev|Audi|1:18||1|0|0||||0
+188434|Norev|Norev|Volkswagen|1:18||1|0|0||||0
+188630|Norev|Norev|Volkswagen|1:18||1|0|0||||0
+188661|Norev|Norev|Volkswagen|1:18||1|0|0||||0
+18SJ004|Spark|Spark|Porsche|1:18||0|0|0||||0
+19481|Brekina|Brekina|Ford|1:87||1|0|0||||0
+19675|Brekina|Brekina|Plymouth|1:87||1|0|0||||0
+19681|Brekina|Brekina|Plymouth|1:87||1|0|0||||0
+19694|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+19702|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+19712|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+19716|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+19730|Brekina|Brekina|Ford|1:87||1|0|0||||0
+19752|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+19757|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+19775|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+19777|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+19781|Brekina|Brekina|Cadillac|1:87||1|0|0||||0
+19918|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+20239|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20241|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20242|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20243|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20246|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20247|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20248|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20402|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20403|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20435|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20437|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20439|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20454|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20773|Brekina|Brekina|Opel|1:87||1|0|0||||0
+20819|Brekina|Brekina|Opel|1:87||1|0|0||||0
+21918|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+22351|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22369|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22416|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22426|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22427|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22429|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22507|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22536|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22537|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22538|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22539|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22541|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22542|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22650|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22651|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22658|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+22664|Brekina|Brekina|Fiat|1:87||1|1|0||||0
+22742|Brekina|Brekina|Lotus|1:87||1|0|0||||0
+22850|Brekina|Brekina|Tyrrell|1:87||1|0|0||||0
+22884|Brekina|Brekina|Lotus|1:87||1|0|0||||0
+22952|Brekina|Brekina|McLaren|1:87||1|0|0||||0
+22975|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
+22976|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
+22977|Brekina|Brekina|Ferrari|1:87||1|0|0||||0
+250002|Norev|Norev|Venturi|1:43||1|0|0||||0
+2543|Siku|Siku|Toyota|1:55||1|0|0||||0
+25548|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+270050|Norev|Norev|Jaguar|1:43||1|0|0||||0
+27260|Brekina|Brekina|Lada|1:87||1|0|0||||0
+27261|Brekina|Brekina|Lada|1:87||1|0|0||||0
+27263|Brekina|Brekina|Lada|1:87||1|0|0||||0
+27265|Brekina|Brekina|Lada|1:87||1|0|0||||0
+27402|Brekina|Brekina|Other|1:87||1|0|0||||0
+27437|Brekina|Brekina|Škoda|1:87||1|0|0||||0
+28258|Brekina|Brekina|NSU|1:87||1|0|0||||0
+2936|Siku|Siku|Other|1:50||1|0|0||||0
+29608|Brekina|Brekina|Alfa Romeo|1:87||1|0|0||||0
+29625|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29627|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29628|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29629|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29652|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29655|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29657|Brekina|Brekina|Lancia|1:87||1|0|0||||0
+29700|Brekina|Brekina|Alfa Romeo|1:87||1|0|0||||0
+30043|Brekina|Brekina|Barkas|1:87||1|0|0||||0
+32-0132|IMC Models|IMC Models|Mercedes-Benz|1:50||1|0|0||||0
+32112|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+32113|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+32300|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+32310|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+32764|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+32790|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+32862|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+32867|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+33165|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+33978|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+34162|Brekina|Brekina|Ford|1:87||1|0|0||||0
+34417|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+34436|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+34450|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+34467|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+34643|Brekina|Brekina|Other|1:87||1|0|0||||0
+34903|Brekina|Brekina|Alfa Romeo|1:87||1|0|0||||0
+34906|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+34910|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+3505|Siku|Siku|Ram|1:50||1|0|0||||0
+35918|Brekina|Brekina|Bedford|1:87||1|0|0||||0
+360008|Norev|Norev|Opel|1:43||1|0|0||||0
+36731|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+36736|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+3934|Siku|Siku|Mercedes-Benz|1:50||1|0|0||||0
+400866285|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403062028|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403062029|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403066010|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403066011|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403066012|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403069115|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403069116|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+403069117|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+410089|IMC Models|IMC Models|Mercedes-Benz|1:50||1|0|0||||0
+410093|WSI|WSI|Renault|1:50||1|0|0||||0
+410202|IMC Models|IMC Models|Mercedes-Benz|1:50||1|0|0||||0
+410205|WSI|WSI|Renault|1:50||1|0|0||||0
+410214|IMC Models|IMC Models|Scania|1:50||1|0|0||||0
+410256|IMC Models|IMC Models|Mercedes-Benz|1:50||1|0|0||||0
+410304|WSI|WSI|Kenworth|1:50||1|0|0||||0
+410348|WSI|WSI|DAF|1:50||1|0|0||||0
+413062103|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062105|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062106|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062108|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062111|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062112|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062115|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062116|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062122|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413062190|Minichamps 1/43|Minichamps|Porsche|1:43||1|1|0||||0
+413067049|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413067229|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413067281|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413067283|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413067284|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413067290|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413067292|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069206|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069207|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069208|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069607|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069705|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069706|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069707|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069708|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069709|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069711|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069712|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069713|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413069716|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413140544|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+413150444|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+413191944|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+413196002|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413196008|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413196069|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413196099|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413204433|Minichamps 1/43|Minichamps|Porsche|1:43||1|1|0||||0
+413210144|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+413211433|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+413211544|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+413212044|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+413214477|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|1|0||||0
+413216075|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413222331|Minichamps 1/43|Minichamps|BMW|1:43||1|0|0||||0
+413222801|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+413226024|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413230101|Minichamps 1/43|Minichamps|Red Bull|1:43||1|1|0||||0
+413232198|Minichamps 1/43|Minichamps|BMW|1:43||1|0|0||||0
+413233201|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+413236319|Minichamps 1/43|Minichamps|Porsche|1:43||0|0|0||||0
+413236333|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+413242072|Minichamps 1/43|Minichamps|BMW|1:43||1|0|0||||0
+413242431|Minichamps 1/43|Minichamps|BMW|1:43||1|0|0||||0
+417231644|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||0|0|0||||0
+417232224|Minichamps 1/43|Minichamps|Alfa Romeo|1:43||0|0|0||||0
+417250422|Minichamps 1/43|Minichamps|Red Bull|1:43||0|0|0||||0
+417260105|Minichamps 1/43|Minichamps|Audi|1:43||0|0|0||||0
+417260127|Minichamps 1/43|Minichamps|Audi|1:43||0|0|0||||0
+41966|Busch|Busch|Citroën|1:87||1|0|0||||0
+41967|Busch|Busch|Citroën|1:87||1|0|0||||0
+420163|Norev|Norev|Nissan|1:43||1|0|0||||0
+42019|Busch|Busch|Opel|1:87||1|0|0||||0
+42020|Busch|Busch|Opel|1:87||1|0|0||||0
+42253|Busch|Busch|Other|1:87||1|0|0||||0
+42254|Busch|Busch|Other|1:87||1|0|0||||0
+42255|Busch|Busch|Other|1:87||1|0|0||||0
+42379|Vitesse|Vitesse|Ford|1:43||1|0|0||||0
+42618|Busch|Busch|Ferrari|1:87||1|0|0||||0
+430022300|Minichamps 1/43|Minichamps|BMW|1:43||1|0|0||||0
+430074030|Minichamps 1/43|Minichamps|Ferrari|1:43||1|0|0||||0
+430144023|Minichamps 1/43|Minichamps|Dodge|1:43||1|0|0||||0
+43030|Vitesse|Vitesse|Peugeot|1:43||1|0|0||||0
+43036|Vitesse|Vitesse|Peugeot|1:43||1|0|0||||0
+430940101|Minichamps 1/43|Minichamps|Williams|1:43||1|0|0||||0
+43216|Vitesse|Vitesse|Citroën|1:43||1|0|0||||0
+43227|Brekina|Brekina|Borgward|1:87||1|0|0||||0
+43DA1988|Spark|Spark|Jaguar|1:43||1|0|0||||0
+447210163|Minichamps 1/43|Minichamps|Williams|1:43||1|0|0||||0
+447210304|Minichamps 1/43|Minichamps|McLaren|1:43||1|1|0||||0
+447210604|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+447210605|Minichamps 1/43|Minichamps|Aston Martin|1:43||1|0|0||||0
+447210663|Minichamps 1/43|Minichamps|Williams|1:43||1|1|0||||0
+447211447|Minichamps 1/43|Minichamps|Haas|1:43||1|0|0||||0
+447220001|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+447220120|Minichamps 1/43|Minichamps|Haas|1:43||1|0|0||||0
+447220127|Minichamps 1/43|Minichamps|Aston Martin|1:43||1|0|0||||0
+447220144|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447220177|Minichamps 1/43|Minichamps|Alfa Romeo|1:43||1|0|0||||0
+447220523|Minichamps 1/43|Minichamps|Williams|1:43||1|0|0||||0
+447220563|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447220901|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+447221244|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447221263|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447221344|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447221431|Minichamps 1/43|Minichamps|Alpine|1:43||1|1|0||||0
+447221705|Minichamps 1/43|Minichamps|Aston Martin|1:43||1|0|0||||0
+447222047|Minichamps 1/43|Minichamps|Haas|1:43||1|1|0||||0
+447222120|Minichamps 1/43|Minichamps|Haas|1:43||1|0|0||||0
+447222501|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+447222601|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+447223501|Minichamps 1/43|Minichamps|Red Bull|1:43||1|0|0||||0
+447224303|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+447224463|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|1|0||||0
+447229977|Minichamps 1/43|Minichamps|Alfa Romeo|1:43||1|0|0||||0
+447230102|Minichamps 1/43|Minichamps|Williams|1:43||1|0|0||||0
+447230110|Minichamps 1/43|Minichamps|Alpine|1:43||1|0|0||||0
+447230118|Minichamps 1/43|Minichamps|Aston Martin|1:43||1|0|0||||0
+447230121|Minichamps 1/43|Minichamps|AlphaTauri|1:43||1|0|0||||0
+447230123|Minichamps 1/43|Minichamps|Williams|1:43||1|0|0||||0
+447230131|Minichamps 1/43|Minichamps|Alpine|1:43||1|0|0||||0
+447230144|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447230163|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+447230310|Minichamps 1/43|Minichamps|Alpine|1:43||1|0|0||||0
+447231814|Minichamps 1/43|Minichamps|Aston Martin|1:43||1|1|0||||0
+447231920|Minichamps 1/43|Minichamps|Haas|1:43||1|0|0||||0
+447232302|Minichamps 1/43|Minichamps|Williams|1:43||1|1|0||||0
+447232323|Minichamps 1/43|Minichamps|Williams|1:43||1|1|0||||0
+447232720|Minichamps 1/43|Minichamps|Haas|1:43||1|1|0||||0
+447233311|Minichamps 1/43|Minichamps|Red Bull|1:43||1|1|0||||0
+447236344|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|1|0||||0
+447239111|Minichamps 1/43|Minichamps|Red Bull|1:43||1|1|0||||0
+450014800|Schuco 1/18|Schuco|Messerschmitt|1:18||1|0|0||||0
+450014900|Schuco 1/18|Schuco|Messerschmitt|1:18||1|0|0||||0
+450024900|Schuco 1/18|Schuco|Porsche|1:18||1|0|0||||0
+450034400|Schuco 1/18|Schuco|Porsche|1:18||1|0|0||||0
+450034700|Schuco 1/18|Schuco|Setra|1:18||1|0|0||||0
+450035100|Schuco 1/18|Schuco|Mercedes-Benz|1:18||1|0|0||||0
+450037600|Schuco 1/18|Schuco|Volkswagen|1:18||1|0|0||||0
+450039100|Schuco 1/18|Schuco|Porsche|1:18||1|0|0||||0
+450039800|Schuco 1/18|Schuco|Porsche|1:18||1|0|0||||0
+450045400|Schuco 1/18|Schuco|Volkswagen|1:18||1|0|0||||0
+450238900|Schuco 1/43|Schuco|DKW|1:43||1|0|0||||0
+45024|Busch|Busch|Chevrolet|1:87||1|0|0||||0
+450268200|Schuco 1/43|Schuco|BMW|1:43||1|0|0||||0
+450268800|Schuco 1/43|Schuco|Porsche|1:43||1|0|0||||0
+450365400|Schuco 1/43|Schuco|Barkas|1:43||1|0|0||||0
+450368600|Schuco 1/43|Schuco|Volkswagen|1:43||1|1|0||||0
+450372800|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450372900|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450376000|Schuco 1/43|Schuco|Tatra|1:43||1|0|0||||0
+45061|Busch|Busch|Chevrolet|1:87||1|0|0||||0
+450879500|Schuco 1/43|Schuco|Porsche|1:43||1|0|0||||0
+450879700|Schuco 1/43|Schuco|Porsche|1:43||1|0|0||||0
+450887900|Schuco 1/43|Schuco|Porsche|1:43||1|0|0||||0
+450900500|Schuco 1/43|Schuco|Mercedes-Benz|1:43||1|0|0||||0
+450908600|Schuco 1/43|Schuco|BMW|1:43||1|0|0||||0
+450914900|Schuco 1/43|Schuco|BMW|1:43||1|0|0||||0
+450915000|Schuco 1/43|Schuco|BMW|1:43||1|0|0||||0
+45132|Busch|Busch|Cadillac|1:87||1|0|0||||0
+45133|Busch|Busch|Cadillac|1:87||1|0|0||||0
+45134|Busch|Busch|Cadillac|1:87||1|0|0||||0
+451722|Norev|Norev|Panhard|1:43||1|0|0||||0
+451801|Norev|Norev|Panhard|1:43||1|0|0||||0
+452629000|Schuco 1/87|Schuco|Other|1:87||1|0|0||||0
+452639300|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452650300|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452650900|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452651200|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452655300|Schuco 1/87|Schuco|Other|1:87||1|1|0||||0
+452655400|Schuco 1/87|Schuco|Other|1:87||1|1|0||||0
+452655500|Schuco 1/87|Schuco|Volkswagen|1:87||1|1|0||||0
+452658000|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452658500|Schuco 1/87|Schuco|MAN|1:87||1|0|0||||0
+452658600|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452658900|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452659400|Schuco 1/87|Schuco|Fiat|1:87||1|0|0||||0
+452659700|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452659800|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452659900|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452660100|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452660200|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452660400|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452660500|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452660600|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452660700|Schuco 1/87|Schuco|Other|1:87||1|0|0||||0
+452661300|Schuco 1/87|Schuco|Audi|1:87||1|0|0||||0
+452662200|Schuco 1/87|Schuco|Land Rover|1:87||1|0|0||||0
+452662600|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452662700|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452662800|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452663000|Schuco 1/87|Schuco|Tatra|1:87||1|0|0||||0
+452663700|Schuco 1/87|Schuco|Other|1:87||1|1|0||||0
+452666500|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452667500|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452667600|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452667700|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452667800|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452667900|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452668000|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452668100|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452668300|Schuco 1/87|Schuco|Tatra|1:87||1|0|0||||0
+452668900|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452669000|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452669100|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452669200|Schuco 1/87|Schuco|Setra|1:87||1|0|0||||0
+452669900|Schuco 1/87|Schuco|BMW|1:87||1|0|0||||0
+452670100|Schuco 1/87|Schuco|Land Rover|1:87||1|0|0||||0
+452670300|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452670500|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452670600|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452670900|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452671000|Schuco 1/87|Schuco|Porsche|1:87||1|0|0||||0
+452671200|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452673400|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+452674200|Schuco 1/87|Schuco|Mercedes-Benz|1:87||1|0|0||||0
+452677600|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+45919|Busch|Busch|MG|1:87||1|0|0||||0
+45920|Busch|Busch|MG|1:87||1|0|0||||0
+46571|Busch|Busch|Renault|1:87||1|0|0||||0
+46573|Busch|Busch|Renault|1:87||1|0|0||||0
+46576|Busch|Busch|Renault|1:87||1|0|0||||0
+47040|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+472441|Norev|Norev|Peugeot|1:43||1|0|0||||0
+472707|Norev|Norev|Peugeot|1:43||1|0|0||||0
+472716|Norev|Norev|Peugeot|1:43||1|0|0||||0
+472719|Norev|Norev|Peugeot|1:43||1|0|0||||0
+472727|Norev|Norev|Peugeot|1:43||1|0|0||||0
+472825|Norev|Norev|Peugeot|1:43||1|0|0||||0
+473790|Norev|Norev|Peugeot|1:43||1|0|0||||0
+473793|Norev|Norev|Peugeot|1:43||1|0|0||||0
+473801|Norev|Norev|Peugeot|1:43||1|0|0||||0
+474330|Norev|Norev|Peugeot|1:43||1|0|0||||0
+474445|Norev|Norev|Peugeot|1:43||1|0|0||||0
+474555|Norev|Norev|Peugeot|1:43||1|0|0||||0
+474730|Norev|Norev|Peugeot|1:43||1|0|0||||0
+47741|Busch|Busch|Ford|1:87||1|0|0||||0
+47742|Busch|Busch|Ford|1:87||1|0|0||||0
+478703|Norev|Norev|Peugeot|1:43||1|0|0||||0
+479201|Norev|Norev|Peugeot|1:43||1|0|0||||0
+48015|Busch|Busch|Citroën|1:87||1|0|0||||0
+48016|Busch|Busch|Citroën|1:87||1|0|0||||0
+48024|Busch|Busch|Citroën|1:87||1|0|0||||0
+48025|Busch|Busch|Citroën|1:87||1|0|0||||0
+48239|Busch|Busch|Chevrolet|1:87||1|0|0||||0
+48442|Busch|Busch|Piaggio|1:87||1|0|0||||0
+48449|Busch|Busch|Piaggio|1:87||1|0|0||||0
+48705|Busch|Busch|Fiat|1:87||1|0|0||||0
+48732|Busch|Busch|Fiat|1:87||1|0|0||||0
+48734|Busch|Busch|Fiat|1:87||1|0|0||||0
+48738|Busch|Busch|Fiat|1:87||1|0|0||||0
+48739|Busch|Busch|Fiat|1:87||1|0|0||||0
+50334|Busch|Busch|Land Rover|1:87||1|0|0||||0
+509001|Norev|Norev|Dacia|1:43||0|0|0||||0
+50937|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+51058|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+51087|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+51266|Busch|Busch|Other|1:87||1|0|0||||0
+51444|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+51445|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+51476|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+517605|Norev|Norev|Renault|1:43||1|0|0||||0
+517800|Norev|Norev|Renault|1:43||1|0|0||||0
+517801|Norev|Norev|Renault|1:43||1|0|0||||0
+517809|Norev|Norev|Renault|1:43||1|0|0||||0
+517994|Norev|Norev|Renault|1:43||1|0|0||||0
+517999|Norev|Norev|Renault|1:43||1|0|0||||0
+518565|Norev|Norev|Renault|1:43||1|0|0||||0
+518571|Norev|Norev|Renault|1:43||1|0|0||||0
+518572|Norev|Norev|Renault|1:43||1|0|0||||0
+51937|Busch|Busch|Land Rover|1:87||1|0|0||||0
+52124|Busch|Busch|Other|1:87||1|0|0||||0
+52432|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+52619|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+52634|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+52638|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+52640|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+52641|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+52802|Busch|Busch|Ford|1:87||1|0|0||||0
+52860|Busch|Busch|Ford|1:87||1|0|0||||0
+52955|Busch|Busch|Volkswagen|1:87||1|0|0||||0
+52956|Busch|Busch|Volkswagen|1:87||1|0|0||||0
+52969|Busch|Busch|Volkswagen|1:87||1|0|0||||0
+52996|Busch|Busch|Volkswagen|1:87||1|0|0||||0
+530844307|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+530964307|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+530974390|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+53103|Busch|Busch|Trabant|1:87||1|0|0||||0
+53138|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53215|Busch|Busch|Trabant|1:87||1|0|0||||0
+5322508|IMC Models|IMC Models|DAF|1:50||1|0|0||||0
+533081842|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533164353|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+533210304|Minichamps 1/43|Minichamps|McLaren|1:43||1|1|0||||0
+533211403|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+533211803|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533211804|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533212404|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533214303|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+533221803|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533221804|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533222428|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533223503|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533223504|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533231804|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+533234304|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+533234381|Minichamps 1/43|Minichamps|McLaren|1:43||1|0|0||||0
+53331|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53470|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+53471|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+53475|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+53512|Busch|Busch|Ford|1:87||1|0|0||||0
+53534|Busch|Busch|Ford|1:87||1|0|0||||0
+53535|Busch|Busch|Ford|1:87||1|0|0||||0
+537233681|Minichamps 1/18|Minichamps|McLaren|1:18||0|0|0||||0
+537234104|Minichamps 1/18|Minichamps|McLaren|1:18||0|0|0||||0
+53784|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53839|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53853|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53909|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53948|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53969|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+53973|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+54061|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+54313|Busch|Busch|Land Rover|1:87||1|0|0||||0
+54315|Busch|Busch|Land Rover|1:87||1|0|0||||0
+54317|Busch|Busch|Land Rover|1:87||1|0|0||||0
+543933818|Minichamps 1/18|Minichamps|McLaren|1:18||1|0|0||||0
+543941800|Minichamps 1/18|Minichamps|Williams|1:18||1|0|0||||0
+54397|Busch|Busch|Land Rover|1:87||1|0|0||||0
+54508|Busch|Busch|Ford|1:87||1|0|0||||0
+54509|Busch|Busch|Ford|1:87||1|0|0||||0
+54516|Busch|Busch|Ford|1:87||1|0|0||||0
+54600|Busch|Busch|Fiat|1:87||1|0|0||||0
+54601|Busch|Busch|Fiat|1:87||1|0|0||||0
+54602|Busch|Busch|Fiat|1:87||1|0|0||||0
+54604|Busch|Busch|Citroën|1:87||1|0|0||||0
+54605|Busch|Busch|Citroën|1:87||1|0|0||||0
+54610|Busch|Busch|Citroën|1:87||1|0|0||||0
+54613|Busch|Busch|Peugeot|1:87||1|0|0||||0
+54701|Busch|Busch|Other|1:87||1|0|0||||0
+54702|Busch|Busch|Other|1:87||1|0|0||||0
+54703|Busch|Busch|Other|1:87||1|0|0||||0
+54804|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+54805|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+54806|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+55SM072|Vitesse|Vitesse|Volkswagen|1:43||1|0|0||||0
+55SM075|Vitesse|Vitesse|Volkswagen|1:43||1|0|0||||0
+56100|Brekina|Brekina|Setra|1:87||1|0|0||||0
+56101|Brekina|Brekina|Setra|1:87||1|0|0||||0
+56105|Brekina|Brekina|Setra|1:87||1|0|0||||0
+570946|Norev|Norev|Simca|1:43||1|0|0||||0
+571018|Norev|Norev|Simca|1:43||1|0|0||||0
+576010|Norev|Norev|Simca|1:43||1|0|0||||0
+576012|Norev|Norev|Simca|1:43||1|0|0||||0
+58050|Brekina|Brekina|Steyr|1:87||1|0|0||||0
+58053|Brekina|Brekina|Steyr|1:87||1|0|0||||0
+58061|Brekina|Brekina|Other|1:87||1|0|0||||0
+58065|Brekina|Brekina|Other|1:87||1|0|0||||0
+58072|Brekina|Brekina|Other|1:87||1|0|0||||0
+58076|Brekina|Brekina|Other|1:87||1|0|0||||0
+58080|Brekina|Brekina|Other|1:87||1|0|0||||0
+58236|Brekina|Brekina|Škoda|1:87||1|0|0||||0
+58237|Brekina|Brekina|Škoda|1:87||1|0|0||||0
+58267|Brekina|Brekina|Other|1:87||1|0|0||||0
+58295|Brekina|Brekina|Other|1:87||1|0|0||||0
+58422|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58435|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58457|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58478|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58481|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58482|Brekina|Brekina|Fiat|1:87||1|1|0||||0
+58486|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58501|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58509|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58531|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58533|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58535|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58541|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58543|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58552|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58553|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58555|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58556|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58576|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58579|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58581|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58582|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58583|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58600|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58601|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58602|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58605|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58606|Brekina|Brekina|Fiat|1:87||0|0|0||||0
+58607|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58609|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58611|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+58932|Brekina|Brekina|Checker|1:87||1|0|0||||0
+58933|Brekina|Brekina|Checker|1:87||1|0|0||||0
+58937|Brekina|Brekina|Checker|1:87||1|0|0||||0
+58941|Brekina|Brekina|Checker|1:87||1|0|0||||0
+58SM77|Vitesse|Vitesse|Morris|1:43||1|0|0||||0
+59536|Brekina|Brekina|Magirus|1:87||1|0|0||||0
+59730|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59739|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59740|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59743|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59744|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59746|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59747|Brekina|Brekina|Ikarus|1:87||1|0|0||||0
+59950|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+61102|Brekina|Brekina|AEC|1:87||1|0|0||||0
+61106|Brekina|Brekina|AEC|1:87||1|0|0||||0
+61110|Brekina|Brekina|AEC|1:87||1|0|0||||0
+61111|Brekina|Brekina|AEC|1:87||1|0|0||||0
+61303|Brekina|Brekina|GMC|1:87||1|0|0||||0
+65506|Rietze|Rietze|MAN|1:87||1|0|0||||0
+67953|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+67967|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+68629|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+68838|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+69328|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+69349|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+69350|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+69384|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+71651|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+71659|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+71671|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+71846|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+71900|Brekina|Brekina|Tatra|1:87||1|0|0||||0
+71906|Brekina|Brekina|Tatra|1:87||1|0|0||||0
+72-2001|WSI|WSI|Mercedes-Benz|1:87||1|0|0||||0
+72695|Rietze|Rietze|MAN|1:87||1|0|0||||0
+72915|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+72994|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+73518|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+73520|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+73589|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+73599|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+74610|Rietze|Rietze|MAN|1:87||1|0|0||||0
+75549|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+75601|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+75611|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+75617|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+75850|Rietze|Rietze|MAN|1:87||1|0|0||||0
+75887|Rietze|Rietze|MAN|1:87||1|0|0||||0
+76092|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+76099|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+76131|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+76150|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+76173|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+76255|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+76360|Rietze|Rietze|MAN|1:87||1|0|0||||0
+76524|Rietze|Rietze|MAN|1:87||1|0|0||||0
+76811|Rietze|Rietze|Other|1:87||1|0|0||||0
+77010|Rietze|Rietze|Other|1:87||1|0|0||||0
+770102|Norev|Norev|Fiat|1:43||1|0|0||||0
+770171|Norev|Norev|Fiat|1:43||1|0|0||||0
+77020|Rietze|Rietze|Other|1:87||1|0|0||||0
+77023|Rietze|Rietze|Other|1:87||1|0|0||||0
+77338|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+77634|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+77639|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+77644|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+77645|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+77908|Rietze|Rietze|Setra|1:87||1|0|0||||0
+78018|Rietze|Rietze|Alexander|1:87||1|0|0||||0
+78100|Brekina|Brekina|MAN|1:87||1|0|0||||0
+78101|Brekina|Brekina|MAN|1:87||1|0|0||||0
+78106|Brekina|Brekina|MAN|1:87||1|0|0||||0
+78155|Brekina|Brekina|Saviem|1:87||1|0|0||||0
+783039|Norev|Norev|Lancia|1:43||1|0|0||||0
+783040|Norev|Norev|Lancia|1:43||1|0|0||||0
+790201|Norev|Norev|Alfa Romeo|1:43||1|0|0||||0
+800071|Norev|Norev|Subaru|1:43||1|0|0||||0
+800266|Norev|Norev|Nissan|1:43||1|0|0||||0
+810043|Norev|Norev|Saab|1:43||1|0|0||||0
+820011|Norev|Norev|Borgward|1:43||0|0|0||||0
+820771|Norev|Norev|Tempo|1:43||1|0|0||||0
+82250|Brekina|Brekina|Henschel|1:87||1|0|0||||0
+82263|Brekina|Brekina|Henschel|1:87||1|0|0||||0
+83303|Brekina|Brekina|Magirus|1:87||1|0|0||||0
+840094|Norev|Norev|Volkswagen|1:43||1|0|0||||0
+840223|Norev|Norev|Volkswagen|1:43||1|0|0||||0
+845204|Norev|Norev|Other|1:43||0|0|0||||0
+848000|Norev|Norev|Tempo|1:43||1|0|0||||0
+85133|Brekina|Brekina|Scania|1:87||1|0|0||||0
+85242|Brekina|Brekina|DAF|1:87||1|0|0||||0
+85720|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+85735|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+85738|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+85739|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+85740|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+85753|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+85781|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+85783|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+85863|Brekina|Brekina|Ford|1:87||1|0|0||||0
+85954|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+85978|Brekina|Brekina|Mack|1:87||1|0|0||||0
+85979|Brekina|Brekina|Mack|1:87||1|0|0||||0
+85980|Brekina|Brekina|Mack|1:87||1|0|0||||0
+85985|Brekina|Brekina|Mack|1:87||0|0|0||||0
+86325|Brekina|Brekina|Ford|1:87||1|0|0||||0
+86326|Brekina|Brekina|Ford|1:87||1|0|0||||0
+87009|Busch|Busch|Lada|1:120||1|0|0||||0
+87010|Busch|Busch|Lada|1:120||1|0|0||||0
+87103|Busch|Busch|Lada|1:120||1|0|0||||0
+87201|Busch|Busch|Other|1:120||1|0|0||||0
+87255|Busch|Busch|Other|1:120||1|0|0||||0
+87305|Busch|Busch|Dacia|1:120||1|0|0||||0
+87308|Busch|Busch|Dacia|1:120||1|0|0||||0
+87U00070|Schuco 1/87|Schuco|Volkswagen|1:87||1|0|0||||0
+880010|Norev|Norev|Other|1:43||1|0|0||||0
+89117|Busch|Busch|Ford|1:87||1|0|0||||0
+900033|WSI|WSI|Volvo|1:87||1|0|0||||0
+900034|WSI|WSI|MAN|1:87||1|0|0||||0
+900036|WSI|WSI|Mercedes-Benz|1:87||1|0|0||||0
+90503|Brekina|Brekina|Dodge|1:87||1|1|0||||0
+940040|Norev|Norev|Chrysler|1:43||1|0|0||||0
+943032206|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+943032224|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+943033453|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+943035604|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+943037003|Minichamps 1/43|Minichamps|Mercedes-Benz|1:43||1|0|0||||0
+943045724|Minichamps 1/43|Minichamps|Opel|1:43||1|0|0||||0
+943053064|Minichamps 1/43|Minichamps|Volkswagen|1:43||1|0|0||||0
+943053066|Minichamps 1/43|Minichamps|Volkswagen|1:43||1|0|0||||0
+943064003|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943065533|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943065534|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943069105|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943069205|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943069206|Minichamps 1/43|Minichamps|Porsche|1:43||1|0|0||||0
+943084303|Minichamps 1/43|Minichamps|Ford|1:43||1|0|0||||0
+943103323|Minichamps 1/43|Minichamps|Lamborghini|1:43||1|0|0||||0
+943171613|Minichamps 1/43|Minichamps|Volvo|1:43||1|0|0||||0
+95843|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+96185|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+96186|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+96187|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+97170|Corgi 1/50|Corgi|Leyland|1:50||1|0|0||||0
+97322|Corgi 1/50|Corgi|Other|1:50||1|0|0||||0
+BBR1202B-21|BBR|BBR|Ferrari|1:12||1|0|0||||0
+BBR160C|BBR|BBR|Maserati|1:43||1|0|0||||0
+BBR162B|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR1809|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR1816GRAIN|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR181807|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR1821STCOF|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR182231|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR182232|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR182234|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR182280AST|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR182281|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR191826|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR221875|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBR254316|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR254344|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR254416|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR254444|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR254516|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR254544|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBR52HPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC126|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC132RC|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC13774PRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC137A1CF|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC145|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC147|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC148|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC149|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC155|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC160R2|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC166APRE|BBR|BBR|Other|1:43||1|0|0||||0
+BBRC175BPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175D|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175E|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175F|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175G|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175H|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175L|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175M|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC175N|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC177FPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC177V|BBR|BBR|Ferrari|1:43||0|0|0||||0
+BBRC1806CARV|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+BBRC1806CV|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+BBRC1806EV|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+BBRC1806RAV|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+BBRC1812B|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+BBRC1813AV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRC1816BV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRC1820BV|BBR|BBR|Porsche|1:18||1|0|0||||0
+BBRC1821AV|BBR|BBR|Maserati|1:18||1|0|0||||0
+BBRC1822AV|BBR|BBR|Maserati|1:18||1|0|0||||0
+BBRC1826CV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRC1826DV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRC1826EV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRC1829DV|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+BBRC198-201|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC198G1|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC198MB3|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC202BPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC202BST|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC209FPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC215BPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC218APRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC224BPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC228DPRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC232G1|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC236APRE|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC236CHI|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC244C|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC246PRE|BBR|BBR|Alfa Romeo|1:43||1|0|0||||0
+BBRC255|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC255B|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC258|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC263A|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC264B|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC267D1|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC267S2|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC268B2|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC268D1|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC281B|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC63|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC68|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC69|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC76RS|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC86|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC97|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRC99|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRCS019|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRCS024|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRCS028|BBR|BBR|Ferrari|1:43||1|0|0||||0
+BBRCS18006|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18007|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18008|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18012|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18015|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18017|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18019|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18020|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18021|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BBRCS18023|BBR|BBR|Ferrari|1:18||1|0|0||||0
+BRE-15176|Brekina|Brekina|Triumph|1:87||1|0|0||||0
+BRE-18001|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18002|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18026|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-18031|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-18050|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-18052|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-18053|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-18054|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-18231|Brekina|Brekina|Ford|1:87||1|0|0||||0
+BRE-18261|Brekina|Brekina|GMC|1:87||1|0|0||||0
+BRE-18262|Brekina|Brekina|GMC|1:87||1|0|0||||0
+BRE-18301|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18302|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18303|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18304|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18305|Brekina|Brekina|Dodge|1:87||1|0|0||||0
+BRE-18501|Brekina|Brekina|Hudson|1:87||1|0|0||||0
+BRE-19676|Brekina|Brekina|Plymouth|1:87||1|0|0||||0
+BRE-19677|Brekina|Brekina|Plymouth|1:87||1|0|0||||0
+BRE-19679|Brekina|Brekina|Plymouth|1:87||1|0|0||||0
+BRE-20075|Brekina|Brekina|Opel|1:87||1|0|0||||0
+BRE-20078|Brekina|Brekina|Opel|1:87||1|0|0||||0
+BRE-20676|Brekina|Brekina|Opel|1:87||1|0|0||||0
+BRE-20778|Brekina|Brekina|Opel|1:87||1|0|0||||0
+BRE-20779|Brekina|Brekina|Opel|1:87||1|0|0||||0
+BRE-22415|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+BRE-22417|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+BRE-22432|Brekina|Brekina|Seat|1:87||1|0|0||||0
+BRE-27853|Brekina|Brekina|Goggomobil|1:87||1|0|0||||0
+BRE-29160|Brekina|Brekina|Peugeot|1:87||1|0|0||||0
+BRE-29161|Brekina|Brekina|Peugeot|1:87||1|0|0||||0
+BRE-29162|Brekina|Brekina|Peugeot|1:87||1|0|0||||0
+BRE-29163|Brekina|Brekina|Peugeot|1:87||1|0|0||||0
+BRE-29423|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-30046|Brekina|Brekina|Barkas|1:87||1|0|0||||0
+BRE-30122|Brekina|Brekina|Barkas|1:87||1|0|0||||0
+BRE-30127|Brekina|Brekina|Barkas|1:87||1|0|0||||0
+BRE-30234|Brekina|Brekina|Barkas|1:87||0|0|0||||0
+BRE-31619|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+BRE-31625|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+BRE-31852|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+BRE-31853|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+BRE-31854|Brekina|Brekina|Volkswagen|1:87||1|0|0||||0
+BRE-34415|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+BRE-34465|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+BRE-34915|Brekina|Brekina|Peugeot|1:87||1|0|0||||0
+BRE-34916|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+BRE-34919|Brekina|Brekina|Alfa Romeo|1:87||1|0|0||||0
+BRE-34924|Brekina|Brekina|Citroën|1:87||1|0|0||||0
+BRE-34925|Brekina|Brekina|Peugeot|1:87||1|0|0||||0
+BRE-35340|Brekina|Brekina|Opel|1:87||1|0|0||||0
+BRE-35907|Brekina|Brekina|Bedford|1:87||1|0|0||||0
+BRE-36758|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-36854|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52103|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52275|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52276|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52283|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52284|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52405|Brekina|Brekina|Borgward|1:87||1|0|0||||0
+BRE-52430|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52433|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52434|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-52435|Brekina|Brekina|Mercedes-Benz|1:87||1|0|0||||0
+BRE-56055|Brekina|Brekina|Setra|1:87||1|0|0||||0
+BRE-58293|Brekina|Brekina|Other|1:87||1|0|0||||0
+BRE-58483|Brekina|Brekina|Fiat|1:87||1|0|0||||0
+BRE-59159|Brekina|Brekina|Büssing|1:87||1|0|0||||0
+BRE-71212|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71213|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71214|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71218|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71219|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71221|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71766|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-71769|Brekina|Brekina|IFA|1:87||1|0|0||||0
+BRE-78150|Brekina|Brekina|MAN|1:87||1|0|0||||0
+BRE-78151|Brekina|Brekina|Roman|1:87||1|0|0||||0
+BRE-78156|Brekina|Brekina|MAN|1:87||1|0|0||||0
+BRE-78158|Brekina|Brekina|MAN|1:87||1|0|0||||0
+BRE-78164|Brekina|Brekina|MAN|1:87||1|0|0||||0
+BRE-78165|Brekina|Brekina|MAN|1:87||1|0|0||||0
+BRE-78166|Brekina|Brekina|MAN|1:87||1|0|0||||0
+BRE-85233|Brekina|Brekina|DAF|1:87||1|0|0||||0
+BRE-85239|Brekina|Brekina|DAF|1:87||1|0|0||||0
+BRE-85241|Brekina|Brekina|DAF|1:87||1|0|0||||0
+BRE-85287|Brekina|Brekina|DAF|1:87||1|0|0||||0
+BRE-85294|Brekina|Brekina|DAF|1:87||1|0|0||||0
+BRE-85516|Brekina|Brekina|Other|1:87||1|0|0||||0
+BRE-85670|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85671|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85673|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85674|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85675|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85679|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85682|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85684|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85685|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85686|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85687|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85688|Brekina|Brekina|Volvo|1:87||1|0|0||||0
+BRE-85717|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+BRE-85752|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+BRE-85755|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+BRE-85760|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+BRE-85761|Brekina|Brekina|Peterbilt|1:87||1|0|0||||0
+BRE-85777|Brekina|Brekina|GMC|1:87||1|0|0||||0
+BRE-85778|Brekina|Brekina|GMC|1:87||1|0|0||||0
+BRE-85782|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-85784|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-85786|Brekina|Brekina|Chevrolet|1:87||1|0|0||||0
+BRE-85901|Brekina|Brekina|Ford|1:87||1|0|0||||0
+BRE-85906|Brekina|Brekina|Ford|1:87||1|0|0||||0
+BRE-85925|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85928|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85932|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85950|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85951|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85952|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85953|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85955|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85956|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRE-85958|Brekina|Brekina|Kenworth|1:87||1|0|0||||0
+BRU-P008|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-P009|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S0001|Brumm|Brumm|Alfa Romeo|1:43||1|0|0||||0
+BRU-S0318|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S0720|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S1036|Brumm|Brumm|Alfa Romeo|1:43||1|0|0||||0
+BRU-S1103|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S1150|Brumm|Brumm|Porsche|1:43||1|0|0||||0
+BRU-S1163|Brumm|Brumm|Bugatti|1:43||1|0|0||||0
+BRU-S1223|Brumm|Brumm|Mercedes-Benz|1:43||1|0|0||||0
+BRU-S1624|Brumm|Brumm|Lancia|1:43||1|0|0||||0
+BRU-S1718|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S1724|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S1727|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S1901|Brumm|Brumm|Porsche|1:43||1|0|0||||0
+BRU-S2017|Brumm|Brumm|Mercedes-Benz|1:43||1|0|0||||0
+BRU-S2103|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2110|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S2114|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S2201|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2216|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2301|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2303|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S2426|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S2429|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S2523|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2525|Brumm|Brumm|Ferrari|1:43||1|0|0||||0
+BRU-S2601|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2603|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S2610|Brumm|Brumm|Porsche|1:43||1|0|0||||0
+BRU-S2611|Brumm|Brumm|Porsche|1:43||0|0|0||||0
+BRU-S2612|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BRU-S6010|Brumm|Brumm|Fiat|1:43||1|0|0||||0
+BUSCH-44038|Busch|Busch|Dodge|1:87||1|0|0||||0
+BUSCH-44039|Busch|Busch|Dodge|1:87||1|0|0||||0
+BUSCH-51088|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+BUSCH-52440|Busch|Busch|Ford|1:87||1|0|0||||0
+BUSCH-52443|Busch|Busch|Ford|1:87||1|0|0||||0
+BUSCH-52444|Busch|Busch|Ford|1:87||1|0|0||||0
+BUSCH-54603|Busch|Busch|Fiat|1:87||1|0|0||||0
+BUSCH-54803|Busch|Busch|Mercedes-Benz|1:87||1|0|0||||0
+CAL13|BBR|BBR|Ferrari|1:18||1|0|0||||0
+CAR54G|BBR|BBR|Ferrari|1:43||1|0|0||||0
+CAR58RAIN|BBR|BBR|Ferrari|1:43||1|0|0||||0
+CARS1801C|BBR|BBR|Ferrari|1:18||1|0|0||||0
+CC82335|Corgi|Corgi|Other|1:76||1|0|0||||0
+CC89203|Corgi|Corgi|Other|1:76||1|0|0||||0
+L001|Vitesse|Vitesse|Ferrari|1:43||1|0|0||||0
+L005|Vitesse|Vitesse|Triumph|1:43||1|0|0||||0
+L017|Vitesse|Vitesse|Porsche|1:43||1|0|0||||0
+L021|Vitesse|Vitesse|Ferrari|1:43||1|0|0||||0
+L030|Vitesse|Vitesse|Messerschmitt|1:43||1|0|0||||0
+L041|Vitesse|Vitesse|Ferrari|1:43||1|0|0||||0
+L047|Vitesse|Vitesse|Porsche|1:43||1|0|0||||0
+L052|Vitesse|Vitesse|Ferrari|1:43||1|0|0||||0
+L075A|Vitesse|Vitesse|Austin|1:43||1|0|0||||0
+L077|Vitesse|Vitesse|Volkswagen|1:43||1|0|0||||0
+L080|Vitesse|Vitesse|Chevrolet|1:43||1|0|0||||0
+L082C|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+L084B|Vitesse|Vitesse|Citroën|1:43||1|0|0||||0
+L102|Vitesse|Vitesse|Citroën|1:43||1|0|0||||0
+L119|Vitesse|Vitesse|Volkswagen|1:43||1|0|0||||0
+L162B|Vitesse|Vitesse|Porsche|1:43||1|0|0||||0
+L168|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+L179A|Vitesse|Vitesse|Porsche|1:43||1|0|0||||0
+L188|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+L192D|Vitesse|Vitesse|Fiat|1:43||1|0|0||||0
+L196C|Vitesse|Vitesse|MINI|1:43||1|0|0||||0
+LS163B|Looksmart|Looksmart|Lamborghini|1:43||1|0|0||||0
+LS18LM07|Looksmart|Looksmart|Ferrari|1:18||1|0|0||||0
+LS283C|Looksmart|Looksmart|Lamborghini|1:43||1|0|0||||0
+LS314|Looksmart|Looksmart|Bugatti|1:43||1|0|0||||0
+LS314S|Looksmart|Looksmart|Bugatti|1:43||1|0|0||||0
+LS390E|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+LS438E|Looksmart|Looksmart|Lamborghini|1:43||1|0|0||||0
+LS455G|Looksmart|Looksmart|Lamborghini|1:43||1|0|0||||0
+LS514|Looksmart|Looksmart|Bugatti|1:43||1|0|0||||0
+LS550A|Looksmart|Looksmart|Lamborghini|1:43||1|0|0||||0
+LS568A|Looksmart|Looksmart|Ferrari|1:43||0|0|0||||0
+LS568B|Looksmart|Looksmart|Ferrari|1:43||0|0|0||||0
+LS583|Looksmart|Looksmart|Bugatti|1:43||0|0|0||||0
+LSRC21|Looksmart|Looksmart|Ferrari|1:43||1|0|0||||0
+OM46638A|Corgi 1/76|Corgi|Other|1:76||1|0|0||||0
+P1802|BBR|BBR|Maserati|1:18||1|0|0||||0
+P18102NBD|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18106BV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18107|BBR|BBR|Pininfarina|1:18||1|0|0||||0
+P18117|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18118BRO02|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119B|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119C|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119D|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119H|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119I|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119L|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119M|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119N|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119OPEN|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119OPENC|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18119OPENN|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18128INTER18|BBR|BBR|Pagani|1:18||1|0|0||||0
+P18129DV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18135BV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18135CV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18135DV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18135EV|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18138|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18153B|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P18157AWF|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1827|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1829IF|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1848|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1867|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1867CFV1|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1867OPEN2|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1868SW01|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1880W|BBR|BBR|Ferrari|1:18||1|0|0||||0
+P1881|BBR|BBR|Alfa Romeo|1:18||1|0|0||||0
+P1893B-1|BBR|BBR|Chevrolet|1:18||1|0|0||||0
+RIE-11610|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-11611|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-11614|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-11615|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-11616|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-11681|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-11682|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-21911|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-21912|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-21913|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-32059|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-32115|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-51287|Rietze|Rietze|Opel|1:87||1|0|0||||0
+RIE-51288|Rietze|Rietze|Opel|1:87||1|0|0||||0
+RIE-51410|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-52702|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53466|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53469|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53771|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53904|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53905|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53908|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-53989|Rietze|Rietze|Volkswagen|1:87||1|0|0||||0
+RIE-71103|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-71104|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-71106|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-71108|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-71110|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-71119|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-71128|Rietze|Rietze|Magirus|1:87||1|0|0||||0
+RIE-72503|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72745|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-72932|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72934|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72935|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72941|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72943|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72944|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72946|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72947|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-72949|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-73053|Rietze|Rietze|Other|1:87||1|0|0||||0
+RIE-73519|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-73642|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-74619|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-75391|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-75404|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76079|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76081|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76083|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76085|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76086|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76090|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76284|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76286|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76299|Rietze|Rietze|Mercedes-Benz|1:87||1|0|0||||0
+RIE-76321|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76326|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76327|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76329|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76332|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76334|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76336|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76338|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76342|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76343|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76349|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76350|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76353|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76355|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76356|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76358|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76359|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76361|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76416|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76521|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76523|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76526|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76527|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-76530|Rietze|Rietze|MAN|1:87||1|0|0||||0
+RIE-77920|Rietze|Rietze|Setra|1:87||1|0|0||||0
+RIE-77923|Rietze|Rietze|Setra|1:87||1|0|0||||0
+RIE-77924|Rietze|Rietze|Setra|1:87||1|0|0||||0
+RIE-77929|Rietze|Rietze|Setra|1:87||1|0|0||||0
+RIE-78030|Rietze|Rietze|Alexander|1:87||1|0|0||||0
+RIE-78033|Rietze|Rietze|Alexander|1:87||1|0|0||||0
+RIE-78034|Rietze|Rietze|Alexander|1:87||1|0|0||||0
+S0008|Spark|Spark|Riley|1:43||1|0|0||||0
+S0030|Spark|Spark|Lola|1:43||1|0|0||||0
+S0031|Spark|Spark|Lola|1:43||1|0|0||||0
+S0134|Spark|Spark|Courage|1:43||1|0|0||||0
+S0159|Spark|Spark|Dallara|1:43||1|0|0||||0
+S0169|Spark|Spark|Chevrolet|1:43||1|0|0||||0
+S0176|Spark|Spark|Chevrolet|1:43||1|0|0||||0
+S0240|Spark|Spark|Lola|1:43||1|0|0||||0
+S0248|Spark|Spark|Lola|1:43||1|0|0||||0
+S0251|Spark|Spark|Lotus|1:43||1|0|0||||0
+S0258|Spark|Spark|Lotus|1:43||1|0|0||||0
+S0260|Spark|Spark|Lotus|1:43||1|0|0||||0
+S0338|Spark|Spark|Other|1:43||1|0|0||||0
+S0341|Spark|Spark|Other|1:43||1|0|0||||0
+S0359|Spark|Spark|Pilbeam|1:43||1|0|0||||0
+S0387|Spark|Spark|Bizzarrini|1:43||1|0|0||||0
+S0407|Spark|Spark|BMW|1:43||1|0|0||||0
+S0425|Spark|Spark|Courage|1:43||1|0|0||||0
+S0426|Spark|Spark|Courage|1:43||1|0|0||||0
+S0454|Spark|Spark|Alfa Romeo|1:43||1|0|0||||0
+S0464|Spark|Spark|Alfa Romeo|1:43||1|0|0||||0
+S0466|Spark|Spark|Alfa Romeo|1:43||1|0|0||||0
+S0576|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S0595|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S0599|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S0613|Spark|Spark|Alfa Romeo|1:43||1|0|0||||0
+S0614|Spark|Spark|Alfa Romeo|1:43||1|0|0||||0
+S0622|Spark|Spark|Suzuki|1:43||1|0|0||||0
+S0630|Spark|Spark|Lister|1:43||1|0|0||||0
+S0639|Spark|Spark|Caparo|1:43||1|0|0||||0
+S0657|Spark|Spark|Lancia|1:43||1|0|0||||0
+S0671|Spark|Spark|Audi|1:43||1|0|0||||0
+S0679|Spark|Spark|Audi|1:43||1|0|0||||0
+S0682|Spark|Spark|Audi|1:43||1|0|0||||0
+S0697|Spark|Spark|Pagani|1:43||1|0|0||||0
+S0707|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0708|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0709|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0722|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0728|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0729|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0843|Spark|Spark|Volkswagen|1:43||1|0|0||||0
+S0844|Spark|Spark|Volkswagen|1:43||1|0|0||||0
+S0872|Spark|Spark|Dodge|1:43||1|0|0||||0
+S0873|Spark|Spark|Hummer|1:43||1|0|0||||0
+S0898|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0915|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0967|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0970|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0971|Spark|Spark|Porsche|1:43||1|0|0||||0
+S0974|Spark|Spark|Porsche|1:43||1|0|0||||0
+S1009|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0
+S1011|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0
+S1015|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0
+S1020|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0
+S1040|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0
+S1042|Spark|Spark|Mercedes-Benz|1:43||1|0|0||||0
+S1211|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S1234|Spark|Spark|Lotus|1:43||1|0|0||||0
+S1237|Spark|Spark|Lotus|1:43||1|0|0||||0
+S1242|Spark|Spark|Lotus|1:43||1|0|0||||0
+S1271|Spark|Spark|Peugeot|1:43||1|0|0||||0
+S1272|Spark|Spark|Peugeot|1:43||1|0|0||||0
+S1273|Spark|Spark|Peugeot|1:43||1|0|0||||0
+S1281|Spark|Spark|Peugeot|1:43||1|0|0||||0
+S1306|Spark|Spark|Abarth|1:43||1|0|0||||0
+S1307|Spark|Spark|Abarth|1:43||1|0|0||||0
+S1314|Spark|Spark|Fiat|1:43||1|0|0||||0
+S1315|Spark|Spark|Fiat|1:43||1|0|0||||0
+S1320|Spark|Spark|Fiat|1:43||1|0|0||||0
+S1322|Spark|Spark|Fiat|1:43||1|0|0||||0
+S1396|Spark|Spark|Triumph|1:43||1|0|0||||0
+S1423|Spark|Spark|Other|1:43||1|0|0||||0
+S1439|Spark|Spark|MG|1:43||1|0|0||||0
+S1462|Spark|Spark|Other|1:43||1|0|0||||0
+S1478|Spark|Spark|Courage|1:43||1|0|0||||0
+S1496|Spark|Spark|Fiat|1:43||1|0|0||||0
+S1510|Spark|Spark|MINI|1:43||1|0|0||||0
+S1802|Spark|Spark|Audi|1:18||1|0|0||||0
+S1804|Spark|Spark|Audi|1:18||1|0|0||||0
+S1805|Spark|Spark|Audi|1:18||1|0|0||||0
+S1812|Spark|Spark|Other|1:43||1|0|0||||0
+S1871|Spark|Spark|Other|1:43||1|0|0||||0
+S1872|Spark|Spark|Other|1:43||1|0|0||||0
+S1903|Spark|Spark|Porsche|1:43||1|0|0||||0
+S1905|Spark|Spark|Porsche|1:43||1|0|0||||0
+S2167|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S2410|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S2430|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S2502|Spark|Spark|BMW|1:43||1|0|0||||0
+S2503|Spark|Spark|BMW|1:43||1|0|0||||0
+S2504|Spark|Spark|BMW|1:43||1|0|0||||0
+S2510|Spark|Spark|Audi|1:43||1|0|0||||0
+S2545|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S3041|Spark|Spark|Other|1:43||1|0|0||||0
+S3212|Spark|Spark|Volkswagen|1:43||1|0|0||||0
+S3213|Spark|Spark|Volkswagen|1:43||1|0|0||||0
+S3611|Spark|Spark|Dodge|1:43||1|0|0||||0
+S3723|Spark|Spark|Other|1:43||1|0|0||||0
+S3979|Spark|Spark|Ligier|1:43||1|0|0||||0
+S4306|Spark|Spark|Minardi|1:43||1|0|0||||0
+S5872|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+S7012|Spark|Spark|Ligier|1:43||1|0|0||||0
+S7017|Spark|Spark|Ligier|1:43||1|0|0||||0
+S7026|Spark|Spark|Ligier|1:43||1|0|0||||0
+S7124|Spark|Spark|Lotus|1:43||1|0|0||||0
+SA004|Spark|Spark|Peugeot|1:43||1|0|0||||0
+SA035|Spark|Spark|BMW|1:43||1|0|0||||0
+SA036|Spark|Spark|BMW|1:43||1|0|0||||0
+SA053|Spark|Spark|BMW|1:43||1|0|0||||0
+SA060|Spark|Spark|Triumph|1:43||1|0|0||||0
+SA286|Spark|Spark|Porsche|1:43||0|0|0||||0
+SB064|Spark|Spark|BMW|1:43||1|0|0||||0
+SB076|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SB078|Spark|Spark|BMW|1:43||1|0|0||||0
+SB087|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SB091|Spark|Spark|BMW|1:43||1|0|0||||0
+SB094|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SET03|Looksmart|Looksmart|Ferrari|1:43||0|1|0||||0
+SF001|Spark|Spark|BMW|1:43||1|0|0||||0
+SF026|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SF027|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SF113|Spark|Spark|Renault|1:43||1|0|0||||0
+SG004|Spark|Spark|BMW|1:43||1|0|0||||0
+SG097|Spark|Spark|MINI|1:43||1|0|0||||0
+SG1023|Spark|Spark|Toyota|1:43||1|0|0||||0
+SG1024|Spark|Spark|Toyota|1:43||1|0|0||||0
+SG1025|Spark|Spark|Toyota|1:43||1|0|0||||0
+SG133|Spark|Spark|BMW|1:43||1|0|0||||0
+SG153|Spark|Spark|BMW|1:43||1|0|0||||0
+SG159|Spark|Spark|BMW|1:43||1|0|0||||0
+SG163|Spark|Spark|BMW|1:43||1|0|0||||0
+SG165|Spark|Spark|BMW|1:43||1|0|0||||0
+SG166|Spark|Spark|BMW|1:43||1|0|0||||0
+SG184|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SG190|Spark|Spark|Aston Martin|1:43||1|0|0||||0
+SG252|Spark|Spark|Other|1:43||1|0|0||||0
+SG261|Spark|Spark|Volkswagen|1:43||1|0|0||||0
+SG327|Spark|Spark|Porsche|1:43||1|0|0||||0
+SG928|Spark|Spark|Volkswagen|1:43||1|0|0||||0
+SKM99014|Vitesse|Vitesse|Renault|1:43||1|0|0||||0
+SM25|Vitesse|Vitesse|Peugeot|1:43||1|0|0||||0
+SM35|Vitesse|Vitesse|Opel|1:43||1|0|0||||0
+SM49|Vitesse|Vitesse|Lancia|1:43||1|0|0||||0
+SM51|Vitesse|Vitesse|Lancia|1:43||1|0|0||||0
+SP050|Spark|Spark|BMW|1:43||1|0|0||||0
+SP178|Spark|Spark|Bentley|1:43||1|0|0||||0
+SP753|Spark|Spark|Honda|1:43||0|1|0||||0
+TRO-1119|Trofeu|Trofeu|Subaru|1:43||1|0|0||||0
+TRO-1506|Trofeu|Trofeu|Saab|1:43||1|0|0||||0
+TRO-1606|Trofeu|Trofeu|Audi|1:43||1|0|0||||0
+TRO-1802|Trofeu|Trofeu|Ford|1:43||1|0|0||||0
+TRO-1805|Trofeu|Trofeu|Ford|1:43||1|0|0||||0
+US328|Spark|Spark|Cadillac|1:43||1|0|0||||0
+V075B|Vitesse|Vitesse|Renault|1:43||1|0|0||||0
+V087C|Vitesse|Vitesse|Aston Martin|1:43||1|0|0||||0
+V100B|Vitesse|Vitesse|Jaguar|1:43||1|0|0||||0
+V101A|Vitesse|Vitesse|Jaguar|1:43||1|0|0||||0
+V101B|Vitesse|Vitesse|Jaguar|1:43||1|0|0||||0
+V101D|Vitesse|Vitesse|Jaguar|1:43||1|0|0||||0
+V98037|Vitesse|Vitesse|Chevrolet|1:43||1|0|0||||0
+V98060|Vitesse|Vitesse|Jaguar|1:43||1|0|0||||0
+V98068|Vitesse|Vitesse|Citroën|1:43||1|0|0||||0
+V98086|Vitesse|Vitesse|Chevrolet|1:43||1|0|0||||0
+V98156|Vitesse|Vitesse|Citroën|1:43||1|0|0||||0
+V98199|Vitesse|Vitesse|Toyota|1:43||1|0|0||||0
+VCC080|Vitesse|Vitesse|Opel|1:43||1|0|0||||0
+VCC083|Vitesse|Vitesse|Lancia|1:43||1|0|0||||0
+VCC99004|Vitesse|Vitesse|Renault|1:43||1|0|0||||0
+VCC99037|Vitesse|Vitesse|Messerschmitt|1:43||1|0|0||||0
+VMC073|Vitesse|Vitesse|Panoz|1:43||1|0|0||||0
+VMC99013|Vitesse|Vitesse|Mercedes-Benz|1:43||1|0|0||||0
+VMC99018|Vitesse|Vitesse|Chevrolet|1:43||1|0|0||||0
+VMC99042|Vitesse|Vitesse|Volkswagen|1:43||1|0|0||||0
+VMC99043|Vitesse|Vitesse|MINI|1:43||1|0|0||||0
+VML001|Vitesse|Vitesse|Opel|1:43||1|0|0||||0
+WK003902|Wiking|Wiking|Volkswagen|1:87||1|0|0||||0
+WK007147|Wiking|Wiking|Opel|1:87||1|0|0||||0
+WK015302|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK016005|Wiking|Wiking|Porsche|1:87||1|0|0||||0
+WK026005|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK026006|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK026803|Wiking|Wiking|Volkswagen|1:87||1|0|0||||0
+WK031802|Wiking|Wiking|Volkswagen|1:87||1|0|0||||0
+WK033402|Wiking|Wiking|DKW|1:87||1|0|0||||0
+WK033404|Wiking|Wiking|DKW|1:87||1|0|0||||0
+WK033504|Wiking|Wiking|Tempo|1:87||1|0|0||||0
+WK033505|Wiking|Wiking|Tempo|1:87||1|0|0||||0
+WK042409|Wiking|Wiking|Mercedes-Benz|1:87||1|0|0||||0
+WK043103|Wiking|Wiking|Mercedes-Benz|1:43||1|0|0||||0
+WK051407|Wiking|Wiking|Henschel|1:87||1|0|0||||0
+WK051702|Wiking|Wiking|Scania|1:87||1|0|0||||0
+WK054701|Wiking|Wiking|Magirus|1:87||1|0|0||||0
+WK055404|Wiking|Wiking|Henschel|1:87||1|0|0||||0
+WK057005|Wiking|Wiking|Magirus|1:87||1|0|0||||0
+WK065704|Wiking|Wiking|Other|1:87||1|0|0||||0
+WK076502|Wiking|Wiking|Volkswagen|1:40||1|0|0||||0
+WK080811|Wiking|Wiking|BMW|1:87||1|0|0||||0
+WK082203|Wiking|Wiking|Citroën|1:87||1|0|0||||0
+WK092004|Wiking|Wiking|Volkswagen|1:160||1|0|0||||0
+WK093204|Wiking|Wiking|Volkswagen|1:160||1|0|0||||0
+WK094904|Wiking|Wiking|Magirus|1:160||1|0|0||||0
+Z88001|Drake Collectibles|Drake Collectibles|Mack|1:50||1|0|0||||0
+ZT09048|Drake Collectibles|Drake Collectibles|Kenworth|1:50||1|0|0||||0

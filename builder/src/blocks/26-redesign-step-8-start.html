@@ -1,4 +1,4 @@
-<!-- REDESIGN STEP 8 START (14 Dec 2026): on phones the signed-out sign-in screen fits one 390 by 844 screen. The logo, a headline taken from the first sentence of the existing introduction, one line of the rest of that introduction, the sign-in card, a one-line install card, one line of the existing privacy note, and the legal links. The company line and the support email are hidden on this screen only. The install pop-up keeps the page's own beforeinstallprompt handling and the fourteen-day dismissal. It sits above the tab bar. On iPhone it says to tap Share, then Add to Home Screen. Undo: delete everything between the two REDESIGN STEP 8 START markers. -->
+<!-- REDESIGN STEP 8 START (14 Dec 2026): on phones the signed-out sign-in screen fits one 390 by 844 screen. The logo, a headline taken from the first sentence of the existing introduction, one line of the rest of that introduction, the sign-in card, a one-line install card, a short privacy note, and the legal links. The company line and the support email are hidden on this screen only. The install pop-up keeps the page's own beforeinstallprompt handling and the fourteen-day dismissal. It sits above the tab bar. On iPhone it says to tap Share, then Add to Home Screen. Undo: delete everything between the two REDESIGN STEP 8 START markers. -->
 <style id="redesign-step8">
 @media (max-width:767px){
   #gate.on{align-items:flex-start;justify-content:flex-start;padding:14px 16px 12px}
@@ -7,7 +7,16 @@
   #gate #gatesub{order:2;margin:0 0 8px}
   #gate #gateabout{order:3;display:flex;flex-direction:column;gap:3px;margin:0 0 10px;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;color:var(--tx2);font:500 13.5px/1.35 Inter,system-ui,sans-serif}
   #gate .m164s8head{display:block;margin:0;color:var(--tx);font:700 20px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.02em}
-  #gate .m164s8intro{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin:0;color:var(--tx2)}
+  #gate .m164s8intro{margin:0;color:var(--tx2)}
+  /* The first page (Rodrigo, 28 Dec 2026): car photos that change, and two buttons before the form. */
+  #gate.m164choose .gatephotos{order:3;display:flex;gap:8px;height:62px;margin:0 0 10px}
+  #gate .gatephotos span{position:relative;flex:1;min-width:0;border-radius:12px;overflow:hidden;background:#fff}
+  #gate .gatephotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}
+  #gate .gatephotos img.on{opacity:1}
+  #gate.m164choose .gatechoose{display:block}
+  #gate.m164choose .gatechoose button{display:block;width:100%;min-height:46px;margin:0 0 8px}
+  #gate.m164choose #gateold{border:1px solid var(--line2);border-radius:999px;background:transparent;color:var(--tx);font:700 13px/1 Inter,system-ui,sans-serif}
+  #gate.m164choose .gatetabs,#gate.m164choose #gateform,#gate.m164choose .gatefoot{display:none}
   #gate .gatecard{order:4;padding:12px 12px 8px}
   #gate .gatetabs{margin-bottom:10px}
   #gate .gatetabs button{min-height:40px;border-radius:12px}
@@ -17,7 +26,9 @@
   #gate [data-m164-row]{order:5}
   #gate p.gatelegal[data-m164-row]:not([hidden]){display:flex;align-items:center;min-height:40px;margin:10px 0 0;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--tx)}
   #gate p.gatelegal[data-m164-row] .linkbtn{display:block;width:100%;min-height:40px;padding:0;color:var(--tx);text-decoration:none;text-align:left;font:600 13.5px/40px Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  #gate #gatenote{order:6;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin:8px 2px 0;font-size:12.5px;line-height:1.35}
+  #gate #gatenotelong{display:none}
+  #gate #gatenoteshort{display:inline}
+  #gate #gatenote{order:6;margin:8px 2px 0;font-size:12.5px;line-height:1.35}
   #gate .gatelegal:not([data-m164-row]){order:7;margin:8px 2px 0}
   #gate .gatelegal:has(a[href^="mailto:"]){display:none!important}
   body:not(:has(#gate.on)) #m164banner{
@@ -55,7 +66,7 @@
     head.textContent = cut[1] + " ";
     var intro = document.createElement("span");
     intro.className = "m164s8intro";
-    intro.textContent = cut[2];
+    intro.textContent = "Over 140,000 models on file, many with photos and shop prices. Keep up to 100 cars free.";
     about.appendChild(head);
     about.appendChild(intro);
   }
@@ -68,10 +79,40 @@
     var t = document.getElementById("m164bt");
     if(t) t.textContent = "Tap Share, then Add to Home Screen.";
   }
-  function apply(){ splitAbout(); iosHint(); }
+  /* FIRST PAGE PHOTOS: 24 clear ones from as many makers' ranges, four at a time from a random
+     start; every 2.5 seconds one of them fades into the next. They stand still for somebody who
+     asked for less movement or less data, and stop when the page is hidden or the form is open. */
+  var CARS = ["LSRC152","H5031R","64003-B-04","JLMC023B-03","64B0430","LSMH04","LS455C","R493","WK029410","32500-54-D","97173","11228-102-D",
+              "24097RC","DC180655","143SX729FA02","BBRC1817CCOF","S1812603","Z0050","06-1043","M85201","RAM890","30014","12023","MGT00341"];
+  var next = Math.floor(Math.random() * CARS.length), turn = 0, timer = 0;
+  function put(box, then){
+    var im = new Image();
+    im.alt = "";
+    im.onload = function(){
+      var old = box.querySelector("img");
+      box.appendChild(im); void im.offsetWidth; im.className = "on";
+      if(old) setTimeout(function(){ old.remove(); }, 800);
+      if(then) then();
+    };
+    im.src = "p/i/" + CARS[next++ % CARS.length] + ".webp";
+  }
+  function photos(){
+    var gate = document.getElementById("gate"), row = document.getElementById("gatephotos");
+    if(!gate || !row || row.firstChild || !phone() || !gate.classList.contains("m164choose")) return;
+    for(var i = 0; i < 4; i++) put(row.appendChild(document.createElement("span")));
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection || {}).saveData) return;
+    timer = setInterval(function(){
+      if(!gate.classList.contains("on")){ clearInterval(timer); return; }
+      if(!document.hidden && gate.classList.contains("m164choose")) put(row.children[turn++ % 4]);
+    }, 2500);
+  }
+  function apply(){ splitAbout(); iosHint(); photos(); }
   apply();
   document.addEventListener("DOMContentLoaded", apply);
-  window.matchMedia("(max-width:767px)").addEventListener("change", splitAbout);
+  window.matchMedia("(max-width:767px)").addEventListener("change", function(){ splitAbout(); photos(); });
+  // The page decides that nobody is signed in just before or just after this runs: both ways count.
+  var gate = document.getElementById("gate");
+  if(gate && window.MutationObserver) new MutationObserver(photos).observe(gate, {attributes:true, attributeFilter:["class"]});
 })();
 </script>
 <!-- /REDESIGN STEP 8 START -->
