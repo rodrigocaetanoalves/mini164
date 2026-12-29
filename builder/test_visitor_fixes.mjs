@@ -46,12 +46,14 @@ test("first page on a phone: 24 different photos, one short note, and signing ou
 });
 
 /* o.stall: "answer" none comes, "body" it starts and hangs, "slow" it keeps moving for longer than the limit in all. Clock 100 times faster. */
-const early = (o = {}) => {
+const early = (first = {}) => {
+  const o = first;
   const seen = { asked: [], stopped: 0, ran: [] };
   const src = cut(shell, "  async function fetchMoving(", "  async function keptApp(") + cut(shell, "  let early = null;", "  let appReady = null;")
-    + "let appReady = null, attempt = 0; const fetchAppOnce = async c => { ran.push(c || \"asked again\"); };"
-    + cut(shell, "  function loadApp(){", "  /* If it cannot be fetched at all");
+    + "let appReady = null; const fetchAppOnce = async c => { ran.push(c || \"script tag\"); };"
+    + cut(shell, "  let attempt = 0;", "  /* If it cannot be fetched at all");
   const get = async (u, how) => { seen.asked.push([u, how.priority]);
+    const o = seen.asked.length > (first.times ?? 1) ? {} : first;      // the first answers go wrong, then the line is good again
     if (o.offline) throw new Error("offline");
     const end = new Promise((_, no) => how.signal.addEventListener("abort", () => { seen.stopped++; no(new Error("stopped")); })); end.catch(() => {});
     if (o.stall === "answer") await end;
@@ -66,14 +68,23 @@ test("early download: once only, never for people who save data, and a failure i
   let e = early(); e.fetchEarly(); e.fetchEarly(); await e.loadApp();
   assert.deepEqual(e.seen, { asked: [["p/app.js", "low"]], stopped: 0, ran: ["application"] });
   e = early({ kept: "kept copy" }); e.fetchEarly(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [0, ["kept copy"]]);
-  e = early({ saveData: true }); e.fetchEarly(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [0, ["asked again"]]);
-  for (const o of [{ offline: true }, { status: 404 }]) { e = early(o); e.fetchEarly(); await e.loadApp(); assert.deepEqual(e.seen.ran, ["asked again"]); }
+  e = early({ saveData: true }); e.fetchEarly(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [0, ["script tag"]]);
+  e = early(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [0, ["script tag"]]);      // nothing fetched early: today's way
+  for (const o of [{ offline: true }, { status: 404 }]) { e = early(o); e.fetchEarly(); await e.loadApp(); assert.deepEqual([e.seen.asked.length, e.seen.ran], [2, ["application"]]); }
 });
 test("early download that stalls: stopped, and signing in asks for the file again; a slow one is left to finish", { timeout: 5000 }, async () => {
   for (const stall of ["answer", "body"]) {
     const e = early({ stall }); e.fetchEarly(); await e.loadApp();
-    assert.deepEqual([e.seen.stopped, e.seen.ran], [1, ["asked again"]]);
+    assert.deepEqual([e.seen.stopped, e.seen.ran], [1, ["application"]]);
   }
   const from = Date.now(), e = early({ stall: "slow" }); e.fetchEarly(); await e.loadApp();
   assert.ok(Date.now() - from > 100); assert.deepEqual([e.seen.stopped, e.seen.ran], [0, ["application"]]);
+});
+test("a line that stalls again: each try is new and limited, and after three the person is told and can try again", { timeout: 5000 }, async () => {
+  for (const stall of ["answer", "body"]) {
+    let e = early({ stall, times: 3 }); e.fetchEarly(); await e.loadApp();
+    assert.deepEqual([e.seen.stopped, e.seen.ran, e.seen.asked.map(x => x[0])], [3, ["application"], ["p/app.js", "p/app.js", "p/app.js?try=1", "p/app.js?try=2"]]);
+    e = early({ stall, times: 4 }); e.fetchEarly(); await assert.rejects(e.loadApp()); assert.deepEqual([e.seen.stopped, e.seen.ran], [4, []]);
+    await e.loadApp(); assert.deepEqual(e.seen.ran, ["application"]);      // the button: the limit still holds
+  }
 });
