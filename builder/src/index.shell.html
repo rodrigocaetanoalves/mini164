@@ -2543,7 +2543,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     const r = await fetch(A + "/token?grant_type=refresh_token", {
       method:"POST", headers:{ "apikey":SUPA.key, "Content-Type":"application/json" },
       body: JSON.stringify({ refresh_token: sess.refresh_token }) });
-    if(!r.ok){ saveSession(null); throw new Error("session expired"); }
+    if(!r.ok){
+      /* Only the server saying no ends a session. A dropped connection (fetch throws), a busy
+         server or a rate limit does not: the session is kept and tried again. */
+      const e = new Error("session expired");
+      e.refused = [400, 401, 403].includes(r.status);
+      if(e.refused) saveSession(null); else e.message = "Could not reach the server. Try again in a moment.";
+      throw e;
+    }
     saveSession(await r.json());
     return sess;
   }
@@ -2560,7 +2567,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(sess && sess.access_token) h["Authorization"] = "Bearer " + sess.access_token;
     const r = await fetch(url, Object.assign({}, opts, { headers: h }));
     if(r.status === 401 && sess && !retry){
-      try{ await refresh(); }catch(e){ signedOut(); throw e; }
+      try{ await refresh(); }catch(e){ if(e.refused) signedOut(); throw e; }
       return req(url, opts, true);
     }
     return r;
@@ -2632,10 +2639,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     saveSession(await r.json());
   }
   async function signOutNow(){
+    const n = typeof unsavedCount === "function" ? unsavedCount() : 0;
+    if(n && !confirm((n === 1 ? "One change has" : n + " changes have") + " not been saved yet. "
+      + "If you sign out now, " + (n === 1 ? "it is" : "they are") + " lost.\n\nSign out anyway?")) return;
     try{ await req(A + "/logout", { method:"POST" }); }catch(e){}
     signedOut();
   }
   function signedOut(){
+    if(typeof unsavedCount === "function"){ unsaved.clear(); saving.clear(); }      // asked already: not again on leaving
     saveSession(null); me = null; prof = null;
     try{ localStorage.removeItem(STORE_KEY); }catch(e){}
     /* Badges belong to the account, not the browser. Dropping them here as well as
@@ -2749,7 +2760,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   }
   async function getUser(){
     const r = await req(A + "/user");
-    if(!r.ok) throw new Error(await errText(r));
+    if(!r.ok){ const e = new Error(await errText(r)); e.refused = r.status < 500 && r.status !== 429; throw e; }
     return r.json();
   }
 
@@ -3227,8 +3238,16 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     app.setSync("connecting");
     try{
       me = await getUser();
-      if(!me || !me.id) throw new Error("no user");
-    }catch(e){ saveSession(null); showGate("in"); return; }
+      if(!me || !me.id) throw Object.assign(new Error("no user"), { refused:true });
+    }catch(e){
+      if(e.refused){ saveSession(null); showGate("in"); return; }
+      /* No connection is not a sign-out: the session stays, and the button tries again. */
+      showGate("in");
+      say("Could not reach myMINI164. You are still signed in. Check your connection and try again.", "bad");
+      const rt = g("gateretry");
+      if(rt){ rt.hidden = false; rt.onclick = () => location.reload(); }
+      return;
+    }
     await start();
   }
 

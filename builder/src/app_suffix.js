@@ -6261,7 +6261,8 @@ function bodyOf(d){
 }
 
 
-const unsaved = new Set();
+const unsaved = new Set(), saving = new Set();      // could not be sent; on its way now
+const unsavedCount = () => new Set([...unsaved, ...saving]).size;
 let _unsaidT = null;
 function sayUnsaved(){
   clearTimeout(_unsaidT);
@@ -6431,6 +6432,7 @@ async function showLimitSheet(){
 }
 function queueWrite(n){
   if(!DB) return;
+  saving.add(n);
   const prev = writeQ.get(n) || Promise.resolve();
   const next = prev.then(async ()=>{
     let last = null;
@@ -6460,7 +6462,7 @@ function queueWrite(n){
     unsaved.add(n);
     setSync("error");
     sayUnsaved();
-  }).catch(()=>{});
+  }).catch(()=>{}).then(() => { if(writeQ.get(n) === next) saving.delete(n); });
   writeQ.set(n, next);
   return next;
 }
@@ -7104,7 +7106,7 @@ document.addEventListener("click", e => {
 }, true);
 
 addEventListener("beforeunload", e => {
-  if(!dirty || DB) return;          
+  if(DB ? !unsavedCount() : !dirty) return;
   e.preventDefault(); e.returnValue = "";
 });
 
