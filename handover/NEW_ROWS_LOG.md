@@ -11039,3 +11039,21 @@ Barcodes, pull request 183: 14,315 to 18,324. 4,021 are new and 32 live ones are
 SET03 (Looksmart, batch 47) is a second row for LSSET03. Nothing was removed; Rodrigo decides.
 
 Rollback: revert the pull request. It takes back both parts.
+
+## 29 Dec 2026: batch 49, 1,371 Ebbro rows
+
+Shelf 150,488 to 151,859. Ebbro is a new maker: 1:43 mostly (1,317), from the maker's own old site and a second source each. No pictures. All count as released, 7 are sets. EBBRO- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch49/rows.csv.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: batch 50, 1,279 Herpa rows
+
+Shelf 151,859 to 153,138. From the publish desk's publish_H.csv: 1,258 are 1:87, from Herpa's own archive and a second source each. No pictures. All count as released, 18 are sets. HER- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch50/rows.csv.
+
+Rollback: revert the pull request.
+
+## 29 Dec 2026: website build, pull requests 186 and 192
+
+No catalogue change: version 31cd91728b0c, 153,138 rows. Saving a car keeps every field of the stored row (192), and the app file downloads while the form is filled in (186).
+
+Rollback: revert the pull request, or one of its two merge commits, and build again.
