@@ -60,7 +60,10 @@ def js_object_literal(source, name):
 APP_EXTRAS_FIRST = ('CAT_ALIAS', 'BRAND_GROUP', 'BARCODES', 'RATES')
 # Added 28 Dec 2026, after EXTRA_VER so that everything before it stays as it was: the scale
 # of each range, Hot Wheels segments, classification names and the notes on retail prices.
-APP_EXTRAS_MORE = ('LINE_SCALE', 'SCALE_KIND', 'HW_SEGMENT', 'SEGMENTS', 'TAX_ATTRS', 'RRP')
+# Added 29 Dec 2026, last, so that everything before it stays as it was: PRINTED_LETTERS, the
+# maker letters in front of a maker's own number ("TRO" is Trofeu), for the printed-number search.
+APP_EXTRAS_MORE = ('LINE_SCALE', 'SCALE_KIND', 'HW_SEGMENT', 'SEGMENTS', 'TAX_ATTRS', 'RRP',
+                   'PRINTED_LETTERS')
 
 
 def app_extras_json(prefix, extra_ver):
