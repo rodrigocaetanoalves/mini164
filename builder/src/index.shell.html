@@ -3047,10 +3047,23 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     return typeof f === "function" ? f(...args) : undefined;
   }});
 
+  /* The app file (4.4 MB) starts downloading while somebody fills in the form, not after they
+     press the button: on a slow phone that is most of the wait (measured
+     29 Dec 2026). It is only fetched here: loadApp() runs this very copy, because Safari's private
+     windows keep no copy of a file this size and would download it a second time. Low priority, not for people who save data, and a failure changes nothing. */
+  let early = null;
+  function fetchEarly(){
+    if(early || appReady || typeof APP_URL !== "string" || !APP_URL || (navigator.connection || {}).saveData) return;
+    early = fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.text() : "").catch(() => "");
+  }
   let appReady = null;
-  function fetchAppOnce(){
+  function fetchAppOnce(code){
     return new Promise((done, fail) => {
       const s = document.createElement("script");
+      if(code){                                 // fetched while the form was filled in: runs at once
+        s.textContent = code; document.head.appendChild(s);
+        return window.__M164_APP_COMPLETE ? done() : fail(new Error("the application stopped part-way through loading"));
+      }
       /* A retry has to be a new request, not the one the browser has already filed
          away as failed, so each attempt carries its own query. The file's own name
          carries the build's hash, so this changes what is asked for without ever
@@ -3088,10 +3101,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(appReady) return appReady;
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
-      let last = null;
+      let last = null, code = early ? await early : "";
+      early = null;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
-        try{ await fetchAppOnce(); return; }
+        try{ const c = code; code = ""; await fetchAppOnce(c); return; }
         catch(e){ last = e; }
       }
       appReady = null;                        // so a later sign-in may try again
@@ -3532,8 +3546,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     g("gatetabs").onclick = e => {
       const b = e.target.closest("button[data-tab]"); if(b) showGate(b.dataset.tab);
     };
-    g("gatenew").onclick = () => showGate("up");
-    g("gateold").onclick = () => showGate("in");
+    g("gatenew").onclick = () => { fetchEarly(); showGate("up"); };
+    g("gateold").onclick = () => { fetchEarly(); showGate("in"); };
+    g("gateform").addEventListener("input", fetchEarly);
+    g("gatetabs").addEventListener("click", fetchEarly);
     g("gateforgot").onclick = () => showGate("forgot");
     g("gateback").onclick  = () => showGate("in");
     g("gateresend").onclick = async () => {
