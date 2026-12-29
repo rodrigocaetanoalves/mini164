@@ -80,7 +80,7 @@ def step():
 
 
 class Case:
-    def __init__(self, today=TODAY, main=None, hook=None, retired=None):
+    def __init__(self, today=TODAY, main=None, hook=None, base=BASE):
         self.dir = tempfile.mkdtemp(prefix='save_prices_')
         hub, job, other = (os.path.join(self.dir, x) for x in ('hub.git', 'job', 'other'))
         git(self.dir, 'init', '-q', '--bare', '-b', 'main', hub)
@@ -90,7 +90,7 @@ class Case:
         for f in os.listdir(HERE):
             if f.endswith('.py') and not f.startswith('test_'):
                 shutil.copy(os.path.join(HERE, f), os.path.join(other, 'tools', f))
-        put(other, BASE)
+        put(other, base)
         put(other, {'tools/retired_codes.json': '{}', 'catalogue_publish.txt': ''.join(c + '|x\n' for c in CARS),
                     'index.html': 'APP_URL="p/app-0a.js"', 'p/app-0a.js': ' '.join(CARS)})
         git(other, 'add', '-A')
@@ -137,8 +137,8 @@ class Case:
         return self.data(P)['shops'], self.data(T)['shops']
 
 
-def edited(change):
-    d = copy.deepcopy(BASE)
+def edited(change, of=BASE):
+    d = copy.deepcopy(of)
     change(d)
     return d
 
@@ -183,7 +183,7 @@ def changed_prices():
     assert s['Beta']['in'] == {'CAR1': [12, 'b/1'], 'CAR2': [22, 'b/2'], 'CAR5': [14, 'b/5'], 'CAR8': [18, 'b/8']}
     assert c.data(P)['updated'] == '2026-12-29T08:21:00Z'
     assert c.data(R) == {'https://kidbx.example/%d' % n: 'M%d' % n for n in (2, 3, 4)}
-    assert 'Alpha: edited on main' in c.said
+    assert 'Alpha: changed on main' in c.said
     return c
 
 
@@ -223,6 +223,178 @@ def shop_switched_off():
     c = Case(main=edited(lambda d: d[P]['shops'].update(Beta=off)))
     s, t = c.saved()
     assert s['Beta'] == off and 'Beta' not in t and s['Alpha'] == TODAY[P]['shops']['Alpha']
+    return c
+
+
+# The seven reports on pull request 208 (29 Dec 2026), one case each, and two of the same kind.
+
+OFF = {'ok': False, 'why': 'the shop asked us to stop', 'asof': '2026-12-28'}
+
+
+def failed(d, shop='Beta', rows=True):
+    """What the job writes for a shop it could not read: a shop in pounds loses its rows, the others keep them."""
+    old = d[P]['shops'][shop]
+    d[P]['shops'][shop] = dict(old, ok=False, stale=True, why='the shop\'s pages did not all come back (timed out)') if rows \
+        else {'ok': False, 'why': 'the crawl failed (HTTP 503)', 'asof': old['checked'], 'cc': 'GB'}
+    d[T]['shops'].pop(shop), d[T]['stats'].pop(shop)
+
+
+def report_1_switched_off_while_failing():
+    for rows in (True, False):
+        base = edited(lambda d: failed(d, rows=rows))
+        c = Case(base=base, main=edited(lambda d: d[P]['shops'].update(Beta=OFF), base))
+        s, t = c.saved()
+        assert s['Beta'] == OFF and 'Beta' not in t and 'Beta' not in c.data(T)['stats'], s['Beta']
+        assert 'Beta: switched off on main' in c.said, c.said
+    return c
+
+
+def report_2_not_read_today():
+    def change(d):
+        d[P]['shops']['Beta']['in'].update(CAR1=[13, 'b/1-right'], CAR5=[16, 'b/5'])
+    for rows in (True, False):
+        c = Case(today=edited(lambda d: failed(d, rows=rows), TODAY if not rows else BASE), main=edited(change))
+        s, t = c.saved()
+        assert s['Beta']['in'] == {'CAR1': [13, 'b/1-right'], 'CAR5': [16, 'b/5']}, s['Beta']
+        assert s['Beta']['ok'] is False and s['Beta']['stale'] and s['Beta']['checked'] == '2026-12-28' and s['Beta']['why']
+        assert 'Beta' not in t
+    # main has a newer good read of it: nothing to mark
+    def newer(d):
+        d[P]['shops']['Beta'].update(checked='2026-12-29', **{'in': {'CAR1': [13, 'b/1']}})
+        d[T]['shops']['Beta'] = {'CAR1': ['One', 'b1']}
+    c = Case(today=edited(failed, TODAY), main=edited(newer))
+    s, t = c.saved()
+    assert s['Beta'] == edited(newer)[P]['shops']['Beta'] and t['Beta'] == {'CAR1': ['One', 'b1']}, s['Beta']
+    return c
+
+
+def report_3_no_longer_listed():
+    def change(d):
+        a = d[P]['shops']['Alpha']
+        a['in']['CAR2'][0] = 19                                 # only the price: gone with today's read
+        a['in']['CAR4'] = [44, 'a/4-right']                     # the link put right: today read the wrong page
+        a['sp']['CAR1'][0][0] = 49
+        d[T]['shops']['Alpha']['CAR2'] = ['Two, tidied', 's2']
+    def read(d):
+        a = d[P]['shops']['Alpha']
+        del a['in']['CAR2'], a['out']['CAR4'], a['sp'], d[T]['shops']['Alpha']['CAR2']
+    c = Case(today=edited(read, TODAY), main=edited(change))
+    s, t = c.saved()
+    assert s['Alpha']['in'] == {'CAR1': [9, 'a/1'], 'CAR3': [30, 'a/3'], 'CAR4': [44, 'a/4-right'], 'OLD1': [4, 'a/old1']}, s['Alpha']
+    assert not s['Alpha'].get('sp') and 'CAR2' not in t['Alpha'], (s['Alpha'], t['Alpha'])
+    return c
+
+
+def report_4_same_price_found_again():
+    def change(d):
+        d[P]['shops']['Alpha']['in']['CAR1'][0] = 1
+        d[P]['shops']['Alpha']['sp']['CAR1'][0][0] = 2
+    def read(d):
+        d[P]['shops']['Alpha']['in']['CAR1'][0] = 10
+        d[P]['shops']['Alpha']['sp']['CAR1'][0][0] = 50
+    c = Case(today=edited(read, TODAY), main=edited(change))
+    s, t = c.saved()
+    assert s['Alpha']['in']['CAR1'] == [10, 'a/1'] and s['Alpha']['sp']['CAR1'][0][0] == 50, s['Alpha']
+    return c
+
+
+def report_5_link_put_right():
+    """Not a fault: today's price was read at the old link, so it is not the price of the right one."""
+    def change(d):
+        d[P]['shops']['Alpha']['in'].update(CAR1=[70, 'a/1-right'], CAR2=[20, 'a/2-right'])
+    def read(d):
+        d[P]['shops']['Alpha']['in']['CAR2'] = [21, 'a/2-right']   # today found the right link itself
+    c = Case(today=edited(read, TODAY), main=edited(change))
+    s, t = c.saved()
+    assert s['Alpha']['in']['CAR1'] == [70, 'a/1-right'] and s['Alpha']['in']['CAR2'] == [21, 'a/2-right'], s['Alpha']
+    return c
+
+
+def report_6_failed_read_on_main():
+    for rows in (True, False):
+        c = Case(main=edited(lambda d: failed(d, rows=rows)))
+        s, t = c.saved()
+        assert s['Beta'] == TODAY[P]['shops']['Beta'], s['Beta']
+        assert t['Beta'] == TODAY[T]['shops']['Beta'] and 'Beta' in c.data(T)['stats']
+        assert 'switched off' not in c.said, c.said
+    return c
+
+
+def report_7_shop_renamed():
+    def change(d):
+        for x in (d[P]['shops'], d[T]['shops'], d[T]['stats']):
+            x['Beta Models'] = x.pop('Beta')
+        d[P]['shops']['Beta Models']['in']['CAR5'] = [15, 'b/5-right']
+    c = Case(main=edited(change))
+    s, t = c.saved()
+    assert 'Beta' not in s and 'Beta' not in t and s['Beta Models']['checked'] == '2026-12-29', s
+    assert s['Beta Models']['in'] == {'CAR1': [12, 'b/1'], 'CAR5': [15, 'b/5-right'], 'CAR8': [18, 'b/8']}, s['Beta Models']
+    assert 'CAR8' in t['Beta Models'] and 'Beta Models' in c.data(T)['stats'] and 'renamed' in c.said
+    return c
+
+
+def report_8_link_put_right_other_stock():
+    """A stated limit, not a fault: main put a link right and today's read, made at the old link, says the
+    opposite of main about stock. Main's row stays whole. What today saw is the old page, which main has
+    just said is not the car's page (often the old listing is the sold-out one and the new one sells)."""
+    def change(d):
+        a = d[P]['shops']['Alpha']
+        a['out']['CAR3'] = 'a/3-right'                 # sold out, link put right; today finds a/3 in stock
+        a['in']['CAR4'] = [40, 'a/4-right']            # in stock, link put right; today finds a/4 sold out
+    c = Case(main=edited(change))
+    s, t = c.saved()
+    a = s['Alpha']
+    assert a['out'].get('CAR3') == 'a/3-right' and 'CAR3' not in a['in'], a
+    assert a['in'].get('CAR4') == [40, 'a/4-right'] and 'CAR4' not in a['out'], a
+    # the same two cars when today's read already used the right link: today's read says which it is
+    def read(d):
+        a = d[P]['shops']['Alpha']
+        a['in']['CAR3'], a['out']['CAR4'] = [30, 'a/3-right'], 'a/4-right'
+    c2 = Case(today=edited(read, TODAY), main=edited(change))
+    a = c2.saved()[0]['Alpha']
+    shutil.rmtree(c2.dir)
+    assert a['in'].get('CAR3') == [30, 'a/3-right'] and a['out'].get('CAR4') == 'a/4-right', a
+    assert 'CAR3' not in a['out'] and 'CAR4' not in a['in'], a
+    return c
+
+
+def report_9_read_again_the_same_day():
+    """A stated limit: the job started from files already dated today, read Alpha again and found exactly
+    the same, and main changed one of its prices by hand meanwhile. The files cannot tell this from a
+    shop that was not read, so main's price stays until the next read that finds anything different."""
+    def today_already(d):
+        d[P]['shops']['Alpha']['checked'] = '2026-12-29'
+    base = edited(today_already)
+    def read(d):
+        d[P]['updated'] = d[T]['updated'] = '2026-12-29T20:21:00Z'
+        d[P]['shops']['Beta'] = copy.deepcopy(TODAY[P]['shops']['Beta'])
+        d[T]['shops']['Beta'] = copy.deepcopy(TODAY[T]['shops']['Beta'])
+    def change(d):
+        d[P]['shops']['Alpha']['in']['CAR1'][0] = 1
+    c = Case(base=base, today=edited(read, base), main=edited(change, base))
+    s, t = c.saved()
+    assert s['Alpha']['in']['CAR1'] == [1, 'a/1'] and s['Alpha']['checked'] == '2026-12-29', s['Alpha']
+    assert s['Beta'] == TODAY[P]['shops']['Beta'], s['Beta']
+    # as soon as the read differs in anything in that shop, it is known to be read, and its prices win
+    def read2(d):
+        read(d)
+        d[P]['shops']['Alpha']['in']['CAR2'][0] = 22
+    c2 = Case(base=base, today=edited(read2, base), main=edited(change, base))
+    a = c2.saved()[0]['Alpha']
+    shutil.rmtree(c2.dir)
+    assert a['in']['CAR1'] == [10, 'a/1'] and a['in']['CAR2'] == [22, 'a/2'], a
+    return c
+
+
+def sold_out_or_back_on_main():
+    """Main moved a car between priced and sold out: today's read says which it is."""
+    def change(d):
+        a = d[P]['shops']['Alpha']
+        a['out']['CAR1'] = a['in'].pop('CAR1')[1]
+        a['in']['OLD2'] = [7, a['out'].pop('OLD2')]
+    c = Case(main=edited(change))
+    s, t = c.saved()
+    assert s['Alpha'] == TODAY[P]['shops']['Alpha'], s['Alpha']
     return c
 
 
@@ -266,13 +438,27 @@ def main_is_damaged():
 
 
 def main():
+    bad = []
     for case in (nothing_read, main_the_same, main_changed_elsewhere, changed_prices, retired_pair, removed_shop,
-                 shop_switched_off, refused_push, always_refused, main_is_damaged):
-        c = case()
+                 shop_switched_off, report_1_switched_off_while_failing, report_2_not_read_today, report_3_no_longer_listed,
+                 report_4_same_price_found_again, report_5_link_put_right, report_6_failed_read_on_main, report_7_shop_renamed,
+                 report_8_link_put_right_other_stock, report_9_read_again_the_same_day,
+                 sold_out_or_back_on_main, refused_push, always_refused, main_is_damaged):
+        if '-k' in sys.argv:                       # go on after a failure, to list them all
+            try:
+                c = case()
+            except AssertionError as e:
+                print('BAD %s: %s' % (case.__name__, str(e)[:300]))
+                bad.append(case.__name__)
+                continue
+        else:
+            c = case()
         print('ok  %-24s %.1f s' % (case.__name__.replace('_', ' '), c.seconds))
         if '-v' in sys.argv:
             print(c.said)
         shutil.rmtree(c.dir)
+    if bad:
+        sys.exit('%d failed' % len(bad))
     print('saving the prices: all tests passed')
 
 
