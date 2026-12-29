@@ -1567,7 +1567,26 @@ h2,h3{font-family:var(--display)}
 #who .cp-wrap{max-width:1120px}
 
 
-.cp-top{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+.cp-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 14px}
+/* My profile: As me and As others */
+.cp-top .cp-seen{font:600 11px/1 Inter,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+.cp-see{flex:1 1 100%;display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.cp-see button{flex:1 1 0;min-width:0;min-height:40px;padding:0 6px;border:0;border-radius:999px;background:transparent;
+  color:var(--tx2);font:600 14px/1.2 Inter,system-ui,sans-serif;cursor:pointer}
+.cp-see button[aria-pressed="true"]{background:var(--acc);color:var(--onacc,#fff)}
+.cp-see button:disabled{opacity:.5;cursor:default}
+.cp-see-w{background:transparent}
+.cp-see-w button{font-size:13px}
+.cp-see-w button[aria-pressed="true"]{background:var(--card2);color:var(--tx);box-shadow:inset 0 0 0 1px var(--line2)}
+.cp-see-n{flex:1 1 100%;margin:0}
+.cp-who{margin:16px 0 0;padding:14px 16px 6px;border:1px solid var(--line);border-radius:var(--r-card,16px);background:var(--bg2)}
+.cp-who h3{margin:0 0 6px;font:700 15px/1.3 Inter,system-ui,sans-serif;color:var(--tx)}
+.cp-who label{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;border-top:1px solid var(--line);
+  font:500 14px/1.3 Inter,system-ui,sans-serif;color:var(--tx)}
+.cp-who select{min-width:0;max-width:62%;min-height:40px;padding:0 8px;border:1px solid var(--line2);border-radius:10px;
+  background:var(--card);color:var(--tx);font:600 14px Inter,system-ui,sans-serif}
+.cp-hid{margin-top:22px;border-style:dashed}
+.cp-hid ul{margin:8px 0 0;padding-left:18px;color:var(--tx2);font:500 14px/1.6 Inter,system-ui,sans-serif}
 
 .cp-back{display:inline-flex;align-items:center;justify-content:center;gap:6px;
   min-width:40px;min-height:40px;padding:0 11px;cursor:pointer;
@@ -1576,7 +1595,7 @@ h2,h3{font-family:var(--display)}
 .cp-back:hover{border-color:var(--acc);color:var(--tx)}
 .cp-back svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;
   stroke-linecap:round;stroke-linejoin:round}
-.cp-mine{font:600 9.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.12em;
+.cp-mine,.cp-seen{font:600 9.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.12em;
   text-transform:uppercase;color:var(--tx3);padding:5px 9px;border-radius:999px;
   border:1px dashed var(--line2)}
 
@@ -2205,7 +2224,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-0cdca425eb06.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=622,DETAIL_VER="af934a3ebb07",EXTRA_VER="eaedfdddb5f9";</script>
+<script>var APP_URL="p/app-c058d88ed816.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=622,DETAIL_VER="af934a3ebb07",EXTRA_VER="eaedfdddb5f9";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
@@ -4535,7 +4554,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   .m164face .feats::-webkit-scrollbar{display:none}
   .m164face .feat{flex:0 0 auto;width:72px;padding:0;border:0;background:none;color:var(--tx2);font:600 11px/1.25 Inter,system-ui,sans-serif;text-align:center;cursor:pointer}
   .m164face .feat i{display:block;font-style:normal;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  .m164face .empty{width:56px;height:56px;margin:0 auto;border-radius:50%;border:1px dashed var(--line);background:var(--card)}
+  .m164face .empty{display:block;box-sizing:border-box;padding:0;width:56px;height:56px;margin:0 auto;border-radius:50%;border:1px dashed var(--line);background:var(--card)}
   .m164face .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
   .m164face .tools button{appearance:none;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
 }
@@ -4603,7 +4622,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     im.src = url;
   }
 
-  var cache = {}, pending = {}, failed = {}, nudged = "";
+  var cache = {}, pending = {}, failed = {}, nudged = "", saves = 0;
   function loadFace(id, mine){
     if(cache[id] && (Date.now() - cache[id].at) < 20000) return Promise.resolve(cache[id]);
     if(pending[id]) return pending[id];
@@ -4613,14 +4632,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       rpc("view_badges", { owner: id, limit_n: 300 }).then(many, function(){ return []; }),
       rpc("collector_card", { owner: id }).then(one, function(){ return null; })
     ];
+    var asked = saves;
     if(mine) jobs.push(rpc("my_rank", { metric: "score", brand_filter: null }).then(one, function(){ return null; }));
     pending[id] = Promise.all(jobs).then(function(rs){
       var face = rs[0] || { show_score: true, show_badge_count: true, show_honour: true, collector_score: null, rankings_on: false };
       if(mine && rs[3] && rs[3].value != null && face.collector_score == null) face.collector_score = Math.round(Number(rs[3].value));
       if(mine && rs[3] && rs[3].participating) face.rankings_on = true;
       var pack = { face: face, badges: rs[1] || [], card: rs[2], at: Date.now() };
-      cache[id] = pack;
-      delete pending[id];
+      if(asked === saves){ cache[id] = pack; delete pending[id]; }   // read before a switch was saved: not kept
       return pack;
     }, function(){
       delete pending[id];
@@ -4704,6 +4723,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       }
       if(el("cp-head") !== head) return;
       var face = pack.face || {};
+      /* As others: the server always sends the owner their own score, a visitor only by the rule. */
+      if(window.CP_SEEN) face = Object.assign({}, face, window.CP_SEEN.face, window.CP_SEEN.score ? {} : { collector_score: null });
       var honour = honourOf(pack.badges);
       var feats = featuredOf(pack.badges);
       var showScore = mine || face.show_score !== false;
@@ -4712,8 +4733,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       var cars = fig("releases") || num(pack.card && pack.card.unique_releases) || "0";
       var followers = textOf(document.querySelector("#cp-head [data-cppeople='followers'] b")) || num(pack.card && pack.card.followers) || "0";
       var following = textOf(document.querySelector("#cp-head [data-cppeople='following'] b")) || num(pack.card && pack.card.following) || "0";
-      var pieces = fig("pieces");
-      var cats = fig("catalogues");
+      var known = function(v){ return v === "\u2013" ? "" : v; };   // a total this person may not have
+      var pieces = known(fig("pieces"));
+      var cats = known(fig("catalogues"));
       var nm = nameOf() || (pack.card && (pack.card.display_name || pack.card.username)) || "Collector";
       var url = (pack.card && pack.card.avatar_url) || (mine ? ownPic : "");
       var score = face.collector_score == null ? "" : num(face.collector_score);
@@ -4738,7 +4760,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         if(mine && face.show_score === false) scoreTxt += ", hidden from other collectors";
         lines += "<div class=\"line\"><span>" + esc(scoreTxt) + "</span>" + (mine ? sw("show_score", face.show_score !== false, "Show collector score to other collectors") : "") + "</div>";
       }
-      if(showBadges){
+      if(showBadges && known(badgeN)){
         var bn = badgeN === "1" ? "1 badge" : (badgeN + " badges");
         if(mine && face.show_badge_count === false) bn += ", hidden from other collectors";
         lines += "<div class=\"line\"><span>" + esc(bn) + "</span>" + (mine ? sw("show_badge_count", face.show_badge_count !== false, "Show the badge count to other collectors") : "") + "</div>";
@@ -4801,17 +4823,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   }
 
   function saveFlag(key, on){
-    var id = AUTH.me.id;
-    var body = {};
-    body[key] = on;
-    var patch = function(){
-      return AUTH.restJSON("/user_privacy?user_id=eq." + encodeURIComponent(id), {
-        method: "PATCH",
-        headers: { "Prefer": "return=minimal" },
-        body: JSON.stringify(body)
-      });
-    };
-    return rpc("ensure_privacy_row", {}).catch(function(){}).then(patch);
+    var change = {}; change[key] = on;
+    return PRIVACY.save(AUTH.me.id, change);   // waits its turn and reads the server again
   }
 
   var picks = [];
@@ -4972,7 +4985,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     var t = e.target;
     if(!t || !t.closest) return;
     var prof = t.closest("#mebtn, #drme");
-    if(prof && phone() && signed() && typeof window.openCollectorProfile === "function"){
+    if(prof && signed() && typeof window.openCollectorProfile === "function"){
       e.preventDefault();
       e.stopPropagation();
       window.openCollectorProfile(AUTH.me.id);
@@ -4988,12 +5001,13 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       var key = flag.getAttribute("data-m164flag");
       var next = flag.getAttribute("aria-pressed") !== "true";
       flag.disabled = true;
-      saveFlag(key, next).then(function(){
-        delete cache[window.CP_OWNER];
+      saveFlag(key, next).then(function(r){
+        saves++; delete cache[AUTH.me.id]; delete pending[AUTH.me.id];
         flag.disabled = false;
-        say(next ? "Shown to other collectors." : "Hidden from other collectors.", "good");
+        if(r.ok) say(next ? "Shown to other collectors." : "Hidden from other collectors.", "good");
+        else say(PRIVACY.words(r), "bad");
         paintFace();
-      }, function(){ flag.disabled = false; say("That did not save.", "bad"); });
+      });
       return;
     }
     var count = t.closest("[data-m164count]");
