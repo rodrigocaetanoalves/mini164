@@ -2204,7 +2204,7 @@ html.galzoom-open,html.galzoom-open body{overflow:hidden}
   </g></symbol></svg>
 <div id="approot"></div>
 <script>var SUPA={"url": "https://zxemttgikhcusnxlfhjs.supabase.co", "key": "sb_publishable_Aplnkv3VBtm0l-87udlvOQ_Pn9oGJPQ"};</script>
-<script>var APP_URL="p/app-286b902dff5b.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=613,DETAIL_VER="75201e466693",EXTRA_VER="eaedfdddb5f9";</script>
+<script>var APP_URL="p/app-2a2480316b9f.js";var DETAIL_DIR="p/d/",DETAIL_BLOCK=250,DETAIL_BLOCKS=613,DETAIL_VER="75201e466693",EXTRA_VER="eaedfdddb5f9";</script>
 <style>
 
 .gate{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
@@ -2543,7 +2543,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     const r = await fetch(A + "/token?grant_type=refresh_token", {
       method:"POST", headers:{ "apikey":SUPA.key, "Content-Type":"application/json" },
       body: JSON.stringify({ refresh_token: sess.refresh_token }) });
-    if(!r.ok){ saveSession(null); throw new Error("session expired"); }
+    if(!r.ok){
+      /* Only the server saying no ends a session. A dropped connection (fetch throws), a busy
+         server or a rate limit does not: the session is kept and tried again. */
+      const e = new Error("session expired");
+      e.refused = [400, 401, 403].includes(r.status);
+      if(e.refused) saveSession(null); else e.message = "Could not reach the server. Try again in a moment.";
+      throw e;
+    }
     saveSession(await r.json());
     return sess;
   }
@@ -2560,7 +2567,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(sess && sess.access_token) h["Authorization"] = "Bearer " + sess.access_token;
     const r = await fetch(url, Object.assign({}, opts, { headers: h }));
     if(r.status === 401 && sess && !retry){
-      try{ await refresh(); }catch(e){ signedOut(); throw e; }
+      try{ await refresh(); }catch(e){ if(e.refused) signedOut(); throw e; }
       return req(url, opts, true);
     }
     return r;
@@ -2632,10 +2639,14 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     saveSession(await r.json());
   }
   async function signOutNow(){
+    const n = typeof unsavedCount === "function" ? unsavedCount() : 0;
+    if(n && !confirm((n === 1 ? "One change has" : n + " changes have") + " not been saved yet. "
+      + "If you sign out now, " + (n === 1 ? "it is" : "they are") + " lost.\n\nSign out anyway?")) return;
     try{ await req(A + "/logout", { method:"POST" }); }catch(e){}
     signedOut();
   }
   function signedOut(){
+    if(typeof unsavedCount === "function"){ unsaved.clear(); saving.clear(); }      // asked already: not again on leaving
     saveSession(null); me = null; prof = null;
     try{ localStorage.removeItem(STORE_KEY); }catch(e){}
     /* Badges belong to the account, not the browser. Dropping them here as well as
@@ -2749,7 +2760,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   }
   async function getUser(){
     const r = await req(A + "/user");
-    if(!r.ok) throw new Error(await errText(r));
+    if(!r.ok){ const e = new Error(await errText(r)); e.refused = r.status < 500 && r.status !== 429; throw e; }
     return r.json();
   }
 
@@ -2757,6 +2768,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   /* One row per car, the body in exactly the shape the page already writes, so nothing
      is translated on the way in or out and a field added to the application tomorrow
      needs no migration today. */
+  /* The rows as the server holds them: read at sign-in, kept up by every write and delete below. */
+  const stored = new Map();
   async function pullCars(){
     const out = [];
     const PAGE = 1000;
@@ -2772,6 +2785,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       out.push(...rows);
       if(rows.length < PAGE) break;
     }
+    stored.clear(); for(const row of out) stored.set(row.car_number, row.data || {});
     return out;
   }
   /* What belongs in a person's row, and nothing else.
@@ -2783,12 +2797,12 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      catalogue car keeps only what is genuinely the person's.
      A car somebody added themselves is the exception: there is no catalogue entry
      behind it, so their row has to carry the car as well as their ownership of it. */
-  const MINE = ["o","q","c","pd","pa","pc","va","vc","x","xn","cp","bcs","w","mx","src","note","ord","user"];
-  const CUSTOM = MINE.concat(["t","br","m","b","bs","cb","v","s","sh","e","i","k","xc"]);
+  /* What is left out is named, not what is kept: a field this page has never heard of is the
+     person's too, and a list of the known ones threw it away at the next save (29 Dec 2026). */
+  const FACTS = ["t","br","m","b","bs","cb","v","s","sh","e","i","k","xc"];
   function bodyForUser(body){
-    const keep = body && body.user ? CUSTOM : MINE;
-    const out = {};
-    for(const k of keep) if(body[k] !== undefined) out[k] = body[k];
+    const out = Object.assign({}, body);
+    if(!out.user) for(const k of FACTS) delete out[k];
     /* Catalogue v is the catalogue market value. Write a pound worth onto a
        catalogue car only when the member typed their own worth. */
     if(body && !body.user && body.va != null && body.vc && body.v !== undefined) out.v = body.v;
@@ -2843,10 +2857,42 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
                          + "&car_number=eq." + encodeURIComponent(n),
                          { method:"DELETE", headers:{ "Prefer":"return=minimal" } });
     if(!r.ok) throw new Error(await errText(r));
+    stored.delete(n);
   }
 
-  async function pushCar(n, body){
-    body = bodyForUser(body || {});
+  /* TWO ROWS FOR ONE CAR, AS ONE. Everything the old row says is put where the current row says
+     nothing. Null when both say something and it differs, or when one row would mean fewer pieces
+     or losing "owned": then neither may go. */
+  const blank = x => x === undefined || x === null || x === "" || (typeof x === "object" && !Object.keys(x).length);
+  const flat = x => Array.isArray(x) ? "[" + x.map(flat) + "]"
+    : x && typeof x === "object" ? "{" + Object.keys(x).sort().map(k => k + ":" + flat(x[k])) + "}" : JSON.stringify(x);
+  const pieces = b => !b.o ? 0 : blank(b.cp) ? Math.max(1, +b.q || 1) : b.cp.length;
+  function joinRows(now, old){
+    if((old.o && !now.o) || (old.w && !now.o && !now.w) || pieces(old) > pieces(now)) return null;
+    /* Copies and the price on the row are one statement of what was paid: taken together or not at all. */
+    if(blank(now.cp) && blank(now.pd)){ if(!blank(old.cp) && pieces(old) !== pieces(now)) return null; }
+    else if(["cp","pd"].some(k => !blank(old[k]) && flat(old[k]) !== flat(now[k]))) return null;
+    const out = Object.assign({}, now);
+    for(const k of Object.keys(old)){
+      if(FACTS.includes(k) || ["o","q","w","user"].includes(k) || blank(old[k])) continue;
+      if(blank(now[k])) out[k] = old[k];
+      else if(flat(now[k]) !== flat(old[k])) return null;
+    }
+    if(blank(now.va) && !blank(old.va) && old.v !== undefined) out.v = old.v;      // the member's own worth
+    return out;
+  }
+
+  /* `from` is the old number this very body was read from, when healAliases moves a row. */
+  async function pushCar(n, body, from){
+    body = bodyForUser(body);
+    /* Which old numbers may be cleared afterwards: only a row read at sign-in that holds nothing
+       the car would lose. Any other stays, for healAliases to look at next time. */
+    const now = stored.get(n), olds = (aliasFrom()[n] || []).filter(old => stored.has(old));
+    const gone = olds.filter(old => {
+      if(!now) return old === from || olds.length === 1;
+      const j = joinRows(now, stored.get(old));
+      return j && flat(j) === flat(now);
+    });
     const r = await rest("/user_cars?on_conflict=user_id,car_number", {
       method:"POST",
       headers:{ "Prefer":"resolution=merge-duplicates,return=minimal" },
@@ -2854,7 +2900,8 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(!r.ok) throw new Error(await errText(r));
     /* Only once the new row is safely written. A failure here leaves a duplicate,
        which the next sign-in tidies; a failure the other way round would lose the car. */
-    for(const old of (aliasFrom()[n] || [])){
+    stored.set(n, body);
+    for(const old of gone){
       try{ await dropOne(old); }catch(e){}
     }
   }
@@ -3047,10 +3094,23 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     return typeof f === "function" ? f(...args) : undefined;
   }});
 
+  /* The app file (4.4 MB) starts downloading while somebody fills in the form, not after they
+     press the button: on a slow phone that is most of the wait (measured
+     29 Dec 2026). It is only fetched here: loadApp() runs this very copy, because Safari's private
+     windows keep no copy of a file this size and would download it a second time. Low priority, not for people who save data, and a failure changes nothing. */
+  let early = null;
+  function fetchEarly(){
+    if(early || appReady || typeof APP_URL !== "string" || !APP_URL || (navigator.connection || {}).saveData) return;
+    early = fetch(APP_URL, {priority:"low"}).then(r => r.ok ? r.text() : "").catch(() => "");
+  }
   let appReady = null;
-  function fetchAppOnce(){
+  function fetchAppOnce(code){
     return new Promise((done, fail) => {
       const s = document.createElement("script");
+      if(code){                                 // fetched while the form was filled in: runs at once
+        s.textContent = code; document.head.appendChild(s);
+        return window.__M164_APP_COMPLETE ? done() : fail(new Error("the application stopped part-way through loading"));
+      }
       /* A retry has to be a new request, not the one the browser has already filed
          away as failed, so each attempt carries its own query. The file's own name
          carries the build's hash, so this changes what is asked for without ever
@@ -3088,10 +3148,11 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(appReady) return appReady;
     if(typeof APP_URL !== "string" || !APP_URL) return Promise.resolve();
     appReady = (async () => {
-      let last = null;
+      let last = null, code = early ? await early : "";
+      early = null;
       for(attempt = 0; attempt < 3; attempt++){
         if(attempt) await new Promise(r => setTimeout(r, 600 * attempt));
-        try{ await fetchAppOnce(); return; }
+        try{ const c = code; code = ""; await fetchAppOnce(c); return; }
         catch(e){ last = e; }
       }
       appReady = null;                        // so a later sign-in may try again
@@ -3191,8 +3252,16 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     app.setSync("connecting");
     try{
       me = await getUser();
-      if(!me || !me.id) throw new Error("no user");
-    }catch(e){ saveSession(null); showGate("in"); return; }
+      if(!me || !me.id) throw Object.assign(new Error("no user"), { refused:true });
+    }catch(e){
+      if(e.refused){ saveSession(null); showGate("in"); return; }
+      /* No connection is not a sign-out: the session stays, and the button tries again. */
+      showGate("in");
+      say("Could not reach myMINI164. You are still signed in. Check your connection and try again.", "bad");
+      const rt = g("gateretry");
+      if(rt){ rt.hidden = false; rt.onclick = () => location.reload(); }
+      return;
+    }
     await start();
   }
 
@@ -3292,6 +3361,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
        theirs. Anything edited before sign-in belongs to whoever was here before and is
        deliberately dropped rather than quietly adopted into this account. */
     EDITS = {patches:{}, added:[], removed:[]};
+    if(typeof KEPT === "object") KEPT.clear();
     DATA.length = 0;
     baseRows().forEach(d => DATA.push(JSON.parse(JSON.stringify(d))));
     DATA.forEach(d => { if(d.q == null) d.q = d.o ? 1 : 0; });
@@ -3338,6 +3408,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         _notInThisBuild.push(_n);
         continue;
       }
+      if(typeof keepRest === "function") keepRest(_n, body);
       const d = ensureRow(_n, body);
       Object.assign(d, body);
       if(d.q == null) d.q = d.o ? 1 : 0;
@@ -3385,7 +3456,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
      only after that write has come back, because the order that loses data is the other
      one. Where both numbers already hold a row, the one on the current number wins:
      it is the more recent of the two, because every write since the catalogue moved
-     has gone there.
+     has gone there. What only the old row knew (a note, the price, copies, the order) is
+     put on the current one first. Where the two disagree both stay in the account, and the
+     page shows the current one.
 
      A failure here is not fatal. The read below still works off whatever came back, and
      the write path follows the alias itself, so the worst case is that it is tried
@@ -3396,14 +3469,21 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     if(!stale.length) return rows;
     const at = new Map(rows.map(r => [r.car_number, r]));
     let moved = 0, kept = 0;
+    const both = [];
     for(const r of stale){
       const to = CAT_ALIAS[r.car_number];
       const current = at.get(to);
       try{
         if(current){
-          /* Already on the new number. The old row is a leftover, not a second car. */
-          await dropOne(r.car_number);
-          kept++;
+          /* Already on the new number. The old row is a leftover, not a second car, but it
+             may hold what the current one does not. */
+          const now = current.data || {}, j = joinRows(now, r.data || {});
+          if(!j) both.push(r.car_number);
+          else {
+            if(flat(j) !== flat(now)){ await pushCar(to, j); at.set(to, {car_number: to, data: bodyForUser(j)}); }
+            await dropOne(r.car_number);
+            kept++;
+          }
         } else {
           /* A CAR YOU ADDED YOURSELF THAT THE CATALOGUE HAS NOW CAUGHT UP WITH IS NOT YOURS
              TO MAINTAIN ANY MORE.
@@ -3419,16 +3499,19 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
              BBR-AR-F80 in September, and BBR's own BBR64001H arrived in the catalogue after. */
           const body = Object.assign({}, r.data || {});
           if(body.user) delete body.user;
-          await pushCar(to, body);              // pushCar clears the old numbers itself
-          at.set(to, {car_number: to, data: body});
+          await pushCar(to, body, r.car_number);      // pushCar clears the old number itself
+          at.set(to, {car_number: to, data: bodyForUser(body)});
           moved++;
         }
         at.delete(r.car_number);
       }catch(e){
-        /* leave it where it is and carry on: the car is still shown, via the alias */
-        at.set(r.car_number, r);
+        /* leave it where it is and carry on: the car is still shown, via the alias, or by the
+           row on its current number if there is one */
+        if(current) at.delete(r.car_number); else at.set(r.car_number, r);
       }
     }
+    if(both.length) console.info("%d car(s) have a second row under an old number that says something else. "
+                                 + "Both are kept: %s", both.length, both.join(", "));
     if(moved || kept)
       app.toast("Tidied " + (moved + kept) + " car" + (moved + kept === 1 ? "" : "s")
             + " onto the catalogue's current numbers");
@@ -3532,8 +3615,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     g("gatetabs").onclick = e => {
       const b = e.target.closest("button[data-tab]"); if(b) showGate(b.dataset.tab);
     };
-    g("gatenew").onclick = () => showGate("up");
-    g("gateold").onclick = () => showGate("in");
+    g("gatenew").onclick = () => { fetchEarly(); showGate("up"); };
+    g("gateold").onclick = () => { fetchEarly(); showGate("in"); };
+    g("gateform").addEventListener("input", fetchEarly);
+    g("gatetabs").addEventListener("click", fetchEarly);
     g("gateforgot").onclick = () => showGate("forgot");
     g("gateback").onclick  = () => showGate("in");
     g("gateresend").onclick = async () => {

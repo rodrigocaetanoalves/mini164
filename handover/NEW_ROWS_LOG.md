@@ -11051,3 +11051,9 @@ Rollback: revert the pull request.
 Shelf 151,859 to 153,138. From the publish desk's publish_H.csv: 1,258 are 1:87, from Herpa's own archive and a second source each. No pictures. All count as released, 18 are sets. HER- in front of a number means that another maker uses the bare number; the maker's own number is in the note of handover/batch50/rows.csv.
 
 Rollback: revert the pull request.
+
+## 29 Dec 2026: website build, pull requests 186 and 192
+
+No catalogue change: version 31cd91728b0c, 153,138 rows. Saving a car keeps every field of the stored row (192), and the app file downloads while the form is filled in (186).
+
+Rollback: revert the pull request, or one of its two merge commits, and build again.
