@@ -3130,7 +3130,7 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
   const KEEP = "m164-app", NOKEEP = "m164-nokeep";
   try{ if(typeof CORE_URL !== "string" && window.caches) caches.delete(KEEP).catch(() => {}); }catch(e){}
   const keepOn = () => { try{
-    return typeof CORE_URL === "string" && typeof CAT_VER === "string" && !!window.caches && !!crypto.subtle && !sessionStorage.getItem(NOKEEP);
+    return typeof CORE_URL === "string" && typeof CAT_VER === "string" && !!window.caches && !!crypto.subtle && !sessionStorage.getItem(NOKEEP) && window.name !== NOKEEP;
   }catch(e){ return false; } };
   const printOf = async raw => [...new Uint8Array(await crypto.subtle.digest("SHA-256", raw))].slice(0, 6)
     .map(x => x.toString(16).padStart(2, "0")).join("");
@@ -3175,7 +3175,9 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
         new Promise(r => setTimeout(() => { late = true; r(null); }, 6000))]);
       if(!cat) return "";
       let code = await Promise.race([            // the browser's store can stop answering at this read too
-        (async () => checked(await cat[0].match(CORE_URL), coreVer()))(),
+        (async () => { const hit = await cat[0].match(CORE_URL), text = await checked(hit, coreVer());
+          if(hit && !text) await cat[0].delete(CORE_URL);       // damaged: a new one is kept after this visit
+          return text; })(),
         new Promise(r => setTimeout(() => r(null), 4000))]);
       if(code === null) return "";
       if(!code){
@@ -3202,7 +3204,10 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
     }catch(e){}
   }
   async function dropKept(){                    // the kept copy did not run: load this page again without it
-    try{ sessionStorage.setItem(NOKEEP, "1"); }catch(e){ return; }
+    /* If the browser refuses that note, the tab's own name carries it: it outlasts a reload too. Without
+       a note the page must still not go on, because the kept copy has already run part-way in it and
+       the whole file would stop on names it has used (Grok's review, 29 Dec 2026). */
+    try{ sessionStorage.setItem(NOKEEP, "1"); }catch(e){ window.name = NOKEEP; }
     try{ await Promise.race([caches.delete(KEEP), new Promise(r => setTimeout(r, 2000))]); }catch(e){}
     location.reload();
     await new Promise(() => {});
