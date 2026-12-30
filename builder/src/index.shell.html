@@ -3163,16 +3163,109 @@ const AUTH = (typeof SUPA === "object" && SUPA && SUPA.url) ? (function(){
       }
     }finally{ clearTimeout(t); }
   }
+  /* CATCHING UP (Dec 2026). When the kept catalogue is an older one, the page asks for what changed
+     since (p/delta/) instead of all of it. Values are moved as the text the builder wrote, never as
+     numbers or strings, so 8.0 stays 8.0 and the result can be the builder's file byte for byte.
+     It is used only if its whole SHA-256 is right. Anything else, and the whole app file loads as before. */
+  const DELTA_DIR = "p/delta/";
+  function kids(s){                             // what is directly inside a JSON list or object, as text
+    const out = []; let deep = 0, from = 1;
+    for(let i = 0; i < s.length; i++){
+      const c = s.charCodeAt(i);
+      if(c === 34){ while(s.charCodeAt(++i) !== 34) if(s.charCodeAt(i) === 92) i++; }
+      else if(c === 91 || c === 123) deep++;
+      else if(c === 93 || c === 125){ if(--deep === 0 && i > from) out.push(s.slice(from, i)); }
+      else if(c === 44 && deep === 1){ out.push(s.slice(from, i)); from = i + 1; }
+    }
+    return out;
+  }
+  const named = s => new Map(kids(s).map(p => { const i = p.indexOf('":'); return [p.slice(1, i), p.slice(i + 2)]; }));
+  const listed = a => "[" + a.join(",") + "]";
+  const longer = (a, b) => !b || b === "[]" ? a : a === "[]" ? b : a.slice(0, -1) + "," + b.slice(1);
+  function newColumn(old, edit){                // the same steps, in the same order, as apply_delta in builder/catalogue_delta.py
+    if(!edit) return old;
+    const e = named(edit);
+    if(!old) return e.get("full");
+    const o = named(old), rows = k => e.has(k) ? kids(e.get(k)) : [];
+    if(e.has("d_add")) o.set("d", longer(o.get("d"), e.get("d_add")));
+    if(o.has("x")){
+      if(e.has("x_del") || e.has("xv_set") || e.has("x_ins")){
+        const gone = new Set(rows("x_del")), v0 = kids(o.get("v")), x = [], v = [];
+        kids(o.get("x")).forEach((r, i) => { if(!gone.has(r)){ x.push(r); v.push(v0[i]); } });
+        const at = new Map(x.map((r, i) => [r, i]));
+        for(const p of rows("xv_set")){ const [r, val] = kids(p); v[at.get(r)] = val; }
+        for(const p of rows("x_ins")){ const [i, r, val] = kids(p); x.splice(+i, 0, r); v.splice(+i, 0, val); }
+        o.set("x", listed(x)); o.set("v", listed(v));
+      }
+      o.set("x", longer(o.get("x"), e.get("x_add")));
+    }else{
+      if(e.has("v_set")){
+        const v = kids(o.get("v"));
+        for(const p of rows("v_set")){ const [i, val] = kids(p); v[+i] = val; }
+        o.set("v", listed(v));
+      }
+      if(e.has("m_del") || e.has("m_add")){
+        const gone = new Set(rows("m_del")), m = kids(o.get("m")).filter(i => !gone.has(i)), add = rows("m_add");
+        const inOrder = !m.length || !add.length || +add[0] > +m[m.length - 1];
+        for(const i of add) m.push(i);
+        o.set("m", listed(inOrder ? m : m.sort((a, b) => a - b)));
+      }
+    }
+    o.set("v", longer(o.get("v"), e.get("v_add")));
+    return "{" + [...o].map(([k, val]) => '"' + k + '":' + val).join(",") + "}";
+  }
+  function newCatalogue(old, delta){            // text in, text out
+    const was = named(old), d = named(delta), cols = named(was.get("c")), edits = named(d.get("c"));
+    if(was.get("n") !== d.get("n_old")) throw new Error("this delta is for another catalogue");
+    const f = d.get("f") || was.get("f");
+    return '{"n":' + d.get("n_new") + ',"f":' + f + ',"c":{' + kids(f).map(k => {
+      const name = k.slice(1, -1); return k + ":" + newColumn(cols.get(name), edits.get(name)); }).join(",") + "}}";
+  }
+  function stepsTo(chain, have, want){          // the deltas from one version to another, oldest first, or null
+    const steps = []; let need = want;
+    for(let i = chain.length - 1; i >= 0 && need !== have; i--)
+      if(chain[i].to === need){ steps.unshift(chain[i]); need = chain[i].from; }
+    const bytes = steps.reduce((sum, s) => sum + s.bytes, 0);
+    return need === have && steps.length <= 10 && bytes <= 6e6 ? steps : null;      // further behind: the whole file is as quick
+  }
+  async function caughtUp(){                    // [store, today's catalogue] made from an older kept one, or null
+    let over = false, t;
+    const work = async () => {
+      const box = await caches.open(KEEP);
+      const key = (await box.keys()).find(k => k.url.includes("/p/kept-catalogue?v="));
+      const have = key && key.url.split("?v=")[1];
+      if(!have || have === CAT_VER) return null;
+      const list = await fetchMoving(DELTA_DIR + "index.json?v=" + CAT_VER);      // ?v=, so that no older copy of the list answers
+      const steps = list && stepsTo((await list.json()).chain, have, CAT_VER);
+      if(!steps) return null;
+      const files = await Promise.all(steps.map(async s => {
+        const res = await fetchMoving(DELTA_DIR + s.from + "-" + s.to + ".json"), text = res ? await res.text() : "";
+        const d = JSON.parse(text);             // also stops a wifi sign-in page here
+        if(d.from !== s.from || d.to !== s.to) throw new Error("not the delta that was asked for");
+        return [text, d.sha256];
+      }));
+      let text = await checked(await box.match(key.url), have);
+      if(!text) return null;
+      for(const [delta] of files){ if(over) return null; text = newCatalogue(text, delta); }
+      const sum = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text)))]
+        .map(x => x.toString(16).padStart(2, "0")).join("");
+      return sum === files[files.length - 1][1] && sum.slice(0, 12) === CAT_VER ? [box, text] : null;
+    };
+    try{ return await Promise.race([work(), new Promise(r => { t = setTimeout(() => { over = true; r(null); }, 12000); })]); }
+    catch(e){ return null; }
+    finally{ clearTimeout(t); }
+  }
   async function keptApp(){                     // the application's code with the catalogue in place, or ""
     if(!keepOn()) return "";
     try{
-      let late = false;
+      let late = false, missed = false;
       const cat = await Promise.race([
         (async () => { const box = await caches.open(KEEP);
           const hit = await box.match(catKey()), text = await checked(hit, CAT_VER);
           if(hit && !text) await box.delete(catKey());          // damaged: this visit keeps a new one
+          missed = !text;
           return !late && text ? [box, text] : null; })(),
-        new Promise(r => setTimeout(() => { late = true; r(null); }, 6000))]);
+        new Promise(r => setTimeout(() => { late = true; r(null); }, 6000))]) || (missed ? await caughtUp() : null);
       if(!cat) return "";
       let code = await Promise.race([            // the browser's store can stop answering at this read too
         (async () => { const hit = await cat[0].match(CORE_URL), text = await checked(hit, coreVer());
