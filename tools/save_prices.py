@@ -224,7 +224,50 @@ def merge(base, main, today):
         titles['shops'][s] = {c: v for c, v in t.items() if c not in gone and (shop is m or c in cars(shop) or c in (tt.get(s) or {}))}
         if e is not None:
             titles['stats'][s] = e
+    titles['rules'] = pick_rules(base, main, today, shops, names)
+    if not titles['rules']:
+        titles.pop('rules', None)
+    elif 'rules' not in today[TITLES] and 'rules' not in main[TITLES] and 'rules' not in base[TITLES]:
+        titles.pop('rules', None)
     return {PRICES: prices, TITLES: titles, REFS: pick_dict(base[REFS], main[REFS], today[REFS])}, said
+
+
+def row_url(shop, code):
+    """The product link of one car in a shop entry, or None."""
+    if not isinstance(shop, dict):
+        return None
+    row = (shop.get('in') or {}).get(code)
+    if isinstance(row, list) and len(row) > 1:
+        return row[1]
+    url = (shop.get('out') or {}).get(code)
+    return url if isinstance(url, str) else None
+
+
+def pick_rules(base, main, today, shops, names):
+    """Keep a rule mark only on a row that is still rule-made: today's mark, or main's when main's row was kept."""
+    def part(data):
+        return {names.get(s, s) if data is not main else s: v for s, v in ((data[TITLES].get('rules') or {}).items())}
+    br, mr, tr = (part(d) for d in (base, main, today))
+    bs, ms, ts = (part_shops(d, names, main) for d in (base, main, today))
+    out = {}
+    for s, shop in shops.items():
+        if shop.get('ok') is False:
+            continue
+        marks = {}
+        today_marks, main_marks = tr.get(s) or {}, mr.get(s) or {}
+        for c in cars(shop):
+            url = row_url(shop, c)
+            if c in today_marks and row_url(ts.get(s), c) == url:
+                marks[c] = today_marks[c]
+            elif c in main_marks and row_url(ms.get(s), c) == url:
+                marks[c] = main_marks[c]
+        if marks:
+            out[s] = dict(sorted(marks.items()))
+    return out
+
+
+def part_shops(data, names, main):
+    return {names.get(s, s) if data is not main else s: v for s, v in (data[PRICES].get('shops') or {}).items()}
 
 
 # ---------- run in the newest main, as a process of its own so that it loads the newest main's tools

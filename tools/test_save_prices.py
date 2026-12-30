@@ -437,13 +437,46 @@ def main_is_damaged():
     return never_saved(main={P: '{"v":1,"shops":{"Al'})
 
 
+def rules_record_matches_after_main_keeps_a_rule_row():
+    """Main put a rule-made row's link right, and today's read dropped that row.
+    The merge keeps main's row, so the rules record must still mark it, or the row must go.
+    On b33298a85 the rules record is taken whole from today's read (save_prices.py line 209)."""
+    import save_prices as sp
+
+    def shop(day, ins):
+        return {'ok': True, 'checked': day, 'products': 100, 'in': ins, 'out': {}}
+
+    base = {
+        P: {'v': 1, 'shops': {'Alpha': shop('2026-12-28', {
+            '76FE005': [9.99, 'https://a.test/products/escort'],
+            'S8454': [9.99, 'https://a.test/products/exact']})}},
+        T: {'v': 1, 'shops': {'Alpha': {'76FE005': ['Ford Escort', 'OXF76FE005'], 'S8454': ['Porsche', 'S8454']}},
+            'stats': {}, 'rules': {'Alpha': {'76FE005': 'D'}}},
+        R: {},
+    }
+    main = copy.deepcopy(base)
+    main[P]['shops']['Alpha']['in']['76FE005'] = [9.99, 'https://a.test/products/escort-right']
+    today = copy.deepcopy(base)
+    today[P]['shops']['Alpha'] = shop('2026-12-29', {'S8454': [9.99, 'https://a.test/products/exact']})
+    today[T]['shops']['Alpha'] = {'S8454': ['Porsche', 'S8454']}
+    today[T]['rules'] = {}
+    out, said = sp.merge(base, main, today)
+    kept = out[P]['shops']['Alpha']['in']
+    marked = (out[T].get('rules') or {}).get('Alpha') or {}
+    assert '76FE005' not in kept or '76FE005' in marked, (
+        'main kept the rule-made row 76FE005, but the rules record lost its mark: prices %r, rules %r'
+        % (kept, out[T].get('rules')))
+    return type('C', (), {'seconds': 0})()
+
+
 def main():
     bad = []
     for case in (nothing_read, main_the_same, main_changed_elsewhere, changed_prices, retired_pair, removed_shop,
                  shop_switched_off, report_1_switched_off_while_failing, report_2_not_read_today, report_3_no_longer_listed,
                  report_4_same_price_found_again, report_5_link_put_right, report_6_failed_read_on_main, report_7_shop_renamed,
                  report_8_link_put_right_other_stock, report_9_read_again_the_same_day,
-                 sold_out_or_back_on_main, refused_push, always_refused, main_is_damaged):
+                 sold_out_or_back_on_main, refused_push, always_refused, main_is_damaged,
+                 rules_record_matches_after_main_keeps_a_rule_row):
         if '-k' in sys.argv:                       # go on after a failure, to list them all
             try:
                 c = case()
@@ -456,7 +489,8 @@ def main():
         print('ok  %-24s %.1f s' % (case.__name__.replace('_', ' '), c.seconds))
         if '-v' in sys.argv:
             print(c.said)
-        shutil.rmtree(c.dir)
+        if getattr(c, 'dir', None):
+            shutil.rmtree(c.dir)
     if bad:
         sys.exit('%d failed' % len(bad))
     print('saving the prices: all tests passed')

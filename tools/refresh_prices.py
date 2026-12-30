@@ -1319,6 +1319,18 @@ def drop_keys_not_live(result, titles_path, catalogue):
                 for c in [c for c in rows if c not in live]:
                     del rows[c]
                     gone.add(c)
+        rules = t.get("rules")
+        if isinstance(rules, dict):
+            for shop, rows in list(rules.items()):
+                if not isinstance(rows, dict):
+                    continue
+                for c in [c for c in rows if c not in live]:
+                    del rows[c]
+                    gone.add(c)
+                if not rows:
+                    del rules[shop]
+            if not rules:
+                t.pop("rules", None)
         with open(titles_path + ".tmp", "w", encoding="utf-8") as f:
             json.dump(t, f, separators=(",", ":"), ensure_ascii=False)
         os.replace(titles_path + ".tmp", titles_path)
@@ -1711,6 +1723,18 @@ def main():
     for _s, _v in prev.get("shops", {}).items():
         if _s not in result["shops"]:
             result["shops"][_s] = _v
+    # switched off: rule-made rows leave every shop, also one not read or whose read failed
+    if not shop_code_rules.enabled() and RULES_MADE:
+        for _s, _made in RULES_MADE.items():
+            _v = result["shops"].get(_s)
+            if not isinstance(_v, dict):
+                continue
+            for _c in _made:
+                for _t in ("in", "out", "sp"):
+                    if isinstance(_v.get(_t), dict):
+                        _v[_t].pop(_c, None)
+                if _s in TITLES:
+                    TITLES[_s].pop(_c, None)
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}
@@ -1722,19 +1746,25 @@ def main():
             _old = {}
         for s, v in result["shops"].items():
             if s not in fresh and v.get("ok") and s in (_old.get("shops") or {}):
-                fresh[s] = _old["shops"][s]
+                fresh[s] = dict(_old["shops"][s])
                 if s in (_old.get("stats") or {}):
                     _stats[s] = _old["stats"][s]
+        if not shop_code_rules.enabled() and RULES_MADE:
+            for s, made in RULES_MADE.items():
+                if s in fresh:
+                    for c in made:
+                        fresh[s].pop(c, None)
         tt = {"v": 1, "updated": result["updated"], "shops": fresh, "stats": _stats}
         # which rows shop_code_rules made, so it can judge them again and they can be taken out again
         _made = {}
-        for s, v in result["shops"].items():
-            read_now = v.get("ok") and not v.get("stale") and v.get("checked") == today and s in STATS
-            codes = shop_code_rules.MADE.get(s, {}) if read_now else RULES_MADE.get(s, {})
-            codes = {c: r for c, r in {**(RULES_MADE.get(s, {}) if shop_code_rules.enabled() else {}), **codes}.items()
-                     if any(c in (v.get(t) or {}) for t in ("in", "out", "sp"))}
-            if codes:
-                _made[s] = dict(sorted(codes.items()))
+        if shop_code_rules.enabled():
+            for s, v in result["shops"].items():
+                read_now = v.get("ok") and not v.get("stale") and v.get("checked") == today and s in STATS
+                codes = shop_code_rules.MADE.get(s, {}) if read_now else RULES_MADE.get(s, {})
+                codes = {c: r for c, r in {**RULES_MADE.get(s, {}), **codes}.items()
+                         if any(c in (v.get(t) or {}) for t in ("in", "out", "sp"))}
+                if codes:
+                    _made[s] = dict(sorted(codes.items()))
         if _made:
             tt["rules"] = _made
         with open(a.titles_out + ".tmp", "w") as f:

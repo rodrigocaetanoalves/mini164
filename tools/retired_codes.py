@@ -69,6 +69,20 @@ def move_titles(path, codes, follow):
                     row = rows.pop(old)
                     if (shop, old) in follow or new not in rows:
                         rows[new] = row
+    rules = data.get('rules')
+    if isinstance(rules, dict):
+        for shop, rows in list(rules.items()):
+            if not isinstance(rows, dict):
+                continue
+            for old, new in codes.items():
+                if old in rows:
+                    mark = rows.pop(old)
+                    if (shop, old) in follow or new not in rows:
+                        rows[new] = mark
+            if not rows:
+                del rules[shop]
+        if not rules:
+            data.pop('rules', None)
     write(path, data)
 
 

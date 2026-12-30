@@ -402,5 +402,245 @@ class CompareMakers(unittest.TestCase):
         self.assertEqual(cm.moves(b, b, maker), [])
 
 
+def _main_refresh():
+    """Load origin/main's refresh_prices.py, so test 4 can compare with main's own result."""
+    import importlib.util
+    import subprocess
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    src = subprocess.check_output(["git", "show", "origin/main:tools/refresh_prices.py"], cwd=root)
+    path = os.path.join(tempfile.mkdtemp(prefix="main_rp_"), "refresh_prices.py")
+    with open(path, "wb") as f:
+        f.write(src)
+    spec = importlib.util.spec_from_file_location("refresh_prices_main", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+class DemandedBeforeLive(unittest.TestCase):
+    """Five of the six cases the review of 30 Dec 2026 asked for. The sixth is in test_save_prices.py."""
+
+    EXTRA = [
+        row("HW26-JHX97", "Hot Wheels", "Hot Wheels '17 Ford F-150 Raptor Oxford White Metallic", "1:64", "Ford"),
+        row("51269", "Maisto", "Ford Mustang Boss 302 orange", "1:24", "Ford"),
+        row("ACME-1", "ACME", "Ford GT", "1:18", "Ford"),
+        row("1920", "Siku", "Mercedes-Benz Sprinter DHL Parcel Service", None, "Mercedes-Benz"),
+        row("BUS001", "IXO Models", "GREYHOUND SCENICRUISER 1956 Blue/Silver/white", "1:43", "Other"),
+        row("TINY-1", "Tiny", "Tiny City Toyota Hiace", "1:64", "Toyota"),
+        row("JKF08", "Matchbox", "Matchbox 2021 Cadillac CT5-V", "1:64", "Cadillac"),
+    ]
+
+    def setUp(self):
+        self.rows = ROWS + self.EXTRA
+        self.cat = {r["n"] for r in self.rows}
+        self.R = sr.Rules(self.rows, {}, {}, self.cat, LETTERS)
+        sr._R["r"] = self.R
+        sr.MADE.clear()
+        rp.RULES_MADE.clear()
+        rp.FX_SHOPS["T"] = ("t.test", "GBP")
+        self.old = rp.crawl, rp.brand_matcher
+        rp.brand_matcher = None
+
+    def tearDown(self):
+        rp.crawl, rp.brand_matcher = self.old
+        rp.FX_SHOPS.pop("T", None)
+        os.environ.pop("SHOP_CODE_RULES", None)
+        rp.RULES_MADE.clear()
+
+    def read(self, products, prev):
+        rp.crawl = lambda *a: products
+        e, _ = rp.read_shop("T", "t.test", "GBP", self.cat, {}, {"shops": {"T": prev}}, "2026-12-29", None,
+                            lambda p, u: [p, u, p])
+        return e
+
+    def fill(self):
+        return [prod("Filler %d" % i, "Z%d" % i, handle="f%d" % i) for i in range(40)]
+
+    def priced(self, entry):
+        return {c: row[1] for c, row in {**entry["in"], **{c: [None, u] for c, u in entry["out"].items()}}.items()
+                if not c.startswith("Z")}
+
+    def test_1_a_two_car_set_is_never_priced_on_a_single_car(self):
+        team = prod("Hot Wheels Team Transport #96 - Rob'N Pinks / '17 Ford F-150 Raptor", "JHX97", "Hot Wheels")
+        got = self.R.judge(team)
+        self.assertIsNone(got[0], "Team Transport set tied to the single car HW26-JHX97: %r" % (got,))
+        for title in ("Hot Wheels Twin Pack '17 Ford F-150 Raptor Oxford White Metallic",
+                      "Hot Wheels 2-Pack '17 Ford F-150 Raptor Oxford White Metallic"):
+            got = self.R.judge(prod(title, "JHX97", "Hot Wheels"))
+            self.assertIsNone(got[0], "%s tied to the single car: %r" % (title, got))
+
+    def test_2_diecast64_51269_and_modelcarshop_1920_are_released(self):
+        products = self.fill() + [
+            prod("ACME Ramp Truck with Ford Mustang Boss 302", "51269", "ACME", handle="acme"),
+            prod("Mercedes-Benz SL AMG", "1920", "", handle="sl")]
+        prev = {"products": 42, "in": {
+            "51269": [9.99, "https://t.test/products/acme", 9.99],
+            "1920": [9.99, "https://t.test/products/sl", 9.99]}}
+        got = self.priced(self.read(products, prev))
+        self.assertNotIn("51269", got, "Diecast64 51269 kept: ACME ramp truck with a Mustang stays on Maisto 51269: %r" % (got,))
+        self.assertNotIn("1920", got, "modelcarshop.ch 1920 kept: Mercedes SL AMG stays on Siku Sprinter 1920: %r" % (got,))
+
+    def test_3_a_lettered_code_naming_another_maker_is_refused(self):
+        products = self.fill() + [
+            prod("Tiny City Bus", "BUS001", "Tiny City", handle="bus"),
+            prod("Hot Wheels 2021 Cadillac CT5-V", "JKF08", "Hot Wheels", handle="jkf")]
+        prev = {"products": 42, "in": {
+            "BUS001": [9.99, "https://t.test/products/bus", 9.99],
+            "JKF08": [9.99, "https://t.test/products/jkf", 9.99]}}
+        got = self.priced(self.read(products, prev))
+        self.assertNotIn("BUS001", got, "BUS001 kept: Tiny City bus stays on the IXO row: %r" % (got,))
+        self.assertNotIn("JKF08", got, "JKF08 kept: Hot Wheels listing stays on the Matchbox row: %r" % (got,))
+
+    def test_4_off_after_on_equals_mains_result_exactly(self):
+        products = self.fill() + [
+            prod("MotorMax Chrysler Howler Yellow (1/64)", "73601", "MotorMax", handle="howler"),
+            prod("Tomica Nissan Fairlady Z Nismo GT500 (No 13) (1:65 Scale) Takara Tomy", "188704", "Tomica", handle="tomica")]
+        prev = {"products": 42, "in": {
+            "73601": [3.99, "https://t.test/products/howler", 3.99],
+            "188704": [8.99, "https://t.test/products/tomica", 8.99]}}
+        on = self.read(products, prev)
+        self.assertNotIn("73601", self.priced(on))
+        self.assertNotIn("188704", self.priced(on))
+        rp.RULES_MADE.clear()
+        rp.RULES_MADE["T"] = dict(sr.MADE.get("T") or {})
+        os.environ["SHOP_CODE_RULES"] = "off"
+        off = self.read(products, on)
+        main_rp = _main_refresh()
+        old = main_rp.crawl, main_rp.brand_matcher
+        main_rp.FX_SHOPS["T"] = ("t.test", "GBP")
+        main_rp.crawl = lambda *a: products
+        main_rp.brand_matcher = None
+        try:
+            main_e, _ = main_rp.read_shop("T", "t.test", "GBP", self.cat, {}, {"shops": {"T": prev}}, "2026-12-29", None,
+                                          lambda p, u: [p, u, p])
+        finally:
+            main_rp.crawl, main_rp.brand_matcher = old
+            main_rp.FX_SHOPS.pop("T", None)
+        self.assertEqual(off["in"], main_e["in"], "off after on prices differ from main: off %r main %r" % (off["in"], main_e["in"]))
+        self.assertEqual(off["out"], main_e["out"], "off after on sold-out rows differ from main: off %r main %r" % (off["out"], main_e["out"]))
+        self.assertIn("73601", self.priced(off), "main prices 73601, so off after on must too: %r" % (self.priced(off),))
+        self.assertIn("188704", self.priced(off), "main prices 188704, so off after on must too: %r" % (self.priced(off),))
+
+    def test_6_the_not_live_clean_up_also_drops_the_rules_record(self):
+        folder = tempfile.mkdtemp(prefix="rules_clean_")
+        titles = os.path.join(folder, "shop_titles.json")
+        with open(titles, "w", encoding="utf-8") as f:
+            json.dump({"v": 1, "shops": {"Alpha": {"GONE1": ["Gone", "g"], "KEEP1": ["Keep", "k"]}},
+                       "rules": {"Alpha": {"GONE1": "C", "KEEP1": "D"}}}, f)
+        result = {"shops": {"Alpha": {"ok": True, "in": {"GONE1": [1, "u"], "KEEP1": [2, "v"]}, "out": {}}}}
+        old = rp.live_catalogue_codes
+        rp.live_catalogue_codes = lambda catalogue: {"KEEP1"}
+        try:
+            rp.drop_keys_not_live(result, titles, {"KEEP1", "GONE1"})
+        finally:
+            rp.live_catalogue_codes = old
+        with open(titles, encoding="utf-8") as f:
+            saved = json.load(f)
+        self.assertNotIn("GONE1", result["shops"]["Alpha"]["in"])
+        self.assertNotIn("GONE1", saved["shops"]["Alpha"])
+        self.assertNotIn("GONE1", (saved.get("rules") or {}).get("Alpha") or {},
+                         "rules record still holds the removed code: %r" % (saved.get("rules"),))
+        self.assertEqual((saved.get("rules") or {}).get("Alpha", {}).get("KEEP1"), "D")
+
+
+class PoundShopLoop(unittest.TestCase):
+    """AGR Models is read by the pound-shop loop in main(), not by read_shop."""
+
+    EXTRA = DemandedBeforeLive.EXTRA
+
+    def setUp(self):
+        self.rows = ROWS + self.EXTRA
+        self.cat = {r["n"] for r in self.rows}
+        self.R = sr.Rules(self.rows, {}, {}, self.cat, LETTERS)
+        sr._R["r"] = self.R
+        sr.MADE.clear()
+        rp.RULES_MADE.clear()
+        self.folder = tempfile.mkdtemp(prefix="pound_")
+        self.cat_path = os.path.join(self.folder, "catalogue.txt")
+        with open(self.cat_path, "w", encoding="utf-8") as f:
+            f.write("".join(c + "|x\n" for c in sorted(self.cat)))
+        self.seed = os.path.join(self.folder, "seed.json")
+        with open(self.seed, "w", encoding="utf-8") as f:
+            json.dump({}, f)
+        self.prev = os.path.join(self.folder, "prev.json")
+        self.titles = os.path.join(self.folder, "titles.json")
+        self.out = os.path.join(self.folder, "out.json")
+        self.old = {k: getattr(rp, k) for k in ("crawl", "brand_matcher", "SHOPS", "FX_SHOPS", "prefetch",
+                                                "machrun_refresh", "page_refresh", "page_only_refresh",
+                                                "woo_refresh", "sitemap_refresh", "live_catalogue_codes")}
+        rp.brand_matcher = None
+        rp.SHOPS = {"T": "t.test"}
+        rp.FX_SHOPS = {}
+        rp.prefetch = lambda *a, **k: None
+        for name in ("machrun_refresh", "page_refresh", "page_only_refresh", "woo_refresh", "sitemap_refresh"):
+            setattr(rp, name, lambda *a, **k: None)
+        rp.live_catalogue_codes = lambda catalogue: None
+        os.environ["PRICE_ROTATE_DAYS"] = "1"
+
+    def tearDown(self):
+        for k, v in self.old.items():
+            setattr(rp, k, v)
+        os.environ.pop("SHOP_CODE_RULES", None)
+        os.environ.pop("PRICE_ROTATE_DAYS", None)
+        rp.RULES_MADE.clear()
+
+    def write_prev(self, ins, rules=None):
+        with open(self.prev, "w", encoding="utf-8") as f:
+            json.dump({"v": 1, "shops": {"T": {"ok": True, "checked": "2026-12-28", "products": 42, "in": ins, "out": {}}}}, f)
+        titles = {"v": 1, "shops": {"T": {c: ["t", c] for c in ins}}, "stats": {}}
+        if rules:
+            titles["rules"] = {"T": rules}
+        with open(self.titles, "w", encoding="utf-8") as f:
+            json.dump(titles, f)
+
+    def run_main(self, products):
+        rp.RULES_MADE.clear()
+        rp.TITLES.clear()
+        rp.STATS.clear()
+        sr.MADE.clear()
+        rp.crawl = lambda *a, **k: products
+        sys.argv = ["refresh_prices.py", "--catalogue", self.cat_path, "--seed", self.seed, "--prev", self.prev,
+                    "--out", self.out, "--titles-out", self.titles, "--cache", self.folder]
+        rp.main()
+        with open(self.out, encoding="utf-8") as f:
+            return json.load(f)
+
+    def fill(self):
+        return [prod("Filler %d" % i, "Z%d" % i, handle="f%d" % i) for i in range(40)]
+
+    def test_pound_shop_releases_the_set_and_the_lettered_wrong_maker(self):
+        products = self.fill() + [
+            prod("Hot Wheels Team Transport #96 - Rob'N Pinks / '17 Ford F-150 Raptor", "JHX97", "Hot Wheels", handle="team"),
+            prod("Tiny City Bus", "BUS001", "Tiny City", handle="bus"),
+            prod("Hot Wheels 2021 Cadillac CT5-V", "JKF08", "Hot Wheels", handle="jkf")]
+        self.write_prev({
+            "HW26-JHX97": [19.99, "https://t.test/products/team"],
+            "BUS001": [9.99, "https://t.test/products/bus"],
+            "JKF08": [9.99, "https://t.test/products/jkf"]})
+        got = self.run_main(products)["shops"]["T"]["in"]
+        self.assertNotIn("HW26-JHX97", got, "pound shop kept the Team Transport set on the single car: %r" % (got,))
+        self.assertNotIn("BUS001", got)
+        self.assertNotIn("JKF08", got)
+        products = self.fill() + [
+            prod("Hot Wheels '17 Ford F-150 Raptor Oxford White Metallic", "JHX97", "Hot Wheels", handle="single")]
+        self.write_prev({})
+        got = self.run_main(products)["shops"]["T"]["in"]
+        self.assertTrue(got.get("HW26-JHX97", [None, ""])[1].endswith("/single"),
+                        "pound shop lost the single-car listing: %r" % (got.get("HW26-JHX97"),))
+
+    def test_off_after_on_strips_rule_rows_of_a_shop_not_read(self):
+        self.write_prev({"76FE005": [9.99, "https://t.test/products/escort"],
+                         "S8454": [9.99, "https://t.test/products/exact"]},
+                        rules={"76FE005": "D"})
+        rp.SHOPS = {}
+        os.environ["SHOP_CODE_RULES"] = "off"
+        got = self.run_main(self.fill())
+        self.assertNotIn("76FE005", got["shops"]["T"]["in"])
+        self.assertIn("S8454", got["shops"]["T"]["in"])
+        with open(self.titles, encoding="utf-8") as f:
+            titles = json.load(f)
+        self.assertFalse((titles.get("rules") or {}).get("T"))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -158,6 +158,8 @@ NOT_A_CAR = re.compile(r"\b(?:kit|kits|trans ?kit|bausatz|decals?|sticker|poster
                        r"wheels? and tyres?|display|showcase|empty|parts?|figures?|figurines?|diorama|puzzle|slot|scalextric|"
                        r"photo-?etch|acrylic|protector|x ?\d+ ?(?:pcs|pieces))\b")
 MANY = re.compile(r"\b(?:\d+\s?-?(?:car|piece|pc)s?\b|sets?|packs?|coffret|cofanetto|lot of|job lot|carton|box of|x\s?12|x\s?6|assorted|random)\b")
+# a listing of two cars sold together: never a price for one car's row
+TWO_CAR = re.compile(r"\b(?:team transport|ramp truck|car transporter|twin pack|two[- ]car|2[- ]cars?|2[- ]packs?)\b")
 
 # wording the older condition list does not know, seen on tied listings: "(Blister Cracked)", "(Wavy Card)"
 WORN = re.compile(r"\b(?:crack(?:ed)?|wavy|warped|bent|torn|tear|crushed|soft corners?|scratch(?:ed|es)?|yellowed|unsealed|unboxed|repack(?:ed)?|"
@@ -278,7 +280,8 @@ class Rules:
             t = r.get("t") or ""
             sc = bm.cat_scale(r.get("sc") or r.get("scr") or "")
             own = nk(k)
-            self.cat[k] = dict(maker=m, title=t, scale=sc, marque=r.get("m") or "", set=bool(r.get("k")), own=own)
+            makers = [re.sub(r"\s1/\d+.*$", "", x).strip() for x in (r.get("bs") or []) if x] or [m]
+            self.cat[k] = dict(maker=m, makers=makers, title=t, scale=sc, marque=r.get("m") or "", set=bool(r.get("k")), own=own)
             self.codes[own].add(k)
             b = bare_number(k, (letters or {}).get(m) or ())
             pn = (printed or {}).get(k)                # tools/printed_numbers.csv wins over the worked-out number,
@@ -386,6 +389,105 @@ class Rules:
         mq = MARQUE_WORDS.get(c["marque"]) or tuple(fold(c["marque"]).split(" ")[:1])
         return n / min(len(a), len(b)) >= 0.5 or (n >= 2 and any(q and q in t for q in mq))
 
+    def makers_named(self, p):
+        """Makers named in the listing, including Tiny City, which is too plain to prove a new tie."""
+        text = fold((p.get("vendor") or "") + " | " + (p.get("title") or "") + " | " + (p.get("product_type") or "")).replace("'", "")
+        found = self._named(text) | self.vendor_makers(p.get("vendor") or "")
+        if re.search(r"(?<![a-z0-9])tiny city(?![a-z0-9])", text):
+            found.add("Tiny City")
+        # Make Up is unprovable for a new tie, but a lettered code of that maker must still see the name
+        if re.search(r"(?<![a-z0-9])make up(?![a-z0-9])", text):
+            found.add("Make Up")
+        return found
+
+    def row_kin(self, k):
+        makers = self.cat[k].get("makers") or [self.cat[k]["maker"]]
+        kin = set(makers)
+        for m in makers:
+            for f in FAMILY:
+                if m in f:
+                    kin |= f
+        return kin
+
+    def row_is_multi(self, k):
+        """The catalogue row is itself a set, a Team Transport pair, or otherwise more than one car."""
+        c = self.cat[k]
+        title = c["title"] or ""
+        ft = fold(title)
+        # a ramp truck can be one vehicle: only the listing side treats that wording as two cars
+        return bool(c["set"] or k.startswith("HW-TEAMTRAN") or re.search(r"\bteam transport\b", ft) or MANY.search(ft)
+                    or re.search(r"\b(?:twin|double livery|2[- ]pack)\b", ft) or " / " in title)
+
+    def set_on_single(self, p, k):
+        """A two-car or Team Transport listing tied to a row that is only one car."""
+        if k not in self.cat or self.row_is_multi(k):
+            return False
+        title = html.unescape(p.get("title") or "")
+        blob = fold(title + " | " + (p.get("product_type") or "") + " | " + " | ".join(bm._tags(p)))
+        if re.search(r"\b(?:team transport|twin pack|two[- ]car|2[- ]cars?|2[- ]packs?)\b", blob):
+            return True
+        # a ramp truck or car transporter can be the row itself; release only when our title is not that vehicle
+        if re.search(r"\b(?:ramp truck|car transporter)\b", blob):
+            return not re.search(r"\b(?:ramp truck|transporter)\b", fold(self.cat[k]["title"]))
+        return False
+
+    def model_words(self, title, k):
+        """The listing or catalogue words that name the model, without the maker, the marque or the code."""
+        c = self.cat[k]
+        t = fold(title).replace("'", "")
+        for m in c.get("makers") or [c["maker"]]:
+            pat = self.pat.get(m) or maker_pattern(m)
+            if pat:
+                t = pat.sub(" ", t)
+        # C-X75 is CX75, and 200 D is 200D; do not glue the marque onto the model
+        t = re.sub(r"(?<=[a-z0-9])-(?=[a-z0-9])", "", t)
+        t = re.sub(r"\b(\d{2,4})\s+([a-z])\b", r"\1\2", t)
+        t = re.sub(r"\b([a-z]*\d+[a-z0-9]*)\s+([a-z])\b", r"\1\2", t)
+        t = re.sub(r"\b([a-z]{1,3})\s+(\d{2,4}[a-z]{0,3})\b", r"\1\2", t)
+        drop = {c["own"].lower(), c.get("bare", "").lower()} | set(COLOUR)
+        # drop only the marque's own name, not a model nickname kept in MARQUE_WORDS (Camaro, Skyline)
+        marque = fold(c["marque"]).replace("-", " ")
+        drop |= {w for w in marque.split() if w}
+        drop.add(marque.replace(" ", ""))
+        return words(t) - drop
+
+    def names_marque(self, title, k):
+        mq = MARQUE_WORDS.get(self.cat[k]["marque"]) or tuple(fold(self.cat[k]["marque"]).split(" ")[:1])
+        t = fold(title)
+        return any(q and re.search(r"(?<![a-z0-9])%s(?![a-z0-9])" % re.escape(q), t) for q in mq)
+
+    def model_mismatch(self, p, k):
+        """The listing names our marque, both titles name a model, and those names share no word.
+        A listing that names no maker and not our marque stays: the number may still be our car."""
+        if k not in self.cat or not self.names_marque(p.get("title") or "", k):
+            return False
+        a, b = self.model_words(p.get("title") or "", k), self.model_words(self.cat[k]["title"], k)
+        # M5, 620 and T1 are model names too: a shared one means the same car
+        if not a or not b or a & b:
+            return False
+        # a Japanese catalogue title has no Latin model word to compare, so the number match stays
+        strong = lambda ws: {w for w in ws if len(w) >= 3 and re.search(r"[a-z]", w)}
+        a, b = strong(a), strong(b)
+        if not a or not b:
+            return False
+        # R50 is GT-R50, and 4Runner is 4 Runner: one model token inside the other is the same car
+        return not any(x in y or y in x for x in a for y in b)
+
+    def lettered_wrong_maker(self, p, k):
+        """A code with letters whose listing names another maker and not ours."""
+        if re.fullmatch(r"[\d\-. /]+", k) or k not in self.cat:
+            return False
+        # a maker too plain to prove (Shadow, Model 1, Magazine Model) cannot be checked this way
+        if self.pat.get(self.cat[k]["maker"]) is None:
+            return False
+        named = self.makers_named(p)
+        kin = self.row_kin(k)
+        if self.cat[k]["maker"] == "Tarmac Works":
+            kin |= {"J-Collection", "J Collection", "Minichamps", "Kyosho", "Ignition Model", "Schuco", "American Diorama"}
+        if named & kin:
+            return False
+        return bool({m for m in named - kin if m not in UNPROVABLE})
+
     def another_car(self, p, k):
         """A number-only code whose listing names another maker and not ours, and is not our car by name or scale."""
         if not re.fullmatch(r"[\d\-. /]+", k):
@@ -397,6 +499,15 @@ class Rules:
             return False
         fits = self.pat[c["maker"]] is None or self.name_ok(title, k)
         return not (fits and not clash(title, c["title"]) and self.scale_ok(p, k))
+
+    def let_go(self, p, k):
+        """An exact or saved tie that the rules refuse: another maker, a set on a single car, or another model."""
+        if not p or k not in self.cat:
+            return False
+        if self.set_on_single(p, k) or self.model_mismatch(p, k) or self.lettered_wrong_maker(p, k):
+            return True
+        return (not self.maker_ok(p, k) and (
+            any(self.maker_ok(p, other) for other in self.bare.get(nk(k), set()) - {k}) or self.another_car(p, k)))
 
     # -- one listing -----------------------------------------------------------------------
     def judge(self, p):
@@ -447,6 +558,10 @@ class Rules:
         blob = " ".join([title, " ".join(bm._tags(p)), p.get("product_type") or "", vs[0].get("title") or ""])
         if bm.CONDITION.search(blob) or bm.MULTI.search(title) or MANY.search(ft) or (WORN.search(ft) and not WORN.search(fo)):
             return None, None, "set, pack or condition wording"
+        if self.set_on_single(p, k):
+            return None, None, "set, pack or condition wording"
+        if self.model_mismatch(p, k):
+            return None, None, "name"
         if NOT_A_CAR.search(ft + " | " + fold(p.get("product_type"))) and not NOT_A_CAR.search(fo):
             return None, None, "kit, part or other goods"
         if rule == "E" and c["maker"] not in ("Tarmac Works", "GCD", "Mini GT") and re.search(re.escape(c["own"]) + r"[A-Z0-9]{1,3}$", nk(sku)):
@@ -538,8 +653,7 @@ def give_way(R, shop, products, known, tables):
     def away(code, handle):
         if (code, handle) not in seen:
             p = where.get(handle)
-            seen[(code, handle)] = bool(p) and code in R.cat and not R.maker_ok(p, code) and (
-                any(R.maker_ok(p, k) for k in R.bare.get(nk(code), set()) - {code}) or R.another_car(p, code))
+            seen[(code, handle)] = bool(p) and R.let_go(p, code)
         return seen[(code, handle)]
     n = 0
     for t in tables:
@@ -561,7 +675,7 @@ def give_way(R, shop, products, known, tables):
             del known[code]
             GAVE_WAY.append((shop, code, m.group(1), True))
             n += 1
-            print("  %s: %s let go, the listing names another maker: %s" % (shop, code, (where[m.group(1)].get("title") or "")[:70]))
+            print("  %s: %s let go, the listing is not this car: %s" % (shop, code, (where[m.group(1)].get("title") or "")[:70]))
     return n
 
 
