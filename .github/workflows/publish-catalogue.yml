@@ -30,15 +30,24 @@ on:
     paths: ['catalogue_publish.txt']
   workflow_dispatch:
 
+# 30 Dec 2026: this job only reads the repository, so its token may do nothing else.
+permissions:
+  contents: read
+
 concurrency:
   group: publish-catalogue
   cancel-in-progress: false
 
 jobs:
   publish:
+    # The service key is only ever used from main. A run started by hand on another branch does nothing.
+    # (This guards against a mistake. It is not a lock: the lock is a GitHub environment limited to main.)
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Check the secret is there
         id: gate
