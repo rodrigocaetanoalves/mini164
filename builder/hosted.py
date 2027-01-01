@@ -22,6 +22,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import catalogue_delta
 import lib
 
 
@@ -241,6 +242,16 @@ def main():
         print('WARNING: the catalogue file is over its limit; builder/test_catalogue_size.py fails')
     elif sent > CAT_WARN_GZIP:
         print('WARNING: the catalogue file is within %d bytes of its gzip limit' % (CAT_MAX_GZIP - sent))
+    # What changed since the catalogue in the checkout, for clients that keep a copy. A refusal is not an error.
+    published = os.path.join(repo, 'p', 'catalogue-app.json')
+    if os.path.isfile(published):
+        delta, refusal = catalogue_delta.write_catalogue_delta(
+            published, os.path.join(out, 'p', 'catalogue-app.json'), os.path.join(out, 'p', 'delta'))
+        if delta:
+            print('delta p/delta/%s, %d bytes, %d with gzip' % ((os.path.basename(delta),) + catalogue_size(delta)))
+            catalogue_delta.write_delta_index(delta, os.path.join(repo, 'p', 'delta', 'index.json'), os.path.join(out, 'p', 'delta'))
+        else:
+            print('no delta: ' + refusal)
 
 
 def pending_incoming():
