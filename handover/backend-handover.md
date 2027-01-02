@@ -15,7 +15,7 @@ Counts at the time of writing:
 - backup schema: 60 tables (copies taken before changes)
 - database functions: 271 (166 in public, 105 in private), of which 34 return trigger
 - edge functions: 14
-- pg_cron jobs: 17, all active
+- pg_cron jobs: 18, of which 17 active (shop-basis added and daily-metrics paused on 28 December 2026)
 - triggers on public, private and auth tables: 47
 - GitHub Actions workflows on main: 4, plus the built-in Pages build
 - accounts: 15 auth users, 15 profiles, 970 user_cars rows
@@ -44,7 +44,7 @@ Accounts and settings
 
 - profiles: one row per account (display name, username, role, account state, bio). RLS: the owner or an admin may read and update; there is no insert or delete policy, the sign-up trigger creates the row.
 - user_prefs: per-member app preferences as JSON. RLS: owner only, all four actions.
-- user_privacy: who may see a member's collection, wishlist and activity, ranking opt-ins, message privacy. RLS: owner may insert and update; owner or admin may read.
+- user_privacy: who may see a member's collection, wishlist and activity, ranking opt-ins, message privacy. RLS: owner may insert and update; owner or admin may read. Since 28 December 2026 members cannot update excluded_from_rankings (a moderation flag) or user_id.
 - member_settings: share_prices (leave the member out of anonymous price metrics), country, show_flag. RLS: owner only.
 - notification_prefs: release_alerts switch per member. RLS: owner only.
 - reserved_usernames: names nobody may claim. RLS: no policy.
@@ -75,7 +75,7 @@ Community
 - friendships: one row per pair of friends. RLS: either friend may read or delete; no insert policy (made by accept_friend_request).
 - friend_requests: friend requests and their state. RLS: sender or receiver may read; changes go through RPCs.
 - user_blocks: one-way blocks. RLS: only the blocker may read, insert or delete.
-- notifications: in-app notifications (kinds seen: badge, catalogue, follow, founding, friend_accepted, friend_request, like, message_request, news). RLS: owner may read, update and delete.
+- notifications: in-app notifications (kinds seen: badge, catalogue, follow, founding, friend_accepted, friend_request, like, message_request, news). RLS: owner may read, update and delete. Since 28 December 2026 members can update read_at only.
 - collector_activity: activity feed items. RLS: owner may delete; read by the owner, or by friends when the owner's activity visibility is friends (and the matching public or follow rules).
 - activity_likes, activity_comments: likes and comments on activity. RLS: no policy; reached only through the activity RPCs.
 - conversations: one-to-one message threads. RLS: the two members may read; writes go through RPCs.
@@ -141,7 +141,7 @@ Views have no RLS of their own. All six are readable by signed-in members and no
 - brand_collectors_public: thresholded summary of brand_collectors. Security definer on purpose (reviewed 8 December 2026, says the view comment).
 - release_ownership_public: thresholded summary of release_ownership. Security definer on purpose (same review).
 - market_daily_metrics_shown: daily metrics rows that meet the figure_shown rule. Security invoker.
-- market_value_shop_basis: shop-basis market value per car from each shop's latest read, with bars and change. Security invoker.
+- market_value_shop_basis: shop-basis market value per car from each shop's latest read, with bars and change. Security invoker. Since 28 December 2026 it reads the table market_value_shop_basis_cache (RLS on, members read only), which private.refresh_shop_basis fills from the view market_value_shop_basis_live (not open to members).
 - market_value_shop_special: special listings (chase, signed, set bundle, opened, damaged) kept apart from the market value. Security invoker.
 - market_value_shop_special_daily: one row per car, tag and day for special listing graphs. Security invoker.
 
@@ -279,7 +279,7 @@ Not seen in the live files, but public and callable by signed-in members: ensure
 Called by edge functions or the service role only (service_role grant, not authenticated):
 
 - billing_apply_event: writes entitlements from Paddle webhook events, idempotent on provider and event id. Called by billing-webhook.
-- capture_shop_prices: stores shop prices from p/prices.json. Called by price-capture. Its statement timeout was raised to 120 seconds on 16 December 2026.
+- capture_shop_prices: stores shop prices from p/prices.json. Called by price-capture. Its statement timeout was raised to 120 seconds on 16 December 2026. It ends with private.apply_edition_exclusions, which marks special editions found by words in the shop links (private.edition_targets). Since 29 December 2026 that step uses the indexes mo_edition_words, mo_edition_long and mo_edition_marked; the word list in the function and in the first index must stay the same.
 - store_fx_rates: stores daily exchange rates. Called by fx-refresh and price-capture.
 - verify_job_secret: checks the job secret an edge function was given against private.job_secret. Called by daily-news, price-capture, fx-refresh, purge-user-photos and push-send.
 - publish_catalogue and publish_catalogue_chunk: upsert catalogue rows from catalogue_publish.txt. Called by the GitHub workflow Publish catalogue to Supabase. Upsert only, never deletes.
@@ -360,7 +360,7 @@ Whether each named secret is actually set could not be checked: the connector us
 
 ## 4. Scheduled jobs and triggers
 
-### 4.1 pg_cron jobs (17, all active, times in GMT)
+### 4.1 pg_cron jobs (18, daily-metrics paused, times in GMT)
 
 | Job | Schedule | What it does | What breaks if it stops |
 | --- | --- | --- | --- |
@@ -372,7 +372,8 @@ Whether each named secret is actually set could not be checked: the connector us
 | mymini164-price-capture-1235 | 12:35 daily | same | same |
 | mymini164-price-capture-2035 | 20:35 daily | same | same |
 | mymini164-retail-metrics | 03:50 daily | private.refresh_retail_metrics | Shop price ranges go stale |
-| mymini164-daily-metrics | 04:10, 13:10 and 21:10 | private.refresh_daily_metrics | Market value graphs go stale |
+| mymini164-daily-metrics | 04:10, 13:10 and 21:10 | private.refresh_daily_metrics. Paused 28 December 2026: it timed out twice a day and nothing reads its table | Nothing today. To start again: select cron.alter_job(13, active := true) |
+| mymini164-shop-basis | 00:05, 02:05, 13:05 and 21:05 | private.refresh_shop_basis (added 28 December 2026) | Shop values stay at the last refill, with no error shown |
 | mymini164-market-freshness | 03:45 daily | private.enforce_market_freshness, marking old observations stale | Old shop prices keep counting |
 | mymini164-fx-refresh | 03:30 daily | private.run_fx_refresh, which calls the fx-refresh edge function | Exchange rates stop updating daily |
 | mymini164-job-reconcile | every 20 minutes | private.job_runs_reconcile | Job log shows HTTP jobs without their result |
