@@ -56,6 +56,7 @@ except Exception as _e:
     print("RETIRED NUMBERS: not moved, tools/retired_codes.py cannot be read (%s)" % _e)
 import shop_robots
 import listing_tags
+import shop_code_rules   # 28 Dec 2026: maker codes written the shop's way (prefix, spelling, punctuation, old number, title)
 import deposit_guard   # 22 Dec 2026: deposits, bookings and pre-order reservations are never a price
 import manual_prices   # 18 Dec 2026: shop lists sent by hand (Gadsby's)
 # >>> shops from Rodrigo's list (20 Dec 2026): every row from these shops must name the same car
@@ -750,6 +751,22 @@ def drop_qube_mini_gt(products, by_sku, by_token):
     return dropped
 
 
+RULES_MADE = {}      # shop -> {code: rule letter}: the rows tools/shop_code_rules.py made in earlier runs
+
+
+def add_rule_ties(col, tied, by_rule, by_handle):
+    """The cars tied by shop_code_rules, and what becomes of the ones it tied last time (by_rule: code -> address)."""
+    for code, (rec, sku) in tied.items():
+        col.add(code, [rec], code in by_rule, sku)
+    if not shop_code_rules.enabled():
+        return                                   # switched off: its rows go
+    for code, url in by_rule.items():
+        m = re.search(r"/products/([^/?#]+)", url or "")
+        if code not in col.items and m and m.group(1) not in by_handle:
+            col.outs[code] = url                 # not listed any more: keep the shop, no price, like any other car
+            col.stats["not_listed"] += 1
+
+
 def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of, collections=None):
     """Crawl one foreign-currency shop and sort its rows into in stock and not in stock.
     orig_of(price, url) makes the stored row. Returns (entry, stats) or (None, why)."""
@@ -759,6 +776,7 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
         known[c] = row[1]
     for c, url in (old.get("out") or {}).items():
         known.setdefault(c, url)
+    by_rule = shop_code_rules.split_known(shop, known, seed.get(shop, {}), RULES_MADE)
     try:
         products = crawl(host, cache, collections, currency)
     except Exception as e:
@@ -800,6 +818,11 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     # <<< world shops
     drop_qube_mini_gt(products, by_sku, by_token)
     qube = qube_handles(products)
+    if shop in FX_SHOPS:
+        tied = shop_code_rules.apply(shop, products, catalogue, by_handle, by_raw, known, (by_sku, by_token))
+    else:       # the shops read from pages: only the check that a listing naming another maker is not our car
+        tied = {}
+        shop_code_rules.check_makers(shop, products, catalogue, known, (by_sku, by_token))
     col = Collector(shop, host, catalogue, orig_of)
     for code, url in known.items():
         m = re.search(r"/products/([^/?#]+)", url or "")
@@ -826,8 +849,9 @@ def read_shop(shop, host, currency, catalogue, seed, prev, today, cache, orig_of
     for code, recs in by_token.items():
         if code not in known and code not in by_sku and len(recs) == 1:
             col.add(code, recs, False)
+    add_rule_ties(col, tied, by_rule, by_handle)
     col.run()
-    count_matched(shop, products, list(by_sku.values()) + list(by_token.values()))
+    count_matched(shop, products, list(by_sku.values()) + list(by_token.values()) + [[r] for r, _ in tied.values()])
     _e = col.entry(today, len(products))
     if shop in NAME_CHECKED:   # shops from Rodrigo's list (20 Dec 2026)
         _d = new_shop_check.filter_entry(shop, host, _e, products, TITLE_OF, TITLES, shop in OWN_MAKER_SHOP)
@@ -1295,6 +1319,18 @@ def drop_keys_not_live(result, titles_path, catalogue):
                 for c in [c for c in rows if c not in live]:
                     del rows[c]
                     gone.add(c)
+        rules = t.get("rules")
+        if isinstance(rules, dict):
+            for shop, rows in list(rules.items()):
+                if not isinstance(rows, dict):
+                    continue
+                for c in [c for c in rows if c not in live]:
+                    del rows[c]
+                    gone.add(c)
+                if not rows:
+                    del rules[shop]
+            if not rules:
+                t.pop("rules", None)
         with open(titles_path + ".tmp", "w", encoding="utf-8") as f:
             json.dump(t, f, separators=(",", ":"), ensure_ascii=False)
         os.replace(titles_path + ".tmp", titles_path)
@@ -1555,6 +1591,7 @@ def main():
     marques = {ln.split("|", 1)[0]: (ln.rstrip("\n").split("|") + [""] * 4)[3] for ln in open(a.catalogue, encoding="utf-8") if ln.strip()}
     seed = json.load(open(a.seed))                       # shop -> {code: url}
     prev = json.load(open(a.prev)) if a.prev and os.path.exists(a.prev) else {"shops": {}}
+    RULES_MADE.update(shop_code_rules.load_made(a.titles_out) if a.titles_out else {})
     now = datetime.datetime.now(datetime.timezone.utc)
     today = now.strftime("%Y-%m-%d")
     result = {"v": 1, "updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "shops": {}}
@@ -1590,6 +1627,7 @@ def main():
             known[c] = row[1]
         for c, url in (old.get("out") or {}).items():
             known.setdefault(c, url)
+        by_rule = shop_code_rules.split_known(shop, known, seed.get(shop, {}), RULES_MADE)
         try:
             products = crawl(host, a.cache, collections)
         except Exception as e:
@@ -1619,6 +1657,7 @@ def main():
         # <<< LD-109
         drop_qube_mini_gt(products, by_sku, by_token)
         qube = qube_handles(products)
+        tied = shop_code_rules.apply(shop, products, catalogue, by_handle, by_raw, known, (by_sku, by_token))
         col = Collector(shop, host, catalogue, lambda price, url: [round(price, 2), url])
         for code, url in known.items():
             m = re.search(r"/products/([^/?#]+)", url or "")
@@ -1645,9 +1684,10 @@ def main():
         for code, recs in by_token.items():
             if code not in known and code not in by_sku and len(recs) == 1:
                 col.add(code, [recs[0]], False)
+        add_rule_ties(col, tied, by_rule, by_handle)
         col.run()
         stats = col.stats
-        count_matched(shop, products, [[r] for r in by_sku.values()] + list(by_token.values()))
+        count_matched(shop, products, [[r] for r in by_sku.values()] + list(by_token.values()) + [[r] for r, _ in tied.values()])
         result["shops"][shop] = col.entry(today, len(products))
         if shop in NAME_CHECKED:   # shops from Rodrigo's list (20 Dec 2026)
             _d = new_shop_check.filter_entry(shop, host, result["shops"][shop], products, TITLE_OF, TITLES, shop in OWN_MAKER_SHOP)
@@ -1683,6 +1723,18 @@ def main():
     for _s, _v in prev.get("shops", {}).items():
         if _s not in result["shops"]:
             result["shops"][_s] = _v
+    # switched off: rule-made rows leave every shop, also one not read or whose read failed
+    if not shop_code_rules.enabled() and RULES_MADE:
+        for _s, _made in RULES_MADE.items():
+            _v = result["shops"].get(_s)
+            if not isinstance(_v, dict):
+                continue
+            for _c in _made:
+                for _t in ("in", "out", "sp"):
+                    if isinstance(_v.get(_t), dict):
+                        _v[_t].pop(_c, None)
+                if _s in TITLES:
+                    TITLES[_s].pop(_c, None)
 
     if a.titles_out:
         fresh = {s: TITLES.get(s, {}) for s, v in result["shops"].items() if v.get("ok") and not v.get("stale") and v.get("checked") == today}
@@ -1694,10 +1746,27 @@ def main():
             _old = {}
         for s, v in result["shops"].items():
             if s not in fresh and v.get("ok") and s in (_old.get("shops") or {}):
-                fresh[s] = _old["shops"][s]
+                fresh[s] = dict(_old["shops"][s])
                 if s in (_old.get("stats") or {}):
                     _stats[s] = _old["stats"][s]
+        if not shop_code_rules.enabled() and RULES_MADE:
+            for s, made in RULES_MADE.items():
+                if s in fresh:
+                    for c in made:
+                        fresh[s].pop(c, None)
         tt = {"v": 1, "updated": result["updated"], "shops": fresh, "stats": _stats}
+        # which rows shop_code_rules made, so it can judge them again and they can be taken out again
+        _made = {}
+        if shop_code_rules.enabled():
+            for s, v in result["shops"].items():
+                read_now = v.get("ok") and not v.get("stale") and v.get("checked") == today and s in STATS
+                codes = shop_code_rules.MADE.get(s, {}) if read_now else RULES_MADE.get(s, {})
+                codes = {c: r for c, r in {**RULES_MADE.get(s, {}), **codes}.items()
+                         if any(c in (v.get(t) or {}) for t in ("in", "out", "sp"))}
+                if codes:
+                    _made[s] = dict(sorted(codes.items()))
+        if _made:
+            tt["rules"] = _made
         with open(a.titles_out + ".tmp", "w") as f:
             json.dump(tt, f, separators=(",", ":"), ensure_ascii=False)
         os.replace(a.titles_out + ".tmp", a.titles_out)

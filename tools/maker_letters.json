@@ -1,0 +1,355 @@
+{
+ "_about": "Maker -> the letters we put in front of that maker's own number (HER-020190 is Herpa's 020190). Used by shop_code_rules.py so that a shop's bare number can reach the row, only when the listing names the maker. A code counts when the letters are followed by a hyphen or a digit. From catalogue-research/europe/prefix_all_makers.csv (29 Dec 2026) and the longer forms live today. Hot Wheels, Matchbox and Tomica are not here.",
+ "makers": {
+  "12-Art": [
+   "TWA"
+  ],
+  "80M Bus Model": [
+   "80M"
+  ],
+  "AR Box": [
+   "ARB"
+  ],
+  "AUTOart": [
+   "AUT"
+  ],
+  "Abrex": [
+   "ABX"
+  ],
+  "Almost Real": [
+   "ALR"
+  ],
+  "American Diorama": [
+   "AMDIOR",
+   "AD"
+  ],
+  "Anson": [
+   "ANS"
+  ],
+  "Aoshima": [
+   "AOS"
+  ],
+  "Artitec": [
+   "ARC"
+  ],
+  "Atlas Editions": [
+   "ATL"
+  ],
+  "Auto World": [
+   "AW"
+  ],
+  "AutoCult": [
+   "ACU"
+  ],
+  "Avenue 43": [
+   "AVE"
+  ],
+  "BBR": [
+   "BBR"
+  ],
+  "BM Creations": [
+   "BMC"
+  ],
+  "Bburago": [
+   "BB"
+  ],
+  "Best Model": [
+   "BES"
+  ],
+  "Brekina": [
+   "BRE"
+  ],
+  "Britains": [
+   "BRIT"
+  ],
+  "Bruder": [
+   "BRD"
+  ],
+  "Brumm": [
+   "BRU"
+  ],
+  "Busch": [
+   "BUSCH",
+   "BSH"
+  ],
+  "CCA": [
+   "CCA"
+  ],
+  "Cararama": [
+   "CRM"
+  ],
+  "Classic Carlectables": [
+   "CARLECTABLES",
+   "CCL"
+  ],
+  "Conrad": [
+   "CON"
+  ],
+  "Corgi": [
+   "COR"
+  ],
+  "Detail Cars": [
+   "DET"
+  ],
+  "Diecast Masters": [
+   "DIEC",
+   "DMS"
+  ],
+  "Dinky": [
+   "DY"
+  ],
+  "Disney Pixar Cars": [
+   "DPC"
+  ],
+  "ERTL": [
+   "ERT"
+  ],
+  "Ebbro": [
+   "EBBRO",
+   "EBB"
+  ],
+  "Eligor": [
+   "ELI"
+  ],
+  "First Gear": [
+   "FGR"
+  ],
+  "GMP": [
+   "GMP"
+  ],
+  "GT Autos": [
+   "GTA"
+  ],
+  "GT Spirit": [
+   "GTS"
+  ],
+  "GTMAX": [
+   "GMX"
+  ],
+  "Greenlight": [
+   "GRE",
+   "GL"
+  ],
+  "Guiloy": [
+   "GUI"
+  ],
+  "HOBBY64": [
+   "HOB"
+  ],
+  "HPI Racing": [
+   "HPI"
+  ],
+  "Herpa": [
+   "HER"
+  ],
+  "Highway 61": [
+   "HWY"
+  ],
+  "Highway Replicas": [
+   "HWR"
+  ],
+  "IMC Models": [
+   "IMC"
+  ],
+  "IXO Models": [
+   "IXO"
+  ],
+  "Iconic Replicas": [
+   "ICO"
+  ],
+  "Jada": [
+   "JADA",
+   "JAD"
+  ],
+  "Kess": [
+   "KES"
+  ],
+  "Kilo Works": [
+   "KLW"
+  ],
+  "Kyosho": [
+   "KYO"
+  ],
+  "LCD Models": [
+   "LCD"
+  ],
+  "Le Mans Miniatures": [
+   "LEM"
+  ],
+  "Looksmart": [
+   "LS"
+  ],
+  "M2 Machines": [
+   "M2"
+  ],
+  "MR": [
+   "MR"
+  ],
+  "Maisto": [
+   "MAI"
+  ],
+  "Majorette": [
+   "MAJORETTE",
+   "MAJ"
+  ],
+  "MarGe Models": [
+   "MGE"
+  ],
+  "Masdi": [
+   "MAS"
+  ],
+  "Matrix Scale Models": [
+   "MX"
+  ],
+  "Maxichamps": [
+   "MXC"
+  ],
+  "Minichamps": [
+   "MCH"
+  ],
+  "Mira": [
+   "MIR"
+  ],
+  "Mitica": [
+   "MIT"
+  ],
+  "Model 1": [
+   "MOD"
+  ],
+  "Model Icons": [
+   "MIC"
+  ],
+  "Motor City Classics": [
+   "MCC"
+  ],
+  "Motor Max": [
+   "MOTORMAX",
+   "MMX"
+  ],
+  "Muscle Machines": [
+   "MSM"
+  ],
+  "NZG": [
+   "NZG"
+  ],
+  "NewRay": [
+   "NR"
+  ],
+  "Norev": [
+   "NOV"
+  ],
+  "One Model": [
+   "OM"
+  ],
+  "Onyx": [
+   "ONX"
+  ],
+  "Oxford Diecast": [
+   "OXF"
+  ],
+  "Peako": [
+   "PEA"
+  ],
+  "Polistil": [
+   "POL"
+  ],
+  "Premium ClassiXXs": [
+   "PCL"
+  ],
+  "RMZ City": [
+   "RMZ"
+  ],
+  "Racing Champions": [
+   "RC"
+  ],
+  "Rastar": [
+   "RAS"
+  ],
+  "Revell": [
+   "RV"
+  ],
+  "Rietze": [
+   "RIE"
+  ],
+  "Rio": [
+   "RIO"
+  ],
+  "Road Signature": [
+   "RDS"
+  ],
+  "Schuco": [
+   "SHU",
+   "SCH"
+  ],
+  "Shelby Collectibles": [
+   "SC"
+  ],
+  "Siku": [
+   "SIK"
+  ],
+  "Solido": [
+   "SOL"
+  ],
+  "Spark": [
+   "SPK"
+  ],
+  "SpecCast": [
+   "SPC"
+  ],
+  "Sun Star": [
+   "SS"
+  ],
+  "Tamiya": [
+   "TAM"
+  ],
+  "Tayumo": [
+   "TAY"
+  ],
+  "Tecnomodel": [
+   "TECNO",
+   "TEC"
+  ],
+  "Time Micro": [
+   "TMI"
+  ],
+  "Tiny City": [
+   "ATC"
+  ],
+  "Top Marques": [
+   "TOP"
+  ],
+  "Touring Modelcars": [
+   "TOU"
+  ],
+  "Trends Hobby": [
+   "TRH"
+  ],
+  "Trofeu": [
+   "TRO"
+  ],
+  "UT Models": [
+   "UT"
+  ],
+  "VK-Modelle": [
+   "VK"
+  ],
+  "Vitesse": [
+   "VIT"
+  ],
+  "WSI": [
+   "WSI"
+  ],
+  "Welly": [
+   "WE"
+  ],
+  "WhiteBox": [
+   "WB"
+  ],
+  "Wiking": [
+   "WK"
+  ],
+  "weise-toys": [
+   "WEI"
+  ]
+ }
+}
