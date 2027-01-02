@@ -25,6 +25,24 @@ def read_map(path=None):
     return codes
 
 
+def add_old(table, path=None):
+    """Shops print the number a car had before it was renamed (43000461 is KES-43000461 here). Such a number is no
+    longer in the catalogue, so it is added to a set or dictionary of catalogue numbers with what the new one has.
+    A number that is still a row of its own is left alone. Returns the same table, also when the list is damaged."""
+    try:
+        codes = read_map(path)
+    except Exception as e:
+        print('RETIRED NUMBERS: old numbers not looked for (%s: %s)' % (type(e).__name__, e))
+        return table
+    for old, new in codes.items():
+        if old not in table and new in table:
+            if isinstance(table, set):
+                table.add(old)
+            else:
+                table[old] = table[new]
+    return table
+
+
 def move_result(result, codes):
     """Returns {(shop, retired)} whose title should follow, and the number of entries moved."""
     follow, moved = set(), 0

@@ -41,6 +41,11 @@ def _catalogue():
             return out
         names, titles, makers = s["n"]["v"], col("t"), col("bs")
         _CAT = {n: (titles.get(i) or "", makers.get(i) or []) for i, n in enumerate(names)}
+        try:                                     # a car's number before we renamed it
+            import retired_codes
+            retired_codes.add_old(_CAT)
+        except Exception:
+            pass
     return _CAT
 
 

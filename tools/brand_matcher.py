@@ -171,14 +171,19 @@ def decode_shelf(path):
 
 
 class Matcher:
-    def __init__(self, rows, catalogue_keys=()):
+    def __init__(self, rows, catalogue_keys=(), renamed=None):
         self.cat = {}
         for r in rows:
             self.cat[r["n"]] = dict(group=catalogue_group(r.get("br")), title=r.get("t") or "",
                                     scale=r.get("sc") or r.get("scr") or "", yr=r.get("yr"))
         for k in catalogue_keys:
+            if k in (renamed or {}):
+                continue
             self.cat.setdefault(k, dict(group="?", title="", scale="", yr=None))
         self.index = {g: collections.defaultdict(list) for g in ENABLED}
+        self.renamed = {o: n for o, n in (renamed or {}).items() if o not in self.cat and n in self.cat}
+        for o, n in self.renamed.items():          # shops print the number a car had before we renamed it
+            self.cat[o] = self.cat[n]
         self.hwcode = collections.defaultdict(list)
         self.gl_base = collections.defaultdict(list)
         for k, i in self.cat.items():
@@ -232,6 +237,8 @@ class Matcher:
                 ks = self.index[group].get(n, [])
             for k in ks:
                 found.setdefault(k, (src, c))
+        for k in [k for k in found if self.renamed.get(k) in found]:
+            del found[k]                           # the same car under both numbers is one car
         return found
 
     def _greenlight_base(self, p):
@@ -329,6 +336,15 @@ REPORT = []        # one dict per product the module judged, for the dry-run rep
 STATS = {}         # shop -> counts
 
 
+def _renamed():
+    try:
+        import retired_codes
+        return retired_codes.read_map()
+    except Exception as e:
+        print("brand matcher: old numbers not looked for (%s)" % e)
+        return {}
+
+
 def _matcher():
     if "m" in _M:
         return _M["m"]
@@ -336,7 +352,7 @@ def _matcher():
     if os.environ.get("BRAND_MATCHER", "on").lower() != "off":
         path = os.environ.get("BRAND_MATCHER_SHELF") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "builder", "src", "shelf.json")
         try:
-            m = Matcher(decode_shelf(path), _M.get("keys", ()))
+            m = Matcher(decode_shelf(path), _M.get("keys", ()), _renamed())
         except Exception as e:                      # no shelf, bad file: behave as before
             print("brand matcher OFF (%s)" % e)
     _M["m"] = m
